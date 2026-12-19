@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_D3A",
+      "title": "Aichi D3A Val",
+      "display_name": "Aichi D3A Val (fixed-gear inspection)",
+      "reference": "https://planesoffame.org/aircraft/plane-D3A2 ; Source exact D3A subvariant and manufacturer reference attitude remain unverified. Full level source envelope agrees within5percent; do not infer measured handling or ground operation.",
+      "prior": {
+        "mass": 3300,
+        "area": 34.9,
+        "power": 969410,
+        "speed": 62,
+        "envelope": [
+          53,
+          75
+        ],
+        "zero_lift_drag_coefficient": 0.045,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "spin_rpm": 2100,
+          "phase_rad": 0.0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Alize",
+      "title": "Breguet Br 1050 Aliz",
+      "display_name": "Breguet Br 1050 Aliz (fixed-gear inspection)",
+      "reference": "https://aatlse.org/fr/appareils/br-1050-alize/ ; Width and length are checked. Source fixed-gear height5.252m is5.05percent above the museum's rounded5m value; height, radar/gear datum and exact modernization are not accepted or forced by mesh compression. CAEA independently describes a3.35m four-blade propeller,while source visual sweep is about3.201m; no manufacturer propeller acceptance.",
+      "prior": {
+        "mass": 7000,
+        "area": 36,
+        "power": 1434222,
+        "speed": 85,
+        "envelope": [
+          70,
+          100
+        ],
+        "zero_lift_drag_coefficient": 0.045,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Do28",
+      "title": "Dornier Do 28 Skyservant",
+      "display_name": "Dornier Do 28 Skyservant (fixed-gear inspection)",
+      "reference": "https://www.airpower.gv.at/dornier-do-28/?lang=en ; Level-flight envelope and wheel-supported ground height differ substantially. Source tyre-contact diagnostic gives about4.084m after span normalization,4.73percent above published3.90m. Ground attitude/gear deflection are not manufacturer calibrated; no vertical scaling is permitted.",
+      "prior": {
+        "mass": 3500,
+        "area": 29,
+        "power": 566732,
+        "speed": 62,
+        "envelope": [
+          48,
+          75
+        ],
+        "zero_lift_drag_coefficient": 0.045,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "PropellerRight",
+          "spin_rpm": 2200,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "PropellerLeft",
+          "spin_rpm": 2200,
+          "phase_rad": 0.0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_A26",
+      "title": "Douglas A-26 Invader",
+      "display_name": "Douglas A-26 Invader (fixed-gear inspection)",
+      "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196114/douglas-b-26c-a-26c-invader/ ; A26C exhibit provides family width/length. Source exact glass/solid nose and serial configuration are unverified. Level versus tyre-contact heights are recorded separately; museum18ft3 converts to5.5626m,not the5.64m inconsistent conversion in a different compiled PDF.",
+      "prior": {
+        "mass": 12500,
+        "area": 50.2,
+        "power": 2982800,
+        "speed": 95,
+        "envelope": [
+          80,
+          112
+        ],
+        "zero_lift_drag_coefficient": 0.045,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "PropellerRight",
+          "spin_rpm": 1600,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "PropellerLeft",
+          "spin_rpm": 1600,
+          "phase_rad": 0.0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_FW200",
+      "title": "Focke-Wulf Fw 200",
+      "display_name": "Focke-Wulf Fw 200 (fixed-gear inspection)",
+      "reference": "https://freunde-technikmuseum.berlin/pages/arbeitskreise/ak-luft-raumfahrt/lur-projekte/lur-proj-focke-wulf-fw200-condor.php ; Source plain passenger-window exterior treated as a civil-family approximation; exact A configuration unverified. Tyre-contact height about5.869m agrees with6m within5percent,while level envelope is taller. No ground handling or manufacturer-height acceptance.",
+      "prior": {
+        "mass": 15500,
+        "area": 118,
+        "power": 2118240,
+        "speed": 70,
+        "envelope": [
+          55,
+          85
+        ],
+        "zero_lift_drag_coefficient": 0.045,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "RightOuter",
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "RightInner",
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "LeftOuter",
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "LeftInner",
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_HP42",
+      "title": "Handley Page HP 42",
+      "display_name": "Handley Page HP 42 (fixed-gear inspection)",
+      "reference": "https://www.aerosociety.com/media/15289/raesa0352a-hp100frasermitchellhp60-d-00-00-000.pdf ; 130ft full main span is the sole dimensional anchor. Exact E/W configuration,length,height,engine rating,gearing and propeller dimensions remain unverified. This is the institution's original technical-history research,not a manufacturer operating handbook.",
+      "prior": {
+        "mass": 12500,
+        "area": 277.68718464,
+        "power": 1461600,
+        "speed": 45,
+        "envelope": [
+          38,
+          53
+        ],
+        "zero_lift_drag_coefficient": 0.05,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "RightOuter",
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "RightInner",
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "LeftOuter",
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "LeftInner",
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_G38",
+      "title": "Junkers G 38",
+      "display_name": "Junkers G 38 (fixed-gear inspection)",
+      "reference": "https://hugo.junkers.de/blog/der-sanfte-riese-erstflug-der-junkers-g-38/ ; Family span only. Source may represent the later lengthened G38; no21m first-machine fuselage length or nominal seven-metre height is imposed. Exact serial,engine era,length,height and force/RPM calibration remain unverified.",
+      "prior": {
+        "mass": 20000,
+        "area": 290,
+        "power": 2353600,
+        "speed": 48,
+        "envelope": [
+          40,
+          58
+        ],
+        "zero_lift_drag_coefficient": 0.045,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "RightOuter",
+          "spin_rpm": 1200,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "RightInner",
+          "spin_rpm": 1200,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "LeftOuter",
+          "spin_rpm": 1200,
+          "phase_rad": 0.0
+        },
+        {
+          "role": "LeftInner",
+          "spin_rpm": 1200,
+          "phase_rad": 0.0
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Plain fixed-gear exterior inspection approximations; all mass,inertia,engine,drag,controls and constant RPM remain unmeasured priors.",
+    "No takeoff,landing,stall/spin,water contact,gear or engine-governor calibration. Level and tyre-contact heights are recorded separately.",
+    "Alize height and propeller diameter remain explicit source-envelope discrepancies. HP42/G38 exact variant,length and height are not accepted."
+  ]
+}

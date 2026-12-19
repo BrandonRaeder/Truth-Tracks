@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "models": [
+    "BlendSwap_Pioneer200",
+    "BlendSwap_TBD",
+    "BlendSwap_S11",
+    "BlendSwap_VegaFloats",
+    "BlendSwap_Me209"
+  ],
+  "reviewed_views": [
+    "prepared exterior",
+    "prepared underside"
+  ],
+  "observations": [
+    "All ten actual prepared views inspected together. Pioneer canopy and S11 maintenance cowl are closed; Devastator wings are unfolded with continuous root seams; Vega floats,struts,water rudders and ventral fin are restored; Me209 source canopy was already closed.",
+    "Original unbranded blue,blue-grey,yellow,red and silver scalar finishes distinguish the models. Selected dark propeller/tyre and glass materials remain separate.",
+    "Proper-rigid source repairs preserve source mesh proportions and material/UV corners. All five actual FBX propeller shaft axes and metric full-turn diameters passed independent readback.",
+    "All twenty-five bounded flight cases passed as one prepared batch. These remain unmeasured priors.",
+    "All ten first/final actual Unreal frames inspected together. Five selected airframes retain consistent forward orientation,closed selected canopy/cowl,unfolded wing roots,restored float assemblies and propeller attachment. Original colored paints are visible in actual native frames.",
+    "All twenty actual1280x720 RGB frames and1280 submitted shutter samples passed camera,pose,articulation and image validation. All five material/resource warning lists are empty. All610 Python tests passed.",
+    "These remain aircraft integration samples. Repeated distant buildings,coarse imagery/terrain transitions and simple sea remain visible; worldwide scenery fidelity is not accepted by this aircraft batch."
+  ],
+  "limitations": [
+    "Fixed source gear/floats and unmeasured bounded free-flight priors; no manufacturer handling,takeoff,landing,water-contact,stall/spin,engine failure,engine-governor/load or RPM calibration.",
+    "S11 source level-flight height is about3.11m and tyre-contact diagnostic height about2.97m versus the operator2.40m reference. This discrepancy remains unresolved and is recorded in recipe/capture quality metadata; no vertical deformation is used to hide it. Exact variant/height acceptance is not claimed.",
+    "Vega family landplane width/airframe length anchor selected airframe geometry only; added float envelopes are preserved separately and exact float variant remains unverified. Me209 only unambiguous primary length anchors SI scale because the owning-museum width cell is malformed.",
+    "Original scalar paint only; detailed liveries,weathering,pilots,cockpit material detail and finish-selection UI remain incomplete."
+  ],
+  "evidence": [
+    "Saved/Diagnostics/configuration_propeller/exterior_contact.png",
+    "Saved/Diagnostics/configuration_propeller/underside_contact.png",
+    "reports/configuration_propeller_fbx_motion_geometry.json",
+    "reports/aircraft_configuration_repairs.json",
+    "reports/configuration_propeller_authoring.json",
+    "reports/configuration_propeller_primary_references.json",
+    "Saved/Diagnostics/configuration_propeller/native_first_last_contact.png"
+  ],
+  "reviewed_frames": [
+    0,
+    3
+  ]
+}

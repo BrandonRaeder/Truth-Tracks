@@ -1,0 +1,145 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
+*.VC.db
+__pycache__/
+*.egg-info/
+.venv/
+tools/installers/
+data/cache/
+artifacts/
+Content/LegacyReference/
+Packaged/
+.venv-radar/
+
+# Local Epic source and its project adaptation retain Unreal Engine terms.
+# They are private engine dependencies, not part of an original MIT release.
+Plugins/DynamicWind/
+Plugins/TruthDynamicWind/
+data/assets/polyhaven/*/*.blend
+data/assets/polyhaven/*/textures/
+data/assets/prepared/*/*.fbx
+
+# Unreviewed user downloads retain their own terms and stay out of releases.
+data/assets/inbox/
+.secrets/
+
+# --- Baseline commit 2026-10-18: keep large generated data/binaries out of git ---
+# Regenerable prepared scenes, rasters and context caches (multi-GB JSON/binaries).
+data/scenes/
+data/surroundings/
+data/context_features/
+data/rasters/
+data/traffic_clips/
+data/fleet_clips/
+data/pedestrian_surfaces/
+data/road_wear_v3/
+data/ground_paving_v1/
+data/preparation/
+data/assets/polyhaven/
+data/assets/prepared/
+data/assets/surfaces/**/*.png
+data/assets/surfaces/**/*.exr
+data/assets/surfaces/**/*.jpg
+data/assets/surfaces/**/*.tif
+# Staging/scratch outputs and run artifacts.
+tmp/
+reports/screenshots/**/*.mp4
+reports/screenshots/**/*.mov
+reports/screenshots/**/*.avi
+# Code-only repository: the Unreal assets, source meshes and mesh UV audits come from the full-project zip
+# (tools/release/copy_assets.py).
+Content/
+reports/*.uv
+# Common large binary/raster formats anywhere.
+*.tif
+*.tiff
+*.exr
+*.npy
+*.npz
+*.laz
+*.las
+*.zip
+*.7z
+*.fbx
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.obj
+*.pak
+*.pdb
+*.dll
+*.exe
+# Raw float/pixel dumps and binary diagnostics.
+*.f32
+*.bgra8
+*.rgba8
+*.bin
+*.raw
+*.hdr
+# Texture source images inside data/assets (catalog JSON is kept).
+data/assets/**/*.png
+data/assets/**/*.jpg
+data/assets/**/*.jpeg
+data/traffic/
+data/hydrology/raw/
+# Rendered previews (1.5 GB PNG/MP4); kept on disk, not in git.
+reports/screenshots/
+*.ttflood
+# Individual generated JSON/GeoJSON dumps larger than 2 MB.
+/data/assets/source_catalogs/ground_vehicles_20261017/blender_inspection.json
+/data/assets/source_catalogs/ground_vehicles_20261017/blender_inspection_current.json
+/data/assets/vehicles/fleet_catalog.json
+/data/horizon/6a614d329f1d3ebcc0f6/coastline.json
+/data/horizon/834993334e59aa860313/coastline.json
+/data/horizon/b5ca06020bf3d61a50b1/coastline.json
+/data/urban_paving/0e23ca1957824b55bbc2f4c970d0f8b4/source/ccb81005ae2531d3847f7b5afed9e16c2fb427cea001cc3ce931ac91818274b4.json
+/data/urban_paving/288b2738c88c401cbc8c31ea9d66f742/source/29e4385cffcc2aebb5ddf1a3b7947c6395c3d378474f22434b9afdbc04988544.json
+/data/urban_paving/adef5e3df3ea409b89a775871973716d/source/29e4385cffcc2aebb5ddf1a3b7947c6395c3d378474f22434b9afdbc04988544.json
+/reports/aircraft_download_batch2_inventory.json
+/reports/aircraft_download_batch2_legacy_migration.json
+/reports/blendswap_geometry_inventory.json
+/reports/blendswap_legacy_material_inventory.json
+/reports/blendswap_material_migration.json
+/reports/deadwood_dead_tree_trunk.uv
+/reports/fleet_surface_audit.json
+/reports/fleet_surface_audit_before_repair.json
+/reports/foliage_blender_frame.json
+/reports/grass_fine_import_geometry.json
+/reports/grass_low_dense_import_geometry.json
+/reports/grass_low_import_geometry.json
+/reports/grass_meadow_import_geometry.json
+/reports/grass_tufts_import_geometry.json
+/reports/held_configuration_batch_inspection.json
+/reports/internal_aircraft_original_finishes.json
+/reports/nwi_big_cypress_probe.geojson
+/reports/run_storage_copy_verification.json
+/reports/versionless_legacy_frozen_0.json
+/reports/versionless_legacy_frozen_1.json
+/reports/versionless_legacy_frozen_geometry.json
+/reports/versionless_legacy_modern_0.json
+/reports/versionless_legacy_modern_1.json
+/reports/versionless_legacy_modern_geometry.json
+/reports/versionless_legacy_restored_0.json
+/reports/versionless_legacy_restored_1.json
+/reports/versionless_legacy_restored_geometry.json
+
+# Third-party API listing caches (large, regenerable).
+**/_api_cache/
+
+# scene-gen benchmark snapshots of tools/ (tools/bench_scene_gen_v1.py)
+/.bench_tools_*/
+
+# Cesium for Unreal (third-party Apache-2.0 release, ~1.2 GB binaries; reinstall from the GitHub release) and its request cache.
+# Google Photorealistic 3D Tiles are a demo-only visual comparison layer, never cached or captured (TruthGoogleTiles.cpp).
+Plugins/CesiumForUnreal/
+cesium-request-cache.sqlite*
+
+# Radar model data shipped with rfecho (antenna pattern, waveform template, calibration).
+!radar/rfecho/data/
+!radar/rfecho/data/**
+

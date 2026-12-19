@@ -1,0 +1,71 @@
+// SPDX-License-Identifier: MIT
+// Isolated compact3D cumulus scaffold; no production/default acceptance.
+#ifndef TRUTH_CLOUD_CUMULUS_CELL_V1
+#define TRUTH_CLOUD_CUMULUS_CELL_V1
+#include "/Plugin/TruthAtmosphere/TruthCloudDensity.ush"
+
+float TruthCloudCumulusCellDeck(float3 p,float altitude,float base,float thickness,float type,float coverage,float weather,
+    float PixelFootprintM,float RayStepM,float3 RayDirection,
+    float4 shapePhase,float4 erosionPhase,Texture3D shapeNoise,SamplerState shapeSampler,Texture3D erosionNoise,SamplerState erosionSampler) {
+    // Main cumulus only; all other modes call the exact original deck.
+    if(type<.5||type>1.5)return TruthCloudDeck(p,altitude,base,thickness,type,coverage,weather,PixelFootprintM,RayStepM,RayDirection,shapePhase,erosionPhase,shapeNoise,shapeSampler,erosionNoise,erosionSampler);
+    float h=TruthCloudHeight(altitude,base,thickness);
+    float envelope=TruthCloudHeightEnvelope(h,type,weather);
+    if(coverage<=0||envelope<=0)return 0;
+    float3 shapeUV=p/4096.0+shapePhase.xyz;
+    float3 erosionUV=p/512.0+erosionPhase.xyz;
+    // Integer UV transforms preserve the native modulo-phase seams exactly.
+    // Cirrus stretches across one horizontal axis into narrow ragged filaments.
+    bool cirrus=type>3.5;
+    float3 shapeScale=cirrus?float3(1,8,2):float3(1,1,1);
+    float3 erosionScale=cirrus?float3(1,3,1):float3(1,1,1);
+    shapeUV*=shapeScale;erosionUV*=erosionScale;
+    float shapeMip=TruthCloudNoiseMip(PixelFootprintM,RayStepM,RayDirection,shapeScale,128,4096,7);
+    float erosionMip=TruthCloudNoiseMip(PixelFootprintM,RayStepM,RayDirection,erosionScale,32,512,5);
+    float4 shape=shapeNoise.SampleLevel(shapeSampler,frac(shapeUV),shapeMip);
+    float3 erosion=erosionNoise.SampleLevel(erosionSampler,frac(erosionUV),erosionMip).rgb;
+    float billow=shape.r;
+    if(type>1.5&&type<2.5)billow=.48+.52*billow;
+    if(type>2.5&&type<3.5)billow=saturate(billow+smoothstep(.56,.78,h)*.15);
+    float threshold=1-coverage;
+    float body=saturate((billow-threshold)/max(coverage,.025));
+    // Reuse the G channel from the SAME existing shape sample: inverted
+    // nearest-feature distance,8 cells per4096m period(~512m cells).
+    // Its smooth .45..70 support maps to nominal radii~324..177m before
+    // mip filtering; no new texture, phase, time or volume fetch.
+    float cellularScaffold=smoothstep(.45,.70,shape.g);
+    body=min(body,cellularScaffold);
+    float detail=dot(erosion,float3(.60,.28,.12));
+    // Erode borders more than dense interiors; no detail-animated opacity.
+    float edgeErosion=(1-detail)*lerp(.28,.07,body);
+    if(cirrus){body=saturate((shape.r*.65+shape.g*.35-(1-coverage))/max(coverage,.025));edgeErosion=(1-detail)*.20;}
+    float density=saturate((body-edgeErosion)*2.3)*envelope;
+    return density*(cirrus?.16:1.0);
+}
+
+float3 TruthCloudCumulusCellExtinction(float3 PositionCm,float AltitudeCm,float4 Conservative,
+    float3 CameraPositionCm,float2 ViewSize,float2 TanHalfFov,float ShadowDistanceCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,
+    float4 CloudWeatherPhase,float4 CloudShapePhase,float4 CloudErosionPhase,
+    Texture3D CloudShapeNoise128,SamplerState CloudShapeNoise128Sampler,
+    Texture3D CloudErosionNoise32,SamplerState CloudErosionNoise32Sampler) {
+    if(Conservative.x<=0||CloudType<.5)return 0;
+    float3 p=TruthCloudENU(PositionCm);float altitude=AltitudeCm*.01;
+    float3 cameraDelta=TruthCloudENU(PositionCm-CameraPositionCm);
+    float distanceM=length(cameraDelta);
+    float2 pixelAngle=2*abs(TanHalfFov)/max(ViewSize,float2(1,1));
+    float pixelFootprintM=distanceM*max(pixelAngle.x,pixelAngle.y);
+    float rayStepM=TruthCloudNominalRayStepM(ShadowDistanceCm);
+    float3 rayDirection=ShadowDistanceCm>0?float3(1,1,1):cameraDelta/max(distanceM,.001);
+    float main=TruthCloudCumulusCellDeck(p,altitude,CloudBaseM,CloudThicknessM,CloudType,Conservative.y,Conservative.w,
+        pixelFootprintM,rayStepM,rayDirection,
+        CloudShapePhase,CloudErosionPhase,CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler);
+    float upper=0;
+    if(CloudType<3.5&&Conservative.z>0)upper=TruthCloudDeck(p,altitude,CloudCirrusBaseM,CloudCirrusThicknessM,4,Conservative.z,Conservative.w,
+        pixelFootprintM,rayStepM,rayDirection,
+        CloudShapePhase,CloudErosionPhase,CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler);
+    return (saturate(main+upper)*clamp(CloudExtinctionPerM,0,.15)).xxx;
+}
+
+#endif

@@ -1,0 +1,676 @@
+{
+  "schema": "truthtracks_ground_source_intake_checkpoint_v1",
+  "observed_utc": "2026-10-17T22:17:51.087779+00:00",
+  "passed": true,
+  "counts": {
+    "source_containers": 56,
+    "blend_payloads": 64,
+    "read_only_inspection_containers_passed": 54,
+    "read_only_inspection_blends_passed": 62,
+    "fiction_source_containers_skipped": 2,
+    "inspection_failures": 0,
+    "unique_archive_payloads": 56,
+    "unique_blend_payloads": 64,
+    "permissive_source_containers": 42,
+    "held_source_containers": 14,
+    "eligible_licenses": {
+      "CC0-1.0": 13,
+      "CC-BY-3.0": 20,
+      "CC-BY-4.0": 9
+    },
+    "raw_download_bytes_reverified": 1362584287,
+    "distinct_license_metadata_evidence_files": 89,
+    "vehicle_source_candidates": 44,
+    "linked_bicycle_assembly_review": 1,
+    "completed_metadata_batch_get_calls": 124,
+    "downloads": 0,
+    "credit_spending": 0
+  },
+  "sources": [
+    {
+      "id": "Ground_b446832d463100d5",
+      "download_name": "1968 Mustang GT Fastback.zip",
+      "sha256": "b446832d463100d5a90acc8c899865efafe755fbb368b837bcf99da05b3eb022",
+      "bytes": 4432999,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_820ccee29d074f26",
+      "download_name": "1969 Camaro.zip",
+      "sha256": "820ccee29d074f26cf0143c5106f4e05807b66ffb2b4801acbc667db9e12ca84",
+      "bytes": 3214901,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_2c07d5cea594623e",
+      "download_name": "1980s Cadillac.zip",
+      "sha256": "2c07d5cea594623e2fca2a5654287828aa09133d2f085310afe2e88e33ff85df",
+      "bytes": 8152393,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_7a92784d6be6b1f6",
+      "download_name": "BEAMNG VAN.zip",
+      "sha256": "7a92784d6be6b1f61abe02b6185338c18a5dfc8e9978e64685189f14f15bc78e",
+      "bytes": 5755795,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_1d22a9ef0d4b78ea",
+      "download_name": "Bentley Continental GT.blend",
+      "sha256": "1d22a9ef0d4b78ea3608c3947c043c53224de228e68bda665a38ce3efbea16db",
+      "bytes": 155673796,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_f3febcafcab4f286",
+      "download_name": "Blue and White Muscle Car.blend",
+      "sha256": "f3febcafcab4f286c2a375d4a5db2c3e0debe1becb581fc1009abe3aec2b0091",
+      "bytes": 45901560,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_05df42f59393d8bc",
+      "download_name": "BMW M4 F82.zip",
+      "sha256": "05df42f59393d8bcb692eff34fec5ca944859887e891b3d62dbeb95dcb0189fe",
+      "bytes": 2165340,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_80e31600219689cf",
+      "download_name": "Bus.blend",
+      "sha256": "80e31600219689cf1ce98a99050d81eba6cd157ae7e44e395b7041d0cbe2f027",
+      "bytes": 315329015,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_838b90b506a0ad77",
+      "download_name": "CAT forklift.zip",
+      "sha256": "838b90b506a0ad7735008d860814354f2c4e58af15ae24178b7741ea42cade7b",
+      "bytes": 967530,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_40caa0005aacb2e2",
+      "download_name": "Chevrolet Pickup Truck.zip",
+      "sha256": "40caa0005aacb2e2ce6e9dc94ce41461f042bf01ba1a6e8a71c32fbc7efe43c4",
+      "bytes": 10974672,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_e394083ffdf3fff0",
+      "download_name": "Chevy S-10 Stepside Extended Cab 2001.zip",
+      "sha256": "e394083ffdf3fff05ecec0e4a68debc50dac9813ddc425e8c21a02e314fd56a3",
+      "bytes": 1307057,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_5b9b5d3293be2348",
+      "download_name": "Commer Walk-Thru van.blend",
+      "sha256": "5b9b5d3293be2348d91b1cbe2479f9241155e8bc9fd94f7317ac37112347fe74",
+      "bytes": 18194948,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_bda248cdc0bfdfd1",
+      "download_name": "crf 450 2014 update.zip",
+      "sha256": "bda248cdc0bfdfd150ed5fb49c6d7e9224fc48b0cf3b07a2270045c3e272fb2f",
+      "bytes": 9889237,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_673061befa07e3f9",
+      "download_name": "DAF XF 105 - Truck.zip",
+      "sha256": "673061befa07e3f9e1681444a470228c20a8376b24f24b29c47da4161b08679e",
+      "bytes": 407710,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_bd5c6efb0c67d067",
+      "download_name": "Dodge Challenger 1970 R  T.blend",
+      "sha256": "bd5c6efb0c67d067ab0cb6794e8c7e0aa5d5a7e8e48f41be53caf99ab7e088f4",
+      "bytes": 91694656,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_b4f4771fc81f8bfa",
+      "download_name": "Excavator.blend",
+      "sha256": "b4f4771fc81f8bfab9b866131b34ecd9e4c9e6025aa252a218fd5bb9650f5c9e",
+      "bytes": 3537360,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_43cded82688d4123",
+      "download_name": "Feauxwagen Wolf.blend",
+      "sha256": "43cded82688d4123af88db15b3599c9bd454be14cde7241551e4519e5288eb56",
+      "bytes": 25534094,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_254c3a0ba9806363",
+      "download_name": "Ford Crown Victoria Taxi 2005 Old.zip",
+      "sha256": "254c3a0ba9806363bf83cba0c550fc7872caeb86b6090200f312cae51b4978e6",
+      "bytes": 42792946,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_e4bc714c938c2720",
+      "download_name": "Ford Crown Victoria with Interior.zip",
+      "sha256": "e4bc714c938c27200567af65b70c5ab50db8ff2762ee81b9b41a5dc5f20dac24",
+      "bytes": 2510485,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_fa7678cb016787dd",
+      "download_name": "Ford Thames Trader truck.blend",
+      "sha256": "fa7678cb016787dda06c61ab0af34e66b85d32e33313351cb223385e10794ab1",
+      "bytes": 17830668,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_17242026323fb067",
+      "download_name": "Honda VFR800.zip",
+      "sha256": "17242026323fb06704845e8bc3eac502794a2f05dfbbf53d2a8033266a7a24d8",
+      "bytes": 4356329,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_c3277f48aff482a8",
+      "download_name": "Hummer H2.zip",
+      "sha256": "c3277f48aff482a8f2d57c9771b198eabca30dc92ce4b69f1ae51c303ff8f13b",
+      "bytes": 35060563,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_9238f2b5f1487920",
+      "download_name": "Humvee.blend",
+      "sha256": "9238f2b5f1487920dbc7ba199732ff17f90e85f69e7962f092c17c4cbbe975ff",
+      "bytes": 8613604,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_ffc7eb8dd9502da5",
+      "download_name": "Hyundai Getz.blend",
+      "sha256": "ffc7eb8dd9502da50591845f360e458fae89efff78dce0472afd29b214f55464",
+      "bytes": 68601318,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_58f717bf79855e67",
+      "download_name": "Imperfect Black BMW E36.blend",
+      "sha256": "58f717bf79855e6739eb6f09fdd41414ac80916f11847ae27c8a1834d7576b02",
+      "bytes": 36111540,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_405e813695bec483",
+      "download_name": "Indonesia Police Patrol Car.zip",
+      "sha256": "405e813695bec483fd5ee6903f65e8dd9489a585ba1caf22898bb2ec93483fbc",
+      "bytes": 957988,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_9eb657d2cba36239",
+      "download_name": "IZH-2715  -2715.blend",
+      "sha256": "9eb657d2cba362391b406a9fb514dac2a11a14cc0d10c8b032a7f06d2d4790ad",
+      "bytes": 6835344,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_af2c0e42be738c9b",
+      "download_name": "Jeep Cherokee with rig.blend",
+      "sha256": "af2c0e42be738c9b77cb86e17c39fe6d29690977569fc2d8238624d2d8878333",
+      "bytes": 8834254,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_ca603bc912c4637a",
+      "download_name": "Lancer Evo VII.zip",
+      "sha256": "ca603bc912c4637a18a8a5904c40d4a688eb6a24ee572275efc3eb4172c73f50",
+      "bytes": 10950894,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_aa3d5afc5abe978a",
+      "download_name": "Mercedes AMG GLS.zip",
+      "sha256": "aa3d5afc5abe978a92b4ca250e28db59c832e8a57d7e40ddf31fd99dc170cd1e",
+      "bytes": 11972494,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_2302bb1c1a8c6d34",
+      "download_name": "Mercedes SLS AMG  Rigged.zip",
+      "sha256": "2302bb1c1a8c6d34b358db07cc8162648f1dcdbb79f440ccdf3efc919da12488",
+      "bytes": 5690370,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_389b27b9a67e74a8",
+      "download_name": "Military jeep..blend",
+      "sha256": "389b27b9a67e74a84e43c1e6d8de6fca405f12bf98d3d51be2c23ec5b0b2edb5",
+      "bytes": 7599604,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_c979c150c55565f0",
+      "download_name": "MocLorean.blend",
+      "sha256": "c979c150c55565f06a7b8ea888e7e77b85991c7586b3610c6dcd3d02c26b48cd",
+      "bytes": 10637089,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_56edc0ef35dce3d9",
+      "download_name": "My old cars.zip",
+      "sha256": "56edc0ef35dce3d965703378c16f9f4514438dbef7d2673b4e678ab4663f2980",
+      "bytes": 20236299,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_aab0884d8f455491",
+      "download_name": "Nissan Skyline R34 GT-R.zip",
+      "sha256": "aab0884d8f455491effbf7cc75eeae8a696ce7d5424155bebbb622520427be11",
+      "bytes": 17209305,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_04ca784c40a3b0a1",
+      "download_name": "Peferbuilt Tractor Trailer.zip",
+      "sha256": "04ca784c40a3b0a10f4ba137f9287e8960b74aba963f5db848841f413a822b56",
+      "bytes": 8699766,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_14ce462a23959a68",
+      "download_name": "Pontiac GTO 67.zip",
+      "sha256": "14ce462a23959a6822096a6e0f4e65894966a4e6c89ed33691757bccdcc04ccd",
+      "bytes": 6220832,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_4f32d23df4870ed3",
+      "download_name": "Porsche GT3 2013.zip",
+      "sha256": "4f32d23df4870ed3547166dec9a51ffd01c5c9df2895ecfe6d50ee68f7242aa4",
+      "bytes": 6254231,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_98d51ed0900e4201",
+      "download_name": "small truck inspired by fiat 241.zip",
+      "sha256": "98d51ed0900e4201e88e2dcc62f512eaa33e7e146da6dae78a5989f241397a10",
+      "bytes": 3337971,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_0613b3f85bb11edb",
+      "download_name": "Suzuki GSX R 600.zip",
+      "sha256": "0613b3f85bb11edb964dd2f1a2715f2717ee0cb96b631a142c638b2e83b14b0e",
+      "bytes": 13026976,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_d1c696ba3024ca94",
+      "download_name": "Toyota Camry 2001.zip",
+      "sha256": "d1c696ba3024ca94d207cdab98efcf0ccdf745aa878c2fd75106c72ff7af3079",
+      "bytes": 8390837,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_861f891a18bb408c",
+      "download_name": "Transit Bus  One Service Door.blend",
+      "sha256": "861f891a18bb408cf2c3d6778132f33ddf62a812f5c68ee5f2bfc74d18eb5f76",
+      "bytes": 133537768,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_27ff8d233977b9db",
+      "download_name": "VolksWagen old Van T1 Rigged  animated.blend",
+      "sha256": "27ff8d233977b9db3e57fb2b0afed88e3b99d4b2d3012b1e3fdf2b0737578852",
+      "bytes": 27125032,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_7395e82ed08e93b6",
+      "download_name": "Volkswagen VW Golf MK4 - Cycles.zip",
+      "sha256": "7395e82ed08e93b6b4095e4e2a0f6caa2f265d7e54479e71f845a0548c765250",
+      "bytes": 5314290,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_f5dab4a89013f88a",
+      "download_name": "VW Beetle Shiny version.zip",
+      "sha256": "f5dab4a89013f88a1f5ff830850b140edf58efde725c11966d46e686a8226fae",
+      "bytes": 3767846,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_a43fe2ebd108c6c1",
+      "download_name": "Wabi Lightning SE.zip",
+      "sha256": "a43fe2ebd108c6c1ea1c007c4bd17736161b347bdf2040d8323f569c063208f6",
+      "bytes": 14947306,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_ece55f3ad86031ec",
+      "download_name": "8 Wheel Military Personnel Transport.zip",
+      "sha256": "ece55f3ad86031ec42b374f78222adc3e75d03421d3ca08dbd3e208e84e210c7",
+      "bytes": 350327,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_8c8f8c733329ff43",
+      "download_name": "HEMTT.zip",
+      "sha256": "8c8f8c733329ff432017d3fdf8051b73532fc93997c1a1eb122c1cfda26596be",
+      "bytes": 4089191,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_ad9ee7059f14a64f",
+      "download_name": "LPMAC_military truck.blend",
+      "sha256": "ad9ee7059f14a64fca88bd8890fe311573ff5cd317a8ab5a4d2d3df1a7e201d2",
+      "bytes": 54064660,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_e464aa0ba14b4885",
+      "download_name": "M1 Abrams on TABS.blend",
+      "sha256": "e464aa0ba14b48850152a64f120683c3484c0a83198ac1f027d90e90e5c1603e",
+      "bytes": 9256640,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_f94039e80ccc4c3b",
+      "download_name": "Military vehicle US Army Willys Jeep.zip",
+      "sha256": "f94039e80ccc4c3be497c565c58137fe3f1fbc26db75bfeb325def3f6f38c63f",
+      "bytes": 8549690,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    },
+    {
+      "id": "Ground_2e3d783a59dfa51f",
+      "download_name": "Mine Resistant Vehicle.zip",
+      "sha256": "2e3d783a59dfa51f661c74e6f63346ec2ef28e80ba4d6102ce111b96467689a4",
+      "bytes": 2853612,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_0727e902caf5f6ec",
+      "download_name": "Oshkosh HET M1070 and M1A1 Abram.zip",
+      "sha256": "0727e902caf5f6ec6f6908bbbfa447cdd073638f6edd72212d1976b3f5672cbb",
+      "bytes": 16166692,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_59809e8577421571",
+      "download_name": "su-122.zip",
+      "sha256": "59809e85774215717fa48f6881dafbac8029040b3534b67061d54d262ca19a82",
+      "bytes": 389224,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_a51bdfdc35d281b3",
+      "download_name": "Tatra T815-7.zip",
+      "sha256": "a51bdfdc35d281b392966e8b06da104a09509fc92c2be740baeaa943112c51d9",
+      "bytes": 1381275,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": true
+    },
+    {
+      "id": "Ground_243c6031066fd66e",
+      "download_name": "TPZ Fuchs APC.zip",
+      "sha256": "243c6031066fd66ebb8d752ea45f22cc790fabaf11a8ba1dd5c6d89ae2215b6e",
+      "bytes": 14925964,
+      "original_bytes_reverified": true,
+      "source_grant_eligible": false
+    }
+  ],
+  "holds": [
+    {
+      "id": "Ground_7a92784d6be6b1f6",
+      "download_name": "BEAMNG VAN.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim",
+        "Named third-party game association; verify original-creator source chain"
+      ]
+    },
+    {
+      "id": "Ground_05df42f59393d8bc",
+      "download_name": "BMW M4 F82.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim",
+        "Attribution author unresolved"
+      ]
+    },
+    {
+      "id": "Ground_43cded82688d4123",
+      "download_name": "Feauxwagen Wolf.blend",
+      "reasons": [
+        "Fictional/stylized model identity held outside realistic fleet pending review",
+        "No passing read-only geometry inspection"
+      ]
+    },
+    {
+      "id": "Ground_e4bc714c938c2720",
+      "download_name": "Ford Crown Victoria with Interior.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim"
+      ]
+    },
+    {
+      "id": "Ground_405e813695bec483",
+      "download_name": "Indonesia Police Patrol Car.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim"
+      ]
+    },
+    {
+      "id": "Ground_2302bb1c1a8c6d34",
+      "download_name": "Mercedes SLS AMG  Rigged.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim"
+      ]
+    },
+    {
+      "id": "Ground_c979c150c55565f0",
+      "download_name": "MocLorean.blend",
+      "reasons": [
+        "Fictional/stylized model identity held outside realistic fleet pending review",
+        "No passing read-only geometry inspection"
+      ]
+    },
+    {
+      "id": "Ground_0613b3f85bb11edb",
+      "download_name": "Suzuki GSX R 600.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim"
+      ]
+    },
+    {
+      "id": "Ground_d1c696ba3024ca94",
+      "download_name": "Toyota Camry 2001.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim"
+      ]
+    },
+    {
+      "id": "Ground_f5dab4a89013f88a",
+      "download_name": "VW Beetle Shiny version.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim"
+      ]
+    },
+    {
+      "id": "Ground_ad9ee7059f14a64f",
+      "download_name": "LPMAC_military truck.blend",
+      "reasons": [
+        "Explicit original fictional vehicle design, excluded from realistic fleet"
+      ]
+    },
+    {
+      "id": "Ground_e464aa0ba14b4885",
+      "download_name": "M1 Abrams on TABS.blend",
+      "reasons": [
+        "Uploader identifies a game-tank replica rather than an actual M1 Abrams; excluded from realistic fleet"
+      ]
+    },
+    {
+      "id": "Ground_f94039e80ccc4c3b",
+      "download_name": "Military vehicle US Army Willys Jeep.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim"
+      ]
+    },
+    {
+      "id": "Ground_243c6031066fd66e",
+      "download_name": "TPZ Fuchs APC.zip",
+      "reasons": [
+        "Explicit fan-art/noncommercial notice conflicts with permissive source claim",
+        "Attribution author unresolved"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/inventory.json",
+      "sha256": "d85efaf696dca5a11e6e73885880a1f0a7924e7429f43e2e9c4e744039d20fad",
+      "bytes": 156974
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/inventory_append_02.json",
+      "sha256": "eeb14ee17e5298e00072dd91b30b3c1d16f2627a96c28a518b57858cdc007110",
+      "bytes": 48971
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/inventory_current.json",
+      "sha256": "394a4d6ec95fd10c0c999a54f78b06806383cc03b1d3c9af3663613d12693efb",
+      "bytes": 193479
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/blender_inspection.json",
+      "sha256": "46927ff24a919328cc5efafc234c89fd1c5b2a0307b736719ae5182687bf93f6",
+      "bytes": 3911525
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/blender_inspection_append_02.json",
+      "sha256": "b6d47caf409dd5d8bca16eca6d0c6fb3b85a0f0ea5a4af82edfe93ff265b3cf1",
+      "bytes": 594754
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/blender_inspection_current.json",
+      "sha256": "a29ba21fbe7b2594c84cfedd820bcdd40700cdf3416c49d58e46d72be6497b8e",
+      "bytes": 4518633
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/rights_overlay_current.json",
+      "sha256": "ec9377b369a1cee77699eec5adbd63dd3760fb4ac8cc1904ab0737ad4612086d",
+      "bytes": 121916
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/preparation_plan.json",
+      "sha256": "b736a362d1af17875d8ff6261787ad0a9fbaf187a6a239f3c85bd539c1de8cb6",
+      "bytes": 211039
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/api_metadata.json",
+      "sha256": "50d38fe6c6f6c5f375f44ebd96ac4f2bb1f296066afa554d73f085906d6e6a17",
+      "bytes": 56315
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/legacy_api_metadata.json",
+      "sha256": "18e937e9b5562df2e8a70a931aa2b289f07a78a7a77b011e1542497d328334ad",
+      "bytes": 67882
+    },
+    {
+      "file": "data/assets/source_catalogs/ground_vehicles_20261017/supplement_api_metadata.json",
+      "sha256": "a0a7e5e48fd0afde758108b2f331a6958d889186bb7b7c5de4bdefbd53bac39d",
+      "bytes": 32261
+    }
+  ],
+  "conversion_checkpoint": {
+    "request": {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/conversion_request.json",
+      "sha256": "20241527d9f350501802bd36a8a949c9b984f4629e7ad5f5e4f5a868fa8d393b",
+      "bytes": 55751
+    },
+    "execution_report": {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/execution_batch_report.json",
+      "sha256": "6ca10fda05ee8a3c152a6a932ee3c2c18573a9f9d0f168c405d415d9bd441b2c",
+      "bytes": 1468
+    },
+    "attempted": 9,
+    "passed_models": 7,
+    "held_models": [
+      "Ground_CRF450R2014",
+      "Ground_PorscheGT3"
+    ],
+    "all_owned_workers_exited": true,
+    "runtime_admitted": false
+  },
+  "source_protection": {
+    "original_downloads_written": false,
+    "original_downloads_deleted": false,
+    "all_original_hashes_rechecked_now": true,
+    "publisher_scripts_executed": false,
+    "source_assets_modified": false,
+    "old_inventory_and_inspection_evidence_preserved": true
+  },
+  "limits": [
+    "Source/grant and geometry inspection checkpoint only; this does not certify every vehicle scale, appearance or runtime behaviour.",
+    "Metadata binds filename and size to publisher declarations; no remote source content SHA or independent uploader title warranty.",
+    "14 held sources are preserved and excluded from preparation eligibility; conflicting packaged terms were not replaced by newer metadata.",
+    "The bicycle consists of six linked component files and is not counted as six complete vehicles.",
+    "Seven wave01 models passed actual CPU FBX preparation; two remain held for source-image/UV review. No Unreal import or runtime admission is claimed here."
+  ]
+}

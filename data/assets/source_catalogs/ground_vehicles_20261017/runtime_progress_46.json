@@ -1,0 +1,1014 @@
+{
+  "schema": "truthtracks_ground_runtime_progress_v1",
+  "snapshot_utc": "2026-10-17T23:21:28.495578+00:00",
+  "passed": true,
+  "catalog": {
+    "file": "data/assets/vehicles/ground_catalog.json",
+    "sha256": "af903b7eb50f1d27ee09f56d2755752e055754b8e847b637164ae513007dc0b1",
+    "bytes": 197838
+  },
+  "runtime_models": 46,
+  "runtime_source_containers": 41,
+  "original_ground_containers": 56,
+  "source_blend_payloads": 64,
+  "eligible_source_containers": 42,
+  "rights_or_fiction_hold_containers": 14,
+  "source_grant_counts": {
+    "CC0-1.0": 13,
+    "CC-BY-3.0": 20,
+    "CC-BY-4.0": 9
+  },
+  "runtime_model_grant_counts": {
+    "CC-BY-3.0": 25,
+    "CC-BY-4.0": 9,
+    "CC0-1.0": 12
+  },
+  "runtime_classes": {
+    "car": 20,
+    "ground_vehicle": 5,
+    "construction_vehicle": 2,
+    "motorcycle": 2,
+    "truck": 11,
+    "bus": 2,
+    "van": 3,
+    "bicycle": 1
+  },
+  "models": [
+    {
+      "id": "Ground_BMW5GT",
+      "title": "BMW5GT",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-3.0",
+      "author": "NewSee2l035",
+      "source_url": "http://www.blendswap.com/blends/view/46163",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_BMW5GT/manifest.json",
+        "sha256": "8cb4f21d494cabb74fed3e93fb4e557680f8463f645c09f1eb0617765f6c4931",
+        "bytes": 25714
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_BMW5GT/unreal_fleet.json",
+        "sha256": "a42aa7204417da5b93780fbc3f18b93cd87c06239df207c8d9eacb7193c96251",
+        "bytes": 32153
+      },
+      "maximum_native_import_bound_error_m": 1.0013580322265625e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_BMWE36",
+      "title": "Imperfect Black BMW E36",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-4.0",
+      "author": "Xali",
+      "source_url": "https://blendswap.com/blend/24561",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_BMWE36/manifest.json",
+        "sha256": "986bb3f398da6563eda45dcfee0eb95841b4656d488d0e2db60f24059d95440b",
+        "bytes": 35500
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_BMWE36/unreal_fleet.json",
+        "sha256": "e126ff2ba6b2a52c790e5a47ce91c2be8d14f1f1190c8396b61da6c33565cc6f",
+        "bytes": 49673
+      },
+      "maximum_native_import_bound_error_m": 7.152557373046875e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_BlueWhiteMuscleCar",
+      "title": "Blue and White Muscle Car",
+      "vehicle_class": "car",
+      "license_id": "CC0-1.0",
+      "author": "Xali",
+      "source_url": "https://blendswap.com/blend/24359",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_direction_06/prepared/Ground_BlueWhiteMuscleCar/manifest.json",
+        "sha256": "59db2beba8fac7aef6fd517cfa45bd5135e3f2053d31123c3c089ef382d232a3",
+        "bytes": 33953
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_direction_06/prepared/Ground_BlueWhiteMuscleCar/unreal_fleet.json",
+        "sha256": "91f0e417d242927c68c85b3d12cb22098f890c34a402805a1ba98c4425b8bcca",
+        "bytes": 49479
+      },
+      "maximum_native_import_bound_error_m": 6.67572021484375e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_BoxSemiTrailer",
+      "title": "Box semi-trailer, static generic",
+      "vehicle_class": "ground_vehicle",
+      "license_id": "CC-BY-3.0",
+      "author": "ThePefDispenser",
+      "source_url": "http://www.blendswap.com/blends/view/88192",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_BoxSemiTrailer/manifest.json",
+        "sha256": "d815d8c9c7e55b356aad2da322c39d3903fbbb424796a943487579d9a1ee4dbf",
+        "bytes": 28949
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_BoxSemiTrailer/unreal_fleet.json",
+        "sha256": "ab27cd2286f83895af478b178fb43c6a5abadca8445907e192b8cdecdc781bab",
+        "bytes": 42740
+      },
+      "maximum_native_import_bound_error_m": 6.198883056640625e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_CATForklift",
+      "title": "CAT forklift",
+      "vehicle_class": "construction_vehicle",
+      "license_id": "CC-BY-3.0",
+      "author": "utas",
+      "source_url": "http://www.blendswap.com/blends/view/60245",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_CATForklift/manifest.json",
+        "sha256": "a8e54c5dd6ae40cdb2887c150fbafaea521d1a3ef5f906a7ec26a5408b3e44f2",
+        "bytes": 56256
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_CATForklift/unreal_fleet.json",
+        "sha256": "b75142675f01c4d43547c0ebcf226307fda65da2d5861ec05dc7c2e9a271a745",
+        "bytes": 76382
+      },
+      "maximum_native_import_bound_error_m": 5.7220458984375e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_CRF450R2014",
+      "title": "crf 450 2014 update",
+      "vehicle_class": "motorcycle",
+      "license_id": "CC-BY-3.0",
+      "author": "frodovial",
+      "source_url": "http://www.blendswap.com/blends/view/75840",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01_corrections/prepared/Ground_CRF450R2014/manifest.json",
+        "sha256": "b76f39cee37149d5261879bad5969d0f5c86bf13f3e4fe4d651e44a4d0acd9bb",
+        "bytes": 87719
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01_corrections/prepared/Ground_CRF450R2014/unreal_fleet.json",
+        "sha256": "1c80c8e9b3a392a2254b881075c92493e4bb7864f645afc838c55b5b8e85f411",
+        "bytes": 131898
+      },
+      "maximum_native_import_bound_error_m": 4.053115844726563e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_Cadillac1980s",
+      "title": "Cadillac from the 1980s",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-3.0",
+      "author": "scorpion81",
+      "source_url": "http://www.blendswap.com/blends/view/83568",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_Cadillac1980s/manifest.json",
+        "sha256": "38030e22ca871c5b620bdc2a5dbf19cbbaf3f99d56922b6fdc0b1cf9a217f577",
+        "bytes": 58470
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_Cadillac1980s/unreal_fleet.json",
+        "sha256": "d8695458b8d528151ead43fd893d9804d231e43ba2678ff58e96023abc1f05f1",
+        "bytes": 81907
+      },
+      "maximum_native_import_bound_error_m": 2.5033950805664064e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_Camaro1969",
+      "title": "1969 Camero",
+      "vehicle_class": "car",
+      "license_id": "CC0-1.0",
+      "author": null,
+      "source_url": "http://www.blendswap.com/blends/view/78789",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_Camaro1969/manifest.json",
+        "sha256": "2e3dbb602d55cd474f33f656640f68c3440631e4b92dfc6050487dba6dd9a1d5",
+        "bytes": 49300
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_Camaro1969/unreal_fleet.json",
+        "sha256": "a762f73b129c4c42abb98b8121ff3a638d817d5c24f21f19978cc2b06c252d98",
+        "bytes": 69538
+      },
+      "maximum_native_import_bound_error_m": 1.71661376953125e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_Challenger1970",
+      "title": "Dodge Challenger 1970 R  T",
+      "vehicle_class": "car",
+      "license_id": "CC0-1.0",
+      "author": "ziwerliz",
+      "source_url": "https://blendswap.com/blend/4046",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_Challenger1970/manifest.json",
+        "sha256": "38b829b5b3658616778148a620c9a22a0d68e654382a3d2ab354f383ee10d382",
+        "bytes": 78709
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_Challenger1970/unreal_fleet.json",
+        "sha256": "33fbbb730225c009f6aa8167726a6145b9e2d6c8ff86f8e0625bdf19861b235e",
+        "bytes": 118752
+      },
+      "maximum_native_import_bound_error_m": 1.1920928955078125e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_ChevroletCrewPickup",
+      "title": "Chevrolet crew-cab pickup, subtype approximate",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-3.0",
+      "author": "Artie61",
+      "source_url": "http://www.blendswap.com/blends/view/92893",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_ChevroletCrewPickup/manifest.json",
+        "sha256": "2bb873f39c68a6d3fc7d4e5abe586b1cf49304cfdfd53b831906b59488508eb8",
+        "bytes": 33296
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_ChevroletCrewPickup/unreal_fleet.json",
+        "sha256": "e22bb25713a742882f71977d7513b5b11597d58c49ea32bf6c5f916eb31e2f1b",
+        "bytes": 52565
+      },
+      "maximum_native_import_bound_error_m": 1.3828277587890624e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_ChevyS10",
+      "title": "Chevy S-10 Stepside Extended Cab 2001",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-3.0",
+      "author": "digitalcos",
+      "source_url": "http://www.blendswap.com/blends/view/72388",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_ChevyS10/manifest.json",
+        "sha256": "816fe365b1c0b45ed211244d91efe5becc6c76f8a996e7f0adabb7397f3948be",
+        "bytes": 71597
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_ChevyS10/unreal_fleet.json",
+        "sha256": "5b13d4bf835f0dd6b6154942382eccecd436541c8fb4cbf291737f5e9acc892f",
+        "bytes": 105015
+      },
+      "maximum_native_import_bound_error_m": 1.430511474609375e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_ClassicCityBus",
+      "title": "Classic city bus, unidentified model",
+      "vehicle_class": "bus",
+      "license_id": "CC0-1.0",
+      "author": "Centurion_1705541",
+      "source_url": "https://blendswap.com/blend/31221",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_ClassicCityBus/manifest.json",
+        "sha256": "11c76e9d21c60296fa2b59dfaeba71a873f1ba7cdac0a49de60f9eb947995196",
+        "bytes": 37907
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_ClassicCityBus/unreal_fleet.json",
+        "sha256": "4b8862930d7d4f46ab4d6d1872d6705816f0e2f18b3627472d7157510eda6565",
+        "bytes": 50928
+      },
+      "maximum_native_import_bound_error_m": 4.57763671875e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_CommerWalkThru",
+      "title": "Commer Walk-Thru, variant approximate",
+      "vehicle_class": "van",
+      "license_id": "CC-BY-4.0",
+      "author": "biwochan",
+      "source_url": "https://blendswap.com/blend/30348",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_CommerWalkThru/manifest.json",
+        "sha256": "b3fb3e378c7c74ce7d6ebda2add92cd55bb191bc4e210e32a190c7e2bd77813f",
+        "bytes": 32228
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_CommerWalkThru/unreal_fleet.json",
+        "sha256": "6406b247336c716de76450c0c57858292c3a0b77fac9be4443628fe6fe8dc8f1",
+        "bytes": 48325
+      },
+      "maximum_native_import_bound_error_m": 2.1457672119140626e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_ConventionalSleeperTractor",
+      "title": "Conventional sleeper tractor, generic",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-3.0",
+      "author": "ThePefDispenser",
+      "source_url": "http://www.blendswap.com/blends/view/88192",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_ConventionalSleeperTractor/manifest.json",
+        "sha256": "647d71dc75f9e57b772305a0c071b634b4e6c517d3b58595aeb0cdef82db6dad",
+        "bytes": 41093
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_ConventionalSleeperTractor/unreal_fleet.json",
+        "sha256": "ed710bc4b5e1b40416e193fac3df9ab58ce1bbed5270ad54a964a736d62f416b",
+        "bytes": 66833
+      },
+      "maximum_native_import_bound_error_m": 1.52587890625e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_CrownVictoriaTaxi",
+      "title": "Ford Crown Victoria Taxi 2005",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-3.0",
+      "author": "MAC2001",
+      "source_url": "http://www.blendswap.com/blends/view/89182",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_civilian_02/prepared/Ground_CrownVictoriaTaxi/manifest.json",
+        "sha256": "5bd77059e6de6f65f4d3b855e89bdaa3e8b0d82e985c957d7b0b2cd6cca2aa79",
+        "bytes": 66645
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_civilian_02/prepared/Ground_CrownVictoriaTaxi/unreal_fleet.json",
+        "sha256": "18887471764271117bb314a4faebfd60bc626d436af6771640379b00336b7004",
+        "bytes": 95322
+      },
+      "maximum_native_import_bound_error_m": 1.71661376953125e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_DAFXf105Combination",
+      "title": "DAF XF 105 - Truck",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-3.0",
+      "author": "Kartoffelphantom",
+      "source_url": "http://www.blendswap.com/blends/view/83708",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_civilian_02/prepared/Ground_DAFXf105Combination/manifest.json",
+        "sha256": "ce89af5ec3ed30c5f7ea96adc2b1943a93278d39232c7ee198f569db2c867e6b",
+        "bytes": 13559
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_civilian_02/prepared/Ground_DAFXf105Combination/unreal_fleet.json",
+        "sha256": "c2f01a640a7e61af7b349496ae9d9cdaada2868a867a31382e785cedc7b17b98",
+        "bytes": 15129
+      },
+      "maximum_native_import_bound_error_m": 6.151199340820313e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_Fiat241InspiredTruck",
+      "title": "Generic Fiat-241-inspired light truck",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-3.0",
+      "author": "tynaud",
+      "source_url": "http://www.blendswap.com/blends/view/64032",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_Fiat241InspiredTruck/manifest.json",
+        "sha256": "66535112d91547400a7f795336604b49339d5354279495d3809e2a01bfee9d04",
+        "bytes": 40521
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_Fiat241InspiredTruck/unreal_fleet.json",
+        "sha256": "c8c7aace116a6723534c0d49fe9e0f6641f604b9f0e8da298021b90c89c97628",
+        "bytes": 67274
+      },
+      "maximum_native_import_bound_error_m": 1.7642974853515625e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_FordThamesTrader",
+      "title": "Ford Thames Trader flatbed, variant approximate",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-4.0",
+      "author": "biwochan",
+      "source_url": "https://blendswap.com/blend/29672",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_FordThamesTrader/manifest.json",
+        "sha256": "42cdaaa3a424217615d6d93e58744c219ca6ede24a010557c89b71aa6159fc70",
+        "bytes": 37087
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_FordThamesTrader/unreal_fleet.json",
+        "sha256": "a5a609e5f008476d3423f4e8effae66f243484992c0829cf6d39f31c54a2c0ad",
+        "bytes": 57032
+      },
+      "maximum_native_import_bound_error_m": 2.47955322265625e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_Generic8WheelAPC",
+      "title": "Generic 8-wheel personnel carrier",
+      "vehicle_class": "ground_vehicle",
+      "license_id": "CC-BY-3.0",
+      "author": "Dingo_aus",
+      "source_url": "http://www.blendswap.com/blends/view/6563",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_Generic8WheelAPC/manifest.json",
+        "sha256": "6486079983899331781768ff005afdfc784b36936135d84b08ba70a3b6c11a33",
+        "bytes": 16862
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_Generic8WheelAPC/unreal_fleet.json",
+        "sha256": "b3817afcc32ca2cc699bff3df9dc5898b3fe5ab31a62a6977183c5d3ce7a9b03",
+        "bytes": 20168
+      },
+      "maximum_native_import_bound_error_m": 1.6689300537109374e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_GenericExcavator",
+      "title": "Generic tracked excavator, static work pose",
+      "vehicle_class": "construction_vehicle",
+      "license_id": "CC-BY-4.0",
+      "author": "KurtisC",
+      "source_url": "https://blendswap.com/blend/28162",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_GenericExcavator/manifest.json",
+        "sha256": "7f51bc87f75b4a5dc4287671cb7935c919d04ba2611694dc2cd4e8e209cd2a3a",
+        "bytes": 31221
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_GenericExcavator/unreal_fleet.json",
+        "sha256": "59cc15c5ca6430299c0e75de99916b8a91b4d26aa16427f6bbc94a1cf6539807",
+        "bytes": 42327
+      },
+      "maximum_native_import_bound_error_m": 4.482269287109375e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_GolfMK4",
+      "title": "Volkswagen VW Golf MK4 - Cycles",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-3.0",
+      "author": "Jay-Artist",
+      "source_url": "http://www.blendswap.com/blends/view/22152",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_GolfMK4/manifest.json",
+        "sha256": "53903110757b529e78255092e9aa76251703716060158349b77dd53e45094e2d",
+        "bytes": 49089
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_GolfMK4/unreal_fleet.json",
+        "sha256": "885460dda740ce5fc796b055d3ad234f0424587685ef9bd06dc2722a20d968dc",
+        "bytes": 64785
+      },
+      "maximum_native_import_bound_error_m": 4.291534423828125e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_HEMTTTractor",
+      "title": "HEMTT tractor, variant approximate",
+      "vehicle_class": "truck",
+      "license_id": "CC0-1.0",
+      "author": "jocko79",
+      "source_url": "https://blendswap.com/blend/12496",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_HEMTTTractor/manifest.json",
+        "sha256": "de91e6aafde7c1c9f3e4021cf6b1ced2cab385c9bfe12b6da3c74957875e4b65",
+        "bytes": 27446
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_HEMTTTractor/unreal_fleet.json",
+        "sha256": "a7dd28f4122565c925ac0a1e902ed70bb2d24e261874759b4ba6406a79bf88a5",
+        "bytes": 39039
+      },
+      "maximum_native_import_bound_error_m": 3.910064697265625e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_HondaVFR800",
+      "title": "Honda VFR800",
+      "vehicle_class": "motorcycle",
+      "license_id": "CC-BY-3.0",
+      "author": "danielfc10",
+      "source_url": "http://www.blendswap.com/blends/view/45121",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_HondaVFR800/manifest.json",
+        "sha256": "2e643838c297a3ea68852ddee6ef726f1bdf37f6071c1e952eaecdaeb21a5ef3",
+        "bytes": 113804
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_HondaVFR800/unreal_fleet.json",
+        "sha256": "b96565e071c7b16683c1997fdb254adcd5dfc932ae58bbe68f0cf65508a6ccfe",
+        "bytes": 149590
+      },
+      "maximum_native_import_bound_error_m": 4.649162292480469e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_HummerH2",
+      "title": "Hummer H2",
+      "vehicle_class": "car",
+      "license_id": "CC0-1.0",
+      "author": "brzynak",
+      "source_url": "http://www.blendswap.com/blends/view/79973",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_HummerH2/manifest.json",
+        "sha256": "e864f77137fa422361378a32ab8aee529ced10531615685e160ac8883d7bf5cc",
+        "bytes": 42316
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_HummerH2/unreal_fleet.json",
+        "sha256": "ae67907a72374fc6a9c2c7e81b885affd65f96d36e6abedeff2a4bf6e4806e5a",
+        "bytes": 55913
+      },
+      "maximum_native_import_bound_error_m": 8.58306884765625e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_Humvee",
+      "title": "Humvee",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-4.0",
+      "author": "panko10",
+      "source_url": "https://blendswap.com/blend/29686",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_Humvee/manifest.json",
+        "sha256": "7e54d5f0c47c2a0fb130c3728426724b259cc2681240b3c6cdd5e49246d13b88",
+        "bytes": 20039
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_Humvee/unreal_fleet.json",
+        "sha256": "be59bca11d26b2ed8954099b5c9b6bce58e7c21d280592edbf183cf475ef14f3",
+        "bytes": 24638
+      },
+      "maximum_native_import_bound_error_m": 9.059906005859375e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_HyundaiGetz",
+      "title": "Hyundai Getz",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-4.0",
+      "author": "Centurion_1705541",
+      "source_url": "https://blendswap.com/blend/30498",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_dense_03/prepared/Ground_HyundaiGetz/manifest.json",
+        "sha256": "196786a3024054692c1c3a74bf5ffb963e1ac80977e719d01d96c23dbebebe54",
+        "bytes": 98079
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_dense_03/prepared/Ground_HyundaiGetz/unreal_fleet.json",
+        "sha256": "20ae2b9693869a8789beb926591b56925d91b3a779f7fb45143446eb1fe077f2",
+        "bytes": 138957
+      },
+      "maximum_native_import_bound_error_m": 5.483627319335938e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_IZH2715",
+      "title": "IZH-2715 van, family scale prior",
+      "vehicle_class": "van",
+      "license_id": "CC-BY-4.0",
+      "author": "Terrikon",
+      "source_url": "https://blendswap.com/blend/30359",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_IZH2715/manifest.json",
+        "sha256": "37bfcec9c6571be1d038705c61ad0050fd0cdc3591581ac507624a4f29bcdfb7",
+        "bytes": 31911
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_IZH2715/unreal_fleet.json",
+        "sha256": "900721856563888bc5e10bea8a9af03b13f7044f904f7ef70eec5486c5cda767",
+        "bytes": 49154
+      },
+      "maximum_native_import_bound_error_m": 9.5367431640625e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_JeepCherokee",
+      "title": "Jeep Cherokee with rig",
+      "vehicle_class": "car",
+      "license_id": "CC0-1.0",
+      "author": "koumis",
+      "source_url": "https://blendswap.com/blend/25471",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_civilian_02/prepared/Ground_JeepCherokee/manifest.json",
+        "sha256": "54c508ca50ee9cff0018d88d83d51050465db1d2fa6cd64f70914d50693bd3b9",
+        "bytes": 44738
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_civilian_02/prepared/Ground_JeepCherokee/unreal_fleet.json",
+        "sha256": "e4ee51135cef321bc04272ac70a4db6ef4fb0a2b3c90722e75a669a5e8f6401f",
+        "bytes": 63091
+      },
+      "maximum_native_import_bound_error_m": 6.198883056640625e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_LancerEvoVII",
+      "title": "Lancer Evo VII",
+      "vehicle_class": "car",
+      "license_id": "CC0-1.0",
+      "author": "cristianoandreola",
+      "source_url": "http://www.blendswap.com/blends/view/67814",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_lancer_axis_05/prepared/Ground_LancerEvoVII/manifest.json",
+        "sha256": "0280731321a5e9ec9ab45b99ab59cddfffb3eada03c2cad84b62aaeaab5dd555",
+        "bytes": 51646
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_lancer_axis_05/prepared/Ground_LancerEvoVII/unreal_fleet.json",
+        "sha256": "e6e7268fdfa20620a7fc5c8ce7a8a194bc30f2334bdf4c283ebeb4b3227c6246",
+        "bytes": 69348
+      },
+      "maximum_native_import_bound_error_m": 1.3828277587890624e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_M1A1Abrams",
+      "title": "M1A1 Abrams",
+      "vehicle_class": "ground_vehicle",
+      "license_id": "CC-BY-3.0",
+      "author": "drew147",
+      "source_url": "http://www.blendswap.com/blends/view/54564",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_M1A1Abrams/manifest.json",
+        "sha256": "07e494a445d3577c278f1b3be094aa756d211dd580986d24fe5aa0b1b00e81cc",
+        "bytes": 24987
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_M1A1Abrams/unreal_fleet.json",
+        "sha256": "40035a80b58020f8e3f3a55d3325449815cfd954ffad8bdb352158c315ee6b2b",
+        "bytes": 32229
+      },
+      "maximum_native_import_bound_error_m": 2.5272369384765626e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_MahindraMPVI",
+      "title": "Mahindra MPV-i 6x6, scale approximate",
+      "vehicle_class": "ground_vehicle",
+      "license_id": "CC-BY-3.0",
+      "author": "arkem8",
+      "source_url": "http://www.blendswap.com/blends/view/26147",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_MahindraMPVI/manifest.json",
+        "sha256": "a06d40b00848d264f8653fc7d9c0754c7832f4306416492b8a90624354f4c86c",
+        "bytes": 21932
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_MahindraMPVI/unreal_fleet.json",
+        "sha256": "e3a29ffc87c0011824441d931928641c072746d272fae6fd5fc4b5bfe1f317a8",
+        "bytes": 29337
+      },
+      "maximum_native_import_bound_error_m": 1.8596649169921876e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_MercedesAMGGLS",
+      "title": "MercedesAMGGLS",
+      "vehicle_class": "car",
+      "license_id": "CC0-1.0",
+      "author": "soppi",
+      "source_url": "http://www.blendswap.com/blends/view/86693",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_MercedesAMGGLS/manifest.json",
+        "sha256": "faeb56729e441d712ac2801b6b3faa82a6a4a68705d5867251b99592ecaba7ae",
+        "bytes": 28796
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_MercedesAMGGLS/unreal_fleet.json",
+        "sha256": "a8466367787661c4ec47874dc322b86add7735636ccb1195bc70c7fdd10a4907",
+        "bytes": 38566
+      },
+      "maximum_native_import_bound_error_m": 7.62939453125e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_MilitaryJeep",
+      "title": "Military jeep.",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-4.0",
+      "author": "amaanrocks246",
+      "source_url": "https://blendswap.com/blend/28784",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_MilitaryJeep/manifest.json",
+        "sha256": "b1a46078ede7c49394bcd4a69f74348b4004a9faacb53036d39930900d14b0e2",
+        "bytes": 21541
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_MilitaryJeep/unreal_fleet.json",
+        "sha256": "9c453085aaa75d1933e45bea499c7b9d374f9bcfafa8a3114b3ca8c8c959e8d9",
+        "bytes": 28931
+      },
+      "maximum_native_import_bound_error_m": 9.059906005859375e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_Mustang1968",
+      "title": "1968 Mustang GT Fastback",
+      "vehicle_class": "car",
+      "license_id": "CC0-1.0",
+      "author": "Tryder",
+      "source_url": "http://www.blendswap.com/blends/view/82339",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_Mustang1968/manifest.json",
+        "sha256": "4ca9c3d78af29cd61476b80a6c2784ad0a23114e8acc13077ab1462acc09f535",
+        "bytes": 70154
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01/prepared/Ground_Mustang1968/unreal_fleet.json",
+        "sha256": "45f2459f2f252c44eb5e3df4d8bafbfb4707f05bc877907048f859fdaa03a5f2",
+        "bytes": 98674
+      },
+      "maximum_native_import_bound_error_m": 1.52587890625e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_NissanSkylineLegacy",
+      "title": "NissanSkylineLegacy",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-3.0",
+      "author": "NewSee2l035",
+      "source_url": "http://www.blendswap.com/blends/view/46163",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_NissanSkylineLegacy/manifest.json",
+        "sha256": "c7510e9f2b2d90b1c1a8e53ca763c3e940be024dc187d89f3c8cb5cf505bda5f",
+        "bytes": 21848
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_NissanSkylineLegacy/unreal_fleet.json",
+        "sha256": "920b361f5bed8adae414f7d697939d92cb200a44a0ee51554a7488f559d468bf",
+        "bytes": 30256
+      },
+      "maximum_native_import_bound_error_m": 7.62939453125e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_OshkoshM1070",
+      "title": "Oshkosh M1070 tractor",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-3.0",
+      "author": "drew147",
+      "source_url": "http://www.blendswap.com/blends/view/54564",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_OshkoshM1070/manifest.json",
+        "sha256": "c888791db1b6c578161b5b5764ef8014038530e4832df8588e48da685d2e6807",
+        "bytes": 28438
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_OshkoshM1070/unreal_fleet.json",
+        "sha256": "f09989140d9fe573fd9c5d7b1b506a919ccd361f26da33d1ce36741bb7fa573b",
+        "bytes": 35827
+      },
+      "maximum_native_import_bound_error_m": 2.288818359375e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_PontiacGTO1967",
+      "title": "Pontiac GTO 67",
+      "vehicle_class": "car",
+      "license_id": "CC0-1.0",
+      "author": "thecali",
+      "source_url": "https://blendswap.com/blend/13575",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_PontiacGTO1967/manifest.json",
+        "sha256": "71427056574ce2715d44d3e6b430188358c59d3fc0db6208a876aa16e6be6d0c",
+        "bytes": 32985
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_PontiacGTO1967/unreal_fleet.json",
+        "sha256": "0237864d7a0a27264fd501cf2a8d394ef884ff303d928c46b0827cf935e435ed",
+        "bytes": 43917
+      },
+      "maximum_native_import_bound_error_m": 1.7404556274414062e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_PorscheGT3",
+      "title": "Porsche GT3 2013",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-3.0",
+      "author": "blend2cap",
+      "source_url": "http://www.blendswap.com/blends/view/71575",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01_corrections/prepared/Ground_PorscheGT3/manifest.json",
+        "sha256": "775ebb4bc7359070d212fbf42296d0c46cea9eef1c7fd9aff23d8c7f965b6dae",
+        "bytes": 62052
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_01_corrections/prepared/Ground_PorscheGT3/unreal_fleet.json",
+        "sha256": "db6013295e790a084d9d1060098210ddc3f7436b10dab8a3a6e2db3d25afd2e3",
+        "bytes": 85409
+      },
+      "maximum_native_import_bound_error_m": 4.76837158203125e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_SU122",
+      "title": "SU-122, scale approximate",
+      "vehicle_class": "ground_vehicle",
+      "license_id": "CC-BY-3.0",
+      "author": "Dante",
+      "source_url": "http://www.blendswap.com/blends/view/77370",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_SU122/manifest.json",
+        "sha256": "fff95e5303453b8fd609d5a6f452dccd4c0ffee2b08ffd40d2a21ed05bf35bae",
+        "bytes": 22322
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/prepared/Ground_SU122/unreal_fleet.json",
+        "sha256": "558e53de5384629cce0e81966dbb8eb2dc0f41bf452338e2660d5335a2c7d971",
+        "bytes": 28460
+      },
+      "maximum_native_import_bound_error_m": 3.5762786865234375e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_SkodaSuperb",
+      "title": "SkodaSuperb",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-3.0",
+      "author": "NewSee2l035",
+      "source_url": "http://www.blendswap.com/blends/view/46163",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_SkodaSuperb/manifest.json",
+        "sha256": "76771b105666c9e0d476dd343db2c633c9e8a967cd1164cb3ecfbc231884171b",
+        "bytes": 24317
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_SkodaSuperb/unreal_fleet.json",
+        "sha256": "315897d92da39ca6522a997925715b291385c9d145c5da6d4bdf06929e5af33a",
+        "bytes": 32171
+      },
+      "maximum_native_import_bound_error_m": 8.58306884765625e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_SkylineR34",
+      "title": "Nissan Skyline R34 GT-R",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-3.0",
+      "author": "tikiteyboo",
+      "source_url": "http://www.blendswap.com/blends/view/92438",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_SkylineR34/manifest.json",
+        "sha256": "0a7940a79579a59dc5db09b7db5e7a0ee4c4681af65d28cb159dfcb9ed9fbd11",
+        "bytes": 58364
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_native_04/prepared/Ground_SkylineR34/unreal_fleet.json",
+        "sha256": "7b0da256faccc9673a5b26d323e98e32d4be31be4af27b4a305c00143b2a2f7d",
+        "bytes": 92086
+      },
+      "maximum_native_import_bound_error_m": 5.006790161132812e-08,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_Tatra8157Tanker",
+      "title": "TATRA 815-7 tanker 8x8, variant approximate",
+      "vehicle_class": "truck",
+      "license_id": "CC-BY-3.0",
+      "author": "TwisT",
+      "source_url": "http://www.blendswap.com/blends/view/18574",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/tatra_correction_01/prepared/Ground_Tatra8157Tanker/manifest.json",
+        "sha256": "3dde932d55692a4a631cdc7abbebf9d01e43997639242d76eb550cdd9f801044",
+        "bytes": 30179
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_military_01/tatra_correction_01/prepared/Ground_Tatra8157Tanker/unreal_fleet.json",
+        "sha256": "05cb63023b19824a3d439920deb532d6aa837d6a8e33cd4b298ae42774369cf6",
+        "bytes": 43815
+      },
+      "maximum_native_import_bound_error_m": 3.9577484130859373e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_TransitBusSingleDoor",
+      "title": "Single-door transit bus, generic",
+      "vehicle_class": "bus",
+      "license_id": "CC-BY-4.0",
+      "author": "KurtisC",
+      "source_url": "https://blendswap.com/blend/24695",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_TransitBusSingleDoor/manifest.json",
+        "sha256": "cc62a0f1a6abcc1eaead1fb7939d7ca9df7ca2a72e359030189bfc4bcb094cbe",
+        "bytes": 121105
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_TransitBusSingleDoor/unreal_fleet.json",
+        "sha256": "10cb0c9d435d3b2e65dfad36c80769334a0cb6eb9666a355a6c7f89a807e5027",
+        "bytes": 191386
+      },
+      "maximum_native_import_bound_error_m": 5.53131103515625e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_VWPassat",
+      "title": "VWPassat",
+      "vehicle_class": "car",
+      "license_id": "CC-BY-3.0",
+      "author": "NewSee2l035",
+      "source_url": "http://www.blendswap.com/blends/view/46163",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_VWPassat/manifest.json",
+        "sha256": "812f1f140ae6e9695c459b3721cd61c1baf15532e7a9b2034bdd4c7be36c8120",
+        "bytes": 26954
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_legacy_11/prepared/Ground_VWPassat/unreal_fleet.json",
+        "sha256": "97b197420883d9c0c210f37f8d989d346f0581b821c6c467c203ebf288480641",
+        "bytes": 39970
+      },
+      "maximum_native_import_bound_error_m": 1.1920928955078125e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_VolkswagenT1Camper",
+      "title": "Volkswagen T1 camper, family scale prior",
+      "vehicle_class": "van",
+      "license_id": "CC0-1.0",
+      "author": "dj3dim",
+      "source_url": "https://blendswap.com/blend/28688",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_VolkswagenT1Camper/manifest.json",
+        "sha256": "99a9e9400ddbbffb0377432b115cf43260edb0813321016901f39be7f7cb03e5",
+        "bytes": 40313
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/conversion_01/prepared/Ground_VolkswagenT1Camper/unreal_fleet.json",
+        "sha256": "a8f2674415f047de05ffc565bb3e2054898de253c968943931e2b0bcb266c0f0",
+        "bytes": 63413
+      },
+      "maximum_native_import_bound_error_m": 1.4781951904296875e-07,
+      "runtime_ready": true
+    },
+    {
+      "id": "Ground_WabiLightningSE",
+      "title": "Wabi Lightning SE bicycle",
+      "vehicle_class": "bicycle",
+      "license_id": "CC-BY-3.0",
+      "author": "semyonfilippov",
+      "source_url": "http://www.blendswap.com/blends/view/89932",
+      "preparation": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/wabi_conversion_01/prepared/Ground_WabiLightningSE/manifest.json",
+        "sha256": "24e33c03e24e2c203f89e8ed546c2ef41c119c38c4b3d476be548a0d5bce3ab3",
+        "bytes": 89944
+      },
+      "native_import": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/wabi_conversion_01/prepared/Ground_WabiLightningSE/unreal_fleet.json",
+        "sha256": "95e92d0dbb61f577c975ac6a23d4ec06bb22f5ccf4cb4502704782a4566b15ce",
+        "bytes": 135381
+      },
+      "maximum_native_import_bound_error_m": 4.470348358154297e-08,
+      "runtime_ready": true
+    }
+  ],
+  "native_final_18_import": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/combined_remaining_import_18_v1/native_import_report_v1.json",
+    "sha256": "768d51db923ca2242f28176e215ec27de28fb5daeaefc1bad82d319d4f67412a",
+    "bytes": 10103
+  },
+  "unique_asset_rights_receipts_rehashed": 69,
+  "historical_source_coverage": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/combined_remaining_import_18_v1/source_coverage_checkpoint_46.json",
+    "sha256": "dc221b59cc5e2173546bcb1b871120f56b5a484c8ebaec6770e4344d070bb57c",
+    "bytes": 61904
+  },
+  "rights_overlay": {
+    "file": "data/assets/source_catalogs/ground_vehicles_20261017/rights_overlay_current.json",
+    "sha256": "ec9377b369a1cee77699eec5adbd63dd3760fb4ac8cc1904ab0737ad4612086d",
+    "bytes": 121916
+  },
+  "original_download_protection": {
+    "checkpoint": {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/final_requests_v1/independent_intake_checkpoint.json",
+      "sha256": "7f76a0c5750be4dfedeb6bc3b65fd9b40976bd38be85c34396839f89b57e622c",
+      "bytes": 81208
+    },
+    "containers_rehashed_at_checkpoint": 56,
+    "bytes_rehashed_at_checkpoint": 1362584287,
+    "original_downloads_written_or_deleted": false,
+    "current_step_rehashed_downloads": false,
+    "scope": "Linked earlier full 56-file rehash protects original-byte evidence. This metadata-only refresh rechecks exact current prepared/import/rights records without repeating source conversion or changing originals."
+  },
+  "pending": [
+    {
+      "id": "Ground_BentleyContinentalGT",
+      "source_container": "Bentley Continental GT.blend",
+      "status": "corrected_visible_ground_candidate_native_review_pending",
+      "runtime_admitted": false,
+      "candidate": {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/bentley_visible_ground_v2/prepared/Ground_BentleyContinentalGT/manifest.json",
+        "sha256": "47122dd9bbb6994523fb5210e0e3b1f3b0536dc8f9123283f9a7ef0eaa2b7bb4",
+        "bytes": 41064
+      },
+      "details": "Prior full-density candidate failed strict native 1 mm bounds gate. Independent UE/CPU evidence agreed that orphan vertices put the old origin 0.038578689 m below visible polygon geometry. Versioned corrected candidate removes orphan vertices and normalizes visible ground; native acceptance remains pending. No gate waiver or 47th runtime-model claim."
+    }
+  ],
+  "human_default_proof": {
+    "file": "data/assets/humans/runtime_asset.json",
+    "sha256": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd",
+    "bytes": 28213
+  },
+  "scope": [
+    "Native hash-bound visual import, finite size/material/appearance readiness for 46; not manufacturer CAD fidelity or calibrated physics.",
+    "Source appearance is default; only reviewed body-paint slots permit recoloring, preserving protected glass/lamps/tyres/trim.",
+    "Specialists, bicycle and trailer visuals do not imply ordinary traffic suitability; motorcycle rider runtime rendering is a separate pending gate.",
+    "Human downloads are tracked separately from these fixed 56 ground containers.",
+    "Historical preparation/intake records remain unchanged. Native import proofs retain inherited playback_ready/runtime_admitted=false fields from CPU preparation; current visual admission is the explicitly ready hash-bound active catalog, not those inherited motion flags."
+  ],
+  "active_catalog_modified_by_this_refresh": false,
+  "ue_launched_by_this_refresh": false
+}

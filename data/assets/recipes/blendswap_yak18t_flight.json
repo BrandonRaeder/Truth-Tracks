@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Yak18T",
+  "title": "Yakolev Yak 18T (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_Yak18T/cruise.blend",
+    "sha256": "fcc146901eda00a00c86c50fb34d3ed6e450b65bc4020ad47f808c00e2a02bf7"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/07923e89f5246256de11/extracted/Yak-18T/yak18t.blend",
+    "bytes": 9467204,
+    "archive_entry": "Yak-18T/yak18t.blend",
+    "sha256": "ce09fdaa7bac3ca48dd2952456a2b453c55b64ce2cbe1d6a2f5aac9c7cf73153"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66884",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/07923e89f5246256de11/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "9d731a91537ed5a5691dd06547182ed7b8cac26fd3cefe744fc64408bc0468ec"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/07923e89f5246256de11/extracted/Yak-18T/Read-Me.txt",
+        "sha256": "dbd4fe0b0ec921f9fe3022c10c318930abc8fb124fcc131c92e8f05c4ff1e795"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_yak18t.json",
+        "sha256": "e82393f3524412c069a493e42fb5255cf71f2c450a407e366665a9f1b1a77285"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 11.16,
+      "length": 8.39
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://beardsell.com/flying/yak/Yak_18T_Pilot_Operating_Handbook.pdf ; Uniform span scale and independent length check. Source subtype not established; family-level label retained. Dimensions from pp11-12 of owner-compiled translated manuals, explicitly unapproved by Yakovlev; original-pose height checked before gear changes.; ground-reference height validated on original source pose, then removed from gear-up envelope targets"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "antenne",
+        "axes",
+        "barre",
+        "cache",
+        "capot",
+        "direction",
+        "echappes",
+        "flaps",
+        "fuselage",
+        "ManillaL",
+        "ManillaR",
+        "marche",
+        "pito",
+        "portedroite",
+        "portegauche",
+        "profondeur",
+        "tailbeacon",
+        "tailsupport",
+        "trous",
+        "vitreportedroite",
+        "vitreportegauche",
+        "vitres",
+        "TT_ClosedGearBay_2",
+        "TT_ClosedGearBay_4",
+        "TT_ClosedGearBay_5"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -4.024940013885498,
+        -1.996755599975586e-06,
+        -0.08922000229358673
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_2": {
+      "base_color": [
+        0.72,
+        0.73,
+        0.74
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_30": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_40": {
+      "base_color": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.20000000298023224,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.42,
+        0.025,
+        0.018
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.72,
+        0.73,
+        0.74
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "direction": "TT_Original_Accent",
+    "echappes": "TT_Original_DarkMetal",
+    "helice": "TT_Original_DarkMetal",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static gear-up exterior with three source gear bay rims closed by original panels. Cabin doors and tail control assembly named axes retained. No gear animation or ground operations.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/07923e89f5246256de11/legacy_migration_ce09fdaa7bac3ca48dd2/derived.blend",
+      "sha256": "c4ff63d94bc0e7d554d48916e4f2327159b19b85f3c344a108533841a94e117a"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.0022046379841125,
+      "bounds_flu_m": [
+        [
+          -4.203798457499533,
+          -5.58,
+          -1.7072485844482779
+        ],
+        [
+          4.203798457499533,
+          5.58,
+          1.7072485844482779
+        ]
+      ],
+      "dimensions_flu_m": [
+        8.407596914999067,
+        11.16,
+        3.4144971688965557
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.0020973676995311103,
+        "height": 0.004263873204869363
+      },
+      "dimension_basis": "https://beardsell.com/flying/yak/Yak_18T_Pilot_Operating_Handbook.pdf ; Uniform span scale and independent length check. Source subtype not established; family-level label retained. Dimensions from pp11-12 of owner-compiled translated manuals, explicitly unapproved by Yakovlev; original-pose height checked before gear changes.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/mixed_propeller_bays.json",
+      "sha256": "4d341a7c722ee52981ca10c2c398448e5b9ee79e0eb525b53ee4e152a05ead40"
+    },
+    "removed_objects": [
+      "roueA",
+      "roueD",
+      "roueG",
+      "axeAB",
+      "axeAH",
+      "axeAH2",
+      "axeDB",
+      "axeDH",
+      "axeDH2",
+      "axeGB",
+      "axeGH",
+      "axeGH2",
+      "porteD",
+      "porteG",
+      "LeftBrakeLine",
+      "RightBrakeLine",
+      "TrenDEL",
+      "TrenDEL2"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_2",
+        "source_group": 2,
+        "vertices": 16,
+        "triangles": 14,
+        "bounds": [
+          [
+            -3.1202759742736816,
+            -0.14449800550937653,
+            -0.6433249711990356
+          ],
+          [
+            -1.8763270378112793,
+            0.14449800550937653,
+            -0.219385027885437
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_4",
+        "source_group": 4,
+        "vertices": 33,
+        "triangles": 31,
+        "bounds": [
+          [
+            -1.5046440362930298,
+            -1.7620480060577393,
+            -0.6417549848556519
+          ],
+          [
+            -0.9598820209503174,
+            -0.5389900207519531,
+            -0.41379499435424805
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_5",
+        "source_group": 5,
+        "vertices": 33,
+        "triangles": 31,
+        "bounds": [
+          [
+            -1.5046440362930298,
+            0.5389909744262695,
+            -0.6417560577392578
+          ],
+          [
+            -0.9598820209503174,
+            1.7620480060577393,
+            -0.41379499435424805
+          ]
+        ]
+      }
+    ],
+    "configuration_source": {
+      "file": "data/assets/mixed_propeller_cruise_config.json",
+      "sha256": "df514e5086d37cb4f828228d7000493834ca20df4e6e8866f1eeeba026361895"
+    }
+  }
+}

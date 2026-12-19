@@ -1,0 +1,33 @@
+// SPDX-License-Identifier: MIT
+// Isolated lattice-orientation diagnostic. No accepted cloud material includes it.
+#ifndef TRUTH_CLOUD_LATTICE_V1
+#define TRUTH_CLOUD_LATTICE_V1
+#include "/Plugin/TruthAtmosphere/TruthCloudSamplingV1.ush"
+float3 TruthCloudLatticeRotate(float3 p) {
+    const float3x3 R=float3x3(0.73514786313799829,-0.18908736130335457,0.65100198856760016,0.31205175409238545,0.94691109369499149,-0.077350393697903336,-0.60181502315204827,0.26001028909004714,0.75512470988295022);
+    return mul(R,p);
+}
+float3 TruthCloudLatticeExtinction(float3 PositionCm,float AltitudeCm,float4 Conservative,
+    float3 CameraPositionCm,float2 ViewSize,float2 TanHalfFov,float ShadowDistanceCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,
+    float4 CloudWeatherPhase,float4 CloudShapePhase,float4 CloudErosionPhase,
+    Texture3D CloudShapeNoise128,SamplerState CloudShapeNoise128Sampler,
+    Texture3D CloudErosionNoise32,SamplerState CloudErosionNoise32Sampler,
+    float CloudSamplingFilterStepM,float CloudNoiseOrientation) {
+    if(CloudNoiseOrientation>.5) {
+        // ENU->R*ENU->UE centimetres. Rotate the camera too, preserving distances
+        // and transforming the sampling footprint's ray direction into noise axes.
+        float3 p=TruthCloudLatticeRotate(TruthCloudENU(PositionCm));
+        float3 c=TruthCloudLatticeRotate(TruthCloudENU(CameraPositionCm));
+        PositionCm=float3(p.x,-p.y,p.z)*100;
+        CameraPositionCm=float3(c.x,-c.y,c.z)*100;
+    }
+    // Conservative weather and AltitudeCm were evaluated before rotation.
+    return TruthCloudSamplingExtinction(PositionCm,AltitudeCm,Conservative,CameraPositionCm,ViewSize,TanHalfFov,ShadowDistanceCm,
+        CloudCoverage,CloudType,CloudExtinctionPerM,CloudBaseM,CloudThicknessM,
+        CloudCirrusCoverage,CloudCirrusBaseM,CloudCirrusThicknessM,
+        CloudWeatherPhase,CloudShapePhase,CloudErosionPhase,
+        CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler,CloudSamplingFilterStepM);
+}
+#endif

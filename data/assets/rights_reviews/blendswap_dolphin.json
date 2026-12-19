@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "asset": "Douglas Dolphin",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/source.zip",
+    "sha256": "b48dddc521cd9679592e50ab2afd59036e57adfd638a583e34d7fde612d56cd4",
+    "bytes": 11428320
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/extracted/Douglas-Dolphin/dolphin.blend",
+    "bytes": 32934532,
+    "archive_entry": "Douglas-Dolphin/dolphin.blend",
+    "sha256": "6cfe93e42794e38be7a4af6df8a9aacdde2b2cf1aaa4b2f3c4f9923a277e4447"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/70788",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "7c9c490242ec008c4851993bf8e379a242fe9429701663b69659c9d6c965b1f1"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/extracted/Douglas-Dolphin/Read-Me.txt",
+      "sha256": "fb47eca78df61227de4bc9039ef5b417af48d72dcc4db52599bb1f229983cd2f"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC-BY-3.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC-BY-3.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected main exterior image visibly identifies BARANGER Emmanuel 2009, consistent with Helijah / Emmanuel BARANGER archive grant and Read-Me. Other source images and detailed instruments excluded."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "axeA",
+    "axeD",
+    "axeDB",
+    "axeDH",
+    "axeG",
+    "axeGB",
+    "axeGH",
+    "bolD",
+    "bolG",
+    "caches",
+    "centre",
+    "centre.001",
+    "cloison",
+    "coque",
+    "derive",
+    "direction",
+    "flotteurs",
+    "fuseaux",
+    "fuselage",
+    "heliceD",
+    "heliceG",
+    "interieur",
+    "intporte",
+    "inttour",
+    "intvitres",
+    "planchet",
+    "planmoteurs",
+    "porte",
+    "portecabineL",
+    "portecabineR",
+    "portenoze",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "supports",
+    "trous",
+    "vitrecabineL",
+    "vitrecabineR",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/legacy_migration_6cfe93e42794e38be7a4/Textures/0c9dcc6114ed363b800c.png",
+      "sha256": "0c9dcc6114ed363b800c7133e59c9f01350487b815e8df620249c76d1dc1ab2e"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/legacy_migration_6cfe93e42794e38be7a4/Textures/a7687568f440c0f1240f.png",
+      "sha256": "a7687568f440c0f1240ff2198a4d4167f9157048f0e4d67bd6a262b8c963f9eb",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2009"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/legacy_migration_6cfe93e42794e38be7a4/Textures/cd2fd15ce9ec486c653a.png",
+      "sha256": "cd2fd15ce9ec486c653a4340d8038bcd2d4e8763bf103d09fe36ea3a8dd3653e",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2009"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

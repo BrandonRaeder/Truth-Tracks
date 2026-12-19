@@ -1,0 +1,772 @@
+{
+  "schema": "truthtracks.regional_species.v1",
+  "readme": "Regional tree proxies for canopy_trees_v1.py. proxies[key]: mesh = CanopyV1 Nanite Foliage (Voxelize) object path with the CanopyV1 material treatment (Tint x PerInstanceCustomData[3] shade, [4..6] crown colour, v2 in-crown extinction); native = [height_m, crown_diameter_m] measured from the UE bounds; leaf_texture = foliage BaseColor with alpha (crown colour calibration); kind = conifer|broadleaf. rules[species]: where the species belongs - share_native (countries in native), planted (ISO2 -> share), share_elsewhere, koppen / biomes suitability factors, land_use multipliers (\"exclusive\" = only this species). Evaluate with tools/regional_species_v1.py species_for(lat, lon, biome, koppen, land_use) -> [(key, weight)], weight = share of all trees (sum <= max_total); variants split a species share.",
+  "max_total": 0.9,
+  "koppen_codes_1_to_30": [
+    "Af",
+    "Am",
+    "Aw",
+    "BWh",
+    "BWk",
+    "BSh",
+    "BSk",
+    "Csa",
+    "Csb",
+    "Csc",
+    "Cwa",
+    "Cwb",
+    "Cwc",
+    "Cfa",
+    "Cfb",
+    "Cfc",
+    "Dsa",
+    "Dsb",
+    "Dsc",
+    "Dsd",
+    "Dwa",
+    "Dwb",
+    "Dwc",
+    "Dwd",
+    "Dfa",
+    "Dfb",
+    "Dfc",
+    "Dfd",
+    "ET",
+    "EF"
+  ],
+  "land_use_aliases": {
+    "cemetery": [
+      "cemetery",
+      "grave_yard"
+    ],
+    "roadside": [
+      "roadside",
+      "road",
+      "highway",
+      "street",
+      "avenue",
+      "tree_row"
+    ],
+    "garden": [
+      "garden",
+      "villa_garden",
+      "residential",
+      "yard"
+    ],
+    "park": [
+      "park",
+      "urban_park",
+      "recreation_ground"
+    ],
+    "field_boundary": [
+      "field_boundary",
+      "hedgerow",
+      "hedge",
+      "windbreak",
+      "farmland",
+      "vineyard",
+      "meadow"
+    ],
+    "coastal_dune": [
+      "coastal_dune",
+      "dune",
+      "beach",
+      "sand",
+      "coastline",
+      "coastal"
+    ],
+    "forest": [
+      "forest",
+      "wood",
+      "woodland",
+      "pine_forest"
+    ],
+    "plantation": [
+      "plantation",
+      "forestry",
+      "tree_plantation"
+    ],
+    "riparian": [
+      "riparian",
+      "river",
+      "stream",
+      "riverbank",
+      "water",
+      "wetland",
+      "creek",
+      "watercourse"
+    ],
+    "orchard": [
+      "orchard"
+    ],
+    "olive_grove": [
+      "olive_grove",
+      "olive_trees",
+      "olive"
+    ],
+    "scrub": [
+      "scrub",
+      "heath",
+      "grassland",
+      "dry_slope",
+      "garrigue",
+      "maquis"
+    ],
+    "urban": [
+      "urban",
+      "commercial",
+      "retail",
+      "industrial",
+      "square",
+      "pedestrian"
+    ]
+  },
+  "proxies": {
+    "cypress_a": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_cypress_a_CV1.SM_cypress_a_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/cypress/SM_cypress_a.SM_cypress_a",
+      "species": "cypress",
+      "latin": "Cupressus sempervirens 'Stricta'",
+      "kind": "conifer",
+      "crown_shape": "columnar",
+      "native": [
+        18.75,
+        3.26
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "cypress_b": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_cypress_b_CV1.SM_cypress_b_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/cypress/SM_cypress_b.SM_cypress_b",
+      "species": "cypress",
+      "latin": "Cupressus sempervirens 'Stricta'",
+      "kind": "conifer",
+      "crown_shape": "columnar",
+      "native": [
+        15.49,
+        3.37
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "cypress_c": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_cypress_c_CV1.SM_cypress_c_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/cypress/SM_cypress_c.SM_cypress_c",
+      "species": "cypress",
+      "latin": "Cupressus sempervirens 'Stricta'",
+      "kind": "conifer",
+      "crown_shape": "columnar",
+      "native": [
+        12.15,
+        2.44
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "cypress_d": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_cypress_d_CV1.SM_cypress_d_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/cypress/SM_cypress_d.SM_cypress_d",
+      "species": "cypress",
+      "latin": "Cupressus sempervirens 'Stricta'",
+      "kind": "conifer",
+      "crown_shape": "columnar",
+      "native": [
+        24.18,
+        3.5
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "eucalyptus_a": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_eucalyptus_a_CV1.SM_eucalyptus_a_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/eucalyptus/SM_eucalyptus_a.SM_eucalyptus_a",
+      "species": "eucalyptus",
+      "latin": "Eucalyptus spp. (E. camaldulensis, E. globulus, E. grandis habit)",
+      "kind": "broadleaf",
+      "crown_shape": "open_irregular",
+      "native": [
+        23.43,
+        16.19
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "eucalyptus_b": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_eucalyptus_b_CV1.SM_eucalyptus_b_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/eucalyptus/SM_eucalyptus_b.SM_eucalyptus_b",
+      "species": "eucalyptus",
+      "latin": "Eucalyptus spp. (E. camaldulensis, E. globulus, E. grandis habit)",
+      "kind": "broadleaf",
+      "crown_shape": "open_irregular",
+      "native": [
+        18.92,
+        18.25
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "eucalyptus_c": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_eucalyptus_c_CV1.SM_eucalyptus_c_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/eucalyptus/SM_eucalyptus_c.SM_eucalyptus_c",
+      "species": "eucalyptus",
+      "latin": "Eucalyptus spp. (E. camaldulensis, E. globulus, E. grandis habit)",
+      "kind": "broadleaf",
+      "crown_shape": "open_irregular",
+      "native": [
+        14.2,
+        9.56
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "eucalyptus_d": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_eucalyptus_d_CV1.SM_eucalyptus_d_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/eucalyptus/SM_eucalyptus_d.SM_eucalyptus_d",
+      "species": "eucalyptus",
+      "latin": "Eucalyptus spp. (E. camaldulensis, E. globulus, E. grandis habit)",
+      "kind": "broadleaf",
+      "crown_shape": "open_irregular",
+      "native": [
+        29.39,
+        13.76
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "olive_a": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_olive_a_CV1.SM_olive_a_CV1",
+      "source_mesh": "/Game/Vegetation/BiomeV1/olive/SM_olive_a.SM_olive_a",
+      "species": "olive",
+      "latin": "Olea europaea",
+      "kind": "broadleaf",
+      "crown_shape": "rounded_gnarled",
+      "native": [
+        7.54,
+        9.95
+      ],
+      "leaf_texture": "data/assets/vegetation_procedural_v1/textures/T_olive_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_procedural_v1/catalog_v1.json"
+    },
+    "olive_b": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_olive_b_CV1.SM_olive_b_CV1",
+      "source_mesh": "/Game/Vegetation/BiomeV1/olive/SM_olive_b.SM_olive_b",
+      "species": "olive",
+      "latin": "Olea europaea",
+      "kind": "broadleaf",
+      "crown_shape": "rounded_gnarled",
+      "native": [
+        4.32,
+        6.65
+      ],
+      "leaf_texture": "data/assets/vegetation_procedural_v1/textures/T_olive_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_procedural_v1/catalog_v1.json"
+    },
+    "olive_c": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_olive_c_CV1.SM_olive_c_CV1",
+      "source_mesh": "/Game/Vegetation/BiomeV1/olive/SM_olive_c.SM_olive_c",
+      "species": "olive",
+      "latin": "Olea europaea",
+      "kind": "broadleaf",
+      "crown_shape": "rounded_gnarled",
+      "native": [
+        6.01,
+        9.13
+      ],
+      "leaf_texture": "data/assets/vegetation_procedural_v1/textures/T_olive_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_procedural_v1/catalog_v1.json"
+    },
+    "olive_d": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_olive_d_CV1.SM_olive_d_CV1",
+      "source_mesh": "/Game/Vegetation/BiomeV1/olive/SM_olive_d.SM_olive_d",
+      "species": "olive",
+      "latin": "Olea europaea",
+      "kind": "broadleaf",
+      "crown_shape": "rounded_gnarled",
+      "native": [
+        6.87,
+        10.0
+      ],
+      "leaf_texture": "data/assets/vegetation_procedural_v1/textures/T_olive_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_procedural_v1/catalog_v1.json"
+    },
+    "stone_pine_a": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_stone_pine_a_CV1.SM_stone_pine_a_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/stone_pine/SM_stone_pine_a.SM_stone_pine_a",
+      "species": "stone_pine",
+      "latin": "Pinus pinea",
+      "kind": "conifer",
+      "crown_shape": "umbrella",
+      "native": [
+        16.57,
+        15.23
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "stone_pine_b": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_stone_pine_b_CV1.SM_stone_pine_b_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/stone_pine/SM_stone_pine_b.SM_stone_pine_b",
+      "species": "stone_pine",
+      "latin": "Pinus pinea",
+      "kind": "conifer",
+      "crown_shape": "umbrella",
+      "native": [
+        12.47,
+        12.45
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "stone_pine_c": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_stone_pine_c_CV1.SM_stone_pine_c_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/stone_pine/SM_stone_pine_c.SM_stone_pine_c",
+      "species": "stone_pine",
+      "latin": "Pinus pinea",
+      "kind": "conifer",
+      "crown_shape": "umbrella",
+      "native": [
+        19.14,
+        19.4
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    },
+    "stone_pine_d": {
+      "mesh": "/Game/Vegetation/CanopyV1/SM_stone_pine_d_CV1.SM_stone_pine_d_CV1",
+      "source_mesh": "/Game/Vegetation/RegionalV1/stone_pine/SM_stone_pine_d.SM_stone_pine_d",
+      "species": "stone_pine",
+      "latin": "Pinus pinea",
+      "kind": "conifer",
+      "crown_shape": "umbrella",
+      "native": [
+        10.64,
+        10.42
+      ],
+      "leaf_texture": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+      "nanite": {
+        "enabled": true,
+        "shape_preservation": "<NaniteShapePreservation.VOXELIZE: 2>"
+      },
+      "verified": true,
+      "license": "CC0-1.0 (original procedural geometry; CC0 ambientCG / Poly Haven textures, see provenance)",
+      "provenance": "data/assets/vegetation_regional_v1/catalog_regional_v1.json"
+    }
+  },
+  "rules": {
+    "cypress": {
+      "latin": "Cupressus sempervirens 'Stricta'",
+      "kind": "conifer",
+      "crown_shape": "columnar",
+      "native": [
+        "ES",
+        "PT",
+        "FR",
+        "IT",
+        "MT",
+        "SI",
+        "HR",
+        "BA",
+        "ME",
+        "AL",
+        "GR",
+        "MK",
+        "BG",
+        "TR",
+        "CY",
+        "SY",
+        "LB",
+        "IL",
+        "PS",
+        "JO",
+        "EG",
+        "LY",
+        "TN",
+        "DZ",
+        "MA",
+        "MC",
+        "SM",
+        "VA",
+        "GI",
+        "AD"
+      ],
+      "share_native": 0.07,
+      "planted": {
+        "US": 0.03,
+        "MX": 0.03,
+        "CL": 0.03,
+        "AR": 0.03,
+        "ZA": 0.03,
+        "AU": 0.03,
+        "NZ": 0.03,
+        "IR": 0.03,
+        "IQ": 0.03,
+        "AF": 0.03,
+        "PK": 0.03,
+        "UZ": 0.03,
+        "TM": 0.03,
+        "AZ": 0.03,
+        "GE": 0.03,
+        "AM": 0.03,
+        "UA": 0.03,
+        "RU": 0.03
+      },
+      "share_elsewhere": 0.01,
+      "koppen": {
+        "Csa": 1.0,
+        "Csb": 0.85,
+        "BSk": 0.45,
+        "BSh": 0.35,
+        "Cfa": 0.35,
+        "Cfb": 0.12,
+        "Cwa": 0.15,
+        "Dsa": 0.2,
+        "Dsb": 0.1
+      },
+      "biomes": {
+        "mediterranean": 1.0,
+        "arid_desert": 0.4,
+        "temperate": 0.4,
+        "tropical_savanna": 0.1
+      },
+      "land_use": {
+        "cemetery": 8.0,
+        "garden": 3.0,
+        "roadside": 2.5,
+        "field_boundary": 2.5,
+        "park": 1.5,
+        "urban": 1.5,
+        "forest": 0.3,
+        "orchard": 0.2,
+        "olive_grove": 0.2,
+        "plantation": 0.1,
+        "coastal_dune": 0.5,
+        "riparian": 0.5
+      },
+      "notes": "Roadsides / drive avenues, cemeteries, villa gardens, field boundaries and windbreaks (Tuscany, Provence, Greece, Turkey, Levant); rarely in closed forest. Also planted ornamentally in Mediterranean-climate regions worldwide."
+    },
+    "stone_pine": {
+      "latin": "Pinus pinea",
+      "kind": "conifer",
+      "crown_shape": "umbrella",
+      "native": [
+        "ES",
+        "PT",
+        "FR",
+        "IT",
+        "MT",
+        "SI",
+        "HR",
+        "BA",
+        "ME",
+        "AL",
+        "GR",
+        "MK",
+        "BG",
+        "TR",
+        "CY",
+        "SY",
+        "LB",
+        "IL",
+        "PS",
+        "JO",
+        "EG",
+        "LY",
+        "TN",
+        "DZ",
+        "MA",
+        "MC",
+        "SM",
+        "VA",
+        "GI",
+        "AD"
+      ],
+      "share_native": 0.07,
+      "planted": {
+        "ZA": 0.02,
+        "CL": 0.02,
+        "AU": 0.01,
+        "US": 0.01,
+        "AR": 0.01,
+        "UY": 0.02
+      },
+      "share_elsewhere": 0.005,
+      "koppen": {
+        "Csa": 1.0,
+        "Csb": 0.8,
+        "BSk": 0.35,
+        "BSh": 0.25,
+        "Cfa": 0.3,
+        "Cfb": 0.1
+      },
+      "biomes": {
+        "mediterranean": 1.0,
+        "temperate": 0.35,
+        "arid_desert": 0.3
+      },
+      "land_use": {
+        "coastal_dune": 6.0,
+        "park": 3.0,
+        "roadside": 2.0,
+        "urban": 1.5,
+        "forest": 2.0,
+        "garden": 1.5,
+        "scrub": 1.2,
+        "orchard": 0.2,
+        "olive_grove": 0.1,
+        "plantation": 2.0
+      },
+      "notes": "Coastal dunes and sandy coastal plains (Lazio, Tuscany coast, Andalusia, Portugal, Turkey), parks, avenues (Rome), pine plantations for pine nuts."
+    },
+    "olive": {
+      "latin": "Olea europaea",
+      "kind": "broadleaf",
+      "crown_shape": "rounded_gnarled",
+      "native": [
+        "ES",
+        "PT",
+        "FR",
+        "IT",
+        "MT",
+        "SI",
+        "HR",
+        "BA",
+        "ME",
+        "AL",
+        "GR",
+        "MK",
+        "BG",
+        "TR",
+        "CY",
+        "SY",
+        "LB",
+        "IL",
+        "PS",
+        "JO",
+        "EG",
+        "LY",
+        "TN",
+        "DZ",
+        "MA",
+        "MC",
+        "SM",
+        "VA",
+        "GI",
+        "AD"
+      ],
+      "share_native": 0.15,
+      "planted": {
+        "US": 0.02,
+        "AU": 0.03,
+        "ZA": 0.02,
+        "CL": 0.04,
+        "AR": 0.03,
+        "PE": 0.02,
+        "IR": 0.02,
+        "SA": 0.02,
+        "NZ": 0.01
+      },
+      "share_elsewhere": 0.01,
+      "koppen": {
+        "Csa": 1.0,
+        "Csb": 0.7,
+        "BSk": 0.6,
+        "BSh": 0.55,
+        "BWh": 0.2,
+        "BWk": 0.2,
+        "Cfa": 0.2
+      },
+      "biomes": {
+        "mediterranean": 1.0,
+        "arid_desert": 0.5,
+        "temperate": 0.25
+      },
+      "land_use": {
+        "olive_grove": "exclusive",
+        "orchard": 4.0,
+        "scrub": 1.8,
+        "field_boundary": 1.5,
+        "garden": 1.5,
+        "urban": 0.8,
+        "forest": 0.4,
+        "riparian": 0.3,
+        "coastal_dune": 0.3
+      },
+      "notes": "Olive groves (OSM landuse=orchard + trees=olive_trees -> olive only), dry terraced slopes, gardens, village squares."
+    },
+    "eucalyptus": {
+      "latin": "Eucalyptus spp. (E. camaldulensis, E. globulus, E. grandis habit)",
+      "kind": "broadleaf",
+      "crown_shape": "open_irregular",
+      "native": [
+        "AU"
+      ],
+      "share_native": 0.55,
+      "planted": {
+        "PT": 0.2,
+        "ES": 0.1,
+        "ET": 0.25,
+        "ER": 0.15,
+        "RW": 0.12,
+        "BI": 0.1,
+        "KE": 0.08,
+        "UG": 0.06,
+        "TZ": 0.05,
+        "MG": 0.12,
+        "ZA": 0.08,
+        "ZW": 0.05,
+        "BR": 0.1,
+        "UY": 0.15,
+        "AR": 0.05,
+        "CL": 0.1,
+        "PE": 0.1,
+        "BO": 0.06,
+        "EC": 0.06,
+        "CO": 0.04,
+        "IN": 0.06,
+        "LK": 0.04,
+        "CN": 0.04,
+        "VN": 0.03,
+        "TH": 0.02,
+        "LA": 0.02,
+        "MA": 0.05,
+        "IL": 0.05,
+        "TN": 0.03,
+        "IT": 0.02,
+        "GR": 0.01,
+        "US": 0.02,
+        "MX": 0.03,
+        "PG": 0.05,
+        "TL": 0.1
+      },
+      "share_elsewhere": 0.01,
+      "koppen": {
+        "Af": 0.4,
+        "Am": 0.5,
+        "Aw": 0.8,
+        "BWh": 0.35,
+        "BWk": 0.2,
+        "BSh": 0.8,
+        "BSk": 0.5,
+        "Csa": 1.0,
+        "Csb": 1.0,
+        "Cwa": 0.9,
+        "Cwb": 1.0,
+        "Cfa": 0.9,
+        "Cfb": 0.8,
+        "Cfc": 0.2
+      },
+      "biomes": {
+        "mediterranean": 1.0,
+        "tropical_savanna": 1.0,
+        "arid_desert": 0.7,
+        "temperate": 0.7,
+        "tropical_rainforest": 0.4,
+        "wetland": 0.6,
+        "alpine": 0.2
+      },
+      "land_use": {
+        "plantation": 4.0,
+        "riparian": 4.0,
+        "forest": 1.5,
+        "roadside": 1.5,
+        "park": 1.2,
+        "urban": 1.0,
+        "orchard": 0.1,
+        "olive_grove": 0.05
+      },
+      "notes": "Native and dominant across Australia (river red gum along watercourses in arid / semi-arid AU; woodland and forest elsewhere). Widely planted: Iberian (Galicia, Portugal) and Ethiopian highland plantations, Brazil, Uruguay, South Africa, Indian highlands, California coast, Andes, East African highlands."
+    }
+  },
+  "generator": "tools/run_regional_trees_v1.py --species-table (rules from tools/regional_species_v1.py RULES)"
+}

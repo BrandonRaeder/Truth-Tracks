@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_XB35",
+  "title": "Northrop xb 35 (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/recovered/BlendSwap_XB35/recovered.blend",
+    "sha256": "32663dc97d9a1d057fae27b21c9185affa962d23d9dce4f0924405a1988d1c61"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/extracted/Northrop-xb35/xb35.blend",
+    "bytes": 8147796,
+    "archive_entry": "Northrop-xb35/xb35.blend",
+    "sha256": "e5609e84c64bf2d26b1a199c6bf7282a29e4a10d9b2578b076cc0236d5a7ee6c"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69319",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "0c3e607a58cbf5f461e0bf1da8c13de6e5c5b0797f911643fb952d5296d396b4"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/extracted/Northrop-xb35/Read-Me.txt",
+        "sha256": "750f9c2495c4ea8c978e1ab7e681c6742f25288527efa5f0ceb85e5e2ea9e35a"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_xb35.json",
+        "sha256": "c2ca083903638321b51cdf12fc4c580cff9ea711c4f6ea6fb14e2c7c93186501"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 52.4256,
+      "length": 16.1544
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.airandspaceforces.com/app/uploads/2025/11/0746_July1946_LR.pdf ; Air Force July1946 pp30-32:172ft span,53ft length,4000sqft wing area,162000lb normal gross weight,12000hp. NACA L5L27 figure3 provides wing turret stations. Heights and centerline fairing placement remain provisional."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile",
+        "aileronD",
+        "aileronG",
+        "antenne",
+        "antenne2",
+        "axeA",
+        "axeD",
+        "axeG",
+        "bulle",
+        "bulleA",
+        "caches",
+        "echappe",
+        "fuselage",
+        "intbulle",
+        "intbulleA",
+        "interieur",
+        "intverriere",
+        "intvitres",
+        "moteur1.001",
+        "moteur2.001",
+        "moteur3.001",
+        "moteur4.001",
+        "pito",
+        "porteA1",
+        "porteA2",
+        "porteA3",
+        "porteD1",
+        "porteD2",
+        "porteD3",
+        "porteD4",
+        "porteG1",
+        "porteG2",
+        "porteG3",
+        "porteG4",
+        "prises",
+        "roueA",
+        "roueD",
+        "roueG",
+        "rudderDB",
+        "rudderDH",
+        "rudderGB",
+        "rudderGH",
+        "tours",
+        "tourvitre",
+        "trous",
+        "verriere",
+        "vitres",
+        "voletD",
+        "voletG",
+        "TT_UpperWingFairing_-1",
+        "TT_LowerWingFairing_-1",
+        "TT_UpperWingFairing_1",
+        "TT_LowerWingFairing_1",
+        "TT_UpperCenterFairing",
+        "TT_LowerCenterFairing"
+      ]
+    },
+    {
+      "role": "Engine1Propeller1",
+      "motion": "rotor",
+      "objects": [
+        "helice"
+      ],
+      "pivot_source": [
+        6.480999946594238,
+        -9.223999977111816,
+        1.1260000467300415
+      ],
+      "axis_flu": [
+        -0.9702957272529602,
+        3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+    },
+    {
+      "role": "Engine1Propeller2",
+      "motion": "rotor",
+      "objects": [
+        "helice.004"
+      ],
+      "pivot_source": [
+        6.119991779327393,
+        -9.223999977111816,
+        1.035990595817566
+      ],
+      "axis_flu": [
+        -0.9702957272529602,
+        3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+    },
+    {
+      "role": "Engine2Propeller1",
+      "motion": "rotor",
+      "objects": [
+        "helice.001"
+      ],
+      "pivot_source": [
+        5.646999835968018,
+        -3.875999927520752,
+        1.149999976158142
+      ],
+      "axis_flu": [
+        -0.9702957272529602,
+        3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+    },
+    {
+      "role": "Engine2Propeller2",
+      "motion": "rotor",
+      "objects": [
+        "helice.006"
+      ],
+      "pivot_source": [
+        5.219614028930664,
+        -3.875999927520752,
+        1.0434406995773315
+      ],
+      "axis_flu": [
+        -0.9702957272529602,
+        3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+    },
+    {
+      "role": "Engine3Propeller1",
+      "motion": "rotor",
+      "objects": [
+        "helice.002"
+      ],
+      "pivot_source": [
+        5.646999835968018,
+        3.875999927520752,
+        1.149999976158142
+      ],
+      "axis_flu": [
+        -0.9702957272529602,
+        3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+    },
+    {
+      "role": "Engine3Propeller2",
+      "motion": "rotor",
+      "objects": [
+        "helice.007"
+      ],
+      "pivot_source": [
+        5.219614028930664,
+        3.875999927520752,
+        1.0434406995773315
+      ],
+      "axis_flu": [
+        -0.9702957272529602,
+        3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+    },
+    {
+      "role": "Engine4Propeller1",
+      "motion": "rotor",
+      "objects": [
+        "helice.003"
+      ],
+      "pivot_source": [
+        6.480999946594238,
+        9.223999977111816,
+        1.1260000467300415
+      ],
+      "axis_flu": [
+        -0.9702957272529602,
+        3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+    },
+    {
+      "role": "Engine4Propeller2",
+      "motion": "rotor",
+      "objects": [
+        "helice.005"
+      ],
+      "pivot_source": [
+        6.119991779327393,
+        9.223999977111816,
+        1.035990595817566
+      ],
+      "axis_flu": [
+        -0.9702957272529602,
+        3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        0.58,
+        0.6,
+        0.62
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/legacy_migration_e5609e84c64bf2d26b1a/Textures/49d06dd947866fbe309a.png",
+        "sha256": "49d06dd947866fbe309a424e01131d60b8c5cf36dd7d6725cfd5308a9e11d950"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_8": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_29": {
+      "base_color": [
+        0.58,
+        0.6,
+        0.62
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_ReconstructedFairings": {
+      "base_color": [
+        0.58,
+        0.6,
+        0.62
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "echappe": "TT_Original_DarkMetal",
+    "helice": "TT_Original_DarkMetal",
+    "helice.001": "TT_Original_DarkMetal",
+    "helice.002": "TT_Original_DarkMetal",
+    "helice.003": "TT_Original_DarkMetal",
+    "helice.004": "TT_Original_DarkMetal",
+    "helice.005": "TT_Original_DarkMetal",
+    "helice.006": "TT_Original_DarkMetal",
+    "helice.007": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static flight configuration with eight independently rotating four-bladed propellers. Six reconstructed static fairings; four wing positions based on original NACA drawing, two centerline positions approximate. No weapons simulation or historical fit claim.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Replace unrecoverable turret mesh with six original approximate static fairings; four wing stations follow NACA drawing, centerline placement provisional.",
+    "Align eight propeller meshes in four coaxial pairs and restore15ft4in swept diameters without stretching airframe."
+  ],
+  "recovery_authoring": {
+    "file": "reports/xb35_recovery_authoring.json",
+    "sha256": "648e84f891023777159b0e1be0619ce6fb1d6006d91d4bef70c99aa23a9329a5"
+  }
+}

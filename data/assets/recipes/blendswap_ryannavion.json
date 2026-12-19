@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_RyanNavion",
+  "title": "Ryan Navion family (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/ryan_navion/flight.blend",
+    "sha256": "209b65936d787080095c0184145f7fe55fa60dd910c394c97f0c186194df7f7f"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/0f75b036c1c536d69f0f/extracted/Ryan-Navion/navion.blend",
+    "bytes": 15625016,
+    "sha256": "d5918d656b887458a85a6f298411f2e9a82293f3557dced079819ef852c7254b",
+    "archive_entry": "Ryan-Navion/navion.blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "source_url": "https://blendswap.com/blend/8383",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/ryan_primary_evidence/asset_page.html",
+        "sha256": "a74d726d26beed1c9ad53e15e89e98bcd3d348ed1f682c65cf7b18189dc1d2f4"
+      },
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/license_mapping.html",
+        "sha256": "01eae688fec5b89738bb719285583175cc4d64b2c8eec22b07e60f76579daeea"
+      },
+      {
+        "file": "Saved/AssetReview/ryan_primary_evidence/cc0_legalcode.html",
+        "sha256": "b43732f4c1463b087cf10d4daf8d8766514b2bf8f21bc5ef50905f95be227726"
+      },
+      {
+        "file": "Saved/AssetReview/downloads/0f75b036c1c536d69f0f/extracted/Ryan-Navion/Read-Me.txt",
+        "sha256": "e926f92600c53556f591aaa1ec8f4915bf8777cd9c08cd756fdf06aae3e3beca"
+      },
+      {
+        "file": "reports/ryan_navion_authoring.json",
+        "sha256": "4c9bb0dca876932d06b357d015266f41980b071ba12a88e6091fefb65ab5a774"
+      },
+      {
+        "file": "reports/ryan_family_primary_references.json",
+        "sha256": "89a72555afb5d0a0ff39a206ba2ff1703b28e3fbaab9fa36ee94e4b669dd3705"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_ryannavion.json",
+        "sha256": "f205ff2771d3061c67f0ed4f2555c1aa0d00009438c90f65b686c0e63d79d0c1"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Selected independent asset-page CC0 mesh declaration,whose CC0 key maps explicitly to1.0 in published platform documentation. Original GPL Read-Me retained as provenance,not relicensed or imported. Separately credited Samailet livery and all publisher bitmaps/scripts omitted. This is not a blanket inference for versionless CC-BY assets."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 10.1854
+    },
+    "dimension_reference_objects": [
+      "ailes"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Navion-family wingspan33ft5in (10.1854m) from retained NTSB docket specification attachment; a specific1947owner publishes33ft4.5in. Explicit source ailes wing geometry anchors uniform scale; optional source tip tanks remain outside that aerodynamic reference. Full source length remains within5percent of family length. Full height and tip-tank variant remain uncalibrated; no manufacturer CAD claim."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "airconditioner",
+        "airconditioner.001",
+        "antenne",
+        "axeA",
+        "axeB",
+        "axeC",
+        "axeD",
+        "axeDB",
+        "axeDH",
+        "axeE",
+        "axeGB",
+        "axeGH",
+        "barrecanope",
+        "Base",
+        "Base.001",
+        "Base.002",
+        "Base.003",
+        "bougies",
+        "boulons",
+        "cables",
+        "caches",
+        "canope",
+        "capotD",
+        "capotG",
+        "carter",
+        "ceniceros",
+        "ceniceros.001",
+        "direction",
+        "echappes",
+        "entrevitres",
+        "fuselage",
+        "grille",
+        "huile",
+        "intbarrecanope",
+        "intcanope",
+        "intcapotD",
+        "intcapotG",
+        "intentrevitres",
+        "interieur",
+        "inttour",
+        "inttourbarre",
+        "intverriere",
+        "intvitres",
+        "lampederive",
+        "lampedir",
+        "lampegreen",
+        "lampered",
+        "LeftBrakeLine",
+        "LeftVisor",
+        "Lever_01",
+        "Lever_01.001",
+        "Lever_01.002",
+        "Lever_01.003",
+        "lightWheelleft",
+        "lightWheelright",
+        "pattes",
+        "pistons",
+        "poignees",
+        "poignees_dessus",
+        "porteAD",
+        "porteAG",
+        "porteD",
+        "porteG",
+        "profondeur",
+        "RightBrakeLine",
+        "RightVisor",
+        "rondelles",
+        "roueA",
+        "roueD",
+        "roueG",
+        "Seat",
+        "Seat.001",
+        "Seat.002",
+        "Seat.003",
+        "support.005",
+        "tank",
+        "tiges",
+        "trimdir",
+        "trimprofD",
+        "trimprofG",
+        "trous",
+        "troutrimprofD",
+        "troutrimprofG",
+        "verriere",
+        "VHF-antena",
+        "visses.001",
+        "vitres",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -4.045486211776733,
+        1.6742363801618848e-08,
+        -0.05778999501758808
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "materials": {
+    "Navion_Finish_0": {
+      "base_color": [
+        0.7,
+        0.73,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Navion_Finish_1": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Navion_Finish_2": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Navion_Finish_3": {
+      "base_color": [
+        0.1,
+        0.16,
+        0.19
+      ],
+      "metallic": 0.05,
+      "roughness": 0.09,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Navion_Finish_4": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Navion_Finish_5": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed source gear down; bounded low-speed inspection flight only. Coarse cabin retained; no takeoff/landing,gear retraction,manufacturer handling or cockpit-system simulation.",
+  "changes": [
+    "All publisher bitmaps/scripts and separately credited Samailet livery omitted. Detailed instrument layers omitted. Own unmarked scalar finish and explicit glass materials.",
+    "Original selected indexed geometry and per-corner UV/material binding preserved; geometric propeller axis fitted from spinner cross-sections.",
+    "Uniform selected-wing SI normalization; full visual tip-tank envelope retained separately. Full length within5percent of family length; full height remains uncalibrated.",
+    "Closed source right maintenance cowl by one proper rigid90degree transform fitted to the mirrored closed left source panel; inner source skin offset retained."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "reference_envelope_checked": false,
+    "selected_wing_span_verified": true,
+    "full_visual_dimensions_m": [
+      8.621050387800645,
+      10.64732155570448,
+      2.8657164533336443
+    ],
+    "reference_length_error_fraction": 0.022323592140290893,
+    "full_height_calibrated": false,
+    "fixed_gear_down": true,
+    "default_scene_allowed": false
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 10.1854,
+    "basis": "Navion-family wingspan33ft5in (10.1854m) from retained NTSB docket specification attachment; a specific1947owner publishes33ft4.5in. Explicit source ailes wing geometry anchors uniform scale; optional source tip tanks remain outside that aerodynamic reference. Full source length remains within5percent of family length. Full height and tip-tank variant remain uncalibrated; no manufacturer CAD claim."
+  }
+}

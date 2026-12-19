@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "purpose": "Geographic benchmark inputs only. All scenes use the ordinary GPS preparation pipeline; no location-specific generation rules.",
+  "defaults": {"radius_m":600,"context_radius_km":10,"feature_radius_km":3,"tree_spacing_m":12},
+  "locations": [
+    {"name":"demo_melakwa","label":"Lake Melakwa, Washington","biome":"montane forest and lake","latitude":47.450093,"longitude":-121.468619,"utc":"2026-07-20T20:00:00Z"},
+    {"name":"demo_serengeti","label":"Seronera plains, Tanzania","biome":"savannah","latitude":-2.45,"longitude":34.85,"utc":"2026-07-20T12:00:00Z"},
+    {"name":"demo_la_digue","label":"Anse Source d'Argent, Seychelles","biome":"tropical island","latitude":-4.3675,"longitude":55.82666,"utc":"2026-07-20T10:00:00Z"},
+    {"name":"demo_corcovado","label":"Corcovado, Costa Rica","biome":"tropical rainforest","latitude":8.49,"longitude":-83.597,"utc":"2026-07-20T18:00:00Z"},
+    {"name":"demo_teide","label":"Teide, Tenerife","biome":"volcanic terrain","latitude":28.272,"longitude":-16.642,"utc":"2026-07-20T14:00:00Z"},
+    {"name":"demo_aletsch","label":"Aletsch Glacier, Switzerland","biome":"glacier","latitude":46.449,"longitude":8.052,"utc":"2026-07-20T12:00:00Z"},
+    {"name":"demo_big_cypress","label":"Big Cypress, Florida","biome":"swamp and wetland","latitude":26.0,"longitude":-81.03,"utc":"2026-07-20T18:00:00Z"},
+    {"name":"demo_sossusvlei","label":"Sossusvlei, Namibia","biome":"sand desert","latitude":-24.727,"longitude":15.342,"utc":"2026-07-20T12:00:00Z"},
+    {"name":"demo_konza","label":"Konza Prairie, Kansas","biome":"temperate grassland","latitude":39.084,"longitude":-96.60,"utc":"2026-07-20T19:00:00Z"},
+    {"name":"demo_hoh","label":"Hoh valley, Washington","biome":"temperate rainforest","latitude":47.859,"longitude":-123.935,"utc":"2026-07-20T20:00:00Z"}
+  ]
+}

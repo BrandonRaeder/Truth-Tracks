@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Predator",
+  "title": "MQ-1B Predator (original static cruise finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/surface_repairs/BlendSwap_Predator/length_corrected.blend",
+    "sha256": "1fba8062663adb17321a760dab6589e68f16154a6634d79bd804575b22c23093"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/3e20ad0fba0dcd57c5fe/source.blend",
+    "sha256": "3e20ad0fba0dcd57c5fe4eb5d11d8914ede9c0e48da942c8717fb490ffad60c2",
+    "bytes": 3583740,
+    "archive_entry": "MQ-1B Predator.blend"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/24443",
+    "author": "panko10",
+    "evidence": [
+      {
+        "file": "data/assets/rights_reviews/blendswap_predator_source_binding.json",
+        "sha256": "a7de6f7778f1e00a2faeac0ef7221a96c1a0baa0010c69fd2896783ede8b55ea"
+      },
+      {
+        "file": "reports/predator_panko_cruise_authoring.json",
+        "sha256": "dd32e6c3340baba218bd99b7138ae9af1fb4e5af17fe41abe321bbb0147d6649"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_predator.json",
+        "sha256": "cea228ef13b68ba24b8e6f6e98174a22004e9bdee21956f99bedb3074dae5857"
+      },
+      {
+        "file": "reports/blendswap_predator_surface_length_authoring.json",
+        "sha256": "3b184af0ba0a7fe97ae4ec76413b9623edd816dd61a25165dde78f61cd434319"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current individual creator grant/file binding selected; source images/scripts omitted. Fan-art/non-copyright-rights limitations and changes recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 14.8,
+      "length": 8.22
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.holloman.af.mil/Portals/101/Environmental%20documents/DTIC_a635485%20%20FEA%20MQ-1%20MQ-9%202nd%20FTU%20HAFB.pdf?ver=2017-07-25-165248-317 ; USAF Holloman2008 MQ1/MQ9 area-development assessment lists older MQ1 span14.8m,length8.22m. The USAF September2015 factsheet instead lists55ft/16.8m span; do not conflate these configurations. Source accepted as older-span family approximation,not an identified serial."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Antenas",
+        "B1",
+        "Engines",
+        "Eyeball.camera",
+        "Flaps.1",
+        "Radar"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "Propelers"
+      ],
+      "pivot_source": [
+        0.000676697406315793,
+        3.1136662297543265,
+        0.19741398416449718
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Centroid of the balanced source pusher blade/spinner assembly in frozen source-world coordinates; visual pivot, not manufacturer propeller CAD."
+    }
+  ],
+  "materials": {
+    "TT_Original_Paint": {
+      "base_color": [
+        0.52,
+        0.56,
+        0.59
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Window": {
+      "base_color": [
+        0.018,
+        0.03,
+        0.045
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Dark": {
+      "base_color": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Static cruise exterior; fixed source controls and stores omitted. Important propellers separated; no retracting gear,cockpit,landing or weapons simulation. Harrier has forward flight only.",
+  "changes": [
+    "Explicit cruise gear/store/interior omissions; fixed source airframe and control surfaces retained.",
+    "Original unmarked scalar paint with opaque glossy windows; all source images/shaders/scripts omitted.",
+    "Source propeller retained as separate visual articulation.",
+    "Explicit source-forward proportion correction byfactor1.0442612787000414 before uniform span/SI normalization to the already reviewed length/span reference. Rotor pivot adjusted with the airframe; local shape remains approximate."
+  ]
+}

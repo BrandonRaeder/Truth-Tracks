@@ -1,0 +1,41 @@
+{
+  "id": "caudrong3_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 6.832062275395568,
+  "wing_span_m": 13.260000000000002,
+  "wing_area_m2": 27,
+  "mass_kg": 650,
+  "inertia_kg_m2": [
+    2285.7588000000005,
+    910.2029612302238,
+    3036.163673168713
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06109938746080214,
+  "nominal_speed_mps": 25,
+  "accepted_speed_range_mps": [
+    21,
+    30
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Caudron G.3-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from Museum-family span13.26m used as an approximate size anchor; source height/gear pose is not calibrated. Detailed variant and historical speed are unverified.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.055,
+  "propulsion": "power_prior",
+  "power_w": 60000,
+  "propulsive_efficiency": 0.8
+}

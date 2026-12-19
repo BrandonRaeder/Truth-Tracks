@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "asset": "Dassault-Breguet Super Etendard",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/source.zip",
+    "sha256": "35215f27bbedb191ff8d263b96e2ad969ee3fc7e0da8963032e0c78768a04944",
+    "bytes": 2496575
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/extracted/Super-Etendard/super-etendard.blend",
+    "bytes": 4402204,
+    "archive_entry": "Super-Etendard/super-etendard.blend",
+    "sha256": "5c0ddb3bd4333f217bbcd383d9e39b02c1991ddae135316af4a0e6d1b8049b27"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69724",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "f1e31cce6f4a6e810cb472a6e6046c9d004779955608ae89b093b9b7cbc3f09d"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/extracted/Super-Etendard/Read-Me.txt",
+      "sha256": "b12d8a88fa837ac88022a9c6dcec56368728707fcf20eccd33bcdf95fe7e8b9f"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected mesh author BARANGER matches archive independent grant. Source paint credits another contributor and is omitted; all source images replaced by original scalar finishes. Instrument layer2 excluded."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "ailettes",
+    "ajouts",
+    "antennes",
+    "attacheD",
+    "attacheG",
+    "attaches",
+    "axeAB",
+    "axeAC",
+    "axeAD",
+    "axeAH",
+    "axeD",
+    "axeDB",
+    "axeDC",
+    "axeDD",
+    "axeG",
+    "axeGB",
+    "axeGC",
+    "axeGD",
+    "boutaileD",
+    "boutaileG",
+    "boutslatD",
+    "boutslatG",
+    "caches",
+    "canopy",
+    "capot1",
+    "capot2",
+    "crosse",
+    "direction",
+    "freinD",
+    "freinD2",
+    "freinG",
+    "freinG2",
+    "fuselage",
+    "guns",
+    "intcanopy",
+    "interieur",
+    "inttour",
+    "inttourcanopy",
+    "intvitres",
+    "porteA1",
+    "porteA2",
+    "porteA3",
+    "porteD1",
+    "porteD2",
+    "porteG1",
+    "porteG2",
+    "probe",
+    "profondeurD",
+    "profondeurG",
+    "roueA",
+    "roueD",
+    "roueG",
+    "seat",
+    "slatD",
+    "slatG",
+    "tourcanopy",
+    "trous",
+    "vitres",
+    "voletavantD",
+    "voletavantG",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/legacy_migration_5c0ddb3bd4333f217bbc/Textures/593fcf70034f24625d00.png",
+      "sha256": "593fcf70034f24625d0056fcf1b42ec5ecb993d657909958dd904678825f14a7",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2011 and F-GTUX April 2012 printed on exterior paint; image omitted pending contributor grant."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/legacy_migration_5c0ddb3bd4333f217bbc/Textures/1425f9a1dd095168419f.png",
+      "sha256": "1425f9a1dd095168419fc3c69c19b429f03b52a8678efa21a7b4196e73f7c6f3",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2011 and F-GTUX April 2012 printed on exterior paint; image omitted pending contributor grant."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/legacy_migration_5c0ddb3bd4333f217bbc/Textures/57c54fe05bb67ec51e0d.png",
+      "sha256": "57c54fe05bb67ec51e0d5aad1dfb41e8dd20e446d816776fdc46be5e3f246946",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2011 and F-GTUX April 2012 printed on exterior paint; image omitted pending contributor grant."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

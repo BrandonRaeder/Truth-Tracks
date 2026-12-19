@@ -1,0 +1,1020 @@
+{
+ "generated_utc": "2026-10-20T17:21:17.984887+00:00",
+ "tool": "tools/fetch_surface_library_v3.py + tools/build_surface_library_v3.py",
+ "library": "data/assets/surfaces_v3/library_v3.json",
+ "attribution": "data/assets/surfaces_v3/ATTRIBUTION.md",
+ "contact_sheet": "reports/screenshots/progress/surface_library_v3.png",
+ "assets_total": 76,
+ "assets_new": 64,
+ "assets_reused_v1": 12,
+ "assets_per_class": {
+  "grass": 3,
+  "dry_grass": 3,
+  "forest_floor": 13,
+  "soil": 7,
+  "sand": 5,
+  "rock": 10,
+  "snow_ice": 4,
+  "gravel": 6,
+  "asphalt": 4,
+  "concrete": 4,
+  "paving": 4,
+  "mud_wetland": 3,
+  "crop_bare": 3,
+  "vineyard_orchard": 1,
+  "mangrove": 1,
+  "quarry": 1,
+  "salt_pan": 1,
+  "golf": 1,
+  "macro_variation": 2
+ },
+ "files_new": 342,
+ "download_bytes": 3509378848,
+ "bytes_on_disk_new": 3309621765,
+ "budget_bytes": 4294967296,
+ "coverage_matrix": {
+  "tropical_rainforest": {
+   "grass": "biome",
+   "dry_grass": "parent:tropical_savanna",
+   "forest_floor": "biome",
+   "soil": "biome",
+   "sand": "biome",
+   "rock": "biome",
+   "snow_ice": "parent:temperate",
+   "gravel": "biome",
+   "asphalt": "parent:tropical_savanna",
+   "concrete": "parent:mediterranean",
+   "paving": "parent:mediterranean",
+   "mud_wetland": "biome",
+   "crop_green": "parent:tropical_savanna",
+   "crop_bare": "biome",
+   "pasture": "biome",
+   "special:paddy": "biome",
+   "special:vineyard": "parent:mediterranean",
+   "special:orchard": "parent:mediterranean",
+   "special:tea_plantation": "biome",
+   "special:palm_plantation": "biome",
+   "special:salt_pan": "parent:temperate",
+   "special:quarry": "parent:temperate",
+   "special:golf": "parent:temperate",
+   "special:cemetery": "parent:temperate",
+   "special:airfield": "parent:temperate",
+   "special:mangrove": "biome",
+   "special:bog": "parent:temperate",
+   "special:tundra": "parent:temperate"
+  },
+  "tropical_savanna": {
+   "grass": "biome",
+   "dry_grass": "biome",
+   "forest_floor": "biome",
+   "soil": "biome",
+   "sand": "biome",
+   "rock": "biome",
+   "snow_ice": "parent:temperate",
+   "gravel": "biome",
+   "asphalt": "biome",
+   "concrete": "parent:mediterranean",
+   "paving": "parent:mediterranean",
+   "mud_wetland": "parent:temperate",
+   "crop_green": "biome",
+   "crop_bare": "biome",
+   "pasture": "biome",
+   "special:paddy": "biome",
+   "special:vineyard": "parent:mediterranean",
+   "special:orchard": "parent:mediterranean",
+   "special:tea_plantation": "parent:temperate",
+   "special:palm_plantation": "parent:temperate",
+   "special:salt_pan": "parent:temperate",
+   "special:quarry": "parent:temperate",
+   "special:golf": "parent:temperate",
+   "special:cemetery": "parent:temperate",
+   "special:airfield": "parent:temperate",
+   "special:mangrove": "parent:temperate",
+   "special:bog": "parent:temperate",
+   "special:tundra": "parent:temperate"
+  },
+  "arid_desert": {
+   "grass": "biome",
+   "dry_grass": "biome",
+   "forest_floor": "parent:mediterranean",
+   "soil": "biome",
+   "sand": "biome",
+   "rock": "biome",
+   "snow_ice": "parent:temperate",
+   "gravel": "biome",
+   "asphalt": "biome",
+   "concrete": "biome",
+   "paving": "parent:mediterranean",
+   "mud_wetland": "biome",
+   "crop_green": "biome",
+   "crop_bare": "biome",
+   "pasture": "biome",
+   "special:paddy": "parent:temperate",
+   "special:vineyard": "biome",
+   "special:orchard": "parent:mediterranean",
+   "special:tea_plantation": "parent:temperate",
+   "special:palm_plantation": "parent:temperate",
+   "special:salt_pan": "biome",
+   "special:quarry": "parent:temperate",
+   "special:golf": "parent:temperate",
+   "special:cemetery": "parent:temperate",
+   "special:airfield": "parent:temperate",
+   "special:mangrove": "parent:temperate",
+   "special:bog": "parent:temperate",
+   "special:tundra": "parent:temperate"
+  },
+  "mediterranean": {
+   "grass": "biome",
+   "dry_grass": "biome",
+   "forest_floor": "biome",
+   "soil": "biome",
+   "sand": "biome",
+   "rock": "biome",
+   "snow_ice": "parent:temperate",
+   "gravel": "biome",
+   "asphalt": "biome",
+   "concrete": "biome",
+   "paving": "biome",
+   "mud_wetland": "parent:temperate",
+   "crop_green": "parent:temperate",
+   "crop_bare": "biome",
+   "pasture": "biome",
+   "special:paddy": "parent:temperate",
+   "special:vineyard": "biome",
+   "special:orchard": "biome",
+   "special:tea_plantation": "parent:temperate",
+   "special:palm_plantation": "parent:temperate",
+   "special:salt_pan": "parent:temperate",
+   "special:quarry": "parent:temperate",
+   "special:golf": "parent:temperate",
+   "special:cemetery": "parent:temperate",
+   "special:airfield": "parent:temperate",
+   "special:mangrove": "parent:temperate",
+   "special:bog": "parent:temperate",
+   "special:tundra": "parent:temperate"
+  },
+  "temperate": {
+   "grass": "biome",
+   "dry_grass": "biome",
+   "forest_floor": "biome",
+   "soil": "biome",
+   "sand": "biome",
+   "rock": "biome",
+   "snow_ice": "biome",
+   "gravel": "biome",
+   "asphalt": "biome",
+   "concrete": "biome",
+   "paving": "biome",
+   "mud_wetland": "biome",
+   "crop_green": "biome",
+   "crop_bare": "biome",
+   "pasture": "biome",
+   "special:paddy": "biome",
+   "special:vineyard": "biome",
+   "special:orchard": "biome",
+   "special:tea_plantation": "biome",
+   "special:palm_plantation": "biome",
+   "special:salt_pan": "biome",
+   "special:quarry": "biome",
+   "special:golf": "biome",
+   "special:cemetery": "biome",
+   "special:airfield": "biome",
+   "special:mangrove": "biome",
+   "special:bog": "biome",
+   "special:tundra": "biome"
+  },
+  "boreal": {
+   "grass": "biome",
+   "dry_grass": "parent:temperate",
+   "forest_floor": "biome",
+   "soil": "biome",
+   "sand": "parent:temperate",
+   "rock": "biome",
+   "snow_ice": "biome",
+   "gravel": "biome",
+   "asphalt": "parent:temperate",
+   "concrete": "parent:temperate",
+   "paving": "parent:temperate",
+   "mud_wetland": "biome",
+   "crop_green": "parent:temperate",
+   "crop_bare": "biome",
+   "pasture": "biome",
+   "special:paddy": "parent:temperate",
+   "special:vineyard": "parent:temperate",
+   "special:orchard": "parent:temperate",
+   "special:tea_plantation": "parent:temperate",
+   "special:palm_plantation": "parent:temperate",
+   "special:salt_pan": "parent:temperate",
+   "special:quarry": "parent:temperate",
+   "special:golf": "parent:temperate",
+   "special:cemetery": "parent:temperate",
+   "special:airfield": "parent:temperate",
+   "special:mangrove": "parent:temperate",
+   "special:bog": "biome",
+   "special:tundra": "parent:temperate"
+  },
+  "arctic_tundra": {
+   "grass": "biome",
+   "dry_grass": "biome",
+   "forest_floor": "biome",
+   "soil": "biome",
+   "sand": "parent:temperate",
+   "rock": "biome",
+   "snow_ice": "biome",
+   "gravel": "biome",
+   "asphalt": "parent:temperate",
+   "concrete": "parent:temperate",
+   "paving": "parent:temperate",
+   "mud_wetland": "biome",
+   "crop_green": "parent:temperate",
+   "crop_bare": "parent:boreal",
+   "pasture": "biome",
+   "special:paddy": "parent:temperate",
+   "special:vineyard": "parent:temperate",
+   "special:orchard": "parent:temperate",
+   "special:tea_plantation": "parent:temperate",
+   "special:palm_plantation": "parent:temperate",
+   "special:salt_pan": "parent:temperate",
+   "special:quarry": "parent:temperate",
+   "special:golf": "parent:temperate",
+   "special:cemetery": "parent:temperate",
+   "special:airfield": "parent:temperate",
+   "special:mangrove": "parent:temperate",
+   "special:bog": "biome",
+   "special:tundra": "biome"
+  },
+  "alpine": {
+   "grass": "biome",
+   "dry_grass": "biome",
+   "forest_floor": "biome",
+   "soil": "biome",
+   "sand": "parent:temperate",
+   "rock": "biome",
+   "snow_ice": "biome",
+   "gravel": "biome",
+   "asphalt": "parent:temperate",
+   "concrete": "parent:temperate",
+   "paving": "parent:temperate",
+   "mud_wetland": "parent:boreal",
+   "crop_green": "parent:temperate",
+   "crop_bare": "parent:boreal",
+   "pasture": "biome",
+   "special:paddy": "parent:temperate",
+   "special:vineyard": "parent:temperate",
+   "special:orchard": "parent:temperate",
+   "special:tea_plantation": "parent:temperate",
+   "special:palm_plantation": "parent:temperate",
+   "special:salt_pan": "parent:temperate",
+   "special:quarry": "parent:temperate",
+   "special:golf": "parent:temperate",
+   "special:cemetery": "parent:temperate",
+   "special:airfield": "parent:temperate",
+   "special:mangrove": "parent:temperate",
+   "special:bog": "parent:boreal",
+   "special:tundra": "biome"
+  },
+  "wetland": {
+   "grass": "biome",
+   "dry_grass": "parent:temperate",
+   "forest_floor": "biome",
+   "soil": "biome",
+   "sand": "biome",
+   "rock": "biome",
+   "snow_ice": "parent:temperate",
+   "gravel": "biome",
+   "asphalt": "parent:temperate",
+   "concrete": "parent:temperate",
+   "paving": "parent:temperate",
+   "mud_wetland": "biome",
+   "crop_green": "parent:temperate",
+   "crop_bare": "parent:temperate",
+   "pasture": "biome",
+   "special:paddy": "biome",
+   "special:vineyard": "parent:temperate",
+   "special:orchard": "parent:temperate",
+   "special:tea_plantation": "parent:temperate",
+   "special:palm_plantation": "parent:temperate",
+   "special:salt_pan": "parent:temperate",
+   "special:quarry": "parent:temperate",
+   "special:golf": "parent:temperate",
+   "special:cemetery": "parent:temperate",
+   "special:airfield": "parent:temperate",
+   "special:mangrove": "biome",
+   "special:bog": "biome",
+   "special:tundra": "parent:temperate"
+  }
+ },
+ "biome_specific_entries_per_biome": {
+  "tropical_rainforest": 13,
+  "tropical_savanna": 12,
+  "arid_desert": 14,
+  "mediterranean": 14,
+  "temperate": 28,
+  "boreal": 10,
+  "arctic_tundra": 11,
+  "alpine": 9,
+  "wetland": 11
+ },
+ "albedo_flags": {
+  "forest_leaves_03": {
+   "flags": [
+    "very_high_contrast",
+    "baked_shadow_or_deep_occlusion",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.07215,
+    0.04683,
+    0.01845
+   ],
+   "warmth_r_over_b": 3.91,
+   "contrast_p95_p05": 28.73
+  },
+  "forrest_sand_01": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.23773,
+    0.16588,
+    0.10866
+   ],
+   "warmth_r_over_b": 2.188,
+   "contrast_p95_p05": 9.89
+  },
+  "mud_forest": {
+   "flags": [
+    "very_high_contrast",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.04355,
+    0.02204,
+    0.00764
+   ],
+   "warmth_r_over_b": 5.699,
+   "contrast_p95_p05": 12.65
+  },
+  "forest_leaves_04": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.24456,
+    0.13058,
+    0.05758
+   ],
+   "warmth_r_over_b": 4.247,
+   "contrast_p95_p05": 10.38
+  },
+  "burned_ground_01": {
+   "flags": [
+    "very_high_contrast",
+    "baked_shadow_or_deep_occlusion",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.16518,
+    0.12461,
+    0.08862
+   ],
+   "warmth_r_over_b": 1.864,
+   "contrast_p95_p05": 39.55
+  },
+  "coast_sand_03": {
+   "flags": [
+    "baked_shadow_or_deep_occlusion"
+   ],
+   "mean_linear_rgb": [
+    0.22514,
+    0.19664,
+    0.14353
+   ],
+   "warmth_r_over_b": 1.569,
+   "contrast_p95_p05": 8.54
+  },
+  "tiger_rock": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.1813,
+    0.09694,
+    0.05897
+   ],
+   "warmth_r_over_b": 3.074,
+   "contrast_p95_p05": 8.68
+  },
+  "dark_rock": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.01554,
+    0.01171,
+    0.00891
+   ],
+   "warmth_r_over_b": 1.745,
+   "contrast_p95_p05": 2.69
+  },
+  "cliff_side": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.21372,
+    0.09214,
+    0.03376
+   ],
+   "warmth_r_over_b": 6.33,
+   "contrast_p95_p05": 5.2
+  },
+  "marble_rock_01": {
+   "flags": [
+    "baked_shadow_or_deep_occlusion",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.33625,
+    0.27686,
+    0.21103
+   ],
+   "warmth_r_over_b": 1.593,
+   "contrast_p95_p05": 8.38
+  },
+  "lichen_rock": {
+   "flags": [
+    "very_high_contrast",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.07105,
+    0.0574,
+    0.04118
+   ],
+   "warmth_r_over_b": 1.725,
+   "contrast_p95_p05": 23.75
+  },
+  "mossy_rock": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.1686,
+    0.16079,
+    0.10444
+   ],
+   "warmth_r_over_b": 1.614,
+   "contrast_p95_p05": 7.35
+  },
+  "snow_04": {
+   "flags": [
+    "very_high_contrast",
+    "baked_shadow_or_deep_occlusion",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.38338,
+    0.38015,
+    0.37277
+   ],
+   "warmth_r_over_b": 1.028,
+   "contrast_p95_p05": 28.27
+  },
+  "coral_gravel": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.29422,
+    0.17931,
+    0.11183
+   ],
+   "warmth_r_over_b": 2.631,
+   "contrast_p95_p05": 10.51
+  },
+  "gravel_embedded_concrete": {
+   "flags": [
+    "warm_colour_cast_neutralise"
+   ],
+   "mean_linear_rgb": [
+    0.31498,
+    0.28802,
+    0.24416
+   ],
+   "warmth_r_over_b": 1.29,
+   "contrast_p95_p05": 3.98
+  },
+  "concrete_floor_03": {
+   "flags": [
+    "warm_colour_cast_neutralise"
+   ],
+   "mean_linear_rgb": [
+    0.28121,
+    0.20532,
+    0.14939
+   ],
+   "warmth_r_over_b": 1.882,
+   "contrast_p95_p05": 3.31
+  },
+  "cracked_concrete": {
+   "flags": [
+    "warm_colour_cast_neutralise"
+   ],
+   "mean_linear_rgb": [
+    0.19468,
+    0.14759,
+    0.10148
+   ],
+   "warmth_r_over_b": 1.918,
+   "contrast_p95_p05": 2.85
+  },
+  "concrete_tiles_02": {
+   "flags": [
+    "warm_colour_cast_neutralise"
+   ],
+   "mean_linear_rgb": [
+    0.1392,
+    0.12743,
+    0.11096
+   ],
+   "warmth_r_over_b": 1.254,
+   "contrast_p95_p05": 2.37
+  },
+  "interlocking_concrete_pavers": {
+   "flags": [
+    "warm_colour_cast_neutralise"
+   ],
+   "mean_linear_rgb": [
+    0.14417,
+    0.08262,
+    0.04673
+   ],
+   "warmth_r_over_b": 3.085,
+   "contrast_p95_p05": 2.32
+  },
+  "herringbone_brick_02": {
+   "flags": [
+    "very_high_contrast",
+    "baked_shadow_or_deep_occlusion",
+    "warm_colour_cast_neutralise"
+   ],
+   "mean_linear_rgb": [
+    0.23408,
+    0.1768,
+    0.11242
+   ],
+   "warmth_r_over_b": 2.082,
+   "contrast_p95_p05": 13.79
+  },
+  "cobblestone_pavement": {
+   "flags": [
+    "warm_colour_cast_neutralise"
+   ],
+   "mean_linear_rgb": [
+    0.15345,
+    0.12839,
+    0.10113
+   ],
+   "warmth_r_over_b": 1.517,
+   "contrast_p95_p05": 2.47
+  },
+  "brown_mud_03": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.09498,
+    0.0743,
+    0.0487
+   ],
+   "warmth_r_over_b": 1.95,
+   "contrast_p95_p05": 7.28
+  },
+  "Ground106": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.194,
+    0.13037,
+    0.06904
+   ],
+   "warmth_r_over_b": 2.81,
+   "contrast_p95_p05": 5.35
+  },
+  "coral_mud_01": {
+   "flags": [
+    "baked_shadow_or_deep_occlusion",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.42901,
+    0.3031,
+    0.18493
+   ],
+   "warmth_r_over_b": 2.32,
+   "contrast_p95_p05": 9.06
+  },
+  "farm_furrows": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.11191,
+    0.07509,
+    0.03509
+   ],
+   "warmth_r_over_b": 3.19,
+   "contrast_p95_p05": 4.02
+  },
+  "rocks_ground_09": {
+   "flags": [
+    "very_high_contrast",
+    "baked_shadow_or_deep_occlusion",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.24,
+    0.20644,
+    0.17545
+   ],
+   "warmth_r_over_b": 1.368,
+   "contrast_p95_p05": 19.97
+  },
+  "dirt_aerial_03": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.19539,
+    0.12768,
+    0.07785
+   ],
+   "warmth_r_over_b": 2.51,
+   "contrast_p95_p05": 1.9
+  },
+  "concrete_floor_01": {
+   "flags": [
+    "warm_colour_cast_neutralise"
+   ],
+   "mean_linear_rgb": [
+    0.19794,
+    0.16244,
+    0.11099
+   ],
+   "warmth_r_over_b": 1.783,
+   "contrast_p95_p05": 5.06
+  },
+  "brown_mud_dry": {
+   "flags": [
+    "very_high_contrast",
+    "baked_shadow_or_deep_occlusion",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.19892,
+    0.12485,
+    0.05928
+   ],
+   "warmth_r_over_b": 3.356,
+   "contrast_p95_p05": 14.99
+  },
+  "rock_face_03": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.23414,
+    0.14628,
+    0.08417
+   ],
+   "warmth_r_over_b": 2.782,
+   "contrast_p95_p05": 3.07
+  },
+  "leaves_forest_ground": {
+   "flags": [
+    "very_high_contrast",
+    "baked_shadow_or_deep_occlusion",
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.20139,
+    0.1197,
+    0.04618
+   ],
+   "warmth_r_over_b": 4.361,
+   "contrast_p95_p05": 19.0
+  },
+  "forest_leaves_02": {
+   "flags": [
+    "macro_nonuniform_lighting_or_tint"
+   ],
+   "mean_linear_rgb": [
+    0.30008,
+    0.18112,
+    0.05918
+   ],
+   "warmth_r_over_b": 5.07,
+   "contrast_p95_p05": 8.33
+  }
+ },
+ "tile_size_assumed": [],
+ "procedural_not_scan": [
+  "Grass004",
+  "Gravel024",
+  "Grass001"
+ ],
+ "scatter_mesh_findings": {
+  "method": "Poly Haven public API https://api.polyhaven.com/assets?t=models (category hierarchy) checked 2026-10-18; ambientCG v2 API (Atlas type); targeted web checks for gaps. Quixel/Megascans/Fab-licensed content excluded (not an open licence). Nothing downloaded for meshes.",
+  "already_in_repo_polyhaven_models": [
+   "boulder_01",
+   "dead_tree_trunk",
+   "dead_tree_trunk_02",
+   "fern_02",
+   "fir_sapling",
+   "fir_sapling_medium",
+   "fir_tree_01",
+   "jacaranda_tree",
+   "pine_tree_01",
+   "rock_07",
+   "rock_09",
+   "rock_face_01",
+   "rock_face_02",
+   "shrub_02",
+   "shrub_04",
+   "tree_small_02"
+  ],
+  "polyhaven_models_by_biome_CC0": {
+   "tropical_rainforest": {
+    "trees": [
+     "island_tree_01",
+     "island_tree_02",
+     "island_tree_03 (coastal/tropical-ish)"
+    ],
+    "plants": [
+     "anthurium_botany_01",
+     "calathea_orbifolia_01",
+     "pachira_aquatica_01 (potted houseplant scans, usable as understory)",
+     "fern_02"
+    ],
+    "gap": "no palms, no rainforest canopy trees, no lianas, no buttress roots"
+   },
+   "tropical_savanna": {
+    "trees": [
+     "jacaranda_tree"
+    ],
+    "shrubs": [
+     "searsia_burchellii",
+     "searsia_lucida",
+     "wild_rooibos_bush"
+    ],
+    "rocks": [
+     "namaqualand_boulder_02..06",
+     "namaqualand_boulders_01",
+     "namaqualand_rocks_01",
+     "namaqualand_stones_01"
+    ],
+    "grass": [
+     "grass_medium_01",
+     "grass_medium_02"
+    ],
+    "gap": "no acacia/baobab, no tall tussock (C4) grass clumps"
+   },
+   "arid_desert": {
+    "trees": [
+     "quiver_tree_01",
+     "quiver_tree_02"
+    ],
+    "deadwood": [
+     "dead_quiver_trunk",
+     "dead_quiver_branch_01",
+     "dead_quiver_branch_02",
+     "dry_quiver_leaf"
+    ],
+    "succulents": [
+     "cheiridopsis_succulent",
+     "crystalline_iceplant",
+     "leipoldtia_schultzei",
+     "othonna_cerarioides"
+    ],
+    "shrubs": [
+     "didelta_spinosa",
+     "wild_rooibos_bush"
+    ],
+    "rocks": [
+     "namaqualand_* boulders/cliffs",
+     "sand_rocks_small_01"
+    ],
+    "gap": "no cacti (Americas), no date palm, no creosote/saltbush"
+   },
+   "mediterranean": {
+    "trees": [
+     "jacaranda_tree (ornamental)",
+     "pine_tree_01"
+    ],
+    "shrubs": [
+     "shrub_01..04",
+     "shrub_sorrel_01"
+    ],
+    "flowers": [
+     "flower_gazania",
+     "flower_ursinia",
+     "dandelion_01"
+    ],
+    "rocks": [
+     "rock_07",
+     "rock_09",
+     "coast_rocks_01..05"
+    ],
+    "gap": "no olive, cork/holm oak, cypress, maquis shrubs (rosemary/lavender), no vines"
+   },
+   "temperate": {
+    "trees": [
+     "tree_small_02"
+    ],
+    "shrubs": [
+     "shrub_01..04",
+     "nettle_plant"
+    ],
+    "groundcover": [
+     "grass_bermuda_01",
+     "grass_medium_01",
+     "grass_medium_02",
+     "weed_plant_02",
+     "celandine_01",
+     "dandelion_01",
+     "periwinkle_plant",
+     "moss_01"
+    ],
+    "deadwood": [
+     "dead_tree_trunk",
+     "dead_tree_trunk_02",
+     "tree_stump_01",
+     "tree_stump_02",
+     "dry_branches_medium_01",
+     "bark_debris_01",
+     "root_cluster_01",
+     "root_cluster_02",
+     "single_root"
+    ],
+    "rocks": [
+     "boulder_01",
+     "stone_01",
+     "rock_moss_set_01",
+     "rock_moss_set_02"
+    ],
+    "gap": "no mature broadleaf trees (oak/beech/maple/birch), no hedgerow species, no leaf-litter meshes (use ambientCG leaf atlases)"
+   },
+   "boreal": {
+    "trees": [
+     "fir_tree_01",
+     "pine_tree_01"
+    ],
+    "saplings": [
+     "fir_sapling",
+     "fir_sapling_medium",
+     "pine_sapling_medium",
+     "pine_sapling_small"
+    ],
+    "debris": [
+     "pine_roots",
+     "tree_stump_01/02"
+    ],
+    "rocks": [
+     "rock_moss_set_01",
+     "rock_moss_set_02"
+    ],
+    "gap": "no spruce/birch/larch variety, no blueberry/heather dwarf shrubs, no lichen mats"
+   },
+   "arctic_tundra": {
+    "groundcover": [
+     "moss_01"
+    ],
+    "rocks": [
+     "rock_moss_set_01/02",
+     "boulder_01"
+    ],
+    "gap": "no dwarf willow/birch, cotton grass, lichen cushions"
+   },
+   "alpine": {
+    "trees": [
+     "fir_tree_01",
+     "pine_tree_01 + saplings"
+    ],
+    "rocks": [
+     "mountainside",
+     "rock_face_01",
+     "rock_face_02",
+     "boulder_01"
+    ],
+    "gap": "no krummholz, alpine cushion plants, scree-pebble sets"
+   },
+   "wetland": {
+    "gap": "no reeds/cattails/sedges, no mangrove, no water lilies; repo already has original procedural cypress-like wetland trees (wetland_tree_catalog.json)"
+   }
+  },
+  "land_use_scatter": {
+   "crops_corn_wheat_rice": "Not on Poly Haven or ambientCG. Gap.",
+   "vines_orchard_trees": "Not on Poly Haven. Gap (orchard: generate with EZ-Tree; vines: none open/photoreal found).",
+   "fence_posts": "Poly Haven has only modular_chainlink_fence (CC0). Wooden posts/rails: author in-house as simple meshes using CC0 Poly Haven wood/bark textures (e.g. rough_wood, bark_brown_01).",
+   "hay_bales": "None found as open photoreal meshes. Author in-house (cylinder/box) using CC0 ambientCG ThatchedRoof00x material as the straw surface: https://ambientcg.com/list?q=ThatchedRoof",
+   "leaf_litter_grass_cards_CC0_no_login": "ambientCG Atlas assets (CC0, direct download): LeafSet001-030, Foliage001-008 (grass/weed strands), PineNeedles001, ShellSet001 - e.g. https://ambientcg.com/view?id=Foliage001 , https://ambientcg.com/view?id=LeafSet028 , https://ambientcg.com/view?id=PineNeedles001 . Use for grass-clump cards, rice/wheat proxy cards and leaf-litter decals."
+  }
+ },
+ "manual_download_suggestions": [
+  {
+   "what": "Procedural species trees (birch, oak, aspen, pine; orchard trees, acacia-like spreading crowns)",
+   "url": "https://eztree.dev",
+   "source_code": "https://github.com/dgreenheck/ez-tree",
+   "license": "MIT tool; generated GLB output is yours",
+   "login": false,
+   "why": "Fills mature broadleaf/boreal/orchard/savanna tree gaps without any closed licence; exports GLB + leaf PNG. Needs interactive web use, so user must run it."
+  },
+  {
+   "what": "CC0 scanned palm trunk (OrganicComputer/artbyorganic, 8k colour)",
+   "url": "https://sketchfab.com/3d-models/palm-tree-trunk-002-150k-faces-8k-color-tex-e8171642da514c93b524124c8aa434c9",
+   "license": "CC0 (as stated on page; verify the licence field before use)",
+   "login": true,
+   "why": "Only CC0 photoreal palm geometry found; tropical/palm_plantation gap. Sketchfab downloads require a login."
+  },
+  {
+   "what": "Sketchfab search, downloadable CC0 + CC-BY only: acacia",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=acacia&type=models",
+   "license": "CC0 / CC-BY 4.0 (per-asset attribution needed for CC-BY)",
+   "login": true,
+   "why": "Savanna signature tree missing from open libraries."
+  },
+  {
+   "what": "Sketchfab search (CC0/CC-BY, downloadable): reeds / cattail",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=reeds&type=models",
+   "license": "CC0 / CC-BY",
+   "login": true,
+   "why": "Wetland/bog edge vegetation gap."
+  },
+  {
+   "what": "Sketchfab search (CC0/CC-BY, downloadable): mangrove",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=mangrove&type=models",
+   "license": "CC0 / CC-BY",
+   "login": true,
+   "why": "special:mangrove needs prop roots; ground texture alone (roots + coral_mud_01) is not enough."
+  },
+  {
+   "what": "Sketchfab search (CC0/CC-BY, downloadable): corn / maize plant",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=corn+plant&type=models",
+   "license": "CC0 / CC-BY",
+   "login": true,
+   "why": "crop_green maize rows. Only open no-login option found is low-poly: https://opengameart.org/content/simple-corn-obj (CC0, placeholder quality)."
+  },
+  {
+   "what": "Sketchfab search (CC0/CC-BY, downloadable): wheat",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=wheat&type=models",
+   "license": "CC0 / CC-BY",
+   "login": true,
+   "why": "crop_green cereal fields. Note https://sketchfab.com/3d-models/wheat-8d2edddda3104aab8108dffa1bbab6b2 is CC-BY but stylised low-poly - not photoreal. Alternative: build wheat/rice cards from ambientCG Foliage atlases (CC0, no login)."
+  },
+  {
+   "what": "Sketchfab search (CC0/CC-BY, downloadable): rice plant",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=rice+plant&type=models",
+   "license": "CC0 / CC-BY",
+   "login": true,
+   "why": "special:paddy canopy."
+  },
+  {
+   "what": "Sketchfab search (CC0/CC-BY, downloadable): grapevine",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=grapevine&type=models",
+   "license": "CC0 / CC-BY",
+   "login": true,
+   "why": "special:vineyard rows (vines + trellis posts)."
+  },
+  {
+   "what": "Sketchfab search (CC0/CC-BY, downloadable): olive tree",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=olive+tree&type=models",
+   "license": "CC0 / CC-BY",
+   "login": true,
+   "why": "Mediterranean signature tree / orchard."
+  },
+  {
+   "what": "Sketchfab search (CC0/CC-BY, downloadable): hay bale",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=hay+bale&type=models",
+   "license": "CC0 / CC-BY",
+   "login": true,
+   "why": "Farm props; otherwise author in-house with ambientCG ThatchedRoof material."
+  },
+  {
+   "what": "Sketchfab search (CC0/CC-BY, downloadable): birch tree",
+   "url": "https://sketchfab.com/search?features=downloadable&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=322a749bcfa841b29dff1e8a1bb74b0b&q=birch+tree&type=models",
+   "license": "CC0 / CC-BY",
+   "login": true,
+   "why": "Boreal/tundra broadleaf gap (or generate via EZ-Tree)."
+  }
+ ],
+ "texture_gaps": [
+  "True black volcanic soil / black sand: no CC0 scan found; overlays.volcanic uses burned_ground_01, dark_rock and Gravel024 (procedural) as proxies - recolour with measured means.",
+  "Red desert dune with ripples at large scale: red_sand is trampled/footprinted; recolour dense_sand or ambientCG Ground093B (procedural dune) if needed.",
+  "Salt pan: no white salt-crust scan; mud_cracked_dry_riverbed_002 is a pale cracked proxy - set target_albedo 0.65.",
+  "Stubble / harvested cereal rows: none; crop_bare uses dry_mud_field_001 + withered_grass blend.",
+  "Crop canopy (crop_green): no ground texture represents rows of crops; uses lawn/sparse grass and should be paired with crop scatter meshes/cards.",
+  "Paddy: texture is wet mud only; water layer must come from the material (flooded flag)."
+ ]
+}

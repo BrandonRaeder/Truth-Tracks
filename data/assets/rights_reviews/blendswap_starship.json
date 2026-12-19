@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "asset": "Beechcraft StarShip One",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/source.zip",
+    "sha256": "aa0a91897da8fc44f4bff7dabf0710d068541b35c1cca8f09025171817f571de",
+    "bytes": 1977412
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/extracted/Starship/starship.blend",
+    "archive_entry": "Starship/starship.blend",
+    "bytes": 4654040,
+    "sha256": "0a75cfa80d1c340332aa0656fd74b3a0f78fdb971462edee703d11c85954a18a"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/70264",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "89a196f1d7e9a13f6e87782ee9c9dcb682d44ce63e088bc84d1f7ec0cf901a38"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/extracted/Starship/Read-Me.txt",
+      "sha256": "6465de5800617e7b88390aeaaa0d3616ddedcdfcfb5d2fa0aaee945e76b85e46"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC-BY-3.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC-BY-3.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent named-author archive CC0/CC-BY grant for exterior/basic cabin meshes. All detailed instrument layers excluded. No downloaded flight-model code reused."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "air",
+    "axeA",
+    "axeB",
+    "bolD",
+    "bolG",
+    "canardD",
+    "canardG",
+    "derives",
+    "directionD",
+    "directionG",
+    "fuselage",
+    "heliceD",
+    "heliceG",
+    "interieur",
+    "intporte",
+    "inttour",
+    "intvitres",
+    "moteurs",
+    "planchet",
+    "porte",
+    "porteAD1",
+    "porteAD2",
+    "porteAG1",
+    "porteAG2",
+    "porteD1",
+    "porteD2",
+    "porteD3",
+    "porteG1",
+    "porteG2",
+    "porteG3",
+    "profondeurD",
+    "profondeurG",
+    "roueA",
+    "roueD",
+    "roueG",
+    "separation",
+    "trainD1",
+    "trainD2",
+    "trainG1",
+    "trainG2",
+    "trous_1",
+    "trouscanardD",
+    "trouscanardG",
+    "vitres",
+    "voletDE",
+    "voletDI",
+    "voletGE",
+    "voletGI"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/legacy_migration_0a75cfa80d1c340332aa/Textures/4f954c6f5862875c51e1.png",
+      "sha256": "4f954c6f5862875c51e13722e6f6236598dcbd298c641843cbdc824bd3e7bcb7",
+      "reason": "Original scalar PBR replaces this source image; review: Source atlas actually inspected; use original scalar white/blue finish; all source images omitted."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/legacy_migration_0a75cfa80d1c340332aa/Textures/1f314c8dcc92be3acb3d.png",
+      "sha256": "1f314c8dcc92be3acb3d109fe801b7fd70b41124c898f755170f14ed8b166db8",
+      "reason": "Original scalar PBR replaces this source image; review: Source atlas actually inspected; use original scalar white/blue finish; all source images omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

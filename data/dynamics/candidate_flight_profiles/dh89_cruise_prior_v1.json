@@ -1,0 +1,41 @@
+{
+  "id": "dh89_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 10.53567353996895,
+  "wing_span_m": 14.6304,
+  "wing_area_m2": 31.58,
+  "mass_kg": 2500.0,
+  "inertia_kg_m2": [
+    10702.430208000003,
+    8325.031270560141,
+    18076.088404632137
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.05870294182209507,
+  "nominal_speed_mps": 55.0,
+  "accepted_speed_range_mps": [
+    46.0,
+    62.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured De Havilland DH 89 Dragon Rapide-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://heritage.baesystems.com/page/de-havilland-dh-89-dragon-rapide ; Height/length and ground-versus-level taildragger attitude are not established by this specification. Source reference pose,CG,ground handling and exact variant remain unverified; no vertical mesh compression inferred.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Retained reference subset contains the full selected main-wing lateral extrema. Span bound geometrically; aero area,CG/inertia and control derivatives remain scenario assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "power_prior",
+  "power_w": 298280.0,
+  "propulsive_efficiency": 0.8
+}

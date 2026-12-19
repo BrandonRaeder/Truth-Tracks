@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Me209",
+  "title": "Messerschmidtt Me 209 V1 (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/aircraft_configuration_repairs/Me209/flight.blend",
+    "sha256": "5ff0af58758e3c0acb72d161dcb01bd2d83249f42b02ee5468b50e0384be6bd4"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/4c0c012b6a57b99f6d88/source.blend",
+    "bytes": 9685536,
+    "sha256": "4c0c012b6a57b99f6d889597249781acf2154f5c84bac2aaf6912c751e5a0481",
+    "archive_entry": "Messerschmidtt Me 209 V1.blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/8760",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/configuration_propeller_geometry_inspection.json",
+        "sha256": "23ebfd6116c080811eeb079593f3d9854dc5042417f22268ff845f0d78399a12"
+      },
+      {
+        "file": "reports/configuration_propeller_primary_references.json",
+        "sha256": "51fe7c7b7ff75b9829c7c6cdb41beb7e5d1b701a6c112a64fc97efc3b7287902"
+      },
+      {
+        "file": "reports/aircraft_configuration_repairs.json",
+        "sha256": "aa1492323f2e8d1d049beb862dcc087be97948d7f8fd6fa60fea334f39d98c26"
+      },
+      {
+        "file": "reports/aircraft_configuration_boundary_inspection.json",
+        "sha256": "60fd8035e1a10ada933a5fd4ae12422531b3311dda7ab902f78b6d0938861903"
+      },
+      {
+        "file": "reports/configuration_propeller_authoring.json",
+        "sha256": "dcc4bdfbd73eb2b79db029bc7aa5cc0986f4da6e23bf8cdf6ca2ca10b5d695d5"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_me209.json",
+        "sha256": "5a3761aa1708533e83ca5ecdf20ad6413ff27b9b8151748811f80b98b3ebd7e6"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader declaration. Plain mesh only; original creator identity, exact variant and noncopyright rights unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "length",
+    "target_dimensions_m": {
+      "length": 7.24
+    },
+    "dimension_reference_objects": [
+      "aileronD",
+      "aileronG",
+      "ailes",
+      "ailes2",
+      "air",
+      "axeDB",
+      "axeDH",
+      "axeGB",
+      "axeGH",
+      "bol",
+      "direction",
+      "echappes",
+      "fuselage",
+      "helice",
+      "pate",
+      "pito",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2",
+      "profondeur",
+      "roueD",
+      "roueG",
+      "tourverriere",
+      "trous",
+      "verriere",
+      "vitres",
+      "voletD1",
+      "voletD2",
+      "voletG1",
+      "voletG2"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://muzeumlotnictwa.pl/en/eksponaty/messerschmitt-me-209-v1-2/ ; Only unambiguous museum7.24m length anchors SI scale. Width is a source-geometry measurement,not independently primary-verified. Earlier open-canopy hold disproved by actual coincident source boundaries. Exact variants,ground height,continuous power,record-speed cooling and handling remain uncalibrated."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 7.77816990846418,
+    "basis": "Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "air",
+        "axeDB",
+        "axeDH",
+        "axeGB",
+        "axeGH",
+        "direction",
+        "echappes",
+        "fuselage",
+        "pate",
+        "pito",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "profondeur",
+        "roueD",
+        "roueG",
+        "tourverriere",
+        "trous",
+        "verriere",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -3.3028810024261475,
+        8.360790777523115e-07,
+        0.2489213936988906
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.4,
+        0.48,
+        0.55
+      ],
+      "metallic": 0.5,
+      "roughness": 0.4,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Reviewed fixed source gear/skids/floats; proper-rigid closed canopy/cowl or unfolded wing configuration where required. Small controls static.",
+  "changes": [
+    "Publisher bitmaps,scripts and detailed instrument/font meshes omitted. Original unbranded scalar paint replaces neutral exterior finishes; palette is TruthTracks CC0 content,underlying mesh remains attributed CC BY4.0.",
+    "Spinner frame and geometric cross sections define separate visual propeller assemblies. RPM and handedness are uncoupled unmeasured priors.",
+    "Tyre-contact pitch is a separate diagnostic ground datum; level flight geometry is preserved without stretching, welding or ground-pose deformation.",
+    "Both source frame/body and glass/frame boundaries already coincide within0.21mm. Earlier open-canopy visual hold was incorrect; no canopy transform applied."
+  ],
+  "quality": {
+    "use_scope": "distant_view_fixed_gear_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "primary_dimensions": [
+      "length"
+    ],
+    "height_reference_pose_verified": false,
+    "fixed_gear_down": true,
+    "height_diagnostics": {
+      "level_flight_envelope_m": 3.019112751802604,
+      "published_height_m": null,
+      "manufacturer_pose_verified": false,
+      "accepted_as_manufacturer_height": false
+    },
+    "limitations": "Only unambiguous museum7.24m length anchors SI scale. Width is a source-geometry measurement,not independently primary-verified. Earlier open-canopy hold disproved by actual coincident source boundaries. Exact variants,ground height,continuous power,record-speed cooling and handling remain uncalibrated.",
+    "appearance_selection_ui_available": false
+  },
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    },
+    "original_unbranded": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.4,
+            0.48,
+            0.55
+          ],
+          "metallic": 0.5,
+          "roughness": 0.4,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    }
+  }
+}

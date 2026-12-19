@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "observed_utc": "2026-10-16T20:10:44.955565+00:00",
+  "source": "reports/remaining_jet_geometry_diagnosis.json",
+  "images": [
+    {
+      "file": "Saved/AssetReview/gallery/Typhoon_Cockpit_Component31/exterior.png",
+      "sha256": "2b56b9bfaa130bc351369b88f78c9dc88ae5312d900c4f16844bf9ce669f2aa5"
+    },
+    {
+      "file": "Saved/AssetReview/gallery/Typhoon_Cockpit_Other/exterior.png",
+      "sha256": "ed975499ea576b59c36005c7cb0a44c4af2669d246b9c367b4f496dd2802b1dc"
+    }
+  ],
+  "finding": "Actually inspected the isolated96-face component31: ejection seat with headrest,not a human. Other isolated cockpit parts are controls/panels. The earlier human-like-component hold was mistaken.",
+  "decision": "Retain source seat/controls. All explicitly named Nanosuit and borrowed HARRdLta geometry plus publisher textures/scripts remain omitted as previously recorded.",
+  "scope": "Component identity and explicit omissions only; no warranty of upstream ownership or exact variant."
+}

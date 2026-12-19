@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_CameraQuad",
+  "title": "Generic 10-inch camera quadcopter (experimental powered flight)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/camera_quad/flight.blend",
+    "sha256": "8cf05b85fe20f07dabd3260f870d61478d871cd17fcbb8b834d2d03e24c20d7a",
+    "bytes": 75820922
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/19cc00a3017d8708cd86/source.blend",
+    "sha256": "19cc00a3017d8708cd8608a6ff05d284761fae3edb3cdd55120beccd85f41b3f",
+    "bytes": 88007536
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://blendswap.com/blend/30851",
+    "author": "jamesstar",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/drone_page.html",
+        "sha256": "eb575b8ec872ee98c4c78439aab529582ece314c22a6bdb6de65b6b59cbfefb0"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_cameraquad.json",
+        "sha256": "57b47402e19f41989cdac53a95c75441ccee065d3db253ac26dceac17a39bdd6"
+      },
+      {
+        "file": "reports/camera_quad_authoring.json",
+        "sha256": "54073d748f5ef93ddd3866d10dc533a6d1ef182cb002d6d622b40d09849d6671"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific current uploader CC0 declaration/file metadata binding; world HDRI and arbitrary shader graphs omitted. Rotor repair and generic dimension assumptions recorded."
+  },
+  "geometry": {
+    "forward_axis": "+X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 0.5786727666854858,
+      "length": 0.37979400157928467
+    },
+    "origin": "bounds_center",
+    "dimension_tolerance_fraction": 0.01,
+    "dimension_basis": "Explicit generic10-inch(.254m) propeller prior with uniform source scaling. Diagonal camera-barrel heading. No named manufacturer size or measured CG claim."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "CameraQuadBody"
+      ]
+    },
+    {
+      "role": "FrontLeft",
+      "motion": "rotor",
+      "objects": [
+        "RotorFrontLeft"
+      ],
+      "pivot_source": [
+        0.16255681723556648,
+        -0.16255678983053812,
+        0.05285382409232929
+      ],
+      "axis_flu": [
+        0,
+        0,
+        1
+      ],
+      "pivot_basis": "Reviewed source motor shaft positions; balanced two-blade assembly, opposite mirrored foil handedness."
+    },
+    {
+      "role": "FrontRight",
+      "motion": "rotor",
+      "objects": [
+        "RotorFrontRight"
+      ],
+      "pivot_source": [
+        0.16255678983053812,
+        0.16255681723556648,
+        0.05285382409232929
+      ],
+      "axis_flu": [
+        0,
+        0,
+        1
+      ],
+      "pivot_basis": "Reviewed source motor shaft positions; balanced two-blade assembly, opposite mirrored foil handedness."
+    },
+    {
+      "role": "RearLeft",
+      "motion": "rotor",
+      "objects": [
+        "RotorRearLeft"
+      ],
+      "pivot_source": [
+        -0.16255678983053812,
+        -0.16255681723556648,
+        0.05285382409232929
+      ],
+      "axis_flu": [
+        0,
+        0,
+        1
+      ],
+      "pivot_basis": "Reviewed source motor shaft positions; balanced two-blade assembly, opposite mirrored foil handedness."
+    },
+    {
+      "role": "RearRight",
+      "motion": "rotor",
+      "objects": [
+        "RotorRearRight"
+      ],
+      "pivot_source": [
+        -0.16255681723556648,
+        0.16255678983053812,
+        0.05285382409232929
+      ],
+      "axis_flu": [
+        0,
+        0,
+        1
+      ],
+      "pivot_basis": "Reviewed source motor shaft positions; balanced two-blade assembly, opposite mirrored foil handedness."
+    }
+  ],
+  "materials": {
+    "white1": {
+      "base_color": [
+        0.7938348650932312,
+        0.6962789297103882,
+        0.8000000715255737
+      ],
+      "metallic": 0.0,
+      "roughness": 0.21764704585075378,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "red": {
+      "base_color": [
+        0.5324398875236511,
+        0.0,
+        0.000716660579200834
+      ],
+      "metallic": 0.0,
+      "roughness": 0.15882351994514465,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "siler": {
+      "base_color": [
+        0.30054378509521484,
+        0.3049874007701874,
+        0.34670406579971313
+      ],
+      "metallic": 0.7411764860153198,
+      "roughness": 0.07647058367729187,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.009": {
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.010": {
+      "base_color": [
+        0.8000000715255737,
+        0.0017624254105612636,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.011": {
+      "base_color": [
+        0.21403473615646362,
+        0.21403473615646362,
+        0.21403473615646362
+      ],
+      "metallic": 0.0,
+      "roughness": 0.20588234066963196,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.013": {
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "metallic": 0.658823549747467,
+      "roughness": 0.09999999403953552,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.014": {
+      "base_color": [
+        0.007193232886493206,
+        0.007193232886493206,
+        0.007193232886493206
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.015": {
+      "base_color": [
+        0.03167816251516342,
+        0.00022819064906798303,
+        0.08894684910774231
+      ],
+      "metallic": 0.48235294222831726,
+      "roughness": 0.0,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.002": {
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.003": {
+      "base_color": [
+        0.8000000715255737,
+        0.0,
+        0.0041839564219117165
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.001": {
+      "base_color": [
+        0.2663542330265045,
+        0.003419364569708705,
+        0.004704802297055721
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.004": {
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.005": {
+      "base_color": [
+        0.8000000715255737,
+        0.0026966100558638573,
+        0.0009100511088036001
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.008": {
+      "base_color": [
+        0.06371979415416718,
+        0.06371979415416718,
+        0.06371979415416718
+      ],
+      "metallic": 0.40000003576278687,
+      "roughness": 0.0882352888584137,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.016": {
+      "base_color": [
+        0.002063262974843383,
+        0.002063262974843383,
+        0.002063262974843383
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.012": {
+      "base_color": [
+        1.0,
+        0.24796828627586365,
+        0.035192959010601044
+      ],
+      "metallic": 0.0,
+      "roughness": 0.4,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "emissive_color": [
+        1.0,
+        0.24796828627586365,
+        0.035192959010601044
+      ],
+      "emissive_strength": 1.0
+    }
+  },
+  "changes": [
+    "Retained all non-propeller indexed body geometry, materials, sharp-edge/seam tags and per-corner UVs; explicit diagonal heading normalization.",
+    "Replaced eight unbalanced same-handed source blades with four balanced pairs based on one source blade, with opposite chordwise foil handedness and UV-bound winding.",
+    "Generic 0.254m propeller dimension anchor; no identification or dimensional claim for a named commercial drone.",
+    "Source world/HDRI, scripts and arbitrary shader graphs omitted; simple scalar finishes reconstructed."
+  ],
+  "configuration": "Static camera/body; four motor-driven rotor parts. No gimbal or manufacturer geometry/handling calibration."
+}

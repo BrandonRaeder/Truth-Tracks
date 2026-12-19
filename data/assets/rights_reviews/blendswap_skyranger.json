@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "asset": "Skyranger",
+  "archive": {
+    "file": "Saved/AssetReview/downloads/b1530a2432256e7aa408/source.zip",
+    "sha256": "b1530a2432256e7aa408f99a7c77679421929f44709b6254797037ec3b69d591",
+    "bytes": 1883614
+  },
+  "source": {
+    "file": "Saved/AssetReview/downloads/b1530a2432256e7aa408/extracted/Skyranger/skyranger.blend",
+    "archive_entry": "Skyranger/skyranger.blend",
+    "bytes": 4981500,
+    "sha256": "73c3d7730ddffca3cc90a8d655441b562f51917216d710fb0a99a2acd7820d4c"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/71285",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/b1530a2432256e7aa408/extracted/Skyranger/Read-Me.txt",
+      "sha256": "bb3e07015fddd68387e55d14462bd7ffea2664eb9f4e362e213d513ccc4cc19d"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/b1530a2432256e7aa408/extracted/71285 - Skyranger - License.html",
+      "sha256": "8e20a84c3ebf52eafab2236a87a97c6dfa30a6c57a7660b0831a9f24a51ffb00"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC-BY-3.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC-BY-3.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Skyranger:2008 BARANGER Emmanuel visible on reviewed atlas. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronDint",
+    "aileronG",
+    "aileronGint",
+    "ailes",
+    "axeA",
+    "axeD",
+    "axeG",
+    "bol",
+    "derive",
+    "direction",
+    "fuselage",
+    "fuselageT",
+    "helice",
+    "interieur",
+    "intvitres",
+    "moteur",
+    "moteur2",
+    "moteur3",
+    "moteur4",
+    "moteur5",
+    "profondeur",
+    "profondeurint",
+    "roueA",
+    "roueD",
+    "roueG",
+    "siege",
+    "structure",
+    "vitres",
+    "volet",
+    "voletint"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/downloads/b1530a2432256e7aa408/legacy_migration_73c3d7730ddffca3cc90/Textures/424ae73c8ad0e3152cca.png",
+      "sha256": "424ae73c8ad0e3152cca82631494c291a5e8ec6bb8cca9eae77b2c0be1e3c3ee"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/b1530a2432256e7aa408/legacy_migration_73c3d7730ddffca3cc90/Textures/abc680ad9569f5d2ee59.png",
+      "sha256": "abc680ad9569f5d2ee590dd1152c85ebe9ee77801bf3ff2a904d93b4e32e2205"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/downloads/b1530a2432256e7aa408/legacy_migration_73c3d7730ddffca3cc90/Textures/a591ab5761fb790399b9.png",
+      "sha256": "a591ab5761fb790399b97fa54d824c7d775c95899eee4e362d8f53af47182434",
+      "reason": "Original scalar PBR replaces this source image; review: Skyranger:2008 BARANGER Emmanuel visible on reviewed atlas."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

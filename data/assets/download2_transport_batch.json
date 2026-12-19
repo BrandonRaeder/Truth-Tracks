@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "migration_report": "reports/aircraft_download_batch2_legacy_migration.json",
+  "intake_report": "reports/aircraft_download_batch2_intake.json",
+  "models": [
+    {
+      "id": "BlendSwap_Staggerwing",
+      "title": "Beechcraft Model 17 Staggerwing",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        14
+      ],
+      "dimensions": {
+        "width": 9.7536,
+        "length": 8.1788
+      },
+      "reference": "https://planesoffame.org/aircraft/D17S ; museum D17S span32ft, length26ft10in. Family-scale model; exact production subtype unverified. Published8ft height conflicts with source and is not used.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.7142313718795776,
+            5.4001808166503906e-05,
+            -0.05131000280380249
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1900,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        }
+      ],
+      "prior": {
+        "mass": 1800,
+        "area": 27.4,
+        "power": 335500,
+        "speed": 70,
+        "envelope": [
+          50,
+          90
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "texture_credit": "Source atlas inspected; no separate image author identified. All source images omitted; original yellow/blue finish. Author Read-Me identifies BARANGER Emmanuel.",
+      "paint": [
+        0.92,
+        0.64,
+        0.07
+      ],
+      "accent": [
+        0.045,
+        0.075,
+        0.15
+      ],
+      "accent_objects": [
+        "fuselage"
+      ],
+      "silver_objects": [],
+      "interior_materials": [],
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author meshes. Source atlas inspected; no separate image author identified. All source images omitted; original yellow/blue finish. Author Read-Me identifies BARANGER Emmanuel. No downloaded flight model or detailed instruments retained.",
+      "display_name": "Beechcraft Model 17 Staggerwing (experimental cruise)",
+      "configuration": "Static cruise configuration authored from reviewed source parts; no animated retraction or ground/water operation."
+    },
+    {
+      "id": "BlendSwap_B247D",
+      "title": "Boeing 247 D",
+      "layers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "dimensions": {
+        "width": 22.5552,
+        "length": 15.8496
+      },
+      "reference": "https://www.museumofflight.org/exhibits-and-events/aircraft/boeing-247d ; museum247D span74ft,length52ft. Original-source deployed-gear height is not a ground-attitude reference; exact serial/equipment unverified.",
+      "rotors": [
+        {
+          "role": "PropellerD",
+          "objects": [
+            "heliceD"
+          ],
+          "pivot": [
+            -6.0961949825286865,
+            2.3589999675750732,
+            -0.31299999356269836
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2100,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        },
+        {
+          "role": "PropellerG",
+          "objects": [
+            "heliceG"
+          ],
+          "pivot": [
+            -6.0961949825286865,
+            -2.3589999675750732,
+            -0.31299999356269836
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2100,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        }
+      ],
+      "prior": {
+        "mass": 5500,
+        "area": 77.7,
+        "power": 820000,
+        "speed": 75,
+        "envelope": [
+          55,
+          85
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "heliceD",
+        "heliceG"
+      ],
+      "texture_credit": "Reviewed exterior atlas reads Boeing247/247D:2011 Emmanuel BARANGER. Other engine/cabin/instrument images omitted.",
+      "paint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "accent": [
+        0.045,
+        0.075,
+        0.15
+      ],
+      "accent_objects": [],
+      "silver_objects": [
+        "centre",
+        "centre.001"
+      ],
+      "interior_materials": [],
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author meshes. Reviewed exterior atlas reads Boeing247/247D:2011 Emmanuel BARANGER. Other engine/cabin/instrument images omitted. No downloaded flight model or detailed instruments retained.",
+      "display_name": "Boeing 247 D (experimental cruise)",
+      "configuration": "Static cruise configuration authored from reviewed source parts; no animated retraction or ground/water operation."
+    },
+    {
+      "id": "BlendSwap_CL415",
+      "title": "Bombardier CL 415 \"Canadair\"",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 28.6,
+        "length": 19.8,
+        "height": 8.9
+      },
+      "reference": "https://www.avincis.com/wp-content/uploads/2024/11/A4-CL-415-Specifications-Flyer-Low-Res.pdf ; operator CL415 brochure, overall land dimensions and28.60m span. Exact serial/mission equipment unverified; no DHC515 relabeling.",
+      "rotors": [
+        {
+          "role": "PropellerD",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot": [
+            -5.254786968231201,
+            3.4095985889434814,
+            0.26169800758361816
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1200,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        },
+        {
+          "role": "PropellerG",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot": [
+            -5.254786968231201,
+            -3.4095981121063232,
+            0.26169800758361816
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1200,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        }
+      ],
+      "prior": {
+        "mass": 17000,
+        "area": 100.3,
+        "power": 3540000,
+        "speed": 85,
+        "envelope": [
+          65,
+          95
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "texture_credit": "Read-Me and reviewed atlas credit Gary Brown for paint. All source images omitted; original yellow/red finish.",
+      "paint": [
+        0.92,
+        0.64,
+        0.07
+      ],
+      "accent": [
+        0.6,
+        0.035,
+        0.02
+      ],
+      "accent_objects": [
+        "derive",
+        "direction",
+        "profondeur"
+      ],
+      "silver_objects": [],
+      "interior_materials": [],
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author meshes. Read-Me and reviewed atlas credit Gary Brown for paint. All source images omitted; original yellow/red finish. No downloaded flight model or detailed instruments retained.",
+      "display_name": "Bombardier CL 415 \"Canadair\" (experimental cruise)",
+      "configuration": "Static cruise configuration authored from reviewed source parts; no animated retraction or ground/water operation."
+    },
+    {
+      "id": "BlendSwap_Gannet",
+      "title": "Fairey Gannet",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 16.56,
+        "length": 13.11
+      },
+      "reference": "https://www.ulsteraviationsociety.org/fairey-gannet-ecm6-as4 ; owner/restoration society AS4/ECM6 aircraft span16.56m,length13.11m. Exact model subtype unverified; source5.3m envelope conflicts with published4.19m height and is unaccepted.",
+      "rotors": [
+        {
+          "role": "PropellerFront",
+          "objects": [
+            "helice1",
+            "bol1"
+          ],
+          "pivot": [
+            -6.386264085769653,
+            1.0132789611816406e-06,
+            -0.1602489948272705
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1000,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        },
+        {
+          "role": "PropellerRear",
+          "objects": [
+            "helice2",
+            "bol2"
+          ],
+          "pivot": [
+            -6.014249086380005,
+            1.0132789611816406e-06,
+            -0.1602499783039093
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": -1000,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        }
+      ],
+      "prior": {
+        "mass": 8000,
+        "area": 45.5,
+        "power": 2345000,
+        "speed": 100,
+        "envelope": [
+          75,
+          135
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "texture_credit": "Read-Me and reviewed exterior atlas credit Gary Brown. All source images omitted; original slate finish. Both four-blade coaxial propellers retained.",
+      "paint": [
+        0.22,
+        0.28,
+        0.32
+      ],
+      "accent": [
+        0.045,
+        0.075,
+        0.15
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author meshes. Read-Me and reviewed exterior atlas credit Gary Brown. All source images omitted; original slate finish. Both four-blade coaxial propellers retained. No downloaded flight model or detailed instruments retained.",
+      "display_name": "Fairey Gannet (experimental cruise)",
+      "configuration": "Static cruise configuration authored from reviewed source parts; no animated retraction or ground/water operation."
+    },
+    {
+      "id": "BlendSwap_D510",
+      "title": "Dewoitine D.510",
+      "layers": [
+        0,
+        1
+      ],
+      "dimensions": {
+        "width": 12.1,
+        "length": 7.74
+      },
+      "reference": "https://ntrs.nasa.gov/api/citations/19930090274/downloads/19930090274.pdf ; manufacturer-furnished NACA AC180 D500 family span12.10m,length7.74m. Source is later D510-shaped family geometry with a longer nose; no D500 relabeling or exactD510 dimensional/performance claim. Height unverified.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.635312557220459,
+            0.0,
+            0.3045254945755005
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2000,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        }
+      ],
+      "prior": {
+        "mass": 1900,
+        "area": 16.25,
+        "power": 640000,
+        "speed": 95,
+        "envelope": [
+          65,
+          110
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "Reviewed atlas reads DewoitineD510:2010 BARANGER Emmanuel. Instrument and other images omitted.",
+      "paint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "accent": [
+        0.045,
+        0.075,
+        0.15
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author meshes. Reviewed atlas reads DewoitineD510:2010 BARANGER Emmanuel. Instrument and other images omitted. No downloaded flight model or detailed instruments retained.",
+      "display_name": "Dewoitine D.510 (experimental cruise)",
+      "configuration": "Fixed landing gear and propellers retained."
+    },
+    {
+      "id": "BlendSwap_GothaGV",
+      "title": "Gotha G. V",
+      "layers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "dimensions": {
+        "width": 23.4696,
+        "length": 12.4968
+      },
+      "reference": "https://flyingmachines.ru/Site2/Crafts/Craft30020.htm ; original Flight14Nov1918 reprint of Ministry of Munitions technical report: maximum span77ft,overall length41ft,area985sqft,two260hp engines. Source monoplane-tail GV family geometry; exact captured subtype unverified. Height unverified.",
+      "rotors": [
+        {
+          "role": "PropellerD",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot": [
+            -1.7292349934577942,
+            2.1547011137008667,
+            0.2354385107755661
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1300,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        },
+        {
+          "role": "PropellerG",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot": [
+            -1.7241529822349548,
+            -2.154698967933655,
+            0.2354385107755661
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1300,
+          "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+        }
+      ],
+      "prior": {
+        "mass": 3500,
+        "area": 91.51,
+        "power": 382200,
+        "speed": 35,
+        "envelope": [
+          28,
+          40
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "heliceD",
+        "bolD",
+        "heliceG",
+        "bolG"
+      ],
+      "texture_credit": "Reviewed atlas reads GothaGV:Emmanuel BARANGER2013. Other source images and detailed instruments omitted.",
+      "paint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "accent": [
+        0.045,
+        0.075,
+        0.15
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author meshes. Reviewed atlas reads GothaGV:Emmanuel BARANGER2013. Other source images and detailed instruments omitted. No downloaded flight model or detailed instruments retained.",
+      "display_name": "Gotha G. V (experimental cruise)",
+      "configuration": "Fixed landing gear and propellers retained."
+    }
+  ],
+  "held": [],
+  "limitations": [
+    "Unmeasured bounded cruise priors, not named-aircraft performance calibration.",
+    "Overall spans/lengths use primary family references; height/subtype/local-section differences remain disclosed."
+  ]
+}

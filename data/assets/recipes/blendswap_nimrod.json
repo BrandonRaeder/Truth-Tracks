@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Nimrod",
+  "title": "Hawker Siddeley Nimrod (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/8dcf6e5e969a44f27f30/review.blend",
+    "sha256": "74b352f76d583464b28fae2c2714a0aa748839e4d8dab068c677517f681e36d5"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/8dcf6e5e969a44f27f30/source.blend",
+    "bytes": 10044236,
+    "sha256": "8dcf6e5e969a44f27f302c3389a3ff6f9cca691a816f9e278e2399d1a4410fef",
+    "archive_entry": "Hawker Siddeley Nimrod.blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/28265",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/legacy_jet_geometry_inspection.json",
+        "sha256": "aebc71be36c94050c19f52c7b0ee8cb501d513ed72b9c97d5daadc0102e0656c"
+      },
+      {
+        "file": "reports/legacy_jet_primary_references.json",
+        "sha256": "41b0b40ffe9fa5a6c1032a152dfb494ca16d9b6b9862f97a73dba7ba9b808442"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_nimrod.json",
+        "sha256": "3d73bca4d77135cf1ac3c61f12859a967167f81e411b564e82a5377e2d57a3ac"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader-declared CC BY4.0. Selected plain mesh only; publisher bitmaps,scripts,detailed instruments and fonts omitted. Original creator identity and upstream title unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 35.0012
+    },
+    "dimension_reference_objects": [
+      "aileronD",
+      "aileronG",
+      "ailes",
+      "ailes2",
+      "ailettes",
+      "ajoutC",
+      "ajoutD",
+      "ajoutG",
+      "antennes",
+      "axeA",
+      "axeD",
+      "axeG",
+      "direction",
+      "fuselage",
+      "moteurs",
+      "porteAD",
+      "porteAG",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2",
+      "profondeurD",
+      "profondeurG",
+      "roueA",
+      "roueD1",
+      "roueD2",
+      "roueG1",
+      "roueG2",
+      "trous",
+      "vitres",
+      "voletD1",
+      "voletD2",
+      "voletG1",
+      "voletG2"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://heritage.baesystems.com/page/hawker-siddeley-nimrod ; No length/height published in this specification. Source probe overhang and exact variant remain explicit geometry observations; no primary length acceptance claimed."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 35.0012,
+    "basis": "Reference subset contains reviewed full main-wing lateral extrema. Span is geometrically bound; area/mass/derivatives remain explicit scenario assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "ailettes",
+        "ajoutC",
+        "ajoutD",
+        "ajoutG",
+        "antennes",
+        "axeA",
+        "axeD",
+        "axeG",
+        "direction",
+        "fuselage",
+        "moteurs",
+        "porteAD",
+        "porteAG",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "probe",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD1",
+        "roueD2",
+        "roueG1",
+        "roueG2",
+        "trous",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.7,
+        0.73,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Plain fixed-gear-down inspection exterior with canopy closed where applicable. Internal jet fans remain static; no gear,control-surface,cockpit or combat-system operation.",
+  "changes": [
+    "All source images/scripts and detailed instruments omitted; original scalar PBR finishes retained. Uniform SI normalization; closed-shell winding/source-sheet sidedness handled by shared preparer.",
+    "Explicit archived canopy display-pose closure where present; no mesh stretching or geometry simplification."
+  ],
+  "quality": {
+    "use_scope": "distant_view_inspection_approximation",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "fixed_gear_down": true,
+    "primary_dimensions": [
+      "width"
+    ],
+    "length_height_unverified": true
+  }
+}

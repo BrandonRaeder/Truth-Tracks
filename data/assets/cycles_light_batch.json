@@ -1,0 +1,94 @@
+{
+  "models": [
+    {
+      "id": "BlendSwap_P51_Mustang",
+      "title": "P-51 Mustang Rigged",
+      "display_name": "P51 Mustang (unmarked, experimental cruise)",
+      "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196263/north-american-p-51d-mustang/ ; Museum P51D family span37ft,length32ft3in. Exact asset serial/engine not identified. Height omitted: wheels removed for cruise.",
+      "prior": {
+        "mass": 4200,
+        "area": 21.83,
+        "power": 1118550,
+        "speed": 110,
+        "envelope": [
+          85,
+          135
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "Mustang_Propeller"
+          ],
+          "pivot_source": [
+            0.002357051009312272,
+            -3.3510382175445557,
+            0.7677817344665527
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1200
+        }
+      ],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_R22",
+      "title": "Robinson R22 Helicopter with Cycles Materials",
+      "display_name": "Robinson R22 (experimental powered flight)",
+      "reference": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r22_poh_1_f2700c9508.pdf ; Robinson section1 p1-3 later-aircraft drawing and p1-4 rotor data. Span refers to main rotor diameter25ft2in in the authored transverse blade pose; length259in is forebody-to-tail, not maximum swept overall345in. Height107in. Exact source variant unverified.",
+      "prior": {
+        "mass": 550,
+        "profile": "data/dynamics/candidate_rotorcraft_profiles/r22_powered_prior_v1.json"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "Primary_Rotor"
+          ],
+          "pivot_source": [
+            -1.3174428939819336,
+            -2.6458001136779785,
+            1.5656893253326416
+          ],
+          "axis_flu": [
+            0,
+            0,
+            1
+          ],
+          "spin_rpm": 530.4
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "Tail_Rotor"
+          ],
+          "pivot_source": [
+            1.543245792388916,
+            -2.8396711349487305,
+            1.068979263305664
+          ],
+          "axis_flu": [
+            0,
+            -1,
+            0
+          ],
+          "spin_rpm": 3399.381818181818
+        }
+      ],
+      "motion_type": "rotorcraft"
+    }
+  ],
+  "held": [
+    {
+      "id": "BlendSwap_P51_Mustang",
+      "reason": "Source wing-root openings remain after static gear-bay cover repair. Not visually accepted or registered."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "stage_manifest_sha256": "519b778ad97940a223d2ae1fa29b50a573594ab101b50f4f12045c0d9dabeb4b",
+  "changes": [
+    {
+      "target": "tools/urban_paving.py",
+      "base": {
+        "file": "tmp/urban_ground_continuity_v3/bases/tools/urban_paving.py",
+        "sha256": "18c5c5d5d3d59949ccc51f56df9660b81b3db7b3fe856da78018f29a0809361d",
+        "bytes": 28563
+      },
+      "snapshot": {
+        "file": "tmp/urban_ground_continuity_v3/snapshots/tools/urban_paving.py",
+        "sha256": "e071468e1966f6b91c6d28bcec1d9a304cc04a0601a8b0f23804b28baacc094a",
+        "bytes": 33279
+      },
+      "live_base_sha256": "18c5c5d5d3d59949ccc51f56df9660b81b3db7b3fe856da78018f29a0809361d"
+    },
+    {
+      "target": "tools/tests/test_urban_paving.py",
+      "base": {
+        "file": "tmp/urban_ground_continuity_v3/bases/tools/tests/test_urban_paving.py",
+        "sha256": "780476a9adf017afe6ebfab4988b92c80193c753fadd33df46c2767dbf77d3cb",
+        "bytes": 10692
+      },
+      "snapshot": {
+        "file": "tmp/urban_ground_continuity_v3/snapshots/tools/tests/test_urban_paving.py",
+        "sha256": "6ce8e0057b625af391e282f545e4aa35ce5a5f74e912d22d2f8498a4d5194dee",
+        "bytes": 14817
+      },
+      "live_base_sha256": "780476a9adf017afe6ebfab4988b92c80193c753fadd33df46c2767dbf77d3cb"
+    }
+  ],
+  "scope": "Data producer and tests only. No geometry, material assets or native source changed."
+}

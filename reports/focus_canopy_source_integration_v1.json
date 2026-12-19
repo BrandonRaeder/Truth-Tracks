@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "before_sha256": "b5737fb0ca9e1f4694c924b67bc6927dcd37810f7cf5cad81d71dffcc5aed22b",
+      "after_sha256": "ccb4dc319723b2e5b072d73f07dd7f69b6d2888aa0063d1a740adcaa1e6e699b"
+    },
+    {
+      "file": "Source/TruthTracks/TruthVegetation.cpp",
+      "before_sha256": "ca7932b013222729b35d512a456f1b0a29782a38b1a632c13c50717a467454eb",
+      "after_sha256": "920b1db51b55e87236553f8721ed5c1c67d5a4563f3fc95ff73faf13fbe4e80b"
+    },
+    {
+      "file": "Source/TruthTracks/TruthUrbanCanopyGuard.h",
+      "before_sha256": null,
+      "after_sha256": "96ceb00fd047cf096d5ef57f93f1fa88a08d8c6562270b763efa16ad0ea35a44"
+    }
+  ],
+  "focus_patch_sha256": "e24757bbfd83e843a6dc74a9e07cc56db70282aaa5d58685e6d81bc9fc2ef050",
+  "canopy_patch_sha256": "f671ae9e1c05332eb18ed95da329f7a4b120ee1822133ea5cc79bb35fcf77dac",
+  "merge": "Exact focus snapshot plus two reviewed canopy guard call-site hunks. No shader, asset or world-data changes."
+}

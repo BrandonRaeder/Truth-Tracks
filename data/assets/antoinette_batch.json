@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_AntoinetteIV",
+      "title": "Early Antoinette family",
+      "display_name": "Antoinette family (unmarked inspection approximation)",
+      "reference": "Contemporary Progress1Sep1909p379 reprint of The Times reports early Latham Antoinette length11.50m and span12.80m. Browser OCR actually read; scanned images unavailable,so facsimile and exact Roman-numeral variant are unverified. Uniform source scale anchors12.80m span and full length differs by less than1percent. Creator labels the model IV/VII; retained ailerons and source configuration make this a family inspection approximation. Height,CG and manufacturer CAD remain uncalibrated. Scenario area uses projected source main-wing/aileron union,not the unresolved50m2 period sustaining-surface value.",
+      "prior": {
+        "mass": 520.0,
+        "area": 30.949335261333864,
+        "power": 37284.9936,
+        "speed": 20.0,
+        "envelope": [
+          17.0,
+          23.0
+        ],
+        "controller": "coordinated_energy_v4",
+        "zero_alpha_lift_coefficient": 0.25,
+        "zero_lift_drag_coefficient": 0.06,
+        "maximum_climb_mps": 2.0,
+        "maximum_descent_mps": 3.0
+      },
+      "rotors": [
+        {
+          "role": "Propeller",
+          "spin_rpm": 1100
+        }
+      ],
+      "motion_type": "fixed_wing"
+    }
+  ]
+}

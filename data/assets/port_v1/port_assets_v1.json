@@ -1,0 +1,124 @@
+{
+ "schema": "truthtracks_port_assets_v1",
+ "generator": "tools/port_v1_blender.py",
+ "author": "tools/author_port_v1.py",
+ "license": "Original procedural meshes (MIT / CC0-equivalent); materials are the /Game/IndustrialV1 instances.",
+ "meshes": {
+  "light_mast": {
+   "mesh": "/Game/PortV1/SM_PORT_light_mast.SM_PORT_light_mast",
+   "slots": [
+    "steel",
+    "lamp"
+   ],
+   "nanite": true,
+   "fbx_sha256": "a49d70a51e2999b05b2bcd160f9b18352a43e7663cc9137800496a25495dd1a9",
+   "bounds_cm": [
+    [
+     -204.63858032226562,
+     -189.7222137451172,
+     0.0
+    ],
+    [
+     204.63858032226562,
+     189.7222137451172,
+     3500.0
+    ]
+   ]
+  },
+  "rmg": {
+   "mesh": "/Game/PortV1/SM_PORT_rmg.SM_PORT_rmg",
+   "slots": [
+    "main",
+    "dark",
+    "trim",
+    "lamp",
+    "steel"
+   ],
+   "nanite": true,
+   "fbx_sha256": "2771a25c1aeff6fd8489b0a68485d47ad784b852b38c23c099e7b72c88bedb71",
+   "bounds_cm": [
+    [
+     -880.0001831054688,
+     -2250.0,
+     0.0
+    ],
+    [
+     880.0001831054688,
+     2250.0,
+     3000.0
+    ]
+   ]
+  },
+  "straddle": {
+   "mesh": "/Game/PortV1/SM_PORT_straddle.SM_PORT_straddle",
+   "slots": [
+    "main",
+    "rubber",
+    "lamp",
+    "trim",
+    "steel"
+   ],
+   "nanite": true,
+   "fbx_sha256": "83436f2329ee275174b15eeb93c3815cf5bcccb6cd20bddae09d37e3040bd0e8",
+   "bounds_cm": [
+    [
+     -610.0,
+     -242.50003051757812,
+     1.5544688701629639
+    ],
+    [
+     610.0,
+     242.50003051757812,
+     1740.0
+    ]
+   ]
+  },
+  "sts_raised": {
+   "mesh": "/Game/PortV1/SM_PORT_sts_raised.SM_PORT_sts_raised",
+   "slots": [
+    "main",
+    "dark",
+    "steel",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "f6e06de3811d70fba1e80b2acb0501cfa142f369e29ab9be9ba57e1c29db0801",
+   "bounds_cm": [
+    [
+     -1180.0001220703125,
+     -3723.999755859375,
+     -2.185569428547751e-06
+    ],
+    [
+     1269.9998779296875,
+     3069.91748046875,
+     11619.013671875
+    ]
+   ]
+  },
+  "sts_working": {
+   "mesh": "/Game/PortV1/SM_PORT_sts_working.SM_PORT_sts_working",
+   "slots": [
+    "main",
+    "dark",
+    "steel",
+    "trim",
+    "lamp"
+   ],
+   "nanite": true,
+   "fbx_sha256": "216761d5c6940b17a8b8298a6efa1b1f4dc6801d4213b79e6d64787f286df089",
+   "bounds_cm": [
+    [
+     -1180.0001220703125,
+     -3723.999755859375,
+     -2.185569428547751e-06
+    ],
+    [
+     1269.9998779296875,
+     8454.0,
+     8300.0
+    ]
+   ]
+  }
+ }
+}

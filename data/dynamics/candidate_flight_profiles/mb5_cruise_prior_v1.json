@@ -1,0 +1,40 @@
+{
+  "id": "mb5_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 11.450267066997291,
+  "wing_span_m": 10.66,
+  "wing_area_m2": 24.3,
+  "mass_kg": 5225,
+  "inertia_kg_m2": [
+    11874.9202,
+    20551.27554319696,
+    30804.88595603711
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.08508480434681245,
+  "nominal_speed_mps": 130,
+  "accepted_speed_range_mps": [
+    90,
+    160
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Martin baker MB5-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://modellvanner.se/old/1947/flyg_1947-2.pdf ; Flyg 2/1947 printed page 26, Agatons spalt by Bjorn Karlstrom. Contemporary table: span 10.66 m, length 11.45 m, area 24.3 m2, flight mass 5225 kg. Locally saved and visually read page. No height specified; vertical shape and exact prototype configuration remain provisional.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 1721067,
+  "propulsive_efficiency": 0.8
+}

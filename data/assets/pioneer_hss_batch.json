@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_BleriotXI",
+      "title": "Bleriot XI",
+      "display_name": "Bleriot XI (early Anzani-family cruise)",
+      "reference": "https://www.shuttleworth.org/discover/collection/aircraft/bleriot-type-xi ; Owner collection early single-seat 3-cylinder25hp Anzani family: span28ft7.5in=8.7249m,length23ft1.5in=7.0485m,max46mph. Source engine fan layout and open wooden truss reviewed; exact serial and equipment remain unidentified. Do not substitute the larger1914 Gnome specimen dimensions.",
+      "prior": {
+        "mass": 300,
+        "area": 16.0,
+        "power": 18642.496789556757,
+        "speed": 18.0,
+        "envelope": [
+          16.0,
+          20.0
+        ],
+        "controller": "coordinated_energy_v4",
+        "zero_lift_drag_coefficient": 0.045,
+        "zero_alpha_lift_coefficient": 0.7,
+        "maximum_climb_mps": 0.6,
+        "maximum_descent_mps": 0.8
+      },
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice"
+          ],
+          "pivot_source": [
+            -1.6237825155258179,
+            0.0,
+            0.0039789676666259766
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1200.0,
+          "basis": "Two-blade source propeller radial bounds centre; 1200RPM is an uncoupled visual prior, not a verified Anzani engine operating speed."
+        }
+      ],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_HSS1",
+      "title": "Sikorsky HSS1 / H34 / S58",
+      "display_name": "Sikorsky H34/S58 (experimental powered flight)",
+      "reference": "https://sikorskyarchives.com/home/sikorsky-product-history/helicopter-innovation-era/sikorsky-s-58/ ; Archive military-family full nose-to-tail length46ft9in=14.2494m,main diameter56ft=17.0688m. https://www.caa.co.uk/Documents/Download/3941/0971aecc-3c7d-48aa-b0b1-b4df9c61e887/944 ; EASA2020S58 type data PDFpp4/5:four/four blades,tail diameter2.90m,height4.85m,1275hp maximum continuous,rotor170..258RPM. EASA fuselage length11.89m uses a different unresolved envelope and is not selected for the source full tail-fin envelope. https://rosap.ntl.bts.gov/view/dot/81739/dot_81739_DS1.pdf ; FAA1959 PDFp82:H34 desirable rotor195..220RPM. Source exact military subtype remains unidentified.",
+      "prior": {
+        "mass": 5000,
+        "profile": "data/dynamics/candidate_rotorcraft_profiles/hss1_powered_prior_v1.json"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "blade1",
+            "blade1.001",
+            "blade1.002",
+            "blade1.003",
+            "blade2",
+            "blade2.001",
+            "blade2.002",
+            "blade2.003",
+            "blade3",
+            "blade3.001",
+            "blade3.002",
+            "blade3.003",
+            "blade4",
+            "blade4.001",
+            "blade4.002",
+            "blade4.003",
+            "rotorup",
+            "axe1",
+            "axe2",
+            "axe3",
+            "axe4"
+          ],
+          "pivot_source": [
+            -1.367,
+            0.0,
+            2.93
+          ],
+          "axis_flu": [
+            0,
+            0,
+            1
+          ],
+          "spin_rpm": 220.0,
+          "basis": "Source main shaft centre. Four blades, each retaining four source sections. 220RPM is within FAA1959 desirable195..220RPM range. Explicit 2deg static coning replaces source rest droop; not dynamic blade flapping."
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "blade",
+            "blade.001",
+            "blade.002",
+            "blade.003",
+            "rotortail",
+            "axe",
+            "axe.001",
+            "axe.002",
+            "axe.003"
+          ],
+          "pivot_source": [
+            8.984,
+            -0.427,
+            2.046
+          ],
+          "axis_flu": [
+            0,
+            -1,
+            0
+          ],
+          "spin_rpm": 1100.0,
+          "basis": "Reviewed four-blade tail rotor radial centre; diameter2.90m from EASA S58 data. Tail speed1100RPM is an uncoupled 5:1 visual scenario assumption; no retrieved gearing calibration."
+        }
+      ],
+      "motion_type": "rotorcraft"
+    }
+  ],
+  "held": [],
+  "limitations": [
+    "Approximate family visuals and unmeasured bounded free-flight priors; no ground/landing/manufacturer handling acceptance.",
+    "HSS1 tail RPM and static coning are explicit scenario assumptions; EASA11.89m fuselage envelope remains unreconciled with archive14.2494m full nose-tail reference."
+  ]
+}

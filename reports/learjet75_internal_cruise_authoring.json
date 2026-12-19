@@ -1,0 +1,95 @@
+{
+  "id": "Learjet75",
+  "title": "Learjet 75",
+  "passed": true,
+  "original_source": {
+    "sha256": "e4a6f780b53809874c4c2b48fee35b8cf0a4f9412cc0de6f921f5b1353fa0df4",
+    "archive_entry": "Learjet 75.blend",
+    "file": "Saved/AssetReview/downloads/e4a6f780b53809874c4c/source.blend",
+    "bytes": 706480
+  },
+  "source": {
+    "file": "Saved/AssetReview/internal_original_finish/Learjet75/review.blend",
+    "sha256": "b627c38ac8915f4287b0b5f172414aef78aa479f493ae38fcb17cebc08b9bfa7"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/internal_airliner_flight/Learjet75/flight.blend",
+    "sha256": "d5f4efa1314274834e132d223ad7d30cbecc84c19db2b5e3e74e52149d0168b7"
+  },
+  "objects": [
+    "Cylinder.001",
+    "Cylinder.002",
+    "Hull adn wings",
+    "Plane.002",
+    "Rear wings down",
+    "Vertical wing",
+    "window"
+  ],
+  "materials": {
+    "White": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Default.001": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "window.001": {
+      "base_color": [
+        0.02,
+        0.035,
+        0.05
+      ],
+      "metallic": 0.0,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.002": {
+      "base_color": [
+        0.02,
+        0.035,
+        0.05
+      ],
+      "metallic": 0.0,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "rotors": [],
+  "changes": {
+    "removed_objects": [
+      "Cylinder",
+      "Cylinder.003",
+      "Cylinder.004",
+      "Cylinder.005",
+      "Cylinder.007",
+      "Plane"
+    ],
+    "basis": "Explicit wheel/strut/deployed nose-cover omissions for static cruise. Source gear-independent airframe and existing 747 bay-panel meshes retained. No retraction linkage or ground-operation acceptance.",
+    "source_dimensions": [
+      6.76093053817749,
+      8.185558319091797,
+      1.7813991606235504
+    ],
+    "source_forward_factor": 0.9432699563082817,
+    "proportion_basis": "Explicit source-Y shortening before final uniform normalization to the EASA Learjet75 span15.56m,length17.77m. Approximate shape correction, not CAD reconstruction."
+  },
+  "source_files_modified": false,
+  "runtime_admitted": false
+}

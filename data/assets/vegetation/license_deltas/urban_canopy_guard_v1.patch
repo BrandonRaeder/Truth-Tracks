@@ -1,0 +1,37 @@
+--- a/Source/TruthTracks/TruthSimulation.cpp
++++ b/Source/TruthTracks/TruthSimulation.cpp
+@@ -1,4 +1,5 @@
+ #include "TruthSimulation.h"
++#include "TruthUrbanCanopyGuard.h"
+ #include "TruthSceneValidation.h"
+ #include "TruthTerrainData.h"
+ #include "CloudAppearancePresets.h"
+@@ -218,7 +219,7 @@
+         SetStatus(TEXT("Cannot read scene pack: ") + Path); return false;
+     }
+     FString Error;
+-    if(!ValidateTruthScene(Json,Error)) { SetStatus(TEXT("Scene rejected: ")+Error); return false; }
++    if(!ValidateTruthScene(Json,Error)||!ValidateTruthUrbanCanopy(Json,Error)) { SetStatus(TEXT("Scene rejected: ")+Error); return false; }
+     LoadedScene=Json; LoadedSceneText=Text;
+     bCameraPathEnabled=bCameraPathStartSet=bCameraPathEndSet=bActiveCameraPath=false;
+     LoadedScenePath=Path;TrafficManifest.Reset();TrafficClip.targets.clear();
+--- a/Source/TruthTracks/TruthVegetation.cpp
++++ b/Source/TruthTracks/TruthVegetation.cpp
+@@ -1,4 +1,5 @@
+ #include "TruthSimulation.h"
++#include "TruthUrbanCanopyGuard.h"
+ #include "TruthTreePalette.h"
+ #include "Misc/FileHelper.h"
+ #include "Serialization/JsonSerializer.h"
+@@ -9,6 +10,11 @@
+ 
+ void ATruthSimulation::BuildVegetation() {
+     VegetationProvenance.Reset();
++    FString UrbanCanopyError;
++    if(!ValidateTruthUrbanCanopy(LoadedScene,UrbanCanopyError,bNativeTerrainActive?1:0)) {
++        bSurroundingsValid=false;SetStatus(TEXT("Scene rejected: ")+UrbanCanopyError);
++        UE_LOG(LogTemp,Error,TEXT("TRUTHTRACKS_URBAN_CANOPY_REJECTED reason=%s"),*UrbanCanopyError);return;
++    }
+     const TSharedPtr<FJsonObject>* Vegetation=nullptr;
+     if(!LoadedScene->TryGetObjectField(TEXT("vegetation"),Vegetation)) return;
+     const TArray<TSharedPtr<FJsonValue>>* Instances=nullptr;

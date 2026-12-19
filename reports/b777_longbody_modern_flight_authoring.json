@@ -1,0 +1,132 @@
+{
+  "passed": true,
+  "id": "B777_Longbody",
+  "title": "United Airlines Boeing 777",
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/f0d07d4c7d25ca1b1980/source.blend",
+    "sha256": "f0d07d4c7d25ca1b1980ce7fa208b50e522f3680b23bc24f3b9718da3da4cb1b",
+    "bytes": 1375652,
+    "archive_entry": "United Airlines Boeing 777 (1).blend"
+  },
+  "review_source": {
+    "file": "Saved/AssetReview/modern_source_review/f0d07d4c7d25ca1b1980/anatomy.blend",
+    "sha256": "0de808a9caa16bc241aeb2fd3e95d4533f6ae12f1f169b84d2b32fb86e90a86f"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/modern_fixed_wing/B777_Longbody/flight.blend",
+    "sha256": "3fe7459343f4d1865599db5b7a869835f60bc103c60d2770e42b28ba49b17535"
+  },
+  "objects": [
+    "Cockpit Windows",
+    "Fan Blades Port",
+    "Fan Blades Starboard",
+    "Flap struts",
+    "Fuselage",
+    "Jet Engines",
+    "Wings"
+  ],
+  "omitted_objects": [],
+  "materials": {
+    "Plane Texture": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/B777_Longbody/original_paint.png",
+        "sha256": "9a7441dcae949652addbd3bff2e4ed4c9f7cfa88a0d8bb4f7a4e7091f8f2f692"
+      },
+      "base_color_encoding": "srgb",
+      "roughness_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/B777_Longbody/original_roughness.png",
+        "sha256": "e767ab93f8999bd72f43e9af6b320661b8ed3a97b714f82338e65c3cda660cec"
+      },
+      "roughness_channel": "r",
+      "uv_layer": "UVMap"
+    },
+    "Stainless": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Stainless.001": {
+      "base_color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "roughness": 0.5,
+      "metallic": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "cockpit": {
+      "base_color": [
+        0.025,
+        0.036,
+        0.045
+      ],
+      "roughness": 0.12,
+      "metallic": 0.0,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine": {
+      "base_color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "roughness": 0.5,
+      "metallic": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "rotors": [],
+  "rotor_authoring": [],
+  "source_forward_factor": 0.970936689431584,
+  "original_material_notice": {
+    "file": "Saved/AssetReview/modern_fixed_wing/B777_Longbody/ORIGINAL_PAINT_NOTICE.txt",
+    "sha256": "9dd1926295b8592d68cb1c977a9af535f02916c3edee6973d0c9522d3e98c9a0"
+  },
+  "retained_images": [
+    {
+      "name": "original_paint.png",
+      "file": "Saved/AssetReview/modern_fixed_wing/B777_Longbody/original_paint.png"
+    }
+  ],
+  "publisher_shader_groups_removed": true,
+  "target_span_m": 64.8,
+  "target_length_m": 73.86,
+  "reference_height_verified": false,
+  "unassigned_materials_filled": [],
+  "changes": [
+    "Source originals unchanged; small source-forward proportion fit before uniform span/SI normalization.",
+    "Original unbranded coating replaces all publisher images/shaders. Canonical CC0 normal used for F22; source studio/HDRI omitted."
+  ],
+  "source_files_modified": false,
+  "scope": "Explicit original paint and static flight configuration, not aerodynamic calibration or runtime acceptance."
+}

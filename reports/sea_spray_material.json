@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "material": {
+    "path": "/Game/Materials/M_TruthSeaSpray.M_TruthSeaSpray",
+    "file": "Content/Materials/M_TruthSeaSpray.uasset",
+    "sha256": "8c4adef94f2bf1e5ab81fab4db8cba42a3919b3cc31728d5f9ec611548a5201c",
+    "bytes": 10682,
+    "material_domain": "surface",
+    "shading": "default_lit",
+    "blend": "translucent",
+    "lighting_mode": "surface_per_pixel_lighting",
+    "translucency_pass": "before_dof",
+    "two_sided": true,
+    "depth_test": true,
+    "per_pixel_fog": true,
+    "cloud_fogging": true,
+    "vertex_fog": true,
+    "velocity_output": false,
+    "emissive": false,
+    "material_time": false,
+    "textures": 0,
+    "roughness": 0.7,
+    "specular": 0.2,
+    "depth_fade_cm": 35.0,
+    "input_names": [
+      "UV",
+      "Alpha",
+      "World"
+    ],
+    "mask_model": "sparse_world_plumes_v2",
+    "pixel_depth_offset": {
+      "connected": false,
+      "zero_default": true,
+      "readback": "native_editor_only_scalar_input",
+      "source_sha256": {
+        "Source/TruthTracksEditorTools/TruthAuthoringLibrary.h": "93a0832f6cbda6b530d7f0f1c17fd6b71b30c448de014d04aa5165f0729e1e55",
+        "Source/TruthTracksEditorTools/TruthAuthoringLibrary.cpp": "8b5c1c64a5a14c63cff6ccd106b72ce6e84ab177f844fdef1510d0a92e3aa778"
+      }
+    },
+    "mask_code_sha256": "40238a8c902d9dbaf5f4659065c4e29dcb201de6e4ec551a4ae25c91feb566bc",
+    "graph_node_classes": {
+      "MaterialExpressionVertexColor": 1,
+      "MaterialExpressionConstant": 2,
+      "MaterialExpressionTextureCoordinate": 1,
+      "MaterialExpressionWorldPosition": 1,
+      "MaterialExpressionCustom": 1,
+      "MaterialExpressionDepthFade": 1
+    }
+  },
+  "source_sha256": {
+    "tools/sea_spray_material.py": "3df33dffb6bd9a3e77d3706af3e8c2872d9407af360107ef51570a1495cef1d0",
+    "tools/author_sea_spray_material.py": "619c6bac6125ba5e69699f74435aee06102bc2ae3109e9aeabf93accec96be57",
+    "tools/audit_sea_spray_material.py": "b5069a412596e63a4f0208609c32cddd29f168511c909f7bf3a4763786aee04d"
+  },
+  "contract": {
+    "vertex_color": "RGB linear diffuse tint supplied by actor, nominal0.8..0.95; A optical coverage0..1",
+    "coordinates": "UV0 in0..1; U across the sheet, V along the elongated sheet; native actor owns geometry orientation/size",
+    "time": "No material clock, history, external textures or emissive glow. Native actor owns explicit sample time and world placement.",
+    "alpha": "Sparse narrow tapered vertical plumes with world-anchored filtered fraying, peak optical alpha0.24 times actor alpha. Unresolved filaments blend to their small mean coverage. DepthFade35cm; no physical droplet distribution or calibrated extinction."
+  },
+  "scope": "Saved graph/package/source acceptance only. Lit native water/cloud/fog interaction, geometry occlusion, shutter replay and performance require actual captures. Optical spray sheets do not add nonlinear wave-breaking forces."
+}

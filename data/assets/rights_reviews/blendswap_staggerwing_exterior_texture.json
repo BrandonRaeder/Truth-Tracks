@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "asset": "BlendSwap_Staggerwing",
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66900",
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/d746c0c84bdb8a4b2051/extracted/Beechcraft-Staggerwing/model17.blend",
+    "archive_entry": "Beechcraft-Staggerwing/model17.blend",
+    "bytes": 17775976,
+    "sha256": "1cd56c8d099da1bc3295339d23b05de6c763f5376e6a69464fd261184249451f"
+  },
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/d746c0c84bdb8a4b2051/source.zip",
+    "sha256": "d746c0c84bdb8a4b2051af0f89e35c2253d589ad6c82f6662d9fb2df7128368b",
+    "bytes": 7304667
+  },
+  "selected_texture": {
+    "name": "98215466679258f96d03.png",
+    "type": "IMAGE",
+    "size": [
+      1024,
+      1024
+    ],
+    "colorspace": "sRGB",
+    "source": "FILE",
+    "filepath": "//..\\..\\blendswap\\d746c0c84bdb8a4b2051\\legacy_migration_1cd56c8d099da1bc3295\\Textures\\98215466679258f96d03.png",
+    "packed": false,
+    "users": 3,
+    "file": "Saved/AssetReview/blendswap/d746c0c84bdb8a4b2051/legacy_migration_1cd56c8d099da1bc3295/Textures/98215466679258f96d03.png",
+    "sha256": "98215466679258f96d033b2db24e2c5812a0905af2acab44b132057c6484b09e",
+    "bytes": 749343
+  },
+  "archive_correspondence": [
+    {
+      "archive_entry": "Beechcraft-Staggerwing/textures/texture.png",
+      "sha256": "98215466679258f96d033b2db24e2c5812a0905af2acab44b132057c6484b09e",
+      "bytes": 749343
+    }
+  ],
+  "original_bindings": [
+    {
+      "material": "TT_Legacy_0",
+      "source_uv_layer": "texture.png"
+    },
+    {
+      "material": "TT_Legacy_2",
+      "source_uv_layer": "texture.png"
+    },
+    {
+      "material": "TT_Legacy_7",
+      "source_uv_layer": "UVMap"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "reports/exterior_texture_batch_archive_correspondence.json",
+      "sha256": "96e0d9209f54e0b00abbb2e86ca5cbcf01a94cc97ca37afbffc75eaecc69a3ad"
+    },
+    {
+      "file": "reports/aircraft_appearance_binding_inspection.json",
+      "sha256": "efc984f6f78d1c400f350ebf33d79c417b7866c63eb5e3025374169ec034e88e"
+    },
+    {
+      "file": "reports/exterior_texture_batch_uv_authoring.json",
+      "sha256": "c46cba7cd63abaaf2b3b4f60e7784fcff3f1b8767a2e77b301e59a8283955abf"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d746c0c84bdb8a4b2051/extracted/Beechcraft-Staggerwing/Read-Me.txt",
+      "sha256": "3d6b215b7383d204584af08fcac0efa6f6200804e30bf4d56cc816267a9fc581"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d746c0c84bdb8a4b2051/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "8ab0cf808bcd5318ced6f65e29ab184110bf589b04b4234eee3b85dd8fc08a1e"
+    },
+    {
+      "file": "data/assets/rights_reviews/blendswap_staggerwing.json",
+      "sha256": "0bf5cc217b3f0fca38112cb4dcbd98fed2c6d7d44413acbb0e2614dba3151efe"
+    }
+  ],
+  "decision": "Select the independently supplied asset-level CC grant for this exact archive exterior atlas. Archive bitmap bytes match the migrated image exactly. Shader links and explicit UVs correspond to selected exterior materials. Prior omission due to absent in-image artist signature is superseded for this selected atlas by its exact archive correspondence and whole-asset grant; a missing signature alone is not evidence of a different creator. Other images and all scripts remain omitted.",
+  "third_party_rights_pending": false,
+  "limitations": [
+    "Uploader grant and lack of additional exterior credit are not an independent warranty of upstream ownership.",
+    "F13 separately credited Karl Reisman interior images/instruments remain excluded.",
+    "Source diffuse atlases can contain baked lighting and wear. Surface reflectance and exact historical livery identity are uncalibrated."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "prefix":"heritage_propeller",
+  "inspection":"reports/remaining_propeller_geometry_inspection.json",
+  "references":"reports/heritage_propeller_primary_references.json",
+  "models":[
+    {"id":"D3A","rpm":2100,"prior":{"mass":3300,"area":34.9,"power":969410,"speed":62,"envelope":[53,75],"zero_lift_drag_coefficient":0.045}},
+    {"id":"Alize","rpm":1500,"prior":{"mass":7000,"area":36,"power":1434222,"speed":85,"envelope":[70,100],"zero_lift_drag_coefficient":0.045}},
+    {"id":"Do28","rpm":2200,"prior":{"mass":3500,"area":29,"power":566732,"speed":62,"envelope":[48,75],"zero_lift_drag_coefficient":0.045}},
+    {"id":"A26","rpm":1600,"prior":{"mass":12500,"area":50.2,"power":2982800,"speed":95,"envelope":[80,112],"zero_lift_drag_coefficient":0.045}},
+    {"id":"FW200","rpm":1500,"prior":{"mass":15500,"area":118,"power":2118240,"speed":70,"envelope":[55,85],"zero_lift_drag_coefficient":0.045}},
+    {"id":"HP42","rpm":1500,"prior":{"mass":12500,"area":277.68718464,"power":1461600,"speed":45,"envelope":[38,53],"zero_lift_drag_coefficient":0.05}},
+    {"id":"G38","rpm":1200,"prior":{"mass":20000,"area":290,"power":2353600,"speed":48,"envelope":[40,58],"zero_lift_drag_coefficient":0.045}}
+  ],
+  "limitations":["Plain fixed-gear exterior inspection approximations; all mass,inertia,engine,drag,controls and constant RPM remain unmeasured priors.","No takeoff,landing,stall/spin,water contact,gear or engine-governor calibration. Level and tyre-contact heights are recorded separately.","Alize height and propeller diameter remain explicit source-envelope discrepancies. HP42/G38 exact variant,length and height are not accepted."]
+}

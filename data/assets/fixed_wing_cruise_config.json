@@ -1,0 +1,35 @@
+{
+  "models": {
+    "BlendSwap_C460": {
+      "bays": [1, 2], "doors": ["porteD1", "porteD2", "porteD3", "porteG1", "porteG2", "porteG3"],
+      "remove_objects": ["roueD", "roueG", "axeD", "axeD1", "axeG", "axeG1", "porteD1", "porteD2", "porteD3", "porteG1", "porteG2", "porteG3"],
+      "panel_color": [0.015, 0.13, 0.2],
+      "description": "Static main gear retracted, two gear bay rims closed with original blue panels. Cockpit side doors and fixed tail skid retained. No gear animation or ground operation."
+    },
+    "BlendSwap_MS406": {
+      "bays": [4, 5], "doors": ["porteD", "porteG"],
+      "remove_objects": ["roueD", "roueG", "axeDB", "axeDH", "axeGB", "axeGH", "porteD", "porteG"],
+      "panel_color": [0.25, 0.32, 0.34],
+      "description": "Static main gear retracted and two source gear bay rims closed with original underside panels. Fixed tail skid retained. No gear animation, ground operations or subtype acceptance."
+    },
+    "BlendSwap_CaravanAmphibious": {
+      "bays": [], "doors": [], "remove_objects": [], "panel_color": [0.7, 0.7, 0.7],
+      "static_translations": [
+        {"objects": ["roueFD", "roueFG"], "translation_source": [0, 0, 0.4]}
+      ],
+      "static_rotations": [
+        {"objects": ["axeFD", "roueAFD"], "pivot_source": [-5.55, 1.567, -1.75], "axis": "Y", "angle_deg": 70},
+        {"objects": ["axeFG", "roueAFG"], "pivot_source": [-5.55, -1.567, -1.75], "axis": "Y", "angle_deg": 70},
+        {"objects": ["gouvernailD"], "pivot_source": [3.045, 1.567, -1.02], "axis": "Y", "angle_deg": -75},
+        {"objects": ["gouvernailG"], "pivot_source": [3.045, -1.567, -1.02], "axis": "Y", "angle_deg": -75}
+      ],
+      "description": "Static airborne amphibious configuration: main tires raised within open float wells, bow wheels folded forward/up, water rudders raised. Float braces retained. General arrangement informed by Wipaire 8750 manual figures 3-1/4-5; exact source float make, dimensions, linkage and pose not calibrated. No water contact or landing acceptance."
+    },
+    "BlendSwap_Ho229": {
+      "bays": [4, 5, 6],
+      "doors": ["porteA", "porteAD", "porteAG", "porteD1", "porteD2", "porteD3", "porteG1", "porteG2", "porteG3"],
+      "panel_color": [0.3, 0.45, 0.47],
+      "description": "Static retracted tricycle gear; three source gear bay rims closed with original panels. Turbine meshes remain static inside engine ducts, as distant external jet depiction. No historical performance, takeoff/landing or supersonic acceptance."
+    }
+  }
+}

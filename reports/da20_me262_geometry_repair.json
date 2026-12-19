@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "BlendSwap_DA20",
+      "source": {
+        "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/legacy_migration_a9861e22cbad50648f36/derived.blend",
+        "sha256": "e2ed2f854c3db24971345d52d506d615c0baa70497d7e9d4867e4dbc63c78c98"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/recovered/BlendSwap_DA20/recovered.blend",
+        "sha256": "b1d6b0f2aca3bdc08416754c77ad9aa058d87995b29cb7e09d1de65af2e60c16"
+      },
+      "original_dimensions_source": [
+        7.22982382774353,
+        10.829385757446289,
+        2.2497029304504395
+      ],
+      "repaired_dimensions_m": [
+        7.236910019467331,
+        10.84,
+        2.109999994936345
+      ],
+      "uniform_scale_to_m": 1.0009801333881205,
+      "changes": [
+        {
+          "kind": "local_tail_height_correction",
+          "lowering_m": 0.14190793940592647,
+          "root_plane_z_source": 0.15,
+          "full_translation_above_z_source": 1.0,
+          "aft_of_x_source": 1.8,
+          "objects": [
+            "derive",
+            "direction",
+            "fuselage",
+            "profondeur",
+            "trous"
+          ],
+          "basis": "Diamond DA202 Rev18 pages1-3/1-4: T-tail layout and 2.10/2.11m published approximate ground height. Use2.11m table. Exact fin profile remains a reconstruction assumption."
+        }
+      ],
+      "source_files_modified": false,
+      "runtime_admitted": false
+    },
+    {
+      "id": "BlendSwap_Me262",
+      "source": {
+        "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/legacy_migration_f38e6d055cf5ba2af105/derived.blend",
+        "sha256": "fee5c7934368dc374649654333d8e30b2a08dd88b7003ba579bf4fd143e2fc40"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/recovered/BlendSwap_Me262/recovered.blend",
+        "sha256": "5dcd3eeb30eec2d0345b38c069e059e21d1e959b38e16d1dc9889bc00a13b720"
+      },
+      "original_dimensions_source": [
+        12.481424808502197,
+        10.546697616577148,
+        3.785878539085388
+      ],
+      "repaired_dimensions_m": [
+        10.591800212860107,
+        12.496800422668457,
+        3.4543999433517456
+      ],
+      "uniform_scale_to_m": 1.0,
+      "changes": [
+        {
+          "kind": "documented_axis_proportion_reconstruction",
+          "axis_factors": [
+            0.8486050400900538,
+            1.184901706137636,
+            0.912443430061687
+          ],
+          "target_dimensions_xyz_m": [
+            10.5918,
+            12.4968,
+            3.4544
+          ],
+          "basis": "USAF museum41ft span,34ft9in length,11ft4in height; Aviation Oct/Nov1945 design analysis text and three-view inspected. Explicit geometry repair, not axis relabeling or tolerance relaxation.",
+          "limitations": "Overall envelope and broad silhouette repaired. Local sections, sweep and stations remain approximate; no CAD-level dimensional fidelity. Gear-up authoring follows this ground-envelope repair."
+        }
+      ],
+      "source_files_modified": false,
+      "runtime_admitted": false
+    }
+  ]
+}

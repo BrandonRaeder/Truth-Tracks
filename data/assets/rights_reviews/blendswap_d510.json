@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "asset": "Dewoitine D.510",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/c1ea2734f8af2407a260/source.zip",
+    "sha256": "c1ea2734f8af2407a260cfd5026456444f779eb7ac6ad9f5910aadeff4f6b09a",
+    "bytes": 2558688
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/c1ea2734f8af2407a260/extracted/D510/d510.blend",
+    "archive_entry": "D510/d510.blend",
+    "bytes": 4733516,
+    "sha256": "d8491ff65025fbdf861f0b09cc1abee4857c72ec0eac8dca9b4477a5e5f8aaf5"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66569",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/c1ea2734f8af2407a260/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "e4505e464dd2254e4ef3c27ed06cb6108fed8da59d4034c55e4394860cd70cdd"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/c1ea2734f8af2407a260/extracted/D510/Read-Me.txt",
+      "sha256": "db655de161cf95eb2d73de1536e436ee918329f9774cbde4d3111efe5b8a5752"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author meshes. Reviewed atlas reads DewoitineD510:2010 BARANGER Emmanuel. Instrument and other images omitted. No downloaded flight model or detailed instruments retained."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "antene",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "axesD",
+    "axesG",
+    "bol",
+    "cables",
+    "cacheD",
+    "cacheG",
+    "direction",
+    "echappes",
+    "fuselage",
+    "grilles",
+    "guns",
+    "helice",
+    "interieur",
+    "inttour",
+    "inttourvitres",
+    "intvitres",
+    "pate",
+    "pito",
+    "profondeur",
+    "roueD",
+    "roueG",
+    "seat",
+    "tourvitres",
+    "trous",
+    "vitres"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/c1ea2734f8af2407a260/legacy_migration_d8491ff65025fbdf861f/Textures/3282065feb35bb509b38.png",
+      "sha256": "3282065feb35bb509b382ada625f5b6ce57e5e3c65e25ae660caeaf1fec4e485"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/c1ea2734f8af2407a260/legacy_migration_d8491ff65025fbdf861f/Textures/a9effb436526350f9eb4.png",
+      "sha256": "a9effb436526350f9eb4cfa2b8e57f536fdcc9f32db2226e508215d379942976",
+      "reason": "Original scalar PBR replaces this source image; review: Reviewed atlas reads DewoitineD510:2010 BARANGER Emmanuel. Instrument and other images omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

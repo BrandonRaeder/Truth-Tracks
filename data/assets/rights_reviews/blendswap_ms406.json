@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "asset": "Morane Saulnier MS 406",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/c22bb70b2ab8f395e0f1/source.zip",
+    "sha256": "c22bb70b2ab8f395e0f19a4c9734df8df3b5a882b98ffaca808fe53d4dbef745",
+    "bytes": 2426602
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/c22bb70b2ab8f395e0f1/extracted/MS-406/ms406.blend",
+    "bytes": 3773896,
+    "archive_entry": "MS-406/ms406.blend",
+    "sha256": "38b78ab2802a1474045638e75bec71a621641475a53c214a3c0415f0458aaad6"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69601",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/c22bb70b2ab8f395e0f1/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "4f043932931c34c8cf2e620b7055bad5484accd22b728852a66c0448f1119a53"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/c22bb70b2ab8f395e0f1/extracted/MS-406/Read-Me.txt",
+      "sha256": "e413a350af5ee5b9949304127fb0dd614bb494e014442356003d1efd9fde7e5c"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected exterior texture visibly identifies BARANGER Emmanuel 2010, matching archive author and independent CC0 grant. All instrument and other images omitted."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "air",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "bol",
+    "bosses",
+    "canon",
+    "canopy",
+    "direction",
+    "echappes",
+    "fuselage",
+    "guns",
+    "helice",
+    "pate",
+    "porteD",
+    "porteG",
+    "priseair",
+    "profondeur",
+    "roueD",
+    "roueG",
+    "tourcanopy",
+    "tourvitres",
+    "trous",
+    "viseur",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/c22bb70b2ab8f395e0f1/legacy_migration_38b78ab2802a14740456/Textures/61c95be4a6289fbc563a.png",
+      "sha256": "61c95be4a6289fbc563a7862ce7740378289730988d4ab3348f6f8a732854e8c"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

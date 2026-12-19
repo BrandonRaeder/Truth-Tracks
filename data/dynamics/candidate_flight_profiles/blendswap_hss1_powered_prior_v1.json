@@ -1,0 +1,55 @@
+{
+  "id": "blendswap_hss1_powered_prior_v1",
+  "integration": "rotorcraft_powered_v1",
+  "mass_kg": 5000,
+  "inertia_kg_m2": [
+    23000.0,
+    65000.0,
+    76000.0
+  ],
+  "rotor_radius_m": 8.5344,
+  "main_rpm": 220.0,
+  "maximum_continuous_power_w": 950767.3362673946,
+  "induced_power_factor": 1.15,
+  "profile_power_w": 90000,
+  "transmission_efficiency": 0.86,
+  "density_lapse_exponent": 1,
+  "maximum_thrust_weight_ratio": 1.8,
+  "tail_arm_m": 10.13041341304779,
+  "reaction_torque_sign": 1,
+  "drag_area_body_m2": [
+    8.0,
+    12.0,
+    14.0
+  ],
+  "maximum_speed_mps": 45.0,
+  "maximum_climb_mps": 3,
+  "maximum_descent_mps": 1.5,
+  "maximum_tilt_deg": 25,
+  "collective_slew_per_s": 0.25,
+  "attitude_slew_deg_s": 10,
+  "reference": "https://sikorskyarchives.com/home/sikorsky-product-history/helicopter-innovation-era/sikorsky-s-58/ ; Archive military-family full nose-to-tail length46ft9in=14.2494m,main diameter56ft=17.0688m. https://www.caa.co.uk/Documents/Download/3941/0971aecc-3c7d-48aa-b0b1-b4df9c61e887/944 ; EASA2020S58 type data PDFpp4/5:four/four blades,tail diameter2.90m,height4.85m,1275hp maximum continuous,rotor170..258RPM. EASA fuselage length11.89m uses a different unresolved envelope and is not selected for the source full tail-fin envelope. https://rosap.ntl.bts.gov/view/dot/81739/dot_81739_DS1.pdf ; FAA1959 PDFp82:H34 desirable rotor195..220RPM. Source exact military subtype remains unidentified.",
+  "reference_scope": "S58 military-family geometry from Sikorsky Archives; EASA S58 piston continuous power1275hp and2.90m tail rotor diameter. FAA1959 H34 desirable cruise220RPM. Exact source variant unidentified; no turbine conversion claim.",
+  "assumptions": "5000kg scenario mass,unmeasured inertia/drag and90kW rotor profile-power assumption; induced factor1.15 and transmission efficiency.86 are declared loss priors. Tail RPM1100 is an uncoupled visual5:1 assumption. Source mesh hub separation supplies tail moment arm; geometric centre is not measured CG. Static coning2deg; no dynamic flapping,ground or autorotation acceptance. Tail moment arm uses measured selected mesh hub separation; CG remains a geometric reference.",
+  "excluded_operations": [
+    "ground contact",
+    "takeoff/landing acceptance",
+    "autorotation",
+    "engine failure",
+    "vortex ring state",
+    "steep descent",
+    "ground effect",
+    "blade stall",
+    "manufacturer handling calibration"
+  ],
+  "runtime_admitted": false,
+  "calibration": "Unmeasured5000kg H34/S58-family powered free-flight prior; rotor radius,RPM and continuous-power anchors have primary references. Inertia,losses,drag,controls and envelope are scenario assumptions.",
+  "reference_length_m": 20.11443238866875,
+  "wing_span_m": 17.0688,
+  "minimum_clearance_m": 300.0,
+  "nominal_speed_mps": 20.0,
+  "accepted_speed_range_mps": [
+    0,
+    45
+  ]
+}

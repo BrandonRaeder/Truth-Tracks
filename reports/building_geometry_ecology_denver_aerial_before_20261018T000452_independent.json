@@ -1,0 +1,176 @@
+{
+  "passed": true,
+  "case": {
+    "name": "ecology_denver_aerial_before",
+    "scene": "ecology_denver",
+    "directory": "data\\scenes",
+    "kind": "before",
+    "view": {
+      "view": "aerial",
+      "camera": "Saved\\Diagnostics\\building_geometry_pair_views_20261018T000452\\ecology_denver_aerial.json",
+      "camera_sha256": "59a4ed8f1cdcf6d66f35921df3cf3877859167418604099381f71e653aef327e",
+      "focal_length_mm": 35.0,
+      "focus_distance_m": 55.15985859300221,
+      "selected_source_building": "osm_way_305776049",
+      "selection": "Largest mapped pyramidal roof if present; otherwise nearest mapped building to origin.",
+      "position_enu_m": [
+        -23.7656061045237,
+        -154.66195107102035,
+        36.19170227812019
+      ],
+      "look_at_enu_m": [
+        3.2343938954762983,
+        -118.66195107102035,
+        4.291702278120193
+      ]
+    }
+  },
+  "render_report": "reports\\building_geometry_ecology_denver_aerial_before_20261018T000452.json",
+  "exit_code": 0,
+  "runs": [
+    "Saved\\Runs\\20261018T000725_4674184E"
+  ],
+  "image_dataset_audit": {
+    "passed": true,
+    "run": "Saved\\Runs\\20261018T000725_4674184E",
+    "frames": 6,
+    "samples": 48,
+    "resolution": [
+      1280,
+      720
+    ],
+    "vessel_wakes": {
+      "applicable": true,
+      "passed": true,
+      "enabled": true,
+      "sources": 0,
+      "materials": 1,
+      "material_kinds": [
+        "runtime"
+      ],
+      "spectral_composition": false,
+      "sample_rows": 48,
+      "maximum_uniform_rounding_error": 0,
+      "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+    },
+    "clouds": {
+      "applicable": true,
+      "passed": true,
+      "preset": 1,
+      "shutter_samples": 48,
+      "texture_bindings": 2,
+      "phase_vectors": 3,
+      "maximum_wrapped_float_phase_error": 4.984901380566953e-13,
+      "configured_direct_cloud_trace": true,
+      "renderer_ownership": {
+        "applicable": true,
+        "passed": true,
+        "job_cvars": 4,
+        "outer_cvars": 4,
+        "external_changes_preserved": 0,
+        "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+      },
+      "sky_ambient_occlusion": {
+        "applicable": true,
+        "passed": true,
+        "enabled": true,
+        "skylights": 1,
+        "scope": "Actual registered skylight/CVar settings and per-shutter native checks; GPU shadow/ambient radiometry remains separate."
+      },
+      "scope": "Preserved material/noise bindings, altitude shell, renderer history controls and native per-shutter phase/scalar/texture/light readbacks. Independent geographic wind-phase reconstruction; no claim of measured clouds, calibrated radiometry or identical GPU images."
+    },
+    "storm_effects": {
+      "applicable": false,
+      "enabled": false
+    },
+    "sea_spray": {
+      "applicable": false,
+      "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+    },
+    "fleet_history_reuse": {
+      "applicable": false
+    },
+    "target_pose_validation_applicable": false,
+    "target_pose_samples": 0,
+    "separate_human_rider_audit": null,
+    "maximum_intrinsics_error_px": 6.684187610517256e-06,
+    "maximum_camera_origin_error_m": 4.916495094393641e-10,
+    "maximum_engine_sequence_time_difference_s": 1.666645200001926e-05,
+    "moving_camera": true,
+    "maximum_camera_extrinsics_error": 3.560713281558492e-06,
+    "camera_precision": {
+      "origin_error_m": 4.916495094393641e-10,
+      "rotation_max_abs_error": 2.2796036447392254e-08,
+      "rotation_max_abs_limit": 2.2796400910613414e-08,
+      "rotation_unit_float32_ulps": 0.19122701371088624,
+      "native_path_nlerp_branch": 1.0,
+      "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+      "float_pi_model_max_abs_error": 4.723998969780041e-13,
+      "renderer_model_rounding_max_abs_limit": 7.530412797796433e-13,
+      "view_translation_consistency_error_m": 3.2953550999081926e-10,
+      "view_translation_consistency_limit_m": 9.682737828154454e-10,
+      "translation_max_abs_error_m": 3.560713281558492e-06,
+      "translation_max_abs_limit_m": 3.5618508168589228e-06,
+      "orthogonality_max_abs_error": 1.2005951788296443e-12
+    },
+    "maximum_articulation_position_error_m": 0,
+    "maximum_articulation_orientation_error_rad": 0,
+    "maximum_articulation_attachment_error_m": 0,
+    "maximum_render_pose_vs_30hz_reference_error_m": 0,
+    "maximum_orientation_reference_error_rad": 0,
+    "maximum_fleet_render_pose_error_m": 0,
+    "maximum_fleet_render_orientation_error_rad": 0,
+    "frame_pixel_statistics": [
+      {
+        "mean": 71.35986545138888,
+        "std": 47.570378614015034,
+        "bytes": 1323217
+      },
+      {
+        "mean": 71.46884476273148,
+        "std": 47.55286636186785,
+        "bytes": 1314854
+      },
+      {
+        "mean": 71.5190310329861,
+        "std": 47.546086289131445,
+        "bytes": 1313187
+      },
+      {
+        "mean": 71.5390451388889,
+        "std": 47.54500905376642,
+        "bytes": 1312726
+      },
+      {
+        "mean": 71.54695999710648,
+        "std": 47.54561155663634,
+        "bytes": 1312952
+      },
+      {
+        "mean": 71.54974609375,
+        "std": 47.54701557371777,
+        "bytes": 1313443
+      }
+    ],
+    "adjacent_frame_mean_absolute_change": [
+      0.1461183449074074,
+      0.06400354456018519,
+      0.028246166087962963,
+      0.014616970486111111,
+      0.009805772569444444
+    ],
+    "tracks": {
+      "run": "Saved\\Runs\\20261018T000725_4674184E",
+      "rows": 0,
+      "targets": 0,
+      "frames": 8,
+      "samples_per_target": null,
+      "noise_sigma_measured_m": null,
+      "max_displacement_per_frame_m": null,
+      "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+      "errors": [],
+      "passed": true
+    },
+    "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "BlendSwap_B36",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "RightInner",
+          "passed": true,
+          "diameter_m": 6.077796672266322,
+          "source_metric_diameter_m": 6.077797092312303,
+          "absolute_error_m": 4.2004598110878533e-07,
+          "pivot_flu_m": [
+            -3.125572681427002,
+            -7.744668483734131,
+            -2.568422555923462
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_B36/BlendSwap_B36_RightInner.fbx",
+            "sha256": "eb884e5b3ccd32def05cdc290709e97861b323082c43ae5c6c338b29ad4f2c1e"
+          }
+        },
+        {
+          "role": "RightCentre",
+          "passed": true,
+          "diameter_m": 6.077796672266322,
+          "source_metric_diameter_m": 6.077797053126555,
+          "absolute_error_m": 3.8086023312899897e-07,
+          "pivot_flu_m": [
+            -3.4381191730499268,
+            -13.750617027282715,
+            -2.3311877250671387
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_B36/BlendSwap_B36_RightCentre.fbx",
+            "sha256": "bd581b07619b45b2a3e19c625aac55a9e3b1e06ab086fbcc21aa77f8c818b4f0"
+          }
+        },
+        {
+          "role": "RightOuter",
+          "passed": true,
+          "diameter_m": 6.077796672266322,
+          "source_metric_diameter_m": 6.077797057468782,
+          "absolute_error_m": 3.8520246015139037e-07,
+          "pivot_flu_m": [
+            -3.7230870723724365,
+            -19.756563186645508,
+            -2.1012630462646484
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_B36/BlendSwap_B36_RightOuter.fbx",
+            "sha256": "d24e430c798747f98fd8061d91b0299a5d1bbb2c00b1df9bae4b5a0a200562fc"
+          }
+        },
+        {
+          "role": "LeftInner",
+          "passed": true,
+          "diameter_m": 6.077797151254196,
+          "source_metric_diameter_m": 6.077797082335498,
+          "absolute_error_m": 6.891869830383257e-08,
+          "pivot_flu_m": [
+            -3.125572681427002,
+            7.744670867919922,
+            -2.568422794342041
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_B36/BlendSwap_B36_LeftInner.fbx",
+            "sha256": "232a72719aec9743cc8da67b1eb3d5ebfa3507ded671167ee11489424a37b436"
+          }
+        },
+        {
+          "role": "LeftCentre",
+          "passed": true,
+          "diameter_m": 6.0777985796101,
+          "source_metric_diameter_m": 6.077798929568955,
+          "absolute_error_m": 3.499588547839494e-07,
+          "pivot_flu_m": [
+            -3.4381186962127686,
+            13.750617027282715,
+            -2.3311877250671387
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_B36/BlendSwap_B36_LeftCentre.fbx",
+            "sha256": "c11c45ab8db0069f7c406964604c7219a4a74e8aa70393148cbe5fc551291d1b"
+          }
+        },
+        {
+          "role": "LeftOuter",
+          "passed": true,
+          "diameter_m": 6.077800198203604,
+          "source_metric_diameter_m": 6.07779887992453,
+          "absolute_error_m": 1.318279073458939e-06,
+          "pivot_flu_m": [
+            -3.7230870723724365,
+            19.756563186645508,
+            -2.1012630462646484
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_B36/BlendSwap_B36_LeftOuter.fbx",
+            "sha256": "c9887f417b51cea7ba0129770e86340a4e68095b4e08fe50e9dd7c193cac840e"
+          }
+        }
+      ],
+      "minimum_engine_separation_m": 6.017097417420745,
+      "coaxial_pairs": []
+    }
+  ],
+  "scope": "Actual FBX full-turn diameter,forward shaft and separate-engine placement preserved after SI normalization. No manufacturer propeller,RPM or force calibration."
+}

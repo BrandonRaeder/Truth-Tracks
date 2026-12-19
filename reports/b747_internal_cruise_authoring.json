@@ -1,0 +1,201 @@
+{
+  "id": "B747",
+  "title": "Boeing 747 Intercontinental",
+  "passed": true,
+  "original_source": {
+    "sha256": "265c963d0796498c0238c01dafc951bbf223e836889d1470a05300b018cbdb64",
+    "archive_entry": "Boeing-747-8-Int.blend",
+    "file": "Saved/AssetReview/blendswap/e2cd9bbee427fdaaf072/extracted/Boeing-747-8-Int.blend",
+    "bytes": 20561144
+  },
+  "source": {
+    "file": "Saved/AssetReview/internal_original_finish/B747/review.blend",
+    "sha256": "b7bbd4f602ecc19301c792951a0936ce2cbbf3e28d695ca3929af8a6bfb60f1e"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/internal_airliner_flight/B747/flight.blend",
+    "sha256": "3d6290756a01ef004338a789f5b95fb370f55da26a22987953e7dcdc2d6ac86b"
+  },
+  "objects": [
+    "Mesh.000",
+    "Mesh.001",
+    "Mesh.002",
+    "Mesh.003",
+    "Mesh.004",
+    "Mesh.007",
+    "Mesh.011",
+    "Mesh.012",
+    "Mesh.013",
+    "Mesh.014",
+    "Mesh.015",
+    "Mesh.016",
+    "Mesh.017",
+    "Mesh.018",
+    "Mesh.019",
+    "Mesh.020",
+    "Mesh.021",
+    "Mesh.022",
+    "Mesh.023",
+    "Mesh.024",
+    "Mesh.025",
+    "Mesh.026",
+    "Mesh.027",
+    "Mesh.028",
+    "Mesh.029",
+    "Mesh.030",
+    "Mesh.031",
+    "Mesh.032",
+    "Mesh.033",
+    "Mesh.034",
+    "Mesh.035",
+    "Mesh.036",
+    "Mesh.037"
+  ],
+  "materials": {
+    "wing": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "body": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "inside": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "tail": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "glass": {
+      "base_color": [
+        0.02,
+        0.035,
+        0.05
+      ],
+      "metallic": 0.0,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "frame": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_rotor": {
+      "base_color": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "metallic": 0.3,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_metal": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_support": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_black": {
+      "base_color": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "metallic": 0.3,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_trim": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "rotors": [],
+  "changes": {
+    "removed_objects": [
+      "Mesh.005",
+      "Mesh.006",
+      "Mesh.008",
+      "Mesh.009",
+      "Mesh.010"
+    ],
+    "basis": "Explicit wheel/strut/deployed nose-cover omissions for static cruise. Source gear-independent airframe and existing 747 bay-panel meshes retained. No retraction linkage or ground-operation acceptance."
+  },
+  "source_files_modified": false,
+  "runtime_admitted": false
+}

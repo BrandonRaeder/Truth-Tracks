@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_F106",
+  "title": "Convair F106 Delta Dart (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_F106/cruise.blend",
+    "sha256": "a61795677b288586ee36c3348b2261e1a2503934e26115ae1d5544baa01b9dac"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/extracted/F-106-dart/f106.blend",
+    "archive_entry": "F-106-dart/f106.blend",
+    "bytes": 6523388,
+    "sha256": "85ef1f7a7e4dcd21f688aeeca90ff34cc9d9b32ad6d3a621079dbb777385b97a"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69637",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "b7c8ffd97bc698da7b8c521c87883d5098abe47d5c4df3b565cc8c85c384bb53"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/extracted/F-106-dart/Read-Me.txt",
+        "sha256": "9b7819270dec088c83831746d8f8637591afbfa79b50b05e03b1ff0d39064ced"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_f106.json",
+        "sha256": "12a66738454ff77a6d8e3f7706243b267677bb604c36b19b2e3ecabd0fd6d399"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 11.684,
+      "length": 21.5646
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196408/convair-f-106a-delta-dart/ ; USAF museum F106A span38ft4in, length70ft9in, height20ft4in. Original gear-down source envelope validated before static gear-up authoring. No exact serial/configuration claim.; ground-reference height validated on original source pose, then removed from gear-up envelope targets"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "derive",
+        "direction",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "inttour2",
+        "intverriere",
+        "intvitreA",
+        "intvitreB",
+        "plaques",
+        "reservoirs",
+        "sortiemoteur",
+        "spoilerD",
+        "spoilerG",
+        "supports",
+        "trous",
+        "verriere",
+        "vitreA",
+        "vitreB",
+        "voletD",
+        "voletG",
+        "TT_ClosedGearBay_3",
+        "TT_ClosedGearBay_4",
+        "TT_ClosedGearBay_5",
+        "TT_ClosedGearBay_6"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/legacy_migration_85ef1f7a7e4dcd21f688/Textures/a76750fe3bf3c2002558.png",
+        "sha256": "a76750fe3bf3c2002558e773c10561d3fc6755214a2cd56f8c8e4c4820d61177"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_23": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_24": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_31": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.73
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static F106 gear-up approximation: front and main wheels, struts, links and deployed doors removed; four reviewed bay rims capped. Intakes, exhaust nozzle, control gaps and external tank mounts retained. No gear animation, weapon use or supersonic behavior.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/legacy_migration_85ef1f7a7e4dcd21f688/derived.blend",
+      "sha256": "956a98cc6535675a7da8fac4871f615e753c1860c80eb999801414cb30d95131"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.0064593293990856,
+      "bounds_flu_m": [
+        [
+          -10.863004195127006,
+          -5.842,
+          -3.181564328416167
+        ],
+        [
+          10.863004195127008,
+          5.842,
+          3.181564328416167
+        ]
+      ],
+      "dimensions_flu_m": [
+        21.726008390254016,
+        11.684,
+        6.363128656832334
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.007484877542547385,
+        "height": 0.02670850923459622
+      },
+      "dimension_basis": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196408/convair-f-106a-delta-dart/ ; USAF museum F106A span38ft4in, length70ft9in, height20ft4in. Original gear-down source envelope validated before static gear-up authoring. No exact serial/configuration claim.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/download2_f106_bays.json",
+      "sha256": "0de180979628abf79c69fd2e4f4b626e3755d30ff4118fbc8ed9b5125294b5fc"
+    },
+    "removed_objects": [
+      "articuleB",
+      "articuleDB",
+      "articuleDH",
+      "articuleGB",
+      "articuleGH",
+      "articuleH",
+      "axeAB",
+      "axeAH",
+      "axeDB",
+      "axeDH",
+      "axeGB",
+      "axeGH",
+      "roueA",
+      "roueD",
+      "roueG",
+      "porteA",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_3",
+        "source_group": 3,
+        "vertices": 68,
+        "triangles": 66,
+        "bounds": [
+          [
+            2.7708699703216553,
+            -0.8998630046844482,
+            -1.6629400253295898
+          ],
+          [
+            3.697896957397461,
+            0.8998630046844482,
+            -0.7815930247306824
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_4",
+        "source_group": 4,
+        "vertices": 11,
+        "triangles": 9,
+        "bounds": [
+          [
+            2.8469979763031006,
+            -2.0770719051361084,
+            -1.3279850482940674
+          ],
+          [
+            3.6780989170074463,
+            -0.8301810026168823,
+            -0.9284890294075012
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_5",
+        "source_group": 5,
+        "vertices": 11,
+        "triangles": 9,
+        "bounds": [
+          [
+            2.8469979763031006,
+            0.8300589919090271,
+            -1.3279850482940674
+          ],
+          [
+            3.678100109100342,
+            2.077070951461792,
+            -0.9284879565238953
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_6",
+        "source_group": 6,
+        "vertices": 12,
+        "triangles": 10,
+        "bounds": [
+          [
+            -5.627889633178711,
+            -0.23938299715518951,
+            -1.8682401180267334
+          ],
+          [
+            -4.01860237121582,
+            0.23939000070095062,
+            -1.1823761463165283
+          ]
+        ]
+      }
+    ],
+    "configuration_source": {
+      "file": "data/assets/download2_f106_cruise_configuration.json",
+      "sha256": "c92df77274faab0c22831923b1695c81e605886b0a14ce097a7bd89ef6a12c8a"
+    }
+  }
+}

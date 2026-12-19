@@ -1,0 +1,1527 @@
+{
+ "schema_version": 1,
+ "generator": "tools/author_rolling_stock_v1.py",
+ "meshes": {
+  "rs_autorack": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_autorack.SM_RS_rs_autorack",
+   "slots": [
+    "freight",
+    "grille",
+    "gap"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "d31e31476e4acfdd96ade7eac73ffa275a88b0203f00474783292a31fd174075",
+   "bounds_cm": [
+    [
+     -1347.0,
+     -166.00010681152344,
+     114.5
+    ],
+    [
+     1347.0,
+     166.00010681152344,
+     602.0
+    ]
+   ]
+  },
+  "rs_bilevel": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_bilevel.SM_RS_rs_bilevel",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "grille"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "52b4d07dd8b380992d51b12a68a33c12cec847b22e7c5745dc8fbdb36d2e854e",
+   "bounds_cm": [
+    [
+     -1339.0,
+     -152.50010681152344,
+     42.0
+    ],
+    [
+     1339.0,
+     152.50010681152344,
+     513.0
+    ]
+   ]
+  },
+  "rs_bilevel_cab": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_bilevel_cab.SM_RS_rs_bilevel_cab",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "sign",
+    "metal",
+    "grille"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "3ad6aeac4995127ef38b1961739eb2b8df674a9f47fdc62c284e1e5d3edb7c5d",
+   "bounds_cm": [
+    [
+     -1339.0,
+     -152.50010681152344,
+     12.5
+    ],
+    [
+     1370.0,
+     152.50010681152344,
+     513.0
+    ]
+   ]
+  },
+  "rs_bogie_hs": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_bogie_hs.SM_RS_rs_bogie_hs",
+   "slots": [
+    "under",
+    "metal",
+    "yellow",
+    "gap"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "9179e0461dd0e5374d83ccda4ac5e1736bcc087605e7d3d897f438b440b91a1f",
+   "bounds_cm": [
+    [
+     -194.2888641357422,
+     -120.25371551513672,
+     32.0
+    ],
+    [
+     194.2888641357422,
+     120.25373840332031,
+     111.0
+    ]
+   ]
+  },
+  "rs_bogie_motor": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_bogie_motor.SM_RS_rs_bogie_motor",
+   "slots": [
+    "under",
+    "metal",
+    "yellow",
+    "gap"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "3dbe4d48d13aa2a14e07e7e5f9a8a278d055a58b476a997de024a21b689c90dc",
+   "bounds_cm": [
+    [
+     -186.7888641357422,
+     -116.25,
+     23.0
+    ],
+    [
+     186.7888641357422,
+     116.25,
+     111.0
+    ]
+   ]
+  },
+  "rs_bogie_pass": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_bogie_pass.SM_RS_rs_bogie_pass",
+   "slots": [
+    "under",
+    "metal",
+    "yellow",
+    "gap"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "2ed582f321ba98a1a4f50eaa03631a60f617d70240fbaea587918b36538ddfce",
+   "bounds_cm": [
+    [
+     -181.7888641357422,
+     -116.25,
+     32.0
+    ],
+    [
+     181.7888641357422,
+     116.25,
+     111.0
+    ]
+   ]
+  },
+  "rs_boxcar": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_boxcar.SM_RS_rs_boxcar",
+   "slots": [
+    "freight",
+    "metal",
+    "under"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "124d276ecd19f938ac237702c019f4329c47e17e32b08ff45e4950d795d66665",
+   "bounds_cm": [
+    [
+     -890.0,
+     -172.50001525878906,
+     65.0
+    ],
+    [
+     890.0,
+     172.50001525878906,
+     471.5
+    ]
+   ]
+  },
+  "rs_buffers": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_buffers.SM_RS_rs_buffers",
+   "slots": [
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "545c80aeef8380e5ef747fcfaf9e0618b8e9c7b5c6f7cc1f480bc69f8aeca5cf",
+   "bounds_cm": [
+    [
+     -71.00000762939453,
+     -107.50000762939453,
+     86.0
+    ],
+    [
+     5.241582870483398,
+     107.50000762939453,
+     126.0
+    ]
+   ]
+  },
+  "rs_coach_ic": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_coach_ic.SM_RS_rs_coach_ic",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "grille"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "70b0dc7c6558aac9ab27b542ca175a45d57ad6a3b192f18699be96f47a24164e",
+   "bounds_cm": [
+    [
+     -1364.0,
+     -142.45530700683594,
+     46.819217681884766
+    ],
+    [
+     1364.0,
+     142.45530700683594,
+     433.0
+    ]
+   ]
+  },
+  "rs_coach_ic_cab": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_coach_ic_cab.SM_RS_rs_coach_ic_cab",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "sign",
+    "grille",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "527ece574a4932315e4a3bcb788b84b38253af18f2cff7b6d20aa3090968ca64",
+   "bounds_cm": [
+    [
+     -1364.0,
+     -142.45530700683594,
+     39.43766784667969
+    ],
+    [
+     1424.5,
+     142.45530700683594,
+     433.0
+    ]
+   ]
+  },
+  "rs_coach_na": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_coach_na.SM_RS_rs_coach_na",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "grille"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "be1661024c4c82a4b415cd045b5b5e933c993bfb89ec0071e4fdfacfeca4a234",
+   "bounds_cm": [
+    [
+     -1339.0,
+     -159.99766540527344,
+     46.90683364868164
+    ],
+    [
+     1339.0,
+     159.99766540527344,
+     423.0
+    ]
+   ]
+  },
+  "rs_coal": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_coal.SM_RS_rs_coal",
+   "slots": [
+    "freight",
+    "metal",
+    "under"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "9a39be0ec38a790c4bb59e088065d005e45bdf912020dc7f9a1d550b56d4ba40",
+   "bounds_cm": [
+    [
+     -830.0000610351562,
+     -167.00006103515625,
+     52.499996185302734
+    ],
+    [
+     830.0000610351562,
+     167.00006103515625,
+     387.0
+    ]
+   ]
+  },
+  "rs_container_20": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_container_20.SM_RS_rs_container_20",
+   "slots": [
+    "container",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "d2947486af8b8a21c77ae32b0f8c57927381a7eba7ee961e748e5acb56e3b802",
+   "bounds_cm": [
+    [
+     -307.0,
+     -123.00003051757812,
+     0.0
+    ],
+    [
+     304.0,
+     123.00003051757812,
+     290.0
+    ]
+   ]
+  },
+  "rs_container_40": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_container_40.SM_RS_rs_container_40",
+   "slots": [
+    "container",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "b8cdf5260df9c5d836ad6fb2ce9bf3500242982fda06d0fea5ecd627d011d442",
+   "bounds_cm": [
+    [
+     -613.5,
+     -123.00005340576172,
+     0.0
+    ],
+    [
+     610.5,
+     123.00005340576172,
+     290.0
+    ]
+   ]
+  },
+  "rs_container_53": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_container_53.SM_RS_rs_container_53",
+   "slots": [
+    "container",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "1ae6650ca2847ac0ff573bd59f4578911d90594d0a3131563fbc483b67efe46f",
+   "bounds_cm": [
+    [
+     -811.5,
+     -131.00006103515625,
+     0.0
+    ],
+    [
+     808.5,
+     131.00006103515625,
+     290.0
+    ]
+   ]
+  },
+  "rs_coupler_na": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_coupler_na.SM_RS_rs_coupler_na",
+   "slots": [
+    "metal",
+    "under"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "044198541bf3a31bd138f6018d75d01f88d1df49fcaa995267d87b684e6df524",
+   "bounds_cm": [
+    [
+     -120.00000762939453,
+     -24.9999942779541,
+     68.0
+    ],
+    [
+     10.0,
+     125.00000762939453,
+     114.3856430053711
+    ]
+   ]
+  },
+  "rs_dmu_cab": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_dmu_cab.SM_RS_rs_dmu_cab",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "sign",
+    "grille",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "16e524885113b2a5361083ae83ad7016162a7b6f3d46f7d8dade871200a90c8b",
+   "bounds_cm": [
+    [
+     -1244.0,
+     -145.00009155273438,
+     17.0
+    ],
+    [
+     1284.5,
+     145.00010681152344,
+     460.0
+    ]
+   ]
+  },
+  "rs_dmu_mid": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_dmu_mid.SM_RS_rs_dmu_mid",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "grille",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "78295aba43685c4c99707a7d380114d2dccbb9a2bc8c98b5d1b24611b726f445",
+   "bounds_cm": [
+    [
+     -1244.0,
+     -145.00010681152344,
+     36.34352493286133
+    ],
+    [
+     1244.0,
+     145.00010681152344,
+     460.0
+    ]
+   ]
+  },
+  "rs_emu_cab_eu": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_emu_cab_eu.SM_RS_rs_emu_cab_eu",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "sign",
+    "grille",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "2f5748375e879dfaba3c166fbb4a201f6e5e0c1eb3add33014c45d9a829eb7ab",
+   "bounds_cm": [
+    [
+     -1354.0,
+     -145.00010681152344,
+     17.0
+    ],
+    [
+     1394.5,
+     145.0001220703125,
+     444.9999694824219
+    ]
+   ]
+  },
+  "rs_emu_cab_na": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_emu_cab_na.SM_RS_rs_emu_cab_na",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "sign",
+    "grille",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "1a4d9fdd1d04238ca3fdea64e4f5c5030d2f577b1e40e0bdccd0a01ec8fa0573",
+   "bounds_cm": [
+    [
+     -1339.0,
+     -159.9751434326172,
+     45.18560028076172
+    ],
+    [
+     1379.5,
+     159.9751434326172,
+     448.0
+    ]
+   ]
+  },
+  "rs_emu_mid_eu": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_emu_mid_eu.SM_RS_rs_emu_mid_eu",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "grille"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "2c04d63461c0afc80cbce4cea76cf749751368b6feb6ca86a9ffcd0cb6db3787",
+   "bounds_cm": [
+    [
+     -1294.0,
+     -145.00010681152344,
+     36.838809967041016
+    ],
+    [
+     1294.0,
+     145.00010681152344,
+     444.9999694824219
+    ]
+   ]
+  },
+  "rs_emu_mid_na": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_emu_mid_na.SM_RS_rs_emu_mid_na",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "grille"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "a9bd43766bac512ca8ce29a16b13d1d8363f29ae7df1d9f5160da91c6cab4caf",
+   "bounds_cm": [
+    [
+     -1339.0,
+     -159.9751434326172,
+     40.796791076660156
+    ],
+    [
+     1339.0,
+     159.9751434326172,
+     448.0
+    ]
+   ]
+  },
+  "rs_eot": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_eot.SM_RS_rs_eot",
+   "slots": [
+    "yellow",
+    "lamp_tail",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "bfa29798f291c7d2b531d2924676c9fd33b231e2fa19d42228e98c8f90f88bc5",
+   "bounds_cm": [
+    [
+     -12.500000953674316,
+     -10.000000953674316,
+     0.0
+    ],
+    [
+     12.500000953674316,
+     10.000000953674316,
+     70.0
+    ]
+   ]
+  },
+  "rs_flat": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_flat.SM_RS_rs_flat",
+   "slots": [
+    "freight",
+    "under",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "ee9d79c47d5eafd3fca52041ecfa1a6231e46e556c0ff4855259c7f2db0056ea",
+   "bounds_cm": [
+    [
+     -955.0000610351562,
+     -145.50006103515625,
+     62.5
+    ],
+    [
+     955.0000610351562,
+     145.5000762939453,
+     136.0
+    ]
+   ]
+  },
+  "rs_flat_bulkhead": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_flat_bulkhead.SM_RS_rs_flat_bulkhead",
+   "slots": [
+    "freight",
+    "under",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "2a9e25dd0bbecaceb373450b61948aaab2aadd1ba448681619b1977ddf662894",
+   "bounds_cm": [
+    [
+     -905.0000610351562,
+     -145.5000762939453,
+     62.5
+    ],
+    [
+     905.0000610351562,
+     145.5000762939453,
+     425.0
+    ]
+   ]
+  },
+  "rs_gondola": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_gondola.SM_RS_rs_gondola",
+   "slots": [
+    "freight",
+    "metal",
+    "under"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "0a895edc6c384e58ffd2b5039d1bf086dbd62fcd462d3372071f5218bc2b7e73",
+   "bounds_cm": [
+    [
+     -850.0,
+     -167.00006103515625,
+     77.5
+    ],
+    [
+     850.0,
+     167.00006103515625,
+     262.0
+    ]
+   ]
+  },
+  "rs_hopper": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_hopper.SM_RS_rs_hopper",
+   "slots": [
+    "freight",
+    "metal",
+    "under"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "b7dc050b532ce72522072a709cf499667d326ca446d24fef2ff49af7ee1f7c47",
+   "bounds_cm": [
+    [
+     -875.0,
+     -165.00006103515625,
+     52.0
+    ],
+    [
+     875.0,
+     165.00006103515625,
+     469.9999694824219
+    ]
+   ]
+  },
+  "rs_hs_end": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_hs_end.SM_RS_rs_hs_end",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "d097f87fec50d2598639270f38b0c7737d39717adada670818f93571652d8721",
+   "bounds_cm": [
+    [
+     -1314.0,
+     -147.44602966308594,
+     42.0
+    ],
+    [
+     1275.2081298828125,
+     147.44606018066406,
+     395.0
+    ]
+   ]
+  },
+  "rs_hs_mid": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_hs_mid.SM_RS_rs_hs_mid",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "fd7ef3d1ec6d93a94d1e6103faa9950b60e15f21f4437491ae3ce3c73507f420",
+   "bounds_cm": [
+    [
+     -1284.0,
+     -147.44606018066406,
+     42.0
+    ],
+    [
+     1284.0,
+     147.44606018066406,
+     395.0
+    ]
+   ]
+  },
+  "rs_load_coal": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_load_coal.SM_RS_rs_load_coal",
+   "slots": [
+    "load"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "1ea95d799fd84a6e48501ecd12c9606bbdcbc544c8935523e08899634879365c",
+   "bounds_cm": [
+    [
+     -730.0000610351562,
+     -147.50006103515625,
+     -4.929069995880127
+    ],
+    [
+     730.0000610351562,
+     147.50006103515625,
+     42.4433708190918
+    ]
+   ]
+  },
+  "rs_load_lumber": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_load_lumber.SM_RS_rs_load_lumber",
+   "slots": [
+    "load",
+    "gap"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "01e8ef6c81bc5bbe3c05ab4e80d4b9977755a350e2a399a1899197aeed4c8f52",
+   "bounds_cm": [
+    [
+     -792.5,
+     -131.00006103515625,
+     -2.5
+    ],
+    [
+     792.5,
+     131.00006103515625,
+     242.5
+    ]
+   ]
+  },
+  "rs_load_scrap": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_load_scrap.SM_RS_rs_load_scrap",
+   "slots": [
+    "load"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "009d360dded50c5ccd3416cdf1f2a578a001e826e8b8f5ccabdcb013140850f1",
+   "bounds_cm": [
+    [
+     -757.5842895507812,
+     -140.12005615234375,
+     -69.72908020019531
+    ],
+    [
+     700.609619140625,
+     160.2360382080078,
+     112.73139953613281
+    ]
+   ]
+  },
+  "rs_loco_diesel_eu": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_loco_diesel_eu.SM_RS_rs_loco_diesel_eu",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "grille",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "a6fd2e6c921fff48a67dac68e40b50b465a2a674e2e0d50c241b22293e06ceb7",
+   "bounds_cm": [
+    [
+     -1070.0,
+     -157.10006713867188,
+     10.0
+    ],
+    [
+     1070.0,
+     157.10006713867188,
+     455.0000305175781
+    ]
+   ]
+  },
+  "rs_loco_electric": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_loco_electric.SM_RS_rs_loco_electric",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "grille",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "171e8ef87f25fc244d3b3a3669c4f8362c5987d0762dd8126a220d18fdb682d8",
+   "bounds_cm": [
+    [
+     -980.0,
+     -158.6000518798828,
+     10.0
+    ],
+    [
+     980.0,
+     158.6000518798828,
+     444.9999694824219
+    ]
+   ]
+  },
+  "rs_loco_hood_na": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_loco_hood_na.SM_RS_rs_loco_hood_na",
+   "slots": [
+    "body",
+    "under",
+    "grille",
+    "door",
+    "gap",
+    "window",
+    "frame",
+    "lamp_head",
+    "sign",
+    "metal",
+    "yellow",
+    "lamp_tail"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "a359837edf23643aec8aaea3f7e3592a8ad655c3b89584c37c9aaa4a6ccab50c",
+   "bounds_cm": [
+    [
+     -1200.0,
+     -164.0000457763672,
+     14.0
+    ],
+    [
+     1200.0,
+     163.99996948242188,
+     509.2367248535156
+    ]
+   ]
+  },
+  "rs_loco_pax_na": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_loco_pax_na.SM_RS_rs_loco_pax_na",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "grille",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "08a93565cb7ed03afd03f34d1d37899959c6ee1177e9ff23631d25d00195110e",
+   "bounds_cm": [
+    [
+     -1050.0,
+     -164.60006713867188,
+     10.0
+    ],
+    [
+     1050.0,
+     164.60006713867188,
+     465.0
+    ]
+   ]
+  },
+  "rs_lrv_cab": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_lrv_cab.SM_RS_rs_lrv_cab",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "sign",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "bdce93094f1f8c25591f0c6d37a618c960722b3c0002f3aff4b77b8663c8f47d",
+   "bounds_cm": [
+    [
+     -617.0,
+     -132.5000457763672,
+     32.0
+    ],
+    [
+     629.5,
+     132.50006103515625,
+     364.5
+    ]
+   ]
+  },
+  "rs_lrv_mid": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_lrv_mid.SM_RS_rs_lrv_mid",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "a21400404c539a2d77f9a96d5ec8c540e4508db3259ffed1f856a79eef48befd",
+   "bounds_cm": [
+    [
+     -337.0,
+     -132.44761657714844,
+     32.0
+    ],
+    [
+     337.0,
+     132.44761657714844,
+     364.5
+    ]
+   ]
+  },
+  "rs_metro_cab": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_metro_cab.SM_RS_rs_metro_cab",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "sign",
+    "grille",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "3e033b84885efc03e33f995c987c246df6bf09d2b0983713fee8334ab1f5368a",
+   "bounds_cm": [
+    [
+     -1007.0,
+     -142.5000762939453,
+     10.0
+    ],
+    [
+     1054.5,
+     142.5000762939453,
+     400.0
+    ]
+   ]
+  },
+  "rs_metro_mid": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_metro_mid.SM_RS_rs_metro_mid",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "grille"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "b34761a9b7facf75ab048d14586fc73eb2fbac6876138dd9d210b040bc12e655",
+   "bounds_cm": [
+    [
+     -1007.0,
+     -142.5000762939453,
+     36.225791931152344
+    ],
+    [
+     1007.0,
+     142.5000762939453,
+     400.0
+    ]
+   ]
+  },
+  "rs_panto_base": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_panto_base.SM_RS_rs_panto_base",
+   "slots": [
+    "metal",
+    "frame"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "8fa1d3dd8ee7a0574e6422d7177e2cb9df38c4d25cab2de3a5cba8d70614d9a0",
+   "bounds_cm": [
+    [
+     -75.00000762939453,
+     -53.000003814697266,
+     0.0
+    ],
+    [
+     75.00000762939453,
+     53.000003814697266,
+     52.999996185302734
+    ]
+   ]
+  },
+  "rs_panto_head": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_panto_head.SM_RS_rs_panto_head",
+   "slots": [
+    "metal",
+    "frame"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "6bf7ed8e25c825f7b9f185f7b20f74119839f3b3815a6c8d270dbc659efe25f0",
+   "bounds_cm": [
+    [
+     -20.00000762939453,
+     -98.72339630126953,
+     -5.650622844696045
+    ],
+    [
+     20.00000762939453,
+     98.72339630126953,
+     14.749999046325684
+    ]
+   ]
+  },
+  "rs_panto_lower": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_panto_lower.SM_RS_rs_panto_lower",
+   "slots": [
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "17c76b9467c631cf0a30c30184e1381b012c21c9dc03dd78bbbe88defee7a931",
+   "bounds_cm": [
+    [
+     -4.279757499694824,
+     -38.0,
+     -6.039137840270996
+    ],
+    [
+     172.4836883544922,
+     38.0,
+     5.499093532562256
+    ]
+   ]
+  },
+  "rs_panto_upper": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_panto_upper.SM_RS_rs_panto_upper",
+   "slots": [
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "a3a2a218ae6b43af2e7f9ea8ca797fb9fde85b5186318e7375439a6d039f699b",
+   "bounds_cm": [
+    [
+     -4.755282878875732,
+     -21.126800537109375,
+     -5.0
+    ],
+    [
+     182.41275024414062,
+     21.126768112182617,
+     5.0
+    ]
+   ]
+  },
+  "rs_reefer": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_reefer.SM_RS_rs_reefer",
+   "slots": [
+    "freight",
+    "metal",
+    "under",
+    "grille"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "906f28d8cb4dd6fc1dabfba769f49ac0e577cfa11498e56254debbd557f7feaa",
+   "bounds_cm": [
+    [
+     -980.0000610351562,
+     -177.4999237060547,
+     65.0
+    ],
+    [
+     980.0000610351562,
+     172.50001525878906,
+     486.4999694824219
+    ]
+   ]
+  },
+  "rs_tank": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_tank.SM_RS_rs_tank",
+   "slots": [
+    "freight",
+    "metal",
+    "under"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "6eeb8a5e482497f55091b686938b6f7f9aba7d0082b66553a7cc6b7f6ad3f1b3",
+   "bounds_cm": [
+    [
+     -900.0,
+     -160.0,
+     75.0
+    ],
+    [
+     900.0,
+     160.0,
+     525.0
+    ]
+   ]
+  },
+  "rs_tank_eu": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_tank_eu.SM_RS_rs_tank_eu",
+   "slots": [
+    "freight",
+    "metal",
+    "under"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "f8acfcdd21d9a4b23f6f6075587acbbb604b6bb1f852bc08006b8824d1cad362",
+   "bounds_cm": [
+    [
+     -780.0,
+     -150.00006103515625,
+     75.0
+    ],
+    [
+     780.0,
+     150.00006103515625,
+     510.0
+    ]
+   ]
+  },
+  "rs_tram_cab": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_tram_cab.SM_RS_rs_tram_cab",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof",
+    "lamp_tail",
+    "lamp_head",
+    "sign",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "9ad7981b2d866a2a6fd109caa9def5db61912db9f716425641a5850d7adf2685",
+   "bounds_cm": [
+    [
+     -507.0000305175781,
+     -120.00003051757812,
+     32.0
+    ],
+    [
+     519.5,
+     120.00004577636719,
+     357.5
+    ]
+   ]
+  },
+  "rs_tram_mid": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_tram_mid.SM_RS_rs_tram_mid",
+   "slots": [
+    "under",
+    "body",
+    "gap",
+    "door",
+    "frame",
+    "window",
+    "roof"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "90524057db345863359d67a19a6aea9d40dbb32ed74a80b1570de1c51942854f",
+   "bounds_cm": [
+    [
+     -327.0,
+     -119.94761657714844,
+     32.0
+    ],
+    [
+     327.0,
+     119.94761657714844,
+     357.5
+    ]
+   ]
+  },
+  "rs_truck_freight": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_truck_freight.SM_RS_rs_truck_freight",
+   "slots": [
+    "under",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "a48bafb912f6483cd565fd048f622a4d7e62d71d60076aaedab91be02fffe4d4",
+   "bounds_cm": [
+    [
+     -120.56639099121094,
+     -102.25001525878906,
+     8.699999809265137
+    ],
+    [
+     120.56639099121094,
+     102.25001525878906,
+     83.20000457763672
+    ]
+   ]
+  },
+  "rs_truck_loco_b": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_truck_loco_b.SM_RS_rs_truck_loco_b",
+   "slots": [
+    "under",
+    "metal",
+    "yellow"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "34d4604382e088c30ef13b9efd834fc96fd492b6c1924f5cce4e73543ffa40dd",
+   "bounds_cm": [
+    [
+     -220.00001525878906,
+     -107.2500228881836,
+     15.000000953674316
+    ],
+    [
+     277.0,
+     107.25,
+     135.0
+    ]
+   ]
+  },
+  "rs_truck_loco_c": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_truck_loco_c.SM_RS_rs_truck_loco_c",
+   "slots": [
+    "under",
+    "metal",
+    "yellow"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "bc609cc29eb4132e91abb98c75614870fe63df2a6867027fba59413201ff795b",
+   "bounds_cm": [
+    [
+     -280.0,
+     -107.2500228881836,
+     13.0
+    ],
+    [
+     301.0,
+     107.25000762939453,
+     133.0
+    ]
+   ]
+  },
+  "rs_truck_small": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_truck_small.SM_RS_rs_truck_small",
+   "slots": [
+    "under",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "85ffb4548771cee8e92ca4fe58a70f7f7ae04dbc72077ff8ec82398de6dce9f7",
+   "bounds_cm": [
+    [
+     -125.00000762939453,
+     -101.25001525878906,
+     7.0
+    ],
+    [
+     125.00000762939453,
+     101.25001525878906,
+     75.15892028808594
+    ]
+   ]
+  },
+  "rs_well": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_well.SM_RS_rs_well",
+   "slots": [
+    "freight"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "88a595d63fd1361a3c8b46e72543c71bae0112088d713818b425e267b11f89d7",
+   "bounds_cm": [
+    [
+     -1060.0,
+     -160.0000762939453,
+     45.0
+    ],
+    [
+     1060.0,
+     160.0000762939453,
+     155.0
+    ]
+   ]
+  },
+  "rs_ws_33": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_ws_33.SM_RS_rs_ws_33",
+   "slots": [
+    "wheel",
+    "tread",
+    "gap",
+    "yellow"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "d570184325d383c11224081729cc289f033aa22507a515e003e8516c188e84ed",
+   "bounds_cm": [
+    [
+     -35.80000686645508,
+     -100.25000762939453,
+     -35.79999923706055
+    ],
+    [
+     35.80000686645508,
+     100.25000762939453,
+     35.79999923706055
+    ]
+   ]
+  },
+  "rs_ws_46": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_ws_46.SM_RS_rs_ws_46",
+   "slots": [
+    "wheel",
+    "tread",
+    "gap",
+    "yellow"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "04f6eaf9cb2ccb53ffbadba968bedfba9ad168dfb938f1ad38b270b4a21ef5a7",
+   "bounds_cm": [
+    [
+     -48.80000686645508,
+     -100.25000762939453,
+     -48.79999923706055
+    ],
+    [
+     48.80000686645508,
+     100.25000762939453,
+     48.79999923706055
+    ]
+   ]
+  },
+  "rs_ws_46d": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_ws_46d.SM_RS_rs_ws_46d",
+   "slots": [
+    "wheel",
+    "tread",
+    "gap",
+    "yellow",
+    "metal"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "c20fdf24ffeb24096af42929ff062f13efd1ba96fae6362e6c2e0f304936ec9c",
+   "bounds_cm": [
+    [
+     -48.80000686645508,
+     -100.25000762939453,
+     -48.79999923706055
+    ],
+    [
+     48.80000686645508,
+     100.25000762939453,
+     48.79999923706055
+    ]
+   ]
+  },
+  "rs_ws_53": {
+   "mesh": "/Game/RollingStockV1/SM_RS_rs_ws_53.SM_RS_rs_ws_53",
+   "slots": [
+    "wheel",
+    "tread",
+    "gap",
+    "yellow"
+   ],
+   "nanite": true,
+   "uv_channels": 0,
+   "fbx_sha256": "225bfac89389ddb46619e953965ebd9ba8684fac398c7bde66692f4ab91cc842",
+   "bounds_cm": [
+    [
+     -55.800010681152344,
+     -100.25000762939453,
+     -55.80000305175781
+    ],
+    [
+     55.800010681152344,
+     100.25000762939453,
+     55.80000305175781
+    ]
+   ]
+  }
+ },
+ "materials": {
+  "body": "/Game/RollingStockV1/MI_RS_Body.MI_RS_Body",
+  "door": "/Game/RollingStockV1/MI_RS_Door.MI_RS_Door",
+  "roof": "/Game/RollingStockV1/MI_RS_Roof.MI_RS_Roof",
+  "under": "/Game/RollingStockV1/MI_RS_Under.MI_RS_Under",
+  "frame": "/Game/RollingStockV1/MI_RS_Frame.MI_RS_Frame",
+  "gap": "/Game/RollingStockV1/MI_RS_Gap.MI_RS_Gap",
+  "window": "/Game/RollingStockV1/MI_RS_WindowGlazing.MI_RS_WindowGlazing",
+  "lamp_head": "/Game/RollingStockV1/MI_RS_LampHead.MI_RS_LampHead",
+  "lamp_tail": "/Game/RollingStockV1/MI_RS_LampTail.MI_RS_LampTail",
+  "metal": "/Game/RollingStockV1/MI_RS_Metal.MI_RS_Metal",
+  "wheel": "/Game/RollingStockV1/MI_RS_Wheel.MI_RS_Wheel",
+  "sign": "/Game/RollingStockV1/MI_RS_Sign.MI_RS_Sign",
+  "grille": "/Game/RollingStockV1/MI_RS_Grille.MI_RS_Grille",
+  "freight": "/Game/RollingStockV1/MI_RS_Freight.MI_RS_Freight",
+  "container": "/Game/RollingStockV1/MI_RS_Container.MI_RS_Container",
+  "yellow": "/Game/RollingStockV1/MI_RS_Yellow.MI_RS_Yellow",
+  "tread": "/Game/RollingStockV1/MI_RS_Tread.MI_RS_Tread",
+  "load": "/Game/RollingStockV1/MI_RS_Load.MI_RS_Load"
+ },
+ "master": "/Game/RollingStockV1/M_RS_Master.M_RS_Master",
+ "kinds": [
+  "body",
+  "door",
+  "roof",
+  "under",
+  "frame",
+  "gap",
+  "window",
+  "lamp_head",
+  "lamp_tail",
+  "metal",
+  "wheel",
+  "sign",
+  "grille",
+  "freight",
+  "container",
+  "yellow",
+  "tread",
+  "load"
+ ],
+ "license": "Original procedural geometry and materials (MIT / CC0-equivalent): tools/rolling_stock_geom_v1.py, tools/rolling_stock_v1_blender.py, tools/author_rolling_stock_v1.py. No third-party models or textures."
+}

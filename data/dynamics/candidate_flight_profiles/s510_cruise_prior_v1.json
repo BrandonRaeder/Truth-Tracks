@@ -1,0 +1,40 @@
+{
+  "id": "s510_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 7.44274174858291,
+  "wing_span_m": 8.84,
+  "wing_area_m2": 22,
+  "mass_kg": 1650,
+  "inertia_kg_m2": [
+    2578.8048000000003,
+    2742.0230344369006,
+    5054.786442715055
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.11201554367813726,
+  "nominal_speed_mps": 65,
+  "accepted_speed_range_mps": [
+    45,
+    85
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Bl\u00e9riot-SPAD S.510-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://gallica.bnf.fr/ark:/12148/bpt6k6555152d/f26.image ; L'Aerophile January 1938, printed page 6, personally read in the Gallica browser OCR: span 8.84 m, length 7.10 m, wing area 22 m2, total mass 1650 kg, 500 CV. Source length at that span is about 7.443 m (+4.83%), within the existing 5% limit but materially different from the contemporary table. Exact subtype/length and ground height remain provisional; later 7.46 m summaries are not substituted to force closer agreement.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 367749,
+  "propulsive_efficiency": 0.8
+}

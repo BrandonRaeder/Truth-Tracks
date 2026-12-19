@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "design": "Original generic procedural fleet, not copies of marketplace assets",
+  "generator_sha256": "ddacf485cf4a686a760eb74b74cf6e949058e2e55c95045fc4a3d16bd912b34a",
+  "materials": {
+    "HullBlue": {
+      "base_color": [
+        0.027,
+        0.064,
+        0.09
+      ],
+      "metallic": 0.08,
+      "roughness": 0.42
+    },
+    "Antifouling": {
+      "base_color": [
+        0.19,
+        0.043,
+        0.024
+      ],
+      "metallic": 0,
+      "roughness": 0.72
+    },
+    "Deck": {
+      "base_color": [
+        0.17,
+        0.2,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.83
+    },
+    "WhitePaint": {
+      "base_color": [
+        0.72,
+        0.75,
+        0.72
+      ],
+      "metallic": 0.03,
+      "roughness": 0.36
+    },
+    "SafetyOrange": {
+      "base_color": [
+        0.82,
+        0.19,
+        0.024
+      ],
+      "metallic": 0,
+      "roughness": 0.45
+    },
+    "Rubber": {
+      "base_color": [
+        0.012,
+        0.014,
+        0.015
+      ],
+      "metallic": 0,
+      "roughness": 0.88
+    },
+    "Steel": {
+      "base_color": [
+        0.32,
+        0.36,
+        0.38
+      ],
+      "metallic": 0.85,
+      "roughness": 0.35
+    },
+    "Glass": {
+      "base_color": [
+        0.027,
+        0.072,
+        0.09
+      ],
+      "metallic": 0.45,
+      "roughness": 0.09
+    },
+    "ContainerRed": {
+      "base_color": [
+        0.34,
+        0.075,
+        0.043
+      ],
+      "metallic": 0.1,
+      "roughness": 0.54
+    },
+    "ContainerBlue": {
+      "base_color": [
+        0.052,
+        0.13,
+        0.21
+      ],
+      "metallic": 0.1,
+      "roughness": 0.52
+    },
+    "ContainerCream": {
+      "base_color": [
+        0.57,
+        0.53,
+        0.4
+      ],
+      "metallic": 0.1,
+      "roughness": 0.55
+    },
+    "Black": {
+      "base_color": [
+        0.022,
+        0.026,
+        0.03
+      ],
+      "metallic": 0.05,
+      "roughness": 0.52
+    },
+    "RedLamp": {
+      "base_color": [
+        0.65,
+        0.006,
+        0.003
+      ],
+      "metallic": 0,
+      "roughness": 0.18
+    },
+    "GreenLamp": {
+      "base_color": [
+        0.005,
+        0.35,
+        0.06
+      ],
+      "metallic": 0,
+      "roughness": 0.18
+    }
+  },
+  "models": {
+    "CargoShip": {
+      "length_m": 150,
+      "beam_m": 24,
+      "draft_m": 7,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/original_fleet/CargoShip.fbx",
+          "sha256": "90ccd761b754a72022a42f473879b9e9db619b7c767fb2f2934c14dba0a180a7",
+          "bytes": 956780,
+          "polygons": 56531,
+          "bounds_m": [
+            [
+              -75.0,
+              -12.0,
+              -7.0
+            ],
+            [
+              75.0,
+              12.0,
+              24.110000610351562
+            ]
+          ]
+        }
+      }
+    },
+    "Workboat": {
+      "length_m": 18,
+      "beam_m": 5,
+      "draft_m": 1.5,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/original_fleet/Workboat.fbx",
+          "sha256": "d90bae70dee32db21140db4e41ff0da9edaeaa78fcfd701f3ededfd51a6ca990",
+          "bytes": 97468,
+          "polygons": 2725,
+          "bounds_m": [
+            [
+              -9.0,
+              -2.5,
+              -1.5
+            ],
+            [
+              9.0,
+              2.5,
+              7.110000133514404
+            ]
+          ]
+        }
+      }
+    },
+    "Aircraft": {
+      "length_m": 8,
+      "beam_m": 11,
+      "reference": "approximate CG; +X forward, +Y left, +Z up",
+      "propeller_pivot_m": [
+        3.94,
+        0,
+        0
+      ],
+      "propeller_rpm": 2100,
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/original_fleet/Aircraft.fbx",
+          "sha256": "325ee14fadc952b7dc4827426cb59e29185c18f033a53230d012487fb495d370",
+          "bytes": 103452,
+          "polygons": 2436,
+          "bounds_m": [
+            [
+              -4.0,
+              -5.5,
+              -1.350000023841858
+            ],
+            [
+              4.0,
+              5.5,
+              1.75
+            ]
+          ]
+        },
+        "Propeller": {
+          "file": "data/assets/vehicles/original_fleet/Propeller.fbx",
+          "sha256": "fdc205eee68eff60fba477c738724cd66d81b6ffdcf8358e8cc4690c8dfb28f4",
+          "bytes": 17708,
+          "polygons": 108,
+          "bounds_m": [
+            [
+              -0.038724180310964584,
+              -0.06694133579730988,
+              -1.0850000381469727
+            ],
+            [
+              0.038724180310964584,
+              0.06694133579730988,
+              1.0850000381469727
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

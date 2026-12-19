@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "created_utc": "2026-10-17T23:53:57.374358+00:00",
+  "scope": "Historical import, transform/export, UI and sampled visual-review milestone, not general photorealism or validated traffic/crowd dynamics.",
+  "ground_vehicles": {
+    "imported_models": 47,
+    "eligible_source_containers": 42,
+    "ordinary_road_models_tested": 36,
+    "road_assignments": 64,
+    "rights_or_fiction_holds": 14,
+    "size": "Approximate real-life uniform class/model normalization; source proportions retained, not surveyed manufacturer variants.",
+    "materials": "Source finish is the default. Reviewed body-paint slots can vary; protected glass/trim/tyres retain their roles."
+  },
+  "humans": {
+    "model": "CC0 Mike_Freeman, clothed MikeFreemanV5",
+    "default_adult_height_range_m": [
+      1.55,
+      1.9
+    ],
+    "ui_height_bounds_m": [
+      1.4,
+      2.05
+    ],
+    "seeded": true,
+    "variation": "Uniform stature, clothing/skin/hair palettes, stride and joint scaling. One basic wardrobe and hair silhouette.",
+    "ui": "Count, seed, minimum/maximum height and placement radius in Demo and Dataset; automatic scene-bound preparation.",
+    "motion": "Supported walking/idle routes; fixed-peg motorcycle rider; separate opt-in six-part pedaling Wabi bicycle."
+  },
+  "limits": [
+    "No calibrated biomechanics or reactive crowd collision avoidance.",
+    "Motorcycle wheels and steering remain static; no balance, tyre-force or traffic-navigation acceptance.",
+    "Bicycle uses distance-driven wheels/crank and analytic leg motion with bone/rig-offset contact checks; static chain, no GPU sole-pressure or balance acceptance.",
+    "The accepted bicycle fixture moves forward; arbitrary reverse signed-distance admission remains a documented guard limitation.",
+    "All-ground source files remain unchanged as evidenced by the linked original-checksum checkpoint; this summary does not rehash Downloads.",
+    "Existing bright fixture scenery remains below the intended final scene realism target.",
+    "CC0/CC-BY source assets, original MIT/CC0 additions and proprietary Unreal Engine retain separate grants."
+  ],
+  "evidence": {
+    "imports": {
+      "file": "reports/ground_vehicle_runtime_47_checkpoint.json",
+      "sha256": "a5b7b9c88e3711ef86eb3ae8f921e4b04e1a1b8a3e773481a15b0be1b3aa89fc",
+      "bytes": 74063
+    },
+    "ordinary_road_coverage": {
+      "file": "reports/ground_fleet47_revalidated_20261017/independent.json",
+      "sha256": "a9df207d6ffef42bef398b27b3b164aee9122ae548b7ca01e37d1abd51287020",
+      "bytes": 68549
+    },
+    "native_build": {
+      "file": "reports/ground_humans_build_20261017T234756.json",
+      "sha256": "cc306c8a3b1da2659b7eebbb5476750e8e670ba9e9719292b7d0f434c3f031c9",
+      "bytes": 2426
+    },
+    "people_ui_dataset": {
+      "file": "reports/people_ui_dataset_20261017T233911_rechecked.json",
+      "sha256": "1124175cc3323b1963075abbf6bf9ce230b033bb697fb8185e3a99faa1ef0b5c",
+      "bytes": 58118
+    },
+    "people_ui_demo": {
+      "file": "reports/people_ui_demo_20261017T234144.json",
+      "sha256": "51f0a1464b897c1c4e110b6194e95ef139bf8ebfaa8b5b9b251572fcd22f27cd",
+      "bytes": 4786
+    },
+    "bicycle_motorcycle_walking_batch": {
+      "file": "reports/final_human_rider_batch_20261017T235005.json",
+      "sha256": "9dbdcbb68c2cb240d40d9ffc5ea0d64c5f63db12d72c43122b5627586cea6097",
+      "bytes": 2397
+    },
+    "bicycle_independent": {
+      "file": "reports/bicycle_20261017T235005_independent.json",
+      "sha256": "5dc2cb5efa00bd7476e71f66938cd03e5d7f0544ad267315b27dcd7b340b7396",
+      "bytes": 19957
+    },
+    "motorcycle_independent": {
+      "file": "reports/motorcycle_regression_20261017T235005_independent.json",
+      "sha256": "9896f8787ad6eb827f574d895ecdb4c516fbd1b65ae54a410198b3c10ed75a6c",
+      "bytes": 14848
+    },
+    "walking_independent": {
+      "file": "reports/walking_regression_20261017T235005_independent.json",
+      "sha256": "57bc9e621b4366d1922b9e0613ba44929b16db31e99a519fa32533b9601f781a",
+      "bytes": 14890
+    },
+    "rural_people_independent": {
+      "file": "reports/rural_people_20261017T231908_independent.json",
+      "sha256": "4ba0ab9c07f648f1d5f90df61868e044def7879c6097eeb70b73973e505c046f",
+      "bytes": 2776
+    },
+    "bicycle_media": {
+      "file": "reports/screenshots/bicycle_rider_20261017_media.json",
+      "sha256": "db8ca6c19270354ceeafe6c96ccd451301ae026c6aa161f9d118b8d5ba2d31a6",
+      "bytes": 8537
+    },
+    "rural_people_media": {
+      "file": "reports/screenshots/rural_people_height_variation_20261017_media.json",
+      "sha256": "f43db47e698bb4a366740a821601e43f05721ae4ef40955e03714e1d69b4e54b",
+      "bytes": 5900
+    },
+    "normal_human_import": {
+      "file": "data/assets/humans/runtime_asset.json",
+      "sha256": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd",
+      "bytes": 28213
+    },
+    "bicycle_attribution": {
+      "file": "data/assets/vehicles/WabiBicycleRuntimeV1_credits.json",
+      "sha256": "7bdcc8d3b52d03cc5051881a6bc7671aef2f66b0fb2fb44cb07e33e34da15b7a",
+      "bytes": 4754
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "asset": "Gotha G. V",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/source.zip",
+    "sha256": "27dc9e7aa8656924aab17969818747b49ad2c62a8aa9a81971eba89224807100",
+    "bytes": 4982882
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/extracted/Gotha-G-V/GV.blend",
+    "archive_entry": "Gotha-G-V/GV.blend",
+    "bytes": 10739224,
+    "sha256": "8848ddbe815e3ea1444d7cf587bd6e4e8d469b609549bcc777705da56e69f10f"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/70457",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "09efd0ca65951f499545955a00ed909d966a55e85a8940b754826ad103be4b4a"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/extracted/Gotha-G-V/Read-Me.txt",
+      "sha256": "b7e56d184c5215cad296cce0dc357cc322f366664a9431b21505d76b46f41077"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author meshes. Reviewed atlas reads GothaGV:Emmanuel BARANGER2013. Other source images and detailed instruments omitted. No downloaded flight model or detailed instruments retained."
+  ],
+  "selected_objects": [
+    "aileronDB",
+    "aileronDH",
+    "aileronGB",
+    "aileronGH",
+    "ailes2",
+    "ailesB",
+    "ailesH",
+    "axesprof",
+    "bolD",
+    "bolG",
+    "bomb",
+    "bomb.001",
+    "bomb.002",
+    "bomb.003",
+    "bomb.004",
+    "bomb.005",
+    "bomb.006",
+    "bosse",
+    "cables",
+    "cablescontrole",
+    "contour",
+    "cuve",
+    "direction",
+    "fuselage",
+    "heliceD",
+    "heliceG",
+    "interieur",
+    "inttour",
+    "intvitres",
+    "montants",
+    "patte",
+    "profondeur",
+    "reservoir",
+    "rouesD",
+    "rouesG",
+    "seat",
+    "structure",
+    "supportbombes",
+    "supportcables",
+    "supports",
+    "tiges",
+    "trous",
+    "trous.002",
+    "vitre.006"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/legacy_migration_8848ddbe815e3ea1444d/Textures/fee56e4c767cbe28381a.png",
+      "sha256": "fee56e4c767cbe28381adc0ecddafeef58d3fbefda6328eb8f8adcf0e466e435"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/legacy_migration_8848ddbe815e3ea1444d/Textures/03309a4675dd6ba61ac4.png",
+      "sha256": "03309a4675dd6ba61ac40dfb1a6e6f259fa7d7054686e151fcedb61c6e70fc74",
+      "reason": "Original scalar PBR replaces this source image; review: Reviewed atlas reads GothaGV:Emmanuel BARANGER2013. Other source images and detailed instruments omitted."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/legacy_migration_8848ddbe815e3ea1444d/Textures/689018af5ee936743f37.png",
+      "sha256": "689018af5ee936743f37477964c98d67c0ebd6c791d430d9ff0e4eaed5f5d4c6",
+      "reason": "Original scalar PBR replaces this source image; review: Reviewed atlas reads GothaGV:Emmanuel BARANGER2013. Other source images and detailed instruments omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

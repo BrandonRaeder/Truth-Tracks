@@ -1,0 +1,589 @@
+{
+  "passed": true,
+  "created_utc": "2026-10-12T21:08:27.542206+00:00",
+  "scenes": [
+    {
+      "scene": "alki",
+      "scene_sha256": "c2302fcc1b2a4bdf2109666b6bb061009348ac7de18d017d662bf05f0f7e7daf",
+      "core_and_base_context_unchanged": true,
+      "radius_m": 2000,
+      "buildings": 7345,
+      "trees": 9899,
+      "height_sources": {
+        "osm_levels": 33,
+        "inferred": 7311,
+        "osm_height": 1
+      },
+      "omitted_buildings": 174,
+      "building_vertex_budget": 697602,
+      "maximum_foundation_error_m": 2.220446049250313e-16,
+      "maximum_tree_ground_error_m": 0.0,
+      "maximum_roof_area_error_m2": 5.4569682106375694e-12,
+      "added_runtime_artifact_bytes": 19049094,
+      "source": {
+        "osm": {
+          "fetched_unix_s": 1791837318.1555889,
+          "content_type": "application/json",
+          "etag": null,
+          "sha256": "15635c22dfbe3aeea9ce1500b5decee21d78cbf632fb019cf80507689a961c6b",
+          "bytes": 11853950,
+          "request": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A45%5D%3B%28way%5B%22building%22%5D%2847.56118198198198%2C-122.43601035875749%2C47.59721801801802%2C-122.38258964124252%29%3Brelation%5B%22building%22%5D%2847.56118198198198%2C-122.43601035875749%2C47.59721801801802%2C-122.38258964124252%29%3Bway%5B%22building%3Apart%22%5D%2847.56118198198198%2C-122.43601035875749%2C47.59721801801802%2C-122.38258964124252%29%3Brelation%5B%22building%3Apart%22%5D%2847.56118198198198%2C-122.43601035875749%2C47.59721801801802%2C-122.38258964124252%29%3Bway%5B%22highway%22%5D%2847.56118198198198%2C-122.43601035875749%2C47.59721801801802%2C-122.38258964124252%29%3B%29%3Bout+geom%3B",
+          "provider": "OpenStreetMap contributors",
+          "license": "ODbL-1.0",
+          "attribution_url": "https://www.openstreetmap.org/copyright",
+          "query": "[out:json][timeout:45];(way[\"building\"](47.56118198198198,-122.43601035875749,47.59721801801802,-122.38258964124252);relation[\"building\"](47.56118198198198,-122.43601035875749,47.59721801801802,-122.38258964124252);way[\"building:part\"](47.56118198198198,-122.43601035875749,47.59721801801802,-122.38258964124252);relation[\"building:part\"](47.56118198198198,-122.43601035875749,47.59721801801802,-122.38258964124252);way[\"highway\"](47.56118198198198,-122.43601035875749,47.59721801801802,-122.38258964124252););out geom;",
+          "file": "data/context_features/raw/15635c22dfbe3aeea9ce1500b5decee21d78cbf632fb019cf80507689a961c6b.json"
+        },
+        "landcover": {
+          "file": "data/rasters/worldcover_f7dc7556ab9db98c.png",
+          "width": 402,
+          "height": 401,
+          "west_m": -2009.4253,
+          "east_m": 2009.4253,
+          "south_m": -2003.2817,
+          "north_m": 2003.2817,
+          "source": {
+            "provider": "ESA WorldCover 2021 v200 via Planetary Computer",
+            "sources": [
+              {
+                "item_id": "ESA_WorldCover_10m_2021_v200_N45W123",
+                "source_url": "https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45W123_Map.tif",
+                "contributed_pixels": 161202
+              }
+            ],
+            "catalog_sha256": "ba7afde3114f4b547a3aad5bbc65426e8afab41b848425cf0e49537e85ba1c1b",
+            "license": "CC-BY-4.0",
+            "license_url": "https://esa-worldcover.org/en/data-access",
+            "attribution": "\u00a9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+            "nominal_resolution_m": 10,
+            "resampling": "nearest",
+            "bbox": [
+              -122.43601035875749,
+              47.56118198198198,
+              -122.38258964124252,
+              47.59721801801802
+            ],
+            "sha256": "f7dc7556ab9db98c7f369f4d1b7aec9b6fce521c78182f3a6910a31a3d6a773a",
+            "bytes": 10823,
+            "request": "truthtracks://worldcover-mosaic/ca2fa6b74f36d9344a3109740583753d0bfc9bf40584f477d51c3552a27dead6"
+          }
+        },
+        "imagery": {
+          "provider": "USGS NAIP imagery service",
+          "license": "US government public-domain data; source attribution retained",
+          "tiles": [
+            {
+              "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+              "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-122.43948270539596%2C47.5792%2C-122.4093%2C47.59956036036036&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+              "response": {
+                "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_a6bd56a6_5fc9_4ff9_ad61_247421116bb9.jpg",
+                "width": 2048,
+                "height": 2048,
+                "extent": {
+                  "xmin": -122.43948270539596,
+                  "ymin": 47.5792,
+                  "xmax": -122.4093,
+                  "ymax": 47.59956036036036,
+                  "spatialReference": {
+                    "wkid": 4326,
+                    "latestWkid": 4326
+                  }
+                },
+                "scale": 0
+              },
+              "fetched_utc": "2026-10-12T20:49:54.431259+00:00",
+              "sha256": "aa69ffb7aa81fae4e17bd2d76054b54be14b981dff4988904d19ebe845ad5d29",
+              "bytes": 629654,
+              "license": "US government public-domain data; source attribution retained"
+            },
+            {
+              "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+              "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-122.4093%2C47.5792%2C-122.37911729460404%2C47.59956036036036&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+              "response": {
+                "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_81f92100_85f5_448c_8e23_b4f52294a8bb.jpg",
+                "width": 2048,
+                "height": 2048,
+                "extent": {
+                  "xmin": -122.4093,
+                  "ymin": 47.5792,
+                  "xmax": -122.37911729460404,
+                  "ymax": 47.59956036036036,
+                  "spatialReference": {
+                    "wkid": 4326,
+                    "latestWkid": 4326
+                  }
+                },
+                "scale": 0
+              },
+              "fetched_utc": "2026-10-12T20:50:12.765960+00:00",
+              "sha256": "34abba8352f74814212469da5134da7d9a1c15cf4b0c5b54ebda0b38ef980078",
+              "bytes": 924996,
+              "license": "US government public-domain data; source attribution retained"
+            },
+            {
+              "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+              "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-122.43948270539596%2C47.55883963963964%2C-122.4093%2C47.5792&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+              "response": {
+                "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_72412ff1_7b1b_4f5b_ac8c_f1700170d48a.jpg",
+                "width": 2048,
+                "height": 2048,
+                "extent": {
+                  "xmin": -122.43948270539596,
+                  "ymin": 47.55883963963964,
+                  "xmax": -122.4093,
+                  "ymax": 47.5792,
+                  "spatialReference": {
+                    "wkid": 4326,
+                    "latestWkid": 4326
+                  }
+                },
+                "scale": 0
+              },
+              "fetched_utc": "2026-10-12T20:50:26.017166+00:00",
+              "sha256": "ec6facec9d3160ef10e2a8662e9dd387894669d0a4f2bc37e2cdb8dcd994078e",
+              "bytes": 837478,
+              "license": "US government public-domain data; source attribution retained"
+            },
+            {
+              "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+              "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-122.4093%2C47.55883963963964%2C-122.37911729460404%2C47.5792&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+              "response": {
+                "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_d3729c31_42b9_4598_b26f_9d9eb7d1674c.jpg",
+                "width": 2048,
+                "height": 2048,
+                "extent": {
+                  "xmin": -122.4093,
+                  "ymin": 47.55883963963964,
+                  "xmax": -122.37911729460404,
+                  "ymax": 47.5792,
+                  "spatialReference": {
+                    "wkid": 4326,
+                    "latestWkid": 4326
+                  }
+                },
+                "scale": 0
+              },
+              "fetched_utc": "2026-10-12T20:50:47.475168+00:00",
+              "sha256": "a8b0e3f0f01b2f213db96bc6d0d3d80b03ab341d249348fe359e147a3f223105",
+              "bytes": 1750720,
+              "license": "US government public-domain data; source attribution retained"
+            }
+          ],
+          "resolution_policy": "Bounded display mosaic, not native-resolution near-field imagery; no source pixels synthesized.",
+          "response": {
+            "extent": {
+              "xmin": -122.43948270539596,
+              "ymin": 47.55883963963964,
+              "xmax": -122.37911729460404,
+              "ymax": 47.59956036036036
+            },
+            "width": 4096,
+            "height": 4096
+          },
+          "sha256": "2a986422b556c5e192fa54c639c6befde83a6adb5d8ed7e2ec926fb3177e4e5f",
+          "bytes": 5394868,
+          "request": "truthtracks://context-imagery-v1/7c069c30529cc1676302655c1451e7d3b0d120369c7808336ecb2191b56c5999"
+        },
+        "vegetation_model": {
+          "profile": "temperate_mixed_prototype",
+          "seed": 42,
+          "candidate_spacing_m": 12,
+          "placement_source": "inferred within ESA WorldCover tree-cover cells, excluding mapped buildings, roads and water",
+          "height_source": "inferred distribution; not lidar measurements",
+          "species_source": "broad functional types; regional ecology classification pending",
+          "landcover_source": {
+            "provider": "ESA WorldCover 2021 v200 via Planetary Computer",
+            "sources": [
+              {
+                "item_id": "ESA_WorldCover_10m_2021_v200_N45W123",
+                "source_url": "https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45W123_Map.tif",
+                "contributed_pixels": 161202
+              }
+            ],
+            "catalog_sha256": "ba7afde3114f4b547a3aad5bbc65426e8afab41b848425cf0e49537e85ba1c1b",
+            "license": "CC-BY-4.0",
+            "license_url": "https://esa-worldcover.org/en/data-access",
+            "attribution": "\u00a9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+            "nominal_resolution_m": 10,
+            "resampling": "nearest",
+            "bbox": [
+              -122.43601035875749,
+              47.56118198198198,
+              -122.38258964124252,
+              47.59721801801802
+            ],
+            "sha256": "f7dc7556ab9db98c7f369f4d1b7aec9b6fce521c78182f3a6910a31a3d6a773a",
+            "bytes": 10823,
+            "request": "truthtracks://worldcover-mosaic/ca2fa6b74f36d9344a3109740583753d0bfc9bf40584f477d51c3552a27dead6"
+          }
+        },
+        "vegetation_assets": [
+          {
+            "mesh": "/Game/Vegetation/Meshes/SM_FirA",
+            "source_asset": "fir_tree_01",
+            "source_variant": "fir_tree_01_a_LOD1",
+            "height_m": 18.954600830078125,
+            "license": "CC0-1.0",
+            "nanite": true
+          },
+          {
+            "mesh": "/Game/Vegetation/Meshes/SM_FirB",
+            "source_asset": "fir_tree_01",
+            "source_variant": "fir_tree_01_b_LOD1",
+            "height_m": 14.077525634765625,
+            "license": "CC0-1.0",
+            "nanite": true
+          },
+          {
+            "mesh": "/Game/Vegetation/Meshes/SM_BroadleafA",
+            "source_asset": "tree_small_02",
+            "source_variant": "tree_small_02_LOD1",
+            "height_m": 4.564037475585938,
+            "license": "CC0-1.0",
+            "nanite": true
+          }
+        ],
+        "generator_sources": {
+          "prepare_context_features.py": "e02fa2b122c048def684080e26cba899d38bb34b2f1dd3004c8b5813b2b94469",
+          "context_features.py": "4335fee331775960d87992bcae8d922a4427f01a8df210b272db0264478a0c79",
+          "generate_building_details.py": "c0f8320d45b98b9618af809013c16115798664129a7e31efe1404da10eca6e45",
+          "generate_vegetation.py": "3fb60b2fdd9828e14ceeeec907d863639c9796ea3f81321ef97873c6ad49b80e"
+        },
+        "context_sha256": "d6b1d7f7f78781a9c4c9a266aedfae8ea918a4bea15530ffad8b697e99c06c15",
+        "land_mesh_sha256": "7dfa98359c41772cc5cb72a74901d034d2bbacb8004bc144e67f5611ee162fa0"
+      },
+      "limitations": [
+        "Surrounding display geometry only; no collision, traffic routes, surveyed facades, or camera-driven detail streaming.",
+        "Footprints and tagged heights follow OSM; missing heights, roof shape, window patterns and material colours are explicitly inferred. Only flat and gabled roofs are represented; courtyards retain flat roofs.",
+        "Mapped building parts replace their parent outlines. Unmapped parts, unsupported relations and unsupported ground contact are omitted and counted. Overhanging parts have no inferred support columns.",
+        "Foundation/vegetation heights follow the displayed coarse terrain mesh, not an additional high-resolution survey. Scene-local coordinate and vertical-datum approximations remain.",
+        "Tree cover comes from 2021 10 m classification; individual positions/heights and temperate functional types are inferred. Regional species, seasons, forest understory and survey changes remain pending."
+      ]
+    },
+    {
+      "scene": "denver",
+      "scene_sha256": "0000c3da6db74c7b294acc73349b7814de01d732f1c65f89f9fb78a69c6854c3",
+      "core_and_base_context_unchanged": true,
+      "radius_m": 2000,
+      "buildings": 14676,
+      "trees": 3807,
+      "height_sources": {
+        "osm_height": 3827,
+        "osm_levels": 2228,
+        "inferred": 8621
+      },
+      "omitted_buildings": 642,
+      "building_vertex_budget": 1291170,
+      "maximum_foundation_error_m": 1.7763568394002505e-15,
+      "maximum_tree_ground_error_m": 0.0,
+      "maximum_roof_area_error_m2": 3.637978807091713e-11,
+      "added_runtime_artifact_bytes": 33054014,
+      "source": {
+        "osm": {
+          "fetched_unix_s": 1791837331.7879264,
+          "content_type": "application/json",
+          "etag": null,
+          "sha256": "3a8722c0536c17f4f7234ace0bd6ea7a6df22d42d78b625ccdd1a7a5c78aa4f9",
+          "bytes": 33410738,
+          "request": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A45%5D%3B%28way%5B%22building%22%5D%2839.730581981981985%2C-105.01843479649017%2C39.76661801801802%2C-104.97156520350984%29%3Brelation%5B%22building%22%5D%2839.730581981981985%2C-105.01843479649017%2C39.76661801801802%2C-104.97156520350984%29%3Bway%5B%22building%3Apart%22%5D%2839.730581981981985%2C-105.01843479649017%2C39.76661801801802%2C-104.97156520350984%29%3Brelation%5B%22building%3Apart%22%5D%2839.730581981981985%2C-105.01843479649017%2C39.76661801801802%2C-104.97156520350984%29%3Bway%5B%22highway%22%5D%2839.730581981981985%2C-105.01843479649017%2C39.76661801801802%2C-104.97156520350984%29%3B%29%3Bout+geom%3B",
+          "provider": "OpenStreetMap contributors",
+          "license": "ODbL-1.0",
+          "attribution_url": "https://www.openstreetmap.org/copyright",
+          "query": "[out:json][timeout:45];(way[\"building\"](39.730581981981985,-105.01843479649017,39.76661801801802,-104.97156520350984);relation[\"building\"](39.730581981981985,-105.01843479649017,39.76661801801802,-104.97156520350984);way[\"building:part\"](39.730581981981985,-105.01843479649017,39.76661801801802,-104.97156520350984);relation[\"building:part\"](39.730581981981985,-105.01843479649017,39.76661801801802,-104.97156520350984);way[\"highway\"](39.730581981981985,-105.01843479649017,39.76661801801802,-104.97156520350984););out geom;",
+          "file": "data/context_features/raw/3a8722c0536c17f4f7234ace0bd6ea7a6df22d42d78b625ccdd1a7a5c78aa4f9.json"
+        },
+        "landcover": {
+          "file": "data/rasters/worldcover_fb6771d913ce384a.png",
+          "width": 402,
+          "height": 401,
+          "west_m": -2008.5072,
+          "east_m": 2008.5072,
+          "south_m": -2000.537,
+          "north_m": 2000.537,
+          "source": {
+            "provider": "ESA WorldCover 2021 v200 via Planetary Computer",
+            "sources": [
+              {
+                "item_id": "ESA_WorldCover_10m_2021_v200_N39W105",
+                "source_url": "https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39W105_Map.tif",
+                "contributed_pixels": 97844
+              },
+              {
+                "item_id": "ESA_WorldCover_10m_2021_v200_N39W108",
+                "source_url": "https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39W108_Map.tif",
+                "contributed_pixels": 63358
+              }
+            ],
+            "catalog_sha256": "09b2d46477ccf20ac27b0ed92a65a3887b42201ed593b5849865d04950fa5192",
+            "license": "CC-BY-4.0",
+            "license_url": "https://esa-worldcover.org/en/data-access",
+            "attribution": "\u00a9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+            "nominal_resolution_m": 10,
+            "resampling": "nearest",
+            "bbox": [
+              -105.01843479649017,
+              39.730581981981985,
+              -104.97156520350984,
+              39.76661801801802
+            ],
+            "sha256": "fb6771d913ce384afee4c4a475941c9729099812620d70acdd42ce3a88f84e85",
+            "bytes": 16446,
+            "request": "truthtracks://worldcover-mosaic/7e932bdddf662695b35dcc76c8a18ef9224951237ebeb3bfd4752c7b57f52749"
+          }
+        },
+        "imagery": {
+          "provider": "USGS NAIP imagery service",
+          "license": "US government public-domain data; source attribution retained",
+          "tiles": [
+            {
+              "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+              "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-105.0214813200339%2C39.7486%2C-104.995%2C39.76896036036036&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+              "response": {
+                "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_ce8be40d_8407_4529_9cd3_b9889fc3d62b.jpg",
+                "width": 2048,
+                "height": 2048,
+                "extent": {
+                  "xmin": -105.0214813200339,
+                  "ymin": 39.7486,
+                  "xmax": -104.995,
+                  "ymax": 39.76896036036036,
+                  "spatialReference": {
+                    "wkid": 4326,
+                    "latestWkid": 4326
+                  }
+                },
+                "scale": 0
+              },
+              "fetched_utc": "2026-10-12T20:50:26.330191+00:00",
+              "sha256": "9eb9d5bc067d95bb2d19ce0832c5776fcfbdf56839e820e7e44f9dd740d702ae",
+              "bytes": 1770002,
+              "license": "US government public-domain data; source attribution retained"
+            },
+            {
+              "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+              "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-104.995%2C39.7486%2C-104.96851867996611%2C39.76896036036036&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+              "response": {
+                "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_ac69125c_e4dc_4a5e_aab6_dd8853fd52d8.jpg",
+                "width": 2048,
+                "height": 2048,
+                "extent": {
+                  "xmin": -104.995,
+                  "ymin": 39.7486,
+                  "xmax": -104.96851867996611,
+                  "ymax": 39.76896036036036,
+                  "spatialReference": {
+                    "wkid": 4326,
+                    "latestWkid": 4326
+                  }
+                },
+                "scale": 0
+              },
+              "fetched_utc": "2026-10-12T20:50:49.584569+00:00",
+              "sha256": "0cc300f3100cdbfca1d56afa3f4097f26408f3c7913421bef5d90961df1b1b54",
+              "bytes": 1729808,
+              "license": "US government public-domain data; source attribution retained"
+            },
+            {
+              "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+              "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-105.0214813200339%2C39.728239639639646%2C-104.995%2C39.7486&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+              "response": {
+                "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_24e0d9c4_f4a8_47e7_bd30_6ea054bbccee.jpg",
+                "width": 2048,
+                "height": 2048,
+                "extent": {
+                  "xmin": -105.0214813200339,
+                  "ymin": 39.728239639639646,
+                  "xmax": -104.995,
+                  "ymax": 39.7486,
+                  "spatialReference": {
+                    "wkid": 4326,
+                    "latestWkid": 4326
+                  }
+                },
+                "scale": 0
+              },
+              "fetched_utc": "2026-10-12T20:51:19.878073+00:00",
+              "sha256": "18ec0352f92b4caf3ee8ce260eea74bc01555ca6b5b72ececb3593438a881a52",
+              "bytes": 1575704,
+              "license": "US government public-domain data; source attribution retained"
+            },
+            {
+              "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+              "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-104.995%2C39.728239639639646%2C-104.96851867996611%2C39.7486&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+              "response": {
+                "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_f6ead0c6_8420_4500_875a_778c7e74b5a6.jpg",
+                "width": 2048,
+                "height": 2048,
+                "extent": {
+                  "xmin": -104.995,
+                  "ymin": 39.728239639639646,
+                  "xmax": -104.96851867996611,
+                  "ymax": 39.7486,
+                  "spatialReference": {
+                    "wkid": 4326,
+                    "latestWkid": 4326
+                  }
+                },
+                "scale": 0
+              },
+              "fetched_utc": "2026-10-12T20:51:48.909970+00:00",
+              "sha256": "f104ca34a63a8bbdd737f08b2cde1eacccea6b1b4615ccbf51be11c466a44e66",
+              "bytes": 1727988,
+              "license": "US government public-domain data; source attribution retained"
+            }
+          ],
+          "resolution_policy": "Bounded display mosaic, not native-resolution near-field imagery; no source pixels synthesized.",
+          "response": {
+            "extent": {
+              "xmin": -105.0214813200339,
+              "ymin": 39.728239639639646,
+              "xmax": -104.96851867996611,
+              "ymax": 39.76896036036036
+            },
+            "width": 4096,
+            "height": 4096
+          },
+          "sha256": "7043a4efbf3a4b07a5c46b4019be7850e30048f914c6cbb92b8e44dbdb86f762",
+          "bytes": 8621761,
+          "request": "truthtracks://context-imagery-v1/5c014cb5e26dd76e314fe81090892f6c16eb8f82d1c3ae6c0d7a19fe69e49cbf"
+        },
+        "vegetation_model": {
+          "profile": "temperate_mixed_prototype",
+          "seed": 42,
+          "candidate_spacing_m": 12,
+          "placement_source": "inferred within ESA WorldCover tree-cover cells, excluding mapped buildings, roads and water",
+          "height_source": "inferred distribution; not lidar measurements",
+          "species_source": "broad functional types; regional ecology classification pending",
+          "landcover_source": {
+            "provider": "ESA WorldCover 2021 v200 via Planetary Computer",
+            "sources": [
+              {
+                "item_id": "ESA_WorldCover_10m_2021_v200_N39W105",
+                "source_url": "https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39W105_Map.tif",
+                "contributed_pixels": 97844
+              },
+              {
+                "item_id": "ESA_WorldCover_10m_2021_v200_N39W108",
+                "source_url": "https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v200/2021/map/ESA_WorldCover_10m_2021_v200_N39W108_Map.tif",
+                "contributed_pixels": 63358
+              }
+            ],
+            "catalog_sha256": "09b2d46477ccf20ac27b0ed92a65a3887b42201ed593b5849865d04950fa5192",
+            "license": "CC-BY-4.0",
+            "license_url": "https://esa-worldcover.org/en/data-access",
+            "attribution": "\u00a9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+            "nominal_resolution_m": 10,
+            "resampling": "nearest",
+            "bbox": [
+              -105.01843479649017,
+              39.730581981981985,
+              -104.97156520350984,
+              39.76661801801802
+            ],
+            "sha256": "fb6771d913ce384afee4c4a475941c9729099812620d70acdd42ce3a88f84e85",
+            "bytes": 16446,
+            "request": "truthtracks://worldcover-mosaic/7e932bdddf662695b35dcc76c8a18ef9224951237ebeb3bfd4752c7b57f52749"
+          }
+        },
+        "vegetation_assets": [
+          {
+            "mesh": "/Game/Vegetation/Meshes/SM_FirA",
+            "source_asset": "fir_tree_01",
+            "source_variant": "fir_tree_01_a_LOD1",
+            "height_m": 18.954600830078125,
+            "license": "CC0-1.0",
+            "nanite": true
+          },
+          {
+            "mesh": "/Game/Vegetation/Meshes/SM_FirB",
+            "source_asset": "fir_tree_01",
+            "source_variant": "fir_tree_01_b_LOD1",
+            "height_m": 14.077525634765625,
+            "license": "CC0-1.0",
+            "nanite": true
+          },
+          {
+            "mesh": "/Game/Vegetation/Meshes/SM_BroadleafA",
+            "source_asset": "tree_small_02",
+            "source_variant": "tree_small_02_LOD1",
+            "height_m": 4.564037475585938,
+            "license": "CC0-1.0",
+            "nanite": true
+          }
+        ],
+        "generator_sources": {
+          "prepare_context_features.py": "e02fa2b122c048def684080e26cba899d38bb34b2f1dd3004c8b5813b2b94469",
+          "context_features.py": "4335fee331775960d87992bcae8d922a4427f01a8df210b272db0264478a0c79",
+          "generate_building_details.py": "c0f8320d45b98b9618af809013c16115798664129a7e31efe1404da10eca6e45",
+          "generate_vegetation.py": "3fb60b2fdd9828e14ceeeec907d863639c9796ea3f81321ef97873c6ad49b80e"
+        },
+        "context_sha256": "c6208c7b4c78e6df90b0ed96df17ddaf4b908b4de2362be5338a7683b339e084",
+        "land_mesh_sha256": "ce819eb29589a4ef6aaccba6d3e63a6aa03ffaca33f401eb6d5602abea09c1a9"
+      },
+      "limitations": [
+        "Surrounding display geometry only; no collision, traffic routes, surveyed facades, or camera-driven detail streaming.",
+        "Footprints and tagged heights follow OSM; missing heights, roof shape, window patterns and material colours are explicitly inferred. Only flat and gabled roofs are represented; courtyards retain flat roofs.",
+        "Mapped building parts replace their parent outlines. Unmapped parts, unsupported relations and unsupported ground contact are omitted and counted. Overhanging parts have no inferred support columns.",
+        "Foundation/vegetation heights follow the displayed coarse terrain mesh, not an additional high-resolution survey. Scene-local coordinate and vertical-datum approximations remain.",
+        "Tree cover comes from 2021 10 m classification; individual positions/heights and temperate functional types are inferred. Regional species, seasons, forest understory and survey changes remain pending."
+      ]
+    }
+  ],
+  "evidence_reports": [
+    "context_features_final_visual.json",
+    "context_features_fleet_visual.json",
+    "context_features_native_rgb.json",
+    "context_features_runtime_rgb.json",
+    "context_features_rgb_validation.json",
+    "context_features_scene_switch.json",
+    "context_features_rejection.json"
+  ],
+  "python_tests": 150,
+  "editor_and_game_builds": true,
+  "car_tracks_unchanged": true,
+  "fleet_motion_unchanged": true,
+  "frame_timing_observations": [
+    {
+      "run": "Saved\\Runs\\20261012T210327_37FA66FD",
+      "timing": {
+        "samples": 477,
+        "mean_ms": 12.57765261101023,
+        "p50_ms": 11.777997016906738,
+        "p95_ms": 13.230100274085999,
+        "maximum_ms": 350.0688970088959,
+        "scope": "Observed game frame intervals, 2-8 seconds after run start, including capture/audits/UI; not isolated GPU timing or flight stress test."
+      }
+    },
+    {
+      "run": "Saved\\Runs\\20261012T210359_3FD5D121",
+      "timing": {
+        "samples": 681,
+        "mean_ms": 8.809809380165806,
+        "p50_ms": 8.329000324010849,
+        "p95_ms": 9.648598730564117,
+        "maximum_ms": 340.78168869018555,
+        "scope": "Observed game frame intervals, 2-8 seconds after run start, including capture/audits/UI; not isolated GPU timing or flight stress test."
+      }
+    },
+    {
+      "run": "Saved\\Runs\\20261012T210430_19C54CE3",
+      "timing": {
+        "samples": 648,
+        "mean_ms": 9.260206799494263,
+        "p50_ms": 8.487999439239502,
+        "p95_ms": 9.984500706195831,
+        "maximum_ms": 394.4545090198517,
+        "scope": "Observed game frame intervals, 2-8 seconds after run start, including capture/audits/UI; not isolated GPU timing or flight stress test."
+      }
+    }
+  ],
+  "timing_scope": "Full frame intervals, including screenshot/audit/UI stalls; not isolated GPU measurements or a controlled comparative benchmark.",
+  "visual_assessment": "Surrounding houses, urban structures and wooded areas now fill the former empty boundary. Distant facades and static tree species remain generic; vegetation density and material transitions remain visible. No photorealism, regional ecology or worldwide coverage acceptance.",
+  "renderer_sources": {
+    "Source\\TruthTracks\\TruthContextFeatures.cpp": "acbb9e4f1242a2707a6fe5060182e25c402dbaa863caf190b7176be4961de23a",
+    "Source\\TruthTracks\\TruthSurroundings.cpp": "445f20082a73710da05676adff8fab6ca76609e181e60af51f7394123d7870aa",
+    "tools\\author_context_buildings.py": "3e52d2c77a3d25f167b176a1916377bcf59d07b3fc6d7f79b23098caf6de06e8",
+    "tools\\author_context_material.py": "423bb5f9de9008066f1708cb750f6e97f7756e0ebf8f7c2be1db54e9d019ce3e"
+  },
+  "published": true
+}

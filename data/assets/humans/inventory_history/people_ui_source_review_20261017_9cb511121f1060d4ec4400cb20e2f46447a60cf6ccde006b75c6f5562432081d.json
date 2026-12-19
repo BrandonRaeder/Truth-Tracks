@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-10-17T23:43:44.693096+00:00",
+  "source_review_only": true,
+  "critical_findings": [],
+  "native_build": {
+    "file": "reports/ground_humans_build_20261017T233721.json",
+    "sha256": "b16b4c6042990cd86c140dd35992d921b30ef64b8a20cdfebf931b8b9fa47b74"
+  },
+  "source_sha256": {
+    "Source/TruthTracks/TruthScenePeople.cpp": "435bb4936dafa2ec60de20a037b9b688c40e6d0bd81a0db9001732cae283f7b3",
+    "Source/TruthTracks/TruthUI.cpp": "babf9ebbf8e9ebcd3360ea680cb6fdf9391eca9df47aef2b8cca6933cf43ddd8",
+    "Source/TruthTracks/TruthSimulation.cpp": "671d98f3b185014834d66e8c5810af5cad9075a82352852f0cfe085af16958b4",
+    "tools/prepare_scene_people_job.py": "cb99843210e561fd328b601aef6c43428aa9bb83f8c10cda95577a6bc3880ce7",
+    "tools/validate_image_dataset.py": "6ceb971505bc7f970acf25c94fecfdf57b0af2ea418d2d18c44c1666b0a210f9"
+  },
+  "checks": [
+    {
+      "finding": "People source toggle is disabled during preparation, running and Dataset rendering by outer RunControls; no interactive mid-run bypass identified.",
+      "evidence": [
+        "Source/TruthTracks/TruthUI.cpp:191",
+        "Source/TruthTracks/TruthUI.cpp:252",
+        "Source/TruthTracks/TruthUI.cpp:276"
+      ],
+      "prior_candidate_finding": "retracted_after_parent_enable_guard_review"
+    },
+    {
+      "finding": "Pending worker adoption rechecks exact request key, loaded scene hash, source mode, owned clip path/hash/size, duration/60Hz, terrain mode, count, seed and stature bounds.",
+      "evidence": [
+        "Source/TruthTracks/TruthScenePeople.cpp:112"
+      ]
+    },
+    {
+      "finding": "Scene invalidation clears pending identity but retains owned-worker dispatch flag; completion is refused rather than treated as generic location output.",
+      "evidence": [
+        "Source/TruthTracks/TruthScenePeople.cpp:49",
+        "Source/TruthTracks/TruthSimulation.cpp:900"
+      ]
+    },
+    {
+      "finding": "EndPlay terminates the owned people preparation process; worker uses bounded job-owned outputs and status-phase/hash binding.",
+      "evidence": [
+        "Source/TruthTracks/TruthSimulation.cpp:985",
+        "tools/prepare_scene_people_job.py:30"
+      ]
+    },
+    {
+      "finding": "Live generic validator separately requires complete skeletal-human/rider coverage, binds all native road classes and both CSV pose writers; people and rider bikes are not silently counted as primitive road/fleet targets.",
+      "evidence": [
+        "tools/validate_image_dataset.py:17",
+        "tools/validate_image_dataset.py:145"
+      ]
+    }
+  ],
+  "dynamic_scope": {
+    "demo": {
+      "file": "reports/people_ui_demo_20261017T234144.json",
+      "sha256": "51f0a1464b897c1c4e110b6194e95ef139bf8ebfaa8b5b9b251572fcd22f27cd"
+    },
+    "demo_status": "passed_actual_native_UI_worker_adoption_and_loaded_counts",
+    "dataset_initial_wrapper": {
+      "file": "reports/people_ui_dataset_20261017T233911.json",
+      "sha256": "88424c46d80044ebe56a56529ba93cb55dd919171cb989c4c13a4a7068daded9"
+    },
+    "dataset_status": "native_loaded_six; wrapper stale-phase assertion failed; final separate validation pending/recheck"
+  },
+  "limits": [
+    "Read-only source review and package/hash metadata; no UE launch, source/asset edits or new runtime acceptance performed.",
+    "No claim of active obstacle avoidance, biomechanical gait correctness, GPU skin contact, scene-wide collision freedom or final art quality.",
+    "Earlier Alki/rural and motorcycle passes retain their exact historical manifest/source identities."
+  ]
+}

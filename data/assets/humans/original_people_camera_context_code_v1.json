@@ -1,0 +1,21 @@
+{
+  "stage": {
+    "file": "tmp/people_camera_context_v1/readiness.json",
+    "sha256": "cc121687866fae495bc4812680e22f8f9f311dbae46c3b690fb9a74362676b64"
+  },
+  "integration_patch": {
+    "file": "tmp/people_camera_context_v1/integration.patch",
+    "sha256": "23e216395a887fbbda94babe6ad84a524de6a12fa4d5500bbf5a898c4d2842d3"
+  },
+  "files": [
+    {
+      "file": "tools/prepare_people_camera.py",
+      "sha256": "a8aa92537df1ea46a6a1bf9e7ff1af76c001d7b3f86420db0fc950361d624bef"
+    }
+  ],
+  "license_receipt": {
+    "file": "tools/PEOPLE_CAMERA_CONTEXT_LICENSE",
+    "sha256": "f00925b2b26a8102efb85a3a75c77fbb753c8119f8d87060c7aa33bddca6a51a"
+  },
+  "license": "MIT for original additions only; preexisting sources, engine and data retain terms."
+}

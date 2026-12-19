@@ -1,0 +1,79 @@
+{
+ "version": "bld5_views_v1",
+ "cases": [
+  {
+   "scene": "newloc_siena",
+   "latitude": 43.3186,
+   "longitude": 11.3316,
+   "utc": "2026-06-21T09:45:00Z",
+   "views": {
+    "near": {
+     "camera": [
+      66.0,
+      -98.0,
+      4.96
+     ],
+     "look_at": [
+      50.0,
+      -112.0,
+      11.74
+     ],
+     "focus_m": 22.0,
+     "score": 0
+    },
+    "far": {
+     "camera": [
+      -139.8,
+      -166.6,
+      120.6
+     ],
+     "look_at": [
+      -209.8,
+      -86.6,
+      73.6
+     ],
+     "focus_m": 110.0,
+     "score": 0
+    }
+   }
+  },
+  {
+   "scene": "newloc_namche",
+   "latitude": 27.805,
+   "longitude": 86.714,
+   "utc": "2026-06-21T04:43:00Z",
+   "views": {
+    "near": {
+     "camera": [
+      -405.3,
+      -15.9,
+      -94.4
+     ],
+     "look_at": [
+      -422.5,
+      -2.2,
+      -84.5
+     ],
+     "focus_m": 22.0,
+     "score": 0,
+     "target": "osm_way_312775983 (steepest-relief building, camera downhill)"
+    },
+    "far": {
+     "camera": [
+      -380.0,
+      -40.0,
+      -80.0
+     ],
+     "look_at": [
+      -440.0,
+      10.0,
+      -90.0
+     ],
+     "focus_m": 60.0,
+     "score": 0,
+     "target": "same slope, wider (downhill oblique)"
+    }
+   }
+  }
+ ]
+}

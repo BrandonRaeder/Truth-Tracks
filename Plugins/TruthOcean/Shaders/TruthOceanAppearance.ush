@@ -1,0 +1,148 @@
+// Original TruthTracks implementation, MIT.
+// Optical whitecaps, surface bubble films and short ripples; no breaking
+// forces, spray particles or calibrated entrained-air population are implied.
+#ifndef TRUTH_OCEAN_APPEARANCE
+#define TRUTH_OCEAN_APPEARANCE
+
+float TruthOceanIntrinsicVarianceAtMip(Texture2D<float4> field,float2 uv,uint level) {
+    // Base nodes contain a=|s|^2 exactly. Bilinear interpolation is a resolved
+    // reconstruction, not a pixel footprint: subtracting |bilinear(s)|^2 from
+    // bilinear(a) would stamp the interpolation lattice into roughness.
+    if(level==0)return 0.0;
+    uint width,height,levels;field.GetDimensions(level,width,height,levels);
+    float2 texel=frac(uv)*float2(width,height)-.5;
+    int2 base=int2(floor(texel)),mask=int2(width-1,height-1);
+    float2 f=frac(texel);
+    float4 a=field.Load(int3(base&mask,int(level)));
+    float4 b=field.Load(int3((base+int2(1,0))&mask,int(level)));
+    float4 c=field.Load(int3((base+int2(0,1))&mask,int(level)));
+    float4 d=field.Load(int3((base+int2(1,1))&mask,int(level)));
+    float va=max(0.0,a.a-dot(a.gb,a.gb)),vb=max(0.0,b.a-dot(b.gb,b.gb));
+    float vc=max(0.0,c.a-dot(c.gb,c.gb)),vd=max(0.0,d.a-dot(d.gb,d.gb));
+    // Interpolate the intrinsic variance of each filtered node, not an extra
+    // variance between neighboring resolved node means. Wrap matches the field.
+    return lerp(lerp(va,vb,f.x),lerp(vc,vd,f.x),f.y);
+}
+
+float TruthOceanIntrinsicVariance(Texture2D<float4> field,SamplerState fieldSampler,float2 uv) {
+    uint width,height,levels;field.GetDimensions(0,width,height,levels);
+    // The generated textures use isotropic trilinear filtering. Query the
+    // actual sampler LOD so moments and resolved slopes use the same levels.
+    float lod=clamp(field.CalculateLevelOfDetail(fieldSampler,uv),0.0,float(levels-1));
+    if(lod<=0.0)return 0.0;
+    uint lower=uint(floor(lod)),upper=min(lower+1,levels-1);
+    float a=TruthOceanIntrinsicVarianceAtMip(field,uv,lower);
+    if(lower==upper||lod==float(lower))return a;
+    return lerp(a,TruthOceanIntrinsicVarianceAtMip(field,uv,upper),lod-float(lower));
+}
+
+float TruthOceanMicroFilter(float2 phaseFootprint) {
+    // Smooth pass-band integration followed by a conservative pixel-axis
+    // Nyquist cutoff. Unresolved power is retained by the variance accumulator.
+    const float pi=3.141592653589793;
+    float axisPhase=max(abs(phaseFootprint.x),abs(phaseFootprint.y));
+    return exp(-dot(phaseFootprint,phaseFootprint)/24.0)*(1.0-smoothstep(.5*pi,pi,axisPhase));
+}
+
+float TruthOceanHash(float2 cell) {
+    float3 p=frac(float3(cell.x,cell.y,cell.x)*float3(.1031,.1030,.0973));
+    p+=dot(p,p.yzx+33.33);
+    return frac((p.x+p.y)*p.z);
+}
+
+float TruthOceanNoise(float2 p) {
+    float2 cell=floor(p),f=frac(p);f=f*f*f*(f*(f*6.0-15.0)+10.0);
+    return lerp(lerp(TruthOceanHash(cell),TruthOceanHash(cell+float2(1,0)),f.x),
+                lerp(TruthOceanHash(cell+float2(0,1)),TruthOceanHash(cell+1),f.x),f.y);
+}
+
+float TruthOceanBandPhaseSpeed(float period,float grid,float wind,float fetch) {
+    const float g=9.80665,pi=3.141592653589793;
+    // Same fetch/wind peak as the spectrum, clamped to this represented band.
+    // A single translation approximates the multiple directions/frequencies;
+    // it only reconstructs a short-lived optical foam trail.
+    float omega=max(22.0*pow(g*g/max(wind*max(fetch,100.0),.25),1.0/3.0),
+                    .13*2.0*pi*g/max(wind,.25));
+    float k=clamp(omega*omega/g,2.0*pi*3.0/period,2.0*pi*max(grid/6.0,4.0)/period);
+    return sqrt(g/k);
+}
+
+float TruthOceanFoamBirth(float4 field,float hs,float threshold,float wind) {
+    float crest=smoothstep(.2,1.35,field.r/max(hs*.25,.02));
+    float steep=sqrt(max(0.0,dot(field.gb,field.gb)+.35*field.a));
+    float onset=max(threshold,.025);
+    // The selected threshold is the actual birth onset; moderate seas should
+    // not acquire a persistent blanket from sub-threshold wave steepness.
+    return crest*smoothstep(onset,1.6*onset,steep)*smoothstep(3.0,12.0,wind);
+}
+
+float TruthOceanFoamBreakup(float2 p,float2 downwind) {
+    float2 across=float2(-downwind.y,downwind.x);
+    float2 streak=float2(dot(p,downwind)*.035,dot(p,across)*.14);
+    float broad=TruthOceanNoise(streak+float2(7.13,21.71));
+    float medium=TruthOceanNoise(p*.193+float2(41.3,17.1));
+    float fine=TruthOceanNoise(p*1.331+float2(-9.7,5.31));
+    float footprint=max(length(ddx(p)),length(ddy(p)));
+    // Retain mean coverage when fine film detail is unresolved.
+    fine=lerp(.5,fine,exp(-footprint*footprint*.9));
+    medium=lerp(.5,medium,exp(-footprint*footprint*.018));
+    return lerp(.35,1.55,smoothstep(.21,.77,.48*broad+.32*medium+.20*fine));
+}
+
+float TruthOceanBubbleFilm(float2 p) {
+    // Irregular bubble rims in a thin surface film, not a 3-D bubble volume.
+    // Coverage converges to its mean beyond the pixel footprint.
+    // Twelve-millimetre cells give approximately 4.6--9.4 mm bubble diameters;
+    // metre-scale breakup handles large irregular gaps independently.
+    float2 q=p/0.012,cell=floor(q),f=frac(q);
+    float nearest=1e6,radius=.3;
+    [unroll]for(int y=-1;y<=1;++y)[unroll]for(int x=-1;x<=1;++x) {
+        float2 n=float2(x,y),c=cell+n;
+        float2 centre=.15+.70*float2(TruthOceanHash(c+float2(19.7,41.1)),TruthOceanHash(c+float2(-37.9,7.3)));
+        float distance=length(n+centre-f);
+        if(distance<nearest){nearest=distance;radius=.19+.20*TruthOceanHash(c+float2(5.7,-27.3));}
+    }
+    float aa=max(fwidth(nearest),.035);
+    float rim=1.0-smoothstep(.045,.045+aa,abs(nearest-radius));
+    float footprint=max(length(ddx(q)),length(ddy(q)));
+    return lerp(.67,.43+.57*rim,exp(-footprint*footprint*.75));
+}
+
+void TruthOceanAddMicroSlopes(float2 p,float4 phases0,float4 phases1,float4 phases2,float4 phases3,
+                             float4 phases4,float4 phases5,float4 phases6,float4 phases7,
+                             float wind,float2 downwind,float amount,
+                             inout float2 slope,inout float unresolved) {
+    // Filtered capillary/short gravity ripples below FFT spacing, optical only.
+    float baseAngle=atan2(downwind.y,downwind.x);
+    float windScale=smoothstep(.25,10.0,wind)*amount;
+    float4 phaseVectors[8]={phases0,phases1,phases2,phases3,phases4,phases5,phases6,phases7};
+    [unroll]for(int i=0;i<8;++i) {
+        // Four radial strata per original power band. A bounded irregular
+        // offset keeps adjacent log-frequency strata strictly separated.
+        // Equal-frequency directions otherwise create time-stationary beats
+        // in the quadratic slope response even with many distinct angles.
+        [unroll]for(int j=0;j<4;++j) {
+            float index=float(i*4+j+1);
+            float radial=frac(index*.4142135623730951+.29);
+            float exponent=float(i)+.25*(float(j)-1.5)+.12*(radial-.5);
+            float wavelength=.045*pow(1.52,exponent);
+            float k=6.283185307179586/wavelength;
+            // Native double time uses this mode's full capillary/gravity
+            // dispersion, reduced modulo 2pi before float conversion. Never
+            // scale an already wrapped phase by a noninteger frequency ratio.
+            float elapsedPhase=phaseVectors[i][j];
+            float u=frac(index*.7548776662466927+.13);
+            float v=frac(index*.5698402909980532+.37);
+            float angle=baseAngle+1.25*(2.0*u-1.0);
+            float2 direction=float2(cos(angle),sin(angle));
+            float phase=k*dot(p,direction)-elapsedPhase+6.283185307179586*v;
+            float2 footprint=float2(ddx(phase),ddy(phase));
+            float filter=TruthOceanMicroFilter(footprint);
+            // Four half-amplitude modes preserve each old band's slope power.
+            float amplitude=.5*(.012+.003*float(i))*windScale;
+            slope+=amplitude*cos(phase)*direction*filter;
+            unresolved+=.5*amplitude*amplitude*(1.0-filter*filter);
+        }
+    }
+}
+#endif

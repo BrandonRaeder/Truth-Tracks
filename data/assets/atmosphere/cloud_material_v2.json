@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "model": "truthtracks_native_procedural_cloud_v2",
+  "material": {
+    "path": "/Game/Materials/M_TruthCloudsV2.M_TruthCloudsV2",
+    "file": "Content/Materials/M_TruthCloudsV2.uasset",
+    "bytes": 25210,
+    "sha256": "c69bf04966c39bf9799ef3980f56964fd19275f9168b05f66a0e34d2f1cdba9f"
+  },
+  "textures": {
+    "CloudShapeNoise128": {
+      "path": "/Game/Materials/Textures/T_TruthCloudShape128.T_TruthCloudShape128",
+      "file": "Content/Materials/Textures/T_TruthCloudShape128.uasset",
+      "bytes": 6418670,
+      "sha256": "724106ca6c5153b0cde05e818d6083c7a90b7cbdc6d0eb2b06e0b3372a768fbb",
+      "dimensions": [
+        128,
+        128,
+        128
+      ],
+      "mip_count": 8,
+      "pixel_format": "PF_B8G8R8A8",
+      "srgb": false,
+      "address": "wrap",
+      "filter": "trilinear",
+      "gpu_bytes_with_mips": 9586980
+    },
+    "CloudErosionNoise32": {
+      "path": "/Game/Materials/Textures/T_TruthCloudErosion32.T_TruthCloudErosion32",
+      "file": "Content/Materials/Textures/T_TruthCloudErosion32.uasset",
+      "bytes": 121783,
+      "sha256": "e2dcf75d93eb5a701f6c87a075430a64152f530b156381641ab126f59d1cdd5f",
+      "dimensions": [
+        32,
+        32,
+        32
+      ],
+      "mip_count": 6,
+      "pixel_format": "PF_B8G8R8A8",
+      "srgb": false,
+      "address": "wrap",
+      "filter": "trilinear",
+      "gpu_bytes_with_mips": 149796
+    }
+  },
+  "defaults": {
+    "CloudCoverage": 0.55,
+    "CloudType": 1.0,
+    "CloudExtinctionPerM": 0.02,
+    "CloudBaseM": 1500.0,
+    "CloudThicknessM": 1800.0,
+    "CloudCirrusCoverage": 0.15,
+    "CloudCirrusBaseM": 8000.0,
+    "CloudCirrusThicknessM": 1200.0
+  },
+  "phase_periods_m": {
+    "CloudWeatherPhase": 32768.0,
+    "CloudShapePhase": 4096.0,
+    "CloudErosionPhase": 512.0
+  },
+  "storm_vector_defaults": {
+    "StormLightningPositionENU": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "StormLightningEmission": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "advanced": {
+    "const_phase_g": 0.7,
+    "const_phase_g2": -0.25,
+    "const_phase_blend": 0.25,
+    "per_sample_phase_evaluation": false,
+    "multi_scattering_approximation_octave_count": 3,
+    "const_multi_scattering_contribution": 0.5,
+    "const_multi_scattering_occlusion": 0.5,
+    "const_multi_scattering_eccentricity": 0.5,
+    "ground_contribution": true,
+    "gray_scale_material": true,
+    "ray_march_volume_shadow": true,
+    "clamp_multi_scattering_contribution": true
+  },
+  "albedo": 0.999,
+  "extra_parameters": {
+    "CloudFiberDirection": "integer 0..7: cirrus fibre axis (1,0),(2,1),(1,1),(1,2),(0,1),(-1,2),(-1,1),(-2,1) in ENU uv, from cloud wind"
+  },
+  "source_sha256": {
+    "Plugins/TruthAtmosphere/Shaders/TruthCloudDensityV2.ush": "35c106b0d60940a6629cd85bb262ad4583ed33e43e3526c5ed922b79c2e9cf18",
+    "tools/author_cloud_materials_v2.py": "7dc5019301b9c4677211dc26c8ba9b7e6b33c0b6240f0c7d1b75337ce4c0d6e6"
+  },
+  "contract": {
+    "weather": "periodic gradient noise on integer-rotated lattices + periodic domain warp (32768 m phase domain)",
+    "cells": "Shape128 sampled on the weather domain x3 (R45) and x2 (R27) plus lobes on the 4096 m domain (R27); erosion two rotated octaves",
+    "cirrus": "thin fibrous upper deck, ridged anisotropic noise along an integer wind direction; fixed 1.5e-3 /m peak extinction",
+    "types": "1 cumulus, 2 stratocumulus, 3 cumulonimbus (anvil), 4 cirrus sky (sparse humilis main deck), 5 fair-weather, 6 broken, 7 overcast stratus",
+    "seams": "All transforms are integer matrices on the native wrapped phase domains: phase wraps are seamless and motion is replayable from the native phase clock",
+    "time": "No shader Time, wall clock, history or frame random"
+  },
+  "scope": "Procedural optical cloud density and multiple-scattering approximation; not weather forecast or microphysics."
+}

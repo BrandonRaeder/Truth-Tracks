@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_mig_19",
+  "source_mesh_grant": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+  "primary_reference": {
+    "url": "https://pimaair.org/designation/mig-19pf/",
+    "evidence": {
+      "file": "Saved/AssetReview/adversary_evidence/mig19_pima_4d5fc3cc9fac9b28.html",
+      "sha256": "4d5fc3cc9fac9b283a733772c92cfef710802470af7c9f3434514a1297ece0e7"
+    }
+  },
+  "accepted_dimension": "wing_span_only",
+  "target_span_m": 9.194799999999999,
+  "source_derived_dimensions_flu_m": [
+    12.78897538830489,
+    9.194799999999999,
+    3.0745551098388098
+  ],
+  "uniform_scale_m_per_source_unit": 0.10220083186627182,
+  "overall_length_verified": false,
+  "ground_height_verified": false,
+  "exact_variant_verified": false,
+  "reference_definition": "Pima MiG-19PF reference lists length41ft. Source lacks a verified PF radar/configuration identity; reference span is a family-scale anchor,not exact PF identity or length acceptance.",
+  "scope": "Physically scaled distant-view family proxy. Source proportions retained unchanged; no manufacturer CAD,exact variant,pressure-probe length or close-up realism acceptance.",
+  "limitations": [
+    "Metric wingspan is verified against the selected primary reference; overall length and gear-up height remain approximations.",
+    "Mass,inertias,aerodynamics,engine response and bounded controller are explicit scenario priors,not measured type data.",
+    "Specific uploader CC0 declaration is retained with the original source receipt; no source raster,script,interior or exact serial claim."
+  ]
+}

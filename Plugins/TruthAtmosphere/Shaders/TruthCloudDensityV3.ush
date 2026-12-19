@@ -1,0 +1,309 @@
+// SPDX-License-Identifier: MIT
+// TruthTracks cloud density V3: original procedural appearance model (not
+// prognostic weather or droplet microphysics). Builds on the V2 periodic
+// integer-lattice helpers (included unchanged) and replaces the V2 main-deck
+// and cirrus shapes, which read as uniform "cotton balls" and brushed cirrus:
+//  - Columns: a vertically coherent 2D cell-strength field (large cells where
+//    the broad weather is strong, a sparse population of small cells in the
+//    gaps) thresholded by a baked quantile table, so CloudCoverage is the
+//    projected main-deck cloud fraction. Each column's top rises with its
+//    strength (many shallow small clouds, few tall towers; the exponent per
+//    preset sets vertical development); flat condensation bases, dome tops.
+//  - Cauliflower: two 3D lobe octaves displace the column surface (lobes grow
+//    with height, the base stays flat); fine erosion only near the surface.
+//  - Distance/step LOD: the actual primary ray step of this pixel (the same
+//    sphere-shell interval and sample-count rule the native ray marcher uses)
+//    widens the surface ramp and drops sub-step detail, so distant bases do not
+//    alias into stacked horizontal layers near the horizon.
+//  - Cirrus: long ridged streaks with fine fibres on a thin undulating sheet,
+//    tufts that start/stop along the wind, hooks and fall-streak shear,
+//    cirrocumulus ripples and a cirrostratus veil at high cirrus cover; strands
+//    fade to their mean with the anisotropic (grazing) footprint.
+//  - Optical appearance outputs: a powder-like albedo term (edges facing away
+//    from the sun lose single-scatter build-up; off when looking toward the
+//    sun so silver linings stay) and an ambient occlusion that darkens the
+//    undersides relative to the sunlit tops.
+// Every transform remains an integer matrix on the native wrapped phase
+// domains, so phase wraps stay seamless and wind motion stays replayable.
+#include "/Plugin/TruthAtmosphere/TruthCloudDensityV2.ush"
+#ifndef TRUTH_CLOUD_DENSITY_V3
+#define TRUTH_CLOUD_DENSITY_V3
+
+// Per type: x weakest-cell top (deck fraction), y top-vs-strength exponent,
+// z lobe amplitude (fraction of the local top). Types as V2 (1 cumulus,
+// 2 stratocumulus, 3 cumulonimbus, 4 cirrus sky, 5 fair, 6 broken, 7 overcast).
+float3 TTC3Profile(int t) {
+    return t==5?float3(.25,3.0,.22):t==4?float3(.25,3.0,.22):t==6?float3(.12,1.8,.30):t==3?float3(.10,3.0,.30):
+           t==2?float3(.30,1.0,.18):t==7?float3(.45,1.0,.12):float3(.15,2.5,.26);
+}
+// Cell-strength quantiles at cumulative fraction i/16 (tools/cloud_density_v3_reference.py calibrate).
+float TTC3Quantile(float f,bool strat) {
+    const float KC[17]={0.117,0.346,0.387,0.415,0.439,0.46,0.479,0.498,0.518,0.538,0.559,0.582,0.607,0.636,0.671,0.724,1.027};
+    const float KS[17]={0.127,0.341,0.385,0.416,0.44,0.461,0.481,0.499,0.518,0.536,0.555,0.575,0.598,0.623,0.654,0.7,0.97};
+    float x=saturate(f)*16;int i=min(int(x),15);float a=x-float(i);
+    return strat?lerp(KS[i],KS[i+1],a):lerp(KC[i],KC[i+1],a);
+}
+// Cell height (deck fraction) from the cell's smoothed (cluster) strength: weak cells shallow, strong
+// clusters tall. The local strength only shapes the dome (rounded shoulders), so towers are not spires.
+float TTC3CellHeight(float mb,int t) {float3 pr=TTC3Profile(t);float mc=saturate(mb);return pr.x+(1-pr.x)*pow(mc*(2-mc),pr.y);}
+// Quarter-circle profile whose lateral radius (in strength units, ~450 m each) grows with the cell height: bulging sides, round tops.
+float TTC3Dome(float m,float height) {float x=saturate(m/max(.3,1.2*height));return sqrt(x*(2-x));}
+float TTC3MipLevel(float spanM,float texelM,float maxMip) {return clamp(log2(max(1.0,spanM/texelM)),0.0,maxMip);}
+// V3.1 cumulus proportions. A cell's height is limited by its own horizontal size (height <= 60 m +
+// aspect x 560 m x sqrt(smoothed strength), i.e. ~aspect x cell radius for ~1 km cells) and its flanks by a maximum
+// slope (height above base <= slope x distance inside the edge, ~600 m per strength unit; only removes needles). Without these
+// limits the weakest-cell floor height (TTC3Profile.x) turned 20-60 m wide cells into 100-250 m spires
+// that rendered as noisy "raindrop" streaks. Fair-weather cumulus are about as tall as wide; towers steeper.
+float TTC3Aspect(int t) {return t==3?2.6:t==6?2.0:t==1?1.6:1.0;}
+float TTC3Slope(int t) {return t==3?5.0:t==1||t==6?4.0:3.5;}
+float TTC3SMin(float a,float b,float k) {float h=saturate(.5+.5*(b-a)/k);return lerp(b,a,h)-k*h*(1-h);}
+
+// Actual primary-ray step (m) at this pixel, mirroring the native shell
+// interval and sample-count rule; shadow passes use the shadow step.
+float2 TTC3Sphere(float3 o,float3 d,float3 c,float r) {
+    float3 oc=o-c;float b=dot(oc,d);float l=length(oc);float h=b*b-(l-r)*(l+r);
+    if(h<0)return -1;h=sqrt(h);return float2(-b-h,-b+h);
+}
+float TTC3RayStepM(float3 PositionCm,float3 CameraPositionCm,float ShadowDistanceCm) {
+    float stepM=0;
+#if (defined(SHADER_RENDERVIEW_PS) && SHADER_RENDERVIEW_PS) || (defined(SHADER_RENDERVIEW_CS) && SHADER_RENDERVIEW_CS)
+    if(ShadowDistanceCm>0)return .01*RenderVolumetricCloudParameters.ShadowTracingMaxDistance/max(2.0,float(RenderVolumetricCloudParameters.ShadowSampleCountMax));
+    float3 o=CameraPositionCm*1e-5;float3 d=normalize(PositionCm-CameraPositionCm);float3 c=RenderVolumetricCloudParameters.CloudLayerCenterKm;
+    float2 top=TTC3Sphere(o,d,c,RenderVolumetricCloudParameters.TopRadiusKm),bottom=TTC3Sphere(o,d,c,RenderVolumetricCloudParameters.BottomRadiusKm);
+    float tMin=0,tMax=0;
+    if(top.y>0) {
+        if(bottom.x>-1||bottom.y>-1) {
+            float tt=all(top>0)?min(top.x,top.y):max(top.x,top.y);float tb=all(bottom>0)?min(bottom.x,bottom.y):max(bottom.x,bottom.y);
+            if(all(bottom>0))tt=max(0.0,min(top.x,top.y));
+            tMin=min(tb,tt);tMax=max(tb,tt);
+        } else {tMin=top.x;tMax=top.y;}
+    }
+    tMin=max(0.0,tMin)*1e5;tMax=max(0.0,tMax)*1e5; // cm
+    float traceMax=RenderVolumetricCloudParameters.TracingMaxDistance;
+    if(RenderVolumetricCloudParameters.TracingMaxDistanceMode==0)tMax=tMin+min(traceMax,tMax-tMin);
+    else {
+        tMin=min(traceMax,tMin);
+        if(all(bottom>0)&&max(bottom.x,bottom.y)*1e5<=traceMax)tMax=min(traceMax,max(top.x,top.y)*1e5);
+        else tMax=min(tMax,traceMax);
+    }
+    tMin=max(tMin,RenderVolumetricCloudParameters.TracingStartDistanceFromCamera);tMax=max(tMin,tMax);
+    float count=max(float(RenderVolumetricCloudParameters.SampleCountMin),float(RenderVolumetricCloudParameters.SampleCountMax)*saturate((tMax-tMin)*RenderVolumetricCloudParameters.InvDistanceToSampleCountMax));
+    stepM=.01*(tMax-tMin)/max(count,1.0);
+#endif
+    return min(stepM,8192.0);
+}
+
+// Column strength m (<0 outside) and cell height (deck fraction).
+float2 TTC3Column(float2 xy,int t,float coverage,float spanM,float thicknessM,float4 weatherPhase,float4 shapePhase,Texture3D shapeNoise,SamplerState shapeSampler) {
+    if(coverage<=0)return float2(-1,0);
+    bool strat=TTC2Stratiform(t);
+    float2 sw=xy/32768.0+weatherPhase.xy;float zw=frac(weatherPhase.z*4);
+    float mipW=TTC3MipLevel(spanM,32768.0/(4.2426*128),7);
+    float big=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R45(sw)*3,zw+.37)),mipW).r;
+    float cells=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R27(sw)*2+float2(.53,.19),zw+.71)),mipW).g;
+    float w=TTC2Weather(sw,0u);
+    float k,kS=0;
+    // Smoothed strength (3.5 mips coarser, ~1-2 km) sets each cell's height (flat-ish cluster tops, no spires).
+    float bigB=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R45(sw)*3,zw+.37)),mipW+3.5).r;
+    float cellsB=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R27(sw)*2+float2(.53,.19),zw+.71)),mipW+3.5).g;
+    float kb=strat?.5*cellsB+.5*bigB+.3*(w-.5):.6*bigB+.4*cellsB+.45*(w-.5);
+    if(strat)k=.5*cells+.5*big+.3*(w-.5);
+    else {
+        float2 ss=xy/4096.0+shapePhase.xy;
+        float3 su=frac(float3(TTC2R45(ss)+float2(.37,.61),frac(shapePhase.z)+.13));float mipS=TTC3MipLevel(spanM,4096.0/(1.4142*128),7);
+        float small=shapeNoise.SampleLevel(shapeSampler,su,mipS).g;
+        float kBig=.6*big+.4*cells+.45*(w-.5),kSmall=.78*small+.12*(w-.5)-.05;
+        k=max(kBig,kSmall);
+        // Small cells in the gaps take their height from their own smoothed strength, not from the cluster around them.
+        float smallB=shapeNoise.SampleLevel(shapeSampler,su,mipS+2).g;
+        kb=lerp(kb,min(kb,.78*smallB+.12*(w-.5)-.05),saturate((kSmall-kBig)/.04+.5));
+        // Cell size: strength smoothed over ~2 mips (~0.25 km big cells, ~0.1 km small cells).
+        float bigS=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R45(sw)*3,zw+.37)),mipW+2).r;
+        float cellsS=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R27(sw)*2+float2(.53,.19),zw+.71)),mipW+2).g;
+        float smallS=shapeNoise.SampleLevel(shapeSampler,su,mipS+2.5).g;
+        kS=max(.6*bigS+.4*cellsS+.45*(w-.5),.78*smallS+.12*(w-.5)-.05);
+    }
+    if(coverage>=.999)k=max(k,TTC3Quantile(0,strat)+.02);
+    float thr=TTC3Quantile(1-coverage,strat);float span=max(.12,(strat?.829:.874)-thr);
+    float m=(k-thr)/span;
+    float height=TTC3CellHeight(1.5*(kb-thr)/span,t);
+    if(!strat) {float T=max(thicknessM,50.0);height=TTC3SMin(height,(60+TTC3Aspect(t)*560*sqrt(max(0.0,(kS-thr)/span)))/T,60/T);} // concave in size: dome tops, not cones
+    return float2(m,height);
+}
+
+float4 TTC3Conservative(float3 PositionCm,float AltitudeCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,float4 CloudWeatherPhase,float CloudFiberDirection,
+    float4 CloudShapePhase,Texture3D CloudShapeNoise128,SamplerState CloudShapeNoise128Sampler) {
+    if(CloudType<.5||CloudExtinctionPerM<=0)return 0;
+    int t=TTC2Type(CloudType);float altitude=AltitudeCm*.01;float3 p=TruthCloudENUV2(PositionCm);
+    float mainHeight=TTC2Height(altitude,CloudBaseM,CloudThicknessM);
+    float upperHeight=TTC2Height(altitude,CloudCirrusBaseM,CloudCirrusThicknessM);
+    float2 column=float2(-1,0);float upperCoverage=0;bool inMain=false;
+    if(mainHeight>0&&mainHeight<1&&CloudCoverage>0) {
+        // Column field once per sample at a coarse (60 m) footprint; cached for the density pass.
+        column=TTC3Column(p.xy,t,CloudCoverage,60,CloudThicknessM,CloudWeatherPhase,CloudShapePhase,CloudShapeNoise128,CloudShapeNoise128Sampler);
+        inMain=(column.x>-.34&&mainHeight<1.45*column.y+.04)||(t==3&&column.x>-.6&&mainHeight>.74);
+    }
+    if(upperHeight>0&&upperHeight<1&&CloudCirrusCoverage>0)
+        upperCoverage=TTC2Coverage(CloudCirrusCoverage,TTC2Weather(TTC2FiberFrame(p.xy/32768.0+CloudWeatherPhase.xy,TTC2FiberDir(CloudFiberDirection))*float2(1,3),100u));
+    return float4((inMain||upperCoverage>0)?1.0:0.0,column.x,upperCoverage,column.y);
+}
+
+// Main deck density 0..1 from the cached column (m, cell height); also returns the
+// relative height in the column and the depth below the surface (m).
+float TTC3Main(float3 p,float h,int t,float m,float cellHeight,float thicknessM,float spanM,float stepVerticalM,
+    float4 shapePhase,float4 erosionPhase,Texture3D shapeNoise,SamplerState shapeSampler,Texture3D erosionNoise,SamplerState erosionSampler,
+    out float hrel,out float depthM,out float aboveM) {
+    hrel=0;depthM=0;aboveM=0;
+    bool strat=TTC2Stratiform(t);
+    bool anvil=t==3&&h>.74&&h<.98&&m>-.6;
+    if(h<=0||h>=1||(m<=-.34&&!anvil))return 0;
+    float3 pr=TTC3Profile(t);
+    float T=max(thicknessM,50.0);
+    // Density skin: ramps up over at least ~one ray step behind the surface (and the pixel footprint), so the
+    // march does not quantise opaque surfaces into contour bands; bases keep a crisp (vertical-step) edge.
+    float skinM=(strat?60:15)+1.2*spanM;
+    float baseM=(strat?40:8)+.25*spanM+stepVerticalM;
+    float3 s=p/4096.0+shapePhase.xyz;
+    float4 L=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R27(s.xy)+float2(.37,.61),2*s.z+.13)),TTC3MipLevel(spanM,4096.0/(2.2361*128),7));
+    float lobes=.5*L.g+.3*L.b+.2*L.a; // ~230 / 115 / 57 m rounded lobes
+    float fine=saturate(1.6-spanM/35);float detail=.55;
+    if(fine>0) {
+        float3 e=p/512.0+erosionPhase.xyz;
+        float4 E=erosionNoise.SampleLevel(erosionSampler,frac(float3(TTC2R45(e.xy),e.z)),TTC3MipLevel(spanM,512.0/(1.4142*32),5));
+        detail=lerp(.55,.6*E.g+.4*E.r,fine); // ~45 / 90 m
+    }
+    if(!strat) {
+        // V3.1 cumulus: signed distance (m) to a slope- and size-limited dome; flat condensation base; cauliflower
+        // billows (inverted-Worley lobes) whose amplitude scales with the cloud's own size and grows towards the top,
+        // mostly vertical (turrets) with a smaller lateral bulge so the column stays inside its conservative bound.
+        float z=h*T,zb=.02*(1-saturate(m))*T,r=m*600;
+        float xd=saturate(m/max(.3,1.2*cellHeight));float topM=cellHeight*T*sqrt(xd*(2-xd));
+        topM=TTC3SMin(topM,zb+25+TTC3Slope(t)*max(r,0.0),40);
+        float S=clamp(topM-zb,20.0,1500.0);
+        float lift=smoothstep(0,.3,(z-zb)/max(topM-zb,1.0));
+        float aV=(.15+.5*lift)*min(S,900.0),aL=min(aV,180.0);
+        float b=2.4*(L.g+.5*(L.b-.55)+.25*(L.a-.55)-.56); // fractal billows (~2x the contrast of the mean lobe mix)
+        float bV=b>0?b*saturate(1-(z-topM)/max(.35*aV,1.0)):b; // no detached bubbles far above the dome
+        float sdM=min(r+aL*b,(topM-z)+aV*bV)+min(.12*S,30.0)*2*(detail-.55);
+        if(m<=-.34)sdM=-1e3;
+        if(anvil) {
+            float plate=min(h-.76,.97-h)*.6+.04*(lobes-.55);
+            sdM=max(sdM,min(plate,(m+.6)*.12)*T);topM=max(topM,.97*T);
+        }
+        float dbM=z-zb;
+        hrel=saturate((z-zb)/max(topM-zb,1.0));
+        depthM=max(0.0,min(sdM,dbM));
+        aboveM=max(0.0,topM-z);
+        return min(saturate(sdM/skinM),saturate(dbM/baseM))*lerp(.6,1.0,saturate(hrel*1.4));
+    }
+    // Stratiform decks (V3 unchanged). Cauliflower: 3D lobes perturb the column strength, so they bulge the sides laterally and the tops vertically;
+    // the condensation base stays flat (cut below). Lobes grow with height in the column.
+    float lift=smoothstep(0,.25,h/max(cellHeight,.05));
+    float mp=m+(.12+.18*lift)*(lobes-.55)*(strat?.6:1.0)+.16*(detail-.55);
+    float top=cellHeight*TTC3Dome(mp,cellHeight);
+    hrel=saturate(h/max(top,1e-3));
+    float D=(top-h)+lift*pr.z*top*.35*(lobes-.55);
+    if(mp<=0)D=-1;
+    if(anvil) { // Cumulonimbus anvil: wide plate spreading from the towers near the top of the deck.
+        float plate=min(h-.76,.97-h)*.6+.04*(lobes-.55);
+        D=max(D,min(plate,(m+.6)*.12));
+        top=max(top,.97);
+    }
+    // Flat condensation base (slightly lower under stronger cells); ragged only for stratiform decks.
+    float hb=.02*(1-saturate(m))+(strat?.05*(.55-lobes)+.02*(.55-detail):0);
+    float Db=h-hb;
+    // Lateral distance to the column edge ~ mp x 450 m (cell radius scale).
+    float d=min(min(saturate(mp*450/skinM),saturate(D*T/skinM)),saturate(Db*T/baseM));
+    depthM=max(0.0,min(min(D,Db)*T,mp*450));
+    aboveM=max(0.0,top-h)*T;
+    return d*(strat?.85:lerp(.6,1.0,saturate(hrel*1.4)));
+}
+
+float TTC3Cirrus(float3 p,float h,float c,float cirrusParam,float footprintM,float4 weatherPhase,float fiberDirection,
+    float4 erosionPhase,Texture3D erosionNoise,SamplerState erosionSampler) {
+    if(c<=0||h<=0||h>=1)return 0;
+    footprintM=max(footprintM,1.0);
+    float2 uv=p.xy/32768.0+weatherPhase.xy;
+    float2 d=TTC2FiberDir(fiberDirection);float dl=length(d);
+    float2 w=TTC2FiberFrame(uv,d);
+    // Thin sheet (~120 m of a 1200 m deck) whose height undulates, so oblique rays cross few strands.
+    float dz=h-(.5+.22*TTC2Noise(w*float2(3,7),uint2(3,7),221u));
+    float g=1-smoothstep(.03,.07,abs(dz));
+    if(g<=0)return 0;
+    // Hooks/curvature and a height shear that slants fall streaks.
+    // V3.1: strands meander across the wind by more than their spacing (km-scale bends), so they read as
+    // curved, merging filaments rather than parallel brush stripes.
+    w.y+=.03*TTC2Noise(w*float2(2,3),uint2(2,3),204u)+.004*TTC2Noise(w*float2(5,7),uint2(5,7),205u);
+    w.y+=.006*TTC2Noise(w*float2(4,6),uint2(4,6),201u)+.0015*TTC2Noise(w*19,uint2(19,19),202u)+dz*.004;
+    w.x+=.012*TTC2Noise(w*4,uint2(4,4),203u)+dz*.006;
+    // Streaks: long ridged filaments (~0.9 km and ~0.4 km apart, 100-200 m wide, several km long) that start and stop
+    // along the wind (tufts), with fine fibres inside; unresolved ridges fade to their mean (footprint AA).
+    float fp=2*footprintM*dl/32768.0; // footprint in fibre-frame units x2
+    float r0=1-abs(TTC2Noise(w*float2(3,16),uint2(3,16),251u)),r1=1-abs(TTC2Noise(w*float2(5,37),uint2(5,37),252u));
+    float r2=1-abs(TTC2Noise(w*float2(12,330),uint2(12,330),212u)),r3=1-abs(TTC2Noise(w*float2(24,800),uint2(24,800),213u));
+    r0*=r0;r0*=r0*r0;r1*=r1;r1*=r1;r1*=r1;r2*=r2*r2;r3*=r3*r3;
+    r0=lerp(.16,r0,saturate(1/(16*fp)-.5));r1=lerp(.12,r1,saturate(1/(37*fp)-.5));
+    r2=lerp(.25,r2,saturate(1/(330*fp)-.5));r3=lerp(.25,r3,saturate(1/(800*fp)-.5));
+    // V3.1: a third, denser family of thin strands (~0.5 km apart) so tufts read as bundles of filaments, not single brush strokes.
+    float r4=1-abs(TTC2Noise(w*float2(9,64),uint2(9,64),253u));r4*=r4;r4*=r4;r4*=r4;r4=lerp(.1,r4,saturate(1/(64*fp)-.5));
+    float streak=max(.8*r0,max(.75*r1,.7*r4));
+    float tuft=saturate(.1+1.6*TTC2Noise(w*float2(3,10),uint2(3,10),231u))*saturate(.65+1.4*TTC2Noise(w*float2(9,26),uint2(9,26),232u));
+    float density=saturate(1.3*saturate(streak*tuft*1.6)*(.55+.45*(.5*r2+.5*r3))-.1);
+    // Cirrocumulus patches: small grains in ripples across the wind.
+    float sel=.3*smoothstep(.2,.5,TTC2Noise(w*float2(5,5),uint2(5,5),241u));
+    if(sel>0) {
+        float3 e=p/512.0+erosionPhase.xyz;
+        float grain=erosionNoise.SampleLevel(erosionSampler,frac(float3(TTC2R63(e.xy),e.z)+float3(.31,.17,.59)),TTC3MipLevel(footprintM,512.0/(2.2361*32),5)).r;
+        float ripple=.5+.5*sin(6.28318530718*w.y*48);
+        float cc=saturate((grain-.5)*3.5)*lerp(.6,ripple,saturate(32768.0/(48*dl)/(2*footprintM)-.5));
+        density=lerp(density,lerp(.25,cc,saturate(90/(2*footprintM)-.5)),sel);
+    }
+    float veil=smoothstep(.75,1.0,cirrusParam)*.25; // cirrostratus veil only for near-total cirrus cover
+    return saturate(density*smoothstep(0,1,c)+veil*c)*g;
+}
+
+float3 TTC3Extinction(float3 PositionCm,float AltitudeCm,float4 Conservative,
+    float3 CameraPositionCm,float2 ViewSize,float2 TanHalfFov,float ShadowDistanceCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,
+    float4 CloudWeatherPhase,float4 CloudShapePhase,float4 CloudErosionPhase,float CloudFiberDirection,float3 SunDirection,
+    Texture3D CloudShapeNoise128,SamplerState CloudShapeNoise128Sampler,
+    Texture3D CloudErosionNoise32,SamplerState CloudErosionNoise32Sampler,
+    out float3 AlbedoOut,out float AmbientOcclusionOut) {
+    AlbedoOut=.999;AmbientOcclusionOut=1;
+    if(Conservative.x<=0||CloudType<.5)return 0;
+    int t=TTC2Type(CloudType);
+    float3 p=TruthCloudENUV2(PositionCm);float altitude=AltitudeCm*.01;
+    float3 cameraDelta=TruthCloudENUV2(PositionCm-CameraPositionCm);
+    float distanceM=max(length(cameraDelta),1.0);
+    float sinLocal=abs(cameraDelta.z/distanceM+distanceM/6371000.0);
+    float2 pixelAngle=2*abs(TanHalfFov)/max(ViewSize,float2(1,1));
+    float footprintM=ShadowDistanceCm>0?0:distanceM*max(pixelAngle.x,pixelAngle.y);
+    float stepM=TTC3RayStepM(PositionCm,CameraPositionCm,ShadowDistanceCm);
+    float spanM=max(footprintM,.5*stepM);
+    float hrel,depthM,aboveM;
+    float mainHeight=TTC2Height(altitude,CloudBaseM,CloudThicknessM);
+    float mainDensity=TTC3Main(p,mainHeight,t,Conservative.y,Conservative.w,CloudThicknessM,spanM,stepM*sinLocal,
+        CloudShapePhase,CloudErosionPhase,CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler,hrel,depthM,aboveM);
+    float upperDensity=Conservative.z>0?TTC3Cirrus(p,TTC2Height(altitude,CloudCirrusBaseM,CloudCirrusThicknessM),Conservative.z,CloudCirrusCoverage,
+        max(max(footprintM*(.5+.5/max(sinLocal,.08)),.5*stepM),.07*CloudCirrusThicknessM*sqrt(max(0.0,1-sinLocal*sinLocal))/max(sinLocal,.05)),CloudWeatherPhase,CloudFiberDirection,CloudErosionPhase,CloudErosionNoise32,CloudErosionNoise32Sampler):0;
+    if(mainDensity>0) {
+        // Powder-like loss of single-scatter build-up within ~120 m of the surface, strongest with the sun behind the viewer.
+        float cosView=dot(normalize(PositionCm-CameraPositionCm),SunDirection/max(length(SunDirection),1e-6));
+        float powder=.32*saturate(.6-.6*cosView)*(1-saturate(depthM/120));
+        AlbedoOut=.999*(1-powder);
+        // Sky light reaching a sample is attenuated by the cloud column above it (top-down ambient
+        // occlusion): dark bases under thick towers and thick stratiform parts, bright thin edges.
+        AmbientOcclusionOut=TTC2Stratiform(t)?lerp(.55,1.0,exp(-aboveM/1200)):lerp(.32,1.0,exp(-aboveM/600));
+    }
+    // Ice cloud optical depth ~0.1-1: fixed 4e-3 /m peak extinction on the thin (~120 m) cirrus sheet.
+    float sigma=mainDensity*clamp(CloudExtinctionPerM,0,.15)+upperDensity*.004;
+    return sigma.xxx;
+}
+
+float3 TTC3LightningEmission(float3 PositionCm,float3 ExtinctionRGB,float CloudExtinctionPerM,float4 StormLightningPositionENU,float4 StormLightningEmission) {
+    return TTC2LightningEmission(PositionCm,ExtinctionRGB,CloudExtinctionPerM,StormLightningPositionENU,StormLightningEmission);
+}
+#endif

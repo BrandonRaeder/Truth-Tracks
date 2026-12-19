@@ -1,0 +1,1036 @@
+{
+ "schema_version": 1,
+ "generator": "tools/author_street_furniture_v1.py",
+ "meshes": {
+  "bicycle": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bicycle.SM_SF_bicycle",
+   "slots": [
+    "rubber",
+    "galv",
+    "main",
+    "iron"
+   ],
+   "nanite": true,
+   "fbx_sha256": "19b8814efdb44501f83b572b2ced30a52eb432c09bf50fb99a2ff9b982e21d75",
+   "bounds_cm": [
+    [
+     -88.80000305175781,
+     -28.251123428344727,
+     -1.7999999523162842
+    ],
+    [
+     88.78868103027344,
+     28.251434326171875,
+     100.19927215576172
+    ]
+   ]
+  },
+  "bike_hoop": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bike_hoop.SM_SF_bike_hoop",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "e576049850c5c9a650273b07200dd233fdebc16d01fceac1f9ca70cf1f5f5b91",
+   "bounds_cm": [
+    [
+     -37.599998474121094,
+     -2.6000030040740967,
+     -5.0
+    ],
+    [
+     37.599998474121094,
+     2.6000030040740967,
+     87.60000610351562
+    ]
+   ]
+  },
+  "bike_rail": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bike_rail.SM_SF_bike_rail",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "e14fe4ed31275268b02e9ead0d6e50972d0954faf7bbc6c61dc41093c1680650",
+   "bounds_cm": [
+    [
+     -60.000003814697266,
+     -16.000003814697266,
+     1.9999995231628418
+    ],
+    [
+     60.000003814697266,
+     3.999995708465576,
+     36.42658233642578
+    ]
+   ]
+  },
+  "bin_box": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bin_box.SM_SF_bin_box",
+   "slots": [
+    "main",
+    "trim",
+    "iron"
+   ],
+   "nanite": true,
+   "fbx_sha256": "41f1e55848b7ff986e03aa25e822ee0ff5d6cff6b4d2e897dd132c1220a5c897",
+   "bounds_cm": [
+    [
+     -26.000001907348633,
+     -29.000001907348633,
+     0.0
+    ],
+    [
+     26.5,
+     29.000001907348633,
+     102.0
+    ]
+   ]
+  },
+  "bin_drum": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bin_drum.SM_SF_bin_drum",
+   "slots": [
+    "main",
+    "trim",
+    "iron"
+   ],
+   "nanite": true,
+   "fbx_sha256": "fadcbb95ea3cfe5f73785f13f1982912dfe872e8c1db7536cf312a1270146b99",
+   "bounds_cm": [
+    [
+     -32.0,
+     -32.0,
+     0.0
+    ],
+    [
+     32.0,
+     32.0,
+     96.4000015258789
+    ]
+   ]
+  },
+  "bin_post": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bin_post.SM_SF_bin_post",
+   "slots": [
+    "galv",
+    "main",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "c263896a632302003482854a0b3a7e9237810036ff089d17dbdd073473582ede",
+   "bounds_cm": [
+    [
+     -3.5999999046325684,
+     -21.500001907348633,
+     0.0
+    ],
+    [
+     45.5,
+     21.499998092651367,
+     106.79999542236328
+    ]
+   ]
+  },
+  "blade_sign": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_blade_sign.SM_SF_blade_sign",
+   "slots": [
+    "glyph",
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "66795695677f6bf4f04f5fcf5e3a7d1225a05dfbd44c60d8e8eafd51ade9abac",
+   "bounds_cm": [
+    [
+     -50.000003814697266,
+     -50.000003814697266,
+     -50.0
+    ],
+    [
+     50.000003814697266,
+     50.000003814697266,
+     50.0
+    ]
+   ]
+  },
+  "bollard_cast": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bollard_cast.SM_SF_bollard_cast",
+   "slots": [
+    "main",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "6e78aa0590990f58022e852eae0de3d03b5f482054c6e8cb26f0e149e63ba2c1",
+   "bounds_cm": [
+    [
+     -12.999999046325684,
+     -12.999999046325684,
+     0.0
+    ],
+    [
+     12.999999046325684,
+     12.999999046325684,
+     91.4000015258789
+    ]
+   ]
+  },
+  "bollard_concrete": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bollard_concrete.SM_SF_bollard_concrete",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "5f81bcd406f18ce4935b9b7e40e91c0dab71d85b4030d2f7192df0ba510e57e8",
+   "bounds_cm": [
+    [
+     -16.0,
+     -16.0,
+     0.0
+    ],
+    [
+     16.0,
+     16.0,
+     78.0
+    ]
+   ]
+  },
+  "bollard_steel": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bollard_steel.SM_SF_bollard_steel",
+   "slots": [
+    "main",
+    "reflector"
+   ],
+   "nanite": true,
+   "fbx_sha256": "647a008010bbfbe079ad3683221495f381dd7d2858a6cc4e98987ba32d72e1df",
+   "bounds_cm": [
+    [
+     -7.150000095367432,
+     -7.041375637054443,
+     0.0
+    ],
+    [
+     7.150000095367432,
+     7.041375637054443,
+     88.50000762939453
+    ]
+   ]
+  },
+  "bollard_stone": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_bollard_stone.SM_SF_bollard_stone",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "7c8c1dcad6b703daea9900025cd0faee9027f297b1b94e4e678ebd95e759a0ec",
+   "bounds_cm": [
+    [
+     -20.0,
+     -20.0,
+     0.0
+    ],
+    [
+     20.0,
+     20.0,
+     59.90000534057617
+    ]
+   ]
+  },
+  "cabinet": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_cabinet.SM_SF_cabinet",
+   "slots": [
+    "concrete",
+    "main",
+    "iron",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "97af8d8b701c9fbb50af916cb53939fcf0b3a7fa7628b7fd6e9f6ec84fe54e1f",
+   "bounds_cm": [
+    [
+     -22.000003814697266,
+     -52.0,
+     0.0
+    ],
+    [
+     22.000003814697266,
+     52.0,
+     134.0
+    ]
+   ]
+  },
+  "cabinet_small": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_cabinet_small.SM_SF_cabinet_small",
+   "slots": [
+    "concrete",
+    "main",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "6937442729ea7f572fa79b2d1808f07b31fa8abdca4afc220ba78ff0f995ecb9",
+   "bounds_cm": [
+    [
+     -16.000001907348633,
+     -31.000001907348633,
+     0.0
+    ],
+    [
+     16.000001907348633,
+     31.000001907348633,
+     101.0
+    ]
+   ]
+  },
+  "crossarm": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_crossarm.SM_SF_crossarm",
+   "slots": [
+    "main",
+    "concrete",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "123c3a111b6d2d77b5341e3a39a08f038022cb28854576a9caa6641cf2f1f690",
+   "bounds_cm": [
+    [
+     -5.000008583068848,
+     -95.0,
+     -41.07947540283203
+    ],
+    [
+     5.000008583068848,
+     95.0,
+     19.0
+    ]
+   ]
+  },
+  "drain_grate": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_drain_grate.SM_SF_drain_grate",
+   "slots": [
+    "iron"
+   ],
+   "nanite": true,
+   "fbx_sha256": "943e17af3105e0c50867e7e13a23e021afcfd9d4d83f1de3298df73946df21a8",
+   "bounds_cm": [
+    [
+     -45.0,
+     -22.500003814697266,
+     0.0
+    ],
+    [
+     45.0,
+     22.500003814697266,
+     2.4000000953674316
+    ]
+   ]
+  },
+  "fascia": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_fascia.SM_SF_fascia",
+   "slots": [
+    "glyph",
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "996183e8997683d0d3787e5ce6494ba553de2d0e366bb860bff80dc54d3e8b58",
+   "bounds_cm": [
+    [
+     -50.000003814697266,
+     -50.000003814697266,
+     -50.0
+    ],
+    [
+     50.000003814697266,
+     50.000003814697266,
+     50.0
+    ]
+   ]
+  },
+  "hydrant_eu": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_hydrant_eu.SM_SF_hydrant_eu",
+   "slots": [
+    "main",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "68e8359e3ecfeeece8010dd8fa96f60c9510ef1cd8226b84c0cacc6d537bed97",
+   "bounds_cm": [
+    [
+     -12.999999046325684,
+     -16.000001907348633,
+     0.0
+    ],
+    [
+     17.0,
+     16.0,
+     102.0
+    ]
+   ]
+  },
+  "hydrant_us": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_hydrant_us.SM_SF_hydrant_us",
+   "slots": [
+    "main",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "e7286d328c8eb766300b6612de070e8deeea394dc15ba234ce2f93d7bac47767",
+   "bounds_cm": [
+    [
+     -17.0,
+     -20.0,
+     0.0
+    ],
+    [
+     22.0,
+     20.0,
+     74.0
+    ]
+   ]
+  },
+  "meter_single": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_meter_single.SM_SF_meter_single",
+   "slots": [
+    "main",
+    "glass",
+    "iron"
+   ],
+   "nanite": false,
+   "fbx_sha256": "b0c3d9b7e8fbfc97c43422e2389518b6d501a9a97e0365d0fa4868ea6ab25643",
+   "bounds_cm": [
+    [
+     -12.0,
+     -12.000000953674316,
+     0.0
+    ],
+    [
+     12.0,
+     12.000000953674316,
+     148.1999969482422
+    ]
+   ]
+  },
+  "newsbox": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_newsbox.SM_SF_newsbox",
+   "slots": [
+    "iron",
+    "main",
+    "glass",
+    "trim"
+   ],
+   "nanite": false,
+   "fbx_sha256": "cdb90111bd8914ccc82f18e87ad6f982e2ee94406138c5421efaf56dac01bfa9",
+   "bounds_cm": [
+    [
+     -23.500001907348633,
+     -26.000001907348633,
+     0.0
+    ],
+    [
+     24.000001907348633,
+     26.000001907348633,
+     92.49999237060547
+    ]
+   ]
+  },
+  "paystation": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_paystation.SM_SF_paystation",
+   "slots": [
+    "main",
+    "trim",
+    "panel",
+    "iron",
+    "concrete"
+   ],
+   "nanite": true,
+   "fbx_sha256": "86a95d6acf1ded15a1d201dbb43f3f4e7b6f8b347d8f2b4f7be22725faed1559",
+   "bounds_cm": [
+    [
+     -21.000003814697266,
+     -30.000003814697266,
+     0.0
+    ],
+    [
+     29.000001907348633,
+     30.000003814697266,
+     156.0
+    ]
+   ]
+  },
+  "planter_box": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_planter_box.SM_SF_planter_box",
+   "slots": [
+    "main",
+    "soil",
+    "plant"
+   ],
+   "nanite": true,
+   "fbx_sha256": "bfe5321d57fb3013279e6c2e87f90356d3f4de8bdbb575a99688f512cf2fc1ef",
+   "bounds_cm": [
+    [
+     -32.03282928466797,
+     -60.000003814697266,
+     0.0
+    ],
+    [
+     30.20763397216797,
+     65.96261596679688,
+     81.5165786743164
+    ]
+   ]
+  },
+  "planter_round": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_planter_round.SM_SF_planter_round",
+   "slots": [
+    "main",
+    "soil",
+    "plant"
+   ],
+   "nanite": true,
+   "fbx_sha256": "d4bd8a542ab239690e850259efd8ab13343e7a66f9b7e040f8e1edaad93e2dec",
+   "bounds_cm": [
+    [
+     -50.0,
+     -50.0,
+     0.0
+    ],
+    [
+     50.0,
+     50.0,
+     113.0
+    ]
+   ]
+  },
+  "pole_concrete": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_pole_concrete.SM_SF_pole_concrete",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "2eb07f424ddb783eb89870285971a344b23e639cb9e22f94494e02090c7abc20",
+   "bounds_cm": [
+    [
+     -19.0,
+     -19.0,
+     0.0
+    ],
+    [
+     19.0,
+     19.0,
+     100.0
+    ]
+   ]
+  },
+  "pole_wood": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_pole_wood.SM_SF_pole_wood",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "f2b37e5a01d55899466dfa42990d45c844d7e771b7efa3db9034ec91f6eb5582",
+   "bounds_cm": [
+    [
+     -16.0,
+     -15.598847389221191,
+     0.0
+    ],
+    [
+     16.0,
+     15.598847389221191,
+     100.0
+    ]
+   ]
+  },
+  "postbox_pillar": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_postbox_pillar.SM_SF_postbox_pillar",
+   "slots": [
+    "iron",
+    "main",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "27ac1e200cfd7ba7c45326c5c572a879b3c121587d601e326b556f0400862812",
+   "bounds_cm": [
+    [
+     -30.000001907348633,
+     -30.000001907348633,
+     0.0
+    ],
+    [
+     30.000001907348633,
+     30.000001907348633,
+     151.14999389648438
+    ]
+   ]
+  },
+  "postbox_post": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_postbox_post.SM_SF_postbox_post",
+   "slots": [
+    "galv",
+    "main",
+    "iron",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "b213f8733f439ad7d2a215a12be3e767193b5d1078f80dbb272ff63b73a2dd12",
+   "bounds_cm": [
+    [
+     -4.0,
+     -22.000001907348633,
+     0.0
+    ],
+    [
+     29.000001907348633,
+     22.0,
+     150.0
+    ]
+   ]
+  },
+  "postbox_us": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_postbox_us.SM_SF_postbox_us",
+   "slots": [
+    "main",
+    "trim",
+    "iron"
+   ],
+   "nanite": true,
+   "fbx_sha256": "96d6d234d497d3dc569bd09428fa9665dddfc7abe4a2efa8ded5fe5b17ae63b3",
+   "bounds_cm": [
+    [
+     -25.000001907348633,
+     -27.500001907348633,
+     0.0
+    ],
+    [
+     29.0,
+     27.500001907348633,
+     120.00000762939453
+    ]
+   ]
+  },
+  "recycle_pair": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_recycle_pair.SM_SF_recycle_pair",
+   "slots": [
+    "main",
+    "trim",
+    "iron"
+   ],
+   "nanite": true,
+   "fbx_sha256": "f29c328c29b51f107994eccafb46a4e5fcaf13e672fcab6eec24cac3358e745c",
+   "bounds_cm": [
+    [
+     -21.000003814697266,
+     -43.000003814697266,
+     0.0
+    ],
+    [
+     21.000003814697266,
+     43.000003814697266,
+     88.0
+    ]
+   ]
+  },
+  "shelter": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_shelter.SM_SF_shelter",
+   "slots": [
+    "main",
+    "trim",
+    "glass",
+    "panel",
+    "galv"
+   ],
+   "nanite": false,
+   "fbx_sha256": "594edfd8a1f815eb05d66999bb779321e01516b20e88b6ac51e39551ef7e06b3",
+   "bounds_cm": [
+    [
+     -81.00001525878906,
+     -237.5,
+     0.0
+    ],
+    [
+     71.00001525878906,
+     186.00001525878906,
+     256.5
+    ]
+   ]
+  },
+  "sign_blade": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_blade.SM_SF_sign_blade",
+   "slots": [
+    "face",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "5aa751a88a33b3523a7b4c5cd82cff701aee338795d34d8d741adbc57ba3831d",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.0,
+     -50.0
+    ],
+    [
+     1.2000043392181396,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "sign_circle": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_circle.SM_SF_sign_circle",
+   "slots": [
+    "face",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "6b4e2729979280c17bb7f944f7059585241e740dd39a3dd3a5551d44da068eef",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.0,
+     -50.0
+    ],
+    [
+     2.000004291534424,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "sign_diamond": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_diamond.SM_SF_sign_diamond",
+   "slots": [
+    "face",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "33d1b6fe0bf1d3f3f9e607ad8162b357dc6b6857585afc18be310ef7de2c826b",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.0,
+     -50.0
+    ],
+    [
+     2.000004291534424,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "sign_octagon": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_octagon.SM_SF_sign_octagon",
+   "slots": [
+    "face",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "e8577e17fe444545567f65836c33e593ebe27d074cd36f210750f7767dc3f3cd",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.0,
+     -50.0
+    ],
+    [
+     2.000004291534424,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "sign_post": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_post.SM_SF_sign_post",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "8b418245dfb97e7c984ca6f0557f8659593e2e4115626cdc803d3dcc47a1809b",
+   "bounds_cm": [
+    [
+     -3.0999999046325684,
+     -3.0999999046325684,
+     0.0
+    ],
+    [
+     3.0999999046325684,
+     3.0999999046325684,
+     101.24000549316406
+    ]
+   ]
+  },
+  "sign_post_square": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_post_square.SM_SF_sign_post_square",
+   "slots": [
+    "main",
+    "iron"
+   ],
+   "nanite": true,
+   "fbx_sha256": "a4ef4cae8160feded4999dfe91ba7e0c1d27d5abca84432f47736342547d301e",
+   "bounds_cm": [
+    [
+     -2.6000001430511475,
+     -2.500000238418579,
+     0.0
+    ],
+    [
+     2.6000001430511475,
+     2.500000238418579,
+     100.0
+    ]
+   ]
+  },
+  "sign_square": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_square.SM_SF_sign_square",
+   "slots": [
+    "face",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "b8cb9372d8e71f4f6ed8190f21d3370e66e7f51bd6f69e3d43405bfc4e145cfb",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.0,
+     -50.0
+    ],
+    [
+     2.000004291534424,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "sign_triangle": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_triangle.SM_SF_sign_triangle",
+   "slots": [
+    "face",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "05857da08a7097895edc42de59911624493a4462133db4a8928db0712cd1ab09",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.0,
+     -50.0
+    ],
+    [
+     2.000004291534424,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "sign_triangle_down": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_triangle_down.SM_SF_sign_triangle_down",
+   "slots": [
+    "face",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "82ddbdf0cc3dd04357ad1d26be2c105c298af1bbd264bfa306e00ca67f01d3f4",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.0,
+     -50.0
+    ],
+    [
+     2.000004291534424,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "sign_wall_plate": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_sign_wall_plate.SM_SF_sign_wall_plate",
+   "slots": [
+    "face",
+    "concrete"
+   ],
+   "nanite": true,
+   "fbx_sha256": "a2b4c22691d9f9307404b12c78f928916be3dd382d0b1cfbd6c5858162af715c",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.0,
+     -50.0
+    ],
+    [
+     1.5000042915344238,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "tactile_guide": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_tactile_guide.SM_SF_tactile_guide",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "b579c90c993c47bce22c35e84722a92e002b9c90b69cb719e783ef727e2221ea",
+   "bounds_cm": [
+    [
+     -50.0,
+     -15.000004768371582,
+     0.0
+    ],
+    [
+     50.0,
+     15.000004768371582,
+     1.4000000953674316
+    ]
+   ]
+  },
+  "tactile_warn": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_tactile_warn.SM_SF_tactile_warn",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "f9e66e26aab27376bff559c581bef9eb133b309317e3bff1cfb6492b02dd92a1",
+   "bounds_cm": [
+    [
+     -30.000003814697266,
+     -30.000003814697266,
+     0.0
+    ],
+    [
+     30.000003814697266,
+     30.000003814697266,
+     1.4000000953674316
+    ]
+   ]
+  },
+  "transformer": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_transformer.SM_SF_transformer",
+   "slots": [
+    "galv",
+    "concrete"
+   ],
+   "nanite": true,
+   "fbx_sha256": "7607607d61439a58796fae0a6b0e4c2c4482a56b7df7eaa9e53bcd927ed7e913",
+   "bounds_cm": [
+    [
+     -38.0,
+     -28.0,
+     0.0
+    ],
+    [
+     28.0,
+     28.0,
+     108.00000762939453
+    ]
+   ]
+  },
+  "tree_grate": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_tree_grate.SM_SF_tree_grate",
+   "slots": [
+    "iron",
+    "soil"
+   ],
+   "nanite": true,
+   "fbx_sha256": "9d1dac6201561cc92bd13b1afd1e9e8f718cab519e04316cddb4ca6e6930cb87",
+   "bounds_cm": [
+    [
+     -50.000003814697266,
+     -50.000003814697266,
+     0.0
+    ],
+    [
+     50.000003814697266,
+     50.000003814697266,
+     2.0
+    ]
+   ]
+  },
+  "utility_lid": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_utility_lid.SM_SF_utility_lid",
+   "slots": [
+    "iron",
+    "concrete"
+   ],
+   "nanite": true,
+   "fbx_sha256": "bf5db921a6b4f5740181ab0441c35bafc5e0f31a8739f8a31e3fefd0e8c0bb69",
+   "bounds_cm": [
+    [
+     -31.000003814697266,
+     -31.000003814697266,
+     0.0
+    ],
+    [
+     31.000003814697266,
+     31.000003814697266,
+     1.600000023841858
+    ]
+   ]
+  },
+  "valve_cover": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_valve_cover.SM_SF_valve_cover",
+   "slots": [
+    "iron"
+   ],
+   "nanite": true,
+   "fbx_sha256": "91dbfb5a816d396eada0c6949994a5ee7905b62fe0ae9f3884b5797e1ec89ad5",
+   "bounds_cm": [
+    [
+     -14.0,
+     -14.0,
+     0.0
+    ],
+    [
+     14.0,
+     14.0,
+     1.600000023841858
+    ]
+   ]
+  },
+  "vending": {
+   "mesh": "/Game/StreetFurnitureV1/SM_SF_vending.SM_SF_vending",
+   "slots": [
+    "main",
+    "iron",
+    "panel",
+    "trim",
+    "glass"
+   ],
+   "nanite": false,
+   "fbx_sha256": "2c7a35b38b91a3a8809d70e3028ec0fc886542ebb9c68b1aa645f84d6a869ac3",
+   "bounds_cm": [
+    [
+     -37.000003814697266,
+     -51.000003814697266,
+     0.0
+    ],
+    [
+     39.5,
+     51.000003814697266,
+     183.0
+    ]
+   ]
+  }
+ },
+ "textures": {
+  "T_SF_Signs": {
+   "asset": "/Game/StreetFurnitureV1/T_SF_Signs.T_SF_Signs",
+   "png_sha256": "be8faeffea3ce303d43acdb732eec02b4b9c590623aa611e5169d80bd12a21c2"
+  },
+  "T_SF_Glyphs": {
+   "asset": "/Game/StreetFurnitureV1/T_SF_Glyphs.T_SF_Glyphs",
+   "png_sha256": "2d5318d8c0e6c42b37337dd3b169b82e6e195c2499663538f29779112bcc00e4"
+  }
+ },
+ "materials": {
+  "main": "/Game/StreetFurnitureV1/MI_SF_Main.MI_SF_Main",
+  "trim": "/Game/StreetFurnitureV1/MI_SF_Trim.MI_SF_Trim",
+  "galv": "/Game/StreetFurnitureV1/MI_SF_Galv.MI_SF_Galv",
+  "iron": "/Game/StreetFurnitureV1/MI_SF_Iron.MI_SF_Iron",
+  "concrete": "/Game/StreetFurnitureV1/MI_SF_Concrete.MI_SF_Concrete",
+  "rubber": "/Game/StreetFurnitureV1/MI_SF_Rubber.MI_SF_Rubber",
+  "soil": "/Game/StreetFurnitureV1/MI_SF_Soil.MI_SF_Soil",
+  "plant": "/Game/StreetFurnitureV1/MI_SF_Plant.MI_SF_Plant",
+  "reflector": "/Game/StreetFurnitureV1/MI_SF_Reflector.MI_SF_Reflector",
+  "face": "/Game/StreetFurnitureV1/MI_SF_Face.MI_SF_Face",
+  "glyph": "/Game/StreetFurnitureV1/MI_SF_Glyph.MI_SF_Glyph",
+  "glass": "/Game/StreetFurnitureV1/MI_SF_Glass.MI_SF_Glass",
+  "panel": "/Game/StreetFurnitureV1/MI_SF_Panel.MI_SF_Panel"
+ },
+ "license": "Original procedural work (MIT): meshes tools/street_furniture_v1_blender.py, faces tools/street_furniture_atlas_v1.py (legend font DejaVu Sans Bold, Bitstream Vera licence). No third-party models, logos or brands."
+}

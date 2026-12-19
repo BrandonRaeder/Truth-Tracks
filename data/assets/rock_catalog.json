@@ -1,0 +1,61 @@
+{
+  "mesh": "/Game/Nature/Rocks/SM_Boulder01",
+  "dimensions_m": [
+    1.27213565826416,
+    1.8303341674804687,
+    1.0038301849365234
+  ],
+  "bounds_origin_m": [
+    1.9073486328125e-08,
+    0.0,
+    0.5019150924682617
+  ],
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/boulder_01",
+  "source_variant": "boulder_01_LOD0",
+  "nanite": true,
+  "source_mean_linear_rgb": [
+    0.17695283899594128,
+    0.11789438621883042,
+    0.07651144256963201
+  ],
+  "colour_transfer": "1 - (1 - target_linear_rgb) ** (source_linear_rgb / source_mean_linear_rgb)",
+  "provenance": {
+    "asset": "boulder_01",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "source": "https://polyhaven.com/a/boulder_01",
+    "resolution": "2k",
+    "fetched_utc": "2026-10-13T03:11:58.536281+00:00",
+    "files": [
+      {
+        "path": "boulder_01.blend",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/boulder_01/boulder_01_2k.blend",
+        "sha256": "13d651c28c309476cd89bbf8fbc722327b8a8597a467a70fc1f7c46454a38a04",
+        "md5": "a1c7b8825533cb84d56ef0b5d87eeab8",
+        "bytes": 5370331
+      },
+      {
+        "path": "textures/boulder_01_nor_gl_2k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/boulder_01/boulder_01_nor_gl_2k.exr",
+        "sha256": "73683b485cf8e5768a62a3d56ddc5a511b4f8cf90348d9064755824a5207c060",
+        "md5": "42b8a522a3418fac8bb9de32f5266867",
+        "bytes": 9451901
+      },
+      {
+        "path": "textures/boulder_01_diff_2k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/boulder_01/boulder_01_diff_2k.jpg",
+        "sha256": "90bbaa17c1fe0254d2b0b6e5148264fa834953a72724d566f14af029eebe3ca3",
+        "md5": "63571077317c9a2d1db95894e0268a07",
+        "bytes": 3672483
+      },
+      {
+        "path": "textures/boulder_01_rough_2k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/boulder_01/boulder_01_rough_2k.exr",
+        "sha256": "8d295ee0bcbebecfc1c92ab159828a33a69095fada961a7d6ae46df3cc986aca",
+        "md5": "ec8605524663b1933c4bf98169e92850",
+        "bytes": 1767701
+      }
+    ]
+  }
+}

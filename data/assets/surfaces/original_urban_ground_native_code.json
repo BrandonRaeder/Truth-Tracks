@@ -1,0 +1,86 @@
+{
+  "license": "MIT",
+  "grant_file": "tools/URBAN_GROUND_NATIVE_LICENSE",
+  "grant_sha256": "075bd077637f639d3f2cc277d4aad9db4d4f448bbeb93bc6de81efe16d4379e1",
+  "scope": "Only new original files and additive urban integration hunks; full-file hashes identify reviewed snapshots without relicensing legacy portions.",
+  "activated": true,
+  "integration_patch": {
+    "file": "tmp\\urban_ground_native_v1\\integration.patch",
+    "sha256": "801caa6933df4e9125e8646296ad71659ed7d9f4df6f5317ca1db7840113b6c8"
+  },
+  "files": {
+    "tools/surface_materials.py": {
+      "base_sha256": "071a37ad03e232bfd38213a106f761cd3a1dc5d897f43ef1dbf39dba73341303",
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/tools/surface_materials.py",
+      "snapshot_sha256": "30cccb889636422e6ecd45850515e8856826194fa0ead7910855964917a08e33"
+    },
+    "Source/TruthTracks/TruthSimulation.h": {
+      "base_sha256": "3601dcfc82cc4fb8d3a681ab1fc25a2c774a954ad3cefc73b6c9a555a23f9fe1",
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/Source/TruthTracks/TruthSimulation.h",
+      "snapshot_sha256": "da10b2e95422e1b8ea4a2e5ce2f9b4d5cd9dd68f3272145012b5ff3bfff46174"
+    },
+    "Source/TruthTracks/TruthSimulation.cpp": {
+      "base_sha256": "671d98f3b185014834d66e8c5810af5cad9075a82352852f0cfe085af16958b4",
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/Source/TruthTracks/TruthSimulation.cpp",
+      "snapshot_sha256": "b5737fb0ca9e1f4694c924b67bc6927dcd37810f7cf5cad81d71dffcc5aed22b"
+    },
+    "Source/TruthTracks/TruthTerrain.cpp": {
+      "base_sha256": "5278aeba519c3f277e0e2bd87cfcceb06bd921caf358d4d77e4a3c74d611fb68",
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/Source/TruthTracks/TruthTerrain.cpp",
+      "snapshot_sha256": "bbb5ee295cd524cf4e98ed3b61317ebf88ccbacfa2000586a19ebcadc1924b19"
+    },
+    "Source/TruthTracks/TruthSurroundings.cpp": {
+      "base_sha256": "9e179b69b89f413d783b148ffdd60d58cb3cd5e7ebe2a2d998904d33ab5f21b3",
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/Source/TruthTracks/TruthSurroundings.cpp",
+      "snapshot_sha256": "8358ea6509a8bd71b558eac81d82805ca0a1dda44d792e84a828b458b9c605e9"
+    },
+    "Source/TruthTracksEditorTools/TruthAuthoringLibrary.cpp": {
+      "base_sha256": "8b5c1c64a5a14c63cff6ccd106b72ce6e84ab177f844fdef1510d0a92e3aa778",
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/Source/TruthTracksEditorTools/TruthAuthoringLibrary.cpp",
+      "snapshot_sha256": "80d38ab56a1667090287f2d2a66a31987c3201ba96aa689186aba2c40aa7b258"
+    },
+    "Source/TruthTracks/TruthUrbanPaving.h": {
+      "base_sha256": null,
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/Source/TruthTracks/TruthUrbanPaving.h",
+      "snapshot_sha256": "90c2d38c9037f2f5d3958a3aa4872d051fe22ccdb409db630d8e44044a7fd4ae"
+    },
+    "Source/TruthTracks/TruthUrbanPaving.cpp": {
+      "base_sha256": null,
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/Source/TruthTracks/TruthUrbanPaving.cpp",
+      "snapshot_sha256": "a3dc316adc4f5cb2ce78378ce39affb59fc780671cdd9e15652a9437877c5c6b"
+    },
+    "tools/urban_ground_material.py": {
+      "base_sha256": null,
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/tools/urban_ground_material.py",
+      "snapshot_sha256": "12eb07271d1cabb56dc84dd32eb894fa7ff8ac0c4f4c0d4f2f20949cf905dd81"
+    },
+    "tools/author_urban_ground.py": {
+      "base_sha256": null,
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/tools/author_urban_ground.py",
+      "snapshot_sha256": "3a0849578cd21d4d190fe91ab8f5734ee87b70d10ab45fdeb42a7dbc8708dff8"
+    },
+    "tools/urban_ground_replay.py": {
+      "base_sha256": null,
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/tools/urban_ground_replay.py",
+      "snapshot_sha256": "f861d5e8266b36d2f880447e1457d7eddb0488fe9f081059eaf7e33c6e6fde39"
+    },
+    "tools/tests/test_urban_ground_material.py": {
+      "base_sha256": null,
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/tools/tests/test_urban_ground_material.py",
+      "snapshot_sha256": "0fa890310f63bd66dad74bce2e14302cea14bac8813be8585146e8f3be58c438"
+    },
+    "tools/URBAN_GROUND_NATIVE_LICENSE": {
+      "base_sha256": null,
+      "snapshot": "tmp/urban_ground_native_v1/snapshots/tools/URBAN_GROUND_NATIVE_LICENSE",
+      "snapshot_sha256": "075bd077637f639d3f2cc277d4aad9db4d4f448bbeb93bc6de81efe16d4379e1"
+    }
+  },
+  "activation_dry_batch": {
+    "file": "reports/urban_paving_pair_batch_20261018T004310.json",
+    "sha256": "ffe9dbbb9c4841972641fb12c08d98320275de9dc05dac551e1321a45af4b3a3"
+  },
+  "activation_wet_audit": {
+    "file": "reports/urban_paving_real_lake_wet_compatibility_v2_independent.json",
+    "sha256": "c52232173b3e5191293f4c611ea5c2e64e6568cf65e6bd49cc54096ff8ae191b"
+  }
+}

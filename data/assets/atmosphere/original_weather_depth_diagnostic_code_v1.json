@@ -1,0 +1,33 @@
+{
+  "stage": {
+    "file": "tmp/cumulus_weather_depth_v1/readiness.json",
+    "sha256": "9d3cd8fde6a64ee411a02effd95fc2b85e7729638b6ea5ffbd4e86d7dbfd06f3"
+  },
+  "patch": {
+    "file": "tmp/cumulus_weather_depth_v1/integration.patch",
+    "sha256": "9611bcf831f4391d4ca34e918d5f61d93d620d0569eb066c1f4532d837c6928d"
+  },
+  "files": [
+    {
+      "file": "Source/TruthTracks/TruthClouds.cpp",
+      "sha256": "b4ffe5f9b92d662a3f77f6eb024cc76dc82d487472055c4179e89b96481c749e"
+    },
+    {
+      "file": "tools/run_dataset_export.py",
+      "sha256": "6ce571ff89327fcd7a0aa50987b5c8e73a0b19d8796a176ed4dc60369889e4dd"
+    },
+    {
+      "file": "tools/cloud_replay.py",
+      "sha256": "595efa775f5a2db617d0506fb7c46787e5733f60af3ae91572b2aefc7dc0a738"
+    },
+    {
+      "file": "Plugins/TruthAtmosphere/Shaders/TruthCloudWeatherDepthV1.ush",
+      "sha256": "34537342f0c6086e8c7777b07316cfeb157e6867833a1e0746bc0e0c81ad14e5"
+    }
+  ],
+  "license_receipt": {
+    "file": "Plugins/TruthAtmosphere/CLOUD_WEATHER_DEPTH_LICENSE",
+    "sha256": "698bc3a29f966dd2a811bced40d71d9524d5a96404cd51ccaa090c85cc9bfa64"
+  },
+  "license": "MIT for original additive code only; existing engine, sources, assets and data retain terms."
+}

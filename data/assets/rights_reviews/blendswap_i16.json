@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "asset": "Polikarpov I-16",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/2bb508be2c61acd82d47/source.zip",
+    "sha256": "2bb508be2c61acd82d47a662c2e5160040b45682845158fe0d0aa969ca48036c",
+    "bytes": 6296393
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/2bb508be2c61acd82d47/extracted/Polikarpov-I16/i16.blend",
+    "bytes": 5532812,
+    "archive_entry": "Polikarpov-I16/i16.blend",
+    "sha256": "e9bf7041b651f7e5470ca4ef9566d7ddde8075095b1c3691005aa8879ffc044b"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/68542",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/2bb508be2c61acd82d47/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "a7cf3c42ab7ddfda29ba4cd4bb186c36c31acbec68b800914329fe36ca0f0baf"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/2bb508be2c61acd82d47/extracted/Polikarpov-I16/Read-Me.txt",
+      "sha256": "0b26ad5d4e089a3d23f4a916da060db8d36617885cfec5db375b6585c38175d0"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Only separately CC0-granted author exterior geometry selected. No legible author credit established on the source exterior texture; texture omitted. All source images and detailed instruments omitted."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "axeA",
+    "axeD",
+    "axeG",
+    "bol",
+    "bosses",
+    "cacheair",
+    "Cylinder.006",
+    "derive",
+    "direction",
+    "echappes",
+    "fuselage",
+    "helice",
+    "pito",
+    "porteD",
+    "porteD1",
+    "porteD2",
+    "porteG",
+    "porteG1",
+    "porteG2",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "trous",
+    "vitres"
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/2bb508be2c61acd82d47/legacy_migration_e9bf7041b651f7e5470c/Textures/b852697daa9a6458bafe.png",
+      "sha256": "b852697daa9a6458bafefe08d7a018cf3315d22a286647b0f385e896316e986e",
+      "reason": "Original scalar PBR replaces this source image; review: No legible author credit established on the source exterior texture; texture omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

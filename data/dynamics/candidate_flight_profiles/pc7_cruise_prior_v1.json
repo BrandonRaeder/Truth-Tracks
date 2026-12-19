@@ -1,0 +1,40 @@
+{
+  "id": "pc7_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 8.837398562754887,
+  "wing_span_m": 6.75,
+  "wing_area_m2": 8.45,
+  "mass_kg": 1686,
+  "inertia_kg_m2": [
+    1536.3675,
+    3950.278443596156,
+    5212.313646416348
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.07379200379295009,
+  "nominal_speed_mps": 105,
+  "accepted_speed_range_mps": [
+    80,
+    130
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Piaggio Pegna Pc 7-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://ntrs.nasa.gov/api/citations/19930094725/downloads/19930094725.pdf ; Designer Giovanni Pegna, NACA TM691: figures 36/37 span 6.750 m and length 8.860 m. Drawing height 2.452 m does not match the source fixed-hydrofoil envelope (~2.626 m); height and hydrofoil geometry remain provisional, with no anisotropic fitting. The report describes water trials suspended after transmission trouble; flight is hypothetical. 600 km/h is an estimate, not a demonstrated speed.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 625174,
+  "propulsive_efficiency": 0.8
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "asset": "De Havilland D.H. 88   Comet",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/source.zip",
+    "sha256": "b98dc733dc5d9eefa38d643d9d4427988077f5f4fe4a19e309871a39d228bf2a",
+    "bytes": 2291219
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/extracted/DH-88/dh88.blend",
+    "bytes": 4661164,
+    "archive_entry": "DH-88/dh88.blend",
+    "sha256": "d352b3661fa103d59179add56d6a6cb2227dcb93a9529301372be136311c7aaa"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/70715",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "3f450bafe5ddd0b75de3dd8aba33a60fb527593275910259989c675ed7f28343"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/extracted/DH-88/Read-Me.txt",
+      "sha256": "741f0a6975de38450e3abd59298acca20144beb39b7e87ae9cc9c50c434494f7"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC-BY-3.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC-BY-3.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected main exterior image visibly identifies BARANGER 2008, consistent with Helijah / Emmanuel BARANGER archive grant and Read-Me. Other source images and detailed instruments excluded."
+  ],
+  "selected_objects": [
+    "aile2",
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "axeD",
+    "axeD1",
+    "axeD2",
+    "axeG",
+    "axeG1",
+    "axeG2",
+    "bolD",
+    "bolG",
+    "cacheD",
+    "cacheG",
+    "direction",
+    "echapp",
+    "fuselage",
+    "heliceD",
+    "heliceG",
+    "interieur",
+    "inttourvitre",
+    "intvitres",
+    "lampD",
+    "lampG",
+    "lampR",
+    "lamps",
+    "moteurs",
+    "nez",
+    "pate",
+    "phare",
+    "pito",
+    "planchet",
+    "profondeur",
+    "roueD",
+    "roueG",
+    "tourvitre",
+    "trous",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/legacy_migration_d352b3661fa103d59179/Textures/ec185e8d8c68da1900d3.png",
+      "sha256": "ec185e8d8c68da1900d3c5c80d2b72f21659b0a584557904e3dab650c8085fd4"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/legacy_migration_d352b3661fa103d59179/Textures/aad53ada59f36e4f0444.png",
+      "sha256": "aad53ada59f36e4f0444025ef275bf5d129a3870a9e3f10deb22b7d0af873b2d",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER 2008"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

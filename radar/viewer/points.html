@@ -1,0 +1,155 @@
+<meta charset="utf-8">
+<title>Scatterer Fly-through</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* layout: full-bleed WebGL canvas, one floating instrument panel top-left, key legend bottom-left */
+:root{
+  --ink:#d9e2ec; --dim:#8a99a8; --panel:rgba(14,20,28,.86); --line:#2a3644; --accent:#ffb347; --bg:#06090d;
+  --f-ui:"IBM Plex Sans",system-ui,sans-serif; --f-data:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font:13px/1.4 var(--f-ui);overflow:hidden}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#c:active{cursor:grabbing}
+.panel{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:max(12px,env(safe-area-inset-left,0px));
+  width:min(290px,calc(100vw - 24px));background:var(--panel);border:1px solid var(--line);border-radius:8px;
+  padding:12px 14px;display:flex;flex-direction:column;gap:10px;backdrop-filter:blur(6px);max-height:calc(100% - 24px);overflow:auto}
+h1{font-size:15px;margin:0;font-weight:600;text-wrap:balance}
+.sub{color:var(--dim);font:11px/1.4 var(--f-data)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.kinds{display:grid;grid-template-columns:1fr;gap:3px;font-size:12px}
+.kinds label span.n{margin-left:auto;color:var(--dim);font:11px var(--f-data);font-variant-numeric:tabular-nums}
+.sw{width:10px;height:10px;border-radius:2px;flex:none}
+.seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{background:transparent;color:var(--ink);border:0;padding:4px 10px;font:12px var(--f-ui);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#1a1206}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input[type=range]{flex:1;accent-color:var(--accent)}
+.keys{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));
+  color:var(--dim);font:11px var(--f-data);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+#status{color:var(--accent);font:12px var(--f-data)}
+.lbl{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+#toggle{display:none}
+#legend{margin-top:8px;display:flex;flex-direction:column;gap:3px}
+#legend .bar{height:10px;border-radius:2px;background:linear-gradient(90deg,#000004,#3b0f70,#8c2981,#de4968,#fe9f6d,#fcfdbf)}
+#legend .ticks{display:flex;justify-content:space-between;font:11px var(--f-data);color:var(--dim);font-variant-numeric:tabular-nums}
+@media (max-width:520px){.panel.min .body{display:none}#toggle{display:inline-block}.keys{display:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<canvas id="c"></canvas>
+<div class="panel" id="panel">
+  <div class="row"><h1 id="title">Modelled scatterers</h1><button id="toggle" class="seg" aria-label="Show or hide controls">⋯</button></div>
+  <div class="body" style="display:flex;flex-direction:column;gap:10px">
+    <div class="sub" id="meta">loading…</div>
+    <div id="status"></div>
+    <div><div class="lbl">Colour</div>
+      <div class="seg" role="group"><button id="m-kind" aria-pressed="true">Type</button><button id="m-s0" aria-pressed="false">Sigma zero</button><button id="m-db" aria-pressed="false">Return</button></div>
+      <div id="legend" hidden><div class="bar"></div><div class="ticks" id="ticks"></div><div class="sub" id="legnote"></div></div></div>
+    <div><div class="lbl">Show</div><div class="kinds" id="kinds"></div></div>
+    <div class="row"><span class="lbl">Point size</span><input type="range" id="size" min="0.5" max="6" step="0.1" value="1.6"></div>
+    <div class="row"><span class="lbl">Strongest only</span><input type="range" id="thr" min="0" max="250" step="1" value="0"></div>
+    <div class="row"><button class="seg" id="reset" style="padding:4px 10px">Reset view</button></div>
+  </div>
+</div>
+<div class="keys">drag look · W A S D fly · Q E down/up · Shift fast · wheel speed</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const KCOL=["#6f8a76","#b9c4d0","#ff5e3a","#4b5563","#ffd166","#ff9f1c","#7cc6fe","#2ec4b6","#b388ff"];
+const canvas=document.getElementById("c"), st=document.getElementById("status");
+const renderer=new THREE.WebGLRenderer({canvas,antialias:false});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene(); scene.background=new THREE.Color(getComputedStyle(document.documentElement).getPropertyValue("--bg").trim()||"#06090d");
+const cam=new THREE.PerspectiveCamera(60,1,0.5,20000);
+let yaw=0,pitch=-0.5,speed=40,home=null,geom=null,mat=null,meta=null,kindArr=null,bArr=null,colKind=null,colDb=null,colS0=null,s0lo=-30,s0hi=5;
+const vis=new Array(9).fill(true); let thr=0, mode="kind";
+function resize(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+addEventListener("resize",resize);resize();
+const MAGMA=[[0,0,0.016],[0.231,0.059,0.439],[0.549,0.161,0.506],[0.871,0.286,0.408],[0.996,0.624,0.427],[0.988,0.992,0.749]];
+function magma(t){const x=Math.min(4.999,Math.max(0,t*5)),i=Math.floor(x),f=x-i,a=MAGMA[i],b=MAGMA[i+1];
+  return [a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f]}
+function h2f(h){const s=(h&0x8000)?-1:1,e=(h>>10)&0x1f,m=h&0x3ff;if(e===0)return s*Math.pow(2,-14)*(m/1024);if(e===31)return m?NaN:s*Infinity;return s*Math.pow(2,e-15)*(1+m/1024)}
+function ramp(t){ // dark blue -> cyan -> white -> amber
+  const s=[[0.05,0.08,0.2],[0.1,0.55,0.75],[0.92,0.95,0.97],[1,0.7,0.28]];
+  const x=Math.min(2.999,Math.max(0,t*3)),i=Math.floor(x),f=x-i,a=s[i],b=s[i+1];
+  return [a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f]}
+async function load(){
+  try{
+    meta=await (await fetch("points.json")).json();
+    const buf=await (await fetch(meta.bin||"points.bin")).arrayBuffer();
+    const n=meta.n, xyz=new Float32Array(buf,0,n*3);
+    kindArr=new Uint8Array(buf,n*12,n); bArr=new Uint8Array(buf,n*13,n);
+    const hasS0=buf.byteLength>=n*16 && (n*14)%2===0, s0h=hasS0?new Uint16Array(buf.slice(n*14,n*16)):null;
+    if(meta.sigma0_db_range){s0lo=Math.floor(meta.sigma0_db_range[0]);s0hi=Math.ceil(meta.sigma0_db_range[1])}
+    const pos=new Float32Array(n*3);
+    for(let i=0;i<n;i++){pos[3*i]=xyz[3*i];pos[3*i+1]=xyz[3*i+2];pos[3*i+2]=-xyz[3*i+1]}
+    colKind=new Float32Array(n*3); colDb=new Float32Array(n*3); colS0=new Float32Array(n*3);
+    const kc=KCOL.map(h=>new THREE.Color(h));
+    for(let i=0;i<n;i++){const c=kc[kindArr[i]]||kc[0],g=0.35+0.65*bArr[i]/255;
+      colKind[3*i]=c.r*g;colKind[3*i+1]=c.g*g;colKind[3*i+2]=c.b*g;
+      const r=ramp(bArr[i]/255);colDb[3*i]=r[0];colDb[3*i+1]=r[1];colDb[3*i+2]=r[2];
+      if(s0h&&kindArr[i]<=1){const m=magma((h2f(s0h[i])-s0lo)/(s0hi-s0lo));colS0[3*i]=m[0];colS0[3*i+1]=m[1];colS0[3*i+2]=m[2]}
+      else{colS0[3*i]=0.55;colS0[3*i+1]=0.85;colS0[3*i+2]=1.0}}
+    if(!s0h)document.getElementById("m-s0").disabled=true;
+    const tk=document.getElementById("ticks");tk.innerHTML="";const step=(s0hi-s0lo)/4;
+    for(let j=0;j<5;j++){const sp=document.createElement("span");sp.textContent=(s0lo+j*step).toFixed(0)+(j===4?" dB":"");tk.appendChild(sp)}
+    document.getElementById("legnote").textContent="sigma zero of ground and wall facets ("+(meta.info&&meta.info.band||"X")+" band, VV). Point reflectors (corners, hard points, lattice, bounces) in light blue.";
+    geom=new THREE.BufferGeometry();
+    geom.setAttribute("position",new THREE.BufferAttribute(pos,3));
+    geom.setAttribute("color",new THREE.BufferAttribute(colKind.slice(),3));
+    geom.setAttribute("vis",new THREE.BufferAttribute(new Float32Array(n).fill(1),1));
+    mat=new THREE.ShaderMaterial({vertexColors:true,uniforms:{size:{value:1.6},scale:{value:innerHeight/2}},
+      vertexShader:`attribute float vis;varying vec3 vC;uniform float size;uniform float scale;
+        void main(){vC=color;vec4 mv=modelViewMatrix*vec4(position,1.0);gl_Position=projectionMatrix*mv;
+        gl_PointSize=vis<0.5?0.0:clamp(size*scale/(-mv.z)*0.6,1.0,24.0);if(vis<0.5)gl_Position=vec4(2.0,2.0,2.0,1.0);}`,
+      fragmentShader:`varying vec3 vC;void main(){gl_FragColor=vec4(vC,1.0);}`});
+    scene.add(new THREE.Points(geom,mat));
+    const e=meta.extent, cx=(e[0]+e[3])/2, cy=(e[1]+e[4])/2, span=Math.max(e[3]-e[0],e[4]-e[1]);
+    home={p:new THREE.Vector3(cx,Math.max(e[5],0)+span*0.45,-(cy-span*0.55)),yaw:0,pitch:-0.55};
+    resetView();
+    document.getElementById("title").textContent=meta.title||"Modelled scatterers";
+    const band=(meta.info&&meta.info.band)||"X", g=meta.info&&meta.info.graze_deg, az=meta.info&&meta.info.look_az_deg;
+    document.getElementById("meta").textContent=`${n.toLocaleString()} of ${meta.n_total.toLocaleString()} points shown · ${band} band`+
+      (g!=null?` · graze ${g.toFixed(1)}° · sensor at ${az.toFixed(0)}°`:"")+` · strength ${meta.brightness_db[0].toFixed(0)}…${meta.brightness_db[1].toFixed(0)} dB`;
+    const box=document.getElementById("kinds"), cnt=new Array(9).fill(0);
+    for(let i=0;i<n;i++)cnt[kindArr[i]]++;
+    meta.kinds.forEach((k,i)=>{if(!meta.kind_counts_total[i])return;
+      const l=document.createElement("label");l.innerHTML=`<input type="checkbox" id="k${i}" checked><span class="sw" style="background:${KCOL[i]}"></span>${k}<span class="n">${meta.kind_counts_total[i].toLocaleString()}</span>`;
+      l.querySelector("input").onchange=ev=>{vis[i]=ev.target.checked;applyVis()};box.appendChild(l)});
+  }catch(err){st.textContent="Could not load points.json / points.bin next to this page: "+err.message}
+}
+function applyVis(){const v=geom.attributes.vis.array;for(let i=0;i<v.length;i++)v[i]=(vis[kindArr[i]]&&bArr[i]>=thr)?1:0;geom.attributes.vis.needsUpdate=true}
+function setMode(m){mode=m;for(const k of ["kind","s0","db"])document.getElementById("m-"+k).setAttribute("aria-pressed",m===k);
+  document.getElementById("legend").hidden=m!=="s0";
+  geom.attributes.color.array.set(m==="kind"?colKind:m==="s0"?colS0:colDb);geom.attributes.color.needsUpdate=true}
+document.getElementById("m-kind").onclick=()=>geom&&setMode("kind");
+document.getElementById("m-db").onclick=()=>geom&&setMode("db");
+document.getElementById("m-s0").onclick=()=>geom&&setMode("s0");
+document.getElementById("size").oninput=e=>{if(mat)mat.uniforms.size.value=+e.target.value};
+document.getElementById("thr").oninput=e=>{thr=+e.target.value;if(geom)applyVis()};
+document.getElementById("reset").onclick=resetView;
+document.getElementById("toggle").onclick=()=>document.getElementById("panel").classList.toggle("min");
+function resetView(){if(!home)return;cam.position.copy(home.p);yaw=home.yaw;pitch=home.pitch}
+// look + fly
+let drag=null;const keys={};
+canvas.addEventListener("pointerdown",e=>{drag={x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener("pointermove",e=>{if(!drag)return;yaw-=(e.clientX-drag.x)*0.004;pitch=Math.max(-1.55,Math.min(1.55,pitch-(e.clientY-drag.y)*0.004));drag={x:e.clientX,y:e.clientY}});
+canvas.addEventListener("pointerup",()=>drag=null);
+canvas.addEventListener("wheel",e=>{e.preventDefault();speed=Math.max(2,Math.min(2000,speed*(e.deltaY>0?0.85:1.18)))},{passive:false});
+addEventListener("keydown",e=>{keys[e.key.toLowerCase()]=true});addEventListener("keyup",e=>{keys[e.key.toLowerCase()]=false});
+let touch=null;
+canvas.addEventListener("touchstart",e=>{if(e.touches.length===2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);touch=d}},{passive:true});
+canvas.addEventListener("touchmove",e=>{if(e.touches.length===2&&touch){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
+  const f=new THREE.Vector3(-Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),-Math.cos(yaw)*Math.cos(pitch));cam.position.addScaledVector(f,(d-touch)*speed*0.02);touch=d}},{passive:true});
+let last=performance.now();
+function frame(t){const dt=Math.min(0.1,(t-last)/1000);last=t;
+  const f=new THREE.Vector3(-Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),-Math.cos(yaw)*Math.cos(pitch));
+  const r=new THREE.Vector3(Math.cos(yaw),0,-Math.sin(yaw));const v=speed*dt*(keys["shift"]?4:1);
+  if(keys["w"])cam.position.addScaledVector(f,v);if(keys["s"])cam.position.addScaledVector(f,-v);
+  if(keys["d"])cam.position.addScaledVector(r,v);if(keys["a"])cam.position.addScaledVector(r,-v);
+  if(keys["e"])cam.position.y+=v;if(keys["q"])cam.position.y-=v;
+  cam.lookAt(cam.position.clone().add(f));if(mat)mat.uniforms.scale.value=innerHeight/2;
+  renderer.render(scene,cam);requestAnimationFrame(frame)}
+requestAnimationFrame(frame);load();
+</script>

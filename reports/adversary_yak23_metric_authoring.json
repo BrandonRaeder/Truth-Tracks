@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_yak23",
+  "key": "yak23",
+  "source": {
+    "file": "Saved/AssetReview/modern_source_review/988636c943f8b2e2852d/frozen.blend",
+    "sha256": "2c5a532174a02116d171765eddf16a71e8a8309595f0d9dc6e27c2c69e216cca"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/988636c943f8b2e2852d/source.blend",
+    "sha256": "988636c943f8b2e2852d07ee80c601d21fa34275019c2538849d3feaa8b0a7f7",
+    "bytes": 4388244,
+    "archive_entry": "lo-poly Adversary aircraft.blend"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/adversary_metric/yak23/flight.blend",
+    "sha256": "8dbda4a41eb2fe39f156317c09192037ee9e5f4eb7bd36be6c17a37f0bf3cd72"
+  },
+  "objects": [
+    "yak23",
+    "yak23_tanks"
+  ],
+  "reference_objects": [
+    "yak23"
+  ],
+  "target_span_m": 8.73,
+  "target_length_m": 8.16,
+  "forward_fit": 1.0090687937983516,
+  "uniform_scale_m_per_source_unit": 0.09934281518719545,
+  "checks": [
+    {
+      "object": "yak23",
+      "vertices": 687,
+      "faces": 765,
+      "corner_binding_sha256": "6cd0983b0230d0a14e11e3a456f6b534a2d67076389c6aa37163c893c46afc22",
+      "sharp_edges_unchanged": true,
+      "maximum_affine_position_error_source_units": 9.55408620484377e-06
+    },
+    {
+      "object": "yak23_tanks",
+      "vertices": 132,
+      "faces": 144,
+      "corner_binding_sha256": "238cfba7f64eba97a265daf1e2f9cc671e0807872ed238a558988aa95a274fb0",
+      "sharp_edges_unchanged": true,
+      "maximum_affine_position_error_source_units": 7.430242334294235e-06
+    }
+  ],
+  "changes": [
+    "Retained explicit source member geometry,UV corner binding,material assignment and sharp-edge flags.",
+    "Recorded small source-forward proportion fit before uniform span/SI normalization; exact source serial/variant not identified.",
+    "Yak23 span reference uses the main airframe mesh,with separately retained external wingtip tanks. No ground-height or measured CG claim."
+  ]
+}

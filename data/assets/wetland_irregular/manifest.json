@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "assets": [
+    {
+      "name": "SM_WetlandCrown6",
+      "file": "data/assets/wetland_irregular/SM_WetlandCrown6.fbx",
+      "sha256": "cdf44433ac5c1dbb1217c77ff763cc21806ccd7bed89236d7130ae98457f0abc",
+      "height_m": 6.462117396249566,
+      "geometry_min_z_m": -0.010845509736071094,
+      "vertices": 12486,
+      "polygons": 9020,
+      "assembly_file": "data/assets/wetland_irregular/SM_WetlandCrown6_assembly.json",
+      "assembly_sha256": "c4471db9358b368de47bc14f25f3df95c0ff263a9b5254a39e082609597dd016",
+      "assembly_nodes": 2040,
+      "source": "Original irregular wetland crown geometry with terminal-twig foliage; not measured species/age",
+      "architecture": {
+        "primary_branches": 17,
+        "secondary_per_branch": 8,
+        "terminal_per_secondary": 3,
+        "crown_base_fraction": 0.34,
+        "source": "Original ascending irregular limbs and terminal-twig foliage; unmeasured architecture/density prior"
+      }
+    },
+    {
+      "name": "SM_WetlandCrown12",
+      "file": "data/assets/wetland_irregular/SM_WetlandCrown12.fbx",
+      "sha256": "e0eed4ed955d2c3b020d2e3c3828a2336a80bbbb9beaa2294770660f5865933b",
+      "height_m": 12.452985411978375,
+      "geometry_min_z_m": -0.013654848053139731,
+      "vertices": 19620,
+      "polygons": 13930,
+      "assembly_file": "data/assets/wetland_irregular/SM_WetlandCrown12_assembly.json",
+      "assembly_sha256": "516c58b08df62fee5712861cce1ebf595977e3cb3e0d65e807b5536b8b154155",
+      "assembly_nodes": 4536,
+      "source": "Original irregular wetland crown geometry with terminal-twig foliage; not measured species/age",
+      "architecture": {
+        "primary_branches": 21,
+        "secondary_per_branch": 9,
+        "terminal_per_secondary": 4,
+        "crown_base_fraction": 0.45194235790810516,
+        "source": "Original ascending irregular limbs and terminal-twig foliage; unmeasured architecture/density prior"
+      }
+    },
+    {
+      "name": "SM_WetlandCrown18",
+      "file": "data/assets/wetland_irregular/SM_WetlandCrown18.fbx",
+      "sha256": "c504b15404f008ae69d1e1253b5672620e61ad351863f5f09542a28074b3c391",
+      "height_m": 18.115598786767865,
+      "geometry_min_z_m": -0.02327296745798583,
+      "vertices": 26613,
+      "polygons": 18778,
+      "assembly_file": "data/assets/wetland_irregular/SM_WetlandCrown18_assembly.json",
+      "assembly_sha256": "cf60e1442d5d9b752279184c55efd8235e3ab344b37fbb3e6358d611db770a2d",
+      "assembly_nodes": 6336,
+      "source": "Original irregular wetland crown geometry with terminal-twig foliage; not measured species/age",
+      "architecture": {
+        "primary_branches": 24,
+        "secondary_per_branch": 11,
+        "terminal_per_secondary": 4,
+        "crown_base_fraction": 0.44566223013504025,
+        "source": "Original ascending irregular limbs and terminal-twig foliage; unmeasured architecture/density prior"
+      }
+    }
+  ],
+  "part": {
+    "name": "SM_WetlandLeafCluster",
+    "file": "data/assets/wetland_needleleaf/SM_WetlandLeafCluster.fbx",
+    "sha256": "32dedb1ae283949f0d314b4b3139ba68151ce61b486f6250eb263c72b68223b4",
+    "vertices": 13568,
+    "polygons": 3392,
+    "source": "Original individual feather-spray needles; opaque reusable Nanite assembly part"
+  },
+  "texture_directory": "data/assets/wetland_needleleaf",
+  "generator_sha256": "3fa6ac01f6054df3e2347ff063e8efc2198c31c76cb8056446050d8debed085c",
+  "crown_generator_sha256": "a29e73369edc2aa3ef7fd25099a74013a374c7e432e383f018f934cd6e0d57b1",
+  "source": "Original TruthTracks irregular crown geometry, shared original opaque feather sprays, Poly Haven CC0 bark",
+  "references": [
+    "https://research.fs.usda.gov/silvics/baldcypress",
+    "https://www.nps.gov/articles/000/bicy_nrca_2025.htm"
+  ],
+  "limitations": [
+    "Three authored generic architecture priors, not measured Taxodium species, age, LAI or individual crown dimensions.",
+    "No added measured stems, cypress knees, epiphytes or calibrated wind; source scene positions and canopy heights are fitted separately."
+  ]
+}

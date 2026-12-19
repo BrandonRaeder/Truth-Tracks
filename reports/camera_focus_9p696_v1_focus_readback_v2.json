@@ -1,0 +1,141 @@
+{
+  "passed": true,
+  "run": "Saved\\Runs\\20261018T010042_14D5CA3A",
+  "requested_focus_m": 9.696,
+  "actual_component_focus_m": 9.696000099182129,
+  "expected_recorded_component_focus_m": 9.696000099182129,
+  "expected_assigned_component_focus_cm": 969.5999755859375,
+  "camera_path_enabled": true,
+  "shutter_samples": 48,
+  "image_dataset_audit": {
+    "passed": true,
+    "run": "Saved\\Runs\\20261018T010042_14D5CA3A",
+    "frames": 6,
+    "samples": 48,
+    "resolution": [
+      1280,
+      720
+    ],
+    "vessel_wakes": {
+      "applicable": true,
+      "passed": true,
+      "enabled": true,
+      "sources": 0,
+      "materials": 2,
+      "material_kinds": [
+        "runtime"
+      ],
+      "spectral_composition": false,
+      "sample_rows": 96,
+      "maximum_uniform_rounding_error": 0,
+      "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+    },
+    "clouds": {
+      "applicable": false,
+      "enabled": false,
+      "preset": 0,
+      "renderer_ownership": {
+        "applicable": true,
+        "passed": true,
+        "job_cvars": 0,
+        "outer_cvars": 0,
+        "external_changes_preserved": 0,
+        "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+      }
+    },
+    "storm_effects": {
+      "applicable": false,
+      "enabled": false
+    },
+    "sea_spray": {
+      "applicable": false,
+      "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+    },
+    "fleet_history_reuse": {
+      "applicable": false
+    },
+    "target_pose_validation_applicable": false,
+    "target_pose_samples": 0,
+    "separate_human_rider_audit": null,
+    "maximum_intrinsics_error_px": 6.684187610517256e-06,
+    "maximum_camera_origin_error_m": 5.050837142832296e-10,
+    "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+    "moving_camera": true,
+    "maximum_camera_extrinsics_error": 5.402247785468717e-05,
+    "camera_precision": {
+      "origin_error_m": 5.050837142832296e-10,
+      "rotation_max_abs_error": 8.7423e-08,
+      "rotation_max_abs_limit": 8.742351617104653e-08,
+      "rotation_unit_float32_ulps": 0.733357277184,
+      "native_path_nlerp_branch": 1.0,
+      "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+      "float_pi_model_max_abs_error": 3.9177179223699385e-13,
+      "renderer_model_rounding_max_abs_limit": 7.361673218046416e-13,
+      "view_translation_consistency_error_m": 4.4360604078974575e-10,
+      "view_translation_consistency_limit_m": 1.1441134759196468e-09,
+      "translation_max_abs_error_m": 5.402247785468717e-05,
+      "translation_max_abs_limit_m": 5.402391504969856e-05,
+      "orthogonality_max_abs_error": 3.5116184556578296e-13
+    },
+    "maximum_articulation_position_error_m": 0,
+    "maximum_articulation_orientation_error_rad": 0,
+    "maximum_articulation_attachment_error_m": 0,
+    "maximum_render_pose_vs_30hz_reference_error_m": 0,
+    "maximum_orientation_reference_error_rad": 0,
+    "maximum_fleet_render_pose_error_m": 0,
+    "maximum_fleet_render_orientation_error_rad": 0,
+    "frame_pixel_statistics": [
+      {
+        "mean": 142.3410083912037,
+        "std": 45.63944541768747,
+        "bytes": 1401806
+      },
+      {
+        "mean": 142.36952510127315,
+        "std": 45.64409891221403,
+        "bytes": 1401215
+      },
+      {
+        "mean": 142.3758109085648,
+        "std": 45.648049268415605,
+        "bytes": 1401375
+      },
+      {
+        "mean": 142.3786744068287,
+        "std": 45.65141946752817,
+        "bytes": 1400877
+      },
+      {
+        "mean": 142.3805805121528,
+        "std": 45.65469719054105,
+        "bytes": 1401126
+      },
+      {
+        "mean": 142.38286928530093,
+        "std": 45.65811966995725,
+        "bytes": 1400746
+      }
+    ],
+    "adjacent_frame_mean_absolute_change": [
+      0.04802047164351852,
+      0.019377531828703703,
+      0.012936559606481482,
+      0.011917679398148149,
+      0.011553819444444445
+    ],
+    "tracks": {
+      "run": "Saved\\Runs\\20261018T010042_14D5CA3A",
+      "rows": 0,
+      "targets": 0,
+      "frames": 8,
+      "samples_per_target": null,
+      "noise_sigma_measured_m": null,
+      "max_displacement_per_frame_m": null,
+      "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+      "errors": [],
+      "passed": true
+    },
+    "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+  },
+  "scope": "Actual recorded CineCamera component focus under documented float32 centimetre assignment and float32 metre-division precision survives initialization/presets/StartRun/path. Not a calibrated optical PSF/DOF measurement."
+}

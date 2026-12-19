@@ -1,0 +1,2111 @@
+{
+ "schema_version": 1,
+ "model": "wildlife_v1",
+ "scene": {
+  "name": "farm_iowa_rural_ctx_summer_classes_v3",
+  "file": "data/scenes/farm_iowa_rural_ctx_summer_classes_v3.json",
+  "sha256": "880f65307292ea1690f84d875fde127ea0a23f4f67a3ba44a792f1197ff63af8",
+  "origin": {
+   "latitude": 42.1,
+   "longitude": -93.75,
+   "altitude_m": 309.12823486328125,
+   "vertical_datum": "North American Vertical Datum of 1988 (NAVD 88); orthometric heights, not WGS84 ellipsoid heights"
+  },
+  "input_keys_sha256": {
+   "origin": "4cf6cf17889176ce03b8348713e3af22170cd8a45ca65be963bba5ee8fbf7a30",
+   "terrain": "c89a0c91abb86de83af4779f7e3f0e146f9aa04c13d9e7d1049b00327a104bcb",
+   "terrain_grading": "a9ae571cb21c6fdecb1781d74b335e1a76fe37ef1482d631ae54c232d3acf424",
+   "buildings": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "roads": "ee84e4bf004cd94164cbfa6fc294233e0585ebb041169f97f973d9339c9a15db",
+   "road_surfaces": "9ba20964da6a933c2dde2732721cad8da200b8def88b812b187dd849a9abb849",
+   "inland_water": "f265ed2d96b44275d8062b65a66b9724e2b6e86d2ab6e00f93149fe2eb3eba34",
+   "water_surfaces": "72be7ea7512fb13002c3d639be91baabc32c887853d4595fadc56186ef5c3435",
+   "landcover": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "landcover_raster": "a9c074e3cf71ae5ac673c1f0f8ad146064d90fd5dbb64bef9bdcac07a814306e",
+   "vegetation": "bd2bc6a18f634a39814ee70c1ff161b43ea5a59346a0009a401d442ef08d0e6e",
+   "shrubs": "a41cfcd0eafc8cf90c84b9a02f43567c6b5f072817e0eeea8301579e2cd1b1fc",
+   "ecology": "84236bfa679db9234f7909c93a6c5b5003613d01d116cf0d2d2d1ad6539cedc9",
+   "ground_materials": "3447e0b0d6185dc7ea9b34b8d1fb7967c5c4b3c777126b0103e70840612bcbce"
+  }
+ },
+ "generator": {
+  "file": "tools/prepare_wildlife_v1.py",
+  "sha256": "00fad3976d4fa127d77d59ad17ed3b1d8618f2bdae7d3a390f044c43dd52cac3",
+  "catalogue": {
+   "file": "data/wildlife_v1/species_v1.json",
+   "sha256": "d30723b20579ca0c37deb541d4cc3d89cb5ae062c2dde612453f6dd3721d54ce"
+  },
+  "seed": 7
+ },
+ "region": {
+  "latitude": 42.1,
+  "longitude": -93.75,
+  "hemisphere": "north",
+  "iso_a3": "USA",
+  "country": "United States of America",
+  "continent": "North America",
+  "subregion": "Northern America",
+  "country_method": "polygon",
+  "koppen": "Dfa"
+ },
+ "climate": {
+  "koppen_class": 25,
+  "koppen_code": "Dfa",
+  "coldest_month_c": -6,
+  "warmest_month_c": 24,
+  "diurnal_half_range_c": 4.0,
+  "hemisphere": "north",
+  "source": {
+   "file": "data/ecology/83a7f2f494c6c6015ef1.json",
+   "sha256": "83a7f2f494c6c6015ef17bf91e0647ae8f2317e95b52468294f18e1222884155",
+   "doi": "10.6084/m9.figshare.21789074.v2"
+  },
+  "model": "class-typical monthly means inside the Koppen-Geiger class definition; not measured station climate"
+ },
+ "grid": {
+  "file": "data/wildlife/farm_iowa_rural_ctx_summer_classes_v3_wildlife_v1_grid.bin",
+  "sha256": "c74e6a81725f5fd4454b07846cb4c55c58e25b81aff62ca51b6ecb73cd2f6b15",
+  "bytes": 31647084,
+  "x0": -752.791,
+  "y0": -750.9917,
+  "cell_m": 1.0,
+  "width": 1506,
+  "height": 1501,
+  "layers": [
+   "ground_f32",
+   "water_level_f32_nan_dry",
+   "obstacle_top_f32",
+   "habitat_u8",
+   "flags_u8"
+  ],
+  "row_order": "row 0 = south, column 0 = west; cell (i,j) centre = (x0 + (i+.5) cell, y0 + (j+.5) cell)",
+  "habitat_codes": [
+   "none",
+   "building",
+   "carriageway",
+   "paved",
+   "urban_green",
+   "pasture",
+   "grassland",
+   "cropland",
+   "shrub",
+   "forest",
+   "wetland",
+   "bare",
+   "beach",
+   "snow",
+   "water_shallow",
+   "water_deep",
+   "sea"
+  ],
+  "flags": {
+   "bridge": 1,
+   "trunk": 2,
+   "shrub": 4,
+   "canopy": 8,
+   "sidewalk": 16
+  }
+ },
+ "habitat_cells": {
+  "none": 0,
+  "building": 0,
+  "carriageway": 10781,
+  "paved": 16284,
+  "urban_green": 0,
+  "pasture": 126509,
+  "grassland": 36209,
+  "cropland": 1859861,
+  "shrub": 0,
+  "forest": 170757,
+  "wetland": 0,
+  "bare": 40105,
+  "beach": 0,
+  "snow": 0,
+  "water_shallow": 0,
+  "water_deep": 0,
+  "sea": 0
+ },
+ "species": {
+  "sparrow": {
+   "label_class": "bird",
+   "model": "sparrow",
+   "fallback_model": null,
+   "behaviour": "ground_flock_bird",
+   "activity": "diurnal",
+   "season": null,
+   "scale": [
+    1.0,
+    0.06
+   ],
+   "variants": {
+    "house_sparrow_male": 0.3,
+    "sparrow_female": 0.3,
+    "starling": 0.4
+   },
+   "variant_scale": {},
+   "speeds_mps": {
+    "walk": 0.35,
+    "fly": 9.0,
+    "glide": 8.0
+   },
+   "flee": {
+    "person_m": 4.0,
+    "vehicle_m": 5.0,
+    "mode": "fly"
+   },
+   "flight": {
+    "alt_m": [
+     2,
+     15
+    ],
+    "flight_s": [
+     5,
+     20
+    ],
+    "spontaneous_per_min": 0.15
+   },
+   "herd": {},
+   "taxon": "small passerines in flocks (house sparrow / starling / weavers)",
+   "habitat": {
+    "urban_green": 1.0,
+    "paved": 0.5,
+    "pasture": 0.7,
+    "grassland": 0.6,
+    "cropland": 0.8,
+    "shrub": 0.8,
+    "wetland": 0.3
+   },
+   "spots": [
+    [
+     133.71,
+     716.51,
+     -0.048,
+     0
+    ],
+    [
+     316.71,
+     -222.49,
+     4.558,
+     0
+    ],
+    [
+     178.71,
+     -217.49,
+     4.756,
+     0
+    ],
+    [
+     -100.29,
+     23.51,
+     3.618,
+     0
+    ],
+    [
+     688.71,
+     -638.49,
+     3.898,
+     0
+    ],
+    [
+     -709.29,
+     187.51,
+     5.092,
+     0
+    ],
+    [
+     -36.29,
+     -550.49,
+     7.055,
+     0
+    ],
+    [
+     16.71,
+     -658.49,
+     7.013,
+     0
+    ],
+    [
+     -388.29,
+     243.51,
+     7.362,
+     0
+    ],
+    [
+     -390.29,
+     -233.49,
+     3.882,
+     0
+    ],
+    [
+     619.71,
+     -512.49,
+     3.918,
+     0
+    ],
+    [
+     -145.29,
+     -625.49,
+     7.291,
+     0
+    ],
+    [
+     -590.29,
+     -545.49,
+     7.475,
+     0
+    ],
+    [
+     -13.29,
+     275.51,
+     4.056,
+     0
+    ],
+    [
+     -512.29,
+     72.51,
+     11.886,
+     0
+    ],
+    [
+     193.71,
+     234.51,
+     -1.346,
+     0
+    ],
+    [
+     -415.29,
+     -433.49,
+     6.963,
+     0
+    ],
+    [
+     448.71,
+     -347.49,
+     3.997,
+     0
+    ],
+    [
+     182.71,
+     561.51,
+     -5.286,
+     0
+    ],
+    [
+     -471.29,
+     201.51,
+     8.066,
+     0
+    ],
+    [
+     691.71,
+     427.51,
+     0.698,
+     0
+    ],
+    [
+     484.71,
+     226.51,
+     2.605,
+     0
+    ],
+    [
+     654.71,
+     360.51,
+     1.272,
+     0
+    ],
+    [
+     -318.29,
+     -510.49,
+     7.736,
+     0
+    ],
+    [
+     -75.29,
+     607.51,
+     -2.173,
+     0
+    ],
+    [
+     -310.29,
+     -569.49,
+     6.282,
+     0
+    ],
+    [
+     -88.29,
+     -623.49,
+     7.014,
+     0
+    ],
+    [
+     -425.29,
+     -37.49,
+     9.86,
+     0
+    ],
+    [
+     375.71,
+     534.51,
+     5.746,
+     3
+    ],
+    [
+     -506.29,
+     481.51,
+     6.994,
+     3
+    ],
+    [
+     567.71,
+     547.51,
+     -0.867,
+     3
+    ],
+    [
+     280.71,
+     576.51,
+     3.442,
+     3
+    ],
+    [
+     684.71,
+     732.51,
+     -2.494,
+     3
+    ],
+    [
+     258.71,
+     254.51,
+     13.654,
+     3
+    ],
+    [
+     693.71,
+     661.51,
+     1.741,
+     3
+    ],
+    [
+     399.71,
+     521.51,
+     8.74,
+     3
+    ]
+   ]
+  },
+  "crow": {
+   "label_class": "bird",
+   "model": "crow",
+   "fallback_model": null,
+   "behaviour": "ground_flock_bird",
+   "activity": "diurnal",
+   "season": null,
+   "scale": [
+    1.0,
+    0.07
+   ],
+   "variants": {
+    "carrion_black": 0.75,
+    "hooded": 0.1,
+    "jackdaw": 0.15
+   },
+   "variant_scale": {},
+   "speeds_mps": {
+    "walk": 0.6,
+    "fly": 12.0,
+    "glide": 10.0
+   },
+   "flee": {
+    "person_m": 8.0,
+    "vehicle_m": 10.0,
+    "mode": "fly"
+   },
+   "flight": {
+    "alt_m": [
+     6,
+     30
+    ],
+    "flight_s": [
+     10,
+     40
+    ],
+    "spontaneous_per_min": 0.08
+   },
+   "herd": {},
+   "taxon": "crows (Corvus spp.)",
+   "habitat": {
+    "urban_green": 0.8,
+    "paved": 0.4,
+    "pasture": 1.0,
+    "cropland": 1.0,
+    "grassland": 0.6,
+    "beach": 0.4,
+    "shrub": 0.3
+   },
+   "spots": [
+    [
+     -308.29,
+     109.51,
+     7.36,
+     0
+    ],
+    [
+     110.71,
+     -519.49,
+     5.492,
+     0
+    ],
+    [
+     -239.29,
+     -185.49,
+     5.909,
+     0
+    ],
+    [
+     -615.29,
+     -551.49,
+     7.675,
+     0
+    ],
+    [
+     -316.29,
+     -659.49,
+     5.979,
+     0
+    ],
+    [
+     593.71,
+     413.51,
+     1.062,
+     0
+    ],
+    [
+     -389.29,
+     -351.49,
+     6.507,
+     0
+    ],
+    [
+     -248.29,
+     -662.49,
+     7.522,
+     0
+    ],
+    [
+     508.71,
+     718.51,
+     -1.838,
+     0
+    ],
+    [
+     -356.29,
+     504.51,
+     3.817,
+     0
+    ],
+    [
+     -631.29,
+     -69.49,
+     11.91,
+     0
+    ],
+    [
+     237.71,
+     -502.49,
+     4.739,
+     0
+    ],
+    [
+     -68.29,
+     707.51,
+     -2.319,
+     0
+    ],
+    [
+     277.71,
+     -148.49,
+     5.031,
+     0
+    ],
+    [
+     568.71,
+     -420.49,
+     3.815,
+     0
+    ],
+    [
+     573.71,
+     177.51,
+     1.118,
+     0
+    ],
+    [
+     627.71,
+     265.51,
+     0.64,
+     0
+    ],
+    [
+     478.71,
+     407.51,
+     -0.628,
+     0
+    ],
+    [
+     -23.29,
+     42.51,
+     2.307,
+     0
+    ],
+    [
+     -644.29,
+     -628.49,
+     8.94,
+     0
+    ],
+    [
+     615.71,
+     -5.49,
+     1.854,
+     0
+    ],
+    [
+     76.71,
+     661.51,
+     -0.262,
+     0
+    ],
+    [
+     -472.29,
+     -597.49,
+     6.887,
+     0
+    ],
+    [
+     -304.29,
+     -79.49,
+     9.479,
+     0
+    ],
+    [
+     507.71,
+     -426.49,
+     3.433,
+     0
+    ],
+    [
+     110.71,
+     -324.49,
+     5.485,
+     0
+    ],
+    [
+     282.71,
+     -157.49,
+     4.964,
+     0
+    ],
+    [
+     -297.29,
+     -377.49,
+     6.61,
+     0
+    ],
+    [
+     447.71,
+     505.51,
+     1.546,
+     3
+    ],
+    [
+     494.71,
+     514.51,
+     3.12,
+     3
+    ],
+    [
+     -634.29,
+     511.51,
+     22.471,
+     3
+    ],
+    [
+     719.71,
+     649.51,
+     -1.485,
+     3
+    ],
+    [
+     238.71,
+     621.51,
+     6.093,
+     3
+    ],
+    [
+     256.71,
+     480.51,
+     7.105,
+     3
+    ],
+    [
+     91.71,
+     -16.49,
+     7.696,
+     3
+    ],
+    [
+     265.71,
+     262.51,
+     10.545,
+     3
+    ],
+    [
+     -489.29,
+     558.51,
+     16.333,
+     3
+    ],
+    [
+     -633.29,
+     376.51,
+     8.611,
+     3
+    ]
+   ]
+  },
+  "raptor": {
+   "label_class": "bird",
+   "model": "raptor",
+   "fallback_model": null,
+   "behaviour": "soaring_bird",
+   "activity": "diurnal_thermal",
+   "season": null,
+   "scale": [
+    1.0,
+    0.08
+   ],
+   "variants": {
+    "buzzard": 0.6,
+    "dark_kite": 0.1,
+    "vulture_dark": 0.3
+   },
+   "variant_scale": {
+    "vulture_dark": 1.45
+   },
+   "speeds_mps": {
+    "fly": 12.0,
+    "glide": 10.0
+   },
+   "flee": {
+    "person_m": 0,
+    "vehicle_m": 0,
+    "mode": "none"
+   },
+   "flight": {
+    "alt_m": [
+     60,
+     220
+    ],
+    "thermal_radius_m": [
+     22,
+     55
+    ],
+    "always_airborne": true,
+    "wingbeat_hz": 3.3
+   },
+   "herd": {},
+   "taxon": "soaring raptors (Buteo, Milvus, kites; vultures in Africa/S Asia/Americas)",
+   "habitat": {
+    "grassland": 1.0,
+    "pasture": 0.9,
+    "cropland": 0.8,
+    "shrub": 0.8,
+    "bare": 0.6,
+    "forest": 0.4,
+    "wetland": 0.6,
+    "urban_green": 0.2
+   },
+   "thermals": [
+    [
+     -534.29,
+     -522.49,
+     7.12
+    ],
+    [
+     -360.29,
+     -94.49,
+     8.21
+    ],
+    [
+     -141.29,
+     325.51,
+     4.22
+    ],
+    [
+     651.71,
+     -603.49,
+     4.08
+    ]
+   ]
+  },
+  "dog_leashed": {
+   "label_class": "dog",
+   "model": "dog",
+   "fallback_model": null,
+   "behaviour": "leash_dog",
+   "activity": "cathemeral",
+   "season": null,
+   "scale": [
+    1.0,
+    0.18
+   ],
+   "variants": {
+    "tan": 0.25,
+    "black": 0.18,
+    "black_and_tan": 0.17,
+    "white_brown_patched": 0.15,
+    "grey_brindle": 0.1,
+    "cream": 0.15
+   },
+   "variant_scale": {},
+   "speeds_mps": {
+    "walk": 1.3,
+    "trot": 2.6,
+    "run": 5.0
+   },
+   "flee": {
+    "person_m": 0,
+    "vehicle_m": 0,
+    "mode": "none"
+   },
+   "flight": {},
+   "herd": {},
+   "taxon": "domestic dog walked by a pedestrian",
+   "habitat": {},
+   "owner_share": 0.03,
+   "leash": {
+    "length_m": [
+     1.0,
+     2.0
+    ],
+    "side_m": [
+     0.45,
+     0.9
+    ],
+    "wander_hz": 0.07,
+    "sniff_per_min": 1.0
+   }
+  },
+  "cattle": {
+   "label_class": "cattle",
+   "model": "cattle",
+   "fallback_model": null,
+   "behaviour": "herd",
+   "activity": "livestock",
+   "season": null,
+   "scale": [
+    1.0,
+    0.06
+   ],
+   "variants": {
+    "black": 0.25,
+    "brown_red": 0.25,
+    "holstein": 0.25,
+    "charolais": 0.1,
+    "hereford": 0.15
+   },
+   "variant_scale": {},
+   "speeds_mps": {
+    "walk": 1.0,
+    "trot": 2.5,
+    "run": 4.5
+   },
+   "flee": {
+    "person_m": 6.0,
+    "vehicle_m": 10.0,
+    "mode": "run"
+   },
+   "flight": {},
+   "herd": {
+    "spacing_m": [
+     2.0,
+     6.0
+    ],
+    "graze_s": [
+     30,
+     150
+    ],
+    "move_s": [
+     6,
+     25
+    ],
+    "lie_fraction": 0.18
+   },
+   "taxon": "domestic cattle (Bos taurus)",
+   "habitat": {
+    "pasture": 1.0,
+    "grassland": 0.35,
+    "cropland": 0.05,
+    "shrub": 0.15,
+    "wetland": 0.15
+   }
+  },
+  "deer": {
+   "label_class": "deer",
+   "model": "deer",
+   "fallback_model": null,
+   "behaviour": "herd",
+   "activity": "crepuscular",
+   "season": null,
+   "scale": [
+    1.0,
+    0.08
+   ],
+   "variants": {
+    "white_tailed": 0.9,
+    "red_deer": 0.1
+   },
+   "variant_scale": {},
+   "speeds_mps": {
+    "walk": 1.1,
+    "trot": 3.0,
+    "run": 9.0
+   },
+   "flee": {
+    "person_m": 60.0,
+    "vehicle_m": 40.0,
+    "mode": "run"
+   },
+   "flight": {},
+   "herd": {
+    "spacing_m": [
+     2.0,
+     7.0
+    ],
+    "graze_s": [
+     20,
+     90
+    ],
+    "move_s": [
+     6,
+     25
+    ],
+    "lie_fraction": 0.1
+   },
+   "taxon": "deer (Cervus, Odocoileus, Capreolus, Axis spp.)",
+   "habitat": {
+    "forest": 0.7,
+    "grassland": 0.8,
+    "pasture": 0.6,
+    "cropland": 0.5,
+    "shrub": 0.9,
+    "urban_green": 0.15,
+    "wetland": 0.3
+   }
+  },
+  "goose_skein": {
+   "label_class": "bird",
+   "model": "goose",
+   "fallback_model": null,
+   "behaviour": "formation_bird",
+   "activity": "diurnal",
+   "season": null,
+   "scale": [
+    1.0,
+    0.06
+   ],
+   "variants": {
+    "canada": 0.9,
+    "greylag": 0.1
+   },
+   "variant_scale": {},
+   "speeds_mps": {
+    "fly": 17.0,
+    "glide": 15.0
+   },
+   "flee": {
+    "person_m": 0,
+    "vehicle_m": 0,
+    "mode": "none"
+   },
+   "flight": {
+    "alt_m": [
+     60,
+     260
+    ],
+    "transit": true,
+    "always_airborne": true
+   },
+   "herd": {},
+   "taxon": "migrating / commuting geese in V skeins (greylag, Canada, snow geese) crossing at altitude",
+   "habitat": {
+    "building": 1.0,
+    "carriageway": 1.0,
+    "paved": 1.0,
+    "urban_green": 1.0,
+    "pasture": 1.0,
+    "grassland": 1.0,
+    "cropland": 1.0,
+    "shrub": 1.0,
+    "forest": 1.0,
+    "wetland": 1.0,
+    "bare": 1.0,
+    "beach": 1.0,
+    "snow": 1.0,
+    "water_shallow": 1.0,
+    "water_deep": 1.0,
+    "sea": 1.0
+   },
+   "spots": [
+    [
+     324.71,
+     -241.49,
+     4.264,
+     0
+    ],
+    [
+     12.71,
+     -517.49,
+     6.959,
+     0
+    ],
+    [
+     -444.29,
+     -448.49,
+     5.12,
+     0
+    ],
+    [
+     -513.29,
+     142.51,
+     9.686,
+     0
+    ],
+    [
+     256.71,
+     217.51,
+     -1.72,
+     0
+    ],
+    [
+     572.71,
+     -15.49,
+     2.198,
+     0
+    ],
+    [
+     667.71,
+     508.51,
+     -0.472,
+     0
+    ],
+    [
+     374.71,
+     733.51,
+     -0.401,
+     0
+    ],
+    [
+     206.71,
+     262.51,
+     -0.027,
+     0
+    ],
+    [
+     -239.29,
+     -130.49,
+     7.975,
+     0
+    ],
+    [
+     -450.29,
+     525.51,
+     0.406,
+     0
+    ],
+    [
+     -603.29,
+     471.51,
+     7.36,
+     0
+    ],
+    [
+     585.71,
+     -374.49,
+     3.913,
+     0
+    ],
+    [
+     -217.29,
+     540.51,
+     1.867,
+     0
+    ],
+    [
+     535.71,
+     -649.49,
+     4.213,
+     0
+    ],
+    [
+     -687.29,
+     -742.49,
+     9.519,
+     0
+    ],
+    [
+     -143.29,
+     -56.49,
+     4.201,
+     0
+    ],
+    [
+     -277.29,
+     -592.49,
+     7.015,
+     0
+    ],
+    [
+     -126.29,
+     108.51,
+     6.211,
+     0
+    ],
+    [
+     587.71,
+     -111.49,
+     3.36,
+     0
+    ],
+    [
+     694.71,
+     -114.49,
+     2.993,
+     0
+    ],
+    [
+     315.71,
+     693.51,
+     -2.17,
+     0
+    ],
+    [
+     -301.29,
+     -156.49,
+     7.134,
+     0
+    ],
+    [
+     396.71,
+     186.51,
+     2.839,
+     0
+    ],
+    [
+     684.71,
+     317.51,
+     0.496,
+     0
+    ],
+    [
+     -155.29,
+     681.51,
+     -2.275,
+     0
+    ],
+    [
+     351.71,
+     -143.49,
+     4.189,
+     0
+    ],
+    [
+     396.71,
+     -617.49,
+     3.663,
+     0
+    ]
+   ]
+  },
+  "stork": {
+   "label_class": "bird",
+   "model": "stork",
+   "fallback_model": null,
+   "behaviour": "formation_bird",
+   "activity": "diurnal",
+   "season": "summer_visitor",
+   "scale": [
+    1.0,
+    0.05
+   ],
+   "variants": {
+    "sandhill_crane": 1.0
+   },
+   "variant_scale": {},
+   "speeds_mps": {
+    "walk": 0.6,
+    "fly": 13.0,
+    "glide": 12.0
+   },
+   "flee": {
+    "person_m": 40.0,
+    "vehicle_m": 15.0,
+    "mode": "fly"
+   },
+   "flight": {
+    "alt_m": [
+     15,
+     70
+    ],
+    "flight_s": [
+     20,
+     60
+    ],
+    "spontaneous_per_min": 0.01
+   },
+   "herd": {},
+   "taxon": "storks and cranes foraging in fields and wetlands (white stork, common / sandhill crane)",
+   "habitat": {
+    "pasture": 1.0,
+    "wetland": 1.0,
+    "cropland": 0.7,
+    "grassland": 0.6,
+    "water_shallow": 0.4
+   },
+   "spots": [
+    [
+     148.71,
+     -170.49,
+     3.984,
+     0
+    ],
+    [
+     -730.29,
+     -492.49,
+     10.137,
+     0
+    ],
+    [
+     -699.29,
+     -297.49,
+     9.754,
+     0
+    ],
+    [
+     172.71,
+     -498.49,
+     4.858,
+     0
+    ],
+    [
+     95.71,
+     362.51,
+     1.556,
+     0
+    ],
+    [
+     27.71,
+     114.51,
+     2.312,
+     0
+    ],
+    [
+     96.71,
+     258.51,
+     4.068,
+     0
+    ],
+    [
+     195.71,
+     -336.49,
+     4.235,
+     0
+    ],
+    [
+     578.71,
+     -644.49,
+     3.58,
+     0
+    ],
+    [
+     49.71,
+     -104.49,
+     5.54,
+     0
+    ],
+    [
+     -223.29,
+     586.51,
+     2.255,
+     0
+    ],
+    [
+     681.71,
+     449.51,
+     1.191,
+     0
+    ],
+    [
+     84.71,
+     146.51,
+     0.681,
+     0
+    ],
+    [
+     387.71,
+     721.51,
+     -0.778,
+     0
+    ],
+    [
+     -90.29,
+     -48.49,
+     2.272,
+     0
+    ],
+    [
+     20.71,
+     21.51,
+     1.263,
+     0
+    ],
+    [
+     467.71,
+     -350.49,
+     4.179,
+     0
+    ],
+    [
+     -506.29,
+     -418.49,
+     4.768,
+     0
+    ],
+    [
+     407.71,
+     393.51,
+     -0.359,
+     0
+    ],
+    [
+     -678.29,
+     -264.49,
+     10.167,
+     0
+    ],
+    [
+     40.71,
+     -197.49,
+     5.382,
+     0
+    ],
+    [
+     -266.29,
+     239.51,
+     5.328,
+     0
+    ],
+    [
+     5.71,
+     418.51,
+     -0.986,
+     0
+    ],
+    [
+     -380.29,
+     -129.49,
+     7.213,
+     0
+    ],
+    [
+     247.71,
+     718.51,
+     -0.634,
+     0
+    ],
+    [
+     -43.29,
+     -391.49,
+     8.848,
+     0
+    ],
+    [
+     577.71,
+     116.51,
+     1.596,
+     0
+    ],
+    [
+     -605.29,
+     -402.49,
+     9.642,
+     0
+    ]
+   ]
+  },
+  "swallow": {
+   "label_class": "bird",
+   "model": "swallow",
+   "fallback_model": null,
+   "behaviour": "aerial_hawker",
+   "activity": "diurnal",
+   "season": "summer_visitor",
+   "scale": [
+    1.0,
+    0.04
+   ],
+   "variants": {
+    "barn_swallow": 0.55,
+    "tree_swallow": 0.45
+   },
+   "variant_scale": {},
+   "speeds_mps": {
+    "fly": 9.0,
+    "glide": 8.0
+   },
+   "flee": {
+    "person_m": 0,
+    "vehicle_m": 0,
+    "mode": "none"
+   },
+   "flight": {
+    "alt_m": [
+     0.8,
+     12
+    ],
+    "always_airborne": true,
+    "turn_g": 2.5
+   },
+   "herd": {},
+   "taxon": "swallows and martins hawking insects (barn swallow, house martin, tree swallow)",
+   "habitat": {
+    "water_deep": 1.0,
+    "water_shallow": 1.0,
+    "wetland": 1.0,
+    "pasture": 1.0,
+    "grassland": 0.7,
+    "cropland": 0.7,
+    "urban_green": 0.5,
+    "beach": 0.3
+   },
+   "spots": []
+  },
+  "squirrel": {
+   "label_class": "squirrel",
+   "model": "squirrel",
+   "fallback_model": null,
+   "behaviour": "solitary_small",
+   "activity": "diurnal",
+   "season": null,
+   "scale": [
+    1.0,
+    0.07
+   ],
+   "variants": {
+    "grey": 0.65,
+    "fox": 0.25,
+    "black": 0.1
+   },
+   "variant_scale": {},
+   "speeds_mps": {
+    "walk": 0.3,
+    "trot": 2.5,
+    "run": 4.0
+   },
+   "flee": {
+    "person_m": 3.0,
+    "vehicle_m": 4.0,
+    "mode": "run"
+   },
+   "flight": {},
+   "herd": {},
+   "taxon": "tree squirrels in parks, gardens and woodland (grey, red, fox squirrels)",
+   "habitat": {
+    "urban_green": 1.0,
+    "forest": 0.6,
+    "shrub": 0.3,
+    "paved": 0.1
+   }
+  }
+ },
+ "groups": [
+  {
+   "home": [
+    -10.29,
+    -669.49
+   ],
+   "size": 30,
+   "patch_area_m2": 1796725.0,
+   "suitability": 0.8,
+   "id": "sparrow_00",
+   "species": "sparrow",
+   "activity_rank": 0.099106
+  },
+  {
+   "home": [
+    -191.29,
+    -517.49
+   ],
+   "size": 18,
+   "patch_area_m2": 1796725.0,
+   "suitability": 0.8,
+   "id": "sparrow_01",
+   "species": "sparrow",
+   "activity_rank": 0.893448
+  },
+  {
+   "home": [
+    505.71,
+    364.51
+   ],
+   "size": 11,
+   "patch_area_m2": 1796725.0,
+   "suitability": 0.8,
+   "id": "sparrow_02",
+   "species": "sparrow",
+   "activity_rank": 0.76204
+  },
+  {
+   "home": [
+    -405.29,
+    -256.49
+   ],
+   "size": 6,
+   "patch_area_m2": 1796725.0,
+   "suitability": 0.8,
+   "id": "sparrow_03",
+   "species": "sparrow",
+   "activity_rank": 0.371585
+  },
+  {
+   "home": [
+    668.71,
+    -332.49
+   ],
+   "size": 19,
+   "patch_area_m2": 1796725.0,
+   "suitability": 0.8,
+   "id": "sparrow_04",
+   "species": "sparrow",
+   "activity_rank": 0.813857
+  },
+  {
+   "home": [
+    -119.29,
+    244.51
+   ],
+   "size": 19,
+   "patch_area_m2": 1796725.0,
+   "suitability": 0.8,
+   "id": "sparrow_05",
+   "species": "sparrow",
+   "activity_rank": 0.017463
+  },
+  {
+   "home": [
+    29.71,
+    103.51
+   ],
+   "size": 12,
+   "patch_area_m2": 1796725.0,
+   "suitability": 0.8,
+   "id": "sparrow_06",
+   "species": "sparrow",
+   "activity_rank": 0.173922
+  },
+  {
+   "home": [
+    274.71,
+    -301.49
+   ],
+   "size": 12,
+   "patch_area_m2": 1796725.0,
+   "suitability": 0.8,
+   "id": "sparrow_07",
+   "species": "sparrow",
+   "activity_rank": 0.178863
+  },
+  {
+   "home": [
+    465.71,
+    550.51
+   ],
+   "size": 3,
+   "patch_area_m2": 1796725.0,
+   "suitability": 1.0,
+   "id": "crow_00",
+   "species": "crow",
+   "activity_rank": 0.325138
+  },
+  {
+   "home": [
+    280.71,
+    -546.49
+   ],
+   "size": 2,
+   "patch_area_m2": 1796725.0,
+   "suitability": 1.0,
+   "id": "crow_01",
+   "species": "crow",
+   "activity_rank": 0.932136
+  },
+  {
+   "home": [
+    192.71,
+    689.51
+   ],
+   "size": 3,
+   "patch_area_m2": 1796725.0,
+   "suitability": 1.0,
+   "id": "crow_02",
+   "species": "crow",
+   "activity_rank": 0.566489
+  },
+  {
+   "home": [
+    260.71,
+    -480.49
+   ],
+   "size": 1,
+   "patch_area_m2": 1796725.0,
+   "suitability": 1.0,
+   "id": "crow_03",
+   "species": "crow",
+   "activity_rank": 0.38465
+  },
+  {
+   "home": [
+    119.71,
+    489.51
+   ],
+   "size": 8,
+   "patch_area_m2": 1796725.0,
+   "suitability": 1.0,
+   "id": "crow_04",
+   "species": "crow",
+   "activity_rank": 0.380963
+  },
+  {
+   "home": [
+    54.71,
+    -730.49
+   ],
+   "size": 3,
+   "patch_area_m2": 1796725.0,
+   "suitability": 1.0,
+   "id": "crow_05",
+   "species": "crow",
+   "activity_rank": 0.771056
+  },
+  {
+   "home": [
+    -318.29,
+    -6.49
+   ],
+   "size": 2,
+   "patch_area_m2": 1796725.0,
+   "suitability": 1.0,
+   "id": "crow_06",
+   "species": "crow",
+   "activity_rank": 0.041469
+  },
+  {
+   "home": [
+    186.71,
+    -9.49
+   ],
+   "size": 8,
+   "patch_area_m2": 1796725.0,
+   "suitability": 1.0,
+   "id": "crow_07",
+   "species": "crow",
+   "activity_rank": 0.853422
+  },
+  {
+   "home": [
+    -378.29,
+    498.51
+   ],
+   "size": 2,
+   "patch_area_m2": 1927187.0,
+   "suitability": 0.8,
+   "id": "raptor_00",
+   "species": "raptor",
+   "activity_rank": 0.73626
+  },
+  {
+   "home": [
+    663.71,
+    -293.49
+   ],
+   "size": 2,
+   "patch_area_m2": 1927187.0,
+   "suitability": 0.8,
+   "id": "raptor_01",
+   "species": "raptor",
+   "activity_rank": 0.306267
+  },
+  {
+   "home": [
+    331.71,
+    373.51
+   ],
+   "size": 2,
+   "patch_area_m2": 1927187.0,
+   "suitability": 0.8,
+   "id": "raptor_02",
+   "species": "raptor",
+   "activity_rank": 0.884367
+  },
+  {
+   "home": [
+    -391.29,
+    -271.49
+   ],
+   "size": 13,
+   "patch_area_m2": 2100931.0,
+   "suitability": 0.05,
+   "id": "cattle_00",
+   "species": "cattle",
+   "activity_rank": 0.931413
+  },
+  {
+   "home": [
+    10.71,
+    687.51
+   ],
+   "size": 16,
+   "patch_area_m2": 2100931.0,
+   "suitability": 0.05,
+   "id": "cattle_01",
+   "species": "cattle",
+   "activity_rank": 0.388058
+  },
+  {
+   "home": [
+    -399.29,
+    684.51
+   ],
+   "size": 19,
+   "patch_area_m2": 922.0,
+   "suitability": 1.0,
+   "id": "cattle_02",
+   "species": "cattle",
+   "activity_rank": 0.955366
+  },
+  {
+   "home": [
+    -165.29,
+    322.51
+   ],
+   "size": 1,
+   "patch_area_m2": 1920171.0,
+   "suitability": 0.125,
+   "id": "deer_00",
+   "species": "deer",
+   "activity_rank": 0.558828
+  },
+  {
+   "home": [
+    208.71,
+    -208.49
+   ],
+   "size": 7,
+   "patch_area_m2": 1920171.0,
+   "suitability": 0.5,
+   "id": "deer_01",
+   "species": "deer",
+   "activity_rank": 0.337436
+  },
+  {
+   "home": [
+    662.71,
+    574.51
+   ],
+   "size": 7,
+   "patch_area_m2": 1920171.0,
+   "suitability": 0.7,
+   "id": "deer_02",
+   "species": "deer",
+   "activity_rank": 0.926928
+  },
+  {
+   "home": [
+    -444.29,
+    -721.49
+   ],
+   "size": 17,
+   "patch_area_m2": 2210803.0,
+   "suitability": 1.0,
+   "id": "goose_skein_00",
+   "species": "goose_skein",
+   "activity_rank": 0.697674
+  },
+  {
+   "home": [
+    378.71,
+    -553.49
+   ],
+   "size": 8,
+   "patch_area_m2": 1783324.0,
+   "suitability": 0.7,
+   "id": "stork_00",
+   "species": "stork",
+   "activity_rank": 0.248504
+  },
+  {
+   "home": [
+    203.71,
+    287.51
+   ],
+   "size": 4,
+   "patch_area_m2": 1783324.0,
+   "suitability": 0.7,
+   "id": "stork_01",
+   "species": "stork",
+   "activity_rank": 0.369748
+  },
+  {
+   "home": [
+    -408.29,
+    314.51
+   ],
+   "size": 6,
+   "patch_area_m2": 1783324.0,
+   "suitability": 0.7,
+   "id": "swallow_00",
+   "species": "swallow",
+   "activity_rank": 0.76205
+  },
+  {
+   "home": [
+    -499.29,
+    354.51
+   ],
+   "size": 6,
+   "patch_area_m2": 1783324.0,
+   "suitability": 0.7,
+   "id": "swallow_01",
+   "species": "swallow",
+   "activity_rank": 0.27563
+  },
+  {
+   "home": [
+    -362.29,
+    422.51
+   ],
+   "size": 7,
+   "patch_area_m2": 1783324.0,
+   "suitability": 0.7,
+   "id": "swallow_02",
+   "species": "swallow",
+   "activity_rank": 0.681863
+  },
+  {
+   "home": [
+    173.71,
+    135.51
+   ],
+   "size": 1,
+   "patch_area_m2": 69889.0,
+   "suitability": 0.6,
+   "id": "squirrel_00",
+   "species": "squirrel",
+   "activity_rank": 0.728393
+  },
+  {
+   "home": [
+    664.71,
+    650.51
+   ],
+   "size": 1,
+   "patch_area_m2": 24245.0,
+   "suitability": 0.6,
+   "id": "squirrel_01",
+   "species": "squirrel",
+   "activity_rank": 0.752934
+  },
+  {
+   "home": [
+    176.71,
+    394.51
+   ],
+   "size": 1,
+   "patch_area_m2": 69889.0,
+   "suitability": 0.6,
+   "id": "squirrel_02",
+   "species": "squirrel",
+   "activity_rank": 0.920676
+  },
+  {
+   "home": [
+    -474.29,
+    554.51
+   ],
+   "size": 1,
+   "patch_area_m2": 9362.0,
+   "suitability": 0.6,
+   "id": "squirrel_03",
+   "species": "squirrel",
+   "activity_rank": 0.265403
+  },
+  {
+   "home": [
+    -116.29,
+    -294.49
+   ],
+   "size": 1,
+   "patch_area_m2": 13600.0,
+   "suitability": 0.6,
+   "id": "squirrel_04",
+   "species": "squirrel",
+   "activity_rank": 0.950536
+  }
+ ],
+ "decisions": {
+  "pigeon": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.0,
+   "suitable_km2": 0.0,
+   "regional_weight": 1.0
+  },
+  "sparrow": {
+   "present": true,
+   "reason": "in range",
+   "groups": 8,
+   "expected": 18.867,
+   "suitable_km2": 1.5723,
+   "regional_weight": 1.0
+  },
+  "gull": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.0,
+   "suitable_km2": 0.0,
+   "regional_weight": 1.0
+  },
+  "crow": {
+   "present": true,
+   "reason": "in range",
+   "groups": 8,
+   "expected": 11.832,
+   "suitable_km2": 1.972,
+   "regional_weight": 1.0
+  },
+  "raptor": {
+   "present": true,
+   "reason": "in range",
+   "groups": 3,
+   "expected": 2.708,
+   "suitable_km2": 1.6925,
+   "regional_weight": 1.0
+  },
+  "duck": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.0,
+   "suitable_km2": 0.0,
+   "regional_weight": 1.0
+  },
+  "heron": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.0,
+   "suitable_km2": 0.0,
+   "regional_weight": 1.0
+  },
+  "dog_leashed": {
+   "present": true,
+   "reason": "leashed dogs follow crowd pedestrians (owner_share)",
+   "owner_share": 0.03
+  },
+  "dog_free": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "cat": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.0,
+   "suitable_km2": 0.0,
+   "regional_weight": 1.0
+  },
+  "cattle": {
+   "present": true,
+   "reason": "in range",
+   "groups": 3,
+   "expected": 0.956,
+   "suitable_km2": 0.2276,
+   "regional_weight": 1.2
+  },
+  "cattle_urban": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "sheep": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.14,
+   "suitable_km2": 0.1404,
+   "regional_weight": 0.4
+  },
+  "goat": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "horse": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.224,
+   "suitable_km2": 0.133,
+   "regional_weight": 1.2
+  },
+  "camel": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "water_buffalo": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "deer": {
+   "present": true,
+   "reason": "in range",
+   "groups": 3,
+   "expected": 2.078,
+   "suitable_km2": 0.8314,
+   "regional_weight": 1.0
+  },
+  "reindeer": {
+   "present": false,
+   "reason": "climate Dfa not in range"
+  },
+  "antelope": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "zebra": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "giraffe": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "elephant": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "kangaroo": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "monkey": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "wildebeest": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "goose": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.0,
+   "suitable_km2": 0.0,
+   "regional_weight": 1.0
+  },
+  "goose_skein": {
+   "present": true,
+   "reason": "in range",
+   "groups": 1,
+   "expected": 1.99,
+   "suitable_km2": 2.2108,
+   "regional_weight": 1.0
+  },
+  "crane_skein": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.332,
+   "suitable_km2": 2.2108,
+   "regional_weight": 1.0
+  },
+  "stork": {
+   "present": true,
+   "reason": "in range",
+   "groups": 2,
+   "expected": 2.839,
+   "suitable_km2": 1.4195,
+   "regional_weight": 1.0
+  },
+  "swallow": {
+   "present": true,
+   "reason": "in range",
+   "groups": 3,
+   "expected": 14.231,
+   "suitable_km2": 1.4231,
+   "regional_weight": 1.0
+  },
+  "swift": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.0,
+   "suitable_km2": 0.0,
+   "regional_weight": 1.0
+  },
+  "starling_murmuration": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.069,
+   "suitable_km2": 0.1376,
+   "regional_weight": 1.0
+  },
+  "vulture": {
+   "present": false,
+   "reason": "no suitable habitat sampled",
+   "groups": 0,
+   "expected": 0.903,
+   "suitable_km2": 1.1284,
+   "regional_weight": 1.0
+  },
+  "chicken": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "donkey": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "pig": {
+   "present": false,
+   "reason": "outside range"
+  },
+  "squirrel": {
+   "present": true,
+   "reason": "in range",
+   "groups": 5,
+   "expected": 4.058,
+   "suitable_km2": 0.1014,
+   "regional_weight": 1.0
+  }
+ },
+ "limitations": [
+  "Presence and counts are regional/habitat priors, not surveys; group counts are Poisson draws.",
+  "Birds land on ground, water, flat roofs (view focus), tree crowns and mapped / inferred utility wires; no facade ledges.",
+  "Habitat raster at 1 m from OSM tags, GroundClassV3, WorldCover; unmapped fences/walls are not barriers.",
+  "Leashed dogs follow crowd pedestrians (needs a crowd layer); free-roaming dogs and other animals avoid carriageways entirely."
+ ]
+}

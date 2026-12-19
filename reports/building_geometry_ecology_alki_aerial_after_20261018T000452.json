@@ -1,0 +1,79 @@
+{
+  "process_id": 42384,
+  "exit_code": 0,
+  "runs": [
+    "Saved\\Runs\\20261018T000545_4A5CE9E1"
+  ],
+  "log": "Saved\\Logs\\dataset_ecology_alki_20261018T000528_594184.log",
+  "command": [
+    "C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor.exe",
+    "TruthTracks.uproject",
+    "/Game/Maps/TruthTracks",
+    "-game",
+    "-windowed",
+    "-ResX=960",
+    "-ResY=600",
+    "-unattended",
+    "-nosplash",
+    "-nosound",
+    "-TTDatasetTest",
+    "-TTView=7",
+    "-TTCount=0",
+    "-TTDuration=0.25",
+    "-TTImageWidth=1280",
+    "-TTImageHeight=720",
+    "-TTImageFPS=24",
+    "-TTTemporalSamples=8",
+    "-TTExposureS=0.005",
+    "-TTScene=Saved/Diagnostics/building_diversity_geometry_v5_final/ecology_alki.json",
+    "-abslog=Saved/Logs/dataset_ecology_alki_20261018T000528_594184.log",
+    "-noxgeshadercompile",
+    "-TTUtc=2026-06-21T19:00:00Z",
+    "-TTISO=50.0",
+    "-TTAperture=11.0",
+    "-TTFocalMm=35.0",
+    "-TTFocusM=120.3146292019387",
+    "-TTTreeRootAudit",
+    "-TTCameraPath=Saved/Diagnostics/building_geometry_pair_views_20261018T000452/ecology_alki_aerial.json",
+    "-TTStaticWater",
+    "-TTAircraftPaint=Source",
+    "-TTCloudPreset=1",
+    "-TTCloudQuality=1"
+  ],
+  "passed": true,
+  "fog_solar_shader_profile": {
+    "version": "truthtracks_fog_solar_profile_descriptor_v1",
+    "enabled": false,
+    "requested_profile": 0,
+    "actual_profile": 0,
+    "native_startup_verified": false,
+    "radiometry_verified": false,
+    "scope": "No opt-in requested and no native activation marker; default renderer retained."
+  },
+  "stable_sampling_audit": {
+    "passed": true,
+    "output_samples": 48,
+    "non_output_view_calls": 1,
+    "scope": "Actual final view-family shader and output indices for exported samples"
+  },
+  "render_resource_warnings": [],
+  "render_material_warnings": [],
+  "render_integrity_passed": true,
+  "storage_maintenance": {
+    "passed": true,
+    "root": "$TT_WORK_ROOT\\Saved\\Runs",
+    "cache": "$TT_WORK_ROOT\\Saved\\RunSnapshots",
+    "files": [
+      {
+        "file": "$TT_WORK_ROOT\\Saved\\Runs\\20261018T000545_4A5CE9E1\\scene.json",
+        "sha256": "bda107bbd84419b6ee19c2ce78d868dfb583cb0e136ad1c7be0f1a3a2f7a6fd8",
+        "bytes": 89898247,
+        "shared": true,
+        "already_shared": false
+      }
+    ],
+    "logical_snapshot_bytes": 89898247,
+    "duplicate_bytes_relinked": 0,
+    "scope": "Only byte-identical immutable scene/catalog/profile snapshots share read-only storage. All frames,tracks,manifests and recordings retained."
+  }
+}

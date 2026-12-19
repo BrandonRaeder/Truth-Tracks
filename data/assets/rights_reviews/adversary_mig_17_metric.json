@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_mig_17",
+  "source_mesh_grant": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+  "primary_reference": {
+    "url": "https://tetonaviation.com/mig-17",
+    "evidence": {
+      "file": "Saved/AssetReview/adversary_evidence/mig17_operator.html",
+      "sha256": "4895351ace7ea0f323d674507a8449aa2e6c9bb47156324c864786e95428f446"
+    }
+  },
+  "target_span_m": 9.6266,
+  "target_length_m": 11.3538,
+  "reference_objects": [
+    "mig_17"
+  ],
+  "reference_definition": "Teton Aviation operator MiG-17: span31ft7in,length37ft3in. Source family proxy fitted to this operator envelope; exact source subtype/probe definition not verified. Other museum published lengths differ; no manufacturer CAD claim.",
+  "authoring": {
+    "file": "reports/adversary_mig_17_metric_authoring.json",
+    "sha256": "d478fc2e0bd4195b5d76f5d1749c9796aa6bebfa23b34608bbb1e91db8a95e90"
+  },
+  "limitations": [
+    "Family/reference-envelope approximation,not a certified manufacturer digital twin or exact source serial identification.",
+    "Ground height,CG,mass properties,engine/aero behavior and cockpit detail remain unmeasured. Source proxy geometry is low polygon.",
+    "Forward source fit is recorded separately from the uniform SI scale. Public reference values can differ by variant/probe/gear definition."
+  ]
+}

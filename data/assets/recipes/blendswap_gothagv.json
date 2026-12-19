@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_GothaGV",
+  "title": "Gotha G. V (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/legacy_migration_8848ddbe815e3ea1444d/derived.blend",
+    "sha256": "eb9447f9abffbb6324b5ca0e98eb37ce73eb751b6e5731ffa5728a67cd085b0c"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/extracted/Gotha-G-V/GV.blend",
+    "archive_entry": "Gotha-G-V/GV.blend",
+    "bytes": 10739224,
+    "sha256": "8848ddbe815e3ea1444d7cf587bd6e4e8d469b609549bcc777705da56e69f10f"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/70457",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "09efd0ca65951f499545955a00ed909d966a55e85a8940b754826ad103be4b4a"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/extracted/Gotha-G-V/Read-Me.txt",
+        "sha256": "b7e56d184c5215cad296cce0dc357cc322f366664a9431b21505d76b46f41077"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_gothagv.json",
+        "sha256": "8095bfaf9203312dabde0b374b737da06c26e68efd38b1971194f497e542bd28"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 23.4696,
+      "length": 12.4968
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://flyingmachines.ru/Site2/Crafts/Craft30020.htm ; original Flight14Nov1918 reprint of Ministry of Munitions technical report: maximum span77ft,overall length41ft,area985sqft,two260hp engines. Source monoplane-tail GV family geometry; exact captured subtype unverified. Height unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronDB",
+        "aileronDH",
+        "aileronGB",
+        "aileronGH",
+        "ailes2",
+        "ailesB",
+        "ailesH",
+        "axesprof",
+        "bomb",
+        "bomb.001",
+        "bomb.002",
+        "bomb.003",
+        "bomb.004",
+        "bomb.005",
+        "bomb.006",
+        "bosse",
+        "cables",
+        "cablescontrole",
+        "contour",
+        "cuve",
+        "direction",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "intvitres",
+        "montants",
+        "patte",
+        "profondeur",
+        "reservoir",
+        "rouesD",
+        "rouesG",
+        "seat",
+        "structure",
+        "supportbombes",
+        "supportcables",
+        "supports",
+        "tiges",
+        "trous",
+        "trous.002",
+        "vitre.006"
+      ]
+    },
+    {
+      "role": "PropellerD",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -1.7292349934577942,
+        2.1547011137008667,
+        0.2354385107755661
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+    },
+    {
+      "role": "PropellerG",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -1.7241529822349548,
+        -2.154698967933655,
+        0.2354385107755661
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/27dc9e7aa8656924aab1/legacy_migration_8848ddbe815e3ea1444d/Textures/fee56e4c767cbe28381a.png",
+        "sha256": "fee56e4c767cbe28381adc0ecddafeef58d3fbefda6328eb8f8adcf0e466e435"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_3": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_15": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_17": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "rouesD": "TT_Original_Rubber",
+    "rouesG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed landing gear and propellers retained.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

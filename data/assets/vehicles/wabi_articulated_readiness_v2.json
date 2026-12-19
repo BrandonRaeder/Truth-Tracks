@@ -1,0 +1,758 @@
+{
+  "schema_version": 1,
+  "snapshot_utc": "2026-10-17T23:53:49.340922+00:00",
+  "asset_id": "WabiBicycleRuntimeV1",
+  "parent_static_model_id": "Ground_WabiLightningSE",
+  "scope": "Separate optional articulated visual pack. No ordinary ground catalog entry or static source/import proof is modified.",
+  "credits_json": {
+    "file": "data/assets/vehicles/WabiBicycleRuntimeV1_credits.json",
+    "sha256": "7bdcc8d3b52d03cc5051881a6bc7671aef2f66b0fb2fb44cb07e33e34da15b7a",
+    "bytes": 4754
+  },
+  "credits_text": {
+    "file": "data/assets/vehicles/WabiBicycleRuntimeV1_credits.txt",
+    "sha256": "b7a18e019ac840deeb5d455737faa797962c1c9f6af143a226baa86f01ae8429",
+    "bytes": 1460
+  },
+  "source_grant": {
+    "title": "Wabi Lightning SE",
+    "author": "semyonfilippov",
+    "source_url": "http://www.blendswap.com/blends/view/89932",
+    "license_id": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "competing_notice_files": [],
+    "license_evidence_files": [
+      "89932 - LICENSE.html"
+    ],
+    "status": "source_grant_observed_component_review_pending",
+    "user_reported_license_family": "CC0 or CC-BY; source-level evidence recorded separately",
+    "evidence": [
+      {
+        "file": "data/assets/source_catalogs/ground_vehicles_20261017/notices/a43fe2ebd108c6c1ea1c/43e98be4a222a037_89932 - LICENSE.html.txt",
+        "sha256": "43e98be4a222a0371a0d43075640bb640d6e0f2efc89e56ca2d822e21707bf54"
+      },
+      {
+        "file": "data/assets/source_catalogs/ground_vehicles_20261017/metadata_records/asset_20657_249f6d6a0bb7f713.json",
+        "sha256": "249f6d6a0bb7f713e3472b86b75dedc464e660fc17731df2a53f7224c22f1621"
+      },
+      {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/wabi_assembly/assembly_review.json",
+        "sha256": "7f8efb07f60dc841af3109dd1d6987585abc8cde270c1fc99c2fc6137c8387f0",
+        "bytes": 616567
+      },
+      {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/wabi_library_closure.json",
+        "sha256": "1f0a4acc8460c3379707384a53610891fb60e480a5940e1be2dcd59a736b6a5c",
+        "bytes": 15485
+      },
+      {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_articulated_v1/partition_proof.json",
+        "sha256": "822becd27ac05f7d675b68226e95958a8d8f1c5cb9219d1a039a47603864953c",
+        "bytes": 69459
+      },
+      {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_articulated_v1/prepared/WabiArticulationV1/unreal_review.json",
+        "sha256": "faa693a878da4b23aa9c2f6e9778d1fb7b6af80762630cecb3d231d016c32e79",
+        "bytes": 145495
+      },
+      {
+        "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_articulated_v1/actual_fbx_equivalence.json",
+        "sha256": "7620157a481d4b62335f5a898c457ee8a25fe205ea08aecf4992487fcf3b318c",
+        "bytes": 907
+      }
+    ],
+    "conflicting_terms": [],
+    "third_party_rights_pending": false,
+    "notice": "Retain this asset-specific grant and attribution with derived asset packs. Embedded publisher scripts, studio backdrops and unrelated scene assets are excluded from the conversion selection.",
+    "review_scope": "Packaged grant plus embedded texts and API metadata/file correspondence where available. No conflicting retained-component terms found for eligible rows; uploader ownership is not independently warranted."
+  },
+  "license_version_observations": [
+    {
+      "license_id": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "basis": "Packaged license header and immutable preparation/import metadata."
+    },
+    {
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "basis": "Uploader description in the same packaged notice and current recorded primary API metadata."
+    }
+  ],
+  "license_version_note": "Both observed notices are retained. Preparation is recorded as CC-BY-3.0; current uploader declaration says CC-BY-4.0. This receipt does not relabel the immutable upstream/preparation records or resolve rights beyond the observed grants.",
+  "selected_components": [
+    "Crank",
+    "Frame",
+    "FrontWheel",
+    "LeftPedal",
+    "RearWheel",
+    "RightPedal"
+  ],
+  "selection_evidence": [
+    {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/admission_basis.json",
+      "sha256": "d102dab0ca06b63592a441d0b7cf713a16730c07b5ed8c6dfbd6b4bf55c0e7e0",
+      "bytes": 2285
+    },
+    {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_articulated_v1/partition_proof.json",
+      "sha256": "822becd27ac05f7d675b68226e95958a8d8f1c5cb9219d1a039a47603864953c",
+      "bytes": 69459
+    },
+    {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_articulated_v1/actual_fbx_equivalence.json",
+      "sha256": "7620157a481d4b62335f5a898c457ee8a25fe205ea08aecf4992487fcf3b318c",
+      "bytes": 907
+    }
+  ],
+  "prepared_manifest": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/manifest.json",
+    "sha256": "3d4239de0babf6a8bc8858105c9f7d42867582c28920f3fc11c156c1110e6b0c",
+    "bytes": 75912
+  },
+  "recipe": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/recipe.json",
+    "sha256": "87a54223b6f9f89bc3ba72d573ae1118dde6e4ae8ea219a09403612cc335b165",
+    "bytes": 30410
+  },
+  "source_rest_parts": {
+    "Frame": {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/WabiBicycleRuntimeV1_Frame.fbx",
+      "sha256": "67082c7283d08db9bc259d550b21f5f760384f6b895570ed76d3823df81bea6a",
+      "bytes": 2814524
+    },
+    "FrontWheel": {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/WabiBicycleRuntimeV1_FrontWheel.fbx",
+      "sha256": "3c742cfe568d9ec0dc4b01eb37645903310d531b60ccc3d94ab404e24bcd5cb2",
+      "bytes": 769004
+    },
+    "RearWheel": {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/WabiBicycleRuntimeV1_RearWheel.fbx",
+      "sha256": "b01396493e11d0e4e093b8817b269d850d1b3e5778b5da204abde713e7d95b54",
+      "bytes": 1057116
+    },
+    "Crank": {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/WabiBicycleRuntimeV1_Crank.fbx",
+      "sha256": "f1321b54c992a28e7151cccdf116d57f5066deea9e92b13c4d507c21510a823d",
+      "bytes": 515308
+    },
+    "LeftPedal": {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/WabiBicycleRuntimeV1_LeftPedal.fbx",
+      "sha256": "72b8a42cc8fc265bfef58aa9e9bcb77f7c4fa3cb9bbdf53e47b56819a17a7135",
+      "bytes": 120908
+    },
+    "RightPedal": {
+      "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/WabiBicycleRuntimeV1_RightPedal.fbx",
+      "sha256": "031ea018f780c28029c9013b7ee4e7f95803b1f91c56b2732b8fdc4640246ae6",
+      "bytes": 119756
+    }
+  },
+  "native_import": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/native_import_report_v1.json",
+    "sha256": "494126de0d4223337f5360720e78bb4b24fb7d531d6bfb78f7ed46e5e0b42ffa",
+    "bytes": 1184
+  },
+  "imported_manifest": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/unreal_fleet.json",
+    "sha256": "27196eff6236ca485e189d2b001da76ec7f3c4ce940a7165ed8d8eae2ecfea1c",
+    "bytes": 147502
+  },
+  "actual_package_snapshots": [
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M0_37f46e2bb482eee4.M_WabiArticulationV1_M0_37f46e2bb482eee4",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M0_37f46e2bb482eee4.uasset",
+      "sha256": "4e60cd8b2fdb5caff86918ca94a25e92b65f9469b6ac2889479cbd036f0e806b",
+      "bytes": 6031
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M10_fa3b4ba2c7ad6771.M_WabiArticulationV1_M10_fa3b4ba2c7ad6771",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M10_fa3b4ba2c7ad6771.uasset",
+      "sha256": "6b76c262627393806863b7ffe5b389bfe6a42c7cc85eb0045c1c5b979a0d6325",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M11_081762a49d63f2c5.M_WabiArticulationV1_M11_081762a49d63f2c5",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M11_081762a49d63f2c5.uasset",
+      "sha256": "2aa597808684560a3c95ca42d050891b355a4795280bb6b8f433a38e47d2f7c9",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M12_aa952509936e28ff.M_WabiArticulationV1_M12_aa952509936e28ff",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M12_aa952509936e28ff.uasset",
+      "sha256": "f8252222ec6cef175ea6ce7735d49bc44ae6ac0dcf47b7f3c156ac0e01d91dd7",
+      "bytes": 6036
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M13_c6e1decb454db343.M_WabiArticulationV1_M13_c6e1decb454db343",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M13_c6e1decb454db343.uasset",
+      "sha256": "403727c4bdd35edf14c6f045a34c449de40a93b8ed763b4c29ac2246e36ed697",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M14_f3081ba9661d4d6e.M_WabiArticulationV1_M14_f3081ba9661d4d6e",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M14_f3081ba9661d4d6e.uasset",
+      "sha256": "f15b8b5b6c4c5b680fd11b43668e0c554f29287a64abc9add0a4c7dafdc49d90",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M15_c3c0d345918a1393.M_WabiArticulationV1_M15_c3c0d345918a1393",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M15_c3c0d345918a1393.uasset",
+      "sha256": "4f6d4258db047d8b781a40ee23118aba592ec7c5acf920f643df6fd4160cffb4",
+      "bytes": 6036
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M16_6e58051946420619.M_WabiArticulationV1_M16_6e58051946420619",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M16_6e58051946420619.uasset",
+      "sha256": "6f89e5c4ad9ed6f7d296b57219e97796788fa9ae3c8321873b0b139b55e575d4",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M17_034e4f9dc18896af.M_WabiArticulationV1_M17_034e4f9dc18896af",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M17_034e4f9dc18896af.uasset",
+      "sha256": "57ebe54bf6109ad526994985babd14304355fe4c0d6acfe1d494dc68ae4abfee",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M18_085ef78c842046d3.M_WabiArticulationV1_M18_085ef78c842046d3",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M18_085ef78c842046d3.uasset",
+      "sha256": "cd8ba492b97e0b766a58cec196a383b25e889c5c113fe7ea94b2f84d1f9f0ed5",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M19_e4ba7799df87c8b0.M_WabiArticulationV1_M19_e4ba7799df87c8b0",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M19_e4ba7799df87c8b0.uasset",
+      "sha256": "1db2c4ffdab7f08bfe38113323f3e2573657c48dba11349e8b757ce814a3c34d",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M1_a551752b2862e0a4.M_WabiArticulationV1_M1_a551752b2862e0a4",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M1_a551752b2862e0a4.uasset",
+      "sha256": "5031ec74ab347dc594edeeff43737cf434ccd40c72c0fa23a1dd10434c3afc5d",
+      "bytes": 6073
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M20_7ebade89bb011288.M_WabiArticulationV1_M20_7ebade89bb011288",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M20_7ebade89bb011288.uasset",
+      "sha256": "e6e469138a206e7ce8c94c44dbf198d47f7198dc7d043bda95ee2566cd261da4",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M21_5f67a0b0b004ce70.M_WabiArticulationV1_M21_5f67a0b0b004ce70",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M21_5f67a0b0b004ce70.uasset",
+      "sha256": "01b341ea1cc206f6dc474deeafd75a7e127833f75ff59676a17264c8aedee3fd",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M22_fa5b42ceb4b2f337.M_WabiArticulationV1_M22_fa5b42ceb4b2f337",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M22_fa5b42ceb4b2f337.uasset",
+      "sha256": "60c636480225d07bc18f32e6587077f1c29eccab1153b23c65bdc85599665c44",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M23_d4aced6dff66bdfa.M_WabiArticulationV1_M23_d4aced6dff66bdfa",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M23_d4aced6dff66bdfa.uasset",
+      "sha256": "80017bdfb39fcc59e7b0e928e80d2cf424fb9266925be904fb8b63ccbd32b879",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M24_7ebade89bb011288.M_WabiArticulationV1_M24_7ebade89bb011288",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M24_7ebade89bb011288.uasset",
+      "sha256": "0e4655a3baaf3ec251ba4c25ba736d7f5c3db64b87121677cea7bb5e15fda496",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M25_f3081ba9661d4d6e.M_WabiArticulationV1_M25_f3081ba9661d4d6e",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M25_f3081ba9661d4d6e.uasset",
+      "sha256": "f2160e1ede122a1963328c50bc739e0668a2575163d5a8f7ce5389566ff4bb95",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M26_ed7373211ffa40b4.M_WabiArticulationV1_M26_ed7373211ffa40b4",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M26_ed7373211ffa40b4.uasset",
+      "sha256": "36b6b0da9db5d432be753592bafe024d7cdefe4e4dd0e56f87dc7d9e89c2a5fb",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M27_763fde49bbd1fa98.M_WabiArticulationV1_M27_763fde49bbd1fa98",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M27_763fde49bbd1fa98.uasset",
+      "sha256": "661b177dd8a91f4d8cf75db32e98880691bb7ab2a8ddd3913b223605e87e78e8",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M28_3e573d288272b829.M_WabiArticulationV1_M28_3e573d288272b829",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M28_3e573d288272b829.uasset",
+      "sha256": "e22d03c5abff13c53dd70953c7bc2cb316b22017e4d09cffb8cab303a27a322c",
+      "bytes": 6036
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M29_fc391b08c8d5734b.M_WabiArticulationV1_M29_fc391b08c8d5734b",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M29_fc391b08c8d5734b.uasset",
+      "sha256": "8d678a69631433fac4b5287a304bce23bddf131eb5dc224adc50ef9faad41c41",
+      "bytes": 6036
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M2_37f46e2bb482eee4.M_WabiArticulationV1_M2_37f46e2bb482eee4",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M2_37f46e2bb482eee4.uasset",
+      "sha256": "102599766d9217cecd08118416010608b487a7e0a49149bf76c67cce691c9506",
+      "bytes": 6031
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M30_7ebade89bb011288.M_WabiArticulationV1_M30_7ebade89bb011288",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M30_7ebade89bb011288.uasset",
+      "sha256": "a9168b305ab593a81aebf10a498b2ee21fe4d83f460edd14ad1e28ed6ae8f92d",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M31_58be0f5bca528c99.M_WabiArticulationV1_M31_58be0f5bca528c99",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M31_58be0f5bca528c99.uasset",
+      "sha256": "22715ecd9013ce96829ca80851bce409579a04158c527fbfe51a8f5cc9123ff9",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M32_4235751b519191ea.M_WabiArticulationV1_M32_4235751b519191ea",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M32_4235751b519191ea.uasset",
+      "sha256": "9d068f2051ea3455c8a2844c3c10ceb731c04faa58727deb3b12727bddfeba3c",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M33_7ebade89bb011288.M_WabiArticulationV1_M33_7ebade89bb011288",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M33_7ebade89bb011288.uasset",
+      "sha256": "1bcbfa120b84de688f09587001fb7ecda94c76b871b0d2ad3c8af7f8f1edb2d7",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M34_bb49741354e1ba9c.M_WabiArticulationV1_M34_bb49741354e1ba9c",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M34_bb49741354e1ba9c.uasset",
+      "sha256": "83d4dadc06b5c6a3e28dc908b760ad9355d529e62d67c2c66e45b1872bb91b87",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M35_fa5b42ceb4b2f337.M_WabiArticulationV1_M35_fa5b42ceb4b2f337",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M35_fa5b42ceb4b2f337.uasset",
+      "sha256": "fb097a8dec9b4a5c8e509e3c3b05e30a1839e319e6f289eef66c5d49977b9e86",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M36_328eb9856a9823af.M_WabiArticulationV1_M36_328eb9856a9823af",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M36_328eb9856a9823af.uasset",
+      "sha256": "8fde37a40e663ad5ea31ff4098c63a0bf6786bef68802c6e5f7f0e463dbe31a2",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M37_c09c8c5b3546f689.M_WabiArticulationV1_M37_c09c8c5b3546f689",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M37_c09c8c5b3546f689.uasset",
+      "sha256": "cac0b38a403224deb2a5862d320ed8209a60d2fad0a88697eddba68fd54a90f4",
+      "bytes": 6107
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M38_37f46e2bb482eee4.M_WabiArticulationV1_M38_37f46e2bb482eee4",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M38_37f46e2bb482eee4.uasset",
+      "sha256": "af9caf96bc305cbeb9d37e2bc813f80724f0caca2cbf8e734fba103ee77bbacc",
+      "bytes": 6036
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M39_e4c3af218abe72c5.M_WabiArticulationV1_M39_e4c3af218abe72c5",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M39_e4c3af218abe72c5.uasset",
+      "sha256": "4f25e93f8c417b7671cd7df438a084007d745bb031531accefd41c924f37c874",
+      "bytes": 7289
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M3_a25ea4c5c6508bf3.M_WabiArticulationV1_M3_a25ea4c5c6508bf3",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M3_a25ea4c5c6508bf3.uasset",
+      "sha256": "8c486409a9c467a57def30c334d882a3589bde36f98a750e9e886e85c9ada45e",
+      "bytes": 6073
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M40_9348753b36804448.M_WabiArticulationV1_M40_9348753b36804448",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M40_9348753b36804448.uasset",
+      "sha256": "d1c39cba916758e737e2b3c65455c40b696fdc4d5c46865d27df9f1315ad1c30",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M41_b73bc4884be6bbf6.M_WabiArticulationV1_M41_b73bc4884be6bbf6",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M41_b73bc4884be6bbf6.uasset",
+      "sha256": "71e98df61dbaf1a299dc2130f90f4ed2cb732f2b0dcd6a0af91c754b30fbed7e",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M42_d2703bba8fee5c7a.M_WabiArticulationV1_M42_d2703bba8fee5c7a",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M42_d2703bba8fee5c7a.uasset",
+      "sha256": "244fa6fdbe9940e5bb8c6058713cb972cf316104b1f5dd3a5df88ee9f9e779a9",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M43_57d440b676390e91.M_WabiArticulationV1_M43_57d440b676390e91",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M43_57d440b676390e91.uasset",
+      "sha256": "e64263bf8ff7c2a8579547d850dedf57b56ed7efd9a6f94733e57c8109efc561",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M44_7ebade89bb011288.M_WabiArticulationV1_M44_7ebade89bb011288",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M44_7ebade89bb011288.uasset",
+      "sha256": "81ce37acfcda8ff289a569b4780fbbd64dfde25ef1fd5c7522463506fd55e585",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M45_fd38cf4609edf9e9.M_WabiArticulationV1_M45_fd38cf4609edf9e9",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M45_fd38cf4609edf9e9.uasset",
+      "sha256": "0a4f34a15652b2922f9422667b49782e463165666021d51bb77c97927e2098b8",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M46_4dc659dfe66bc471.M_WabiArticulationV1_M46_4dc659dfe66bc471",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M46_4dc659dfe66bc471.uasset",
+      "sha256": "2f49aa6aac78c0ecc5cfe74a1b4f9ad7d5592c1144366ec16aa943a13ca173ac",
+      "bytes": 6036
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M47_fd2f60f96e4bd540.M_WabiArticulationV1_M47_fd2f60f96e4bd540",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M47_fd2f60f96e4bd540.uasset",
+      "sha256": "6e73b7763328e9cbe0319a55b5d78e3bc1b0d39ee85ea27bf37855f6001b70dd",
+      "bytes": 6036
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M48_8289fcca98aa8883.M_WabiArticulationV1_M48_8289fcca98aa8883",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M48_8289fcca98aa8883.uasset",
+      "sha256": "6821540ceebbd98c6e1f6c5c230a5ce3c75bc7b1e7efc384b42cde35df5e92fd",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M49_3e462a884d1bb43c.M_WabiArticulationV1_M49_3e462a884d1bb43c",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M49_3e462a884d1bb43c.uasset",
+      "sha256": "72e220babd4480bfde2dfd1938785dc3d3f4f0eb06becbb405ec8fd3e3a34367",
+      "bytes": 6036
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M4_8ba9885567fd3143.M_WabiArticulationV1_M4_8ba9885567fd3143",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M4_8ba9885567fd3143.uasset",
+      "sha256": "ff7e0f9a784c6ac3a9bc95e55c3f42d07abcce49ffa61ba843419a005b5cfc41",
+      "bytes": 6073
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M50_34400dcb5013ec86.M_WabiArticulationV1_M50_34400dcb5013ec86",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M50_34400dcb5013ec86.uasset",
+      "sha256": "e838a17e8adca1e74fee3d70c5243b793e56d9388f4370717930dc67064e12bf",
+      "bytes": 6078
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M51_582f2993ecae600e.M_WabiArticulationV1_M51_582f2993ecae600e",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M51_582f2993ecae600e.uasset",
+      "sha256": "18cadd980d03358fd98e669185dd04a642a9c2fe0951acec5b1bb6395692c941",
+      "bytes": 5662
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M5_02c95e09e4c956ef.M_WabiArticulationV1_M5_02c95e09e4c956ef",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M5_02c95e09e4c956ef.uasset",
+      "sha256": "d487dd3ed262d1e42cf448736379231225040cd11adcb3bf7d67b827aa0c99fc",
+      "bytes": 6031
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M6_7ebade89bb011288.M_WabiArticulationV1_M6_7ebade89bb011288",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M6_7ebade89bb011288.uasset",
+      "sha256": "4f645b2ca74f24f73bf89714c45afb3b0c14a34b9d8c08878d9447a7b3cc3b9d",
+      "bytes": 6073
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M7_3822b392340d6313.M_WabiArticulationV1_M7_3822b392340d6313",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M7_3822b392340d6313.uasset",
+      "sha256": "45de7d01b6db44424d6f65d79af700fae68de746c7587092424919352a7f0537",
+      "bytes": 6073
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M8_7ebade89bb011288.M_WabiArticulationV1_M8_7ebade89bb011288",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M8_7ebade89bb011288.uasset",
+      "sha256": "cce117f27b0409bcfd5e0a237512c8f22c8d794e19adf9cf43f412451d9930c3",
+      "bytes": 6073
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M9_d918899efb6f4767.M_WabiArticulationV1_M9_d918899efb6f4767",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Materials/M_WabiArticulationV1_M9_d918899efb6f4767.uasset",
+      "sha256": "9a815d598e98940b194ea6af6e0ea6b43fcf3036cb08fc6cd7b19715057d7270",
+      "bytes": 6073
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_Crank_f1321b54c992a28e.SM_WabiBicycleRuntimeV1_Crank_f1321b54c992a28e",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_Crank_f1321b54c992a28e.uasset",
+      "sha256": "75e6f9c9a865ca243518e74c0f0861c8c97e85803e858ed368f9148e932ddda8",
+      "bytes": 614789
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_Frame_67082c7283d08db9.SM_WabiBicycleRuntimeV1_Frame_67082c7283d08db9",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_Frame_67082c7283d08db9.uasset",
+      "sha256": "9e725d624129013e92917c29dfaae4f31a1df5fb7c0146f86e3701ff462ac9a7",
+      "bytes": 2999969
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_FrontWheel_3c742cfe568d9ec0.SM_WabiBicycleRuntimeV1_FrontWheel_3c742cfe568d9ec0",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_FrontWheel_3c742cfe568d9ec0.uasset",
+      "sha256": "14f1dbec3b77750cda39f6f5b26289ceefb49d9b5ef7c9587409bcb245bc4747",
+      "bytes": 826863
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_LeftPedal_72b8a42cc8fc265b.SM_WabiBicycleRuntimeV1_LeftPedal_72b8a42cc8fc265b",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_LeftPedal_72b8a42cc8fc265b.uasset",
+      "sha256": "629ee6aa9cc47c73cb305943cb34284ee0eff2d622e870e9a187f8efced4e5b8",
+      "bytes": 206300
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_RearWheel_b01396493e11d0e4.SM_WabiBicycleRuntimeV1_RearWheel_b01396493e11d0e4",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_RearWheel_b01396493e11d0e4.uasset",
+      "sha256": "cd0fda9c043efdf265f0fedef266b4194750d1af223c71a2ce36a3586ce706c8",
+      "bytes": 1113149
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_RightPedal_031ea018f780c280.SM_WabiBicycleRuntimeV1_RightPedal_031ea018f780c280",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Meshes/SM_WabiBicycleRuntimeV1_RightPedal_031ea018f780c280.uasset",
+      "sha256": "416b891ca0fdec047e3f291b268c481d42ed747b09bcdde9306faa186729197d",
+      "bytes": 207172
+    },
+    {
+      "path": "/Game/Vehicles/Shared/WabiBicycleRuntimeV1/Textures/T_e35694b4b93aecf2_sRGB.T_e35694b4b93aecf2_sRGB",
+      "file": "Content/Vehicles/Shared/WabiBicycleRuntimeV1/Textures/T_e35694b4b93aecf2_sRGB.uasset",
+      "sha256": "65bbed8d461bcd5b23ac0c022a15951a3fc89b7cda3099b84aec47e224ca5efe",
+      "bytes": 18662
+    }
+  ],
+  "package_snapshot_scope": "Read-only current disk uasset identities derived from exact imported object paths. Not an actual playback/shutter proof.",
+  "articulation_profile": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/bicycle_articulation_profile_v2.json",
+    "sha256": "9e66799436587f041ab8073493cf827989963af5ef6c378654f605b4f194546e",
+    "bytes": 4912
+  },
+  "scene_bound_clip": {
+    "file": "Saved/Diagnostics/wabi_bicycle_rider_alki_staged_v1/human_clip.json",
+    "sha256": "f0832023478d0865d8d43c65a3a7155b6e407047f17ba84debe3b6ac3a806bf3",
+    "bytes": 880951
+  },
+  "cpu_evidence": {
+    "file": "tmp/wabi_native_integration_v2/test_results_v2.json",
+    "sha256": "f3fa4f5c7ebe28da01ab2ab2834c9082e9f48c0bf94b2c4fd78474e4df2ab6a3",
+    "bytes": 554
+  },
+  "native_build": {
+    "file": "reports/ground_humans_build_20261017T234756.json",
+    "sha256": "cc306c8a3b1da2659b7eebbb5476750e8e670ba9e9719292b7d0f434c3f031c9",
+    "bytes": 2426
+  },
+  "readiness": {
+    "source_grant_and_attribution_recorded": true,
+    "six_part_import_passed": true,
+    "maximum_import_bound_error_m": 4.470348358154297e-08,
+    "both_targets_compiled": true,
+    "runtime_bicycle_acceptance": "passed_actual_4s96RGB768rider_and4608part_shutters",
+    "current_gpu_batch": "Completed PASS bicycle4s, fixed-peg motorcycle2s and four walkers2s with full independent audits."
+  },
+  "limitations": [
+    "Upstream uploader title/ownership and manufacturer marks are not independently warranted. This receipt conveys no extra third-party rights.",
+    "Prepared manifest generic status strings and admission_basis native_runtime_import_accepted:false are historical phase fields; exact subsequent native import evidence is linked rather than rewriting those bytes.",
+    "No reactive crowd avoidance, two-wheel contact-force/dynamic balance, exact bicycle ergometry or GPU shoe-skin surface-contact certification."
+  ],
+  "previous_readiness_snapshot": {
+    "file": "data/assets/vehicles/inventory_history/wabi_articulated_readiness_v2_c4623bdae01f5f8120c7a099f119369bfbf6b2cf30ca3469ff489b98b0f0db23.json",
+    "sha256": "c4623bdae01f5f8120c7a099f119369bfbf6b2cf30ca3469ff489b98b0f0db23",
+    "original_file": "data/assets/vehicles/wabi_articulated_readiness_v2.json"
+  },
+  "runtime_acceptance": {
+    "status": "actual_native_bicycle_and_motorcycle_walking_regressions_passed",
+    "recorded_at_utc": "2026-10-17T23:53:49.340922+00:00",
+    "batch_report": {
+      "file": "reports/final_human_rider_batch_20261017T235005.json",
+      "sha256": "9dbdcbb68c2cb240d40d9ffc5ea0d64c5f63db12d72c43122b5627586cea6097",
+      "bytes": 2397
+    },
+    "source_build": {
+      "file": "reports/ground_humans_build_20261017T234756.json",
+      "sha256": "cc306c8a3b1da2659b7eebbb5476750e8e670ba9e9719292b7d0f434c3f031c9",
+      "bytes": 2426
+    },
+    "cases": [
+      {
+        "name": "bicycle",
+        "passed": true,
+        "render_report": {
+          "file": "reports/bicycle_20261017T235005.json",
+          "sha256": "d68857f61d290f946c4475c93dd8c087394168aba76271111a6fab8afe3f5189",
+          "bytes": 3120
+        },
+        "independent_report": {
+          "file": "reports/bicycle_20261017T235005_independent.json",
+          "sha256": "5dc2cb5efa00bd7476e71f66938cd03e5d7f0544ad267315b27dcd7b340b7396",
+          "bytes": 19957
+        },
+        "preserved_run": "Saved/Runs/20261017T235023_3BBC474B",
+        "preserved_manifest": {
+          "file": "Saved/Runs/20261017T235023_3BBC474B/manifest.json",
+          "sha256": "f803334c6bfef15347c8898bf7ab99af50a616de60197261444266cc30696a2f",
+          "bytes": 190137
+        },
+        "duration_s": 4,
+        "rgb_frames": 96,
+        "shutter_samples": 768,
+        "resolution": [
+          1280,
+          720
+        ],
+        "actual_statures_m": [
+          1.9
+        ],
+        "readback_metrics": {
+          "actual_rider_shutter_rows": 768,
+          "actual_part_shutter_rows": 4608,
+          "packages_verified": 59,
+          "max_root_error_m": 1.9868029630580076e-15,
+          "max_root_angle_error_rad": 1.8875346409874153e-15,
+          "max_joint_error_m": 3.978256139440565e-15,
+          "max_part_error_m": 3.794299872214038e-15,
+          "max_part_angle_error_rad": 8.817343103316071e-14,
+          "max_bone_contact_error_m": 1.117737657610668e-10
+        },
+        "scope": "Ordered complete actual root/part transforms, independent supported-road and distance-driven rider IK, actual foot bone-head/rig-offset contact surrogate, absolute pose/main track positions and exact package/source hashes. No GPU skin/contact, tyre/balance dynamics or image/art certification.",
+        "native_source_sha256": {
+          "Source/TruthTracks/TruthRiders.cpp": "327101da06b80e56435bbda69f163b4e208a1c330db35d8cce11a704a56d51c8",
+          "Source/TruthTracks/RiderAttachmentData.h": "acce2d286307ae7c4f57efee3e3bad63fa87842d80203f9e966611b48bb3a4ac",
+          "Source/TruthTracks/TruthHumans.cpp": "3ac1023241f739724f95a14dec6344021b8b24440da8c1698863031d09c04bc0",
+          "Source/TruthTracks/TruthHumanSkeletal.cpp": "ba3b272ee83869455457f6ae167d6bda79fa91b429837be609d099dee08a751d",
+          "Source/TruthTracks/HumanPoseData.h": "d7942b8e05c6619cb199b1dde1eb0dcd39293e1752b946231591b42f4af376a8",
+          "Source/TruthTracks/GroundVehicleSupport.h": "c7bcdbc8412457cf71c7db8f8412e4e9c518dcf43b4d2de154dafee04d0a00f6"
+        },
+        "bicycle_native_source_sha256": {
+          "Source/TruthTracks/TruthRiderParts.cpp": "bdd6ddbe6b153d537177827d0249d22f8d20230249a7a798ebba5b90d49c8dd2"
+        }
+      },
+      {
+        "name": "motorcycle_regression",
+        "passed": true,
+        "render_report": {
+          "file": "reports/motorcycle_regression_20261017T235005.json",
+          "sha256": "484dabe3f5bfbd6e29a00ded56a74640317525dadeb5541b0237a328f147231d",
+          "bytes": 3126
+        },
+        "independent_report": {
+          "file": "reports/motorcycle_regression_20261017T235005_independent.json",
+          "sha256": "9896f8787ad6eb827f574d895ecdb4c516fbd1b65ae54a410198b3c10ed75a6c",
+          "bytes": 14848
+        },
+        "preserved_run": "Saved/Runs/20261017T235129_DD34F510",
+        "preserved_manifest": {
+          "file": "Saved/Runs/20261017T235129_DD34F510/manifest.json",
+          "sha256": "13bd02f7bcc26602abd6d9f720808e9309b85d740c54f9f0c5fd6e2e524e3ebb",
+          "bytes": 186053
+        },
+        "duration_s": 2,
+        "rgb_frames": 48,
+        "shutter_samples": 384,
+        "resolution": [
+          1280,
+          720
+        ],
+        "actual_statures_m": [
+          1.75
+        ],
+        "readback_metrics": {
+          "actual_rider_shutter_rows": 384,
+          "packages_verified": 60,
+          "max_clock_error_s": 0.0,
+          "max_supported_root_error_m": 8.884223316973178e-16,
+          "max_supported_root_angle_error_rad": 1.110284013376665e-15,
+          "max_absolute_joint_error_m": 1.2560739669470201e-15,
+          "max_peg_target_error_m": 9.550499576785472e-16,
+          "max_actual_bone_head_error_m": 2.0389279027557552e-11,
+          "max_track_position_rounding_error_m": 7.841646655039228e-07,
+          "max_track_velocity_rounding_error_mps": 7.533239059668583e-07,
+          "max_exported_joint_error_m": 1.1322097734007351e-15,
+          "max_exported_bike_pose_error_m": 4.965189522502828e-16
+        },
+        "scope": "Exact saved scene/catalog/profile/Body/package identities; complete ordered shutter coverage; independent road-plane support and local-to-world pose composition; actual submitted bike transforms and normal-skin hand/pelvis bone-head readbacks; absolute joint/bike/main tracks. Static wheels, GPU skin/seat/shoe contact, traffic avoidance and two-wheel dynamics remain unverified. Image/art inspection is separate.",
+        "native_source_sha256": {
+          "Source/TruthTracks/TruthRiders.cpp": "327101da06b80e56435bbda69f163b4e208a1c330db35d8cce11a704a56d51c8",
+          "Source/TruthTracks/RiderAttachmentData.h": "acce2d286307ae7c4f57efee3e3bad63fa87842d80203f9e966611b48bb3a4ac",
+          "Source/TruthTracks/TruthHumans.cpp": "3ac1023241f739724f95a14dec6344021b8b24440da8c1698863031d09c04bc0",
+          "Source/TruthTracks/TruthHumanSkeletal.cpp": "ba3b272ee83869455457f6ae167d6bda79fa91b429837be609d099dee08a751d",
+          "Source/TruthTracks/HumanPoseData.h": "d7942b8e05c6619cb199b1dde1eb0dcd39293e1752b946231591b42f4af376a8",
+          "Source/TruthTracks/GroundVehicleSupport.h": "c7bcdbc8412457cf71c7db8f8412e4e9c518dcf43b4d2de154dafee04d0a00f6"
+        }
+      },
+      {
+        "name": "walking_regression",
+        "passed": true,
+        "render_report": {
+          "file": "reports/walking_regression_20261017T235005.json",
+          "sha256": "f0e1dfa9a3f9e096dc39ad61a6e09563a85c432379b0efc6a83a6f748de92c72",
+          "bytes": 3130
+        },
+        "independent_report": {
+          "file": "reports/walking_regression_20261017T235005_independent.json",
+          "sha256": "57bc9e621b4366d1922b9e0613ba44929b16db31e99a519fa32533b9601f781a",
+          "bytes": 14890
+        },
+        "preserved_run": "Saved/Runs/20261017T235215_5D8354BD",
+        "preserved_manifest": {
+          "file": "Saved/Runs/20261017T235215_5D8354BD/manifest.json",
+          "sha256": "0ea58489ac9ad4af7af15852014ee36451dece4f7a4962b0a17d1a1ec6e70c5a",
+          "bytes": 160663
+        },
+        "duration_s": 2,
+        "rgb_frames": 48,
+        "shutter_samples": 384,
+        "resolution": [
+          1280,
+          720
+        ],
+        "actual_statures_m": [
+          1.5838342850745564,
+          1.89707563909773,
+          1.6038466541374714,
+          1.722496199012822
+        ],
+        "readback_metrics": {
+          "native_skin_audit": {
+            "native_skin_samples": 1536,
+            "maximum_shutter_clock_rounding_error_s": 3.333335829580619e-10,
+            "maximum_native_bone_head_error_m": 2.19349502692e-15,
+            "maximum_native_reference_error_m": 3.36e-07,
+            "native_ready_actors": 4
+          }
+        },
+        "scope": "Preserved scene/clip/geometry/import proof, declared current package/source identities and complete ordered native bone-head aggregate markers. Joint and main tracks independently evaluated from120Hz input. Aggregate logs do not expose individual actual bone positions; no GPU skin weights/silhouette/shoe-ground/occlusion or natural-motion acceptance is claimed."
+      }
+    ],
+    "visual_scope": "Root reviewed actual raw frames0/48/95 showing a clothed seated rider with changing leg phase and no gross detached parts. Encoded96-frame4s native RGB viewing copy and full asset-credit receipt are linked; this metadata task did not independently watch realtime playback.",
+    "milestone": {
+      "ordinary_people_UI_default_stature_range_m": [
+        1.55,
+        1.9
+      ],
+      "ordinary_people_UI_acceptance_evidence": {
+        "file": "reports/people_ui_dataset_20261017T233911_rechecked.json",
+        "sha256": "1124175cc3323b1963075abbf6bf9ce230b033bb697fb8185e3a99faa1ef0b5c",
+        "bytes": 58118
+      },
+      "normal_walkers": true,
+      "fixed_peg_motorcycle": true,
+      "optional_Wabi_bicycle": true,
+      "Wabi_prepared_CPU_fit_stature_range_m": [
+        1.8,
+        2.0
+      ],
+      "Wabi_actual_native_fixture_stature_m": 1.9,
+      "note": "Default adult UI bounds apply to ordinary people; this optional Wabi fixture uses the separately bounded taller-rider fit profile. Do not assume every sampled adult fits every bicycle."
+    },
+    "limits": [
+      "Deterministic prepared routes/IK and linear sampled landmark playback are prototypes, not calibrated biomechanics or reactive crowd avoidance.",
+      "Bicycle wheels/crank/pedals and actual component/bone-head transforms passed explicit-clock readback checks. GPU shoe-skin/pedal contact, tyre forces, balance, steering dynamics and real bike ergonomics remain unverified.",
+      "Fixed-peg motorcycle and normal walking have separate validators and current-build regression evidence; prior longer accepted runs remain historical and unchanged.",
+      "Source asset grants and attribution remain separate from original MIT adapter code; uploader ownership/manufacturer rights are not independently warranted.",
+      "The accepted bicycle fixture travels forward. Arbitrary reverse signed-distance admission remains a documented guard limitation; it is not certified by this forward-only fixture."
+    ],
+    "media": {
+      "file": "reports/screenshots/bicycle_rider_20261017_media.json",
+      "sha256": "db8ca6c19270354ceeafe6c96ccd451301ae026c6aa161f9d118b8d5ba2d31a6",
+      "bytes": 8537
+    },
+    "milestone_report": {
+      "file": "reports/ground_people_milestone_20261017.json",
+      "sha256": "664937b85c384f3b7941ce8e04c9171ad99e88f5fc22c58993a81ef604cb4aaa",
+      "bytes": 5253
+    }
+  },
+  "credits_snapshot_note": "Credits sidecars are immutable preparation/readiness snapshots. Their pre-render pending-status sentence is historical; exact final runtime acceptance is recorded here without modifying source grants or old media/proofs."
+}

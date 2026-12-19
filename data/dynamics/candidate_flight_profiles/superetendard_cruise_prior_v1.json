@@ -1,0 +1,42 @@
+{
+  "id": "superetendard_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 14.300348582062746,
+  "wing_span_m": 9.6,
+  "wing_area_m2": 28.5,
+  "mass_kg": 9000.0,
+  "inertia_kg_m2": [
+    16588.8,
+    55214.99178349608,
+    68213.60219432127
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.12304459304793341,
+  "nominal_speed_mps": 160.0,
+  "accepted_speed_range_mps": [
+    110.0,
+    200.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Dassault-Breguet Super Etendard-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.museeairespace.fr/aller-plus-haut/collections/dassault-super-etendard-modernise-sem-64/ ; museum SEM64 span/length/height. Source is family geometry, no exact modernization fit claim. Height checked with all three tire contacts level before authored gear-up conversion.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 49033.0,
+  "density_lapse_exponent": 0.8
+}

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "manifest": {
+    "file": "Saved/AssetReview/prepared/BlendSwap_F27/manifest.json",
+    "sha256": "ad8d9ce654c6a3be792b2093a36e9b51b9a8163ddfb07f8abd8561af736337ff"
+  },
+  "rotors": [
+    {
+      "role": "PropellerRight",
+      "expected_diameter_m": 3.5811428951379414,
+      "actual_diameter_m": 3.5811428951379414,
+      "fbx": {
+        "file": "Saved/AssetReview/prepared/BlendSwap_F27/BlendSwap_F27_PropellerRight.fbx",
+        "sha256": "581c799451c68dba053f48f51d11cc27e01c61b3f4d6f684a4ffdf36bd716789"
+      }
+    },
+    {
+      "role": "PropellerLeft",
+      "expected_diameter_m": 3.5811428865877293,
+      "actual_diameter_m": 3.5811428865877293,
+      "fbx": {
+        "file": "Saved/AssetReview/prepared/BlendSwap_F27/BlendSwap_F27_PropellerLeft.fbx",
+        "sha256": "a50caa960c77a2c054963840eb139b27c486a8bfd7e809e5af9740401863cd17"
+      }
+    }
+  ],
+  "coaxial_offset_m": null,
+  "coaxial_pairs": [],
+  "scope": "Actual exported geometry only. Does not establish aerodynamic blade section, flapping or calibrated vehicle handling."
+}

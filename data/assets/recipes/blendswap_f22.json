@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_F22",
+  "title": "F22-shaped jet (original coating, experimental cruise)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/modern_fixed_wing/F22/flight.blend",
+    "sha256": "63e805cdfaf80510a2df44f46926965f01db7e317ee42e9fe5b04f12674fe16d"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/224f5a8be6bfe9517bb3/source.blend",
+    "sha256": "224f5a8be6bfe9517bb337d4b27ac0653c115d07cb9f4078d3358ddb805fda6c",
+    "bytes": 366991920,
+    "archive_entry": "F-22 Raptor.blend"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/30247",
+    "author": "FA1RYDUST",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/f22_page.html",
+        "sha256": "389011d2deec71aed69d0263fa5869d5e0125b569779db999c04a0ed72d8a686"
+      },
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/license_mapping.html",
+        "sha256": "01eae688fec5b89738bb719285583175cc4d64b2c8eec22b07e60f76579daeea"
+      },
+      {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/ORIGINAL_PAINT_NOTICE.txt",
+        "sha256": "9dd1926295b8592d68cb1c977a9af535f02916c3edee6973d0c9522d3e98c9a0"
+      },
+      {
+        "file": "reports/f22_modern_flight_authoring.json",
+        "sha256": "f74356c0ec78db7c053d7a6f749966d9de6a4c67487be2c1d03625e419005438"
+      },
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/Metal040_page.html",
+        "sha256": "9e211bac360af58667fdd673750f5779970af2bee07486b473be0f67896bbde3"
+      },
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/ambientcg_license.html",
+        "sha256": "60138e09b277c89977841462634b36e99d7bae5b77174777813502069c59461c"
+      },
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/Metal040_zip.zip",
+        "sha256": "b32d590459037c681a918545e0eea77317940ee579c14e414ec1fc2a5c029e1f"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_f22_source_binding.json",
+        "sha256": "1dc11a2d6870cb90b94e0363602e22c9a8c011a4097e3505ff1377828b6dbcb2"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_f22.json",
+        "sha256": "e0e826a8c11a4a669115fadcc0c14144adc532bd91d2963e122829bf4e9144c6"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific current creator mesh grant/file binding. Original unbranded CC0 paint; canonical ambientCG CC0 normal for F22. Source images,brand graphics,shaders and scripts omitted. Title/non-copyright-rights limitations retained in review."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 13.563600000000001,
+      "length": 18.923000000000002
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104506/f-22-raptor/ : USAF span44ft6in,length62ft1in,converted to13.564m/18.923m. Source family approximation,not identified serial; gear-up height,stealth coating BRDF and source interiors unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Glass",
+        "Glass.001",
+        "Plane",
+        "Plane.001",
+        "Plane.002",
+        "Plane.003",
+        "Plane.004",
+        "Plane.005",
+        "Plane.006",
+        "Wing moving part",
+        "Wing moving part.001",
+        "Wing moving part.002",
+        "Wing moving part.003",
+        "Wing moving part.004",
+        "Wing moving part.005",
+        "Wing moving part.006",
+        "Wing moving part.007",
+        "Wing moving part.008",
+        "Wing moving part.009"
+      ]
+    }
+  ],
+  "materials": {
+    "Brushed  Dark Metal": {
+      "base_color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "roughness": 0.5,
+      "metallic": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Brushed  Dark Metal.001": {
+      "base_color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "roughness": 0.5,
+      "metallic": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.003": {
+      "base_color": [
+        0.09,
+        0.13,
+        0.16
+      ],
+      "roughness": 0.08,
+      "metallic": 0.0,
+      "opacity": 0.38,
+      "alpha_mode": "blend"
+    },
+    "Material.005": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.006": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.008": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Metal scratched": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/original_paint.png",
+        "sha256": "0c2b1f26f54ddb6b6ab1557183c43cedcb161690d3382998e8cfea9401dfb671"
+      },
+      "base_color_encoding": "srgb",
+      "roughness_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/original_roughness.png",
+        "sha256": "0c10744ce564c8c73a5d742cdc580d427c0ff526e1d49c1f6d923be2a7d43754"
+      },
+      "roughness_channel": "r",
+      "uv_layer": "UVMap",
+      "normal_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/canonical_CC0_Metal040_NormalDX.jpg",
+        "sha256": "cfd96687155b65835fdea8b389c207356eb98ac0a89524558c82dfa1d88808f9"
+      },
+      "normal_convention": "directx",
+      "normal_strength": 0.18
+    },
+    "Metal scratched.002": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/original_paint.png",
+        "sha256": "0c2b1f26f54ddb6b6ab1557183c43cedcb161690d3382998e8cfea9401dfb671"
+      },
+      "base_color_encoding": "srgb",
+      "roughness_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/original_roughness.png",
+        "sha256": "0c10744ce564c8c73a5d742cdc580d427c0ff526e1d49c1f6d923be2a7d43754"
+      },
+      "roughness_channel": "r",
+      "uv_layer": "automap",
+      "normal_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/canonical_CC0_Metal040_NormalDX.jpg",
+        "sha256": "cfd96687155b65835fdea8b389c207356eb98ac0a89524558c82dfa1d88808f9"
+      },
+      "normal_convention": "directx",
+      "normal_strength": 0.18
+    }
+  },
+  "changes": [
+    "Source originals unchanged; small source-forward proportion fit before uniform span/SI normalization.",
+    "Original unbranded coating replaces all publisher images/shaders. Canonical CC0 normal used for F22; source studio/HDRI omitted."
+  ],
+  "configuration": "Static airborne exterior with original coating; no gear/control animation,ground contact or named-manufacturer dynamics. Important Dash8 propellers separately driven. Long-body777 is an explicit family/reference-envelope approximation."
+}

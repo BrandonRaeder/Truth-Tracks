@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "asset": "Junkers F13",
+  "archive": {
+    "file": "Saved/AssetReview/downloads/3dc36b55db3340858190/source.zip",
+    "sha256": "3dc36b55db3340858190ad5dc07a5c3e6b84cf81ec1b3f378cbfa6b1ce2d3abf",
+    "bytes": 4459482
+  },
+  "source": {
+    "file": "Saved/AssetReview/downloads/3dc36b55db3340858190/extracted/Junkers-F13/f13.blend",
+    "archive_entry": "Junkers-F13/f13.blend",
+    "bytes": 5231628,
+    "sha256": "4339e5b048bf01f27bc5646c6ca189aa630805f39d838b4ff3d724c3a31cf4cb"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/68180",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/3dc36b55db3340858190/extracted/Junkers-F13/Read-Me.txt",
+      "sha256": "13cb3c8be998b973f61a6cc98781e91fd4e2f99d46e0fc574091465de27524ad"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/3dc36b55db3340858190/extracted/68180 - LICENSE.html",
+      "sha256": "701d4e3b0f52a97b6ff61301304fabd8feb7d8152a0ac546b7d67f98e180cd5f"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Exterior corrugated atlas inspected; independent image author unconfirmed. All images omitted. Karl Reisman interior/instrument contribution excluded by omitting layers1/10/11. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "air",
+    "axe1",
+    "axe2D",
+    "axe2G",
+    "axe3D",
+    "axe3G",
+    "axeA",
+    "bol",
+    "bosses",
+    "cables",
+    "capot",
+    "direction",
+    "echappe",
+    "fuselage",
+    "helice",
+    "intvitreporteD",
+    "intvitreporteG",
+    "intvitres",
+    "poignees",
+    "porteD",
+    "porteG",
+    "profondeur",
+    "radiateur",
+    "roueD",
+    "roueG",
+    "tourvitre",
+    "trous",
+    "vitreporteD",
+    "vitreporteG",
+    "vitres"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/downloads/3dc36b55db3340858190/legacy_migration_4339e5b048bf01f27bc5/Textures/578777046e2f38010ea4.png",
+      "sha256": "578777046e2f38010ea45e72aa6a5dc94c6d816e7e7d7660f6929ed219103908",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior corrugated atlas inspected; independent image author unconfirmed. All images omitted. Karl Reisman interior/instrument contribution excluded by omitting layers1/10/11."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_Chengdu_J_20",
+  "source_mesh_grant": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+  "primary_reference": {
+    "url": "https://odin.t2com.army.mil/WEG/Asset/J-20_%28FAGIN_Chinese_Stealth_Air_Superiority_Fighter%29",
+    "evidence": {
+      "file": "Saved/AssetReview/adversary_evidence/j20_odin_observed_fields.json",
+      "sha256": "33f1c34b07f52cb064fb0600f4f16db7eea08f56c2a7b0342ccddc03232614b6"
+    }
+  },
+  "accepted_dimension": "wing_span_only",
+  "target_span_m": 13.5,
+  "source_derived_dimensions_flu_m": [
+    21.156965579860877,
+    13.5,
+    3.392080861029658
+  ],
+  "uniform_scale_m_per_source_unit": 0.10368159572455919,
+  "overall_length_verified": false,
+  "ground_height_verified": false,
+  "exact_variant_verified": false,
+  "reference_definition": "Selected public Army assessment span13.5m. Reference length20.4m differs from uniformly scaled source. No manufacturer/serial,radar signature or precise variant calibration.",
+  "scope": "Physically scaled distant-view family proxy. Source proportions retained unchanged; no manufacturer CAD,exact variant,pressure-probe length or close-up realism acceptance.",
+  "limitations": [
+    "Metric wingspan is verified against the selected primary reference; overall length and gear-up height remain approximations.",
+    "Mass,inertias,aerodynamics,engine response and bounded controller are explicit scenario priors,not measured type data.",
+    "Specific uploader CC0 declaration is retained with the original source receipt; no source raster,script,interior or exact serial claim."
+  ]
+}

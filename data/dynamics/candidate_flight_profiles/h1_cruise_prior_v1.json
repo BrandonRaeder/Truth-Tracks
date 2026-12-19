@@ -1,0 +1,40 @@
+{
+  "id": "h1_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 8.237341796415148,
+  "wing_span_m": 9.677400000000002,
+  "wing_area_m2": 12.8,
+  "mass_kg": 2200,
+  "inertia_kg_m2": [
+    4120.6911134400025,
+    4478.350791483884,
+    8169.089809677692
+  ],
+  "propulsion": "power_prior",
+  "power_w": 521990,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.05438169319279928,
+  "nominal_speed_mps": 100,
+  "accepted_speed_range_mps": [
+    75,
+    135
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Hughes H1 Racer-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.boeing.com/content/dam/boeing/boeingdotcom/history/pdf/Boeing_Products.pdf ; Uniform span scaling with independent length check. Source subtype remains a family-level description. Long-wing reference from Boeing historical product entry corroborated by Smithsonian replica-builder article; Smithsonian object catalog has conflicting displayed measurements, recorded in reference report.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

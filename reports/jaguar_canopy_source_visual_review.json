@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "observed_utc": "2026-10-17T15:34:25.709035+00:00",
+  "models": [
+    "Jaguar"
+  ],
+  "images": [
+    {
+      "file": "Saved/AssetReview/gallery/Held_Jaguar_CanopyClosed_front/exterior.png",
+      "sha256": "4f4dcaaff276016911a63a42e76be9c81182790d91b124ee3d0f8453b5d4a7ca"
+    },
+    {
+      "file": "Saved/AssetReview/gallery/Held_Jaguar_CanopyClosed_rear/exterior.png",
+      "sha256": "26638334ae923506c0da89d3aae3c412b836c9f9d4085a38f838d02c391e6044"
+    }
+  ],
+  "observations": [
+    "Actually inspected front and opposite rear Blender views. Canopy is closed and the frame/glass fits the cockpit contour without the original raised flight silhouette. Other airframe/gear/wing shapes stay unchanged.",
+    "This is a custom mesh fit, not an exact original canopy closure. Frame/glass receive a bounded smooth adaptation;30 glass edge vertices are inserted to retain every target contour corner. Manufacturer canopy profile, radiometry and named-variant fidelity remain unverified."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "asset": "BlendSwap_Astir",
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/71390",
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/astir.blend",
+    "archive_entry": "Grob-Astir/astir.blend",
+    "bytes": 2407032,
+    "sha256": "bec53dcbc96668cfd0aa34b34ff39aefa0649dee2b673685fdc6172d7b423fde"
+  },
+  "archive": {
+    "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/source.zip",
+    "sha256": "d7cc554296a68b466c8a8a3a5af53e6aa824e2474882c732453562c453f46e0b",
+    "bytes": 1788794
+  },
+  "selected_texture": {
+    "name": "36547776dc6b39ae6e75.png",
+    "type": "IMAGE",
+    "size": [
+      1024,
+      1024
+    ],
+    "colorspace": "sRGB",
+    "source": "FILE",
+    "filepath": "//..\\..\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\36547776dc6b39ae6e75.png",
+    "packed": false,
+    "users": 1,
+    "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/36547776dc6b39ae6e75.png",
+    "sha256": "36547776dc6b39ae6e75c55a6c2b5ebda4338f844de6a5cf2868f45a557f5828",
+    "bytes": 321643
+  },
+  "archive_correspondence": [
+    {
+      "archive_entry": "Grob-Astir/textures/texture.png",
+      "sha256": "36547776dc6b39ae6e75c55a6c2b5ebda4338f844de6a5cf2868f45a557f5828",
+      "bytes": 321643
+    }
+  ],
+  "original_bindings": [
+    {
+      "material": "TT_Legacy_0",
+      "source_uv_layer": "UVMap"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "reports/exterior_texture_batch_archive_correspondence.json",
+      "sha256": "96e0d9209f54e0b00abbb2e86ca5cbcf01a94cc97ca37afbffc75eaecc69a3ad"
+    },
+    {
+      "file": "reports/aircraft_appearance_binding_inspection.json",
+      "sha256": "efc984f6f78d1c400f350ebf33d79c417b7866c63eb5e3025374169ec034e88e"
+    },
+    {
+      "file": "reports/exterior_texture_batch_uv_authoring.json",
+      "sha256": "c46cba7cd63abaaf2b3b4f60e7784fcff3f1b8767a2e77b301e59a8283955abf"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/Read-Me.txt",
+      "sha256": "b494ef790d91b24c64c99024dc95a9f7af25645f727f2432ab7d80ae5c0d8750"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/71390 - Grob G 102 Astir - License.html",
+      "sha256": "1146d0e623d211a6583ec97d9eb8c6c23b3a0cdf2f919d4705a36b018f66bf46"
+    },
+    {
+      "file": "data/assets/rights_reviews/blendswap_astir.json",
+      "sha256": "27a2a4c2c877b27d4f5c5acd13f7f60e5d269805bdefcfd2079296c5370bb558"
+    },
+    {
+      "file": "reports/f16_astir_geometry_authoring.json",
+      "sha256": "e02c4cce7fd60c2879350ec63b385e627ebc53e1f3b750db0da1030f472c1ddb"
+    }
+  ],
+  "decision": "Select the independently supplied asset-level CC grant for this exact archive exterior atlas. Archive bitmap bytes match the migrated image exactly. Shader links and explicit UVs correspond to selected exterior materials. Prior omission due to absent in-image artist signature is superseded for this selected atlas by its exact archive correspondence and whole-asset grant; a missing signature alone is not evidence of a different creator. Other images and all scripts remain omitted.",
+  "third_party_rights_pending": false,
+  "limitations": [
+    "Uploader grant and lack of additional exterior credit are not an independent warranty of upstream ownership.",
+    "F13 separately credited Karl Reisman interior images/instruments remain excluded.",
+    "Source diffuse atlases can contain baked lighting and wear. Surface reflectance and exact historical livery identity are uncalibrated."
+  ]
+}

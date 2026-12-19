@@ -1,0 +1,226 @@
+// SPDX-License-Identifier: MIT
+// TruthTracks cloud density V4: original procedural appearance model (not prognostic weather or microphysics),
+// following the published real-time cloud approach (Schneider, "Nubis", SIGGRAPH 2015/2017/2022; Hillaire,
+// "Physically based sky, atmosphere and cloud rendering in Frostbite", 2016): a low-frequency base shape eroded
+// at its edges by tiling 3D Worley detail noise, height-dependent density per cloud type, and lighting from the
+// engine's volumetric cloud integrator (dual-lobe phase, multiple-scattering octaves, sun self-shadow ray, sky
+// ambient) plus a powder (dark-edge) albedo term and top-down ambient occlusion.
+//  - Columns, coverage calibration (projected fraction via the baked quantile table), size-limited cell heights
+//    and the cumulus dome are the V3.1 ones (TTC3Column/TTC3Conservative, included unchanged).
+//  - Base shape: signed distance (m) to the dome plus fractal billows (inverted Worley, ~230/115/57 m) scaled to
+//    the cloud's own size. Dimensional profile p0 ramps 0..1 over an edge band W (>= 1.5 pixel/ray-step spans).
+//  - Detail erosion (Nubis remap): density = saturate((p0 - E) / (1 - E)), E = erosion from a curl-distorted
+//    Worley FBM on the 512 m (128/64/32 m cells) and 128 m (16/8 m) domains; billowy (Worley) on the upper
+//    flanks and tops, wispy (inverted) near the base and lower flanks; the base itself is ragged only slightly.
+//    Octaves fade to their mean once the pixel/ray footprint cannot resolve them (no noise crawl at distance).
+//  - Height gradient: thin near the condensation base, dense in the body, slightly thinner in the turrets.
+//  - Cirrus: thin (~90 m) undulating high layer, patchy, with locally varying fibre orientation. Uncinus: tuft heads in wind-aligned cells, each
+//    trailing a short hooked streak that sinks slightly below the layer; soft fibratus filament patches.
+// All transforms remain integer matrices / integer cell counts on the native wrapped phase domains: seamless
+// wraps, replayable motion, no shader time or frame random.
+#include "/Plugin/TruthAtmosphere/TruthCloudDensityV3.ush"
+#ifndef TRUTH_CLOUD_DENSITY_V4
+#define TRUTH_CLOUD_DENSITY_V4
+
+float TTC4Remap(float x,float a,float b) {return saturate((x-a)/max(b-a,1e-4));}
+
+// Cumulus density 0..1 (stratiform decks use the V3 path). Outputs as TTC3Main.
+float TTC4Main(float3 p,float h,int t,float m,float cellHeight,float thicknessM,float spanM,float stepVerticalM,
+    float4 shapePhase,float4 erosionPhase,Texture3D shapeNoise,SamplerState shapeSampler,Texture3D erosionNoise,SamplerState erosionSampler,
+    float footprintM,float stepM,out float hrel,out float depthM,out float aboveM) {
+    if(TTC2Stratiform(t))
+        return TTC3Main(p,h,t,m,cellHeight,thicknessM,spanM,stepVerticalM,shapePhase,erosionPhase,shapeNoise,shapeSampler,erosionNoise,erosionSampler,hrel,depthM,aboveM);
+    hrel=0;depthM=0;aboveM=0;
+    bool anvil=t==3&&h>.74&&h<.98&&m>-.6;
+    if(h<=0||h>=1||(m<=-.34&&!anvil))return 0;
+    float T=max(thicknessM,50.0);
+    float z=h*T,zb=.02*(1-saturate(m))*T,r=m*600;
+    float xd=saturate(m/max(.3,1.2*cellHeight));float topM=cellHeight*T*sqrt(xd*(2-xd));
+    // Flank slope ~58-69 deg (V3.1's needle cap gave sheer walls from altitude); wide shoulders.
+    topM=TTC3SMin(topM,zb+25+(t==3?2.6:t==1||t==6?2.0:1.6)*max(r,0.0),90);
+    float S=clamp(topM-zb,20.0,1500.0);
+    // Shape/erosion LOD follows the pixel footprint (and only a fraction of the ray step): the engine jitters primary
+    // samples, so 50-200 m lobes and coarse erosion stay resolved at distance (V4.0 blurred them with the step: walls).
+    float shapeSpan=max(footprintM,.35*stepM);
+    float lift=smoothstep(0,.3,(z-zb)/max(topM-zb,1.0));
+    // Base shape billows (Perlin-Worley-like body; Shape128 G/B/A inverted Worley).
+    float3 s=p/4096.0+shapePhase.xyz;
+    float4 L=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R27(s.xy)+float2(.37,.61),2*s.z+.13)),TTC3MipLevel(shapeSpan,4096.0/(2.2361*128),7));
+    float aV=(.15+.5*lift)*min(S,900.0),aL=min(.3*S+.4*aV,160.0); // lateral lobes from the base up (irregular outlines)
+    float b=2.4*(L.g+.5*(L.b-.55)+.25*(L.a-.55)-.56);b+=.5*b*abs(b);   // sharpened billows: rounder, more distinct lobes
+    float bV=b>0?b*saturate(1-(z-topM)/max(.35*aV,1.0)):b;
+    // Flanks lean inward with height (domes/towers, not vertical walls), so lateral lobes are lit and self-shadowed.
+    float sdM=min(r-(.3+.4*lift)*max(z-zb,0.0)+aL*min(b,1.0),(topM-z)+aV*bV); // lateral reach <= 160 m (inside the m>-.34 bound)
+    if(m<=-.34)sdM=-1e3;
+    if(anvil) {float plate=min(h-.76,.97-h)*.6+.04*(L.g-.55);sdM=max(sdM,min(plate,(m+.6)*.12)*T);topM=max(topM,.97*T);}
+    hrel=saturate((z-zb)/max(topM-zb,1.0));
+    // Detail erosion: curl-distorted Worley FBM. Coarse (128/64/32 m) and fine (16/8 m) octaves fade with footprint.
+    float coarse=saturate(2.0-shapeSpan/40),fine=saturate(1.6-spanM/14); // fine octaves fade before the ray step aliases them (speckle)
+    float wor=.55;
+    if(coarse>0) {
+        float3 e=p/512.0+erosionPhase.xyz;
+        float4 C=erosionNoise.SampleLevel(erosionSampler,frac(float3(TTC2R63(e.xy),e.z)+float3(.11,.47,.83)),TTC3MipLevel(shapeSpan,512.0/(2.2361*32),5));
+        float3 q=p+(C.rgb-.5)*float3(90,90,60);                       // curl-like distortion (m): curly wisps
+        float3 e2=q/512.0+erosionPhase.xyz;
+        float4 E=erosionNoise.SampleLevel(erosionSampler,frac(float3(TTC2R45(e2.xy),e2.z)),TTC3MipLevel(shapeSpan,512.0/(1.4142*32),5));
+        wor=lerp(.55,.5*E.g+.3*E.b+.2*E.a,coarse);
+        if(fine>0) {
+            float3 e3=q/128.0+frac(4*erosionPhase.xyz);
+            float4 F=erosionNoise.SampleLevel(erosionSampler,frac(float3(TTC2R27(e3.xy)+float2(.29,.71),e3.z)),TTC3MipLevel(spanM,128.0/(2.2361*32),5));
+            wor=lerp(wor,.7*wor+.3*(.6*F.g+.4*F.b),fine);
+        }
+    }
+    float wisp=saturate(1-2.2*hrel)*.7;                                 // wispy (inverted) low, billowy (Worley) high
+    float d=lerp(wor,1-wor,wisp);
+    float W=max(18+.03*S,.8*spanM+8);                                   // crisp edge band (m), ~ the resolvable footprint
+    // The flat base takes part in the profile with a narrower band, so it is textured but stays flat.
+    float dbM=z-zb-35*coarse*(.55-wor);                                // undulating (not cut-flat) base, shadowed from below
+    float p0=saturate(min(sdM,2.0*dbM)/W);
+    float E=coarse*.9*saturate(1.25-1.6*d+.25);                          // erosion amount from the detail field
+    float dens=TTC4Remap(p0,E,1.0);
+    float baseM=8+.25*spanM+stepVerticalM;
+    dens*=saturate(dbM/baseM);
+    // Height gradient (per type: humilis/fair thin bases, towers dense bodies) and interior variation.
+    float grad=lerp(t==5||t==4?.45:.6,1.0,smoothstep(0,.25,hrel))*(1-.25*smoothstep(.75,1.0,hrel));
+    dens*=grad*(.8+.2*wor);
+    // Thinner outer flanks low in the cloud: seen from below, bright translucent edges around a darker thick centre.
+    dens*=lerp(lerp(.4,1.0,saturate(sdM/(4*W))),1.0,smoothstep(.25,.6,hrel));
+    depthM=max(0.0,min(sdM,dbM));
+    aboveM=max(0.0,topM-z);
+    return dens;
+}
+
+// Cirrus is a thin (~50-90 m) horizontal layer whose centre height undulates over kilometres. Patterns are 2D in the
+// layer, so they must not be extruded through a thick deck: seen overhead, a thick extrusion projects every fibre as a
+// radial line toward the zenith ("warp speed"). Thin layer + per-pixel slant footprint keep fibres horizontal.
+// Uncinus: tuft heads in wind-aligned cells (NA along x NC across per fibre-frame unit), each trailing a hooked
+// streak that sinks slightly below the layer (short, inclined fallstreak). hs: layer half-thickness (deck fraction).
+float TTC4Uncinus(float2 w,float hl,float hs,float c,float fp) {
+    const int NA=12,NC=40;
+    float2 g=w*float2(NA,NC);int2 i0=int2(floor(g));
+    float dens=0;
+    [unroll]for(int di=-2;di<=0;di++) [unroll]for(int dj=-1;dj<=1;dj++) {
+        int2 ci=i0+int2(di,dj);
+        uint hsh=TTC2Hash(uint3(TTC2Wrap(ci.x,NA),TTC2Wrap(ci.y,NC),377u));
+        float r0=float(hsh&255u)/255.0,r1=float((hsh>>8)&255u)/255.0,r2=float((hsh>>16)&255u)/255.0,r3=float(hsh>>24)/255.0;
+        if(r0>c*.15)continue;                                         // sparse tufts: probability ~0.15 x local cover
+        float2 head=float2(ci)+float2(.15+.5*r1,.2+.6*r2);
+        float len=1.0+2.0*r3;                                          // streak length (cells along)
+        float a=(g.x-head.x)/len;
+        if(a<-.12||a>1.0)continue;
+        float aa=saturate(a);
+        float hook=(r1-.5)*2.0;                                        // across-wind hook (cells)
+        float yc=head.y+hook*aa*aa;
+        float wy=.08+.22*aa;                                           // comma head, widening soft trail
+        float vert=(hl+2.5*hs*aa*(.5+.5*r2))/(hs*(1+aa));              // trail sinks ~1-2 layer thicknesses
+        float across=(g.y-yc)/wy;
+        float body=exp(-across*across-vert*vert);
+        float along=a<0?saturate(1+a/.12):(a<.12?1.0:exp(-2.2*(a-.12)))*(1-smoothstep(.8,1.0,a));
+        dens=max(dens,body*along*(.6+.4*r0/max(c*.15,1e-3)));
+    }
+    float f1=1-abs(TTC2Noise(w*float2(10,420),uint2(10,420),261u));f1*=f1*f1;
+    f1=lerp(.35,f1,saturate(1/(420*fp)-.5));
+    return dens*(.6+.4*f1);
+}
+
+// Fibratus patch in one fibre orientation: soft filament bands with fine fibres.
+float TTC4FibreSheet(float2 w,float fp,uint salt) {
+    float band=smoothstep(.15,.85,.5+.5*TTC2Noise(w*float2(4,24),uint2(4,24),salt))*smoothstep(.2,.7,.5+.5*TTC2Noise(w*float2(7,11),uint2(7,11),salt+1u));
+    float f2=1-abs(TTC2Noise(w*float2(16,260),uint2(16,260),salt+2u));f2*=f2;f2=lerp(.5,f2,saturate(1/(260*fp)-.5));
+    return band*(.55+.45*f2);
+}
+
+float TTC4Cirrus(float3 p,float h,float c,float cirrusParam,float footprintM,float thicknessM,float4 weatherPhase,float fiberDirection,
+    float4 erosionPhase,Texture3D erosionNoise,SamplerState erosionSampler) {
+    if(c<=0||h<=0||h>=1)return 0;
+    footprintM=max(footprintM,1.0);
+    float2 uv=p.xy/32768.0+weatherPhase.xy;
+    float T=max(thicknessM,100.0);
+    // Undulating thin layer: centre height varies gently over ~5-15 km; half-thickness 40 m.
+    float hc=.5+.15*TTC2Noise(TTC2R27(uv)*3,uint2(3,3),291u)+.04*TTC2Noise(TTC2R45(uv)*9,uint2(9,9),292u);
+    float hs=40.0/T; // fixed thin layer: a footprint-widened layer re-extrudes fibres into vertical streaks near the horizon
+    float hl=h-hc;
+    float layer=exp(-hl*hl/(hs*hs));
+    // Local fibre orientation varies between patches: three neighbouring lattice directions blended by patch weights.
+    float k=round(fiberDirection);
+    float wa=smoothstep(-.2,.6,TTC2Noise(TTC2R63(uv)*4,uint2(4,4),293u)),wb=smoothstep(-.2,.6,TTC2Noise(TTC2R27(uv)*4,uint2(4,4),294u));
+    float w0=1,w1=wa*wa,w2=wb*wb;float ws=w0+w1+w2;
+    float2 d0=TTC2FiberDir(k),d1=TTC2FiberDir(k+1),d2=TTC2FiberDir(k+7);
+    float2 q0=TTC2FiberFrame(uv,d0),q1=TTC2FiberFrame(uv,d1),q2=TTC2FiberFrame(uv,d2);
+    q0.y+=.012*TTC2Noise(q0*float2(2,3),uint2(2,3),271u);
+    float fp0=2*footprintM*length(d0)/32768.0,fp1=2*footprintM*length(d1)/32768.0,fp2=2*footprintM*length(d2)/32768.0;
+    float sheet=(w0*TTC4FibreSheet(q0,fp0,281u)+w1*TTC4FibreSheet(q1,fp1,301u)+w2*TTC4FibreSheet(q2,fp2,311u))/ws;
+    // Patchy coverage: clear gaps between fibrous patches.
+    float patch=smoothstep(.35,.75,.5+.5*TTC2Noise(TTC2R45(uv)*6,uint2(6,6),295u)+.25*(c-.5));
+    float unc=TTC4Uncinus(q0,hl,hs,smoothstep(0,.8,c),fp0);
+    return saturate(max(.8*unc,.5*sheet*layer*patch*smoothstep(.1,.6,c)));
+}
+
+float3 TTC4Extinction(float3 PositionCm,float AltitudeCm,float4 Conservative,
+    float3 CameraPositionCm,float2 ViewSize,float2 TanHalfFov,float ShadowDistanceCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,
+    float4 CloudWeatherPhase,float4 CloudShapePhase,float4 CloudErosionPhase,float CloudFiberDirection,float3 SunDirection,
+    Texture3D CloudShapeNoise128,SamplerState CloudShapeNoise128Sampler,
+    Texture3D CloudErosionNoise32,SamplerState CloudErosionNoise32Sampler,
+    out float3 AlbedoOut,out float AmbientOcclusionOut) {
+    AlbedoOut=.999;AmbientOcclusionOut=1;
+    if(Conservative.x<=0||CloudType<.5)return 0;
+    int t=TTC2Type(CloudType);
+    float3 p=TruthCloudENUV2(PositionCm);float altitude=AltitudeCm*.01;
+    float3 cameraDelta=TruthCloudENUV2(PositionCm-CameraPositionCm);
+    float distanceM=max(length(cameraDelta),1.0);
+    float sinLocal=abs(cameraDelta.z/distanceM+distanceM/6371000.0);
+    float2 pixelAngle=2*abs(TanHalfFov)/max(ViewSize,float2(1,1));
+    float footprintM=ShadowDistanceCm>0?0:distanceM*max(pixelAngle.x,pixelAngle.y);
+    float stepM=TTC3RayStepM(PositionCm,CameraPositionCm,ShadowDistanceCm);
+    float spanM=max(footprintM,.5*stepM);
+    float hrel,depthM,aboveM;
+    float mainHeight=TTC2Height(altitude,CloudBaseM,CloudThicknessM);
+    float mainDensity=TTC4Main(p,mainHeight,t,Conservative.y,Conservative.w,CloudThicknessM,spanM,stepM*sinLocal,
+        CloudShapePhase,CloudErosionPhase,CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler,footprintM,stepM,hrel,depthM,aboveM);
+    // Thin layer: the slant footprint uses the layer thickness (~90 m), not the deck thickness.
+    float upperDensity=Conservative.z>0?TTC4Cirrus(p,TTC2Height(altitude,CloudCirrusBaseM,CloudCirrusThicknessM),Conservative.z,CloudCirrusCoverage,
+        max(max(footprintM*(.5+.5/max(sinLocal,.08)),.5*stepM),90.0*sqrt(max(0.0,1-sinLocal*sinLocal))/max(sinLocal,.05)),CloudCirrusThicknessM,CloudWeatherPhase,CloudFiberDirection,CloudErosionPhase,CloudErosionNoise32,CloudErosionNoise32Sampler):0;
+    if(mainDensity>0) {
+        // Powder (Schneider 2015): in-scattering builds up with depth, so thin edges facing away from the sun are
+        // darker than the body; off toward the sun so the forward-scattering silver lining stays.
+        float cosView=dot(normalize(PositionCm-CameraPositionCm),SunDirection/max(length(SunDirection),1e-6));
+        float powder=.45*saturate(.65-.65*cosView)*exp(-depthM/70);
+        AlbedoOut=.999*(1-powder);
+        // Sky ambient attenuated by the cloud column above (dark bases under thick towers, bright tops).
+        // Fair-weather types keep grey-white bases (sky ambient only mildly occluded); convective towers darken more.
+        AmbientOcclusionOut=TTC2Stratiform(t)?lerp(.55,1.0,exp(-aboveM/1200)):lerp(t==3||t==6?.45:.7,1.0,exp(-aboveM/(t==3||t==6?600.0:400.0)));
+    }
+    float sigma=mainDensity*clamp(CloudExtinctionPerM,0,.15)+upperDensity*.002; // cirrus optical depth ~0.1-0.5: translucent
+    return sigma.xxx;
+}
+
+float4 TTC4Conservative(float3 PositionCm,float AltitudeCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,float4 CloudWeatherPhase,float CloudFiberDirection,
+    float4 CloudShapePhase,Texture3D CloudShapeNoise128,SamplerState CloudShapeNoise128Sampler) {
+    return TTC3Conservative(PositionCm,AltitudeCm,CloudCoverage,CloudType,CloudExtinctionPerM,CloudBaseM,CloudThicknessM,CloudCirrusCoverage,
+        CloudCirrusBaseM,CloudCirrusThicknessM,CloudWeatherPhase,CloudFiberDirection,CloudShapePhase,CloudShapeNoise128,CloudShapeNoise128Sampler);
+}
+
+// City glow on cloud bases (night v1.1): light from the city below (upward luminance L_up, cd/m^2, warm colour,
+// fed by the night module as CloudGroundGlow = colour x L_up, zero by day) is diffusely reflected by the base. A slab
+// whose source function is S = albedo x L_up gives radiance S (1 - exp(-tau)); the source decays upward from the
+// layer base over ~3 mean free paths (light from below reaches only the lower part of the cloud).
+float3 TTC4Emission(float3 PositionCm,float3 ExtinctionRGB,float CloudExtinctionPerM,float4 StormLightningPositionENU,float4 StormLightningEmission,
+    float AltitudeCm,float CloudBaseM,float3 CloudGroundGlow) {
+    float3 e=TTC2LightningEmission(PositionCm,ExtinctionRGB,CloudExtinctionPerM,StormLightningPositionENU,StormLightningEmission);
+    float3 glow=clamp(CloudGroundGlow,0,10);
+    if(any(glow>0)&&CloudExtinctionPerM>0) {
+        float above=max(0.0,AltitudeCm*.01-CloudBaseM);
+        float penetration=3.0/max(CloudExtinctionPerM,1e-3);
+        e+=ExtinctionRGB*(.8*glow*exp(-above/penetration));
+    }
+    return e;
+}
+
+float3 TTC4LightningEmission(float3 PositionCm,float3 ExtinctionRGB,float CloudExtinctionPerM,float4 StormLightningPositionENU,float4 StormLightningEmission) {
+    return TTC2LightningEmission(PositionCm,ExtinctionRGB,CloudExtinctionPerM,StormLightningPositionENU,StormLightningEmission);
+}
+#endif

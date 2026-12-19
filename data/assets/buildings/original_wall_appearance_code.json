@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "prepared_only": true,
+  "license_text": {
+    "destination": "Source/TruthTracks/BUILDING_WALL_LICENSE",
+    "snapshot": {
+      "file": "tmp/building_wall_appearance_v1/deployment_v1/snapshots/Source/TruthTracks/BUILDING_WALL_LICENSE",
+      "sha256": "16baf1073369ce460e3cf46131ec343b3464534eb45fb0ad8742659a50ab4883",
+      "bytes": 2406
+    }
+  },
+  "snapshot_utc": "2026-10-18T01:57:56.411355+00:00",
+  "original_files": [
+    {
+      "file": "tools/building_wall_appearance.py",
+      "snapshot": "tmp/building_wall_appearance_v1/snapshots/tools/building_wall_appearance.py",
+      "sha256": "81db24b94e93cfe69ef48778535e426ddaac5c9bdb9017f71f23d9872168fc06",
+      "scope": "Full new original wall-only code."
+    },
+    {
+      "file": "Source/TruthTracks/TruthWallAppearance.cpp",
+      "snapshot": "tmp/building_wall_appearance_v1/snapshots/Source/TruthTracks/TruthWallAppearance.cpp",
+      "sha256": "3e57d61188908b6b332188157d043afe5502a2182cf1134b605c3b73888bb43c",
+      "scope": "Full new original wall-only code."
+    },
+    {
+      "file": "Source/TruthTracks/TruthWallAppearance.h",
+      "snapshot": "tmp/building_wall_appearance_v1/snapshots/Source/TruthTracks/TruthWallAppearance.h",
+      "sha256": "63be6be8c94e05082cf353d918a3f146618241f50dab1e1b2a6595384abc1db7",
+      "scope": "Full new original wall-only code."
+    },
+    {
+      "file": "tmp/building_wall_appearance_v1/wall_shader.py",
+      "sha256": "a330389d3aed9ae655f512df81e01bbc2792efa3ec29c9439079c0c0c7d47674",
+      "bytes": 1011,
+      "scope": "Full new original graph/author/audit/test code; reused textures separately licensed."
+    },
+    {
+      "file": "tmp/building_wall_appearance_v1/author_wall_materials.py",
+      "sha256": "43d4976eb577abeb877d5a3c694f1adf01fc737cae9ede6d5e0e402d99b7232b",
+      "bytes": 5123,
+      "scope": "Full new original graph/author/audit/test code; reused textures separately licensed."
+    },
+    {
+      "file": "tmp/building_wall_appearance_v1/audit_wall_materials.py",
+      "sha256": "2a5408d9e537d1624faf7abd089e8875f08d12589fa3476f9b3f87ffe8bf66a9",
+      "bytes": 5118,
+      "scope": "Full new original graph/author/audit/test code; reused textures separately licensed."
+    },
+    {
+      "file": "tmp/building_wall_appearance_v1/test_wall_appearance.py",
+      "sha256": "b65c99001a81d8baa9b84cf432b42927c25c32849344f0768836709e875b1197",
+      "bytes": 6303,
+      "scope": "Full new original graph/author/audit/test code; reused textures separately licensed."
+    },
+    {
+      "file": "tmp/building_wall_appearance_v1/deployment_v1/deploy_wall_materials.py",
+      "sha256": "926e1fb5d4bba14926e2cc9e3a017f6148c8f4ade29a6071862762679e5d47d2",
+      "bytes": 12102,
+      "scope": "Full new original deployment/refork helper; staged root-run only."
+    },
+    {
+      "file": "tmp/building_wall_appearance_v1/deployment_v1/refork_tree_profiles.py",
+      "sha256": "657f120ae324a2950cc9bec7f83bc675e273a70285ef7602cc4eda4148d26955",
+      "bytes": 8957,
+      "scope": "Full new original deployment/refork helper; staged root-run only."
+    }
+  ],
+  "original_integration_contributions_only": [
+    {
+      "file": "Source/TruthTracks/TruthBuildings.cpp",
+      "snapshot": "tmp/building_wall_appearance_v1/snapshots/Source/TruthTracks/TruthBuildings.cpp",
+      "sha256_snapshot": "8401c17d78b5d994cbb0144950d4f6908c04f936730fe920e494524cbaa44f1c",
+      "base_sha256": "9d94040a05d06df2b51ca4f7f36f61f7a93f9cd1693ecce20e8f807b78c240eb",
+      "scope": "Only optional prepared wall-role selection, target linear WallAlbedo, ContextFacade0, parent/parameter readback and material assignment. Legacy facade geometry, openings, foundations and default tint path excluded."
+    },
+    {
+      "file": "Source/TruthTracks/TruthContextFeatures.cpp",
+      "snapshot": "tmp/building_wall_appearance_v1/snapshots/Source/TruthTracks/TruthContextFeatures.cpp",
+      "sha256_snapshot": "6266bf4cffa6ca0f7ab7afd79f2075793f3a6d4a86e616c8ca1073caaa588052",
+      "base_sha256": "bf39b9531babbed880242e60c1822228232018a18dda6277511fc3e643ac391f",
+      "scope": "Only optional six-role wall batches, metre UV0 versus retained bay/storey UV1, wall tangent construction, material/finite-UV readback and existing night-MID registration. Roofs/undersides and tree renderer suffix excluded and unchanged."
+    },
+    {
+      "file": "Source/TruthTracks/TruthMeshPartition.h",
+      "snapshot": "tmp/building_wall_appearance_v1/snapshots/Source/TruthTracks/TruthMeshPartition.h",
+      "sha256_snapshot": "7adf8601de06a85365d8faaaff23367e921be70d08b247af2d99ae0cfec49117",
+      "base_sha256": "6c4beca9f24ad68f9ef9dc153a0951dc4c3e05c75b8665c9c7b73f8bf331b2dd",
+      "scope": "Only optional SourceUV1 argument, corresponding remap and guarded multi-UV procedural-mesh overload. Existing no-UV1 calls retain their old overload; unrelated partitioning excluded."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "snapshot": "tmp/building_wall_appearance_v1/snapshots/Source/TruthTracks/TruthSimulation.cpp",
+      "sha256_snapshot": "cb808f0dd26bc2998a44302056bb8b51f290a4857b971b49a1d86fc26c29212d",
+      "base_sha256": "3b29e7ca7ac929c7d12a07727e4a7cb4bad475cf23fb4753257e77c1fc820593",
+      "scope": "Only optional wall-state initialization/validation and BeginRun catalog/binding preservation. Other scene/UI/lifecycle code excluded; separate online/UI changes not granted by this snapshot."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "snapshot": "tmp/building_wall_appearance_v1/snapshots/Source/TruthTracks/TruthSimulation.h",
+      "sha256_snapshot": "32f065d8530153809cba9f14519dcc97edd7244068b4c0cb47e62bfea1db2d89",
+      "base_sha256": "53b0620573a324fc22fa193f65dc4ecae78b3c234f08c67fe1ca1ab56aa295ae",
+      "scope": "Only forward declaration and optional FTruthWallAppearance shared-state member. All unrelated declarations excluded."
+    }
+  ],
+  "grant_boundary": "Original new files and exact additive hunks only. No whole-file/whole-Source relicense, no grant for Unreal Engine or geographic/third-party asset data. Online/UI integration is separately scoped.",
+  "frozen_wall_stage": {
+    "manifest": {
+      "file": "tmp/building_wall_appearance_v1/manifest.json",
+      "sha256": "769cc6562e41cac9f9cfa13ec4387427edf8b5eb3293dd75f069003bcf1989f7",
+      "bytes": 3328
+    },
+    "patch": {
+      "file": "tmp/building_wall_appearance_v1/integration.patch",
+      "sha256": "16c76c408500c9f1baa33521dc50df9f43f5a189545ca669bdac0e61c04365a3",
+      "bytes": 36296
+    },
+    "readiness": {
+      "file": "tmp/building_wall_appearance_v1/readiness.json",
+      "sha256": "2a6122565588fc3e8fedce73a3bf0090ef63c176351b1f27a0de7c0ca4191547",
+      "bytes": 5423
+    }
+  },
+  "cpu_acceptance": {
+    "passed": true,
+    "tests": 6,
+    "command": ".venv/Scripts/python.exe -m unittest discover -s tmp/building_wall_appearance_v1 -p test_wall_appearance.py",
+    "scope": "Wall attributes and unchanged rows; core-only/no-context behavior and malformed-context refusal; separate metre/grid UV; normalized color math; combined standalone HLSL compilation."
+  },
+  "native_acceptance": {
+    "status": "pending",
+    "assets_authored": false,
+    "source_promoted": false,
+    "compiled": false,
+    "rendered": false,
+    "scope": "Stage only; no native/image/performance/photorealism acceptance."
+  },
+  "reused_texture_rights": {
+    "license": "CC0-1.0 as recorded in separate provenance; no MIT relicense of source images",
+    "provenance": [
+      {
+        "file": "data/assets/buildings/provenance.json",
+        "sha256": "dd53cfb2f24930a7b99a462160a4613bac3c6ba28d4af6acfc4bf4d69ac18b03",
+        "bytes": 9321
+      },
+      {
+        "file": "data/assets/surfaces/provenance.json",
+        "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a",
+        "bytes": 14613
+      }
+    ],
+    "source_and_package_receipts": {
+      "file": "tmp/building_wall_appearance_v1/wall_texture_stats.json",
+      "sha256": "e0ddd9d37283cdfb9ff7b016ca321b43c5048fdc78abb9051668f869ea9a031c",
+      "bytes": 16301
+    },
+    "usage": "Fifteen existing color/normal/roughness packages from five sets; no new downloads or texture imports. Original graph code recolors luminance detail; no calibrated albedo claim."
+  },
+  "runtime_packaging_limits": [
+    "Native admission requires canonical catalog and direct Content uasset SHA verification in the full project layout. Source-free cooked/Pak proof/cook inclusion remains future work.",
+    "Wall runtime does not require its temporary author scripts; unchanged older sway runtime has its separate author-source portability limitation."
+  ]
+}

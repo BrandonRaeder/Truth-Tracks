@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_CaravanAmphibious",
+  "title": "Cessna 208 Caravan (Amphibious version) (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_CaravanAmphibious/cruise.blend",
+    "sha256": "fc6b9bbb8dc88d606de613a80e984a9e250d45c8c5b84ee3b9198a6530f69988"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/extracted/Cessna-208-CaravanA/caravanA.blend",
+    "bytes": 10041520,
+    "archive_entry": "Cessna-208-CaravanA/caravanA.blend",
+    "sha256": "e9fa80839ec256bb7fe0ba2ac8efd9c1d43bd47ee42c067a50e510af8c476e21"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66878",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "321d0574012059b1f52acf0eccb1830d1a30a31e5c91b9406e73553d3940a8a7"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/extracted/Cessna-208-CaravanA/Read-Me.txt",
+        "sha256": "b54ccf4ed89e2563ae4bb42f77d1dfeff761970dc79c94395e7715d62112f0f2"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_caravanamphibious.json",
+        "sha256": "4549424974230f0c42a14a802274bf85d9b5d0520e855fc9d8e180aeacafc2e9"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 15.875,
+      "length": 12.6746
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://cessna.txtav.com/-/media/cessna/files/product-cards/turboprop/grand_caravan_ex_product_card.pdf ; Long-fuselage Caravan family span/length only. Exact engine and float manufacturer not established; landplane height not applied to amphibious floats. Float layer10 explicitly included."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronD2",
+        "aileronG",
+        "aileronG2",
+        "ailerons",
+        "ailes",
+        "ailes2",
+        "antennes",
+        "attaches",
+        "axeFD",
+        "axeFG",
+        "axes",
+        "barres",
+        "bulbe",
+        "direction",
+        "echappe",
+        "flotteurs",
+        "fuselage",
+        "gouvernailD",
+        "gouvernailG",
+        "lampes",
+        "lampetrs",
+        "lampetrsD",
+        "lampetrsG",
+        "pito",
+        "porteAD",
+        "porteAG",
+        "porteB",
+        "porteH",
+        "profondeur",
+        "rame",
+        "roueAFD",
+        "roueAFG",
+        "roueFD",
+        "roueFG",
+        "souslampes",
+        "trous",
+        "trousF",
+        "vitres",
+        "vitresAD",
+        "vitresAG",
+        "vitresporte",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -5.908213376998901,
+        1.4901161193847656e-08,
+        0.4332106038928032
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial bounds define shaft Y/Z; propeller blade axial midpoint defines X. RPM is an uncoupled visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_4": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/legacy_migration_e9fa80839ec256bb7fe0/Textures/05cbbafb1f49ee9df7d6.png",
+        "sha256": "05cbbafb1f49ee9df7d6e1b199fc800e46c48836293f8a601990bdd6f8205de6"
+      },
+      "uv_layer": "UVTex",
+      "base_color_encoding": "linear"
+    },
+    "TT_Legacy_21": {
+      "base_color": [
+        1.0,
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.5,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_22": {
+      "base_color": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.5,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_28": {
+      "base_color": [
+        0.5,
+        0.6000000238418579,
+        0.699999988079071
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "echappe": "TT_Original_DarkMetal",
+    "roueAFD": "TT_Original_Rubber",
+    "roueAFG": "TT_Original_Rubber",
+    "roueFD": "TT_Original_Rubber",
+    "roueFG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static airborne amphibious configuration: main tires raised within open float wells, bow wheels folded forward/up, water rudders raised. Float braces retained. General arrangement informed by Wipaire 8750 manual figures 3-1/4-5; exact source float make, dimensions, linkage and pose not calibrated. No water contact or landing acceptance.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/legacy_migration_e9fa80839ec256bb7fe0/derived.blend",
+      "sha256": "8d1406f54030c1e82a89e0c8e4ea97dc3e17f8aa6d47e82c7fabdba2eed2aee4"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.001290791374393,
+      "bounds_flu_m": [
+        [
+          -6.305982446058375,
+          -7.937499999999999,
+          -2.9964062082228926
+        ],
+        [
+          6.305982446058376,
+          7.9375,
+          2.9964062082228926
+        ]
+      ],
+      "dimensions_flu_m": [
+        12.611964892116752,
+        15.875,
+        5.992812416445785
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.004941781822167756
+      },
+      "dimension_basis": "https://cessna.txtav.com/-/media/cessna/files/product-cards/turboprop/grand_caravan_ex_product_card.pdf ; Long-fuselage Caravan family span/length only. Exact engine and float manufacturer not established; landplane height not applied to amphibious floats. Float layer10 explicitly included.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/fixed_wing_bays.json",
+      "sha256": "49b19dfcd042b6586ec90b2df612707f6bed290a130967c7de00e2acfc787106"
+    },
+    "removed_objects": [],
+    "static_rotations": [
+      {
+        "objects": [
+          "roueFD",
+          "roueFG"
+        ],
+        "translation_source": [
+          0,
+          0,
+          0.4
+        ]
+      },
+      {
+        "objects": [
+          "axeFD",
+          "roueAFD"
+        ],
+        "pivot_source": [
+          -5.55,
+          1.567,
+          -1.75
+        ],
+        "axis": "Y",
+        "angle_deg": 70
+      },
+      {
+        "objects": [
+          "axeFG",
+          "roueAFG"
+        ],
+        "pivot_source": [
+          -5.55,
+          -1.567,
+          -1.75
+        ],
+        "axis": "Y",
+        "angle_deg": 70
+      },
+      {
+        "objects": [
+          "gouvernailD"
+        ],
+        "pivot_source": [
+          3.045,
+          1.567,
+          -1.02
+        ],
+        "axis": "Y",
+        "angle_deg": -75
+      },
+      {
+        "objects": [
+          "gouvernailG"
+        ],
+        "pivot_source": [
+          3.045,
+          -1.567,
+          -1.02
+        ],
+        "axis": "Y",
+        "angle_deg": -75
+      }
+    ],
+    "panels": [],
+    "configuration_source": {
+      "file": "data/assets/fixed_wing_cruise_config.json",
+      "sha256": "67517e69cc31df0ec4e13692931a8ebf086f97659e5d3420bcdb0447b44fdbfb"
+    }
+  }
+}

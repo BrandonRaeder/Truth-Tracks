@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_yak23",
+  "source_mesh_grant": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+  "primary_reference": {
+    "url": "https://muzeumlotnictwa.pl/en/exhibits/jakowlew-jak-23-2/",
+    "evidence": {
+      "file": "Saved/AssetReview/adversary_evidence/yak23_polish.html",
+      "sha256": "b2f469b43ea92c14535db6cff23ef0feb40531a0da6c4ee4c82379598f840d38"
+    }
+  },
+  "target_span_m": 8.73,
+  "target_length_m": 8.16,
+  "reference_objects": [
+    "yak23"
+  ],
+  "reference_definition": "Polish Aviation Museum Yak-23: wing span8.73m,length8.16m. Source airframe is the span reference; external wingtip tanks remain,so total visual beam is slightly wider. Exact source serial and gear-up height unverified.",
+  "authoring": {
+    "file": "reports/adversary_yak23_metric_authoring.json",
+    "sha256": "7bf5fe095a59270eacac2925da6beb535fa477754d61ede8e857530ce88c9003"
+  },
+  "limitations": [
+    "Family/reference-envelope approximation,not a certified manufacturer digital twin or exact source serial identification.",
+    "Ground height,CG,mass properties,engine/aero behavior and cockpit detail remain unmeasured. Source proxy geometry is low polygon.",
+    "Forward source fit is recorded separately from the uniform SI scale. Public reference values can differ by variant/probe/gear definition."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_B7478",
+      "title": "Boeing 747 Intercontinental",
+      "display_name": "Boeing747-8 passenger (experimental cruise)",
+      "reference": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf ; Boeing January2026 RevE,section2.2.2,printed2-5/PDF16 passenger747-8 drawing actually inspected. Span68.40m,length76.25m. No freighter substitution; source local details and cruise height unverified.",
+      "rotors": [],
+      "prior": {
+        "mass": 260000,
+        "area": 554.0,
+        "thrust": 1040000,
+        "speed": 200.0,
+        "envelope": [
+          150.0,
+          240.0
+        ],
+        "controller": "coordinated_energy_v4",
+        "propulsion": "jet_thrust_prior",
+        "zero_lift_drag_coefficient": 0.019
+      },
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Learjet75",
+      "title": "Learjet 75",
+      "display_name": "Learjet75 (experimental cruise)",
+      "reference": "https://www.easa.europa.eu/en/downloads/7485/en ; EASA IM.A.020Issue18,7August2026,PDFp11 actual dimensions table for Learjet75:span15.56m,length17.77m,area28.95m2. PDFp13 lists14.01kN maximum continuous thrust per engine. Source is a family approximation; no serial identification,manufacturer handling or gear-up-height acceptance.",
+      "rotors": [],
+      "prior": {
+        "mass": 8000,
+        "area": 28.95,
+        "thrust": 28020,
+        "speed": 170.0,
+        "envelope": [
+          130.0,
+          210.0
+        ],
+        "controller": "coordinated_energy_v4",
+        "propulsion": "jet_thrust_prior"
+      },
+      "motion_type": "fixed_wing"
+    }
+  ],
+  "held": [
+    {
+      "id": "Apache",
+      "title": "Apache Helicopter",
+      "reason": "Four-blade rotor radii/layout and source height require explicit geometry correction before admission; primary NASA facts located."
+    },
+    {
+      "id": "Typhoon",
+      "title": "Eurofighter Typhoon",
+      "reason": "Known source Crysis-named components omitted,but an additional human-like source part remains visible in source review. Explicit source-face/component provenance and removal still required."
+    }
+  ]
+}

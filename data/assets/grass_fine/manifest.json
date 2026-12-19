@@ -1,0 +1,30 @@
+{
+  "generator": "tools/prepare_grass_tufts_blender.py",
+  "source": "Original procedural blade geometry",
+  "form": "fine",
+  "seed": 20261014,
+  "tufts": 96,
+  "blades": 1536,
+  "vertices": 16896,
+  "triangles": 13824,
+  "height_range_m": [
+    0.03,
+    0.075
+  ],
+  "width_range_m": [
+    0.0015,
+    0.004
+  ],
+  "bend_range_m": [
+    0.015,
+    0.04
+  ],
+  "radius_m": 0.3916965196364782,
+  "height_m": 0.08421109475516296,
+  "maximum_scaled_radius_with_wind_m": 0.4704509975819499,
+  "uv0": "Cross-leaf width and length; normalized actual height rewritten after import",
+  "sha256": "805d4c18a867d53a9f0a7ffb21ccece2fbd89b716e34f7045ae377c0e1013a26",
+  "limitations": [
+    "Generic short grass; no local species, density or seasonal calibration"
+  ]
+}

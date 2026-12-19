@@ -1,0 +1,40 @@
+{
+  "id": "boeing247_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 15.6172544957964,
+  "wing_span_m": 22.6,
+  "wing_area_m2": 77.7,
+  "mass_kg": 5500,
+  "inertia_kg_m2": [
+    56183.60000000001,
+    40243.275267768026,
+    91605.53150437964
+  ],
+  "propulsion": "power_prior",
+  "power_w": 820000,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06052910896624768,
+  "nominal_speed_mps": 65,
+  "accepted_speed_range_mps": [
+    55,
+    78
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Boeing 247 / 247A-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://airandspace.si.edu/collection-objects/boeing-247-d/nasm_A19540069000 ; 247-family span and length. Source archive variant is unresolved (247/247A title, 247/247D texture); not relabelled as a verified 247D. Museum disassembly height is not used to validate source deployed-gear height.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

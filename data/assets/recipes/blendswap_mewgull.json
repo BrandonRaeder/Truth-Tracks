@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_MewGull",
+  "title": "Mew Gull family (approximate)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/historical_review/MewGull/review.blend",
+    "sha256": "6572055a00bba5677c74aef80bdcd25f3baa6c832c8e7892ccb9ccb300b2bc43"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/f2817e835cb5288a73a3/extracted/Percival-Mew-Gull/mewgull.blend",
+    "bytes": 3521216,
+    "archive_entry": "Percival-Mew-Gull/mewgull.blend",
+    "sha256": "60d5ec05f34238edc2059c9b73d85f2c4277147d006baa9ec29e7db890cef7e4"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "http://www.blendswap.com/blends/view/70212",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/f2817e835cb5288a73a3/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "0986a4150307abbe5e5007bafff420863b79b4bea5026635b16ea0066a053d8d"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/f2817e835cb5288a73a3/extracted/Percival-Mew-Gull/Read-Me.txt",
+        "sha256": "488580e6a8be99bf6561c6f1d603bc149f3a052e4ac6067ea520ef5cb2f86bd9"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_mewgull.json",
+        "sha256": "922d09d3a7bd4e63575235c5655082b91cd66952effa8a83ed0dc7ba57e398e0"
+      }
+    ],
+    "notice": "Select the independently supplied, asset-specific CC0 declaration in this exact archive. The same named creator supplied a separate GPL Read-Me, preserved as provenance. CC0 is the selected alternative grant for exterior geometry; no blanket relicensing, GPL code, FDM, source scripts, publisher bitmap or detailed instrument selection. No independent upstream title warranty.",
+    "third_party_rights_pending": false,
+    "conflicting_terms": false
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 7.32
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Flugsport18Apr1934 issue8 early MewGull-family report span7.32m/length5.56m, read via Pennula period-journal transcription. Source E3H label is unverified; early-family appearance approximation only."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "axes",
+        "cacheD",
+        "cacheG",
+        "canopy",
+        "direction",
+        "echappes",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "inttourcanopy",
+        "inttourvitres",
+        "intvitres",
+        "intvitrescanopy",
+        "pate",
+        "pito",
+        "planchet",
+        "profondeurD",
+        "profondeurG",
+        "roueD",
+        "roueG",
+        "tourcanopy",
+        "tourvitres",
+        "trous",
+        "trousD",
+        "trousG",
+        "vitres",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -2.475391387939453,
+        -7.185446432919253e-08,
+        0.14749300242422006
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "motion": "rotor"
+    }
+  ],
+  "materials": {
+    "Historical_MewGull_aileronD_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_aileronG_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_ailes_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_ailes2_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_axes_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_bol_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_cacheD_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_cacheG_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_canopy_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_MewGull_direction_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_echappes_0": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_fuselage_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_helice_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_interieur_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_inttour_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_inttourcanopy_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_inttourvitres_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_MewGull_intvitres_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_MewGull_intvitrescanopy_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_MewGull_pate_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_pito_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_planchet_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_profondeurD_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_profondeurG_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_roueD_0": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_roueG_0": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_tourcanopy_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_tourvitres_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_MewGull_trous_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_trousD_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_trousG_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_vitres_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_MewGull_voletD_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_MewGull_voletG_0": {
+      "base_color": [
+        0.8,
+        0.79,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed source landing gear/controls and selected exterior. Important rotors animate; small moving parts remain static.",
+  "changes": [
+    "Uniform size normalization and explicit exterior selection; source indexed shape preserved unless a separately recorded rigid pose is applied.",
+    "Original unbranded scalar finish; publisher images/scripts and detailed instrument/font layers omitted. Explicit Unreal sidedness/winding preparation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_or_class_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "calibrated_dimensions": false,
+    "approximate_scale_basis": "Flugsport18Apr1934 issue8 early MewGull-family report span7.32m/length5.56m, read via Pennula period-journal transcription. Source E3H label is unverified; early-family appearance approximation only.",
+    "default_scene_allowed": false,
+    "limitations": [
+      "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+      "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+      "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+      "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+      "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "asset": "F16 jet fighter",
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/01fd1d8c6d33461a85ba/extracted/F16BlendSwap.blend",
+    "archive_entry": "F16BlendSwap.blend",
+    "bytes": 673856,
+    "sha256": "de449bfd3c892d09eb3f6af1a369797e2bd248548f7ec79c535d2738c900605b"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "GreenMotion",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/01fd1d8c6d33461a85ba/extracted/82390 - LICENSE.html",
+      "sha256": "65a81e6e85aaf1de620c1b0acd638d7ee64faa18a944db50cbcf1a49c254e571"
+    }
+  ],
+  "source_page": "https://blendswap.com/blend/16639",
+  "creator_basis": "Distinctive full asset description exactly matches archived82390 license HTML and current16639 uploader page. Current page labels changed toCC0/Cycles181KB; archived source is Blender2.73/Internal andCC-BY3.0. Only the exact archived grant is selected.",
+  "selected_objects": [
+    "Body",
+    "Cocpit",
+    "Empennage",
+    "InsideFlaps",
+    "LeadingEdges",
+    "MissilesLunchPad",
+    "OutsideFlaps",
+    "Steer"
+  ],
+  "omissions": [
+    "Intermediate FuselageCrossSection16/20 reference meshes; source publisher scripts."
+  ],
+  "retained_texture_files": [],
+  "materials": "Original scalar body,radome,nozzle and translucent canopy finishes; source has no images.",
+  "geometry_changes": {
+    "source_dimensions": [
+      9.261173725128174,
+      5.534387111663818,
+      2.799220323562622
+    ],
+    "x_correction": 0.9040076979791791,
+    "basis": "Explicit authoring correction along source forward axis before final uniform SI normalization; preserves lateral/vertical source geometry. This is a reviewed approximate shape repair, not CAD reconstruction.",
+    "omissions": [
+      "Intermediate FuselageCrossSection16/20 source references and publisher scripts excluded."
+    ]
+  },
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Specific archived grant and known creator attribution; no manufacturer endorsement or CAD/performance acceptance."
+}

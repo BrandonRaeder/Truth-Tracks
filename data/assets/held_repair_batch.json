@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_P51_Mustang",
+      "title": "P-51 Mustang family with full cruise covers",
+      "display_name": "P-51 Mustang family with full cruise covers (experimental)",
+      "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196263/north-american-p-51d-mustang/ ; Museum P51D family span37ft,length32ft3in. Exact asset serial/engine not identified. Height omitted: wheels removed for cruise.",
+      "prior": {
+        "mass": 4200.0,
+        "area": 21.83,
+        "power": 1118550.0,
+        "speed": 110.0,
+        "envelope": [
+          85.0,
+          135.0
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "Mustang_Propeller"
+          ],
+          "pivot_source": [
+            0.002357051009312272,
+            -3.3510382175445557,
+            0.7677817344665527
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1200
+        }
+      ],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Apache_Family",
+      "title": "Apache family with repaired rotor layout",
+      "display_name": "Apache family with repaired rotor layout (experimental)",
+      "reference": "https://ntrs.nasa.gov/api/citations/19890008207/downloads/19890008207.pdf : MDHC/NASA CR177455,printed pp2-3/PDF8-9,main radius288in,289RPM,tail radius4.58ft and four blades in two opposite pairs60degrees apart. https://ntrs.nasa.gov/api/citations/19910006294/downloads/19910006294.pdf : GENHEL printed pp28-29/PDF34-35,main289RPM,tail1403RPM,body48.16ft,main-front12.57ft and swept-tail13.97ft heights. Actual relevant pages visually inspected. Family/reference-envelope approximation,not exact source serial or calibrated aircraft.",
+      "prior": {
+        "mass": 6600.0,
+        "profile": "data/dynamics/candidate_rotorcraft_profiles/apache_family_powered_prior_v1.json"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "Cylinder.010",
+            "Cylinder.016"
+          ],
+          "pivot_source": [
+            -0.028608064816978543,
+            -2.665621709637759,
+            3.1447269731636336
+          ],
+          "axis_flu": [
+            0,
+            0,
+            1
+          ],
+          "spin_rpm": 289
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "Cylinder.012"
+          ],
+          "pivot_source": [
+            0.6909868285814739,
+            6.198680794311036,
+            2.8620720000000004
+          ],
+          "axis_flu": [
+            0,
+            1,
+            0
+          ],
+          "spin_rpm": 1403
+        }
+      ],
+      "motion_type": "rotorcraft"
+    }
+  ]
+}

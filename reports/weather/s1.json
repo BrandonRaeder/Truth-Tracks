@@ -1,0 +1,653 @@
+{
+ "label": "s1",
+ "results": [
+  {
+   "name": "denver_dry",
+   "scene": "ecology_denver_classes_v3_lanes_v1",
+   "exit_code": 0,
+   "report": "reports/weather/s1_denver_dry.json",
+   "camera": [
+    32.253752798642644,
+    15.436896740097794,
+    1.6239999999999999
+   ],
+   "look_at": [
+    10.431224439860399,
+    -13.656106817976866,
+    0.771
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T064454_D4138542",
+   "labels": {
+    "time_class": "day",
+    "sun_altitude_deg": 64.76,
+    "local_solar_hour": 10.5,
+    "season": "summer",
+    "koppen": "Dfa",
+    "air_temp_c": 24.6,
+    "precipitation": "none",
+    "precipitation_intensity": 0.0,
+    "lightning": false,
+    "ground": "dry",
+    "snow_cover": 0.0,
+    "fog": "none",
+    "visibility_m": null,
+    "cloud": "fair",
+    "wind_mps": 5.0,
+    "night": false
+   },
+   "surface": {
+    "wet": 0.0,
+    "puddles": 0.0,
+    "rain_ripples": 0.0,
+    "snow_cover": 0.0,
+    "slush": 0.0,
+    "snowfall": 0.0,
+    "vehicle_spray": 0.0
+   },
+   "utc": "2026-06-21T17:30:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.005154,
+    "iso": 50,
+    "aperture": 8.0,
+    "ev100": 14.6
+   },
+   "camera_settings": {
+    "ExposureS": "0.018439",
+    "ISO": "50.0",
+    "Aperture": "8.0"
+   },
+   "first_pass": {
+    "run": "Saved\\Runs\\20261019T064408_8E19C911",
+    "metered_median": 0.23529411764705882,
+    "camera_settings": {
+     "ExposureS": "0.005154",
+     "ISO": "50",
+     "Aperture": "8.0"
+    }
+   },
+   "metered_ev": 1.84
+  },
+  {
+   "name": "denver_rain",
+   "scene": "ecology_denver_classes_v3_lanes_v1",
+   "exit_code": 0,
+   "report": "reports/weather/s1_denver_rain.json",
+   "camera": [
+    32.253752798642644,
+    15.436896740097794,
+    1.6239999999999999
+   ],
+   "look_at": [
+    10.431224439860399,
+    -13.656106817976866,
+    0.771
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T064628_37248446",
+   "labels": {
+    "time_class": "day",
+    "sun_altitude_deg": 64.76,
+    "local_solar_hour": 10.5,
+    "season": "summer",
+    "koppen": "Dfa",
+    "air_temp_c": 24.6,
+    "precipitation": "rain",
+    "precipitation_intensity": 0.6,
+    "lightning": false,
+    "ground": "puddled",
+    "snow_cover": 0.0,
+    "fog": "precipitation",
+    "visibility_m": 4593.5,
+    "cloud": "overcast",
+    "wind_mps": 8.6,
+    "night": false
+   },
+   "surface": {
+    "wet": 0.9302278192527592,
+    "puddles": 0.7065378041425721,
+    "rain_ripples": 0.6,
+    "snow_cover": 0.0,
+    "slush": 0.0,
+    "snowfall": 0.0,
+    "vehicle_spray": 0.78
+   },
+   "utc": "2026-06-21T17:30:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.023357,
+    "iso": 50,
+    "aperture": 8.0,
+    "ev100": 12.42
+   },
+   "camera_settings": {
+    "ExposureS": "0.010611",
+    "ISO": "50.0",
+    "Aperture": "8.0"
+   },
+   "first_pass": {
+    "run": "Saved\\Runs\\20261019T064541_9728B817",
+    "metered_median": 0.5725490196078431,
+    "camera_settings": {
+     "ExposureS": "0.023357",
+     "ISO": "50",
+     "Aperture": "8.0"
+    }
+   },
+   "metered_ev": -1.14
+  },
+  {
+   "name": "denver_rain_far",
+   "scene": "ecology_denver_classes_v3_lanes_v1",
+   "exit_code": 0,
+   "report": "reports/weather/s1_denver_rain_far.json",
+   "camera": [
+    37.416117478907836,
+    -2.2737367544323206e-13,
+    144.006502662359
+   ],
+   "look_at": [
+    167.41611747890786,
+    225.16660498395382,
+    -0.5854383923410225
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T064800_11E75394",
+   "labels": {
+    "time_class": "day",
+    "sun_altitude_deg": 64.76,
+    "local_solar_hour": 10.5,
+    "season": "summer",
+    "koppen": "Dfa",
+    "air_temp_c": 24.6,
+    "precipitation": "rain",
+    "precipitation_intensity": 0.9,
+    "lightning": false,
+    "ground": "puddled",
+    "snow_cover": 0.0,
+    "fog": "precipitation",
+    "visibility_m": 2430.4,
+    "cloud": "overcast",
+    "wind_mps": 8.1,
+    "night": false
+   },
+   "surface": {
+    "wet": 1.0,
+    "puddles": 0.9619160400982947,
+    "rain_ripples": 0.9,
+    "snow_cover": 0.0,
+    "slush": 0.0,
+    "snowfall": 0.0,
+    "vehicle_spray": 1.0
+   },
+   "utc": "2026-06-21T17:30:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.013792,
+    "iso": 100,
+    "aperture": 8.0,
+    "ev100": 12.18
+   },
+   "camera_settings": {
+    "ExposureS": "0.003315",
+    "ISO": "100.0",
+    "Aperture": "8.0"
+   },
+   "first_pass": {
+    "run": "Saved\\Runs\\20261019T064714_CB03914A",
+    "metered_median": 0.7647058823529411,
+    "camera_settings": {
+     "ExposureS": "0.013792",
+     "ISO": "100",
+     "Aperture": "8.0"
+    }
+   },
+   "metered_ev": -2.06
+  },
+  {
+   "name": "denver_fog_dawn",
+   "scene": "ecology_denver_classes_v3_lanes_v1",
+   "exit_code": 0,
+   "report": "reports/weather/s1_denver_fog_dawn.json",
+   "camera": [
+    32.253752798642644,
+    15.436896740097794,
+    1.6239999999999999
+   ],
+   "look_at": [
+    10.431224439860399,
+    -13.656106817976866,
+    0.771
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T064932_E050FE65",
+   "labels": {
+    "time_class": "dawn",
+    "sun_altitude_deg": -0.68,
+    "local_solar_hour": 6.25,
+    "season": "autumn",
+    "koppen": "Dfa",
+    "air_temp_c": 4.6,
+    "precipitation": "none",
+    "precipitation_intensity": 0.0,
+    "lightning": false,
+    "ground": "dry",
+    "snow_cover": 0.0,
+    "fog": "radiation",
+    "visibility_m": 678.4,
+    "cloud": "clear",
+    "wind_mps": 7.1,
+    "night": false
+   },
+   "surface": {
+    "wet": 0.3,
+    "puddles": 0.0,
+    "rain_ripples": 0.0,
+    "snow_cover": 0.0,
+    "slush": 0.0,
+    "snowfall": 0.0,
+    "vehicle_spray": 0.0,
+    "interior_lit": 0.55
+   },
+   "utc": "2026-10-20T13:15:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.013697,
+    "iso": 200,
+    "aperture": 8.0,
+    "ev100": 11.19
+   },
+   "camera_settings": {
+    "ExposureS": "0.027394",
+    "ISO": "1600.0",
+    "Aperture": "8.0"
+   },
+   "first_pass": {
+    "run": "Saved\\Runs\\20261019T064845_0121CBFD",
+    "metered_median": 0.054901960784313725,
+    "camera_settings": {
+     "ExposureS": "0.013697",
+     "ISO": "200",
+     "Aperture": "8.0"
+    }
+   },
+   "metered_ev": 4.0
+  },
+  {
+   "name": "denver_snow_slush",
+   "scene": "ecology_denver_classes_v3_lanes_v1",
+   "exit_code": 0,
+   "report": "reports/weather/s1_denver_snow_slush.json",
+   "camera": [
+    32.253752798642644,
+    15.436896740097794,
+    1.6239999999999999
+   ],
+   "look_at": [
+    10.431224439860399,
+    -13.656106817976866,
+    0.771
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T065634_099FD5D9",
+   "labels": {
+    "time_class": "day",
+    "sun_altitude_deg": 29.96,
+    "local_solar_hour": 12.0,
+    "season": "winter",
+    "koppen": "Dfa",
+    "air_temp_c": -1.7,
+    "precipitation": "snow",
+    "precipitation_intensity": 0.55,
+    "lightning": false,
+    "ground": "snow",
+    "snow_cover": 0.921,
+    "fog": "precipitation",
+    "visibility_m": 1508.1,
+    "cloud": "overcast",
+    "wind_mps": 9.6,
+    "night": false
+   },
+   "surface": {
+    "wet": 0.35,
+    "puddles": 0.0,
+    "rain_ripples": 0.0,
+    "snow_cover": 0.921,
+    "slush": 0.884,
+    "snowfall": 0.55,
+    "vehicle_spray": 0.0
+   },
+   "utc": "2026-01-20T19:00:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.014989,
+    "iso": 50,
+    "aperture": 8.0,
+    "ev100": 13.06
+   },
+   "camera_settings": {
+    "ExposureS": "0.014989",
+    "ISO": "50",
+    "Aperture": "8.0"
+   },
+   "metered_median": 0.5647058823529412
+  },
+  {
+   "name": "alki_dusk",
+   "scene": "ecology_alki_classes_v3",
+   "exit_code": 0,
+   "report": "reports/weather/s1_alki_dusk.json",
+   "camera": [
+    84.95459757194237,
+    129.0145477368104,
+    68.56677786294354
+   ],
+   "look_at": [
+    310.12120255589645,
+    259.0145477368104,
+    -1.276559918285023
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T065204_0BD29D06",
+   "labels": {
+    "time_class": "dusk",
+    "sun_altitude_deg": 0.03,
+    "local_solar_hour": 18.01,
+    "season": "autumn",
+    "koppen": "Csb",
+    "air_temp_c": 19.2,
+    "precipitation": "none",
+    "precipitation_intensity": 0.0,
+    "lightning": false,
+    "ground": "wet_after_rain",
+    "snow_cover": 0.0,
+    "fog": "none",
+    "visibility_m": null,
+    "cloud": "broken",
+    "wind_mps": 4.8,
+    "night": false
+   },
+   "surface": {
+    "wet": 0.6333581672050059,
+    "puddles": 0.18961819515097886,
+    "rain_ripples": 0.0,
+    "snow_cover": 0.0,
+    "slush": 0.0,
+    "snowfall": 0.0,
+    "vehicle_spray": 0.3,
+    "interior_lit": 0.9
+   },
+   "utc": "2026-09-20T02:10:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.014478,
+    "iso": 200,
+    "aperture": 8.0,
+    "ev100": 11.11
+   },
+   "camera_settings": {
+    "ExposureS": "0.028757",
+    "ISO": "200.0",
+    "Aperture": "8.0"
+   },
+   "first_pass": {
+    "run": "Saved\\Runs\\20261019T065127_E51ACC48",
+    "metered_median": 0.2196078431372549,
+    "camera_settings": {
+     "ExposureS": "0.014478",
+     "ISO": "200",
+     "Aperture": "8.0"
+    }
+   },
+   "metered_ev": 0.99
+  },
+  {
+   "name": "siena_night",
+   "scene": "newloc_siena_classes_v3",
+   "exit_code": 0,
+   "report": "reports/weather/s1_siena_night.json",
+   "camera": [
+    66.0,
+    -98.0,
+    4.96
+   ],
+   "look_at": [
+    50.0,
+    -112.0,
+    11.74
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T065332_33746218",
+   "labels": {
+    "time_class": "night",
+    "sun_altitude_deg": -44.25,
+    "local_solar_hour": 22.59,
+    "season": "spring",
+    "koppen": "Csa",
+    "air_temp_c": 10.0,
+    "precipitation": "none",
+    "precipitation_intensity": 0.0,
+    "lightning": false,
+    "ground": "dry",
+    "snow_cover": 0.0,
+    "fog": "none",
+    "visibility_m": null,
+    "cloud": "fair",
+    "wind_mps": 6.8,
+    "night": true
+   },
+   "surface": {
+    "wet": 0.0,
+    "puddles": 0.0,
+    "rain_ripples": 0.0,
+    "snow_cover": 0.0,
+    "slush": 0.0,
+    "snowfall": 0.0,
+    "vehicle_spray": 0.0,
+    "interior_lit": 1.0
+   },
+   "utc": "2026-03-14T21:50:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.021655,
+    "iso": 6400,
+    "aperture": 2.8,
+    "ev100": 2.5
+   },
+   "camera_settings": {
+    "ExposureS": "0.033333",
+    "ISO": "25600.0",
+    "Aperture": "2.8"
+   },
+   "first_pass": {
+    "run": "Saved\\Runs\\20261019T065247_A859F0A4",
+    "metered_median": 0.00392156862745098,
+    "camera_settings": {
+     "ExposureS": "0.021655",
+     "ISO": "6400",
+     "Aperture": "2.8"
+    }
+   },
+   "metered_ev": 4.0
+  },
+  {
+   "name": "yellowknife_snow",
+   "scene": "newloc_yellowknife_classes_v3",
+   "exit_code": 0,
+   "report": "reports/weather/s1_yellowknife_snow.json",
+   "camera": [
+    50.17273192237792,
+    -101.51556978010484,
+    -0.2988928191649134
+   ],
+   "look_at": [
+    61.17273192237792,
+    -120.56812866336249,
+    -2.667639341840651
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T065407_144CE471",
+   "labels": {
+    "time_class": "day",
+    "sun_altitude_deg": 12.91,
+    "local_solar_hour": 11.88,
+    "season": "winter",
+    "koppen": "Dfc",
+    "air_temp_c": -14.8,
+    "precipitation": "none",
+    "precipitation_intensity": 0.0,
+    "lightning": false,
+    "ground": "snow",
+    "snow_cover": 0.944,
+    "fog": "none",
+    "visibility_m": null,
+    "cloud": "overcast",
+    "wind_mps": 5.4,
+    "night": false
+   },
+   "surface": {
+    "wet": 0.0,
+    "puddles": 0.0,
+    "rain_ripples": 0.0,
+    "snow_cover": 0.944,
+    "slush": 0.396,
+    "snowfall": 0.0,
+    "vehicle_spray": 0.0
+   },
+   "utc": "2026-02-10T19:30:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.011842,
+    "iso": 50,
+    "aperture": 8.0,
+    "ev100": 13.4
+   },
+   "camera_settings": {
+    "ExposureS": "0.011842",
+    "ISO": "50",
+    "Aperture": "8.0"
+   },
+   "metered_median": 0.4
+  },
+  {
+   "name": "yellowknife_snowfall_far",
+   "scene": "newloc_yellowknife_classes_v3",
+   "exit_code": 0,
+   "report": "reports/weather/s1_yellowknife_snowfall_far.json",
+   "camera": [
+    -152.85840763783165,
+    -101.51556978010484,
+    80.25107632872871
+   ],
+   "look_at": [
+    -152.8584076378317,
+    -361.51556978010484,
+    23.849213476787746
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T065437_2F16DD8A",
+   "labels": {
+    "time_class": "day",
+    "sun_altitude_deg": 12.91,
+    "local_solar_hour": 11.88,
+    "season": "winter",
+    "koppen": "Dfc",
+    "air_temp_c": -14.8,
+    "precipitation": "snow",
+    "precipitation_intensity": 0.9,
+    "lightning": false,
+    "ground": "snow",
+    "snow_cover": 0.988,
+    "fog": "precipitation",
+    "visibility_m": 622.5,
+    "cloud": "overcast",
+    "wind_mps": 9.6,
+    "night": false
+   },
+   "surface": {
+    "wet": 0.35,
+    "puddles": 0.0,
+    "rain_ripples": 0.0,
+    "snow_cover": 0.988,
+    "slush": 0.379,
+    "snowfall": 0.9,
+    "vehicle_spray": 0.0
+   },
+   "utc": "2026-02-10T19:30:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.025737,
+    "iso": 50,
+    "aperture": 8.0,
+    "ev100": 12.28
+   },
+   "camera_settings": {
+    "ExposureS": "0.025737",
+    "ISO": "50",
+    "Aperture": "8.0"
+   },
+   "metered_median": 0.611764705882353
+  },
+  {
+   "name": "nizwa_dust",
+   "scene": "newloc_nizwa_classes_v3",
+   "exit_code": 0,
+   "report": "reports/weather/s1_nizwa_dust.json",
+   "camera": [
+    350.43226240299504,
+    -201.6571511680815,
+    61.18979114842897
+   ],
+   "look_at": [
+    480.4322624029951,
+    -426.82375615203557,
+    -11.890617331304096
+   ],
+   "passed": true,
+   "run": "Saved\\Runs\\20261019T065733_19D12B17",
+   "labels": {
+    "time_class": "day",
+    "sun_altitude_deg": 74.01,
+    "local_solar_hour": 10.84,
+    "season": "spring",
+    "koppen": "BWh",
+    "air_temp_c": 32.1,
+    "precipitation": "none",
+    "precipitation_intensity": 0.0,
+    "lightning": false,
+    "ground": "dry",
+    "snow_cover": 0.0,
+    "fog": "dust",
+    "visibility_m": 3430.5,
+    "cloud": "fair",
+    "wind_mps": 7.7,
+    "night": false
+   },
+   "surface": {
+    "wet": 0.0,
+    "puddles": 0.0,
+    "rain_ripples": 0.0,
+    "snow_cover": 0.0,
+    "slush": 0.0,
+    "snowfall": 0.0,
+    "vehicle_spray": 0.0,
+    "dust_haze": 0.705
+   },
+   "utc": "2026-05-15T07:00:00Z",
+   "exposure_prior": {
+    "exposure_s": 0.005154,
+    "iso": 50,
+    "aperture": 8.0,
+    "ev100": 14.6
+   },
+   "camera_settings": {
+    "ExposureS": "0.001379",
+    "ISO": "50.0",
+    "Aperture": "8.0"
+   },
+   "first_pass": {
+    "run": "Saved\\Runs\\20261019T065708_B6D93DD0",
+    "metered_median": 0.7647058823529411,
+    "camera_settings": {
+     "ExposureS": "0.005154",
+     "ISO": "50",
+     "Aperture": "8.0"
+    }
+   },
+   "metered_ev": -1.9
+  }
+ ],
+ "sheet": "reports/screenshots/progress/weather_s1.png"
+}

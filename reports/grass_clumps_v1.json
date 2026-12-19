@@ -1,0 +1,221 @@
+{
+  "schema": "truthtracks.report.grass_clumps.v1",
+  "generated_utc": "2026-10-18T12:04:49.491922+00:00",
+  "catalog": {
+    "path": "data/assets/vegetation_procedural_v1/grass_catalog_v1.json",
+    "sha256": "8318f4f9ebc08d7c64c70e6099842f03c01014ac0716eb5e1b32eb8da2800202"
+  },
+  "contact_sheet": {
+    "path": "reports/screenshots/progress/grass_clumps_v1.png",
+    "sha256": "4e648d0d1af364a900e94d630f903d8db11472c0a44a537da7d2120d5189f358"
+  },
+  "panels": [
+    {
+      "type": "temperate_lawn",
+      "variants": "reports/screenshots/progress/grass_clumps_v1_panels/temperate_lawn_variants.png",
+      "closeup": "reports/screenshots/progress/grass_clumps_v1_panels/temperate_lawn_closeup.png",
+      "field": "reports/screenshots/progress/grass_clumps_v1_panels/temperate_lawn_field.png",
+      "assets": [
+        "grass_temperate_lawn_a",
+        "grass_temperate_lawn_b",
+        "grass_temperate_lawn_c",
+        "grass_temperate_lawn_d",
+        "grass_temperate_lawn_e"
+      ]
+    },
+    {
+      "type": "temperate_meadow",
+      "variants": "reports/screenshots/progress/grass_clumps_v1_panels/temperate_meadow_variants.png",
+      "closeup": "reports/screenshots/progress/grass_clumps_v1_panels/temperate_meadow_closeup.png",
+      "field": "reports/screenshots/progress/grass_clumps_v1_panels/temperate_meadow_field.png",
+      "assets": [
+        "grass_temperate_meadow_a",
+        "grass_temperate_meadow_b",
+        "grass_temperate_meadow_c",
+        "grass_temperate_meadow_d",
+        "grass_temperate_meadow_e"
+      ]
+    },
+    {
+      "type": "tallgrass_prairie",
+      "variants": "reports/screenshots/progress/grass_clumps_v1_panels/tallgrass_prairie_variants.png",
+      "closeup": "reports/screenshots/progress/grass_clumps_v1_panels/tallgrass_prairie_closeup.png",
+      "field": "reports/screenshots/progress/grass_clumps_v1_panels/tallgrass_prairie_field.png",
+      "assets": [
+        "grass_tallgrass_prairie_a",
+        "grass_tallgrass_prairie_b",
+        "grass_tallgrass_prairie_c",
+        "grass_tallgrass_prairie_d",
+        "grass_tallgrass_prairie_e"
+      ]
+    },
+    {
+      "type": "savanna_tussock",
+      "variants": "reports/screenshots/progress/grass_clumps_v1_panels/savanna_tussock_variants.png",
+      "closeup": "reports/screenshots/progress/grass_clumps_v1_panels/savanna_tussock_closeup.png",
+      "field": "reports/screenshots/progress/grass_clumps_v1_panels/savanna_tussock_field.png",
+      "assets": [
+        "grass_savanna_tussock_a",
+        "grass_savanna_tussock_b",
+        "grass_savanna_tussock_c",
+        "grass_savanna_tussock_d",
+        "grass_savanna_tussock_e"
+      ]
+    },
+    {
+      "type": "arid_sparse",
+      "variants": "reports/screenshots/progress/grass_clumps_v1_panels/arid_sparse_variants.png",
+      "closeup": "reports/screenshots/progress/grass_clumps_v1_panels/arid_sparse_closeup.png",
+      "field": "reports/screenshots/progress/grass_clumps_v1_panels/arid_sparse_field.png",
+      "assets": [
+        "grass_arid_sparse_a",
+        "grass_arid_sparse_b",
+        "grass_arid_sparse_c",
+        "grass_arid_sparse_d",
+        "grass_arid_sparse_e"
+      ]
+    },
+    {
+      "type": "alpine_tussock",
+      "variants": "reports/screenshots/progress/grass_clumps_v1_panels/alpine_tussock_variants.png",
+      "closeup": "reports/screenshots/progress/grass_clumps_v1_panels/alpine_tussock_closeup.png",
+      "field": "reports/screenshots/progress/grass_clumps_v1_panels/alpine_tussock_field.png",
+      "assets": [
+        "grass_alpine_tussock_a",
+        "grass_alpine_tussock_b",
+        "grass_alpine_tussock_c",
+        "grass_alpine_tussock_d",
+        "grass_alpine_tussock_e"
+      ]
+    },
+    {
+      "type": "tundra_sedge",
+      "variants": "reports/screenshots/progress/grass_clumps_v1_panels/tundra_sedge_variants.png",
+      "closeup": "reports/screenshots/progress/grass_clumps_v1_panels/tundra_sedge_closeup.png",
+      "field": "reports/screenshots/progress/grass_clumps_v1_panels/tundra_sedge_field.png",
+      "assets": [
+        "grass_tundra_sedge_a",
+        "grass_tundra_sedge_b",
+        "grass_tundra_sedge_c",
+        "grass_tundra_sedge_d",
+        "grass_tundra_sedge_e"
+      ]
+    },
+    {
+      "type": "wetland_sedge",
+      "variants": "reports/screenshots/progress/grass_clumps_v1_panels/wetland_sedge_variants.png",
+      "closeup": "reports/screenshots/progress/grass_clumps_v1_panels/wetland_sedge_closeup.png",
+      "field": "reports/screenshots/progress/grass_clumps_v1_panels/wetland_sedge_field.png",
+      "assets": [
+        "grass_wetland_sedge_a",
+        "grass_wetland_sedge_b",
+        "grass_wetland_sedge_c",
+        "grass_wetland_sedge_d",
+        "grass_wetland_sedge_e"
+      ]
+    }
+  ],
+  "asset_count": 40,
+  "fbx_count": 120,
+  "types": {
+    "temperate_lawn": {
+      "variants": 5,
+      "height_m": [
+        0.067,
+        0.106
+      ],
+      "tris_lod0": [
+        418,
+        476
+      ],
+      "density_per_m2": 5.0
+    },
+    "temperate_meadow": {
+      "variants": 5,
+      "height_m": [
+        0.386,
+        0.601
+      ],
+      "tris_lod0": [
+        810,
+        924
+      ],
+      "density_per_m2": 8.0
+    },
+    "tallgrass_prairie": {
+      "variants": 5,
+      "height_m": [
+        0.907,
+        1.787
+      ],
+      "tris_lod0": [
+        696,
+        780
+      ],
+      "density_per_m2": 4.0
+    },
+    "savanna_tussock": {
+      "variants": 5,
+      "height_m": [
+        0.375,
+        1.013
+      ],
+      "tris_lod0": [
+        762,
+        786
+      ],
+      "density_per_m2": 2.5
+    },
+    "arid_sparse": {
+      "variants": 5,
+      "height_m": [
+        0.136,
+        0.393
+      ],
+      "tris_lod0": [
+        224,
+        232
+      ],
+      "density_per_m2": 0.4
+    },
+    "alpine_tussock": {
+      "variants": 5,
+      "height_m": [
+        0.133,
+        0.269
+      ],
+      "tris_lod0": [
+        416,
+        472
+      ],
+      "density_per_m2": 6.0
+    },
+    "tundra_sedge": {
+      "variants": 5,
+      "height_m": [
+        0.098,
+        0.188
+      ],
+      "tris_lod0": [
+        382,
+        408
+      ],
+      "density_per_m2": 8.0
+    },
+    "wetland_sedge": {
+      "variants": 5,
+      "height_m": [
+        0.638,
+        1.188
+      ],
+      "tris_lod0": [
+        876,
+        966
+      ],
+      "density_per_m2": 4.0
+    }
+  },
+  "budget_lod0_max_tris": 1500,
+  "budget_ok": true,
+  "blender_log": "reports/benchmark/grass_clumps_v1_blender.log"
+}

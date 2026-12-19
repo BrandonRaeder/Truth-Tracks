@@ -1,0 +1,40 @@
+{
+  "id": "commander500_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 11.190357187458753,
+  "wing_span_m": 14.95,
+  "wing_area_m2": 23.7,
+  "mass_kg": 2600,
+  "inertia_kg_m2": [
+    11622.129999999997,
+    9767.479330666962,
+    20320.128864133607
+  ],
+  "propulsion": "power_prior",
+  "power_w": 373000,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.042191610287109986,
+  "nominal_speed_mps": 80,
+  "accepted_speed_range_mps": [
+    60,
+    98
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Aero Commander 500-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.twincommander.com/models/500 ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions. Family reference; source has three-bladed props and a longer nose, subtype not independently established.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

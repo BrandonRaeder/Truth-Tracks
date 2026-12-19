@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_Mig_25",
+  "source_mesh_grant": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+  "primary_reference": {
+    "url": "https://www.lennundusmuuseum.ee/en/gallery/fighters/mig-25/",
+    "evidence": {
+      "file": "Saved/AssetReview/adversary_evidence/mig25_estonian_080ddffbf73e1464.html",
+      "sha256": "080ddffbf73e1464be9d34ccd0a7bb3eb97b9951f9dbf1f4256268b3ea97c709"
+    }
+  },
+  "accepted_dimension": "wing_span_only",
+  "target_span_m": 14.01,
+  "source_derived_dimensions_flu_m": [
+    21.477079248943557,
+    14.01,
+    5.140758403967421
+  ],
+  "uniform_scale_m_per_source_unit": 0.10016348031900131,
+  "overall_length_verified": false,
+  "ground_height_verified": false,
+  "exact_variant_verified": false,
+  "reference_definition": "Estonian Aviation Museum reference lists span14.01m and length19.75m. Its length conflicts with the simplified source envelope and other published variant/probe totals. Only span is accepted; the source is not certified as the displayed variant.",
+  "scope": "Physically scaled distant-view family proxy. Source proportions retained unchanged; no manufacturer CAD,exact variant,pressure-probe length or close-up realism acceptance.",
+  "limitations": [
+    "Metric wingspan is verified against the selected primary reference; overall length and gear-up height remain approximations.",
+    "Mass,inertias,aerodynamics,engine response and bounded controller are explicit scenario priors,not measured type data.",
+    "Specific uploader CC0 declaration is retained with the original source receipt; no source raster,script,interior or exact serial claim."
+  ]
+}

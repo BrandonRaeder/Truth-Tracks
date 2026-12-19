@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "status": "elevation_evidence_only",
+  "display_only": true,
+  "bounds_lon_lat": [
+    -17.674226285559385,
+    27.36290909090909,
+    -15.609773714440614,
+    29.18109090909091
+  ],
+  "width": 800,
+  "height": 800,
+  "latitude": 28.272,
+  "longitude": -16.642,
+  "radius_m": 100000,
+  "target_spacing_m": 250,
+  "vertical_datum": "EGM2008 orthometric height (EPSG:3855)",
+  "sources": [
+    {
+      "index": 1,
+      "tile": "Copernicus_DSM_COG_10_N27_00_W018_00_DEM",
+      "cell_south_west": [
+        27,
+        -18
+      ],
+      "nominal_resolution_m": 30,
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N27_00_W018_00_DEM/Copernicus_DSM_COG_10_N27_00_W018_00_DEM.tif",
+      "etag": "\"c910d88c407c09f5e640c5b773dc6e0d\"",
+      "source_bytes": 771261,
+      "requested_range_bytes": 181437,
+      "transferred_bytes": 181437,
+      "contributed_pixels": 73080,
+      "grid": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          -18.000138888888888,
+          0.0,
+          -0.0002777777777777778,
+          28.000138888888888
+        ],
+        "overviews": [
+          2,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "tile": "Copernicus_DSM_COG_10_N27_00_W017_00_DEM",
+      "cell_south_west": [
+        27,
+        -17
+      ],
+      "nominal_resolution_m": 30,
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N27_00_W017_00_DEM/Copernicus_DSM_COG_10_N27_00_W017_00_DEM.tif",
+      "etag": "\"bb004134616dd8bd1d4b38318a1bf290\"",
+      "source_bytes": 93259,
+      "requested_range_bytes": 93259,
+      "transferred_bytes": 93259,
+      "contributed_pixels": 108640,
+      "grid": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          -17.000138888888888,
+          0.0,
+          -0.0002777777777777778,
+          28.000138888888888
+        ],
+        "overviews": [
+          2,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "tile": "Copernicus_DSM_COG_10_N27_00_W016_00_DEM",
+      "cell_south_west": [
+        27,
+        -16
+      ],
+      "nominal_resolution_m": 30,
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N27_00_W016_00_DEM/Copernicus_DSM_COG_10_N27_00_W016_00_DEM.tif",
+      "etag": "\"a65b0c2358484522e40778af30f7f620\"",
+      "source_bytes": 4677892,
+      "requested_range_bytes": 3301636,
+      "transferred_bytes": 3301636,
+      "contributed_pixels": 42280,
+      "grid": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          -16.000138888888888,
+          0.0,
+          -0.0002777777777777778,
+          28.000138888888888
+        ],
+        "overviews": [
+          2,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "tile": "Copernicus_DSM_COG_10_N28_00_W018_00_DEM",
+      "cell_south_west": [
+        28,
+        -18
+      ],
+      "nominal_resolution_m": 30,
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_W018_00_DEM/Copernicus_DSM_COG_10_N28_00_W018_00_DEM.tif",
+      "etag": "\"8a9b9823b170a0395c22494e809c172a\"",
+      "source_bytes": 4935199,
+      "requested_range_bytes": 1461791,
+      "transferred_bytes": 1461791,
+      "contributed_pixels": 114840,
+      "grid": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          -18.000138888888888,
+          0.0,
+          -0.0002777777777777778,
+          29.000138888888888
+        ],
+        "overviews": [
+          2,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "tile": "Copernicus_DSM_COG_10_N28_00_W017_00_DEM",
+      "cell_south_west": [
+        28,
+        -17
+      ],
+      "nominal_resolution_m": 30,
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_W017_00_DEM/Copernicus_DSM_COG_10_N28_00_W017_00_DEM.tif",
+      "etag": "\"81964ab2641614b64ca1c7b16152084b\"",
+      "source_bytes": 8892541,
+      "requested_range_bytes": 6664317,
+      "transferred_bytes": 6664317,
+      "contributed_pixels": 170720,
+      "grid": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          -17.000138888888888,
+          0.0,
+          -0.0002777777777777778,
+          29.000138888888888
+        ],
+        "overviews": [
+          2,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "tile": "Copernicus_DSM_COG_10_N28_00_W016_00_DEM",
+      "cell_south_west": [
+        28,
+        -16
+      ],
+      "nominal_resolution_m": 30,
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_W016_00_DEM/Copernicus_DSM_COG_10_N28_00_W016_00_DEM.tif",
+      "etag": "\"3275b4b382c12c3aee0dd0d8509f96b7\"",
+      "source_bytes": 2597165,
+      "requested_range_bytes": 1900544,
+      "transferred_bytes": 1900544,
+      "contributed_pixels": 66440,
+      "grid": {
+        "crs": "EPSG:4326",
+        "shape": [
+          3600,
+          3600
+        ],
+        "transform": [
+          0.0002777777777777778,
+          0.0,
+          -16.000138888888888,
+          0.0,
+          -0.0002777777777777778,
+          29.000138888888888
+        ],
+        "overviews": [
+          2,
+          4,
+          8
+        ]
+      }
+    }
+  ],
+  "indexes": [
+    {
+      "resolution_m": 30,
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/tileList.txt",
+      "sha256": "10604e3052c98a09e9216f1a8f0a555a04148419757575f783d4937fd44316dc",
+      "bytes": 1110900
+    },
+    {
+      "resolution_m": 90,
+      "url": "https://copernicus-dem-90m.s3.amazonaws.com/tileList.txt",
+      "sha256": "e5a5efe088e70506bc1007d22006bdcb09b0ec03177b62f9652363c13f49ed97",
+      "bytes": 1111950
+    }
+  ],
+  "ocean_only_cells": [
+    [
+      29,
+      -18
+    ],
+    [
+      29,
+      -17
+    ],
+    [
+      29,
+      -16
+    ]
+  ],
+  "ocean_filled_pixels": 64000,
+  "requested_range_bytes": 13602984,
+  "transferred_range_bytes": 13602984,
+  "transfer_limit_bytes": 100663296,
+  "license_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+  "attribution": "produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "liability": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30",
+  "documentation": "https://copernicus-dem-30m.s3.amazonaws.com/readme.html",
+  "limitations": [
+    "Distant display evidence only; no near-field terrain replacement or target truth.",
+    "Output samples are a bounded overview, not native 30/90 m resolution.",
+    "GLO-30 public tiles preferred; GLO-90 fallback where GLO-30 is absent. Only absence from both complete tile indexes permits a zero-height ocean tile.",
+    "DSM includes vegetation/buildings; source dates are not current conditions.",
+    "Sea/lake shore geometry and imagery are not prepared by this stage.",
+    "Vertical alignment to the existing context and renderer integration are pending; EGM2008 values are retained unchanged."
+  ],
+  "artifact": {
+    "file": "data/horizon/b3ea82eb9c66fe9c0957.npz",
+    "sha256": "b3ea82eb9c66fe9c09574f8f6487f0753afb6ff646abfe301b9e0cb0190de788",
+    "bytes": 196837
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": "truthtracks_ground_albedo_scan_contracts_v1",
+  "roles": {
+    "grass": {
+      "scan_file": "data/assets/surfaces/grass_ground/color_4k.png",
+      "scan_sha256": "baa1141d9b9d0f72a5a6ab73b5f59164e18c4f6cc362c7febdc05c1f20bb67e3",
+      "mean_linear_rgb": [
+        0.16103027381175716,
+        0.12047286533849516,
+        0.04977725647564836
+      ],
+      "anchor_luminance": 0.12399114742001312,
+      "luminance_bounds": [
+        0.062490186452127686,
+        0.22222287069833083
+      ],
+      "bounds_model": "2nd/98th percentile of fixed512x512 nearest original scan samples, linear sRGB",
+      "license": "CC0-1.0"
+    },
+    "soil": {
+      "scan_file": "data/assets/surfaces/brown_mud_dry/color_4k.png",
+      "scan_sha256": "c9dc2fc469713e33e3a789fd31b1a4223a59545cf83ab80468e9fd4cbc271db3",
+      "mean_linear_rgb": [
+        0.2000040976266102,
+        0.12619721159635638,
+        0.05998314888864515
+      ],
+      "anchor_luminance": 0.13710790023889158,
+      "luminance_bounds": [
+        0.010378132356437714,
+        0.4751403742499864
+      ],
+      "bounds_model": "2nd/98th percentile of fixed512x512 nearest original scan samples, linear sRGB",
+      "license": "CC0-1.0"
+    }
+  }
+}

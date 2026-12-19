@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_C130_Transport",
+  "title": "C-130 Transport (reviewed paint reconstruction)",
+  "asset_class": "aircraft",
+  "nanite": false,
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_C130_Transport/cruise.blend",
+    "sha256": "02b740187f0f40c34d45be6d3434d623f692e1505bc8c3aa6756ea37f465e8fc"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/66e4447c465cc9e60cab/extracted/HJ Media Studios - C130 Transport.blend",
+    "archive_entry": "HJ Media Studios - C130 Transport.blend",
+    "sha256": "c644c207d9111dafb838437aecfbe1cbf05f6249dd105c4c63d5ee7b54431884",
+    "bytes": 3065960
+  },
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "http://www.blendswap.com/blends/view/67155",
+    "author": "hjmediastudios",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/66e4447c465cc9e60cab/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "2f7ef2c25753571827d36bd821bd630a4c75aeef07daad24f8fe1303d3329e5d"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_c130_transport.json",
+        "sha256": "d0d04ea1451e1529445c7d8d0a1592f7efa1f7f1a896bd90f5ee01f6dacef42f"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Selected source grant and explicit component/material reconstruction recorded in rights review; retain source credits."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 40.4114,
+      "length": 29.7942
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.153aw.ang.af.mil/Media/Fact-Sheets/Display/Article/453292/c-130b-hercules/ ; ANG nonstretched C130 family dimensions132ft7in span,97ft9in length, converted exactly to metres. Source has six-blade propellers; exact source serial/engine equipment is not identified and no stretched-model relabeling is made. Some USAF pages give inconsistent metric conversions; those are not selected. Exact source subtype and gear-up height remain unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Cable",
+        "CableHook.L",
+        "CableHook.R",
+        "Cameras.Front.L",
+        "Cameras.Front.R",
+        "Cameras.Rear.L",
+        "Cameras.Rear.R",
+        "DoorHandle.L",
+        "DoorHandle.R",
+        "DoorHinges",
+        "DropTank.1.L",
+        "DropTank.1.R",
+        "DropTank.2.L",
+        "DropTank.2.R",
+        "Elevator.L",
+        "Elevator.R",
+        "Engine.1.L",
+        "Engine.1.R",
+        "Engine.2.L",
+        "Engine.2.R",
+        "Flap.1.L",
+        "Flap.1.R",
+        "Flap.2.L",
+        "Flap.2.R",
+        "Front Intake",
+        "Fuselage",
+        "Gear Cowling",
+        "GearFlap.Front.L",
+        "GearFlap.Front.R",
+        "GearFlap.Rear.L",
+        "GearFlap.Rear.R",
+        "Interior Lights",
+        "Interior Struts",
+        "Latch",
+        "Light.Tail",
+        "Light.Wing.L",
+        "Light.Wing.R",
+        "OilLine",
+        "Port.1.L",
+        "Port.1.R",
+        "Port.2.L",
+        "Port.2.R",
+        "Port.3.L",
+        "Port.3.R",
+        "Port.4.L",
+        "Port.4.R",
+        "Port.5.L",
+        "Port.5.R",
+        "Port.6.L",
+        "Port.6.R",
+        "Prong.Front.L",
+        "Prong.L",
+        "Prong.R",
+        "Prong.Top.1",
+        "Prong.Top.2",
+        "Radar.Rear",
+        "Radome.L",
+        "Radome.R",
+        "Ramp",
+        "RampHooks.Top",
+        "Rudder",
+        "Sensor.Tail.L",
+        "Sensor.Tail.R",
+        "Wings",
+        "Wiper.L",
+        "Wiper.R"
+      ]
+    },
+    {
+      "role": "Prop_1_L",
+      "motion": "rotor",
+      "objects": [
+        "Prop.1.L"
+      ],
+      "pivot_source": [
+        1.256173849105835,
+        -1.3829559087753296,
+        0.9054789543151855
+      ],
+      "axis_flu": [
+        -0.9999999999999961,
+        -5.173692668395518e-08,
+        7.078051424389423e-08
+      ],
+      "pivot_basis": "Original propeller-object origin and localY shaft axis, transformed explicitly into FLU. Source blades/spinner stay together. RPM is an uncoupled visual prior."
+    },
+    {
+      "role": "Prop_1_R",
+      "motion": "rotor",
+      "objects": [
+        "Prop.1.R"
+      ],
+      "pivot_source": [
+        -1.2561700344085693,
+        -1.3829560279846191,
+        0.9054786562919617
+      ],
+      "axis_flu": [
+        -0.9999949905932013,
+        -0.003159397331739212,
+        0.000192346051025125
+      ],
+      "pivot_basis": "Original propeller-object origin and localY shaft axis, transformed explicitly into FLU. Source blades/spinner stay together. RPM is an uncoupled visual prior."
+    },
+    {
+      "role": "Prop_2_L",
+      "motion": "rotor",
+      "objects": [
+        "Prop.2.L"
+      ],
+      "pivot_source": [
+        2.510453939437866,
+        -1.398802638053894,
+        0.9054794311523438
+      ],
+      "axis_flu": [
+        -0.9997711630663991,
+        -0.019506939122776467,
+        0.008780707654847432
+      ],
+      "pivot_basis": "Original propeller-object origin and localY shaft axis, transformed explicitly into FLU. Source blades/spinner stay together. RPM is an uncoupled visual prior."
+    },
+    {
+      "role": "Prop_2_R",
+      "motion": "rotor",
+      "objects": [
+        "Prop.2.R"
+      ],
+      "pivot_source": [
+        -2.5104544162750244,
+        -1.3988025188446045,
+        0.9054758548736572
+      ],
+      "axis_flu": [
+        -0.999193802952378,
+        -0.02558904087964897,
+        0.030934529710728628
+      ],
+      "pivot_basis": "Original propeller-object origin and localY shaft axis, transformed explicitly into FLU. Source blades/spinner stay together. RPM is an uncoupled visual prior."
+    }
+  ],
+  "materials": {
+    "Cable": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.08554469048976898,
+        0.0966014638543129,
+        0.11068856716156006
+      ]
+    },
+    "Dark Hull": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.05703405290842056,
+        0.06416735798120499,
+        0.0732354000210762
+      ]
+    },
+    "Engine": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "base_color_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/C130/Color_2.png",
+        "sha256": "d9ba26f5ca6256110af0f3abb00e078e0e0b9952598c3658fd70ee253e5e4bf2"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "UVMap"
+    },
+    "Fuselage": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "base_color_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/C130/Color_3.png",
+        "sha256": "6a30963bfc9cf90a97dbf481773028716f2fa629965917d68f4f88f9ff067196"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "UVMap"
+    },
+    "Green Light": {
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "specular": 0.5,
+      "opacity": 0.16,
+      "alpha_mode": "blend",
+      "base_color": [
+        0.09264927357435226,
+        0.800000011920929,
+        0.0
+      ]
+    },
+    "Hull": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "base_color_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/C130/Color_5.png",
+        "sha256": "a83dab2307deac004b5ba5043de0b9c4f0a357ca98bc42744023ef8ab415b26b"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "UVMap"
+    },
+    "Interior": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.08877021074295044,
+        0.10027473419904709,
+        0.11493509262800217
+      ]
+    },
+    "Interior Floor": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "base_color_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/C130/Color_7.png",
+        "sha256": "962506e2dbf69a9e41103fe59110101af34507c5c896b1841b68e0ecbff7755e"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "UVMap"
+    },
+    "Lamp": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "emissive_color": [
+        0.800000011920929,
+        0.6951450705528259,
+        0.5544348955154419
+      ],
+      "emissive_strength": 5.0,
+      "base_color": [
+        0.800000011920929,
+        0.6951450705528259,
+        0.5544348955154419
+      ]
+    },
+    "Light": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    "Prop": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.021979259327054024,
+        0.021979259327054024,
+        0.021979259327054024
+      ]
+    },
+    "Prop Tip": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.45641106367111206,
+        0.27325811982154846,
+        0.06936591863632202
+      ]
+    },
+    "Red Light": {
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "specular": 0.5,
+      "opacity": 0.16,
+      "alpha_mode": "blend",
+      "base_color": [
+        0.800000011920929,
+        0.008041190914809704,
+        0.0
+      ]
+    },
+    "Rubber": {
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.017641954123973846,
+        0.017641954123973846,
+        0.017641954123973846
+      ]
+    },
+    "Window": {
+      "metallic": 0.0,
+      "roughness": 0.12,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.049549512565135956,
+        0.049549512565135956,
+        0.049549512565135956
+      ]
+    },
+    "Wings": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "base_color_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/C130/Color_15.png",
+        "sha256": "60c147a081ce7f4e7a8f28cec84d867b4270013be88e4f97f0c7b0df8e4ef148"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "UVMap"
+    }
+  },
+  "configuration": "Authored static cruise: wheels and deployed gear links removed, source gear doors returned to inferred closed poses and source cargo ramp raised to the rear frame. No gear/ramp animation or ground operation.",
+  "changes": [
+    "Uniform SI scale from cited primary family dimensions; no nonuniform stretching.",
+    "Source paint and wear expressions baked explicitly; selected normal maps and emission channels retained.",
+    "Unmeasured PBR response and bounded cruise prior; no manufacturer handling calibration.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "object_material_overrides": {},
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/cycles_pbr/C130/pbr.blend",
+      "sha256": "6cba8bf14f8e17be81e1bf598bb7ec6382818af8db10591906698ab4859c4fa9"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 4.002287608003022,
+      "bounds_flu_m": [
+        [
+          -14.249448073841629,
+          -20.205700000000004,
+          -5.4706912553939535
+        ],
+        [
+          14.24944807384163,
+          20.205700000000004,
+          5.4706912553939535
+        ]
+      ],
+      "dimensions_flu_m": [
+        28.49889614768326,
+        40.41140000000001,
+        10.941382510787907
+      ],
+      "relative_reference_errors": {
+        "width": 1.7582730015790104e-16,
+        "length": 0.043475033809155544
+      },
+      "dimension_basis": "https://www.153aw.ang.af.mil/Media/Fact-Sheets/Display/Article/453292/c-130b-hercules/ ; ANG nonstretched C130 family dimensions132ft7in span,97ft9in length, converted exactly to metres. Source has six-blade propellers; exact source serial/engine equipment is not identified and no stretched-model relabeling is made. Some USAF pages give inconsistent metric conversions; those are not selected. Exact source subtype and gear-up height remain unverified.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/cycles_transport_openings.json",
+      "sha256": "7d3988e7356f5ae1f3d9f21c95fe27accce8f6873d51d3969deeaf7137fc100d"
+    },
+    "removed_objects": [
+      "Gear.Front",
+      "Gear.Middle.L",
+      "Gear.Middle.R",
+      "Gear.Rear.R",
+      "Gear.Rear.R.001",
+      "Wheels.Front",
+      "Wheels.Middle.L",
+      "Wheels.Middle.R",
+      "Wheels.Rear.L",
+      "Wheels.Rear.R",
+      "RampPiston.B.L",
+      "RampPiston.B.R"
+    ],
+    "static_rotations": [
+      {
+        "objects": [
+          "Ramp"
+        ],
+        "axis": "X",
+        "angle_deg": 27.775,
+        "pivot_source": [
+          3.6955698511130855e-14,
+          0.980707585811615,
+          0.22960424423217773
+        ],
+        "basis": "Static ramp closure about source hinge; angle inferred from rear-frame vertex proximity. Median aft-side edge-to-frame vertex proximity~.022 source units, not a measured hinge/linkage mechanism."
+      },
+      {
+        "objects": [
+          "GearFlap.Front.L"
+        ],
+        "matrix_source": [
+          [
+            -0.9999489188194275,
+            0.004197142086923122,
+            0.00921332836151123,
+            0.25262891386530884
+          ],
+          [
+            0.003712800331413746,
+            0.9986414909362793,
+            -0.051972128450870514,
+            0.005739543547684356
+          ],
+          [
+            -0.009418994188308716,
+            -0.05193524807691574,
+            -0.9986060261726379,
+            0.2400398193735953
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": "Remove source deployed-door rigid rotation about its original hinge origin; retains authored door shape. Inferred static closed pose, not measured retraction linkage."
+      },
+      {
+        "objects": [
+          "GearFlap.Front.R"
+        ],
+        "matrix_source": [
+          [
+            -0.9999489188194275,
+            -0.004197373986244202,
+            -0.009213298559188843,
+            -0.25262948800283125
+          ],
+          [
+            -0.003713032463565469,
+            0.9986416697502136,
+            -0.05197211354970932,
+            0.005739988792484052
+          ],
+          [
+            0.009418994188308716,
+            -0.051935240626335144,
+            -0.9986059069633484,
+            0.24003956595902864
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": "Remove source deployed-door rigid rotation about its original hinge origin; retains authored door shape. Inferred static closed pose, not measured retraction linkage."
+      },
+      {
+        "objects": [
+          "GearFlap.Rear.L"
+        ],
+        "matrix_source": [
+          [
+            -0.5517327189445496,
+            0.022781770676374435,
+            0.8337094783782959,
+            0.7110992933710518
+          ],
+          [
+            -0.02067495696246624,
+            0.9989458322525024,
+            -0.04097926616668701,
+            0.025921036497226324
+          ],
+          [
+            -0.8337644338607788,
+            -0.039846520870923996,
+            -0.5506801605224609,
+            1.013151115256763
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": "Remove source deployed-door rigid rotation about its original hinge origin; retains authored door shape. Inferred static closed pose, not measured retraction linkage."
+      },
+      {
+        "objects": [
+          "GearFlap.Rear.R"
+        ],
+        "matrix_source": [
+          [
+            -0.47703948616981506,
+            -0.02389969490468502,
+            -0.8785567879676819,
+            -0.6500385825871816
+          ],
+          [
+            0.02189464494585991,
+            0.9989965558052063,
+            -0.0390644297003746,
+            0.026082265965357898
+          ],
+          [
+            0.8786089420318604,
+            -0.03787096589803696,
+            -0.47603747248649597,
+            1.0177404549493256
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "basis": "Remove source deployed-door rigid rotation about its original hinge origin; retains authored door shape. Inferred static closed pose, not measured retraction linkage."
+      }
+    ],
+    "panels": [],
+    "configuration_source": {
+      "file": "data/assets/cycles_c130_cruise_configuration.json",
+      "sha256": "31b39d1aeff7a156dd4d7b6dde910a2cfb36f1d1fbbfe788b7ec1b34038070ba"
+    }
+  }
+}

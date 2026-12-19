@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_CaudronG3",
+      "title": "Caudron G.3",
+      "display_name": "Caudron G.3 (distant approximation)",
+      "reference": "Museum-family span13.26m used as an approximate size anchor; source height/gear pose is not calibrated. Detailed variant and historical speed are unverified.",
+      "prior": {
+        "mass": 650,
+        "area": 27,
+        "power": 60000,
+        "speed": 25,
+        "envelope": [
+          21,
+          30
+        ],
+        "zero_lift_drag_coefficient": 0.055,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "spin_rpm": 1200,
+          "phase_rad": 0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_FokkerTV",
+      "title": "Fokker T.V bomber",
+      "display_name": "Fokker T.V bomber (distant approximation)",
+      "reference": "Rounded21m bomber-family span prior, close to supplied SI-like21.23m source. Not a verified manufacturer dimension or exact version.",
+      "prior": {
+        "mass": 6000,
+        "area": 66,
+        "power": 1370000,
+        "speed": 78,
+        "envelope": [
+          60,
+          95
+        ],
+        "zero_lift_drag_coefficient": 0.04,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "PropellerRight",
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        },
+        {
+          "role": "PropellerLeft",
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Pe8",
+      "title": "Petliakov Pe-8 ANT-42 TB-7",
+      "display_name": "Petliakov Pe-8 ANT-42 TB-7 (distant approximation)",
+      "reference": "Rounded39m heavy-bomber span prior, close to supplied SI-like38.98m source. Not manufacturer-calibrated height, exact engine version or ground pose.",
+      "prior": {
+        "mass": 23000,
+        "area": 188,
+        "power": 4000000,
+        "speed": 85,
+        "envelope": [
+          68,
+          105
+        ],
+        "zero_lift_drag_coefficient": 0.025,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "RightOuter",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        {
+          "role": "RightInner",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        {
+          "role": "LeftOuter",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        {
+          "role": "LeftInner",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Draco",
+      "title": "PZL 104 wilga 2000 Draco",
+      "display_name": "PZL 104 wilga 2000 Draco (distant approximation)",
+      "reference": "Rounded11.4m appearance span prior from supplied11.393m SI-like modified-Wilga source. Builder exact span, performance, equipment and propeller diameter uncalibrated.",
+      "prior": {
+        "mass": 1500,
+        "area": 15.5,
+        "power": 500000,
+        "speed": 60,
+        "envelope": [
+          45,
+          80
+        ],
+        "zero_lift_drag_coefficient": 0.055,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Saratoga",
+      "title": "PA-32R / Lance family (approximate)",
+      "display_name": "PA-32R / Lance family (approximate)",
+      "reference": "Rounded10m classic short-wing PA32R/Lance-family span appearance anchor. Piper VB840 issued20Aug1976 printed1-2 three-view inspected locally. Source title Saratoga retained in provenance; exact serial/height not calibrated.",
+      "prior": {
+        "mass": 1400,
+        "area": 16.21,
+        "power": 223700,
+        "speed": 65,
+        "envelope": [
+          48,
+          85
+        ],
+        "zero_lift_drag_coefficient": 0.035,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "spin_rpm": 2500,
+          "phase_rad": 0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Do26",
+      "title": "Dornier Do 26",
+      "display_name": "Dornier Do 26 (distant approximation)",
+      "reference": "Rounded30m flying-boat family span prior; supplied29.952m SI-like source. Fixed gear/floats; height, propeller diameter, exact rear nacelle hinge and performance uncalibrated.",
+      "prior": {
+        "mass": 17000,
+        "area": 120,
+        "power": 2600000,
+        "speed": 78,
+        "envelope": [
+          60,
+          95
+        ],
+        "zero_lift_drag_coefficient": 0.04,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "RightFront",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        {
+          "role": "RightRear",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        {
+          "role": "LeftFront",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        {
+          "role": "LeftRear",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_MirageIIING",
+      "title": "Dassault Mirage III NG",
+      "display_name": "Dassault Mirage III NG (distant approximation)",
+      "reference": "Dassault MirageIII-family8.22m span used only as an approximate appearance anchor. NG foreplanes retained; no exact NG dimensions or performance assertion.",
+      "prior": {
+        "mass": 9000,
+        "area": 34.85,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 45000,
+        "speed": 170,
+        "envelope": [
+          130,
+          210
+        ],
+        "zero_lift_drag_coefficient": 0.03,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": []
+    },
+    {
+      "id": "BlendSwap_F11Tiger",
+      "title": "Grumman F11 Tiger",
+      "display_name": "Grumman F11 Tiger (distant approximation)",
+      "reference": "Rounded9.65m Tiger-family span appearance anchor, consistent with museum-family values. Source fixed-gear height and exact variant remain uncalibrated.",
+      "prior": {
+        "mass": 7500,
+        "area": 23.23,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 35000,
+        "speed": 150,
+        "envelope": [
+          115,
+          190
+        ],
+        "zero_lift_drag_coefficient": 0.03,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": []
+    },
+    {
+      "id": "BlendSwap_MewGull",
+      "title": "Mew Gull family (approximate)",
+      "display_name": "Mew Gull family (approximate)",
+      "reference": "Flugsport18Apr1934 issue8 early MewGull-family report span7.32m/length5.56m, read via Pennula period-journal transcription. Source E3H label is unverified; early-family appearance approximation only.",
+      "prior": {
+        "mass": 600,
+        "area": 7.24,
+        "power": 125000,
+        "speed": 72,
+        "envelope": [
+          55,
+          85
+        ],
+        "zero_lift_drag_coefficient": 0.025,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "spin_rpm": 2300,
+          "phase_rad": 0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Campini",
+      "title": "Campini Camproni N1",
+      "display_name": "Campini Camproni N1 (distant approximation)",
+      "reference": "Rounded15.85m SI-like source span for a Campini-family appearance approximation; exact manufacturer dimensions unverified. Internal compressor fan static.",
+      "prior": {
+        "mass": 3600,
+        "area": 36,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 6500,
+        "speed": 85,
+        "envelope": [
+          65,
+          100
+        ],
+        "zero_lift_drag_coefficient": 0.025,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": []
+    },
+    {
+      "id": "BlendSwap_P1101",
+      "title": "Me P.1101 (unflown prototype approximation)",
+      "display_name": "Me P.1101 (unflown prototype approximation)",
+      "reference": "Rounded9m SI-like source span. P1101 was an incomplete, unflown real prototype: this is a hypothetical inspection flight, not historical or measured performance. Exact sweep/variant dimensions unverified.",
+      "prior": {
+        "mass": 3500,
+        "area": 16,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 9000,
+        "speed": 115,
+        "envelope": [
+          90,
+          145
+        ],
+        "zero_lift_drag_coefficient": 0.03,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": []
+    },
+    {
+      "id": "BlendSwap_T50",
+      "title": "T-50 PAK FA \"Golden Eagle\" Russian Jet Fighter Aircraft",
+      "display_name": "T-50 PAK FA \"Golden Eagle\" Russian Jet Fighter Aircraft (distant approximation)",
+      "reference": "Rounded14m T50/Su57-family appearance span prior. Original model source span7.0855 units and length9.9351 units are uniformly doubled. No exact prototype, height or manufacturer performance acceptance.",
+      "prior": {
+        "mass": 22000,
+        "area": 78,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 140000,
+        "speed": 180,
+        "envelope": [
+          140,
+          230
+        ],
+        "zero_lift_drag_coefficient": 0.025,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": []
+    },
+    {
+      "id": "BlendSwap_Hornet",
+      "title": "Midwest Hornet",
+      "display_name": "Midwest Hornet (distant approximation)",
+      "reference": "Source SI-like geometry retained near1m/source-unit.6.57m swept main-rotor diameter is an approximate small-autogyro envelope; exact Midwest variant unverified. Lateral initial rotor phase supplies a useful full visual beam for the generic equivalent-lifting-disk forward-flight model.",
+      "prior": {
+        "mass": 320,
+        "area": 12,
+        "power": 70000,
+        "speed": 30,
+        "envelope": [
+          24,
+          40
+        ],
+        "zero_lift_drag_coefficient": 0.065,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "spin_rpm": 450,
+          "phase_rad": 0
+        },
+        {
+          "role": "Pusher",
+          "spin_rpm": 3500,
+          "phase_rad": 0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_X19",
+      "title": "Curtiss-Wright X-19",
+      "display_name": "Curtiss-Wright X-19 (distant approximation)",
+      "reference": "SI-like source wing/nacelle width6.615m retained uniformly, approximately13m class tilt-prop aircraft. Full rotor sweep differs from static phase bounds; exact dimensions uncalibrated.",
+      "prior": {
+        "mass": 4500,
+        "area": 25,
+        "power": 3000000,
+        "speed": 80,
+        "envelope": [
+          60,
+          105
+        ],
+        "zero_lift_drag_coefficient": 0.045,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "PropellerAD",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        {
+          "role": "PropellerAG",
+          "spin_rpm": -1500,
+          "phase_rad": 0
+        },
+        {
+          "role": "PropellerBD",
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        {
+          "role": "PropellerBG",
+          "spin_rpm": -1500,
+          "phase_rad": 0
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Adversary_fuselage",
+      "title": "Variable-wing fighter (unidentified approximation)",
+      "display_name": "Variable-wing fighter (unidentified approximation)",
+      "reference": "Rounded14m generic aircraft-class span prior. No exact identity or manufacturer dimension assertion. Source naming ambiguity explicitly retained; no anisotropic shape fitting.",
+      "motion_type": "fixed_wing",
+      "rotors": [],
+      "prior": {
+        "mass": 9000,
+        "area": 38,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 50000,
+        "speed": 160,
+        "envelope": [
+          120.0,
+          200.0
+        ],
+        "zero_lift_drag_coefficient": 0.032,
+        "controller": "coordinated_energy_v4"
+      }
+    },
+    {
+      "id": "BlendSwap_Adversary_TU14_Bison",
+      "title": "Twin-engine early jet bomber (approximate)",
+      "display_name": "Twin-engine early jet bomber (approximate)",
+      "reference": "Rounded22m generic aircraft-class span prior. No exact identity or manufacturer dimension assertion. Source naming ambiguity explicitly retained; no anisotropic shape fitting.",
+      "motion_type": "fixed_wing",
+      "rotors": [],
+      "prior": {
+        "mass": 20000,
+        "area": 80,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 60000,
+        "speed": 140,
+        "envelope": [
+          105.0,
+          175.0
+        ],
+        "zero_lift_drag_coefficient": 0.032,
+        "controller": "coordinated_energy_v4"
+      }
+    },
+    {
+      "id": "BlendSwap_Adversary_yak_50",
+      "title": "Yak50 jet-prototype shape (approximate)",
+      "display_name": "Yak50 jet-prototype shape (approximate)",
+      "reference": "Rounded8m generic aircraft-class span prior. No exact identity or manufacturer dimension assertion. Source naming ambiguity explicitly retained; no anisotropic shape fitting.",
+      "motion_type": "fixed_wing",
+      "rotors": [],
+      "prior": {
+        "mass": 3500,
+        "area": 16,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 22000,
+        "speed": 140,
+        "envelope": [
+          105.0,
+          175.0
+        ],
+        "zero_lift_drag_coefficient": 0.032,
+        "controller": "coordinated_energy_v4"
+      }
+    },
+    {
+      "id": "BlendSwap_Adversary_j7g",
+      "title": "Double-delta J7-family fighter (approximate)",
+      "display_name": "Double-delta J7-family fighter (approximate)",
+      "reference": "Rounded8.3m generic aircraft-class span prior. No exact identity or manufacturer dimension assertion. Source naming ambiguity explicitly retained; no anisotropic shape fitting.",
+      "motion_type": "fixed_wing",
+      "rotors": [],
+      "prior": {
+        "mass": 6500,
+        "area": 24,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 35000,
+        "speed": 160,
+        "envelope": [
+          120.0,
+          200.0
+        ],
+        "zero_lift_drag_coefficient": 0.032,
+        "controller": "coordinated_energy_v4"
+      }
+    }
+  ],
+  "limitations": [
+    "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+    "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+    "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+    "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+    "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+  ]
+}

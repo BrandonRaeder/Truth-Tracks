@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "scene": "data\\scenes\\online_alki.json",
+  "scene_sha256": "209b3a10f1bb1d2e9aec01d5c827e765be9883dc31294edcf0e8ccf06d43f7c4",
+  "fleet": "Saved\\Diagnostics\\spectral_pressure\\workboat_moderate",
+  "fleet_sha256": "d2040b87d438b6052443626ff39449e751d8565b385fbada4da9de24bfcf0d98",
+  "runtime_source_fade_transition_m": 8.0,
+  "attenuated_source_triangles": 19359,
+  "source_triangles": 316053,
+  "actors": [
+    {
+      "actor": "ship_0000",
+      "model": "Workboat",
+      "ticks": 367,
+      "duration_s": 3.05,
+      "source_hull_vertices": 90,
+      "swept_disc_radius_m": 13.340770846134703,
+      "hermite_interpolation_deviation_bound_m": 1.5039096971417843e-07,
+      "circle_polygon_sagitta_guard_m": 0.0010046111658053307,
+      "route_east_north_min_m": [
+        -153.46282781639056,
+        557.2629078962542
+      ],
+      "route_east_north_max_m": [
+        -144.996427845085,
+        560.6914438790294
+      ],
+      "source_water_domain_covers_entire_swept_envelope": true,
+      "intersected_triangles_with_any_attenuated_vertex": 0,
+      "minimum_envelope_distance_to_attenuated_triangle_m": 41.96772914115138,
+      "runtime_fade_identically_one_for_entire_hull_and_all_interpolated_times": true,
+      "native_edge_half_size_m": 615.0,
+      "native_full_fade_inset_m": 20.0,
+      "native_full_wave_margin_m": 20.966780513279105,
+      "native_fade_identically_one_for_entire_hull_and_all_interpolated_times": true,
+      "passed": true
+    }
+  ],
+  "scope": "Read-only source geometry and preserved 120Hz fleet data. Conservative orientation-independent swept hull/navigation discs include complete Hermite position interpolation. All intersected runtime triangles have fade=1 at every vertex; affine interpolation and subsequent conforming subdivision retain 1. Native square edge fade is 1 throughout the envelope too. This does not measure GPU displacement interpolation error, missing wave geometry, diffraction or calibrated vessel response."
+}

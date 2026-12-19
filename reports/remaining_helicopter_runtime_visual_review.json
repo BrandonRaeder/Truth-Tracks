@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "models": [
+    "BlendSwap_AirCrane",
+    "BlendSwap_Griffon",
+    "BlendSwap_CH37",
+    "BlendSwap_Alouette",
+    "BlendSwap_AlouetteFloats"
+  ],
+  "reviewed_views": [
+    "prepared exterior",
+    "prepared underside"
+  ],
+  "observations": [
+    "All ten actual prepared views inspected together. Complete selected airframes, fixed gear/skids/floats and attached main/tail rotor assemblies are visible.",
+    "Original unbranded orange, green, olive, blue and yellow scalar finishes distinguish the models. Dark rotor blades and selected glass materials are retained separately.",
+    "AirCrane tail and Griffon main blade radial span repairs retain roots, hubs and UV/material corners. All ten exported shaft axes, pivots, metric sweep diameters and complete swept envelopes independently passed FBX readback.",
+    "All thirty new helicopter maneuver cases and thirty-six existing helicopter cases pass the corrected power-aware controller without changing the flight checks or inflating engine power.",
+    "All ten first/final actual Unreal frames inspected together. Selected airframes, fixed gear/skids/floats, original colored materials and rotating main/tail assemblies retain consistent forward orientation and attachment.",
+    "All twenty actual 1280x720 RGB frames and 1280 submitted shutter samples passed camera, pose, articulation and image checks. All five render material/resource warning lists are empty. All610 Python tests passed.",
+    "These are distant-view aircraft integration samples. Repeated distant buildings, coarse satellite/terrain transitions and simple distant sea remain visible and need the separate worldwide scenery pass."
+  ],
+  "limitations": [
+    "Unmeasured powered free-flight priors; no manufacturer handling, measured CG/inertia, engine-governor/load coupling, blade flapping, ground effect, VRS, autorotation or takeoff/landing acceptance.",
+    "Primary main rotor diameter, selected body/overall length and two primary tail diameters anchor geometry. Exact variants, ground-pose heights, constant RPM and some tail directions remain unverified.",
+    "Original scalar finishes only; source liveries, detailed cockpit/pilot and selectable finish UI remain incomplete. Marine floats do not imply water-contact physics."
+  ],
+  "evidence": [
+    "Saved/Diagnostics/remaining_helicopter/exterior_contact.png",
+    "Saved/Diagnostics/remaining_helicopter/underside_contact.png",
+    "reports/remaining_helicopter_fbx_motion_geometry.json",
+    "reports/remaining_helicopter_metric_acceptance.json",
+    "reports/remaining_helicopter_primary_references.json",
+    "reports/powered_rotorcraft_controller_regression.json",
+    "Saved/Diagnostics/remaining_helicopter/native_first_last_contact.png"
+  ],
+  "reviewed_frames": [
+    0,
+    3
+  ]
+}

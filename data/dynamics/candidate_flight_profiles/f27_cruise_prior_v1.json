@@ -1,0 +1,41 @@
+{
+  "id": "f27_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 25.009916178061726,
+  "wing_span_m": 29.0,
+  "wing_area_m2": 70.0,
+  "mass_kg": 18000.0,
+  "inertia_kg_m2": [
+    302760.0,
+    337767.7899061838,
+    608501.4004108745
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.03311785379438964,
+  "nominal_speed_mps": 85.0,
+  "accepted_speed_range_mps": [
+    70.0,
+    100.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Fokker F27-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.jaermuseet.no/flyhistorisk/fokker-f-27-100-friendship/ ; Museum model100 length23.6m must not be applied to the longer25.04source body. Span is the metric anchor only; source exact stretched variant,length/height and engine configuration remain unverified.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Retained reference subset contains the full selected main-wing lateral extrema. Span bound geometrically; aero area,CG/inertia and control derivatives remain scenario assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "power_prior",
+  "power_w": 3200000.0,
+  "propulsive_efficiency": 0.8
+}

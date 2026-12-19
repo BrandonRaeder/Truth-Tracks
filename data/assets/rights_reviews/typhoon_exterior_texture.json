@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "asset": "BlendSwap_Typhoon",
+  "selected_grant": "CC0-1.0",
+  "author": "dundaglan",
+  "original_source": {
+    "sha256": "bc73e73a5fc40bb85a735bf113e35a5950bd4801120d71d81bea3854dc5646ef",
+    "archive_entry": "typhoon_cycles.blend",
+    "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/extracted/typhoon_cycles.blend",
+    "bytes": 9724756
+  },
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/source.zip",
+    "sha256": "0ca0f2825b4fc13096a2ffd6ae34a7709755759b26f935ea3252728c4c02b078",
+    "bytes": 26033247
+  },
+  "license_evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "5780bd65045fe6524956468e21f3ff2719b2ce4cdc8e63db074ad4d479ce60f6"
+    }
+  ],
+  "selected_texture": {
+    "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/extracted/typhoon_hires.png",
+    "sha256": "1389625e94af61fa20d32c8de81347ca4812d967c86b3f23c1d59280ab24b4ab",
+    "archive_entry": "typhoon_hires.png"
+  },
+  "original_binding": {
+    "material": "Fuselage",
+    "shader": "Glossy BSDF",
+    "color_source": "Image Texture",
+    "image": "typhoon_hires.png",
+    "uv": "Source render-active UV, copied exactly per object"
+  },
+  "evidence": [
+    {
+      "file": "reports/aircraft_original_appearance_inspection.json",
+      "sha256": "4b62773f67b30778fd84641ff64a044587c66a32dad33a2f2aca316c92caaf3b"
+    },
+    {
+      "file": "reports/aircraft_appearance_binding_inspection.json",
+      "sha256": "efc984f6f78d1c400f350ebf33d79c417b7866c63eb5e3025374169ec034e88e"
+    },
+    {
+      "file": "reports/exterior_texture_uv_authoring.json",
+      "sha256": "8c07347ad210ed4d85377d19dc651fa5bc444dc3995ea22d1dea9ef14a8ecdc2"
+    }
+  ],
+  "decision": "Select the supplied independent CC0 archive grant for the exterior atlas bound to the supplied Fuselage shader. Preserve all original geometry and old UV layers. No source scripts,reference photographs,pilot,Nanosuit,Harrier,helmet,canopy or other image assets are selected.",
+  "third_party_rights_pending": false,
+  "scope": "Specific archive grant and bitmap/shader correspondence;publisher grant is not an independent warranty of upstream ownership,manufacturer endorsement or measured surface reflectance."
+}

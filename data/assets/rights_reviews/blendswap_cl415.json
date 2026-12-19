@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "asset": "Bombardier CL 415 \"Canadair\"",
+  "archive": {
+    "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/source.zip",
+    "sha256": "cfbcc4a72c689f5cf7344bc432d205cac182333a43434d37c19c1bb23f4a51bb",
+    "bytes": 3507656
+  },
+  "source": {
+    "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/extracted/Bombardier-415/cl415.blend",
+    "archive_entry": "Bombardier-415/cl415.blend",
+    "bytes": 4327324,
+    "sha256": "aa884d870ff69e9abf69827ae6d9ba6c99583180177170ee9dfb1136e3456da1"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/71254",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/extracted/Bombardier-415/Read-Me.txt",
+      "sha256": "9e3f2a7376df83d710b09ab028e3a5eac601ac984581378fb2d402e3fd5d8631"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/extracted/71254 - Bombardier CL 415 %22Canadair%22 - License.html",
+      "sha256": "929e0a71e86b9eb92015d698b5936a531341bd5540379feed5edefa7428247d8"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC-BY-3.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC-BY-3.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author meshes. Read-Me and reviewed atlas credit Gary Brown for paint. All source images omitted; original yellow/red finish. No downloaded flight model or detailed instruments retained."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "axeA",
+    "axeD1",
+    "axeD2",
+    "axeD3",
+    "axeD4",
+    "axeG1",
+    "axeG2",
+    "axeG3",
+    "axeG4",
+    "bolD",
+    "bolG",
+    "cloison",
+    "cotes.001",
+    "derive",
+    "derive2",
+    "direction",
+    "flotteurD",
+    "flotteurG",
+    "fuselage",
+    "heliceD",
+    "heliceG",
+    "interieur",
+    "inttour",
+    "intvitres",
+    "moteurs",
+    "parapD1",
+    "parapD2",
+    "parapG1",
+    "parapG2",
+    "planchet",
+    "porteD",
+    "porteG",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "surailes",
+    "trappeD",
+    "trappeG",
+    "trous",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/legacy_migration_aa884d870ff69e9abf69/Textures/7c4d203c5f514afc3482.png",
+      "sha256": "7c4d203c5f514afc3482fbd4e34a3f6bd124248a7630b3ce0f392cadfccfc19b",
+      "reason": "Original scalar PBR replaces this source image; review: Read-Me and reviewed atlas credit Gary Brown for paint. All source images omitted; original yellow/red finish."
+    },
+    {
+      "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/legacy_migration_aa884d870ff69e9abf69/Textures/2c6478b7689a15c22338.png",
+      "sha256": "2c6478b7689a15c2233892f90f7a6b56c8ff713df9b8f677bed5e92d1f4cb12f",
+      "reason": "Original scalar PBR replaces this source image; review: Read-Me and reviewed atlas credit Gary Brown for paint. All source images omitted; original yellow/red finish."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

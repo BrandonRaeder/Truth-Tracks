@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 TruthTracks contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original Software expressly identified below and associated documentation
+files, to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished
+to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Scope: the new original TruthFootwayLandscapeLease.h/.cpp,
+TruthFootwayLandscapeAudit.h/.cpp, tools/native_footway_support.py and
+tools/author_native_footway_support.py, plus the original staging/diagnostic,
+matched-camera and test helpers in tmp/pedestrian_native_v1.
+
+For the existing TruthPedestrianSurfaces.cpp, prepare_pedestrian_surfaces.py,
+prepare_pedestrian_scene.py, pedestrian_surface_exclusions.py and
+pedestrian_surface_replay.py, this grant covers ONLY the reviewed additive
+native-terrain mode, authored-height/package receipt, native diagonal/quantum,
+conservative visibility exclusion, reversible LOD/residency lease and saved
+readback/checking hunks identified by this stage's integration.patch. It does
+not relicense unrelated code in shared files.
+
+Unreal Engine and its installed source remain external proprietary dependencies.
+Geographic observations, DEMs and OSM-derived geometry retain their recorded
+source terms and attribution. Existing surface materials/textures retain their
+separate recorded grants. No grant to engine content or third-party assets is
+asserted by this code license. A CPU source-data proof is not a surveyed curb,
+navigation route, GPU depth readback or cooked/Pak identity guarantee.

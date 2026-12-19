@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_DA20",
+  "title": "Diamond Da 20 Katana (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/recovered/BlendSwap_DA20/recovered.blend",
+    "sha256": "b1d6b0f2aca3bdc08416754c77ad9aa058d87995b29cb7e09d1de65af2e60c16"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/extracted/Katana/katana.blend",
+    "bytes": 12193068,
+    "archive_entry": "Katana/katana.blend",
+    "sha256": "a9861e22cbad50648f367e626d79f6c40bb62b02ce8083c13d01fbf14c6ed1c7"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/67238",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "55242477e790956edf520e2b55bfbe6acaf72222eb452a4e5b0a6abc3ee6b1c1"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/extracted/Katana/Read-Me.txt",
+        "sha256": "c9dcfe95c07bce2ce4fb42e9088b9bdfafa9fe04ac27fce53f987bb086905904"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_da20.json",
+        "sha256": "aef4f469fca7f5bb66e115496fa2b641146de17168efa47a5eebd1cf178b64dc"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 10.84,
+      "length": 7.17,
+      "height": 2.11
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.manualslib.com/manual/4266791/Diamond-Da20-Katana.html?page=15#manual ; Original Diamond DA202 Rev18 Jan18 2012 p1-4 dimensions10.84/7.17/2.11m, wing11.6m2. Three-view p1-3 actually inspected, labels2100mm height versus table2110mm. Local fin/T-tail height corrected; detailed section remains approximate."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "attaches",
+        "axeA",
+        "axeAB",
+        "axeD",
+        "axeG",
+        "base.003",
+        "base.004",
+        "cacheA",
+        "cacheD",
+        "cacheG",
+        "derive",
+        "direction",
+        "echappe",
+        "fuselage",
+        "intcacheA",
+        "intcacheD",
+        "intcacheG",
+        "interior",
+        "inttour",
+        "inttourvitres",
+        "intvitres",
+        "LHpedal",
+        "LHpedal.001",
+        "marchepied",
+        "profondeur",
+        "RHpedal",
+        "RHpedal.001",
+        "roueA",
+        "roueD",
+        "roueG",
+        "seat",
+        "seat.001",
+        "tail",
+        "tourlampe",
+        "tourvitres",
+        "trous",
+        "vitrelampe",
+        "vitres",
+        "voletD",
+        "voletG",
+        "yoke",
+        "yoke.001"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -3.446997880935669,
+        0.0,
+        0.04731599986553192
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial centre and propeller axial midpoint; 2200 RPM visual assumption, uncoupled from engine."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        0.82,
+        0.84,
+        0.86
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_9": {
+      "base_color": [
+        0.82,
+        0.84,
+        0.86
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_34": {
+      "base_color": [
+        0.065,
+        0.075,
+        0.085
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_35": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_37": {
+      "base_color": [
+        0.82,
+        0.84,
+        0.86
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_39": {
+      "base_color": [
+        0.82,
+        0.84,
+        0.86
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Silver": {
+      "base_color": [
+        0.5,
+        0.52,
+        0.55
+      ],
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.015,
+        0.1,
+        0.32
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "axeA": "TT_Original_Silver",
+    "axeAB": "TT_Original_Silver",
+    "axeD": "TT_Original_Silver",
+    "axeG": "TT_Original_Silver",
+    "bol": "TT_Original_Accent",
+    "echappe": "TT_Original_DarkMetal",
+    "helice": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed landing gear and wheel fairings retained. Local tail height corrected to manufacturer table; no cockpit instrument simulation.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Explicit source geometry reconstruction recorded in geometry_repair; original downloads unchanged."
+  ],
+  "geometry_repair": {
+    "report": {
+      "file": "reports/da20_me262_geometry_repair.json",
+      "sha256": "3a18533002e1377978063b5fad454a18320f8b92338e8bcb7bc54d2f69aedbdc"
+    },
+    "changes": [
+      {
+        "kind": "local_tail_height_correction",
+        "lowering_m": 0.14190793940592647,
+        "root_plane_z_source": 0.15,
+        "full_translation_above_z_source": 1.0,
+        "aft_of_x_source": 1.8,
+        "objects": [
+          "derive",
+          "direction",
+          "fuselage",
+          "profondeur",
+          "trous"
+        ],
+        "basis": "Diamond DA202 Rev18 pages1-3/1-4: T-tail layout and 2.10/2.11m published approximate ground height. Use2.11m table. Exact fin profile remains a reconstruction assumption."
+      }
+    ]
+  }
+}

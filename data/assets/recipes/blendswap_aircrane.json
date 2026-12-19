@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_AirCrane",
+  "title": "Erickson S 64 E AirCrane (original unbranded inspection finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/helicopter_metric_review/AirCrane/review.blend",
+    "sha256": "e2c25ebab7aa9e793d871601619eb5a576e06aa26d0bc0136a3bd17d8b77946e"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/f4b75dd49686e13f91db/source.blend",
+    "bytes": 53530260,
+    "sha256": "f4b75dd49686e13f91dbfff1c0ead1091fba8fd640f57b1c4a6c217406eb71b2",
+    "archive_entry": "Erickson S 64 E AirCrane.blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/11012",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/pending_rotor_review_authoring.json",
+        "sha256": "396560ff979c6ddf682016047137da26ce7bd3533381bedc84f5bbb6d669bdae"
+      },
+      {
+        "file": "reports/remaining_helicopter_metric_authoring.json",
+        "sha256": "3787902805d8ed0be83294a014d2f05d79c7f07a356937ad8a024699c80f7145"
+      },
+      {
+        "file": "reports/remaining_helicopter_metric_inspection.json",
+        "sha256": "dba533d8278d2a0e8eee8b73d82b4498bed9f4f2c41ac8727e12138c7b0a4006"
+      },
+      {
+        "file": "reports/remaining_helicopter_metric_rotors.json",
+        "sha256": "6c6ca2d1bd4e2b3b5b27c3017190ee0f917a1cde349d9a00a83e62bd9e873cd4"
+      },
+      {
+        "file": "reports/remaining_helicopter_primary_references.json",
+        "sha256": "3ebcf238edb2d06db9b21e44c7d4e42cb0405e8e99e3a44eed9f9410ee31a29a"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_aircrane.json",
+        "sha256": "f796b4e28f78dddec5bc8e6c2a26090d430b055fdedadc74ce37bfa24d011f61"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current uploader-declared CC BY4.0 geometry; specific derivative span/paint modifications disclosed. No FlightGear GPL code/FDM imported."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 19.503636124411365
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Static width derived from independent full-turn main rotor diameter 21.9456m. Parked blade width is not diameter. https://sikorskyarchives.com/home/sikorsky-product-history/helicopter-innovation-era/sikorsky-s-64/"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileron",
+        "antennes",
+        "arbre2",
+        "arbres",
+        "articuleAB",
+        "articuleAH",
+        "articuleDB",
+        "articuleDH",
+        "articuleGB",
+        "articuleGH",
+        "axeAB",
+        "axeAH",
+        "axeDB.001",
+        "axeDH",
+        "axeGB",
+        "axeGH",
+        "axerotor",
+        "axetail",
+        "BeaconA",
+        "BeaconOffA",
+        "BeaconOffF",
+        "blocmoteur1",
+        "cables1",
+        "cables2",
+        "cables3",
+        "caches",
+        "caches2",
+        "caches3",
+        "caches4",
+        "cotesaxerotor",
+        "echelles",
+        "fuselage",
+        "intmoteurs",
+        "lampeD",
+        "lampeG",
+        "lampenez",
+        "lampetail",
+        "lampeW",
+        "lampstrobe",
+        "landinglampbase",
+        "lightlanding",
+        "lightspot",
+        "moteurs",
+        "pate1",
+        "pate2",
+        "pate3",
+        "pate4",
+        "porteD",
+        "porteG",
+        "reardoor",
+        "rebords",
+        "roueA",
+        "roueD",
+        "roueG",
+        "screws",
+        "spotlampbase",
+        "startboarddoor",
+        "steppanel",
+        "structure",
+        "supportaileron",
+        "supportlight",
+        "supports",
+        "tampons",
+        "tankpins",
+        "vitres",
+        "vitresporteD",
+        "vitresporteG",
+        "vitresreardoor",
+        "vitresstarboard"
+      ]
+    },
+    {
+      "role": "MainRotor",
+      "motion": "rotor",
+      "objects": [
+        "rotor",
+        "blade1",
+        "blade1.006",
+        "blade1.007",
+        "blade1.008",
+        "blade1.009",
+        "blade1.010",
+        "blade2",
+        "blade2.006",
+        "blade2.007",
+        "blade2.008",
+        "blade2.009",
+        "blade2.010",
+        "blade3",
+        "blade3.006",
+        "blade3.007",
+        "blade3.008",
+        "blade3.009",
+        "blade3.010",
+        "blade4",
+        "blade4.006",
+        "blade4.007",
+        "blade4.008",
+        "blade4.009",
+        "blade4.010"
+      ],
+      "pivot_source": [
+        -2.6215459916725035,
+        0.012125352719156268,
+        0.0
+      ],
+      "axis_source": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis_flu": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "pivot_basis": "Explicit Z shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum."
+    },
+    {
+      "role": "TailRotor",
+      "motion": "rotor",
+      "objects": [
+        "rotortail",
+        "blade",
+        "blade.001",
+        "blade.002",
+        "blade.003"
+      ],
+      "pivot_source": [
+        11.11772368571549,
+        0.0,
+        1.319170253541439
+      ],
+      "axis_source": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_flu": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "pivot_basis": "Explicit Y shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum."
+    }
+  ],
+  "materials": {
+    "RotorReview_AirCrane_0": {
+      "base_color": [
+        0.65,
+        0.12,
+        0.008
+      ],
+      "metallic": 0.0,
+      "roughness": 0.4,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_AirCrane_1": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_AirCrane_2": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_AirCrane_3": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "AirCrane_OriginalBladeFinish": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "metallic": 0.05,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "blade": "AirCrane_OriginalBladeFinish",
+    "blade.001": "AirCrane_OriginalBladeFinish",
+    "blade.002": "AirCrane_OriginalBladeFinish",
+    "blade.003": "AirCrane_OriginalBladeFinish",
+    "blade1": "AirCrane_OriginalBladeFinish",
+    "blade1.006": "AirCrane_OriginalBladeFinish",
+    "blade1.007": "AirCrane_OriginalBladeFinish",
+    "blade1.008": "AirCrane_OriginalBladeFinish",
+    "blade1.009": "AirCrane_OriginalBladeFinish",
+    "blade1.010": "AirCrane_OriginalBladeFinish",
+    "blade2": "AirCrane_OriginalBladeFinish",
+    "blade2.006": "AirCrane_OriginalBladeFinish",
+    "blade2.007": "AirCrane_OriginalBladeFinish",
+    "blade2.008": "AirCrane_OriginalBladeFinish",
+    "blade2.009": "AirCrane_OriginalBladeFinish",
+    "blade2.010": "AirCrane_OriginalBladeFinish",
+    "blade3": "AirCrane_OriginalBladeFinish",
+    "blade3.006": "AirCrane_OriginalBladeFinish",
+    "blade3.007": "AirCrane_OriginalBladeFinish",
+    "blade3.008": "AirCrane_OriginalBladeFinish",
+    "blade3.009": "AirCrane_OriginalBladeFinish",
+    "blade3.010": "AirCrane_OriginalBladeFinish",
+    "blade4": "AirCrane_OriginalBladeFinish",
+    "blade4.006": "AirCrane_OriginalBladeFinish",
+    "blade4.007": "AirCrane_OriginalBladeFinish",
+    "blade4.008": "AirCrane_OriginalBladeFinish",
+    "blade4.009": "AirCrane_OriginalBladeFinish",
+    "blade4.010": "AirCrane_OriginalBladeFinish",
+    "rotor": "AirCrane_OriginalBladeFinish",
+    "rotortail": "AirCrane_OriginalBladeFinish"
+  },
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "RotorReview_AirCrane_0": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_AirCrane_1": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_AirCrane_2": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_AirCrane_3": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      },
+      "object_material_overrides": {}
+    },
+    "original_unbranded": {
+      "materials": {
+        "RotorReview_AirCrane_0": {
+          "base_color": [
+            0.65,
+            0.12,
+            0.008
+          ],
+          "metallic": 0.0,
+          "roughness": 0.4,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_AirCrane_1": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_AirCrane_2": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_AirCrane_3": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "AirCrane_OriginalBladeFinish": {
+          "base_color": [
+            0.035,
+            0.04,
+            0.045
+          ],
+          "metallic": 0.05,
+          "roughness": 0.48,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      },
+      "object_material_overrides": {
+        "blade": "AirCrane_OriginalBladeFinish",
+        "blade.001": "AirCrane_OriginalBladeFinish",
+        "blade.002": "AirCrane_OriginalBladeFinish",
+        "blade.003": "AirCrane_OriginalBladeFinish",
+        "blade1": "AirCrane_OriginalBladeFinish",
+        "blade1.006": "AirCrane_OriginalBladeFinish",
+        "blade1.007": "AirCrane_OriginalBladeFinish",
+        "blade1.008": "AirCrane_OriginalBladeFinish",
+        "blade1.009": "AirCrane_OriginalBladeFinish",
+        "blade1.010": "AirCrane_OriginalBladeFinish",
+        "blade2": "AirCrane_OriginalBladeFinish",
+        "blade2.006": "AirCrane_OriginalBladeFinish",
+        "blade2.007": "AirCrane_OriginalBladeFinish",
+        "blade2.008": "AirCrane_OriginalBladeFinish",
+        "blade2.009": "AirCrane_OriginalBladeFinish",
+        "blade2.010": "AirCrane_OriginalBladeFinish",
+        "blade3": "AirCrane_OriginalBladeFinish",
+        "blade3.006": "AirCrane_OriginalBladeFinish",
+        "blade3.007": "AirCrane_OriginalBladeFinish",
+        "blade3.008": "AirCrane_OriginalBladeFinish",
+        "blade3.009": "AirCrane_OriginalBladeFinish",
+        "blade3.010": "AirCrane_OriginalBladeFinish",
+        "blade4": "AirCrane_OriginalBladeFinish",
+        "blade4.006": "AirCrane_OriginalBladeFinish",
+        "blade4.007": "AirCrane_OriginalBladeFinish",
+        "blade4.008": "AirCrane_OriginalBladeFinish",
+        "blade4.009": "AirCrane_OriginalBladeFinish",
+        "blade4.010": "AirCrane_OriginalBladeFinish",
+        "rotor": "AirCrane_OriginalBladeFinish",
+        "rotortail": "AirCrane_OriginalBladeFinish"
+      }
+    }
+  },
+  "configuration": "Fixed source gear/skids/floats; separate main/tail rotor assemblies. CH37 geometric mast tilt retained. No payload sling or water-contact operation.",
+  "changes": [
+    "Original scalar unbranded paint palette and dark rotor finish replace supplied neutral paint; no operator marks/logos. Palette is original TruthTracks content,CC0; underlying mesh attribution remains CC BY4.0.",
+    "S64 tail blade and Griffon main blade radial spans corrected in explicit derivatives while preserving root planes,hubs,topology and UV/material corners. Other three meshes unchanged.",
+    "Metric normalization uses full-turn main rotor diameter,with independent tail and overall/body length checks. Height/gear pose remains uncalibrated.",
+    "Alouette main rotors rotate clockwise viewed from above,following primary AAIU text. Constant RPM and tail direction remain uncoupled visual priors."
+  ],
+  "quality": {
+    "use_scope": "distant_view_powered_rotorcraft_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "height_reference_pose_verified": false,
+    "primary_main_rotor_diameter_m": 21.9456,
+    "metric_diagnostics": {
+      "id": "BlendSwap_AirCrane",
+      "passed": true,
+      "checks": {
+        "overall_swept_length": true,
+        "tail_diameter": true,
+        "selected_body_length": true
+      },
+      "uniform_scale": 0.9701935132518235,
+      "main_diameter_m": 21.9456,
+      "tail_diameter_m": 4.876800781584732,
+      "body_dimensions_m": [
+        20.92366886978351,
+        6.470792950496275,
+        5.511717803129403
+      ],
+      "full_swept_dimensions_m": [
+        26.74095070861167,
+        21.9456,
+        7.5969000331688274
+      ],
+      "published_height_m": 7.747,
+      "height_reference_pose_verified": false
+    },
+    "appearance_selection_ui_available": false,
+    "limitations": "Classic S64E-family span reference. Source tail blades were short and receive a documented one-axis span repair; no airfoil/twist/loading reconstruction. Continuous power and RPM remain inspection priors,not certified limits."
+  }
+}

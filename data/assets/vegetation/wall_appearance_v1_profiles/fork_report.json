@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "executed": true,
+  "exact_wall_sources_promoted": true,
+  "inventory": {
+    "file": "tmp/building_wall_appearance_v1/deployment_v1/tree_profile_refork_inventory.json",
+    "sha256": "8057ffc171116d0a8928b1e82ac8741a8abf6a7fb8305fd000f5eb56f338df5e"
+  },
+  "compile_fix": {
+    "file": "tmp/building_wall_appearance_v1/deployment_v2_compile_fix/compile_fix_manifest.json",
+    "sha256": "583a61ba1f0dff161fee07ec1ee700e028cd1567a2a2bd1b8c3e262332cd5460"
+  },
+  "profiles": [
+    {
+      "base_profile": {
+        "file": "data/assets/vegetation/urban_tree_profiles_static_v2.json",
+        "sha256": "65c2275a80b3008b62649936f4b54c07d45927dc384ed24ae6fa8ae9f775ba54"
+      },
+      "output_file": "data/assets/vegetation/wall_appearance_v1_profiles/static_v1.json",
+      "output_sha256": "20b118b17ea2a374265349b984a3ebae53b91f070f67d789dc9f76093902d0d5",
+      "source_assets_and_envelopes_unchanged": true
+    },
+    {
+      "base_profile": {
+        "file": "data/assets/vegetation/urban_tree_profiles_sway_v1.json",
+        "sha256": "8236dbb190c5bee0606a86da822507505bb627086b3ba58b2d453669006f3f43"
+      },
+      "output_file": "data/assets/vegetation/wall_appearance_v1_profiles/sway_v1.json",
+      "output_sha256": "e83f613d8067d49f932a978b2640c6cf68978e394f43c9ef6db22737c51c9a56",
+      "source_assets_and_envelopes_unchanged": true
+    }
+  ],
+  "scene_rule": "Prepare wall appearance, regenerate context ground / understory / forest grass / paving, then prepare canopy afresh using these new --profiles paths. Do not rebind historical canopy scenes.",
+  "default_selection": "Caller/optional online adapter must explicitly select the new versioned profile. This helper does not edit old profiles or producer defaults."
+}

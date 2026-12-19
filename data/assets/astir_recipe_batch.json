@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "migration_report": "reports/f16_astir_selected_migration.json",
+  "intake_report": "reports/aircraft_download_batch2_intake.json",
+  "models": [
+    {
+      "id": "BlendSwap_Astir",
+      "title": "Grob G 102 Astir",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 15.0,
+        "length": 6.47
+      },
+      "reference": "https://flsc.org/portals/12/PDF/POH/Grob_POH.pdf ; manufacturer AstirCS drawing printedp17 actually inspected:span15m,length6.470m. Source is G102-family approximation with an explicit5.12-percent source-forward proportion correction; exact variant and height/local sections unverified.",
+      "rotors": [],
+      "paint": [
+        0.88,
+        0.89,
+        0.91
+      ],
+      "accent": [
+        0.45,
+        0.035,
+        0.015
+      ],
+      "accent_objects": [
+        "direction"
+      ],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [],
+      "texture_credit": "Exterior atlas actually inspected; original scalar white/red finishes replace all source images. No additional image contribution is assumed.",
+      "rights_basis": "Independent named-authorCC-BY3.0 archive grant; Read-Me identifies BARANGER Emmanuel. Selected exterior/basic cockpit geometry only; detailed instruments,source images and flight-model code excluded.",
+      "display_name": "Grob Astir (experimental unpowered glide)",
+      "configuration": "Authored static cruise with main wheel/doors removed and bay capped; tail wheel retained. True zero-thrust unpowered flight only.",
+      "prior": {
+        "mass": 350
+      },
+      "motion_type": "glider"
+    }
+  ],
+  "held": []
+}

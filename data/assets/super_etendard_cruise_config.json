@@ -1,0 +1,59 @@
+{
+  "models": {
+    "BlendSwap_SuperEtendard": {
+      "bays": [
+        2,
+        3,
+        16
+      ],
+      "doors": [
+        "porteA1",
+        "porteA2",
+        "porteA3",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2"
+      ],
+      "remove_objects": [
+        "axeAB",
+        "axeAC",
+        "axeAD",
+        "axeAH",
+        "axeD",
+        "axeDB",
+        "axeDC",
+        "axeDD",
+        "axeG",
+        "axeGB",
+        "axeGC",
+        "axeGD",
+        "porteA1",
+        "porteA2",
+        "porteA3",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "roueA",
+        "roueD",
+        "roueG"
+      ],
+      "panel_color": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "ground_contact_objects": {
+        "front": [
+          "roueA"
+        ],
+        "rear": [
+          "roueD",
+          "roueG"
+        ]
+      },
+      "description": "Static gear-up Super Etendard family exterior. Three source gear-bay rims closed with original panels. Source closed airbrakes, intake openings and stowed arresting hook retained. Ground-reference height checked separately from the tire-defined pose. No exact SEM64 avionics fit, retracting mechanism or landing operation."
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+ "schema": "truthtracks_track_exports_v2",
+ "contract": "The standard track products (tools/track_export_v1.py: STANAG 4676, MISB ST 0601/0903 KLV + STANAG 4609 TS, CoT, GeoJSON/CSV, MOT, KITTI, COCO) are always exported per clip by run_dataset_v1.track_products. Additional exporters listed here: tools/run_dataset_v2.py runs every exporter once per finished clip, in order, after labels / QA (cwd = repo). Placeholders in 'command': {python} {module} {run} (clip run directory: tracks.csv, crowd_tracks.csv, manifest.json, labels/ ...) {out} (clips/<clip>/tracks/<name>/, created) {clip_dir} {meta} (clips/<clip>/meta.json) {scene} {clip}. Exit 0 = success; files written under {out} are listed in meta.json products.tracks.exported and the dataset index (track_products); an optional {out}/products.json is copied verbatim. A missing module is recorded as 'unavailable' (the clip is not failed). Re-run exporters for finished clips with: run_dataset_v2.py --plan P --post-only --repost.",
+ "exporters": []
+}

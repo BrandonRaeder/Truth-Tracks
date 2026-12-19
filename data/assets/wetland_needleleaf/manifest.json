@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "assets": [
+    {
+      "name": "SM_WetlandNeedle6",
+      "file": "data/assets/wetland_needleleaf/SM_WetlandNeedle6.fbx",
+      "sha256": "9ae4f3de9ea4781d43cb0e748d5762e523c670c593caeab605a7a8faef5b4214",
+      "height_m": 6.177317174305047,
+      "vertices": 5009,
+      "polygons": 3244,
+      "geometry_min_z_m": -0.01652071624994278,
+      "assembly_file": "data/assets/wetland_needleleaf/SM_WetlandNeedle6_assembly.json",
+      "assembly_sha256": "87b02e31af69bdbb164cb25d271bff1f6fd2b7bbf0e8c0df1401edadd084a189",
+      "assembly_nodes": 2464,
+      "source": "Original procedural cypress-like geometry and foliage, authored for TruthTracks; not a scanned species model"
+    },
+    {
+      "name": "SM_WetlandNeedle12",
+      "file": "data/assets/wetland_needleleaf/SM_WetlandNeedle12.fbx",
+      "sha256": "1b6220dfd37b6b36889b1a67114c4fd349a91ad661e8f1216a778ad940a65902",
+      "height_m": 12.022321814671159,
+      "vertices": 8161,
+      "polygons": 5104,
+      "geometry_min_z_m": -0.021991843357682228,
+      "assembly_file": "data/assets/wetland_needleleaf/SM_WetlandNeedle12_assembly.json",
+      "assembly_sha256": "3e7bbdddc4d6c022c5b77b95c0cc2d1cb93279525f14aa1de55279007aedffd4",
+      "assembly_nodes": 4480,
+      "source": "Original procedural cypress-like geometry and foliage, authored for TruthTracks; not a scanned species model"
+    },
+    {
+      "name": "SM_WetlandNeedle18",
+      "file": "data/assets/wetland_needleleaf/SM_WetlandNeedle18.fbx",
+      "sha256": "75182d90632e6b25c17cd6d76e1e69dffd6409032335721bbc058c325ae6687c",
+      "height_m": 18.04526286572218,
+      "vertices": 10515,
+      "polygons": 6488,
+      "geometry_min_z_m": -0.044585756957530975,
+      "assembly_file": "data/assets/wetland_needleleaf/SM_WetlandNeedle18_assembly.json",
+      "assembly_sha256": "9ee8b2afd5bcbf0f7cf60977aa9fd5c78500ea8cd02410b3615a07fb321b57d7",
+      "assembly_nodes": 6006,
+      "source": "Original procedural cypress-like geometry and foliage, authored for TruthTracks; not a scanned species model"
+    }
+  ],
+  "part": {
+    "name": "SM_WetlandLeafCluster",
+    "file": "data/assets/wetland_needleleaf/SM_WetlandLeafCluster.fbx",
+    "sha256": "32dedb1ae283949f0d314b4b3139ba68151ce61b486f6250eb263c72b68223b4",
+    "vertices": 13568,
+    "polygons": 3392,
+    "source": "Original individual feather-spray needles; opaque reusable Nanite assembly part"
+  },
+  "source": "Original TruthTracks procedural geometry and leaf atlas; bark reused separately from Poly Haven CC0 fir_tree_01",
+  "generator_sha256": "c35261ffafc4e0434cb2421e76f6c2ee02679acbf202e601b2132fe61646f6a8",
+  "textures": {
+    "wetland_leaf_diff.png": "a94b31aff87b6d08a5b2638c10c25a3b9017af757fcfd0c4e9c1ab4c4910175b",
+    "wetland_leaf_nor_gl.png": "a74b2c9eaf3f0abd05ed5834662e9a3f85959efa037cfd05032dffa27053f76b"
+  },
+  "limitations": [
+    "Three generic warm needle-leaved wetland forms, not measured Taxodium species, age, crown density or photoreal acceptance.",
+    "No cypress knees, tree cavities, epiphytes, measured inundation, seasonal leaf loss or physically calibrated wind."
+  ]
+}

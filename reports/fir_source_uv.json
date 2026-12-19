@@ -1,0 +1,2650 @@
+[
+  {
+    "name": "fir_tree_01_a_LOD1",
+    "uv_layers": [],
+    "materials": [
+      {
+        "name": "fir_tree_01_bark",
+        "nodes": [
+          {
+            "name": "Frame",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame.001",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Material Output",
+            "type": "OUTPUT_MATERIAL",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Principled BSDF",
+                "output": "BSDF",
+                "to": "Surface"
+              },
+              {
+                "from": "Displacement",
+                "output": "Displacement",
+                "to": "Displacement"
+              }
+            ]
+          },
+          {
+            "name": "Displacement",
+            "type": "DISPLACEMENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture",
+                "output": "Color",
+                "to": "Height"
+              }
+            ]
+          },
+          {
+            "name": "Normal Map",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.003",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Mapping",
+            "type": "MAPPING",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Attribute",
+                "output": "Vector",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Reroute",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mapping",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Attribute",
+            "type": "ATTRIBUTE",
+            "uv_map": null,
+            "attribute_name": "UVMap",
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Principled BSDF",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.001",
+                "output": "Color",
+                "to": "Base Color"
+              },
+              {
+                "from": "Image Texture.002",
+                "output": "Color",
+                "to": "Roughness"
+              },
+              {
+                "from": "Normal Map",
+                "output": "Normal",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.001",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.002",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.003",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_disp_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "fir_tree_01_trunk_a",
+        "nodes": [
+          {
+            "name": "Frame",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame.001",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame.003",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame.002",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Normal Map",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.002",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Mapping",
+            "type": "MAPPING",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Attribute",
+                "output": "Vector",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Reroute",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mapping",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Principled BSDF",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture",
+                "output": "Color",
+                "to": "Base Color"
+              },
+              {
+                "from": "Image Texture.001",
+                "output": "Color",
+                "to": "Roughness"
+              },
+              {
+                "from": "Normal Map",
+                "output": "Normal",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Material Output",
+            "type": "OUTPUT_MATERIAL",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mix Shader",
+                "output": "Shader",
+                "to": "Surface"
+              }
+            ]
+          },
+          {
+            "name": "Mix Shader",
+            "type": "MIX_SHADER",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Color Attribute",
+                "output": "Color",
+                "to": "Factor"
+              },
+              {
+                "from": "Principled BSDF",
+                "output": "BSDF",
+                "to": "Shader"
+              },
+              {
+                "from": "Principled BSDF.001",
+                "output": "BSDF",
+                "to": "Shader"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.001",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mapping.001",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Normal Map.001",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.006",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Texture Coordinate.001",
+            "type": "TEX_COORD",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Displacement",
+            "type": "DISPLACEMENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.003",
+                "output": "Color",
+                "to": "Height"
+              }
+            ]
+          },
+          {
+            "name": "Mapping.001",
+            "type": "MAPPING",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Texture Coordinate.001",
+                "output": "Object",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Principled BSDF.001",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.004",
+                "output": "Color",
+                "to": "Base Color"
+              },
+              {
+                "from": "Image Texture.005",
+                "output": "Color",
+                "to": "Roughness"
+              },
+              {
+                "from": "Normal Map.001",
+                "output": "Normal",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Color Attribute",
+            "type": "VERTEX_COLOR",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Attribute",
+            "type": "ATTRIBUTE",
+            "uv_map": null,
+            "attribute_name": "UVMap",
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Image Texture.004",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.005",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.006",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.003",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_disp_2k.png",
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_trunk_a_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.002",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_trunk_a_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.001",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_trunk_a_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "fir_tree_01_twig",
+        "nodes": [
+          {
+            "name": "Frame.001",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Principled BSDF",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.004",
+                "output": "Output",
+                "to": "Base Color"
+              },
+              {
+                "from": "Reroute.007",
+                "output": "Output",
+                "to": "Roughness"
+              },
+              {
+                "from": "Reroute.009",
+                "output": "Output",
+                "to": "Alpha"
+              },
+              {
+                "from": "Reroute.008",
+                "output": "Output",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Material Output",
+            "type": "OUTPUT_MATERIAL",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mix Shader.001",
+                "output": "Shader",
+                "to": "Surface"
+              }
+            ]
+          },
+          {
+            "name": "Normal Map",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.002",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Attribute",
+            "type": "ATTRIBUTE",
+            "uv_map": null,
+            "attribute_name": "UVMap",
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Reroute.002",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.010",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.003",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mix",
+                "output": "Result",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.004",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.003",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Mix Shader",
+            "type": "MIX_SHADER",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Math.002",
+                "output": "Value",
+                "to": "Factor"
+              },
+              {
+                "from": "Translucent BSDF",
+                "output": "BSDF",
+                "to": "Shader"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.005",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.006",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.001",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.002",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Math",
+            "type": "MATH",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "ColorRamp",
+                "output": "Color",
+                "to": "Value"
+              }
+            ]
+          },
+          {
+            "name": "Noise Texture",
+            "type": "TEX_NOISE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Geometry",
+                "output": "Position",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Geometry",
+            "type": "NEW_GEOMETRY",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "ColorRamp",
+            "type": "VALTORGB",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Noise Texture",
+                "output": "Factor",
+                "to": "Factor"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.006",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Normal Map",
+                "output": "Normal",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.007",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.001",
+                "output": "Color",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.008",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.006",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Mix",
+            "type": "MIX",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Math",
+                "output": "Value",
+                "to": "Factor"
+              },
+              {
+                "from": "Hue Saturation Value",
+                "output": "Color",
+                "to": "A"
+              }
+            ]
+          },
+          {
+            "name": "Hue Saturation Value",
+            "type": "HUE_SAT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Hue Saturation Value.001",
+            "type": "HUE_SAT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.003",
+                "output": "Output",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Reroute",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Attribute",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Translucent BSDF",
+            "type": "BSDF_TRANSLUCENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Hue Saturation Value.001",
+                "output": "Color",
+                "to": "Color"
+              },
+              {
+                "from": "Reroute.005",
+                "output": "Output",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Math.002",
+            "type": "MATH",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Math.001",
+                "output": "Value",
+                "to": "Value"
+              },
+              {
+                "from": "Reroute.009",
+                "output": "Output",
+                "to": "Value"
+              }
+            ]
+          },
+          {
+            "name": "Math.001",
+            "type": "MATH",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Value"
+              }
+            ]
+          },
+          {
+            "name": "Add Shader",
+            "type": "ADD_SHADER",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Principled BSDF",
+                "output": "BSDF",
+                "to": "Shader"
+              },
+              {
+                "from": "Mix Shader",
+                "output": "Shader",
+                "to": "Shader"
+              }
+            ]
+          },
+          {
+            "name": "Transparent BSDF",
+            "type": "BSDF_TRANSPARENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Reroute.009",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.003",
+                "output": "Color",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Mix Shader.001",
+            "type": "MIX_SHADER",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.009",
+                "output": "Output",
+                "to": "Factor"
+              },
+              {
+                "from": "Transparent BSDF",
+                "output": "BSDF",
+                "to": "Shader"
+              },
+              {
+                "from": "Add Shader",
+                "output": "Shader",
+                "to": "Shader"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.003",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_alpha_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.002",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.001",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.004",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_mask_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.010",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.004",
+                "output": "Color",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Frame",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          }
+        ]
+      },
+      {
+        "name": "fir_tree_01_dead_branches",
+        "nodes": [
+          {
+            "name": "Frame.001",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Attribute.001",
+            "type": "ATTRIBUTE",
+            "uv_map": null,
+            "attribute_name": "UVMap",
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Material Output",
+            "type": "OUTPUT_MATERIAL",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Principled BSDF",
+                "output": "BSDF",
+                "to": "Surface"
+              },
+              {
+                "from": "Displacement",
+                "output": "Displacement",
+                "to": "Displacement"
+              }
+            ]
+          },
+          {
+            "name": "Displacement",
+            "type": "DISPLACEMENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture",
+                "output": "Color",
+                "to": "Height"
+              }
+            ]
+          },
+          {
+            "name": "Normal Map",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.003",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Reroute",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mapping",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Mapping",
+            "type": "MAPPING",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Attribute.001",
+                "output": "Vector",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Principled BSDF",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.001",
+                "output": "Color",
+                "to": "Base Color"
+              },
+              {
+                "from": "Image Texture.002",
+                "output": "Color",
+                "to": "Roughness"
+              },
+              {
+                "from": "Normal Map",
+                "output": "Normal",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.001",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.003",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.002",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_disp_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Col",
+        "type": "FLOAT_COLOR",
+        "domain": "POINT",
+        "count": 138058
+      },
+      {
+        "name": "position",
+        "type": "FLOAT_VECTOR",
+        "domain": "POINT",
+        "count": 138058
+      },
+      {
+        "name": ".select_vert",
+        "type": "BOOLEAN",
+        "domain": "POINT",
+        "count": 138058
+      },
+      {
+        "name": ".edge_verts",
+        "type": "INT32_2D",
+        "domain": "EDGE",
+        "count": 217638
+      },
+      {
+        "name": "uv_seam",
+        "type": "BOOLEAN",
+        "domain": "EDGE",
+        "count": 217638
+      },
+      {
+        "name": ".select_edge",
+        "type": "BOOLEAN",
+        "domain": "EDGE",
+        "count": 217638
+      },
+      {
+        "name": "material_index",
+        "type": "INT",
+        "domain": "FACE",
+        "count": 88980
+      },
+      {
+        "name": ".select_poly",
+        "type": "BOOLEAN",
+        "domain": "FACE",
+        "count": 88980
+      },
+      {
+        "name": ".corner_vert",
+        "type": "INT",
+        "domain": "CORNER",
+        "count": 355404
+      },
+      {
+        "name": ".corner_edge",
+        "type": "INT",
+        "domain": "CORNER",
+        "count": 355404
+      },
+      {
+        "name": "UVMap",
+        "type": "FLOAT_VECTOR",
+        "domain": "CORNER",
+        "count": 355404
+      },
+      {
+        "name": ".vs.UVMap",
+        "type": "BOOLEAN",
+        "domain": "CORNER",
+        "count": 355404
+      },
+      {
+        "name": ".es.UVMap",
+        "type": "BOOLEAN",
+        "domain": "CORNER",
+        "count": 355404
+      }
+    ],
+    "modifiers": []
+  },
+  {
+    "name": "fir_tree_01_b_LOD1",
+    "uv_layers": [],
+    "materials": [
+      {
+        "name": "fir_tree_01_bark",
+        "nodes": [
+          {
+            "name": "Frame",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame.001",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Material Output",
+            "type": "OUTPUT_MATERIAL",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Principled BSDF",
+                "output": "BSDF",
+                "to": "Surface"
+              },
+              {
+                "from": "Displacement",
+                "output": "Displacement",
+                "to": "Displacement"
+              }
+            ]
+          },
+          {
+            "name": "Displacement",
+            "type": "DISPLACEMENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture",
+                "output": "Color",
+                "to": "Height"
+              }
+            ]
+          },
+          {
+            "name": "Normal Map",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.003",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Mapping",
+            "type": "MAPPING",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Attribute",
+                "output": "Vector",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Reroute",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mapping",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Attribute",
+            "type": "ATTRIBUTE",
+            "uv_map": null,
+            "attribute_name": "UVMap",
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Principled BSDF",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.001",
+                "output": "Color",
+                "to": "Base Color"
+              },
+              {
+                "from": "Image Texture.002",
+                "output": "Color",
+                "to": "Roughness"
+              },
+              {
+                "from": "Normal Map",
+                "output": "Normal",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.001",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.002",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.003",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_disp_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "fir_tree_01_trunk_b",
+        "nodes": [
+          {
+            "name": "Frame",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame.003",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame.002",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame.001",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Normal Map",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.002",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Mapping",
+            "type": "MAPPING",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Attribute",
+                "output": "Vector",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Principled BSDF",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture",
+                "output": "Color",
+                "to": "Base Color"
+              },
+              {
+                "from": "Image Texture.001",
+                "output": "Color",
+                "to": "Roughness"
+              },
+              {
+                "from": "Normal Map",
+                "output": "Normal",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Principled BSDF.001",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.004",
+                "output": "Color",
+                "to": "Base Color"
+              },
+              {
+                "from": "Image Texture.005",
+                "output": "Color",
+                "to": "Roughness"
+              },
+              {
+                "from": "Normal Map.001",
+                "output": "Normal",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Color Attribute",
+            "type": "VERTEX_COLOR",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Texture Coordinate.001",
+            "type": "TEX_COORD",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Displacement",
+            "type": "DISPLACEMENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.003",
+                "output": "Color",
+                "to": "Height"
+              }
+            ]
+          },
+          {
+            "name": "Normal Map.001",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.006",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Mapping.001",
+            "type": "MAPPING",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Texture Coordinate.001",
+                "output": "Object",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.001",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mapping.001",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Material Output",
+            "type": "OUTPUT_MATERIAL",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mix Shader",
+                "output": "Shader",
+                "to": "Surface"
+              }
+            ]
+          },
+          {
+            "name": "Mix Shader",
+            "type": "MIX_SHADER",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Color Attribute",
+                "output": "Color",
+                "to": "Factor"
+              },
+              {
+                "from": "Principled BSDF",
+                "output": "BSDF",
+                "to": "Shader"
+              },
+              {
+                "from": "Principled BSDF.001",
+                "output": "BSDF",
+                "to": "Shader"
+              }
+            ]
+          },
+          {
+            "name": "Attribute",
+            "type": "ATTRIBUTE",
+            "uv_map": null,
+            "attribute_name": "UVMap",
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Image Texture.005",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.004",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.006",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.003",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_disp_2k.png",
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_trunk_b_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.002",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_trunk_b_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Reroute",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mapping",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.001",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_trunk_b_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "fir_tree_01_twig",
+        "nodes": [
+          {
+            "name": "Frame.001",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Principled BSDF",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.004",
+                "output": "Output",
+                "to": "Base Color"
+              },
+              {
+                "from": "Reroute.007",
+                "output": "Output",
+                "to": "Roughness"
+              },
+              {
+                "from": "Reroute.009",
+                "output": "Output",
+                "to": "Alpha"
+              },
+              {
+                "from": "Reroute.008",
+                "output": "Output",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Material Output",
+            "type": "OUTPUT_MATERIAL",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mix Shader.001",
+                "output": "Shader",
+                "to": "Surface"
+              }
+            ]
+          },
+          {
+            "name": "Normal Map",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.002",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Attribute",
+            "type": "ATTRIBUTE",
+            "uv_map": null,
+            "attribute_name": "UVMap",
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Reroute.002",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.010",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.003",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mix",
+                "output": "Result",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.004",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.003",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Mix Shader",
+            "type": "MIX_SHADER",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Math.002",
+                "output": "Value",
+                "to": "Factor"
+              },
+              {
+                "from": "Translucent BSDF",
+                "output": "BSDF",
+                "to": "Shader"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.005",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.006",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.001",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.002",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Math",
+            "type": "MATH",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "ColorRamp",
+                "output": "Color",
+                "to": "Value"
+              }
+            ]
+          },
+          {
+            "name": "Noise Texture",
+            "type": "TEX_NOISE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Geometry",
+                "output": "Position",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Geometry",
+            "type": "NEW_GEOMETRY",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "ColorRamp",
+            "type": "VALTORGB",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Noise Texture",
+                "output": "Factor",
+                "to": "Factor"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.006",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Normal Map",
+                "output": "Normal",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.007",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.001",
+                "output": "Color",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.008",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.006",
+                "output": "Output",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Mix",
+            "type": "MIX",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Math",
+                "output": "Value",
+                "to": "Factor"
+              },
+              {
+                "from": "Hue Saturation Value",
+                "output": "Color",
+                "to": "A"
+              }
+            ]
+          },
+          {
+            "name": "Hue Saturation Value",
+            "type": "HUE_SAT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Hue Saturation Value.001",
+            "type": "HUE_SAT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.003",
+                "output": "Output",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Reroute",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Attribute",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Translucent BSDF",
+            "type": "BSDF_TRANSLUCENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Hue Saturation Value.001",
+                "output": "Color",
+                "to": "Color"
+              },
+              {
+                "from": "Reroute.005",
+                "output": "Output",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Math.002",
+            "type": "MATH",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Math.001",
+                "output": "Value",
+                "to": "Value"
+              },
+              {
+                "from": "Reroute.009",
+                "output": "Output",
+                "to": "Value"
+              }
+            ]
+          },
+          {
+            "name": "Math.001",
+            "type": "MATH",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.001",
+                "output": "Output",
+                "to": "Value"
+              }
+            ]
+          },
+          {
+            "name": "Add Shader",
+            "type": "ADD_SHADER",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Principled BSDF",
+                "output": "BSDF",
+                "to": "Shader"
+              },
+              {
+                "from": "Mix Shader",
+                "output": "Shader",
+                "to": "Shader"
+              }
+            ]
+          },
+          {
+            "name": "Transparent BSDF",
+            "type": "BSDF_TRANSPARENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Reroute.009",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.003",
+                "output": "Color",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Mix Shader.001",
+            "type": "MIX_SHADER",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Reroute.009",
+                "output": "Output",
+                "to": "Factor"
+              },
+              {
+                "from": "Transparent BSDF",
+                "output": "BSDF",
+                "to": "Shader"
+              },
+              {
+                "from": "Add Shader",
+                "output": "Shader",
+                "to": "Shader"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.003",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_alpha_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.002",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.001",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.004",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_twig_mask_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Reroute.010",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.004",
+                "output": "Color",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Frame",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          }
+        ]
+      },
+      {
+        "name": "fir_tree_01_dead_branches",
+        "nodes": [
+          {
+            "name": "Frame.001",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Frame",
+            "type": "FRAME",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Attribute.001",
+            "type": "ATTRIBUTE",
+            "uv_map": null,
+            "attribute_name": "UVMap",
+            "image": null,
+            "links": []
+          },
+          {
+            "name": "Material Output",
+            "type": "OUTPUT_MATERIAL",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Principled BSDF",
+                "output": "BSDF",
+                "to": "Surface"
+              },
+              {
+                "from": "Displacement",
+                "output": "Displacement",
+                "to": "Displacement"
+              }
+            ]
+          },
+          {
+            "name": "Displacement",
+            "type": "DISPLACEMENT",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture",
+                "output": "Color",
+                "to": "Height"
+              }
+            ]
+          },
+          {
+            "name": "Normal Map",
+            "type": "NORMAL_MAP",
+            "uv_map": "",
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.003",
+                "output": "Color",
+                "to": "Color"
+              }
+            ]
+          },
+          {
+            "name": "Reroute",
+            "type": "REROUTE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Mapping",
+                "output": "Vector",
+                "to": "Input"
+              }
+            ]
+          },
+          {
+            "name": "Mapping",
+            "type": "MAPPING",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Attribute.001",
+                "output": "Vector",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Principled BSDF",
+            "type": "BSDF_PRINCIPLED",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": null,
+            "links": [
+              {
+                "from": "Image Texture.001",
+                "output": "Color",
+                "to": "Base Color"
+              },
+              {
+                "from": "Image Texture.002",
+                "output": "Color",
+                "to": "Roughness"
+              },
+              {
+                "from": "Normal Map",
+                "output": "Normal",
+                "to": "Normal"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.001",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_diff_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.003",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_nor_gl_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture.002",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_rough_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          },
+          {
+            "name": "Image Texture",
+            "type": "TEX_IMAGE",
+            "uv_map": null,
+            "attribute_name": null,
+            "image": "//textures\\fir_tree_01_bark_disp_2k.png",
+            "links": [
+              {
+                "from": "Reroute",
+                "output": "Output",
+                "to": "Vector"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "attributes": [
+      {
+        "name": "position",
+        "type": "FLOAT_VECTOR",
+        "domain": "POINT",
+        "count": 90714
+      },
+      {
+        "name": ".select_vert",
+        "type": "BOOLEAN",
+        "domain": "POINT",
+        "count": 90714
+      },
+      {
+        "name": ".edge_verts",
+        "type": "INT32_2D",
+        "domain": "EDGE",
+        "count": 149918
+      },
+      {
+        "name": "uv_seam",
+        "type": "BOOLEAN",
+        "domain": "EDGE",
+        "count": 149918
+      },
+      {
+        "name": ".select_edge",
+        "type": "BOOLEAN",
+        "domain": "EDGE",
+        "count": 149918
+      },
+      {
+        "name": "material_index",
+        "type": "INT",
+        "domain": "FACE",
+        "count": 64508
+      },
+      {
+        "name": ".corner_vert",
+        "type": "INT",
+        "domain": "CORNER",
+        "count": 257480
+      },
+      {
+        "name": ".corner_edge",
+        "type": "INT",
+        "domain": "CORNER",
+        "count": 257480
+      },
+      {
+        "name": "Col",
+        "type": "BYTE_COLOR",
+        "domain": "CORNER",
+        "count": 257480
+      },
+      {
+        "name": "UVMap",
+        "type": "FLOAT_VECTOR",
+        "domain": "CORNER",
+        "count": 257480
+      },
+      {
+        "name": ".vs.UVMap",
+        "type": "BOOLEAN",
+        "domain": "CORNER",
+        "count": 257480
+      },
+      {
+        "name": ".es.UVMap",
+        "type": "BOOLEAN",
+        "domain": "CORNER",
+        "count": 257480
+      }
+    ],
+    "modifiers": []
+  }
+]

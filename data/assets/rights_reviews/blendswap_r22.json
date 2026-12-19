@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "asset": "Robinson R22 Helicopter with Cycles Materials",
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/6610745d2b8c75b727bb/extracted/R22_Helicopter_Cycles_Materials.blend",
+    "archive_entry": "R22_Helicopter_Cycles_Materials.blend",
+    "sha256": "de339c7fde621522d76addc1b44f11a942d53ecdf328ed85e0dc3afb356dfab7",
+    "bytes": 5547780
+  },
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/6610745d2b8c75b727bb/source.zip",
+    "sha256": "6610745d2b8c75b727bb116038a0c35781da4729aed36a3f6b5ef10642da1b5c",
+    "bytes": 3917414
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Chris Kuhn (KUHN0362, original model); lstewart.3d (mesh edits and Cycles materials)",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/6610745d2b8c75b727bb/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "f3e20db2be85e48236ec03da3f5fc1deecc682cbc80c2c7113e79f19753f7a0c"
+    }
+  ],
+  "decision": "Use the exact independently packaged versioned source grant for the explicitly selected geometry and retained channels.",
+  "selected_objects": [
+    "Fuselage",
+    "Primary_Rotor",
+    "Tail_Rotor"
+  ],
+  "retained_texture_files": [],
+  "source_redistribution_review_complete": true,
+  "third_party_rights_pending": false,
+  "source_page_observations": [
+    {
+      "url": "https://blendswap.com/blend/7615",
+      "observed_utc": "2026-10-16",
+      "license_family": "CC0",
+      "basis": "Primary uploader page expressly identifies original creator and derivative work; archived download notice supplies the selected versioned grant."
+    }
+  ],
+  "upstream_basis": "The exact CC0 download and primary derivative page identify KUHN0362 original mesh. Its original upload has not been independently retrieved; no conflicting notice or separately credited retained image is present. This record relies on the supplied CC0 grant for this specific archive and retains both creator credits.",
+  "omissions": [
+    "Studio environment, cameras, lights, reference photos and publisher code.",
+    "Unused engine photo and studio planes."
+  ],
+  "geometry_changes": {
+    "body_length_m": 6.5796,
+    "body_width_m": 1.9304,
+    "body_width_correction": 0.9492785423424863,
+    "source_to_m_scale": 1.609702776862495,
+    "rotors": [
+      {
+        "name": "Primary_Rotor",
+        "diameter_m": 7.6708008359025746,
+        "radial_factor": 1.118553373248602,
+        "phase_deg": 90.0
+      },
+      {
+        "name": "Tail_Rotor",
+        "diameter_m": 1.0668001616373222,
+        "radial_factor": 1.0016251897938382,
+        "phase_deg": 0.0
+      }
+    ],
+    "basis": "Robinson R22 manufacturer later-aircraft dimensions: forebody-to-tail259in,skid width76in,main radius151in,tail diameter42in. Original body width is explicitly compressed; main/tail rotor radial dimensions repaired about source shaft origins. Main blades start transverse for reproducible span validation.",
+    "limitations": "Rotating assemblies retain source hub hardware, without blade flapping, swashplate kinematics or cyclic-pitch animation. Height is checked with the existing five-percent gate; source variant remains unverified."
+  },
+  "limitations": [
+    "Explicit approximate PBR response, not exact equivalence to legacy BSDF mixtures or measured paint.",
+    "Source constant colors and explicitly selected color graphs retained."
+  ],
+  "scope": "Specific archive license and component review; no warranty of upstream title, manufacturer endorsement or calibrated handling."
+}

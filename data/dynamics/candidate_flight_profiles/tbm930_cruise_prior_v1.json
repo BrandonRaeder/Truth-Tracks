@@ -1,0 +1,41 @@
+{
+  "id": "tbm930_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 10.28993360423939,
+  "wing_span_m": 12.833,
+  "wing_area_m2": 18.0,
+  "mass_kg": 3000.0,
+  "inertia_kg_m2": [
+    9881.15334,
+    9529.446022168955,
+    18440.06939406051
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.043488683108334134,
+  "nominal_speed_mps": 80.0,
+  "accepted_speed_range_mps": [
+    65.0,
+    95.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Daher TBM 930-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.tbm.aero/news/card/DaherdeliversitsfirstTBM930ModelYear2017aircraftwithahostofnewfeatures/92 ; Exact model serial and detailed shape are unverified; uniform wing-span normalization is checked against the full published family envelope.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Retained reference subset contains the full selected main-wing lateral extrema. Span bound geometrically; aero area,CG/inertia and control derivatives remain scenario assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "power_prior",
+  "power_w": 633845.0,
+  "propulsive_efficiency": 0.8
+}

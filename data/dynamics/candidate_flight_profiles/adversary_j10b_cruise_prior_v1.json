@@ -1,0 +1,42 @@
+{
+  "id": "adversary_j10b_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 16.38300616367298,
+  "wing_span_m": 9.75,
+  "wing_area_m2": 33.1,
+  "mass_kg": 13000.0,
+  "inertia_kg_m2": [
+    24716.25,
+    104677.1274739893,
+    122923.70860028983
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.13854118649156438,
+  "nominal_speed_mps": 220.0,
+  "accepted_speed_range_mps": [
+    170.0,
+    280.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured J-10B-shaped family span-scaled proxy-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://rdl.train.army.mil/catalog-ws/view/100.ATSC/9132D7F5-95A6-4723-A29E-B1D4B6F8E3CE-1456490341914/tc3_01x80.pdf : family reference span only. Uses J10-family TC3-01.80 span9.75m,not an exact B-subtype identification. Conflicting ODIN11.30m span/area not used; no thrust vectoring or source-probe length acceptance.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 76000.0,
+  "density_lapse_exponent": 0.8
+}

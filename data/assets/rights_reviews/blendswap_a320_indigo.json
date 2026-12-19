@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "asset": "Indigo Flight Model A320",
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/1df2b6532e3aa9140bbf/extracted/Airplane1.blend",
+    "archive_entry": "Airplane1.blend",
+    "sha256": "f318c1d3baa5e605a585a7edbec7ba5de82000d3ecac59542d877691135bdb6f",
+    "bytes": 6607284
+  },
+  "archive": {
+    "file": "Saved/AssetReview/downloads/1df2b6532e3aa9140bbf/source.zip",
+    "sha256": "1df2b6532e3aa9140bbfb1ba4e0ae87953cf74fcbfdfada94a0363c9e726fc1b",
+    "bytes": 5341670
+  },
+  "selected_grant": "CC0-1.0",
+  "author": null,
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/1df2b6532e3aa9140bbf/extracted/87404 - LICENSE.html",
+      "sha256": "b7a102417d5624e9f1f85bbc403694153baefa7abac24b5178bcde1cb6962d8d"
+    }
+  ],
+  "decision": "Use the independently packaged exact source grant for the listed geometry and selected reconstructed channels.",
+  "selected_objects": [
+    "Cylinder",
+    "Cylinder.001",
+    "Cylinder.002",
+    "Cylinder.003",
+    "Cylinder.004",
+    "Cylinder.005",
+    "Cylinder.006"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/cycles_pbr/A320/Normal_0.png",
+      "sha256": "ed20818b467f75cbe24367fa4672f6c47cea6bb93bd7b6b04172baa1b2a12db2"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/A320/Color_1.png",
+      "sha256": "ff38ec5a0f904e9e676b3a771e92b59c1fa98cd1214bdca75c5b34bee38a38d2"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/A320/Normal_1.png",
+      "sha256": "2d48fd8b3939e2b8bff5fd0265d1b50dd77ffdf37489e2d12d2f41f40b00fd97"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/A320/Normal_4.png",
+      "sha256": "13bbbd5bd99dca5ceb5e71da8a109be0bccd426d00d84fab141128d672b5c258"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/A320/Normal_5.png",
+      "sha256": "9c2baaca176bf902c9086b6d95a1e134f21f7d474592416dfffe3d9263ef864a"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/A320/Color_6.png",
+      "sha256": "deade5f98e3cad94ff1de7c578ce16b2347f8d1d5e1f80f8cd5657030ef57562"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/A320/Normal_6.png",
+      "sha256": "af123961adf36b37bbe180bdd5e161e14c4f50c84dd399b08040bb2d839ba0ee"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/A320/Normal_7.png",
+      "sha256": "6c66507981641b775304c32574908770e56803925db28abb5cf61fc5a3bee737"
+    }
+  ],
+  "omissions": [
+    "Studio lights, camera/ground/reference geometry and publisher executable scripts are absent from the selected output.",
+    "A320 cloud photograph backdrop and unused reference image excluded."
+  ],
+  "material_basis": "Reviewed source paint/color expressions baked in linear shader space and encoded as sRGB images; normal maps bake actual selected mesh tangent-space response. PBR response parameters are explicit appearance priors.",
+  "limitations": [
+    "Explicit approximate PBR response, not exact equivalence to legacy BSDF mixtures or measured paint.",
+    "A320 side-window mask becomes an opaque painted-window composite; windshield stays translucent."
+  ],
+  "source_redistribution_review_complete": true,
+  "third_party_rights_pending": false,
+  "scope": "Specific archive grant and selected components only. No endorsement, model accuracy or manufacturer performance acceptance."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_CameraQuad",
+      "title": "Generic 10-inch camera quadcopter (experimental powered flight)",
+      "display_name": "Generic 10-inch camera quadcopter (experimental powered flight)",
+      "reference": "Explicit generic10-inch(.254m) propeller prior with uniform source scaling. Diagonal camera-barrel heading. No named manufacturer size or measured CG claim.",
+      "motion_type": "multirotor",
+      "prior": {
+        "profile": "data/dynamics/candidate_flight_profiles/camera_quad_powered_prior_v1.json"
+      },
+      "rotors": [
+        {
+          "role": "FrontLeft",
+          "objects": [
+            "RotorFrontLeft"
+          ],
+          "spin": 1
+        },
+        {
+          "role": "FrontRight",
+          "objects": [
+            "RotorFrontRight"
+          ],
+          "spin": -1
+        },
+        {
+          "role": "RearLeft",
+          "objects": [
+            "RotorRearLeft"
+          ],
+          "spin": -1
+        },
+        {
+          "role": "RearRight",
+          "objects": [
+            "RotorRearRight"
+          ],
+          "spin": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "caribou_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 22.524200592546116,
+  "wing_span_m": 29.1338,
+  "wing_area_m2": 84.1,
+  "mass_kg": 11000.0,
+  "inertia_kg_m2": [
+    186731.22653679998,
+    167422.0720699741,
+    336445.63367643533
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.039424107200756855,
+  "nominal_speed_mps": 70.0,
+  "accepted_speed_range_mps": [
+    55.0,
+    85.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured de Havilland Canada DHC 4 Caribou-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196056/de-havilland-c-7a-caribou/ ; C7A is the referenced DHC4 family; source exact serial unverified. Propeller diameter,RPM and blade handedness are not established by this reference.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Retained reference subset contains the full selected main-wing lateral extrema. Span bound geometrically; aero area,CG/inertia and control derivatives remain scenario assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "power_prior",
+  "power_w": 2162530.0,
+  "propulsive_efficiency": 0.8
+}

@@ -1,0 +1,40 @@
+{
+  "id": "p51_mustang_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 9.790933748053671,
+  "wing_span_m": 11.2776,
+  "wing_area_m2": 21.83,
+  "mass_kg": 4200.0,
+  "inertia_kg_m2": [
+    10683.47798784,
+    12078.660341005814,
+    21624.031412403525
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.0682936779994892,
+  "nominal_speed_mps": 110.0,
+  "accepted_speed_range_mps": [
+    85.0,
+    135.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured P-51 Mustang family with full cruise covers-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196263/north-american-p-51d-mustang/ ; Museum P51D family span37ft,length32ft3in. Exact asset serial/engine not identified. Height omitted: wheels removed for cruise.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 1118550.0,
+  "propulsive_efficiency": 0.8
+}

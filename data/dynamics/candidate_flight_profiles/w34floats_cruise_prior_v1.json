@@ -1,0 +1,40 @@
+{
+  "id": "w34floats_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 11.590698732498911,
+  "wing_span_m": 18.35,
+  "wing_area_m2": 43.0,
+  "mass_kg": 2600,
+  "inertia_kg_m2": [
+    17509.570000000003,
+    10478.855174389044,
+    26589.003915669597
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.05081084983147473,
+  "nominal_speed_mps": 55,
+  "accepted_speed_range_mps": [
+    40,
+    65
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Junkers W34 \"Floats\"-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://hugo.junkers.de/blog/flugzeuge/junkers-w-34/ ; Junkers heritage family span18.35m,length10.50m. Source late-family equipment is unverified; heritage notes spans17.75..18.48m across variants. Published3.18m height is not accepted for this source antenna/gear configuration. Floats overhang the airframe nose; length validation uses explicitly selected airframe parts and full runtime bounds include the floats.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 420000,
+  "propulsive_efficiency": 0.8
+}

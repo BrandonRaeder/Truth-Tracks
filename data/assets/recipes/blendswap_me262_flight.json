@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Me262",
+  "title": "Messerschmidt Me 262 (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_Me262/cruise.blend",
+    "sha256": "da24c629e97c315ff82590740fdd8a1e3d4c37c073ac8e0ec31cc749e012b841"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/extracted/ME-262/me262.blend",
+    "bytes": 5493276,
+    "archive_entry": "ME-262/me262.blend",
+    "sha256": "f38e6d055cf5ba2af105d57b8ee2750d34b5f74a256c9c5d01624c8e6888a561"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66961",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "35a0328804970372515b4c5d922b4b00cb29e44751610c7887d330f8dd133787"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/extracted/ME-262/Read-Me.txt",
+        "sha256": "bcd295925cd4bbd04c9fba4c85eaca7998c6db1ed1546665dfde3f9b5be3ad72"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_me262.json",
+        "sha256": "632eec55ba5436457cad1b2c9ea86c9c2c455b10a767f166b53c968ddcdbb697"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 12.4968,
+      "length": 10.5918
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/messerschmitt-me-262a-schwalbe/ ; museum41ft span,34ft9in length,11ft4in height. https://www.csobeech.com/files/ME-262_DesignAnalysis.pdf ; contemporary Aviation Oct/Nov1945 analysis and three-view inspected. ExplicitXYZ mesh proportion correction, detailed sections provisional.; ground-reference height validated on original source pose, then removed from gear-up envelope targets"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "antenne",
+        "armes",
+        "bordcabine",
+        "boutsmoteurs",
+        "cables",
+        "derive",
+        "fuselage",
+        "gouverne",
+        "heliceD1",
+        "heliceD2",
+        "heliceG1",
+        "heliceG2",
+        "interieur",
+        "intverriere",
+        "intverriere2",
+        "moteurs",
+        "profondeurD",
+        "profondeurG",
+        "tourcabine",
+        "tourverriere",
+        "trous",
+        "verriere",
+        "verriere2",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2",
+        "TT_ClosedGearBay_10",
+        "TT_ClosedGearBay_11",
+        "TT_ClosedGearBay_12",
+        "TT_ClosedGearBay_19",
+        "TT_ClosedGearBay_20"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.27,
+        0.31,
+        0.25
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_2": {
+      "base_color": [
+        0.27,
+        0.31,
+        0.25
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        0.547091007232666,
+        0.5656239986419678,
+        0.5959810018539429
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_13": {
+      "base_color": [
+        0.27,
+        0.31,
+        0.25
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_15": {
+      "base_color": [
+        0.547091007232666,
+        0.5656239986419678,
+        0.5959810018539429
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.12,
+        0.15,
+        0.12
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.27,
+        0.31,
+        0.25
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "heliceD1": "TT_Original_DarkMetal",
+    "heliceD2": "TT_Original_DarkMetal",
+    "heliceG1": "TT_Original_DarkMetal",
+    "heliceG2": "TT_Original_DarkMetal",
+    "moteurs": "TT_Original_Accent",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Reconstructed Me262 airframe proportions with static retracted gear and five original bay panels. No gear mechanics, takeoff or landing. Local shape remains approximate.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Explicit source geometry reconstruction recorded in geometry_repair; original downloads unchanged.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "geometry_repair": {
+    "report": {
+      "file": "reports/da20_me262_geometry_repair.json",
+      "sha256": "3a18533002e1377978063b5fad454a18320f8b92338e8bcb7bc54d2f69aedbdc"
+    },
+    "changes": [
+      {
+        "kind": "documented_axis_proportion_reconstruction",
+        "axis_factors": [
+          0.8486050400900538,
+          1.184901706137636,
+          0.912443430061687
+        ],
+        "target_dimensions_xyz_m": [
+          10.5918,
+          12.4968,
+          3.4544
+        ],
+        "basis": "USAF museum41ft span,34ft9in length,11ft4in height; Aviation Oct/Nov1945 design analysis text and three-view inspected. Explicit geometry repair, not axis relabeling or tolerance relaxation.",
+        "limitations": "Overall envelope and broad silhouette repaired. Local sections, sweep and stations remain approximate; no CAD-level dimensional fidelity. Gear-up authoring follows this ground-envelope repair."
+      }
+    ]
+  },
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/recovered/BlendSwap_Me262/recovered.blend",
+      "sha256": "5dcd3eeb30eec2d0345b38c069e059e21d1e959b38e16d1dc9889bc00a13b720"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 0.9999999661778661,
+      "bounds_flu_m": [
+        [
+          -5.295899927311411,
+          -6.2484,
+          -1.7271999132582843
+        ],
+        [
+          5.295899927311411,
+          6.2484,
+          1.727199913258284
+        ]
+      ],
+      "dimensions_flu_m": [
+        10.591799854622822,
+        12.4968,
+        3.4543998265165685
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 1.3725445813108202e-08
+      },
+      "dimension_basis": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/messerschmitt-me-262a-schwalbe/ ; museum41ft span,34ft9in length,11ft4in height. https://www.csobeech.com/files/ME-262_DesignAnalysis.pdf ; contemporary Aviation Oct/Nov1945 analysis and three-view inspected. ExplicitXYZ mesh proportion correction, detailed sections provisional.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/da20_me262_bays.json",
+      "sha256": "f7ab7a1e22291a3218576515f72163922512217c660994a2436a6d9f65c6fc99"
+    },
+    "removed_objects": [
+      "axeA",
+      "axeB",
+      "axeD",
+      "axeDH",
+      "axeG",
+      "axeGH",
+      "roueA",
+      "roueD",
+      "roueG",
+      "porteA1",
+      "porteA2",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_10",
+        "source_group": 10,
+        "vertices": 22,
+        "triangles": 20,
+        "bounds": [
+          [
+            -1.5632747411727905,
+            -1.553891897201538,
+            -0.4295765459537506
+          ],
+          [
+            -0.7168523073196411,
+            -0.39865899085998535,
+            -0.09578373283147812
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_11",
+        "source_group": 11,
+        "vertices": 22,
+        "triangles": 20,
+        "bounds": [
+          [
+            -1.5632747411727905,
+            0.39901092648506165,
+            -0.4295765459537506
+          ],
+          [
+            -0.7168523073196411,
+            1.5542439222335815,
+            -0.09578373283147812
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_12",
+        "source_group": 12,
+        "vertices": 16,
+        "triangles": 14,
+        "bounds": [
+          [
+            -4.819704532623291,
+            -0.14417646825313568,
+            -0.3905641734600067
+          ],
+          [
+            -3.074068307876587,
+            0.1442013531923294,
+            0.061436668038368225
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_19",
+        "source_group": 19,
+        "vertices": 18,
+        "triangles": 16,
+        "bounds": [
+          [
+            -1.5632747411727905,
+            -0.7833788394927979,
+            -0.45593520998954773
+          ],
+          [
+            -0.7175413966178894,
+            -0.05681722238659859,
+            -0.09621262550354004
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_20",
+        "source_group": 20,
+        "vertices": 17,
+        "triangles": 15,
+        "bounds": [
+          [
+            -1.5632747411727905,
+            0.05684210732579231,
+            -0.45593520998954773
+          ],
+          [
+            -0.7175413966178894,
+            0.7834036946296692,
+            -0.09621262550354004
+          ]
+        ]
+      }
+    ],
+    "ground_pose_validation": {
+      "pitch_deg": 0.37979265536705487,
+      "contact_objects": {
+        "front": [
+          "roueA"
+        ],
+        "rear": [
+          "roueD",
+          "roueG"
+        ]
+      },
+      "contact_heights_source": {
+        "roueA": -1.502822756767273,
+        "roueD": -1.502821922302246,
+        "roueG": -1.502821922302246
+      },
+      "scale_validation": {
+        "uniform_scale": 0.9999999661778661,
+        "bounds_flu_m": [
+          [
+            -5.296415149843424,
+            -6.2484,
+            -1.6954140685768186
+          ],
+          [
+            5.2964151498434235,
+            6.2484,
+            1.6954140685768184
+          ]
+        ],
+        "dimensions_flu_m": [
+          10.592830299686849,
+          12.4968,
+          3.390828137153637
+        ],
+        "relative_reference_errors": {
+          "width": 0.0,
+          "length": 9.727333284690693e-05,
+          "height": 0.018403156219998638
+        },
+        "dimension_basis": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/messerschmitt-me-262a-schwalbe/ ; museum41ft span,34ft9in length,11ft4in height. https://www.csobeech.com/files/ME-262_DesignAnalysis.pdf ; contemporary Aviation Oct/Nov1945 analysis and three-view inspected. ExplicitXYZ mesh proportion correction, detailed sections provisional.",
+        "origin": "bounds_center",
+        "origin_scope": "Geometric reference, not a measured centre of gravity"
+      },
+      "scope": "Rigid pitch chosen only by equal tire-contact heights, never fitted to aircraft height. Airborne source pose is unchanged."
+    },
+    "configuration_source": {
+      "file": "data/assets/da20_me262_cruise_configuration.json",
+      "sha256": "a70a0cf2052ee680cb7a6a9c00c692761311691b957e3febd3a7575be58ae765"
+    }
+  }
+}

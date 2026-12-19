@@ -1,0 +1,1717 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "AirCrane",
+      "source": {
+        "file": "Saved/AssetReview/helicopter_metric_review/AirCrane/review.blend",
+        "sha256": "e2c25ebab7aa9e793d871601619eb5a576e06aa26d0bc0136a3bd17d8b77946e"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "rotor",
+            "blade1",
+            "blade1.006",
+            "blade1.007",
+            "blade1.008",
+            "blade1.009",
+            "blade1.010",
+            "blade2",
+            "blade2.006",
+            "blade2.007",
+            "blade2.008",
+            "blade2.009",
+            "blade2.010",
+            "blade3",
+            "blade3.006",
+            "blade3.007",
+            "blade3.008",
+            "blade3.009",
+            "blade3.010",
+            "blade4",
+            "blade4.006",
+            "blade4.007",
+            "blade4.008",
+            "blade4.009",
+            "blade4.010"
+          ],
+          "pivot_source": [
+            -2.6215459916725035,
+            0.012125352719156268,
+            0.0
+          ],
+          "axis_source": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "axis_flu": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "geometric_circle": {
+            "passed": true,
+            "axis_yz": [
+              -2.6215459916725035,
+              0.012125352719156268
+            ],
+            "centre_spread": 1.5743672958591868e-06,
+            "rings": [
+              {
+                "x": -0.06098,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.6215449913683084,
+                  0.012125556004447091
+                ],
+                "radius": 0.709795640553391,
+                "radial_spread": 1.1726231522457553e-05
+              },
+              {
+                "x": -0.047,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.6215457652602407,
+                  0.012125352719156268
+                ],
+                "radius": 0.6864557441696086,
+                "radial_spread": 1.0001947726379079e-05
+              },
+              {
+                "x": -0.03302,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.6215461878401025,
+                  0.012124958937197228
+                ],
+                "radius": 0.6299226319756288,
+                "radial_spread": 1.1538835210656018e-05
+              },
+              {
+                "x": 0.25592,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.6215469465288583,
+                  0.012126604470618751
+                ],
+                "radius": 0.41380192253974246,
+                "radial_spread": 9.872940017141563e-06
+              },
+              {
+                "x": 0.62874,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.6215459916725035,
+                  0.012125341397423384
+                ],
+                "radius": 0.2210627867074796,
+                "radial_spread": 8.592096664233884e-06
+              }
+            ],
+            "scope": "Geometric source-X spinner axis only. Axial pivot position,mechanical coupling,handedness,RPM and SI scale are not inferred."
+          },
+          "repeat_symmetry": null,
+          "pivot_basis": "Explicit Z shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum.",
+          "sweep": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "axis_reference_point": [
+              -2.6215459916725035,
+              0.012125352719156268,
+              0.0
+            ],
+            "maximum_radius": 11.30990864206273,
+            "swept_diameter": 22.61981728412546,
+            "swept_bounds": [
+              [
+                -13.931454633735234,
+                -11.297783289343574,
+                0.32578206062316895
+              ],
+              [
+                8.688362650390227,
+                11.322033994781886,
+                1.9222018718719482
+              ]
+            ],
+            "swept_dimensions": [
+              22.61981728412546,
+              22.61981728412546,
+              1.5964198112487793
+            ],
+            "static_dimensions": [
+              22.508930206298828,
+              20.10283088684082,
+              1.5964198112487793
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "rotortail",
+            "blade",
+            "blade.001",
+            "blade.002",
+            "blade.003"
+          ],
+          "pivot_source": [
+            11.11772368571549,
+            0.0,
+            1.319170253541439
+          ],
+          "axis_source": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometric_circle": {
+            "passed": true,
+            "axis_yz": [
+              1.319170253541439,
+              11.11772368571549
+            ],
+            "centre_spread": 1.4226877899107061e-06,
+            "rings": [
+              {
+                "x": -1.01965,
+                "vertices": 32,
+                "centre_yz": [
+                  1.3191713950004154,
+                  11.117724227038101
+                ],
+                "radius": 0.0802963181561206,
+                "radial_spread": 1.2208709918914984e-05
+              },
+              {
+                "x": -0.91062,
+                "vertices": 32,
+                "centre_yz": [
+                  1.319171395000431,
+                  11.117724227038135
+                ],
+                "radius": 0.0802963181561206,
+                "radial_spread": 1.2208709966127218e-05
+              },
+              {
+                "x": -0.90381,
+                "vertices": 32,
+                "centre_yz": [
+                  1.3191699644008779,
+                  11.117723271409444
+                ],
+                "radius": 0.0745902013650031,
+                "radial_spread": 9.959174122567416e-06
+              },
+              {
+                "x": -0.77569,
+                "vertices": 32,
+                "centre_yz": [
+                  1.3191699644009298,
+                  11.117723271409524
+                ],
+                "radius": 0.07459020136500312,
+                "radial_spread": 9.95917394029655e-06
+              },
+              {
+                "x": -0.76377,
+                "vertices": 32,
+                "centre_yz": [
+                  1.3191712187090814,
+                  11.117722640492083
+                ],
+                "radius": 0.09213889999700756,
+                "radial_spread": 1.0599845132852614e-05
+              },
+              {
+                "x": -0.75789,
+                "vertices": 32,
+                "centre_yz": [
+                  1.3191699981688507,
+                  11.11772368571549
+                ],
+                "radius": 0.09928362405228724,
+                "radial_spread": 8.86575423189595e-06
+              },
+              {
+                "x": -0.75202,
+                "vertices": 32,
+                "centre_yz": [
+                  1.319170253541439,
+                  11.117723724102078
+                ],
+                "radius": 0.10146310656347157,
+                "radial_spread": 9.40171239392773e-06
+              },
+              {
+                "x": -0.7432,
+                "vertices": 32,
+                "centre_yz": [
+                  1.3191702535411307,
+                  11.117723724101902
+                ],
+                "radius": 0.10146310656347157,
+                "radial_spread": 9.401711946382951e-06
+              },
+              {
+                "x": -0.73536,
+                "vertices": 32,
+                "centre_yz": [
+                  1.3191698915726635,
+                  11.11772306122118
+                ],
+                "radius": 0.09924882179302094,
+                "radial_spread": 9.84441765053412e-06
+              },
+              {
+                "x": -0.73145,
+                "vertices": 32,
+                "centre_yz": [
+                  1.3191708793385328,
+                  11.117722717068668
+                ],
+                "radius": 0.09516474179459938,
+                "radial_spread": 9.800326457171105e-06
+              },
+              {
+                "x": -0.33677,
+                "vertices": 32,
+                "centre_yz": [
+                  1.3191703275325608,
+                  11.11772388260209
+                ],
+                "radius": 0.10293574139465338,
+                "radial_spread": 9.222982195800089e-06
+              }
+            ],
+            "scope": "Geometric source-X spinner axis only. Axial pivot position,mechanical coupling,handedness,RPM and SI scale are not inferred."
+          },
+          "repeat_symmetry": null,
+          "pivot_basis": "Explicit Y shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum.",
+          "sweep": {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "axis_reference_point": [
+              11.11772368571549,
+              0.0,
+              1.319170253541439
+            ],
+            "maximum_radius": 2.513313434367866,
+            "swept_diameter": 5.026626868735732,
+            "swept_bounds": [
+              [
+                8.604410251347623,
+                -1.1127040386199951,
+                -1.194143180826427
+              ],
+              [
+                13.631037120083356,
+                -0.992501974105835,
+                3.8324836879093045
+              ]
+            ],
+            "swept_dimensions": [
+              5.0266268687357325,
+              0.12020206451416016,
+              5.026626868735732
+            ],
+            "static_dimensions": [
+              5.007346153259277,
+              0.12020206451416016,
+              5.007344961166382
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        }
+      ],
+      "dimensions": [
+        27.459280014038086,
+        20.10283088684082,
+        7.820583343505859
+      ],
+      "full_swept_dimensions": [
+        27.56249175381859,
+        22.61981728412546,
+        7.8302935748416775
+      ],
+      "runtime_admitted": false
+    },
+    {
+      "id": "Griffon",
+      "source": {
+        "file": "Saved/AssetReview/helicopter_metric_review/Griffon/review.blend",
+        "sha256": "3001ac2d93a13875d0e0e9cf2a8fef6dffe41241e0193a2b96ab1ca2ba85219b"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "starflex",
+            "starflex2",
+            "blade1",
+            "blade1.001",
+            "blade1.002",
+            "blade1.003",
+            "blade2",
+            "blade2.001",
+            "blade2.002",
+            "blade2.003",
+            "blade3",
+            "blade3.001",
+            "blade3.002",
+            "blade3.003",
+            "blade4",
+            "blade4.001",
+            "blade4.002",
+            "blade4.003",
+            "axe",
+            "axe.001",
+            "axe.002",
+            "axe.003"
+          ],
+          "pivot_source": [
+            -4.3670001084939365,
+            3.50977345637031e-07,
+            1.4302699565887451
+          ],
+          "axis_source": [
+            2.940699241686502e-09,
+            2.8654765021939287e-09,
+            1.0
+          ],
+          "axis_flu": [
+            -2.940699241686502e-09,
+            -2.8654765021939287e-09,
+            1.0
+          ],
+          "geometric_circle": {
+            "passed": false,
+            "reason": "No resolved circular cross-sections"
+          },
+          "repeat_symmetry": {
+            "initial_xy": [
+              -4.368985176086426,
+              0.009221494197845459
+            ],
+            "fitted_xy": [
+              -4.3670001084939365,
+              3.50977345637031e-07
+            ],
+            "fitted_axis": [
+              2.940699241686502e-09,
+              2.8654765021939287e-09,
+              1.0
+            ],
+            "outer_points": 376,
+            "blade_repeat_count": 4,
+            "maximum_repeat_error": 2.38668062994211e-06,
+            "rms_repeat_error": 7.930247009495141e-07,
+            "converged": true,
+            "scope": "Geometric repeated outer-blade 3D symmetry; source disk need not be vertical. Not a mechanical shaft,blade pitch,force or manufacturer calibration."
+          },
+          "pivot_basis": "Archived main-head neighbourhood and repeated outer-blade 3D symmetry define a geometric axis. Axial pivot point is arbitrary along that axis; mechanical calibration unverified.",
+          "sweep": {
+            "axis": [
+              2.940699241686502e-09,
+              2.8654765021939287e-09,
+              1.0
+            ],
+            "axis_reference_point": [
+              -4.3670001084939365,
+              3.50977345637031e-07,
+              1.4302699565887451
+            ],
+            "maximum_radius": 7.000000165061873,
+            "swept_diameter": 14.000000330123745,
+            "swept_bounds": [
+              [
+                -11.36700027342522,
+                -6.9999998139572766,
+                1.1230709551814597
+              ],
+              [
+                2.6330000566985268,
+                7.000000516166469,
+                1.7213599696189612
+              ]
+            ],
+            "swept_dimensions": [
+              14.000000330123747,
+              14.000000330123745,
+              0.5982890144375015
+            ],
+            "static_dimensions": [
+              13.998869895935059,
+              13.9988694190979,
+              0.5982890129089355
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "blade",
+            "blade.001",
+            "rotortail2"
+          ],
+          "pivot_source": [
+            4.268775007437454,
+            0.15692448616027832,
+            1.5576115251127156
+          ],
+          "axis_source": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometric_circle": {
+            "passed": true,
+            "axis_yz": [
+              1.5576115251127156,
+              4.268775007437454
+            ],
+            "centre_spread": 8.569322549334402e-07,
+            "rings": [
+              {
+                "x": 0.01847,
+                "vertices": 8,
+                "centre_yz": [
+                  1.5576113580350728,
+                  4.268775248559272
+                ],
+                "radius": 0.11953597679003955,
+                "radial_spread": 1.4524099190699191e-06
+              },
+              {
+                "x": 0.02653,
+                "vertices": 8,
+                "centre_yz": [
+                  1.5576114794478486,
+                  4.268775050392209
+                ],
+                "radius": 0.13697291180152202,
+                "radial_spread": 1.7199961103719907e-06
+              },
+              {
+                "x": 0.03674,
+                "vertices": 8,
+                "centre_yz": [
+                  1.557611622526989,
+                  4.268775007437454
+                ],
+                "radius": 0.14201391686415205,
+                "radial_spread": 2.1789331448862637e-06
+              },
+              {
+                "x": 0.11752,
+                "vertices": 8,
+                "centre_yz": [
+                  1.5576117787074966,
+                  4.268774397450457
+                ],
+                "radius": 0.142014142185445,
+                "radial_spread": 1.9324562111067145e-06
+              },
+              {
+                "x": 0.18467,
+                "vertices": 8,
+                "centre_yz": [
+                  1.5576115251127156,
+                  4.268774150505199
+                ],
+                "radius": 0.05595638846420736,
+                "radial_spread": 1.0333357143982314e-06
+              }
+            ],
+            "scope": "Geometric source-X spinner axis only. Axial pivot position,mechanical coupling,handedness,RPM and SI scale are not inferred."
+          },
+          "repeat_symmetry": null,
+          "pivot_basis": "Explicit Y shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum.",
+          "sweep": {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "axis_reference_point": [
+              4.268775007437454,
+              0.15692448616027832,
+              1.5576115251127156
+            ],
+            "maximum_radius": 1.2821699150672965,
+            "swept_diameter": 2.564339830134593,
+            "swept_bounds": [
+              [
+                2.9866050923701577,
+                0.36311399936676025,
+                0.2754416100454191
+              ],
+              [
+                5.55094492250475,
+                0.6786999702453613,
+                2.839781440180012
+              ]
+            ],
+            "swept_dimensions": [
+              2.5643398301345925,
+              0.3155859708786011,
+              2.5643398301345925
+            ],
+            "static_dimensions": [
+              2.555418014526367,
+              0.3155859708786011,
+              0.15700018405914307
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        }
+      ],
+      "dimensions": [
+        16.915143966674805,
+        13.9988694190979,
+        3.730576992034912
+      ],
+      "full_swept_dimensions": [
+        16.91794519592997,
+        14.000000330123745,
+        4.84163943616695
+      ],
+      "runtime_admitted": false
+    },
+    {
+      "id": "CH37",
+      "source": {
+        "file": "Saved/AssetReview/helicopter_metric_review/CH37/review.blend",
+        "sha256": "0b086eae0caac104e192b97a20c9c0160c721bb16977031d8987edf3c8b7f538"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "rotor"
+          ],
+          "pivot_source": [
+            -3.5916386122887745,
+            -2.3554876424783097e-07,
+            2.789910078048706
+          ],
+          "axis_source": [
+            -0.05233594528505357,
+            1.357612027418929e-09,
+            0.9986295353288525
+          ],
+          "axis_flu": [
+            0.05233594528505357,
+            -1.357612027418929e-09,
+            0.9986295353288525
+          ],
+          "geometric_circle": {
+            "passed": false,
+            "reason": "No resolved circular cross-sections"
+          },
+          "repeat_symmetry": {
+            "initial_xy": [
+              -3.591639995574951,
+              0.0
+            ],
+            "fitted_xy": [
+              -3.5916386122887745,
+              -2.3554876424783097e-07
+            ],
+            "fitted_axis": [
+              -0.05233594528505357,
+              1.357612027418929e-09,
+              0.9986295353288525
+            ],
+            "outer_points": 290,
+            "blade_repeat_count": 5,
+            "maximum_repeat_error": 5.980920441477444e-06,
+            "rms_repeat_error": 2.657181534607243e-06,
+            "converged": true,
+            "scope": "Geometric repeated outer-blade 3D symmetry; source disk need not be vertical. Not a mechanical shaft,blade pitch,force or manufacturer calibration."
+          },
+          "pivot_basis": "Archived main-head neighbourhood and repeated outer-blade 3D symmetry define a geometric axis. Axial pivot point is arbitrary along that axis; mechanical calibration unverified.",
+          "sweep": {
+            "axis": [
+              -0.05233594528505358,
+              1.3576120274189293e-09,
+              0.9986295353288526
+            ],
+            "axis_reference_point": [
+              -3.5916386122887745,
+              -2.3554876424783097e-07,
+              2.789910078048706
+            ],
+            "maximum_radius": 10.730753839675753,
+            "swept_diameter": 21.461507679351506,
+            "swept_bounds": [
+              [
+                -14.2856276951024,
+                -10.730754075796726,
+                1.7722300513134503
+              ],
+              [
+                7.146467746184994,
+                10.73075360355478,
+                3.214057152181533
+              ]
+            ],
+            "swept_dimensions": [
+              21.432095441287395,
+              21.461507679351506,
+              1.4418271008680827
+            ],
+            "static_dimensions": [
+              19.610713481903076,
+              20.54593563079834,
+              1.340444803237915
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "rotortail"
+          ],
+          "pivot_source": [
+            9.615909576416014,
+            -1.0314199924468994,
+            2.3978500366207527
+          ],
+          "axis_source": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometric_circle": {
+            "passed": true,
+            "axis_yz": [
+              2.3978500366207527,
+              9.615909576416014
+            ],
+            "centre_spread": 7.101965820471835e-07,
+            "rings": [
+              {
+                "x": -1.20891,
+                "vertices": 32,
+                "centre_yz": [
+                  2.397849985115715,
+                  9.61590961083241
+                ],
+                "radius": 0.026916093879384883,
+                "radial_spread": 1.909360141789246e-06
+              },
+              {
+                "x": -1.20792,
+                "vertices": 32,
+                "centre_yz": [
+                  2.3978500939586627,
+                  9.615909486063927
+                ],
+                "radius": 0.03152596312244962,
+                "radial_spread": 1.4181184256265023e-06
+              },
+              {
+                "x": -1.20606,
+                "vertices": 32,
+                "centre_yz": [
+                  2.397850036621065,
+                  9.61590957641602
+                ],
+                "radius": 0.03323587961411732,
+                "radial_spread": 1.145895460172297e-06
+              },
+              {
+                "x": -1.20308,
+                "vertices": 8,
+                "centre_yz": [
+                  2.3978500366207527,
+                  9.615909576416069
+                ],
+                "radius": 0.026447264052201915,
+                "radial_spread": 1.2773151067228816e-06
+              },
+              {
+                "x": -1.18522,
+                "vertices": 8,
+                "centre_yz": [
+                  2.3978500366210915,
+                  9.615909576416014
+                ],
+                "radius": 0.2102707826089098,
+                "radial_spread": 5.330965576755275e-07
+              },
+              {
+                "x": -1.16397,
+                "vertices": 8,
+                "centre_yz": [
+                  2.3978500366210915,
+                  9.615909576416014
+                ],
+                "radius": 0.2102707826089098,
+                "radial_spread": 5.330965576755275e-07
+              },
+              {
+                "x": -1.16093,
+                "vertices": 8,
+                "centre_yz": [
+                  2.3978500366207527,
+                  9.615909576416069
+                ],
+                "radius": 0.026447264052201915,
+                "radial_spread": 1.2773151067228816e-06
+              },
+              {
+                "x": -1.13428,
+                "vertices": 32,
+                "centre_yz": [
+                  2.3978497405535686,
+                  9.615909129195733
+                ],
+                "radius": 0.08027067318217998,
+                "radial_spread": 2.053734780960159e-06
+              },
+              {
+                "x": -1.13252,
+                "vertices": 32,
+                "centre_yz": [
+                  2.397849640972942,
+                  9.615909053648972
+                ],
+                "radius": 0.08273426129989406,
+                "radial_spread": 1.7840808341912373e-06
+              },
+              {
+                "x": -0.95825,
+                "vertices": 32,
+                "centre_yz": [
+                  2.397850036621065,
+                  9.61590957641602
+                ],
+                "radius": 0.03323587961411732,
+                "radial_spread": 1.145895460172297e-06
+              },
+              {
+                "x": -0.85675,
+                "vertices": 32,
+                "centre_yz": [
+                  2.3978496020338875,
+                  9.615909014710182
+                ],
+                "radius": 0.0827342918940202,
+                "radial_spread": 1.7757360340625583e-06
+              },
+              {
+                "x": -0.8523,
+                "vertices": 32,
+                "centre_yz": [
+                  2.3978497307501048,
+                  9.615909102204728
+                ],
+                "radius": 0.09744673679847438,
+                "radial_spread": 1.9195138794281252e-06
+              },
+              {
+                "x": -0.68209,
+                "vertices": 32,
+                "centre_yz": [
+                  2.3978497307501048,
+                  9.615909102204728
+                ],
+                "radius": 0.09744673679847438,
+                "radial_spread": 1.9195138794281252e-06
+              }
+            ],
+            "scope": "Geometric source-X spinner axis only. Axial pivot position,mechanical coupling,handedness,RPM and SI scale are not inferred."
+          },
+          "repeat_symmetry": null,
+          "pivot_basis": "Explicit Y shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum.",
+          "sweep": {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "axis_reference_point": [
+              9.615909576416014,
+              -1.0314199924468994,
+              2.3978500366207527
+            ],
+            "maximum_radius": 2.2734633709467316,
+            "swept_diameter": 4.546926741893463,
+            "swept_bounds": [
+              [
+                7.342446205469282,
+                -1.209475040435791,
+                0.12438666567402112
+              ],
+              [
+                11.889372947362745,
+                -0.6820919513702393,
+                4.671313407567484
+              ]
+            ],
+            "swept_dimensions": [
+              4.546926741893462,
+              0.5273830890655518,
+              4.546926741893463
+            ],
+            "static_dimensions": [
+              4.519559860229492,
+              0.5273830890655518,
+              4.519559860229492
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        }
+      ],
+      "dimensions": [
+        24.347670555114746,
+        20.54593563079834,
+        7.278409957885742
+      ],
+      "full_swept_dimensions": [
+        26.175000642465143,
+        21.461507679351506,
+        7.292093398717387
+      ],
+      "runtime_admitted": false
+    },
+    {
+      "id": "Alouette",
+      "source": {
+        "file": "Saved/AssetReview/helicopter_metric_review/Alouette/review.blend",
+        "sha256": "c9889db4c66a7a5e2622a00fb53d263cdaabf543afec7c6b5299415812ce0434"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "rotordown"
+          ],
+          "pivot_source": [
+            -2.1418107540549713,
+            -9.839303594105786e-09,
+            0.1770000010728836
+          ],
+          "axis_source": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "axis_flu": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "geometric_circle": {
+            "passed": true,
+            "axis_yz": [
+              -2.1418107540549713,
+              -9.839303594105786e-09
+            ],
+            "centre_spread": 1.9148266166221256e-07,
+            "rings": [
+              {
+                "x": -0.02481,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810766175897,
+                  1.6873601182965103e-08
+                ],
+                "radius": 0.06490274994750296,
+                "radial_spread": 1.1070086179953975e-06
+              },
+              {
+                "x": 0.09622,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418106164362647,
+                  2.3964957129862796e-08
+                ],
+                "radius": 0.0839769502025597,
+                "radial_spread": 9.430730994880454e-07
+              },
+              {
+                "x": 0.20452,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810641854386,
+                  5.5766140150126375e-08
+                ],
+                "radius": 0.09741921877378146,
+                "radial_spread": 1.059452312837661e-06
+              },
+              {
+                "x": 0.33799,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107809966767,
+                  8.213616453645045e-09
+                ],
+                "radius": 0.1028260679457463,
+                "radial_spread": 1.1810829998598615e-06
+              },
+              {
+                "x": 0.35215,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107412784546,
+                  -9.527110655938031e-09
+                ],
+                "radius": 0.09850067881955571,
+                "radial_spread": 1.0393879411457752e-06
+              },
+              {
+                "x": 0.36618,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810620214331,
+                  3.388616232058439e-08
+                ],
+                "radius": 0.08799449220298317,
+                "radial_spread": 1.1367368730613725e-06
+              },
+              {
+                "x": 0.37358,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810763011389,
+                  -1.3157305556177334e-07
+                ],
+                "radius": 0.07564139690707522,
+                "radial_spread": 1.2183513509733679e-06
+              },
+              {
+                "x": 0.37924,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810945451099,
+                  -1.559534101858162e-08
+                ],
+                "radius": 0.06835511691602913,
+                "radial_spread": 1.0323142130147511e-06
+              },
+              {
+                "x": 0.40331,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107046719093,
+                  -1.3631037543149205e-07
+                ],
+                "radius": 0.0875732303915297,
+                "radial_spread": 1.1836588512253998e-06
+              },
+              {
+                "x": 0.40968,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810746185239,
+                  4.2330800198442375e-08
+                ],
+                "radius": 0.09080466389436495,
+                "radial_spread": 1.0863147003742357e-06
+              },
+              {
+                "x": 0.44083,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810746185238,
+                  4.2330801974799215e-08
+                ],
+                "radius": 0.09080466389436494,
+                "radial_spread": 1.0863147007628138e-06
+              },
+              {
+                "x": 0.44862,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418106148764284,
+                  -1.0260537841588757e-07
+                ],
+                "radius": 0.07590003269892309,
+                "radial_spread": 1.0857459234181466e-06
+              },
+              {
+                "x": 0.45428,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107789804277,
+                  2.37597488350616e-08
+                ],
+                "radius": 0.09207724127626035,
+                "radial_spread": 8.252577225198454e-07
+              },
+              {
+                "x": 0.51091,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107789804353,
+                  2.3759738176920564e-08
+                ],
+                "radius": 0.09207724127626037,
+                "radial_spread": 8.252577098216696e-07
+              },
+              {
+                "x": 0.51941,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810598067423,
+                  -9.839303594105786e-09
+                ],
+                "radius": 0.08332870135059695,
+                "radial_spread": 1.201287073135382e-06
+              },
+              {
+                "x": 0.5279,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810828752929,
+                  -9.539092271637628e-08
+                ],
+                "radius": 0.0575763285013664,
+                "radial_spread": 9.647277797592002e-07
+              },
+              {
+                "x": 0.75159,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810828752929,
+                  -9.539092271637628e-08
+                ],
+                "radius": 0.0575763285013664,
+                "radial_spread": 9.647277797592002e-07
+              },
+              {
+                "x": 0.77125,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810615054949,
+                  -4.565922928634336e-08
+                ],
+                "radius": 0.10417121379174693,
+                "radial_spread": 9.812304365558466e-07
+              },
+              {
+                "x": 0.80414,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107540549713,
+                  -2.111515673419717e-08
+                ],
+                "radius": 0.09411446827269168,
+                "radial_spread": 1.1180918374209536e-06
+              },
+              {
+                "x": 0.85848,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418108159515445,
+                  -1.4799244407726064e-07
+                ],
+                "radius": 0.05450331366891152,
+                "radial_spread": 1.1747496520206346e-06
+              },
+              {
+                "x": 0.98803,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810815951544,
+                  -1.4799244585361748e-07
+                ],
+                "radius": 0.05450331366891152,
+                "radial_spread": 1.1747496526590129e-06
+              }
+            ],
+            "scope": "Geometric source-X spinner axis only. Axial pivot position,mechanical coupling,handedness,RPM and SI scale are not inferred."
+          },
+          "repeat_symmetry": null,
+          "pivot_basis": "Explicit Z shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum.",
+          "sweep": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "axis_reference_point": [
+              -2.1418107540549713,
+              -9.839303594105786e-09,
+              0.1770000010728836
+            ],
+            "maximum_radius": 5.097400241144015,
+            "swept_diameter": 10.19480048228803,
+            "swept_bounds": [
+              [
+                -7.239210995198986,
+                -5.097400250983319,
+                -0.028777003288269043
+              ],
+              [
+                2.955589487089044,
+                5.097400231304712,
+                1.056899070739746
+              ]
+            ],
+            "swept_dimensions": [
+              10.19480048228803,
+              10.19480048228803,
+              1.0856760740280151
+            ],
+            "static_dimensions": [
+              8.924442529678345,
+              7.811383962631226,
+              1.0856760740280151
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "rotortail"
+          ],
+          "pivot_source": [
+            3.963000310011375,
+            0.22599999606609344,
+            0.17400018507605672
+          ],
+          "axis_source": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometric_circle": {
+            "passed": true,
+            "axis_yz": [
+              0.17400018507605672,
+              3.963000310011375
+            ],
+            "centre_spread": 1.7433152960034012e-07,
+            "rings": [
+              {
+                "x": 0.23909,
+                "vertices": 32,
+                "centre_yz": [
+                  0.17400018113810017,
+                  3.963000310011375
+                ],
+                "radius": 0.0313789450039453,
+                "radial_spread": 9.865686823110065e-07
+              },
+              {
+                "x": 0.25962,
+                "vertices": 32,
+                "centre_yz": [
+                  0.17400018507605672,
+                  3.963000309907872
+                ],
+                "radius": 0.031378944855308954,
+                "radial_spread": 9.84459696609652e-07
+              },
+              {
+                "x": 0.26952,
+                "vertices": 32,
+                "centre_yz": [
+                  0.17400031378258293,
+                  3.963000427595865
+                ],
+                "radius": 0.026420387787189994,
+                "radial_spread": 1.0321306375231376e-06
+              }
+            ],
+            "scope": "Geometric source-X spinner axis only. Axial pivot position,mechanical coupling,handedness,RPM and SI scale are not inferred."
+          },
+          "repeat_symmetry": null,
+          "pivot_basis": "Explicit Y shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum.",
+          "sweep": {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "axis_reference_point": [
+              3.963000310011375,
+              0.22599999606609344,
+              0.17400018507605672
+            ],
+            "maximum_radius": 0.8632130407233817,
+            "swept_diameter": 1.7264260814467633,
+            "swept_bounds": [
+              [
+                3.0997872692879933,
+                0.176815003156662,
+                -0.6892128556473249
+              ],
+              [
+                4.826213350734757,
+                0.2751849889755249,
+                1.0372132257994384
+              ]
+            ],
+            "swept_dimensions": [
+              1.7264260814467636,
+              0.09836998581886292,
+              1.7264260814467633
+            ],
+            "static_dimensions": [
+              1.0520930290222168,
+              0.09836998581886292,
+              1.4167582988739014
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        }
+      ],
+      "dimensions": [
+        11.431877613067627,
+        7.811383962631226,
+        2.443635106086731
+      ],
+      "full_swept_dimensions": [
+        12.114550026418469,
+        10.19480048228803,
+        2.443635106086731
+      ],
+      "runtime_admitted": false
+    },
+    {
+      "id": "AlouetteFloats",
+      "source": {
+        "file": "Saved/AssetReview/helicopter_metric_review/AlouetteFloats/review.blend",
+        "sha256": "3c74b5d91cfb2a7089b7976cdfadb2eafa8b26d08bb52a8be03751500bfa2606"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "rotordown"
+          ],
+          "pivot_source": [
+            -2.1418107540549713,
+            -9.839303594105786e-09,
+            0.1770000010728836
+          ],
+          "axis_source": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "axis_flu": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "geometric_circle": {
+            "passed": true,
+            "axis_yz": [
+              -2.1418107540549713,
+              -9.839303594105786e-09
+            ],
+            "centre_spread": 1.9148266166221256e-07,
+            "rings": [
+              {
+                "x": -0.02481,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810766175897,
+                  1.6873601182965103e-08
+                ],
+                "radius": 0.06490274994750296,
+                "radial_spread": 1.1070086179953975e-06
+              },
+              {
+                "x": 0.09622,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418106164362647,
+                  2.3964957129862796e-08
+                ],
+                "radius": 0.0839769502025597,
+                "radial_spread": 9.430730994880454e-07
+              },
+              {
+                "x": 0.20452,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810641854386,
+                  5.5766140150126375e-08
+                ],
+                "radius": 0.09741921877378146,
+                "radial_spread": 1.059452312837661e-06
+              },
+              {
+                "x": 0.33799,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107809966767,
+                  8.213616453645045e-09
+                ],
+                "radius": 0.1028260679457463,
+                "radial_spread": 1.1810829998598615e-06
+              },
+              {
+                "x": 0.35215,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107412784546,
+                  -9.527110655938031e-09
+                ],
+                "radius": 0.09850067881955571,
+                "radial_spread": 1.0393879411457752e-06
+              },
+              {
+                "x": 0.36618,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810620214331,
+                  3.388616232058439e-08
+                ],
+                "radius": 0.08799449220298317,
+                "radial_spread": 1.1367368730613725e-06
+              },
+              {
+                "x": 0.37358,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810763011389,
+                  -1.3157305556177334e-07
+                ],
+                "radius": 0.07564139690707522,
+                "radial_spread": 1.2183513509733679e-06
+              },
+              {
+                "x": 0.37924,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810945451099,
+                  -1.559534101858162e-08
+                ],
+                "radius": 0.06835511691602913,
+                "radial_spread": 1.0323142130147511e-06
+              },
+              {
+                "x": 0.40331,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107046719093,
+                  -1.3631037543149205e-07
+                ],
+                "radius": 0.0875732303915297,
+                "radial_spread": 1.1836588512253998e-06
+              },
+              {
+                "x": 0.40968,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810746185239,
+                  4.2330800198442375e-08
+                ],
+                "radius": 0.09080466389436495,
+                "radial_spread": 1.0863147003742357e-06
+              },
+              {
+                "x": 0.44083,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810746185238,
+                  4.2330801974799215e-08
+                ],
+                "radius": 0.09080466389436494,
+                "radial_spread": 1.0863147007628138e-06
+              },
+              {
+                "x": 0.44862,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418106148764284,
+                  -1.0260537841588757e-07
+                ],
+                "radius": 0.07590003269892309,
+                "radial_spread": 1.0857459234181466e-06
+              },
+              {
+                "x": 0.45428,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107789804277,
+                  2.37597488350616e-08
+                ],
+                "radius": 0.09207724127626035,
+                "radial_spread": 8.252577225198454e-07
+              },
+              {
+                "x": 0.51091,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107789804353,
+                  2.3759738176920564e-08
+                ],
+                "radius": 0.09207724127626037,
+                "radial_spread": 8.252577098216696e-07
+              },
+              {
+                "x": 0.51941,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810598067423,
+                  -9.839303594105786e-09
+                ],
+                "radius": 0.08332870135059695,
+                "radial_spread": 1.201287073135382e-06
+              },
+              {
+                "x": 0.5279,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810828752929,
+                  -9.539092271637628e-08
+                ],
+                "radius": 0.0575763285013664,
+                "radial_spread": 9.647277797592002e-07
+              },
+              {
+                "x": 0.75159,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810828752929,
+                  -9.539092271637628e-08
+                ],
+                "radius": 0.0575763285013664,
+                "radial_spread": 9.647277797592002e-07
+              },
+              {
+                "x": 0.77125,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810615054949,
+                  -4.565922928634336e-08
+                ],
+                "radius": 0.10417121379174693,
+                "radial_spread": 9.812304365558466e-07
+              },
+              {
+                "x": 0.80414,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418107540549713,
+                  -2.111515673419717e-08
+                ],
+                "radius": 0.09411446827269168,
+                "radial_spread": 1.1180918374209536e-06
+              },
+              {
+                "x": 0.85848,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.1418108159515445,
+                  -1.4799244407726064e-07
+                ],
+                "radius": 0.05450331366891152,
+                "radial_spread": 1.1747496520206346e-06
+              },
+              {
+                "x": 0.98803,
+                "vertices": 32,
+                "centre_yz": [
+                  -2.141810815951544,
+                  -1.4799244585361748e-07
+                ],
+                "radius": 0.05450331366891152,
+                "radial_spread": 1.1747496526590129e-06
+              }
+            ],
+            "scope": "Geometric source-X spinner axis only. Axial pivot position,mechanical coupling,handedness,RPM and SI scale are not inferred."
+          },
+          "repeat_symmetry": null,
+          "pivot_basis": "Explicit Z shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum.",
+          "sweep": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "axis_reference_point": [
+              -2.1418107540549713,
+              -9.839303594105786e-09,
+              0.1770000010728836
+            ],
+            "maximum_radius": 5.097400241144015,
+            "swept_diameter": 10.19480048228803,
+            "swept_bounds": [
+              [
+                -7.239210995198986,
+                -5.097400250983319,
+                -0.028777003288269043
+              ],
+              [
+                2.955589487089044,
+                5.097400231304712,
+                1.056899070739746
+              ]
+            ],
+            "swept_dimensions": [
+              10.19480048228803,
+              10.19480048228803,
+              1.0856760740280151
+            ],
+            "static_dimensions": [
+              8.924442529678345,
+              7.811383962631226,
+              1.0856760740280151
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "rotortail"
+          ],
+          "pivot_source": [
+            3.963000310011375,
+            0.22599999606609344,
+            0.17400018507605672
+          ],
+          "axis_source": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometric_circle": {
+            "passed": true,
+            "axis_yz": [
+              0.17400018507605672,
+              3.963000310011375
+            ],
+            "centre_spread": 1.7433152960034012e-07,
+            "rings": [
+              {
+                "x": 0.23909,
+                "vertices": 32,
+                "centre_yz": [
+                  0.17400018113810017,
+                  3.963000310011375
+                ],
+                "radius": 0.0313789450039453,
+                "radial_spread": 9.865686823110065e-07
+              },
+              {
+                "x": 0.25962,
+                "vertices": 32,
+                "centre_yz": [
+                  0.17400018507605672,
+                  3.963000309907872
+                ],
+                "radius": 0.031378944855308954,
+                "radial_spread": 9.84459696609652e-07
+              },
+              {
+                "x": 0.26952,
+                "vertices": 32,
+                "centre_yz": [
+                  0.17400031378258293,
+                  3.963000427595865
+                ],
+                "radius": 0.026420387787189994,
+                "radial_spread": 1.0321306375231376e-06
+              }
+            ],
+            "scope": "Geometric source-X spinner axis only. Axial pivot position,mechanical coupling,handedness,RPM and SI scale are not inferred."
+          },
+          "repeat_symmetry": null,
+          "pivot_basis": "Explicit Y shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum.",
+          "sweep": {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "axis_reference_point": [
+              3.963000310011375,
+              0.22599999606609344,
+              0.17400018507605672
+            ],
+            "maximum_radius": 0.8632130407233817,
+            "swept_diameter": 1.7264260814467633,
+            "swept_bounds": [
+              [
+                3.0997872692879933,
+                0.176815003156662,
+                -0.6892128556473249
+              ],
+              [
+                4.826213350734757,
+                0.2751849889755249,
+                1.0372132257994384
+              ]
+            ],
+            "swept_dimensions": [
+              1.7264260814467636,
+              0.09836998581886292,
+              1.7264260814467633
+            ],
+            "static_dimensions": [
+              1.0520930290222168,
+              0.09836998581886292,
+              1.4167582988739014
+            ],
+            "scope": "Exact full-turn envelope of supplied vertices around a supplied geometric axis,in input units. No SI,mechanical axis,handedness,RPM,CG or aerodynamic calibration inference."
+          }
+        }
+      ],
+      "dimensions": [
+        11.431877613067627,
+        7.811383962631226,
+        3.007490038871765
+      ],
+      "full_swept_dimensions": [
+        12.114550026418469,
+        10.19480048228803,
+        3.007490038871765
+      ],
+      "runtime_admitted": false
+    }
+  ],
+  "source_inspection": {
+    "file": "reports/remaining_helicopter_metric_inspection.json",
+    "sha256": "dba533d8278d2a0e8eee8b73d82b4498bed9f4f2c41ac8727e12138c7b0a4006"
+  },
+  "scope": "Ten explicit source-unit shaft/pivot/sweep diagnostics. Main and tail metric scale must be compared together; no rotor stretching or automatic runtime admission."
+}

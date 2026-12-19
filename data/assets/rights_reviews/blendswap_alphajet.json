@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "asset": "Dassault-Dornier Alphajet",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/source.zip",
+    "sha256": "904cd7aadd4654a103f1ea19a363d785288b8bb2f37dcedb87d694cf0d9763db",
+    "bytes": 4856122
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/extracted/Alphajet/alphajet.blend",
+    "bytes": 12496652,
+    "archive_entry": "Alphajet/alphajet.blend",
+    "sha256": "21261792b16f91d16f1ed367f425f9273c1f90187ed2cd44558ec51b214f7478"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66795",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/extracted/Alphajet/Read-Me.txt",
+      "sha256": "c24837a08d44cbd911028d6eb3f98f9b3fac4328ce9150abb2ad1f2e0da0e390"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "83a7b9dc86784da78384f02917560ed0683c62ae46b4bb35f523785c29d074ac"
+    }
+  ],
+  "decision": "Select the separately supplied CC0 grant for these named meshes and retained texture files; preserve the GPL author notice as additional provenance.",
+  "basis": [
+    "Archive CC0 notice identifies Helijah; the source Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Explicit exterior/basic interior selection excludes detailed instrument meshes, fonts and source scripts.",
+    "Retained exterior textures for Arado and Mirage visibly credit BARANGER. Original plain materials replace the separately credited Alpha Jet livery and branded Falcon exterior."
+  ],
+  "selected_objects": [
+    "aile",
+    "aileronD",
+    "aileronG",
+    "ailette",
+    "ailette2",
+    "ailette3",
+    "antennes",
+    "axeAB",
+    "axeAH",
+    "axeD1",
+    "axeD2",
+    "axeD3",
+    "axeD4",
+    "axeD5",
+    "axeD6",
+    "axeG1",
+    "axeG2",
+    "axeG3",
+    "axeG4",
+    "axeG5",
+    "axeG6",
+    "derive",
+    "direction",
+    "freinD",
+    "freinG",
+    "fuselage",
+    "interieur",
+    "inttourverriere",
+    "inttourverriere1",
+    "inttourverriere2",
+    "intverriere",
+    "intverriere1",
+    "intverriere2",
+    "lampenoze",
+    "lampeR",
+    "lampesC",
+    "lampeV",
+    "moteur",
+    "plaque",
+    "porteA",
+    "porteAD",
+    "porteAG",
+    "porteD1",
+    "porteD2",
+    "porteD3",
+    "porteG1",
+    "porteG2",
+    "porteG3",
+    "profondeur",
+    "reservoir",
+    "retrosarrieres",
+    "retrosavants",
+    "roueA",
+    "roueD",
+    "roueG",
+    "separation",
+    "sortie",
+    "supportslampes",
+    "tourverriere",
+    "tourverriere1",
+    "tourverriere2",
+    "trous",
+    "tuyeaux",
+    "verinA",
+    "verriere",
+    "verriere1",
+    "verriere2",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/legacy_migration_21261792b16f91d16f1e/Textures/3281507825f47f7a0c91.png",
+      "sha256": "3281507825f47f7a0c91b4ad3cc701e7cb2ec34bbbeb39597184859ac1bbcba2"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/legacy_migration_21261792b16f91d16f1e/Textures/26b2a477944dcd773bd3.png",
+      "sha256": "26b2a477944dcd773bd3b7d563eb0fac5f24656ee78a5dfc8ab5d7b99a16fe5c",
+      "reason": "Separate Laurent HAYVEL paint credit"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Asset-specific grant selection, not blanket clearance for unrelated components or trademark/endorsement rights. Static landing-gear-down geometry; flight admission remains separate."
+}

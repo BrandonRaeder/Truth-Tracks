@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "model": "truthtracks_native_procedural_cloud_v3",
+  "material": {
+    "path": "/Game/Materials/M_TruthCloudsV3.M_TruthCloudsV3",
+    "file": "Content/Materials/M_TruthCloudsV3.uasset",
+    "bytes": 26609,
+    "sha256": "49c34edb5dad2756baa67b1518bd804efc5c6ab05071fea1f34c5678e7830e91"
+  },
+  "textures": {
+    "CloudShapeNoise128": {
+      "path": "/Game/Materials/Textures/T_TruthCloudShape128.T_TruthCloudShape128",
+      "file": "Content/Materials/Textures/T_TruthCloudShape128.uasset",
+      "bytes": 6418670,
+      "sha256": "724106ca6c5153b0cde05e818d6083c7a90b7cbdc6d0eb2b06e0b3372a768fbb",
+      "dimensions": [
+        128,
+        128,
+        128
+      ],
+      "mip_count": 8,
+      "pixel_format": "PF_B8G8R8A8",
+      "srgb": false,
+      "address": "wrap",
+      "filter": "trilinear",
+      "gpu_bytes_with_mips": 9586980
+    },
+    "CloudErosionNoise32": {
+      "path": "/Game/Materials/Textures/T_TruthCloudErosion32.T_TruthCloudErosion32",
+      "file": "Content/Materials/Textures/T_TruthCloudErosion32.uasset",
+      "bytes": 121783,
+      "sha256": "e2dcf75d93eb5a701f6c87a075430a64152f530b156381641ab126f59d1cdd5f",
+      "dimensions": [
+        32,
+        32,
+        32
+      ],
+      "mip_count": 6,
+      "pixel_format": "PF_B8G8R8A8",
+      "srgb": false,
+      "address": "wrap",
+      "filter": "trilinear",
+      "gpu_bytes_with_mips": 149796
+    }
+  },
+  "defaults": {
+    "CloudCoverage": 0.55,
+    "CloudType": 1.0,
+    "CloudExtinctionPerM": 0.02,
+    "CloudBaseM": 1500.0,
+    "CloudThicknessM": 1800.0,
+    "CloudCirrusCoverage": 0.15,
+    "CloudCirrusBaseM": 8000.0,
+    "CloudCirrusThicknessM": 1200.0
+  },
+  "phase_periods_m": {
+    "CloudWeatherPhase": 32768.0,
+    "CloudShapePhase": 4096.0,
+    "CloudErosionPhase": 512.0
+  },
+  "storm_vector_defaults": {
+    "StormLightningPositionENU": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "StormLightningEmission": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "advanced": {
+    "const_phase_g": 0.65,
+    "const_phase_g2": -0.25,
+    "const_phase_blend": 0.2,
+    "per_sample_phase_evaluation": false,
+    "multi_scattering_approximation_octave_count": 2,
+    "const_multi_scattering_contribution": 0.75,
+    "const_multi_scattering_occlusion": 0.35,
+    "const_multi_scattering_eccentricity": 0.75,
+    "ground_contribution": false,
+    "gray_scale_material": true,
+    "ray_march_volume_shadow": true,
+    "clamp_multi_scattering_contribution": true
+  },
+  "albedo": "TTC3Extinction AlbedoOut: 0.999 x (1 - powder), powder <= 0.32 within 120 m of the cloud surface, zero when viewing toward the sun",
+  "ambient_occlusion": "TTC3Extinction AmbientOcclusionOut: 0.45 at cloud bases to 1 at local tops (stratiform: deck height)",
+  "extra_parameters": {
+    "CloudFiberDirection": "integer 0..7: cirrus fibre axis (1,0),(2,1),(1,1),(1,2),(0,1),(-1,2),(-1,1),(-2,1) in ENU uv, from cloud wind",
+    "SunDirection": "SkyAtmosphereLightDirection light index 0 (engine view uniform)"
+  },
+  "source_sha256": {
+    "Plugins/TruthAtmosphere/Shaders/TruthCloudDensityV3.ush": "a47daf3989a800f44341e216f8d827d8294b2ad7457f5cead093614016c2b04f",
+    "Plugins/TruthAtmosphere/Shaders/TruthCloudDensityV2.ush": "35c106b0d60940a6629cd85bb262ad4583ed33e43e3526c5ed922b79c2e9cf18",
+    "tools/author_cloud_materials_v3.py": "6ac7ec9bc5ead36049ee1136a972fa14883ab10b991603e1910dba1e4a63f504",
+    "tools/cloud_material_v3.py": "d711abe836252646c40d68e9453359f2b37e1cc89aa64409e0288f35344d7574"
+  },
+  "contract": {
+    "columns": "vertically coherent 2D cell strength (Shape128 R/G on the 32768 m weather domain, small cells G on the 4096 m domain) thresholded by a baked quantile table: CloudCoverage = projected main-deck fraction",
+    "towers": "local top rises with cell strength (per-type exponent: many shallow small cells, few tall towers); flat bases; dome tops; anvil plate for type 3",
+    "lobes": "two 3D lobe octaves (Shape128 G/B 4096 m domain) and fine erosion (Erosion32 G/R 512 m domain) displace the column surface",
+    "lod": "surface ramp and fine detail follow the pixel footprint and the actual primary ray step (native shell interval and sample-count rule)",
+    "cirrus": "thin undulating sheet of long ridged fibres (aspect ~25:1), tufts, hooks, fall-streak shear, cirrocumulus ripples, cirrostratus veil; fixed 2e-3 /m peak extinction",
+    "types": "1 cumulus, 2 stratocumulus, 3 cumulonimbus (anvil), 4 cirrus sky (sparse humilis main deck), 5 fair-weather, 6 broken, 7 overcast stratus",
+    "seams": "All transforms are integer matrices on the native wrapped phase domains: phase wraps are seamless and motion is replayable from the native phase clock",
+    "time": "No shader Time, wall clock, history or frame random"
+  },
+  "scope": "Procedural optical cloud density and appearance terms (powder/AO are appearance approximations); not weather forecast, microphysics or calibrated radiometry.",
+  "revision": "V3.1 (2026-10-20): cumulus cells limited by their own size (height <= 60 m + aspect x 560 m x sqrt(smoothed strength)) and a maximum flank slope; small gap cells take their height from their own smoothed strength (fixes 20-60 m wide spires that rendered as raindrop streaks); signed-distance cauliflower billows scaled to the cloud size; cirrus strands meander and add a thin-strand family. Stratiform decks unchanged. Material package unchanged (include-only change)."
+}

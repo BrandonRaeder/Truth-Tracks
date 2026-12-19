@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "models": [
+    "BlendSwap_TBM930",
+    "BlendSwap_DH89",
+    "BlendSwap_F27",
+    "BlendSwap_N262",
+    "BlendSwap_Caribou",
+    "BlendSwap_DH91"
+  ],
+  "reviewed_views": [
+    "prepared exterior",
+    "prepared underside"
+  ],
+  "observations": [
+    "All twelve prepared views inspected together; all six airframes,selected main wings,fixed gear and thirteen external propellers are present.",
+    "DH91 whole-aircraft8.52degree saved ground pitch was neutralized,keeping the source shaft/pivot geometry consistent; boarding stairs omitted and closed source side doors retained.",
+    "ActualFBX full-turn diameter/axis and separated-engine pivot checks pass for all13external propellers; genuine Ka50 coaxial and false F27 coaxial control cases also tested.",
+    "All publisher bitmap/script graphs,detailed instruments and nonselected font/ground-equipment geometry omitted. Scalar source finishes are plain appearance priors."
+  ],
+  "limitations": [
+    "Fixed gear retained; no landing/takeoff/ground handling or gear motion. Aircraft mass,inertia,drag,controls,governor,RPM and blade handedness remain unmeasured inspection priors.",
+    "DH89/F27 exact source variant,length/height remain unverified. DH91 width/length use a contemporary Flight transcription; original facsimile and height pose are unverified.",
+    "TBM930 has approximately4percent source-envelope proportion errors after wing-span normalization; no manufacturerCAD or exact serial acceptance."
+  ],
+  "evidence": [
+    "Saved/Diagnostics/next_propeller_batch/exterior_contact.png",
+    "Saved/Diagnostics/next_propeller_batch/underside_contact.png",
+    "reports/next_propeller_fbx_motion_geometry.json",
+    "reports/rotor_coaxial_controls.json",
+    "reports/dh91_inspection_energy_revision.json"
+  ]
+}

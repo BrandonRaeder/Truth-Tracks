@@ -1,0 +1,4664 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "derived": {
+        "file": "Saved/AssetReview/f16_astir_flight/Astir/geometry.blend",
+        "sha256": "81127dbd92c21fdff6060c3e85497f8d93693cd1db3a17b5ea80b8ad9ab3b532"
+      },
+      "passed": true,
+      "limitations": [
+        "Original material parameters and UV image bindings retained; physically calibrated PBR remains separate.",
+        "Source saved frame and evaluated modifiers frozen; flight/rotor configurations require explicit selections.",
+        "Texture alpha masks, unusual UV layouts and nonfinite source geometry require review."
+      ],
+      "images": [
+        {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/36547776dc6b39ae6e75.png",
+          "original_colorspace": "sRGB",
+          "original_name": "texture.png",
+          "source_file": {
+            "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/textures/texture.png",
+            "archive_entry": "Grob-Astir/textures/texture.png",
+            "bytes": 321643,
+            "sha256": "36547776dc6b39ae6e75c55a6c2b5ebda4338f844de6a5cf2868f45a557f5828"
+          },
+          "sha256": "36547776dc6b39ae6e75c55a6c2b5ebda4338f844de6a5cf2868f45a557f5828",
+          "packed_source": false
+        },
+        {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/70c069247fd96699eb21.png",
+          "original_colorspace": "sRGB",
+          "original_name": "alt.png",
+          "source_file": {
+            "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/textures/alt.png",
+            "archive_entry": "Grob-Astir/textures/alt.png",
+            "bytes": 102865,
+            "sha256": "70c069247fd96699eb219ad425abe518cbcb70cf89a3ed18cc606a5bce86dfd5"
+          },
+          "sha256": "70c069247fd96699eb219ad425abe518cbcb70cf89a3ed18cc606a5bce86dfd5",
+          "packed_source": false
+        },
+        {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/b41c1dcd0e66a3d98486.png",
+          "original_colorspace": "sRGB",
+          "original_name": "chrono.png",
+          "source_file": {
+            "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/textures/chrono.png",
+            "archive_entry": "Grob-Astir/textures/chrono.png",
+            "bytes": 10640,
+            "sha256": "b41c1dcd0e66a3d98486a4922de5b67af8bf714ff1270c03e6a5a1d7772fa23e"
+          },
+          "sha256": "b41c1dcd0e66a3d98486a4922de5b67af8bf714ff1270c03e6a5a1d7772fa23e",
+          "packed_source": false
+        },
+        {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/0a536f69475c6c2a71b9.png",
+          "original_colorspace": "sRGB",
+          "original_name": "sc7-top.png",
+          "source_file": {
+            "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/textures/sc7-top.png",
+            "archive_entry": "Grob-Astir/textures/sc7-top.png",
+            "bytes": 123308,
+            "sha256": "0a536f69475c6c2a71b9fef01dbf1f4f11b4a95563ae7df8416ea0cb02381618"
+          },
+          "sha256": "0a536f69475c6c2a71b9fef01dbf1f4f11b4a95563ae7df8416ea0cb02381618",
+          "packed_source": false
+        },
+        {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/6eec01501921e9f6c9cf.png",
+          "original_colorspace": "sRGB",
+          "original_name": "vario-5stv5.png",
+          "source_file": {
+            "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/textures/vario-5stv5.png",
+            "archive_entry": "Grob-Astir/textures/vario-5stv5.png",
+            "bytes": 175476,
+            "sha256": "6eec01501921e9f6c9cffd6ff40327d76722f45840ace9e1559c82947f5c3662"
+          },
+          "sha256": "6eec01501921e9f6c9cffd6ff40327d76722f45840ace9e1559c82947f5c3662",
+          "packed_source": false
+        },
+        {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/8579337500e74c675c03.png",
+          "original_colorspace": "sRGB",
+          "original_name": "vsi.png",
+          "source_file": {
+            "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/textures/vsi.png",
+            "archive_entry": "Grob-Astir/textures/vsi.png",
+            "bytes": 39348,
+            "sha256": "8579337500e74c675c03900b62759c9299a559818ce17f8bea55090d645e745d"
+          },
+          "sha256": "8579337500e74c675c03900b62759c9299a559818ce17f8bea55090d645e745d",
+          "packed_source": false
+        },
+        {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/a7668efb89f1e6eee87c.png",
+          "original_colorspace": "sRGB",
+          "original_name": "asi.png",
+          "source_file": {
+            "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/textures/asi.png",
+            "archive_entry": "Grob-Astir/textures/asi.png",
+            "bytes": 136029,
+            "sha256": "a7668efb89f1e6eee87c724be02f057c93d72f031600aff194859cf49547c618"
+          },
+          "sha256": "a7668efb89f1e6eee87c724be02f057c93d72f031600aff194859cf49547c618",
+          "packed_source": false
+        },
+        {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/e5974243e6e153149ed7.png",
+          "original_colorspace": "sRGB",
+          "original_name": "interior.png",
+          "source_file": {
+            "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/textures/interior.png",
+            "archive_entry": "Grob-Astir/textures/interior.png",
+            "bytes": 113922,
+            "sha256": "e5974243e6e153149ed7ace10e0fa977c2a283a1982513f1c688245e47363473"
+          },
+          "sha256": "e5974243e6e153149ed7ace10e0fa977c2a283a1982513f1c688245e47363473",
+          "packed_source": false
+        },
+        {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/029c6f7ba01ab2d2f537.png",
+          "original_colorspace": "sRGB",
+          "original_name": "colors.png",
+          "source_file": {
+            "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/textures/panel.png",
+            "archive_entry": "Grob-Astir/textures/panel.png",
+            "bytes": 192913,
+            "sha256": "029c6f7ba01ab2d2f53737bae884194a45dc6ff154053b13bc275b8360c9f970"
+          },
+          "sha256": "029c6f7ba01ab2d2f53737bae884194a45dc6ff154053b13bc275b8360c9f970",
+          "packed_source": false
+        }
+      ],
+      "bridge_sha256": "fda5dbf8e66a20f19b72ae61b0d8a5158bb66c0cc806446be85911d69f7d7978",
+      "objects": [
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -0.7864280343055725,
+              4.418975830078125,
+              0.001896001398563385
+            ],
+            [
+              -0.3412270247936249,
+              7.326493263244629,
+              0.1585330069065094
+            ]
+          ],
+          "polygons": 56,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 75,
+          "name": "aileronD",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.7078390121459961
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              6.3316121101379395
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.09816700220108032
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -0.7864280343055725,
+              -7.326494216918945,
+              0.001896001398563385
+            ],
+            [
+              -0.3412270247936249,
+              -4.418975830078125,
+              0.1585330069065094
+            ]
+          ],
+          "polygons": 56,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 75,
+          "name": "aileronG",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.7078390121459961
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -6.3316121101379395
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.09816700220108032
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              2.594691038131714,
+              -1.505797028541565,
+              0.5761680006980896
+            ],
+            [
+              3.0272629261016846,
+              1.505797028541565,
+              0.6107190251350403
+            ]
+          ],
+          "polygons": 674,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 556,
+          "name": "ailes2",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              2.9089319705963135
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.008627999573946
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.5934270024299622
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -1.2751710414886475,
+              -2.056403160095215,
+              -0.18971800804138184
+            ],
+            [
+              -0.2683519721031189,
+              -0.17087599635124207,
+              -0.01674000173807144
+            ]
+          ],
+          "polygons": 38,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 75,
+          "name": "ailesL0",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.9225919842720032
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.05985800176858902
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -1.2306100130081177,
+              -4.419356822967529,
+              -0.10767900198698044
+            ],
+            [
+              -0.30069899559020996,
+              -2.03861403465271,
+              0.05838800221681595
+            ]
+          ],
+          "polygons": 78,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 116,
+          "name": "ailesL1",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.9225919842720032
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.05985800176858902
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -1.1712229251861572,
+              -7.404489040374756,
+              -0.0004589967429637909
+            ],
+            [
+              -0.5780969858169556,
+              -4.402409076690674,
+              0.17191199958324432
+            ]
+          ],
+          "polygons": 306,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 351,
+          "name": "ailesL2",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.9225919842720032
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.05985800176858902
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -1.2751710414886475,
+              0.17087599635124207,
+              -0.18971800804138184
+            ],
+            [
+              -0.2683519721031189,
+              2.0564029216766357,
+              -0.01674000173807144
+            ]
+          ],
+          "polygons": 38,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 75,
+          "name": "ailesR0",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.9225919842720032
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.05985800176858902
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -1.2306100130081177,
+              2.03861403465271,
+              -0.10767900198698044
+            ],
+            [
+              -0.30069899559020996,
+              4.419356822967529,
+              0.05838800221681595
+            ]
+          ],
+          "polygons": 78,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 116,
+          "name": "ailesR1",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.9225919842720032
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.05985800176858902
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -1.1712229251861572,
+              4.402409076690674,
+              -0.0004589967429637909
+            ],
+            [
+              -0.5780969858169556,
+              7.404489040374756,
+              0.17191199958324432
+            ]
+          ],
+          "polygons": 306,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 351,
+          "name": "ailesR2",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.9225919842720032
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.05985800176858902
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5243160724639893,
+              0.06490600109100342,
+              -0.13709400594234467
+            ],
+            [
+              -2.5223679542541504,
+              0.16509398818016052,
+              -0.03690600022673607
+            ]
+          ],
+          "polygons": 57,
+          "materials": [
+            "TT_Legacy_1"
+          ],
+          "source_modifiers": [],
+          "vertices": 61,
+          "name": "alt-face",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240981578826904,
+              0.06490600109100342,
+              -0.13709400594234467
+            ],
+            [
+              -2.5240981578826904,
+              0.16509398818016052,
+              -0.03690600022673607
+            ]
+          ],
+          "polygons": 11,
+          "materials": [
+            "TT_Legacy_1"
+          ],
+          "source_modifiers": [],
+          "vertices": 20,
+          "name": "alt-face-press",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5250000953674316,
+              0.10278601199388504,
+              -0.17421400547027588
+            ],
+            [
+              -2.515700101852417,
+              0.10521401464939117,
+              -0.17178601026535034
+            ]
+          ],
+          "polygons": 41,
+          "materials": [
+            "TT_Legacy_2"
+          ],
+          "source_modifiers": [],
+          "vertices": 48,
+          "name": "audio-switch",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              2.6327669620513916,
+              -0.02177100069820881,
+              -0.3405130207538605
+            ],
+            [
+              3.0102269649505615,
+              0.02177100069820881,
+              -0.2727390229701996
+            ]
+          ],
+          "polygons": 64,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 110,
+          "name": "cache",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              2.854964017868042
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.3176270127296448
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.10538900643587112,
+              -0.21333101391792297
+            ],
+            [
+              -2.5240390300750732,
+              -0.08320700377225876,
+              -0.19062399864196777
+            ]
+          ],
+          "polygons": 3,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 12,
+          "name": "Ch.colon",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.12095201015472412,
+              -0.21343299746513367
+            ],
+            [
+              -2.5240390300750732,
+              -0.1133740097284317,
+              -0.2012079954147339
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.EThr1",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.11331900954246521,
+              -0.21343299746513367
+            ],
+            [
+              -2.5240390300750732,
+              -0.1057400032877922,
+              -0.2012079954147339
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.EThr2",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.10202100872993469,
+              -0.21343299746513367
+            ],
+            [
+              -2.5240390300750732,
+              -0.09444300830364227,
+              -0.2012079954147339
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.ETmn1",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.09438800811767578,
+              -0.21343299746513367
+            ],
+            [
+              -2.5240390300750732,
+              -0.08681000769138336,
+              -0.2012079954147339
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.ETmn2",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.12095201015472412,
+              -0.20030400156974792
+            ],
+            [
+              -2.5240390300750732,
+              -0.1133740097284317,
+              -0.18807899951934814
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.hr1",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.11331900954246521,
+              -0.20030400156974792
+            ],
+            [
+              -2.5240390300750732,
+              -0.1057400032877922,
+              -0.18807899951934814
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.hr2",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.10202100872993469,
+              -0.20030400156974792
+            ],
+            [
+              -2.5240390300750732,
+              -0.09444300830364227,
+              -0.18807899951934814
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.mn1",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.09438800811767578,
+              -0.20030400156974792
+            ],
+            [
+              -2.5240390300750732,
+              -0.08681000769138336,
+              -0.18807899951934814
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.mn2",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.08309100568294525,
+              -0.20030400156974792
+            ],
+            [
+              -2.5240390300750732,
+              -0.07551200687885284,
+              -0.18807899951934814
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.sc1",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5240390300750732,
+              -0.07545700669288635,
+              -0.20030400156974792
+            ],
+            [
+              -2.5240390300750732,
+              -0.06787900626659393,
+              -0.18807899951934814
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "Ch.sc2",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5236170291900635,
+              -0.08295400440692902,
+              -0.23807400465011597
+            ],
+            [
+              -2.519534111022949,
+              -0.07918000221252441,
+              -0.23430100083351135
+            ]
+          ],
+          "polygons": 16,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 35,
+          "name": "Chrono.control",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5237810611724854,
+              -0.07489700615406036,
+              -0.21808800101280212
+            ],
+            [
+              -2.5143871307373047,
+              -0.06621500849723816,
+              -0.20940600335597992
+            ]
+          ],
+          "polygons": 16,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 31,
+          "name": "Chrono.dim",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.524333953857422,
+              -0.12359700351953506,
+              -0.21965500712394714
+            ],
+            [
+              -2.524333953857422,
+              -0.06465400755405426,
+              -0.18549901247024536
+            ]
+          ],
+          "polygons": 2,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 6,
+          "name": "Chrono.lcd",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5236170291900635,
+              -0.10775600373744965,
+              -0.23807400465011597
+            ],
+            [
+              -2.519534111022949,
+              -0.10398200899362564,
+              -0.23430100083351135
+            ]
+          ],
+          "polygons": 16,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 35,
+          "name": "Chrono.select",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.52673602104187,
+              -0.13373500108718872,
+              -0.2447350025177002
+            ],
+            [
+              -2.522834062576294,
+              -0.056265007704496384,
+              -0.16726499795913696
+            ]
+          ],
+          "polygons": 31,
+          "materials": [
+            "TT_Legacy_3"
+          ],
+          "source_modifiers": [],
+          "vertices": 79,
+          "name": "Chronometer",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.6670000553131104
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.524266004562378,
+              0.11189300566911697,
+              -0.20671100914478302
+            ],
+            [
+              -2.524266004562378,
+              0.11526500433683395,
+              -0.20128901302814484
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_4"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "decimals-digit",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              3.021164894104004,
+              -0.021469999104738235,
+              -0.28543201088905334
+            ],
+            [
+              3.373018980026245,
+              0.021469999104738235,
+              0.5849480032920837
+            ]
+          ],
+          "polygons": 36,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 52,
+          "name": "direction",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              3.1256558895111084
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.15289700031280518
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.524661064147949,
+              0.10886300355195999,
+              -0.20671100914478302
+            ],
+            [
+              -2.524661064147949,
+              0.11223500967025757,
+              -0.20128901302814484
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_4"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "dot-digit",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5254900455474854,
+              0.06071900948882103,
+              -0.2420170158147812
+            ],
+            [
+              -2.523448944091797,
+              0.13675302267074585,
+              -0.16598300635814667
+            ]
+          ],
+          "polygons": 248,
+          "materials": [
+            "TT_Legacy_5"
+          ],
+          "source_modifiers": [],
+          "vertices": 336,
+          "name": "face",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5234949588775635,
+              -0.051552001386880875,
+              -0.1385519951581955
+            ],
+            [
+              -2.5234949588775635,
+              0.051552001386880875,
+              -0.03544799983501434
+            ]
+          ],
+          "polygons": 7,
+          "materials": [
+            "TT_Legacy_6"
+          ],
+          "source_modifiers": [],
+          "vertices": 16,
+          "name": "Face",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5239782333374023,
+              -0.03574101999402046,
+              -0.2397410273551941
+            ],
+            [
+              -2.5239782333374023,
+              0.03574102371931076,
+              -0.16825897991657257
+            ]
+          ],
+          "polygons": 7,
+          "materials": [
+            "TT_Legacy_7"
+          ],
+          "source_modifiers": [],
+          "vertices": 16,
+          "name": "face.001",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.1800000667572021,
+              2.620126221648339e-16,
+              2.620126486346135e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.620126221648339e-16,
+              8.908752846537027e-08,
+              -1.1800000667572021,
+              0.0
+            ],
+            [
+              -2.620126486346135e-16,
+              1.1800000667572021,
+              8.908752846537027e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5250000953674316,
+              -0.162836492061615,
+              -0.13883648812770844
+            ],
+            [
+              -2.5250000953674316,
+              -0.06116349250078201,
+              -0.03716348111629486
+            ]
+          ],
+          "polygons": 16,
+          "materials": [
+            "TT_Legacy_8"
+          ],
+          "source_modifiers": [],
+          "vertices": 17,
+          "name": "face.002",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.6500000953674316,
+              3.6637359283234574e-16,
+              3.6637361930212534e-16,
+              -2.6670000553131104
+            ],
+            [
+              3.6637359283234574e-16,
+              1.24571542414742e-07,
+              -1.6500000953674316,
+              0.0
+            ],
+            [
+              -3.6637361930212534e-16,
+              1.6500000953674316,
+              1.24571542414742e-07,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.523977041244507,
+              -0.017501000314950943,
+              -0.10450100153684616
+            ],
+            [
+              -2.520827054977417,
+              0.04996199905872345,
+              -0.06949900090694427
+            ]
+          ],
+          "polygons": 41,
+          "materials": [
+            "TT_Legacy_6"
+          ],
+          "source_modifiers": [],
+          "vertices": 53,
+          "name": "Face2",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5245931148529053,
+              -0.0390804223716259,
+              -0.24307453632354736
+            ],
+            [
+              -2.521231174468994,
+              0.039074525237083435,
+              -0.16491958498954773
+            ]
+          ],
+          "polygons": 160,
+          "materials": [
+            "TT_Legacy_7"
+          ],
+          "source_modifiers": [],
+          "vertices": 192,
+          "name": "fond",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.1800000667572021,
+              2.620126221648339e-16,
+              2.620126486346135e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.620126221648339e-16,
+              8.908752846537027e-08,
+              -1.1800000667572021,
+              0.0
+            ],
+            [
+              -2.620126486346135e-16,
+              1.1800000667572021,
+              8.908752846537027e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5302107334136963,
+              -0.16330015659332275,
+              -0.1408032923936844
+            ],
+            [
+              -2.521716594696045,
+              -0.06071799248456955,
+              -0.03515543043613434
+            ]
+          ],
+          "polygons": 96,
+          "materials": [
+            "TT_Legacy_8"
+          ],
+          "source_modifiers": [],
+          "vertices": 128,
+          "name": "fond.001",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.6500000953674316,
+              3.6637359283234574e-16,
+              3.6637361930212534e-16,
+              -2.6670000553131104
+            ],
+            [
+              3.6637359283234574e-16,
+              1.24571542414742e-07,
+              -1.6500000953674316,
+              0.0
+            ],
+            [
+              -3.6637361930212534e-16,
+              1.6500000953674316,
+              1.24571542414742e-07,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -3.359556198120117,
+              -0.3061079978942871,
+              -0.5176810026168823
+            ],
+            [
+              3.1788578033447266,
+              0.30610501766204834,
+              0.5867230296134949
+            ]
+          ],
+          "polygons": 727,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 785,
+          "name": "fuselage",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -1.5050430297851562
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -1.9999999949504854e-06
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.22324299812316895
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            1
+          ],
+          "bounds_source_units": [
+            [
+              -3.085752010345459,
+              -0.2938629984855652,
+              -0.5021880269050598
+            ],
+            [
+              -1.2220430374145508,
+              0.2938610017299652,
+              0.086558997631073
+            ]
+          ],
+          "polygons": 284,
+          "materials": [
+            "TT_Legacy_9"
+          ],
+          "source_modifiers": [],
+          "vertices": 339,
+          "name": "interieur",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            1
+          ],
+          "bounds_source_units": [
+            [
+              -2.9734790325164795,
+              -0.3061070144176483,
+              -0.251613974571228
+            ],
+            [
+              -1.2220429182052612,
+              0.30610600113868713,
+              0.10205300152301788
+            ]
+          ],
+          "polygons": 50,
+          "materials": [
+            "TT_Legacy_9"
+          ],
+          "source_modifiers": [],
+          "vertices": 100,
+          "name": "inttour",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.09093800187110901
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.03452099859714508
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            1
+          ],
+          "bounds_source_units": [
+            [
+              -2.9734787940979004,
+              -0.3061070144176483,
+              -0.2516149878501892
+            ],
+            [
+              -1.2220429182052612,
+              0.30610498785972595,
+              0.11304400116205215
+            ]
+          ],
+          "polygons": 162,
+          "materials": [
+            "TT_Legacy_9"
+          ],
+          "source_modifiers": [],
+          "vertices": 315,
+          "name": "inttourverriere",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.0977609157562256
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.06928499788045883
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            4
+          ],
+          "bounds_source_units": [
+            [
+              -2.946002960205078,
+              -0.3061070144176483,
+              -0.23122000694274902
+            ],
+            [
+              -1.386922836303711,
+              0.30610498785972595,
+              0.11645400524139404
+            ]
+          ],
+          "polygons": 136,
+          "materials": [
+            "TT_Legacy_10"
+          ],
+          "source_modifiers": [],
+          "vertices": 153,
+          "name": "intverriere",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.1664628982543945
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.05738300085067749
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5236711502075195,
+              0.05981099605560303,
+              -0.14218899607658386
+            ],
+            [
+              -2.505682945251465,
+              0.0793519914150238,
+              -0.12264799326658249
+            ]
+          ],
+          "polygons": 103,
+          "materials": [
+            "TT_Legacy_1"
+          ],
+          "source_modifiers": [],
+          "vertices": 112,
+          "name": "knob",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.523729085922241,
+              0.08258400857448578,
+              -0.2134159952402115
+            ],
+            [
+              -2.516369104385376,
+              0.10141600668430328,
+              -0.19458399713039398
+            ]
+          ],
+          "polygons": 69,
+          "materials": [
+            "TT_Legacy_5"
+          ],
+          "source_modifiers": [],
+          "vertices": 80,
+          "name": "mc-cready",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5268890857696533,
+              -0.058455999940633774,
+              -0.145456001162529
+            ],
+            [
+              -2.513641119003296,
+              0.058455999940633774,
+              -0.028544001281261444
+            ]
+          ],
+          "polygons": 368,
+          "materials": [
+            "TT_Legacy_6"
+          ],
+          "source_modifiers": [],
+          "vertices": 416,
+          "name": "mc-cready.001",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5250000953674316,
+              0.1227860078215599,
+              -0.2182140052318573
+            ],
+            [
+              -2.515700101852417,
+              0.12521401047706604,
+              -0.21578601002693176
+            ]
+          ],
+          "polygons": 41,
+          "materials": [
+            "TT_Legacy_2"
+          ],
+          "source_modifiers": [],
+          "vertices": 48,
+          "name": "mode-switch",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.524003028869629,
+              0.06887100636959076,
+              -0.20500899851322174
+            ],
+            [
+              -2.524003028869629,
+              0.09339800477027893,
+              -0.20299100875854492
+            ]
+          ],
+          "polygons": 2,
+          "materials": [
+            "TT_Legacy_2"
+          ],
+          "source_modifiers": [],
+          "vertices": 5,
+          "name": "Needle",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.523402452468872,
+              -0.030080560594797134,
+              -0.2055918276309967
+            ],
+            [
+              -2.522847890853882,
+              0.006622160319238901,
+              -0.20240819454193115
+            ]
+          ],
+          "polygons": 89,
+          "materials": [
+            "TT_Legacy_7"
+          ],
+          "source_modifiers": [],
+          "vertices": 116,
+          "name": "needle",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.1800000667572021,
+              2.620126221648339e-16,
+              2.620126486346135e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.620126221648339e-16,
+              8.908752846537027e-08,
+              -1.1800000667572021,
+              0.0
+            ],
+            [
+              -2.620126486346135e-16,
+              1.1800000667572021,
+              8.908752846537027e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.522590160369873,
+              0.11228500306606293,
+              -0.11257699877023697
+            ],
+            [
+              -2.521738052368164,
+              0.11771500110626221,
+              -0.07305299490690231
+            ]
+          ],
+          "polygons": 22,
+          "materials": [
+            "TT_Legacy_1"
+          ],
+          "source_modifiers": [],
+          "vertices": 36,
+          "name": "needle-km",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5216851234436035,
+              0.11228500306606293,
+              -0.1253809928894043
+            ],
+            [
+              -2.520832061767578,
+              0.11771500110626221,
+              -0.07305299490690231
+            ]
+          ],
+          "polygons": 22,
+          "materials": [
+            "TT_Legacy_1"
+          ],
+          "source_modifiers": [],
+          "vertices": 36,
+          "name": "needle-m",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.524470329284668,
+              -0.11537094414234161,
+              -0.1344507932662964
+            ],
+            [
+              -2.5232362747192383,
+              -0.10858448594808578,
+              -0.07528508454561234
+            ]
+          ],
+          "polygons": 49,
+          "materials": [
+            "TT_Legacy_8"
+          ],
+          "source_modifiers": [],
+          "vertices": 68,
+          "name": "needle.001",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.6500000953674316,
+              3.6637359283234574e-16,
+              3.6637361930212534e-16,
+              -2.6670000553131104
+            ],
+            [
+              3.6637359283234574e-16,
+              1.24571542414742e-07,
+              -1.6500000953674316,
+              0.0
+            ],
+            [
+              -3.6637361930212534e-16,
+              1.6500000953674316,
+              1.24571542414742e-07,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.523348093032837,
+              -0.05302099883556366,
+              -0.0881900042295456
+            ],
+            [
+              -2.5224640369415283,
+              0.004286999814212322,
+              -0.08580999821424484
+            ]
+          ],
+          "polygons": 5,
+          "materials": [
+            "TT_Legacy_6"
+          ],
+          "source_modifiers": [],
+          "vertices": 8,
+          "name": "Needle.001",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -3.0223097801208496,
+              -0.17651797831058502,
+              -0.42561274766921997
+            ],
+            [
+              -2.4925546646118164,
+              0.1765180081129074,
+              0.009328112006187439
+            ]
+          ],
+          "polygons": 352,
+          "materials": [
+            "TT_Legacy_11"
+          ],
+          "source_modifiers": [],
+          "vertices": 491,
+          "name": "panel",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -1.360709547996521,
+              0.048170022666454315,
+              -0.5678390264511108
+            ],
+            [
+              -1.0148106813430786,
+              0.07174204289913177,
+              -0.4637974202632904
+            ]
+          ],
+          "polygons": 10,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 32,
+          "name": "porteD",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              0.9769208431243896,
+              0.15353229641914368,
+              0.14850430190563202,
+              -1.2055667638778687
+            ],
+            [
+              -0.12131413072347641,
+              -0.17342250049114227,
+              0.977347195148468,
+              -0.059809595346450806
+            ],
+            [
+              0.1758083552122116,
+              -0.9728065133094788,
+              -0.15079441666603088,
+              -0.5167158246040344
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -1.3607094287872314,
+              -0.07174205780029297,
+              -0.5678390264511108
+            ],
+            [
+              -1.0148108005523682,
+              -0.04817000776529312,
+              -0.463797390460968
+            ]
+          ],
+          "polygons": 10,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 32,
+          "name": "porteG",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              0.9769208431243896,
+              0.15353229641914368,
+              0.14850430190563202,
+              -1.2055667638778687
+            ],
+            [
+              -0.12131413072347641,
+              -0.17342250049114227,
+              0.977347195148468,
+              -0.059809595346450806
+            ],
+            [
+              0.1758083552122116,
+              -0.9728065133094788,
+              -0.15079441666603088,
+              -0.5167158246040344
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              3.027261972427368,
+              -1.5057969093322754,
+              0.5773890018463135
+            ],
+            [
+              3.1973888874053955,
+              1.505357027053833,
+              0.5966870188713074
+            ]
+          ],
+          "polygons": 482,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 510,
+          "name": "profondeur",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              3.0434839725494385
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -0.00022000000171829015
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.5903350114822388
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5266449451446533,
+              0.06191899999976158,
+              -0.1400810033082962
+            ],
+            [
+              -2.520111083984375,
+              0.16808098554611206,
+              -0.03391899913549423
+            ]
+          ],
+          "polygons": 72,
+          "materials": [
+            "TT_Legacy_1"
+          ],
+          "source_modifiers": [],
+          "vertices": 96,
+          "name": "ring",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              2.796769857406616,
+              -0.007627999875694513,
+              -0.3859719932079315
+            ],
+            [
+              2.9424960613250732,
+              0.007627999875694513,
+              -0.2610119879245758
+            ]
+          ],
+          "polygons": 1088,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 1186,
+          "name": "roueA",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              2.8696329593658447
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.32349199056625366
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -1.3390250205993652,
+              -0.03849100321531296,
+              -0.6279169917106628
+            ],
+            [
+              -1.0440330505371094,
+              0.03849199786782265,
+              -0.3749619722366333
+            ]
+          ],
+          "polygons": 1088,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 1250,
+          "name": "roueC",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -1.1915290355682373
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              9.999999974752427e-07
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.5014399886131287
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.52651309967041,
+              0.06319200247526169,
+              -0.13878999650478363
+            ],
+            [
+              -2.5216939449310303,
+              0.16680799424648285,
+              -0.035171989351511
+            ]
+          ],
+          "polygons": 48,
+          "materials": [
+            "TT_Legacy_1"
+          ],
+          "source_modifiers": [],
+          "vertices": 50,
+          "name": "screws",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5279650688171387,
+              -0.05438099801540375,
+              -0.14139799773693085
+            ],
+            [
+              -2.523113965988159,
+              0.054419003427028656,
+              -0.03260199353098869
+            ]
+          ],
+          "polygons": 96,
+          "materials": [
+            "TT_Legacy_6"
+          ],
+          "source_modifiers": [],
+          "vertices": 100,
+          "name": "screws.001",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            1
+          ],
+          "bounds_source_units": [
+            [
+              -2.159404993057251,
+              -0.14837099611759186,
+              -0.45955002307891846
+            ],
+            [
+              -1.3643120527267456,
+              0.14837099611759186,
+              -0.06278899312019348
+            ]
+          ],
+          "polygons": 58,
+          "materials": [
+            "TT_Legacy_9"
+          ],
+          "source_modifiers": [],
+          "vertices": 135,
+          "name": "seat",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -1.5339460372924805
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.3213990032672882
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5250000953674316,
+              0.1007860079407692,
+              -0.23621401190757751
+            ],
+            [
+              -2.515700101852417,
+              0.10321400314569473,
+              -0.23378600180149078
+            ]
+          ],
+          "polygons": 41,
+          "materials": [
+            "TT_Legacy_2"
+          ],
+          "source_modifiers": [],
+          "vertices": 48,
+          "name": "sens-switch",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            1
+          ],
+          "bounds_source_units": [
+            [
+              -2.7821640968322754,
+              -0.2896980047225952,
+              -0.4710890054702759
+            ],
+            [
+              -1.2220430374145508,
+              0.2896980047225952,
+              -0.08792100101709366
+            ]
+          ],
+          "polygons": 64,
+          "materials": [
+            "TT_Legacy_9"
+          ],
+          "source_modifiers": [],
+          "vertices": 140,
+          "name": "sides",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.524266004562378,
+              0.10175400972366333,
+              -0.20671100914478302
+            ],
+            [
+              -2.524266004562378,
+              0.10512600839138031,
+              -0.20128901302814484
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_4"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "sign-digit",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -0.8567169904708862,
+              2.0806331634521484,
+              -0.1024250015616417
+            ],
+            [
+              -0.823943018913269,
+              3.2518348693847656,
+              0.01846200041472912
+            ]
+          ],
+          "polygons": 15,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 44,
+          "name": "spoilerD",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.8403300046920776
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              2.666234016418457
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.020795999094843864
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -0.8567169904708862,
+              -3.251833915710449,
+              -0.1024250015616417
+            ],
+            [
+              -0.823943018913269,
+              -2.0806331634521484,
+              0.01846200041472912
+            ]
+          ],
+          "polygons": 15,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 44,
+          "name": "spoilerG",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.8403300046920776
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -2.6662330627441406
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.020795999094843864
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -2.973477840423584,
+              -0.3061079978942871,
+              -0.2516149878501892
+            ],
+            [
+              -1.2220429182052612,
+              0.30610400438308716,
+              0.11304400116205215
+            ]
+          ],
+          "polygons": 62,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 111,
+          "name": "tourverriere",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.0283589363098145
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -1.9999999949504854e-06
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.09520799666643143
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -3.359555959701538,
+              -1.5057969093322754,
+              -0.5090770125389099
+            ],
+            [
+              3.1788580417633057,
+              1.505798101425171,
+              0.5966869592666626
+            ]
+          ],
+          "polygons": 220,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 355,
+          "name": "trous",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.48912400007247925
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.01447100006043911
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.02825699932873249
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -0.7865319848060608,
+              4.418960094451904,
+              0.0011470001190900803
+            ],
+            [
+              -0.34122997522354126,
+              7.326491832733154,
+              0.16059499979019165
+            ]
+          ],
+          "polygons": 9,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 19,
+          "name": "trousaileronD",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.48912400007247925
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.01447100006043911
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.02825699932873249
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -0.7865319848060608,
+              -7.326491832733154,
+              0.0011470001190900803
+            ],
+            [
+              -0.34122997522354126,
+              -4.418961048126221,
+              0.16059499979019165
+            ]
+          ],
+          "polygons": 9,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 19,
+          "name": "trousaileronG",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.48912400007247925
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.01447100006043911
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.02825699932873249
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -0.856715977191925,
+              2.080634117126465,
+              -0.10396699607372284
+            ],
+            [
+              -0.8239429593086243,
+              3.2518351078033447,
+              0.01846200041472912
+            ]
+          ],
+          "polygons": 15,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 44,
+          "name": "trousspoilerD",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.48912400007247925
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.01447100006043911
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.02825699932873249
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -0.856715977191925,
+              -3.251832962036133,
+              -0.10396699607372284
+            ],
+            [
+              -0.8239429593086243,
+              -2.080631971359253,
+              0.01846200041472912
+            ]
+          ],
+          "polygons": 15,
+          "materials": [
+            "TT_Legacy_0"
+          ],
+          "source_modifiers": [],
+          "vertices": 44,
+          "name": "trousspoilerG",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.48912400007247925
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.01447100006043911
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.02825699932873249
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.524266004562378,
+              0.10589100420475006,
+              -0.20671100914478302
+            ],
+            [
+              -2.524266004562378,
+              0.10926301032304764,
+              -0.20128901302814484
+            ]
+          ],
+          "polygons": 1,
+          "materials": [
+            "TT_Legacy_4"
+          ],
+          "source_modifiers": [],
+          "vertices": 4,
+          "name": "units-digit",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.523801326751709,
+              -0.03860959783196449,
+              -0.24259543418884277
+            ],
+            [
+              -2.519960403442383,
+              0.03860487788915634,
+              -0.16538332402706146
+            ]
+          ],
+          "polygons": 696,
+          "materials": [
+            "TT_Legacy_7"
+          ],
+          "source_modifiers": [],
+          "vertices": 712,
+          "name": "visses",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.1800000667572021,
+              2.620126221648339e-16,
+              2.620126486346135e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.620126221648339e-16,
+              8.908752846537027e-08,
+              -1.1800000667572021,
+              0.0
+            ],
+            [
+              -2.620126486346135e-16,
+              1.1800000667572021,
+              8.908752846537027e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.52612042427063,
+              -0.16597644984722137,
+              -0.14196819067001343
+            ],
+            [
+              -2.520749568939209,
+              -0.05801859870553017,
+              -0.0340086929500103
+            ]
+          ],
+          "polygons": 522,
+          "materials": [
+            "TT_Legacy_8"
+          ],
+          "source_modifiers": [],
+          "vertices": 534,
+          "name": "visses.001",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.6500000953674316,
+              3.6637359283234574e-16,
+              3.6637361930212534e-16,
+              -2.6670000553131104
+            ],
+            [
+              3.6637359283234574e-16,
+              1.24571542414742e-07,
+              -1.6500000953674316,
+              0.0
+            ],
+            [
+              -3.6637361930212534e-16,
+              1.6500000953674316,
+              1.24571542414742e-07,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.522382974624634,
+              -0.03645138069987297,
+              -0.2404513955116272
+            ],
+            [
+              -2.5215399265289307,
+              0.03645138069987297,
+              -0.16754862666130066
+            ]
+          ],
+          "polygons": 32,
+          "materials": [
+            "TT_Legacy_12"
+          ],
+          "source_modifiers": [],
+          "vertices": 34,
+          "name": "vitre",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.1800000667572021,
+              2.620126221648339e-16,
+              2.620126486346135e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.620126221648339e-16,
+              8.908752846537027e-08,
+              -1.1800000667572021,
+              0.0
+            ],
+            [
+              -2.620126486346135e-16,
+              1.1800000667572021,
+              8.908752846537027e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5220746994018555,
+              -0.16158084571361542,
+              -0.13754619657993317
+            ],
+            [
+              -2.5220746994018555,
+              -0.06243729218840599,
+              -0.03840097784996033
+            ]
+          ],
+          "polygons": 32,
+          "materials": [
+            "TT_Legacy_12"
+          ],
+          "source_modifiers": [],
+          "vertices": 33,
+          "name": "vitre.001",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.6500000953674316,
+              3.6637359283234574e-16,
+              3.6637361930212534e-16,
+              -2.6670000553131104
+            ],
+            [
+              3.6637359283234574e-16,
+              1.24571542414742e-07,
+              -1.6500000953674316,
+              0.0
+            ],
+            [
+              -3.6637361930212534e-16,
+              1.6500000953674316,
+              1.24571542414742e-07,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5202431678771973,
+              -0.048551999032497406,
+              -0.13555200397968292
+            ],
+            [
+              -2.5202431678771973,
+              0.048551999032497406,
+              -0.03844800591468811
+            ]
+          ],
+          "polygons": 32,
+          "materials": [
+            "TT_Legacy_12"
+          ],
+          "source_modifiers": [],
+          "vertices": 33,
+          "name": "vitre.002",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.520130157470703,
+              0.06644800305366516,
+              -0.13555200397968292
+            ],
+            [
+              -2.520130157470703,
+              0.16355198621749878,
+              -0.03844799846410751
+            ]
+          ],
+          "polygons": 32,
+          "materials": [
+            "TT_Legacy_12"
+          ],
+          "source_modifiers": [],
+          "vertices": 33,
+          "name": "vitre.003",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            0
+          ],
+          "bounds_source_units": [
+            [
+              -2.9460039138793945,
+              -0.3061079978942871,
+              -0.231221005320549
+            ],
+            [
+              -1.386923909187317,
+              0.30610400438308716,
+              0.11645400524139404
+            ]
+          ],
+          "polygons": 136,
+          "materials": [
+            "TT_Legacy_13"
+          ],
+          "source_modifiers": [],
+          "vertices": 153,
+          "name": "vitres",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -2.1395769119262695
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -1.9999999949504854e-06
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              -0.04637899994850159
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "source_layers": [
+            10
+          ],
+          "bounds_source_units": [
+            [
+              -2.5230000019073486,
+              0.12136901170015335,
+              -0.19766300916671753
+            ],
+            [
+              -2.5126819610595703,
+              0.13063101470470428,
+              -0.18833701312541962
+            ]
+          ],
+          "polygons": 106,
+          "materials": [
+            "TT_Legacy_5"
+          ],
+          "source_modifiers": [],
+          "vertices": 181,
+          "name": "vol-knob",
+          "geometry_finite": true,
+          "original_world_matrix": [
+            [
+              1.0,
+              2.220445916901415e-16,
+              2.220446049250313e-16,
+              -2.6670000553131104
+            ],
+            [
+              2.220445916901415e-16,
+              7.549790126404332e-08,
+              -1.0,
+              0.0
+            ],
+            [
+              -2.220446049250313e-16,
+              1.0,
+              7.549790126404332e-08,
+              -0.1469999998807907
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "UVMap",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\36547776dc6b39ae6e75.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_0",
+          "original_image": "texture.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "alt.png",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\70c069247fd96699eb21.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_1",
+          "original_image": "alt.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "",
+          "image_file": null,
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_2",
+          "original_image": null,
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "UVMap",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\b41c1dcd0e66a3d98486.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_3",
+          "original_image": "chrono.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "digits.png",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\0a536f69475c6c2a71b9.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_4",
+          "original_image": "sc7-top.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "sc7-top.png",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\0a536f69475c6c2a71b9.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_5",
+          "original_image": "sc7-top.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "vario-5stv5.png",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\6eec01501921e9f6c9cf.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_6",
+          "original_image": "vario-5stv5.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "vsi.png",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\8579337500e74c675c03.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_7",
+          "original_image": "vsi.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "asi.png",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\a7668efb89f1e6eee87c.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_8",
+          "original_image": "asi.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "UVMap",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\e5974243e6e153149ed7.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_9",
+          "original_image": "interior.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 0.15000000596046448,
+          "uv_layer": "UVMap",
+          "image_file": null,
+          "original_material": "transparent",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_10",
+          "original_image": null,
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": false
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0,
+          "uv_layer": "UVTex",
+          "image_file": "Saved\\AssetReview\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\029c6f7ba01ab2d2f537.png",
+          "original_material": "DefaultWhite",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_11",
+          "original_image": "colors.png",
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": true
+        },
+        {
+          "diffuse_color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 0.15000000596046448,
+          "uv_layer": "",
+          "image_file": null,
+          "original_material": "transparent",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_12",
+          "original_image": null,
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": false
+        },
+        {
+          "diffuse_color": [
+            0.6125519871711731,
+            0.6665520071983337,
+            0.7558450102806091
+          ],
+          "alpha": 0.30000001192092896,
+          "uv_layer": "UVMap",
+          "image_file": null,
+          "original_material": "transparent2",
+          "legacy_diffuse_intensity": 0.800000011920929,
+          "name": "TT_Legacy_13",
+          "original_image": null,
+          "conversion_scope": "Preserved face/color/UV binding; node shader is an appearance conversion, not calibrated PBR.",
+          "legacy_face_alpha": false
+        }
+      ],
+      "source_files_modified": false,
+      "runtime_admitted": false,
+      "source_frame": 1,
+      "source": {
+        "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/astir.blend",
+        "archive_entry": "Grob-Astir/astir.blend",
+        "bytes": 2407032,
+        "sha256": "bec53dcbc96668cfd0aa34b34ff39aefa0649dee2b673685fdc6172d7b423fde"
+      },
+      "missing_images": [],
+      "title": "Grob G 102 Astir",
+      "explicit_geometry_authoring": {
+        "file": "reports/f16_astir_geometry_authoring.json",
+        "sha256": "e02c4cce7fd60c2879350ec63b385e627ebc53e1f3b750db0da1030f472c1ddb"
+      }
+    }
+  ]
+}

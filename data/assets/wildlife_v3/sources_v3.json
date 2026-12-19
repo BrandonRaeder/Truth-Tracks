@@ -1,0 +1,175 @@
+{
+ "schema": "wildlife_sources_v3",
+ "note": "Wildlife v3 source meshes (docs/WILDLIFE_V3.md). Each entry replaces the look of one procedural wildlife v1/v2 model key; the procedural skeleton, gaits, clips and stride bookkeeping are kept and fitted to the source mesh (tools/wildlife_v3_fit.py). Orientation: up / forward = source axes ('+x', '-y', ...) that become +z / +x. Fetched only with tools/fetch_sketchfab.py (licence re-checked on the detail record). Licences and attribution: data/assets/wildlife_v3/ATTRIBUTION.md.",
+ "models": {
+  "sheep": {
+   "uid": "b99698502dea4905b916fce0bcf2dfc0",
+   "up": "+z",
+   "forward": "-x",
+   "body": "quadruped",
+   "texture_px": 2048,
+   "budget": 6000,
+   "variant0": "white_face",
+   "recolour": "ratio"
+  },
+  "cattle": {
+   "uid": "6bd39061bfa54659a97aa138226db29f",
+   "up": "+z",
+   "forward": "-y",
+   "body": "quadruped",
+   "texture_px": 2048,
+   "budget": 9000,
+   "variant0": "holstein",
+   "recolour": "detail"
+  },
+  "horse": {
+   "uid": "e62e8fae743b40b7b8c382ccca863725",
+   "up": "+z",
+   "forward": "-x",
+   "body": "quadruped",
+   "texture_px": 2048,
+   "budget": 10000,
+   "variant0": "bay",
+   "recolour": "ratio"
+  },
+  "deer": {
+   "uid": "b6172618aa304473a4cf7b9246c0a218",
+   "up": "-z",
+   "forward": "+y",
+   "body": "quadruped",
+   "texture_px": 2048,
+   "budget": 9000,
+   "variant0": "white_tailed",
+   "recolour": "ratio"
+  },
+  "deer_stag": {
+   "uid": "787834f9caa2474d9f1814b807c072d7",
+   "up": "+z",
+   "forward": "-y",
+   "body": "quadruped",
+   "texture_px": 2048,
+   "budget": 10000,
+   "variant0": "red_deer",
+   "recolour": "ratio"
+  },
+  "gull": {
+   "uid": "cb1b6006dbb64f5ba321abf27e0f97f9",
+   "up": "+z",
+   "forward": "+x",
+   "body": "bird_ground",
+   "texture_px": 2048,
+   "budget": 3000,
+   "variant0": "juvenile",
+   "recolour": "ratio",
+   "cut_base": true,
+   "note": "Carnegie Museum of Natural History taxidermy scan (herring gull, immature plumage) on a plank base for the ground clips; the procedural gull flies"
+  },
+  "pigeon": {
+   "uid": "ce371f5cfed844de816f178b0577a7f6",
+   "up": "+z",
+   "forward": "-y",
+   "body": "bird",
+   "texture_px": 2048,
+   "budget": 2300,
+   "variant0": "checker"
+  },
+  "goose": {
+   "uid": "f229b7a1e58544158488a00c1bbca8fc",
+   "up": "+z",
+   "forward": "-y",
+   "body": "bird",
+   "texture_px": 2048,
+   "budget": 2300,
+   "variant0": "canada"
+  },
+  "sparrow": {
+   "uid": "5008c0e609314612b6c57840a2d7796e",
+   "up": "+z",
+   "forward": "+x",
+   "body": "bird_ground",
+   "texture_px": 2048,
+   "budget": 2300,
+   "variant0": "sparrow_female",
+   "recolour": "ratio",
+   "cut_base": true,
+   "note": "Watt Institution taxidermy scan of a skylark (Alauda arvensis: streaky brown small passerine) on a flat block for the ground clips; the procedural sparrow flies"
+  },
+  "dog": {
+   "uid": "2f9986e6ba4345fdabf71ed43c1086dd",
+   "up": "+z",
+   "forward": "-x",
+   "body": "quadruped",
+   "texture_px": 2048,
+   "budget": 7000,
+   "variant0": "black_and_tan",
+   "recolour": "ratio",
+   "drop": "(?i)icosphere|^Object_(43|79)$"
+  },
+  "goat": {
+   "uid": "5d7431517b634f4e9e8c0f3729cd9c59",
+   "up": "+z",
+   "forward": "-y",
+   "body": "quadruped",
+   "texture_px": 2048,
+   "budget": 7000,
+   "variant0": "white",
+   "recolour": "ratio",
+   "drop": "(?i)icosphere|^Object_11$"
+  },
+  "donkey": {
+   "uid": "7730e7c08e7043b787647ba37519d9b9",
+   "up": "+z",
+   "forward": "+x",
+   "body": "quadruped",
+   "texture_px": 2048,
+   "budget": 9000,
+   "variant0": "dark",
+   "recolour": "ratio",
+   "retry": "v3.1: the body is lowered 2.8 cm in the square-stance bind so the front soles reach the ground"
+  },
+  "crow": {
+   "uid": "45a169ef98804f06a9b7a4af1a04d6f9",
+   "up": "+z",
+   "forward": "-y",
+   "body": "bird_ground",
+   "texture_px": 2048,
+   "budget": 2200,
+   "variant0": "carrion_black",
+   "recolour": "ratio"
+  },
+  "duck": {
+   "uid": "16c14682b3414f34b26bf4d558d40a0f",
+   "up": "+z",
+   "forward": "-y",
+   "body": "bird_ground",
+   "texture_px": 2048,
+   "budget": 2200,
+   "variant0": "mallard_drake",
+   "recolour": "ratio"
+  },
+  "cat": {
+   "uid": "4ae3704cd65b423ab994545988d4db1a",
+   "up": "+z",
+   "forward": "+y",
+   "body": "quadruped",
+   "texture_px": 2048,
+   "budget": 8000,
+   "variant0": "grey",
+   "recolour": "ratio",
+   "note": "FainoDS: realistic grey tabby kitten, standing (kitten proportions: big head, short legs; fitted to the adult procedural cat rig)"
+  }
+ },
+ "rejected": {
+  "0bd2f1c0c79a4b5b9d36e67f0f700c5e": "cattle (Hdjusj): 18 mixed-style 'game ready' uploads in one week (Jan 2026) - possibly an AI-assisted pipeline; replaced by a 2021 hand-made model",
+  "29b42ccfdb494968ae9dfa5a8cef0e79": "red deer stag (kylekip): identical mesh also on a second account (Xfdfgd 'Rein Deer'), both accounts carry the same dog / lion / goat meshes - likely a re-uploaded third-party pack",
+  "a6f860e43e364619bccb174a1ac7d0c9": "horse (henry_7): game-style rig / naming with saddle and 28 clips, no source statement - provenance doubtful",
+  "2b4086035df94d9e88fd0f18d34b3872": "donkey (WildMesh_3D): mesh fine but its animation set matches a commercial horse animation pack; not used",
+  "32ce1c2f276a4e27bb26b8bb99439bb7": "AnimalMesh3D models: description says personal use only (contradicts CC-BY label)",
+  "d46e716aa26343b09af5210f13c6e833": "alghoul9 pigeon / gull: generated with Meshy (AI)",
+  "074f69e454074e8ca3a8b46e21acff21": "Egordick117 pigeon: 'modified pigeon' of unknown origin (same mesh as another upload)",
+  "dc3510dbebec4283bf39b8b237fed341": "black-headed gull (Watt Institution): thin legs on a sand base, leg columns not found after the base cut (3 cm contact); replaced by the Carnegie herring gull",
+  "1617172435ed42cbbf2d410450398f85": "song sparrow flight scan (3.4k faces): pitched / thin after fitting; replaced by the disc3d corn bunting scan",
+  "0ab14bf98e754f8d90fe1bf1c84ca66c": "cat 'Fripouille' (guillaume bolis): mid-leap pose (hind paws lifted 30 cm) - no standing stance to fit",
+  "aa7963bd254b41bea5784066f47c0bf6": "corn bunting (disc3d, CC0): grips a stump branch; the perch cannot be separated from the toes (no flat base to cut)"
+ }
+}

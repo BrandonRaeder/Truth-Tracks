@@ -1,0 +1,40 @@
+{
+  "id": "ms406_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 8.216044872440936,
+  "wing_span_m": 10.62,
+  "wing_area_m2": 17.1,
+  "mass_kg": 2400,
+  "inertia_kg_m2": [
+    5413.651199999999,
+    4860.244320909335,
+    9760.200744863867
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06032637330320973,
+  "nominal_speed_mps": 95,
+  "accepted_speed_range_mps": [
+    70,
+    120
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Morane Saulnier MS 406-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://ampa.ch/wp-content/uploads/2007/04/HB-RCF.pdf ; AMPA reference describes actual Swiss-built D3801 HB-RCF. Span/length are family-scale references only; source MS406 subtype is not relabeled D3801. Ground-height and exact subtype differences remain unresolved.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 640000,
+  "propulsive_efficiency": 0.8
+}

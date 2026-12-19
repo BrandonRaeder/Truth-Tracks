@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "tools/RIDER_LICENSE",
+  "license_sha256": "af6be0de86d8401cc253fe65fc45184dbb224b835ad139151de50a6d07c8a815",
+  "grant": "Only the original files and original integration contributions explicitly listed here are granted under MIT. Whole-file SHA snapshots identify reviewed versions; they do not broaden the grant for shared files.",
+  "original_files": {
+    "Source/TruthTracks/RiderAttachmentData.h": "22a9cb57caf9163bde70c9eb393491d91060a8279953693c8e592cf028854f2e",
+    "Source/TruthTracks/TruthRiders.cpp": "7ec7c08292f03e5d0403b809657db395d3ec8336b3ae89f09e67d7c33646587d",
+    "tools/rider_asset_profiles.py": "7e281c8da5e81a9bde629667775a0200dcd31c26ea43fe0fb05d8df0ab675594",
+    "tools/prepare_rider_clip.py": "9ba2fae9749e8207bcd20c66a29d8e85649a8956ed7022a3d77e453e917d47d8",
+    "tools/prepare_rider_camera.py": "7fbb6bd84cf780b123c2021ca2e1c3b185b3a0283957fc049e8a2a8814bb731a",
+    "tools/check_rider_native_run.py": "2994e64fc8f9a1a13d1641a2d54fd68186eba7d3a5b02ebe8f11e495f3c575a3",
+    "tests/test_rider_asset_profiles.py": "63beae69ae29963013579ca6e3349c4daf294e8b46f5deb2c316168393095ffa",
+    "tests/test_prepare_rider_clip.py": "618d1b440d6c5910324a0ab4da6f1532aadfa291ba97fcbd556a7bcca61d774f",
+    "tests/test_rider_native_run_checker.py": "ac575d3ee8cfbf5eec93665349cf12f0f941abf8a513cdd54dea8803f919787e",
+    "tmp/ground_vehicle_batch/inspect_rider_anchor_geometry_blender.py": "66d10b43e6cbd7bf442e31f55c676acda22fd1ac1a8517f6bab35a959e304e62",
+    "tmp/ground_vehicle_batch/prepare_rider_anchor_profiles.py": "f1c1fec732c6c810ea1ca996d6cf9f2e654a556f08c212d2e2853958e36447de",
+    "tmp/rider_native_integration_v1/stage.py": "b3a6e58b264d73cd91f2b7574ced5b84ea887c7c2fda484706339485df9003ad",
+    "tmp/rider_native_integration_v1/validate_rider_clip.py": "9a034d78ce2d5fb2e8ded228e8ecd3c174ec11506bf964e4294198e3184fbaf3",
+    "tmp/rider_native_integration_v1/test_integration.py": "d5e7276b25706cc67df6b70769c6a64105dea9b2d46393cf9b1303ec722a97f3"
+  },
+  "original_integration_contributions_only": [
+    {
+      "file": "Source/TruthTracks/HumanPoseData.h",
+      "sha256_snapshot": "6e90cfee35529c56f8302830db1e08dac5b2ced65703918fb6b6535c6b559f12",
+      "scope": "Only the optional RiderIndex field connecting a human to its separately verified motorcycle attachment. Existing original human code retains its earlier MIT grant."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "sha256_snapshot": "5a5b619ee8dfb07f5e9d0f3bf4babec56cd25d8bec5cd696dddca33fb8b82069",
+      "scope": "Only original rider-attachment method declarations and state/include integration. No Unreal declarations or unrelated existing code are relicensed."
+    },
+    {
+      "file": "Source/TruthTracks/TruthHumans.cpp",
+      "sha256_snapshot": "2b12ec5b860f96d374576a7a50202e3dde37cc3dcf7185a881c4b27c98e98278",
+      "scope": "Only optional attachment parsing, local-pose/root composition, rider-before-human update, rider provenance/track/readback hooks and accurate optional-rider scope text. Ordinary walking/standing playback and external APIs retain their own existing licenses."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "sha256_snapshot": "6d9373ca511022020ddc1467c477f5c2664cb46233601f2d802ff91b83811553",
+      "scope": "Only optional rider cleanup/file lifecycle and accurate rider target counts/motion/traffic metadata. Unrelated simulation code and Unreal APIs are outside this added grant."
+    },
+    {
+      "file": "Source/TruthTracks/TruthDataset.cpp",
+      "sha256_snapshot": "8859957ec9d0a767076717b0065cc2930b95741918994f070029f95938557b4f",
+      "scope": "Only rider file flush/reset on native dataset completion. Existing rendering machinery and Unreal APIs are outside this added grant."
+    }
+  ],
+  "reference_only_dependencies": [
+    {
+      "file": "Source/TruthTracks/TruthHumanSkeletal.cpp",
+      "sha256_snapshot": "e27e65ee038734a36dce63a57e6be8e80f217de74cb2ad335e30fb44c4a28149",
+      "grant_inventory": "data/assets/humans/original_human_code_and_geometry.json",
+      "scope": "Referenced existing original adapter/support code; no new license ownership assertion."
+    },
+    {
+      "file": "Source/TruthTracks/GroundVehicleSupport.h",
+      "sha256_snapshot": "c7bcdbc8412457cf71c7db8f8412e4e9c518dcf43b4d2de154dafee04d0a00f6",
+      "grant_inventory": "data/assets/vehicles/original_ground_vehicle_code.json",
+      "scope": "Referenced existing original adapter/support code; no new license ownership assertion."
+    }
+  ],
+  "staged_only_not_activated": [
+    {
+      "file": "tmp/rider_native_integration_v1/generic_validator/integration.patch",
+      "sha256": "40f1d993cdc89be9316a84f02594c5c2b6bbf3d44a9cab779047f38121966554",
+      "scope": "Only original staged primitive-audit counting and strict separate human/rider audit dispatch; the snapshot copy of the whole validator is not granted by this entry."
+    }
+  ],
+  "asset_license_boundary": "Per-asset CC0/CC-BY grants, attribution notices, file/package identities and modification receipts remain in the specific ground/human preparation and import manifests. This inventory grants no ownership, trademark, likeness or third-party asset rights.",
+  "engine_boundary": "Unreal remains an external proprietary dependency. Original UE API calls do not include copied engine implementations; no installed-engine shader/source is redistributed here.",
+  "snapshot_utc": "2026-10-17T23:20:00.818836+00:00",
+  "native_build_evidence": {
+    "file": "reports/ground_humans_build_20261017T231406.json",
+    "sha256": "27fa3b31a784118921f46f680532fed0ad80c99196950ea7d97bf37b000e1157"
+  },
+  "runtime_acceptance": "Editor and Game compilation passed. Actual rider render/readback acceptance is pending; code licensing is not physics, asset-fit or rendering certification."
+}

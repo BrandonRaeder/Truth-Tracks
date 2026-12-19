@@ -1,0 +1,40 @@
+{
+  "id": "he177_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 22.7104852955715,
+  "wing_span_m": 31.439999999999998,
+  "wing_area_m2": 99.96,
+  "mass_kg": 27000,
+  "inertia_kg_m2": [
+    533775.744,
+    417770.5753118992,
+    903969.0033463042
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.0402366034648418,
+  "nominal_speed_mps": 100,
+  "accepted_speed_range_mps": [
+    80,
+    125
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Heinkel He 177 Greif-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.aef.se/Flygvapnet/Tidskrifter/Flyg/Flyg_1945-12.pdf ; Flyg12/1945 p28, contemporary He177 photos/silhouette and A5 table actually inspected. Span31.44m, length21.95m, area99.96m2. Printed3.51m height conflicts with other records and is not accepted. Model is an A-series visual approximation; exact variant and local sections unverified.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 3324500,
+  "propulsive_efficiency": 0.8
+}

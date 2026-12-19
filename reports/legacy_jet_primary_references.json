@@ -1,0 +1,81 @@
+{
+  "classification": "primary_reference_facts_and_explicit_limits",
+  "sources": [
+    {
+      "id": "Mirage5",
+      "url": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-5/",
+      "publisher": "Dassault Aviation",
+      "observed": "Current maker datasheet read directly through web tool.",
+      "dimensions_m": {"width": 8.22, "length": 15.56},
+      "unladen_mass_kg": 6660,
+      "listed_thrust_n": 58800
+    },
+    {
+      "id": "MirageIV",
+      "url": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-iv/",
+      "publisher": "Dassault Aviation",
+      "observed": "Current maker Mirage IV A datasheet read directly through web tool.",
+      "dimensions_m": {"width": 11.84, "length": 23.5, "height": 5.4},
+      "unladen_mass_kg": 14000,
+      "listed_combined_thrust_n": 129400,
+      "limitation": "Source exact A/P serial and configuration are unverified. No afterburner calibration inferred."
+    },
+    {
+      "id": "Nimrod",
+      "url": "https://heritage.baesystems.com/page/hawker-siddeley-nimrod",
+      "publisher": "BAE Systems Heritage",
+      "observed": "Current maker MR.2 specification read directly through web tool.",
+      "span_ft_in": [114, 10],
+      "dimensions_m": {"width": 35.0012},
+      "listed_combined_thrust_lbf": 48640,
+      "listed_maximum_weight_lb": 192000,
+      "listed_cruise_mph": 490,
+      "limitation": "No length/height published in this specification. Source probe overhang and exact variant remain explicit geometry observations; no primary length acceptance claimed."
+    },
+    {
+      "id": "Caravelle12",
+      "url": "https://www.museeairespace.fr/aller-plus-haut/collections/sud-aviation-se-210-caravelle/",
+      "publisher": "Musee de l'Air et de l'Espace",
+      "observed": "Museum's own Caravelle12 exhibit specification read directly through web tool; serial273,F-GCVL.",
+      "dimensions_m": {"width": 34.3, "length": 36.24, "height": 8.65},
+      "listed_combined_thrust_kgf": 13160,
+      "limitation": "Select stretched-family approximation because source proportions match12,not the shorter early Caravelles. Exact source serial remains unverified."
+    },
+    {
+      "id": "Jaguar",
+      "url": "https://rafmuseum.org/documents/LargePrintGuides/The%20RAF%20in%20an%20Age%20of%20Uncertainty.pdf",
+      "publisher": "Royal Air Force Museum",
+      "observed": "Own GR1 exhibit technical panel,pages54-55,read through PDF text extraction. Engine/altitude/performance panel separately observed.",
+      "dimensions_m": {"width": 8.68, "length": 16.8},
+      "listed_combined_static_thrust_lbf": 14280,
+      "limitation": "GR1 is the cited family reference; source French/UK detail or serial not verified. Height not accepted from this reference."
+    },
+    {
+      "id": "Westwind",
+      "url": "https://atsl.cee.vt.edu/content/dam/atsl_cee_vt_edu/redim/Flight_Simulation_of_High_Speed_Runway_Exits.pdf",
+      "publisher": "Virginia Tech Air Transportation Systems Laboratory",
+      "observed": "Research report REDIM2.1 aircraft data,appendixA,tableA.4,PDFpage143; column headings and WestwindII row read together.",
+      "dimensions_m": {"width": 13.65},
+      "listed_maximum_landing_mass_kg": 8636,
+      "listed_operating_empty_mass_kg": 6022,
+      "limitation": "Engineering reference dataset,not a manufacturer CAD/AFM dimension. Source tip-tank winglets match WestwindII form; exact serial,length/height and handling remain unverified."
+    },
+    {
+      "id": "F11Tiger",
+      "url": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/f/f11f-tiger.html",
+      "publisher": "National Naval Aviation Museum",
+      "observed": "Primary museum full specification returned by indexed primary-source search. Direct open subsequently timed out; retained as a review lead rather than native acceptance.",
+      "dimensions_ft_in": {"length": [46,11], "width": [31,7], "height": [13,2]},
+      "dimensions_m": {"length": 14.3002, "width": 9.6266, "height": 4.0132},
+      "limitation": "Source span agrees but fixed-gear height is about24percent too large. Explicit geometry/configuration hold; no widened tolerance."
+    },
+    {
+      "id": "MirageIIING",
+      "url": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-iii/",
+      "publisher": "Dassault Aviation",
+      "observed": "Maker history identifies Mirage50-based NG development and foreplanes. Dimension tables label IIIA and other earlier variants,not NG.",
+      "limitation": "Do not present the IIIA8.22m table as an exact NG primary dimension. Separate variant/metric review required."
+    }
+  ],
+  "scope": "Facts for metric reference and variant review. Flight mass,aerodynamic area,drag,inertia,controls and accepted low-speed envelope remain unmeasured scenario priors; listed engine thrust is not a calibrated operating-thrust curve."
+}

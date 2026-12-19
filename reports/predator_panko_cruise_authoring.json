@@ -1,0 +1,94 @@
+{
+  "id": "Predator",
+  "title": "MQ-1B Predator",
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/3e20ad0fba0dcd57c5fe/source.blend",
+    "bytes": 3583740,
+    "archive_entry": "MQ-1B Predator.blend",
+    "sha256": "3e20ad0fba0dcd57c5fe4eb5d11d8914ede9c0e48da942c8717fb490ffad60c2"
+  },
+  "source": {
+    "file": "Saved/AssetReview/internal_geometry_review/3e20ad0fba0dcd57c5fe/uv_restored.blend",
+    "sha256": "e66e19684972df6b1946cd7a1b95c1ba2522bb310d4ce4a8a4fb431e43324d97"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/panko_cruise/Predator/flight.blend",
+    "sha256": "1af7fb5e483e7e0193b5de145cee9e93088619400b812245aeb8803503158606"
+  },
+  "objects": [
+    "Antenas",
+    "B1",
+    "Engines",
+    "Eyeball.camera",
+    "Flaps.1",
+    "Propelers",
+    "Radar"
+  ],
+  "materials": {
+    "TT_Original_Paint": {
+      "base_color": [
+        0.52,
+        0.56,
+        0.59
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Window": {
+      "base_color": [
+        0.018,
+        0.03,
+        0.045
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Dark": {
+      "base_color": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "rotors": [
+    {
+      "role": "Propeller",
+      "objects": [
+        "Propelers"
+      ],
+      "pivot": [
+        0.000676697406315793,
+        2.967750653303021,
+        0.19741398416449718
+      ],
+      "pivot_basis": "Centroid of the balanced source pusher blade/spinner assembly in frozen source-world coordinates; visual pivot, not manufacturer propeller CAD.",
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "spin_rpm": 2100.0
+    }
+  ],
+  "omitted_objects": [
+    "Wheel.front",
+    "Wheels.back",
+    "Missiles.pylons"
+  ],
+  "changes": [
+    "Explicit cruise gear/store/interior omissions; fixed source airframe and control surfaces retained.",
+    "Original unmarked scalar paint with opaque glossy windows; all source images/shaders/scripts omitted.",
+    "Source propeller retained as separate visual articulation."
+  ],
+  "source_files_modified": false,
+  "runtime_admitted": false
+}

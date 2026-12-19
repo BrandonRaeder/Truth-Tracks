@@ -1,0 +1,137 @@
+{
+  "case": {
+    "name": "demo",
+    "count": 4,
+    "seed": 91,
+    "low": 1.7,
+    "high": 1.85,
+    "radius": 125,
+    "duration": 2
+  },
+  "command": [
+    "C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor.exe",
+    "TruthTracks.uproject",
+    "/Game/Maps/TruthTracks",
+    "-game",
+    "-windowed",
+    "-ResX=960",
+    "-ResY=600",
+    "-unattended",
+    "-nosplash",
+    "-nosound",
+    "-TTTest",
+    "-TTView=7",
+    "-TTCount=0",
+    "-TTDuration=2",
+    "-TTImageWidth=1280",
+    "-TTImageHeight=720",
+    "-TTImageFPS=24",
+    "-TTTemporalSamples=8",
+    "-TTExposureS=0.020833333333333332",
+    "-TTScene=data/scenes/demo_konza.json",
+    "-noxgeshadercompile",
+    "-TTUtc=2026-06-21T19:00:00Z",
+    "-TTISO=50.0",
+    "-TTAperture=11.0",
+    "-TTFocalMm=28",
+    "-TTFocusM=18.006614374068896",
+    "-TTTreeRootAudit",
+    "-TTCameraPath=Saved/Diagnostics/scene_people_camera_export_20261017T231908_443094/camera.json",
+    "-TTStaticWater",
+    "-TTAircraftPaint=Source",
+    "-TTCloudPreset=1",
+    "-TTCloudQuality=1",
+    "-abslog=Saved/Logs/people_ui_demo_20261017T234144.log",
+    "-TTScenePeopleUIAudit",
+    "-TTUiPeopleCount=4",
+    "-TTUiPeopleSeed=91",
+    "-TTUiPeopleMinHeight=1.7",
+    "-TTUiPeopleMaxHeight=1.85",
+    "-TTUiPeopleRadius=125",
+    "-TTUiPeopleDemo"
+  ],
+  "log": "Saved\\Logs\\people_ui_demo_20261017T234144.log",
+  "passed": true,
+  "process_id": 35272,
+  "exit_code": 0,
+  "runs": [],
+  "native_ui_audit": {
+    "file": "Saved\\Diagnostics\\scene_people_ui_A7D0F5CE412EF35CCEA3598BF20A59A1.json",
+    "sha256": "0f5e9d90fe46f79bb7f25ae37ef1800c247093fa1226d90207549556492a3e56"
+  },
+  "audit": {
+    "requested_count": 4,
+    "requested_seed": 91,
+    "requested_min_height_m": 1.7,
+    "requested_max_height_m": 1.85,
+    "requested_radius_m": 125,
+    "requested_duration_s": 2,
+    "actual_terrain_mode": "runtime",
+    "passed": true,
+    "phase": "demo_finished",
+    "checks": [
+      {
+        "check": "unattended_actual_panel_zero_other_targets_and_explicit_mode",
+        "passed": true
+      },
+      {
+        "check": "strict_requested_options",
+        "passed": true
+      },
+      {
+        "check": "count_zero_skips_worker_and_disabled_settings",
+        "passed": true
+      },
+      {
+        "check": "inverted_height_range_refuses_without_worker",
+        "passed": true
+      },
+      {
+        "check": "valid_requested_controls_have_nonempty_key",
+        "passed": true
+      },
+      {
+        "check": "mode_seed_duration_scene_changes_invalidate_keys",
+        "passed": true
+      },
+      {
+        "check": "generic_scene_invalidation_clears_clip_and_pending_adoption",
+        "passed": true
+      }
+    ],
+    "requested_demo": true,
+    "scope": "Actual native Slate controls and request-key invalidation before asynchronous scene-people preparation. Native loaded counts and worker adoption are appended; actual Dataset pixels/bones/tracks require the separate native run checker.",
+    "worker_status": {
+      "phase": "complete",
+      "passed": true,
+      "message": "People prepared. Checking normal-human asset and starting the requested mode.",
+      "request": {
+        "request_key": "37bda2bf9758e0f366884d8e873002fcff00b59e503749cc438fc09a4efe78a5",
+        "scene_sha256": "648d99693b53c211c6aef5f21d18741fa6ea919ee950fc722fb4c1d1cd19080a",
+        "count": 4,
+        "seed": 91,
+        "duration_s": 2,
+        "sample_hz": 60,
+        "terrain_mode": "runtime",
+        "surface": "auto",
+        "placement_radius_m": 125,
+        "stature_range_m": [
+          1.7,
+          1.85
+        ]
+      },
+      "clip_file": "Saved/PeopleClips/A3888F3F4E9430EE9E8779873A6F10BE/clip/human_clip.json",
+      "clip_sha256": "1e590cb43b9601816eb97b48d950903dbe37c78999da995914ddcb84443c7662",
+      "preparation_report": "Saved/PeopleClips/A3888F3F4E9430EE9E8779873A6F10BE/clip/preparation_report.json",
+      "worker_sha256": "cb99843210e561fd328b601aef6c43428aa9bb83f8c10cda95577a6bc3880ce7"
+    },
+    "actual_count": 4,
+    "actual_min_height_m": 1.7299242098765986,
+    "actual_max_height_m": 1.7863323894683143,
+    "actual_recording": false,
+    "actual_clip_sha256": "1e590cb43b9601816eb97b48d950903dbe37c78999da995914ddcb84443c7662",
+    "demo_frames": 60
+  },
+  "render_resource_warnings": [],
+  "render_material_warnings": []
+}

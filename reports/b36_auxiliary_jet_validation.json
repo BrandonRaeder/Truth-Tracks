@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "jets_on_maneuver_cases": 5,
+  "jets_on_report": {
+    "file": "Saved/Diagnostics/b36/jets_on_flight_validation.json",
+    "sha256": "2a8141a5659ea923d8e8d2b91dda5e6794a64427cf2adbdaa3c703f7d56843d7"
+  },
+  "jets_on_profile": {
+    "file": "Saved/Diagnostics/b36/jets_on_profile.json",
+    "sha256": "7e29c7ab8df47c6144d5016b7961ecf2e4ca5a5051cbdf0df5ee787ff0868dce"
+  },
+  "scheduled_program": {
+    "passed": true,
+    "checks": {
+      "finite": true,
+      "speed_envelope": true,
+      "bounded_angles": true,
+      "final_altitude": true,
+      "final_speed": true,
+      "final_heading": true,
+      "jet_throttle_slew": true,
+      "force_sum": true,
+      "shaft_power_bound": true,
+      "jet_force_bound": true,
+      "jets_on": true,
+      "jets_returned_off": true,
+      "force_timestamp": true,
+      "normal_actuator_slew": true
+    },
+    "duration_s": 180.0,
+    "samples": 21600,
+    "data": {
+      "file": "Saved/Diagnostics/b36/auxiliary_jet_program.npz",
+      "sha256": "18e1c10d89fcd30302825e64ebd1c216aa6f15e847cc925b37d92e584bd94a6f"
+    },
+    "columns": [
+      "time_s",
+      "latitude",
+      "longitude",
+      "altitude_m",
+      "airspeed_mps",
+      "roll_rad",
+      "pitch_rad",
+      "yaw_rad",
+      "aileron",
+      "elevator",
+      "rudder",
+      "propeller_throttle",
+      "jet_throttle",
+      "commanded_jet_throttle",
+      "propeller_thrust_n",
+      "jet_thrust_n",
+      "total_thrust_n",
+      "propeller_shaft_power_w",
+      "jet_available_thrust_n",
+      "force_sample_time_s",
+      "alpha_rad",
+      "beta_rad"
+    ],
+    "final_altitude_error_m": -1.5439358589231915,
+    "final_speed_mps": 103.07933981109146,
+    "maximum_jet_thrust_n": 53400.92632375305
+  },
+  "code": [
+    {
+      "file": "tools/flight_dynamics.py",
+      "sha256": "731203bba21970aae70f8a3bf67451b87de19f7da11ab52264e0c7f04708bae9"
+    },
+    {
+      "file": "tools/flight_profiles.py",
+      "sha256": "34fc41a257360ca9f7fda6d1da073bfc4078e025a6e58924ae4b464c81ba4d2a"
+    },
+    {
+      "file": "tools/validate_b36_auxiliary_jets.py",
+      "sha256": "e8cc83132bb0809584adccddde9ce46071a492e07cfdacd5c9a7d6e1897dd1ea"
+    }
+  ],
+  "scope": "Actual JSBSim jets-on maneuvers and slew-limited independent boost/speed/climb/turn/return program. Submitted-force times precede integrated state times by one step. No calibrated manufacturer engine/performance acceptance or native jet-command UI."
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_Jaguar",
+      "title": "SEPECAT Jaguar",
+      "display_name": "SEPECAT Jaguar (fixed-gear inspection)",
+      "reference": "https://rafmuseum.org/documents/LargePrintGuides/The%20RAF%20in%20an%20Age%20of%20Uncertainty.pdf ; Museum GR1 family dimensional reference. Source exact French/UK variant, serial, CG, loaded ground attitude and performance unverified. Published thrust is a reference value, not an identified installed-engine model; the custom fixed canopy repair is not manufacturer CAD. No published height used.",
+      "prior": {
+        "mass": 10000,
+        "area": 24.18,
+        "speed": 170,
+        "envelope": [
+          130,
+          220
+        ],
+        "propulsion": "jet_thrust_prior",
+        "thrust": 45000,
+        "zero_lift_drag_coefficient": 0.027,
+        "controller": "coordinated_energy_v4"
+      },
+      "motion_type": "fixed_wing",
+      "rotors": [],
+      "inspection_views": [
+        "front",
+        "rear",
+        "underside"
+      ]
+    }
+  ],
+  "limitations": [
+    "No exact-variant, manufacturer canopy, takeoff/landing, supersonic or combat handling acceptance.",
+    "Source gear remains down; restore only bounded subsonic cruise and independently checked sensor replay."
+  ]
+}

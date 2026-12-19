@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "asset": "Messerschmidt Me 262",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/source.zip",
+    "sha256": "fd5d4832d4d102fa19a2ebf22db674dad2624937c3146a2e450f64b2388c26d5",
+    "bytes": 2369552
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/extracted/ME-262/me262.blend",
+    "bytes": 5493276,
+    "archive_entry": "ME-262/me262.blend",
+    "sha256": "f38e6d055cf5ba2af105d57b8ee2750d34b5f74a256c9c5d01624c8e6888a561"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66961",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "35a0328804970372515b4c5d922b4b00cb29e44751610c7887d330f8dd133787"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/extracted/ME-262/Read-Me.txt",
+      "sha256": "bcd295925cd4bbd04c9fba4c85eaca7998c6db1ed1546665dfde3f9b5be3ad72"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent named-author archive grant used only for selected meshes. LH-Clic credited texture omitted. Detailed instrument layers excluded; no assumed third-party image permission."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "antenne",
+    "armes",
+    "axeA",
+    "axeB",
+    "axeD",
+    "axeDH",
+    "axeG",
+    "axeGH",
+    "bordcabine",
+    "boutsmoteurs",
+    "cables",
+    "derive",
+    "fuselage",
+    "gouverne",
+    "heliceD1",
+    "heliceD2",
+    "heliceG1",
+    "heliceG2",
+    "interieur",
+    "intverriere",
+    "intverriere2",
+    "moteurs",
+    "porteA1",
+    "porteA2",
+    "porteD1",
+    "porteD2",
+    "porteG1",
+    "porteG2",
+    "profondeurD",
+    "profondeurG",
+    "roueA",
+    "roueD",
+    "roueG",
+    "tourcabine",
+    "tourverriere",
+    "trous",
+    "verriere",
+    "verriere2",
+    "voletD1",
+    "voletD2",
+    "voletG1",
+    "voletG2"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/legacy_migration_f38e6d055cf5ba2af105/Textures/ec9dfbba7a25308fd2e5.png",
+      "sha256": "ec9dfbba7a25308fd2e5ee489b6338e2890860c7a53f0d20497ec08217c90cff",
+      "reason": "Original scalar PBR replaces this source image; review: Main exterior image visibly credits ME262-2008 LH-Clic, unlike mesh author; omit all source images."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/legacy_migration_f38e6d055cf5ba2af105/Textures/ec9dfbba7a25308fd2e5.png",
+      "sha256": "ec9dfbba7a25308fd2e5ee489b6338e2890860c7a53f0d20497ec08217c90cff",
+      "reason": "Original scalar PBR replaces this source image; review: Main exterior image visibly credits ME262-2008 LH-Clic, unlike mesh author; omit all source images."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/fd5d4832d4d102fa19a2/legacy_migration_f38e6d055cf5ba2af105/Textures/cd2fd15ce9ec486c653a.png",
+      "sha256": "cd2fd15ce9ec486c653a4340d8038bcd2d4e8763bf103d09fe36ea3a8dd3653e",
+      "reason": "Original scalar PBR replaces this source image; review: Main exterior image visibly credits ME262-2008 LH-Clic, unlike mesh author; omit all source images."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

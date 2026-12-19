@@ -1,0 +1,341 @@
+MIT License
+
+Copyright (c) 2026 TruthTracks contributors
+
+This grant applies only to original asset_surfaces_blender.py,
+inspect_remaining_jet_geometry_blender.py,
+isolate_typhoon_cockpit_blender.py,
+author_remaining_jets_blender.py,
+create_remaining_jet_specs.py,
+fleet_assets.py, fleet_replay.py,
+blendswap_metadata.py, blendswap_credential.ps1,
+bind_blendswap_metadata.py, publish_blendswap_metadata_checkpoint.py,
+check_duplicate_aircraft_downloads.py, inspect_legacy_jet_batch_blender.py,
+create_legacy_jet_batch_specs.py,
+inspect_jet_canopy_rims_blender.py, solve_jet_canopy_closures.py,
+publish_legacy_jet_checkpoint.py,
+inspect_next_propeller_batch_blender.py, create_next_propeller_batch_specs.py,
+verify_next_propeller_batch_blender.py,
+run_rotor_coaxial_controls.py,
+publish_current_asset_batch.py,
+asset_source_poses.py, prepare_asset_blender.py,
+create_source_pose_control_blender.py, verify_source_pose_control_blender.py,
+run_source_pose_controls.py, ../tests/test_asset_source_poses.py,
+author_historical_review_batch_blender.py, render_historical_review_batch.py,
+flight_geometry.py,
+inspect_historical_motion_blender.py,
+run_historical_propeller_review.py,
+author_ryan_navion_blender.py,
+create_ryan_navion_specs.py,
+inspect_navion_cowl_blender.py,
+verify_navion_material_consolidation_blender.py,
+run_dataset_export.py, run_cache_backend_controls.py,
+create_aero_envelope_control_blender.py,
+../Source/TruthTracks/TruthRotorRotation.h,
+../Source/TruthTracks/TruthRotorRotationTests.cpp,
+audit_fleet_surfaces_blender.py, validate_asset_surfaces_blender.py,
+rebuild_fleet_surface_worker_blender.py, rebuild_fleet_surfaces.py,
+create_fleet_surface_review_unreal.py, run_fleet_surface_native_batch.py,
+run_fleet_surface_captures.py,
+publish_fleet_surface_checkpoint.py,
+freeze_modern_aircraft_blender.py, run_modern_aircraft_review_batch.py,
+fetch_modern_aircraft_evidence.py, author_modern_source_reviews_blender.py,
+render_modern_aircraft_review_batch.py,
+inspect_modern_materials_blender.py,
+create_scalar_channel_control_blender.py, import_scalar_channel_control_unreal.py,
+run_scalar_channel_control.py,
+author_modern_fixed_wing_blender.py,
+create_modern_fixed_wing_specs.py,
+inspect_modern_roundtrip_blender.py,
+annotate_dash8_window_uvs.py,
+inspect_camera_quad_blender.py, author_camera_quad_blender.py,
+create_camera_quad_specs.py, prepare_camera_quad.py,
+run_camera_quad_runtime.py,
+verify_camera_quad_blender.py,
+run_camera_quad_shutter_control.py,
+publish_camera_quad_checkpoint.py,
+source_collections.py, create_adversary_collection.py,
+import_adversary_review_batch_unreal.py,
+publish_adversary_provisional_checkpoint.py,
+fetch_adversary_references.py,
+author_adversary_metric_blender.py, create_adversary_metric_specs.py,
+publish_adversary_metric_checkpoint.py,
+create_adversary_span_specs.py, publish_adversary_span_checkpoint.py,
+aircraft_native_review_sheets.py, publish_collection_runtime_checkpoint.py,
+inspect_held_aircraft_geometry_blender.py,
+author_held_aircraft_repairs_blender.py,
+create_p51_full_cover_geometry.py,
+create_held_aircraft_repair_specs.py,
+inspect_p51_visibility_blender.py,
+inspect_p51_winding_correspondence_blender.py,
+orient_p51_underskin_blender.py,
+motor_dynamics.py, motor_replay.py, multirotor_dynamics.py,
+validate_multirotor_candidate.py, test_motor_clip.cmd,
+Source/TruthTracks/MotorClip.h and its original tests,
+original motor replay modifications in Source/TruthTracks/TruthFleet.cpp
+and Source/TruthTracks/TruthSimulation.h,
+inspect_panko_cruise_blender.py, create_panko_aircraft_specs.py, author_panko_aircraft_batch_blender.py, review_legacy_original_finish_batch.py, reconstruct_legacy_aircraft_batch_blender.py, extract_aircraft_source_notices_blender.py, asset_packs.py, asset_geometry.py, asset_materials.py,
+prepare_asset_blender.py, ingest_blendswap_downloads.py,
+import_prepared_asset_review.py and run_prepared_asset_import_review.py,
+inspect_staged_assets_blender.py, fetch_legacy_blender.py,
+inspect_legacy_asset_blender.py, migrate_legacy_asset_blender.py,
+validate_legacy_asset_migration_blender.py, render_asset_review_blender.py,
+shared_fleet_catalog.py, validate_aircraft_candidate.py,
+run_caravan_integration_batch.py,
+create_jet_batch_recipes.py, prepare_jet_review_batch.py,
+run_jet_preparation_batch.py, import_prepared_asset_batch.py,
+inspect_aircraft_configurations_blender.py,
+asset_boundaries.py, inspect_aircraft_openings_blender.py,
+inspect_cruise_rims_blender.py, author_jet_cruise_blender.py,
+check_jet_cruise_batch.py, run_jet_runtime_batch.py,
+create_propeller_batch_recipes.py, prepare_propeller_batch.py,
+run_propeller_runtime_batch.py, make_fleet_inspection_camera.py,
+publish_propeller_checkpoint.py,
+review_remaining_aircraft_batch.py, aircraft_review_sheets.py,
+fleet_articulations.py, check_rotor_runtime.py,
+create_large_propeller_specs.py, inspect_aircraft_bays_blender.py,
+author_propeller_cruise_blender.py, create_single_propeller_specs.py,
+create_mixed_propeller_specs.py, create_fixed_wing_batch_specs.py,
+inspect_held_geometry_blender.py, inspect_xb35_legacy_geometry.py,
+rotorcraft_dynamics.py, validate_rotorcraft_candidate.py,
+create_r44_batch_specs.py, author_r44_rotors_blender.py, prepare_rotorcraft_batch.py,
+inspect_final_aircraft_geometry_blender.py, create_ka50_batch_specs.py,
+author_ka50_rotors_blender.py, check_prepared_rotor_geometry_blender.py,
+create_super_etendard_specs.py, create_pc7_s510_specs.py, create_mb5_specs.py,
+inspect_xb35_surfaces_blender.py, inspect_xb35_recovery_blender.py,
+author_xb35_recovery_blender.py, create_xb35_specs.py,
+author_da20_me262_geometry_blender.py, create_da20_me262_specs.py,
+author_f19_geometry_blender.py, create_f19_specs.py,
+aircraft_dispositions.py,
+create_he177_specs.py,
+create_vg33_specs.py,
+intake_aircraft_download_batch.py,
+inspect_download_batch.py,
+refresh_aircraft_download_queue.py,
+review_download_batch_sources.py,
+create_download2_light_specs.py,
+create_download2_transport_specs.py,
+inspect_complex_aircraft_blender.py,
+freeze_cycles_aircraft_blender.py, validate_cycles_frozen_review_blender.py,
+modernize_cycles_review_blender.py,
+review_cycles_aircraft_batch.py,
+create_cycles_material_requests.py, bake_material_reconstruction_blender.py,
+create_material_channel_control_blender.py,
+create_cycles_transport_specs.py,
+inspect_cycles_motion_parts_blender.py,
+inspect_p51_rig_legacy.py, author_cycles_light_flight_blender.py,
+inspect_p51_gear_edges_blender.py,
+create_cycles_light_specs.py, prepare_mixed_aircraft_batch.py,
+create_legacy_remaining_specs.py,
+apply_w34_author_texture.py,
+flight_dynamics.py, flight_profiles.py, prepare_fleet.py,
+glider_priors.py, validate_glider_candidate.py, prepare_glider_batch.py,
+author_f16_astir_geometry_blender.py, create_f16_astir_specs.py,
+inspect_pioneer_hss_blender.py, author_pioneer_hss_blender.py,
+create_pioneer_hss_specs.py,
+freeze_internal_aircraft_blender.py, modernize_internal_aircraft_blender.py,
+reconstruct_internal_review_blender.py, inspect_internal_gear_edges_blender.py,
+author_internal_airliner_cruise_blender.py, create_internal_airliner_specs.py,
+diagnose_legacy_geometry_batch_blender.py,
+restore_legacy_uv_batch_blender.py,
+run_flight_geometry_controls.py,
+and their original tests. Downloaded art,
+third-party notices and Unreal Engine
+dependencies retain their separate terms.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Additional MIT-covered files:
+tools/inspect_historical_planforms_blender.py
+tools/summarize_historical_planforms.py
+tools/author_antoinette_blender.py
+tools/create_antoinette_specs.py
+
+Additional MIT-covered files:
+tools/inspect_pending_aircraft_motion_blender.py
+tools/author_pending_rotor_review_blender.py
+tools/render_pending_rotor_review.py
+tools/rotor_geometry.py
+tools/measure_pending_rotor_geometry_blender.py
+tools/audit_backup_aircraft_metadata.py
+tools/blendswap_key_receiver.py
+tests/test_rotor_geometry.py
+
+Additional MIT-covered files:
+tools/inspect_configured_propeller_batch_blender.py
+tools/create_configured_propeller_batch.py
+tools/ground_support_geometry.py
+tools/verify_configured_propellers_blender.py
+tests/test_ground_support_geometry.py
+
+Additional MIT-covered files:
+tools/audit_aircraft_appearance_inputs.py
+
+Additional MIT-covered files:
+tools/create_distance_aircraft_batch.py
+tools/inspect_distance_batch_rotors_blender.py
+tools/run_storage.py
+tools/relocate_run_storage.ps1
+tests/test_run_storage.py
+tools/verify_run_storage_switch.py
+tools/spectral_seakeeping.py
+tests/test_spectral_pressure.py
+tools/validate_spectral_pressure.py
+tests/test_spectral_pressure_validation.py
+tools/spectral_ocean_replay.py
+tests/test_spectral_ocean_replay.py
+tools/ocean_appearance_reference.py
+tools/validate_ocean_appearance.py
+tools/compile_ocean_appearance_shader.py
+tests/test_ocean_appearance.py
+tools/check_spectral_hull_wave_fade.py
+tools/prepare_storm_water_views.py
+tools/run_storm_water_captures.py
+
+Additional MIT-covered original atmosphere tools and tests:
+
+tools/cloud_material.py
+tools/cloud_noise.py
+tools/cloud_reference.py
+tools/cloud_replay.py
+tools/author_cloud_materials.py
+tools/audit_cloud_materials.py
+tools/compile_cloud_shader.py
+tools/validate_cloud_density.py
+tools/build_cloud_settings.cmd
+tools/fog_optics.py
+tests/cloud_settings.cpp
+tests/test_cloud_density.py
+tests/test_cloud_replay.py
+tests/test_fog_optics.py
+
+The native integration and original generated material/noise grants are scoped
+separately in data/assets/atmosphere/original_atmosphere_code.json and
+data/assets/atmosphere/LICENSE. Third-party dependencies, Unreal Engine,
+downloaded art and existing unrelated project content retain their own terms.
+
+Additional MIT-covered original camera precision validation:
+
+tools/camera_render_precision.py
+tests/test_camera_render_precision.py
+Original scale-aware camera transform validation changes in
+tools/validate_image_dataset.py. No Unreal Engine source is included in this grant.
+
+Additional MIT-covered original storm replay validation:
+
+tools/storm_replay.py
+tests/test_storm_replay.py
+Original storm-validation integration changes in tools/validate_image_dataset.py.
+
+Additional MIT-covered original marine scenario hull and mixed-fleet work:
+
+tools/marine_hull_profiles.py
+tests/test_marine_hull_profiles.py
+tests/test_ship_fleet_selection.py
+Original schema3 ship selection, placement-radius, dimension-bound and matching
+validation changes in tools/prepare_fleet.py, tools/fleet_assets.py,
+tools/fleet_replay.py and tests/test_fleet.py; corresponding original integration
+changes in Source/TruthTracks/TruthFleet.cpp, Source/TruthTracks/TruthSimulation.h
+and Source/TruthTracks/TruthUI.cpp. The generated parametric pressure hull is
+original geometry; this grant does not cover or relicense its separately bound
+downloaded visual FBX, source artwork, third-party software, Unreal Engine or
+web references. A proxy is not a manufacturer-calibrated or extracted hull.
+
+tools/prepare_ship_motion_profiles.py and
+tests/test_prepare_ship_motion_profiles.py are also original MIT-covered work.
+
+Additional original MIT-covered ocean-scene and fleet admission work:
+tools/prepare_open_ocean.py
+tests/test_open_ocean_scene.py
+tools/prepare_fleet_camera.py
+tools/shared_marine_catalog.py
+tests/test_marine_proxy_binding.py
+Original marine merge integration in tools/assemble_fleet_asset_catalog.py;
+explicit proxy-loading integration in tools/hydrodynamic_hull.py; visual
+appendage clearance, proxy provenance and scale-aware quadrature integration in
+tools/spectral_seakeeping.py; corresponding independent checks in
+tools/validate_spectral_pressure.py; and location/clip-driven options in
+tools/run_thunderstorm_demo.py. This grant excludes acquired bathymetry and
+downloaded artwork, whose original notices remain separate.
+
+Additional original MIT-covered aircraft scene-clearance work:
+tests/test_aircraft_ocean_altitude.py and the coastal mean-water clearance,
+explicit ASL altitude override and corresponding saved metadata changes in
+tools/prepare_fleet.py. These are bounded simulation scenario checks, not a
+flight-safety, airspace or manufacturer-calibration guarantee.
+
+The new original optical crest-spray actor and portable CPU math/test files
+are separately and narrowly granted under
+Source/TruthTracks/OCEAN_BREAKERS_LICENSE.
+
+Additional original MIT-covered bounded ship preparation parallelism:
+tests/test_spectral_ship_workers.py and the serial route-plan / isolated spawn
+worker integration in tools/prepare_fleet.py and tools/spectral_seakeeping.py.
+
+Additional original MIT-covered independent fleet visual-clearance checks:
+tools/validate_fleet_aircraft_clearance.py
+tests/test_fleet_aircraft_clearance.py
+This grant covers original validation code only, not the separately licensed
+artwork referenced by its catalog, source geographic data or Unreal Engine.
+
+Additional original MIT-covered physical fixed-wing scenario wind work:
+
+tools/flight_wind.py
+tools/flight_wind_replay.py
+tests/test_flight_wind.py
+Source/TruthTracks/TruthAircraftWeather.cpp
+Source/TruthTracks/TruthFleetHistoryReuse.cpp
+Original optional wind initialization, JSBSim property input/readback and
+bounded ground-track controller changes in tools/flight_dynamics.py; the
+corresponding aircraft/CLI/history integration in tools/prepare_fleet.py,
+tools/fleet_replay.py and Source/TruthTracks/TruthFleet.cpp. This grant covers
+our original implementation only; it does not relicense external JSBSim,
+Unreal Engine, downloaded aircraft art, or cited scientific publications.
+
+Additional original MIT-covered coastal mesh validation:
+
+tools/validate_coastal_geometry.py
+tests/test_coastal_geometry_validation.py
+This covers original data parsing, numerical reference and validation code;
+it does not include or relicense Unreal Engine implementation or scene data.
+
+Additional original MIT-covered mesh-footprint ocean rendering validation:
+tools/ocean_geometry_lod.py
+tests/test_ocean_geometry_lod.py
+Original geometry-LOD validation changes in tools/spectral_ocean_replay.py,
+tests/test_spectral_ocean_replay.py and coastal capture options in
+tools/run_dataset_export.py. This grant does not cover Unreal Engine.
+
+Additional original MIT-covered immutable ship-history reuse work:
+tools/fleet_ship_cache.py
+tools/compose_cached_fleet.py
+tests/test_fleet_ship_cache.py
+Source/TruthTracks/TruthFleetHistoryReuse.cpp
+This grants original implementation only, not referenced artwork, geographic
+data, historical third-party software or Unreal Engine.
+
+Additional original MIT-covered replay and coastal rendering changes:
+tools/fleet_history_reuse_replay.py
+tests/test_fleet_history_reuse_replay.py
+Original replay-check integration in tools/validate_image_dataset.py; the
+optional coastal refinement branch in Source/TruthTracks/AdaptiveLakeMesh.h;
+original coastal spacing, mesh export and provenance changes in
+Source/TruthTracks/TruthCoastalDetail.cpp, Source/TruthTracks/TruthWater.cpp,
+Source/TruthTracks/TruthSpectralOcean.cpp and the corresponding declarations
+in Source/TruthTracks/TruthSimulation.h. No Unreal Engine source is granted.

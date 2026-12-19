@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_F19a",
+      "title": "Folcke Wulf F 19 Ente",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        14,
+        15,
+        16
+      ],
+      "dimensions": {
+        "width": 14.0,
+        "length": 10.53
+      },
+      "reference": "https://adl-luftfahrthistorik.de/dok/focke-wulf-f-19-ente-entenflugzeug.pdf ; archival research p17, F19a main14m/canard5.2m/length10.53m, areas29.5+6.2m2, mass1650kg, total162kW, cruise128km/h. Footnote explicitly corrects erroneous early10m span using DVL measurements. NACA AC132 drawing inspected for arrangement, not its erroneous10m span.",
+      "rotors": [
+        {
+          "role": "LeftPropeller",
+          "objects": [
+            "Left Prop",
+            "Left Spinner"
+          ],
+          "pivot": [
+            0.3691415786743164,
+            -2.0374483141038207,
+            -0.43201106786727905
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1700,
+          "pivot_basis": "Translated source spinner radial center and blade axial midpoint. Radius1.225m from archival p15. 1700RPM uncoupled visual assumption."
+        },
+        {
+          "role": "RightPropeller",
+          "objects": [
+            "Right Prop",
+            "Right Spinner"
+          ],
+          "pivot": [
+            0.3691415786743164,
+            2.0374499867478804,
+            -0.43201106786727905
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1700,
+          "pivot_basis": "Translated source spinner radial center and blade axial midpoint. Radius1.225m from archival p15. 1700RPM uncoupled visual assumption."
+        }
+      ],
+      "paint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "accent": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png",
+        "texture.png.001"
+      ],
+      "texture_credit": "Exterior atlas inspected: Focke Wulf F19,2012 BARANGER Emmanuel; D-1960 markings. Both legacy image names resolve to the same reviewed atlas.",
+      "rights_basis": "Independent named-author archive grant for selected meshes and reviewed BARANGER exterior atlas. Detailed instrument layers excluded, remaining images omitted.",
+      "display_name": "Focke-Wulf F19a Ente (corrected span, experimental motion)",
+      "configuration": "Fixed landing gear retained. Two exposed propellers. Corrected14m main span and5.2m foreplane; no canard-specific stall/engine-out model.",
+      "prior": {
+        "mass": 1650,
+        "area": 35.7,
+        "power": 162000,
+        "speed": 35.55,
+        "envelope": [
+          28,
+          39
+        ],
+        "controller": "coordinated_energy_v4"
+      }
+    }
+  ],
+  "held": []
+}

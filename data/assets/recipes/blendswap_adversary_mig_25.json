@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Adversary_Mig_25",
+  "title": "MiG-25 family span-scaled proxy (experimental cruise)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "runtime_admission_allowed": true,
+  "source": {
+    "file": "Saved/AssetReview/modern_source_review/988636c943f8b2e2852d/frozen.blend",
+    "sha256": "2c5a532174a02116d171765eddf16a71e8a8309595f0d9dc6e27c2c69e216cca"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/988636c943f8b2e2852d/source.blend",
+    "sha256": "988636c943f8b2e2852d07ee80c601d21fa34275019c2538849d3feaa8b0a7f7",
+    "bytes": 4388244,
+    "archive_entry": "lo-poly Adversary aircraft.blend"
+  },
+  "source_collection": {
+    "id": "AdversaryAircraftPack",
+    "member_key": "Mig_25"
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Ishmael",
+    "source_url": "https://blendswap.com/blend/31098",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/adversary_page.html",
+        "sha256": "badee27a29afcc8a037d62ec559ae0570300b2a6040345055e760186678c3a9b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+        "sha256": "4775aaabf2559dbe51fd349b73396c96b88b0e79103ee24c74ec77f6045c90a0"
+      },
+      {
+        "file": "Saved/AssetReview/adversary_evidence/mig25_estonian_080ddffbf73e1464.html",
+        "sha256": "080ddffbf73e1464be9d34ccd0a7bb3eb97b9951f9dbf1f4256268b3ea97c709"
+      },
+      {
+        "file": "data/assets/rights_reviews/adversary_Mig_25_span.json",
+        "sha256": "6da3b4c7b5bdd465ed4ac3926e13201f1d4555f843430350352b111d406e0dc3"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific current Ishmael CC0 source-member mesh/scalar grant. Primary wing span anchors physical scale. Overall length and exact variant are explicitly unverified; no source bitmap or script retained."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 14.01
+    },
+    "origin": "bounds_center",
+    "dimension_tolerance_fraction": 0.01,
+    "dimension_basis": "https://www.lennundusmuuseum.ee/en/gallery/fighters/mig-25/ : family reference span only. Estonian Aviation Museum reference lists span14.01m and length19.75m. Its length conflicts with the simplified source envelope and other published variant/probe totals. Only span is accepted; the source is not certified as the displayed variant."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Mig_25"
+      ]
+    }
+  ],
+  "materials": {
+    "black.003": {
+      "base_color": [
+        0.010021704249083996,
+        0.010021704249083996,
+        0.010021704249083996
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "dark_gray.003": {
+      "base_color": [
+        0.12370995432138443,
+        0.12370995432138443,
+        0.12370995432138443
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "glass.003": {
+      "base_color": [
+        0.012,
+        0.025,
+        0.04
+      ],
+      "metallic": 0.15,
+      "roughness": 0.14,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "red.002": {
+      "base_color": [
+        0.015,
+        0.018,
+        0.02
+      ],
+      "metallic": 0.1,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "tan": {
+      "base_color": [
+        0.34,
+        0.36,
+        0.39
+      ],
+      "metallic": 0.35,
+      "roughness": 0.4,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "changes": [
+    "Source mesh topology,UV bindings,sharp-edge flags and proportions retained; uniform SI scale anchored only to the documented wing span.",
+    "Source render-surface policy corrects closed-shell winding and renders thin/open sheets from both sides; no opacity reduction.",
+    "Original neutral grey scalar coating with dark opaque canopy/intake approximation; no raster textures,marks,publisher scripts or cockpit detail."
+  ],
+  "configuration": "Airborne fixed-exterior distant-view family approximation. Primary span scale only; overall length and precise subtype remain unverified.",
+  "quality": {
+    "physical_span_verified": true,
+    "overall_length_verified": false,
+    "exact_variant_verified": false,
+    "use_scope": "distant_view_family_proxy"
+  }
+}

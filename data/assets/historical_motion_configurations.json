@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "AntoinetteIV",
+      "source": {
+        "file": "Saved/AssetReview/historical_review/AntoinetteIV/review.blend",
+        "sha256": "cc31172eec3c1f4af7de7fddb93e19390ba7d6dfed0b68a0239d3c621efa5a30"
+      },
+      "forward_axis_candidate": "-X",
+      "up_axis_candidate": "+Z",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice1",
+            "helice2"
+          ],
+          "pivot_source": [
+            -5.406823754310608,
+            -5.122274160385132e-08,
+            0.30944594740867615
+          ],
+          "axis_source": [
+            -1,
+            0,
+            0
+          ],
+          "basis": "Both source pieces share transverse geometric centre. Isolated views show paddle blades and inner structure of one assembly,not alternative blur disks.",
+          "spin_rpm": null,
+          "handedness_verified": false,
+          "mechanical_axis_verified": false
+        }
+      ],
+      "static_internal_fans": [],
+      "metric_scale_verified": false,
+      "runtime_admission_allowed": false
+    },
+    {
+      "id": "Libelle",
+      "source": {
+        "file": "Saved/AssetReview/historical_review/Libelle/review.blend",
+        "sha256": "bdfbb02daedc4e20eb417fc34c2302db767dc02da19ba3b97945b6f0b377c5b3"
+      },
+      "forward_axis_candidate": "-X",
+      "up_axis_candidate": "+Z",
+      "rotors": [],
+      "static_internal_fans": [],
+      "metric_scale_verified": false,
+      "runtime_admission_allowed": false
+    },
+    {
+      "id": "HSP75",
+      "source": {
+        "file": "Saved/AssetReview/historical_review/HSP75/review.blend",
+        "sha256": "ffa7a5df8d46f9b5a03a6ae132add85802b1f39be8c4e28d19d1f0e8efa4f5fe"
+      },
+      "forward_axis_candidate": "-X",
+      "up_axis_candidate": "+Z",
+      "rotors": [
+        {
+          "role": "CoaxialPropeller1",
+          "objects": [
+            "helice1",
+            "bol1"
+          ],
+          "pivot_source": [
+            4.747657060623169,
+            2.9010040125332454e-05,
+            0.6160007470658637
+          ],
+          "axis_source": [
+            -1,
+            0,
+            0
+          ],
+          "basis": "Shared source-X line from rear spinner circular cross-sections. Front spinner collar is displaced0.3293mm in source coordinates and fails the strict multi-ring centre check; retained as source-shape uncertainty,not a weakened tolerance.",
+          "spin_rpm": null,
+          "handedness_verified": false,
+          "mechanical_axis_verified": false
+        },
+        {
+          "role": "CoaxialPropeller2",
+          "objects": [
+            "helice2",
+            "bol2"
+          ],
+          "pivot_source": [
+            5.507956504821777,
+            2.9010040125332454e-05,
+            0.6160007470658637
+          ],
+          "axis_source": [
+            -1,
+            0,
+            0
+          ],
+          "basis": "Shared source-X line from rear spinner circular cross-sections. Front spinner collar is displaced0.3293mm in source coordinates and fails the strict multi-ring centre check; retained as source-shape uncertainty,not a weakened tolerance.",
+          "spin_rpm": null,
+          "handedness_verified": false,
+          "mechanical_axis_verified": false
+        }
+      ],
+      "static_internal_fans": [],
+      "metric_scale_verified": false,
+      "runtime_admission_allowed": false
+    },
+    {
+      "id": "MewGull",
+      "source": {
+        "file": "Saved/AssetReview/historical_review/MewGull/review.blend",
+        "sha256": "6572055a00bba5677c74aef80bdcd25f3baa6c832c8e7892ccb9ccb300b2bc43"
+      },
+      "forward_axis_candidate": "-X",
+      "up_axis_candidate": "+Z",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot_source": [
+            -2.475391387939453,
+            -7.185446432919253e-08,
+            0.14749300242422006
+          ],
+          "axis_source": [
+            -1,
+            0,
+            0
+          ],
+          "basis": "Spinner-ring transverse centre; exact source E3H title versus early-family geometry remains unresolved.",
+          "spin_rpm": null,
+          "handedness_verified": false,
+          "mechanical_axis_verified": false
+        }
+      ],
+      "static_internal_fans": [],
+      "metric_scale_verified": false,
+      "runtime_admission_allowed": false
+    },
+    {
+      "id": "BV170",
+      "source": {
+        "file": "Saved/AssetReview/historical_review/BV170/review.blend",
+        "sha256": "0f78ba9ef24bf06a284a04c385b78352df26805bbaad1d7c64d1e9964beb5d85"
+      },
+      "forward_axis_candidate": "-X",
+      "up_axis_candidate": "+Z",
+      "rotors": [
+        {
+          "role": "SourcePropellerC",
+          "objects": [
+            "heliceC",
+            "bolC"
+          ],
+          "pivot_source": [
+            -6.67581033706665,
+            4.246624927359603e-07,
+            0.6811945140757367
+          ],
+          "axis_source": [
+            -1,
+            0,
+            0
+          ],
+          "basis": "Spinner-ring transverse centre. The inspected source centre assembly has four visible blades; historical proposed blade count/configuration remains unverified.",
+          "spin_rpm": null,
+          "handedness_verified": false,
+          "mechanical_axis_verified": false
+        },
+        {
+          "role": "SourcePropellerD",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot_source": [
+            -6.67581033706665,
+            7.343005532713844,
+            0.6811944672781927
+          ],
+          "axis_source": [
+            -1,
+            0,
+            0
+          ],
+          "basis": "Spinner-ring transverse centre. The inspected source centre assembly has four visible blades; historical proposed blade count/configuration remains unverified.",
+          "spin_rpm": null,
+          "handedness_verified": false,
+          "mechanical_axis_verified": false
+        },
+        {
+          "role": "SourcePropellerG",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot_source": [
+            -6.67581033706665,
+            -7.342669410258785,
+            0.6811946262581614
+          ],
+          "axis_source": [
+            -1,
+            0,
+            0
+          ],
+          "basis": "Spinner-ring transverse centre. The inspected source centre assembly has four visible blades; historical proposed blade count/configuration remains unverified.",
+          "spin_rpm": null,
+          "handedness_verified": false,
+          "mechanical_axis_verified": false
+        }
+      ],
+      "static_internal_fans": [],
+      "metric_scale_verified": false,
+      "runtime_admission_allowed": false
+    },
+    {
+      "id": "Campini",
+      "source": {
+        "file": "Saved/AssetReview/historical_review/Campini/review.blend",
+        "sha256": "873787ea51e3b06d096aab6701cac0cad8c7091484b939b9c77fc3337c7f1888"
+      },
+      "forward_axis_candidate": "-X",
+      "up_axis_candidate": "+Z",
+      "rotors": [],
+      "static_internal_fans": [
+        "helice"
+      ],
+      "metric_scale_verified": false,
+      "runtime_admission_allowed": false
+    },
+    {
+      "id": "P1101",
+      "source": {
+        "file": "Saved/AssetReview/historical_review/P1101/review.blend",
+        "sha256": "0c08bbaa56df30fc507899909d87649555ecc2a7ee91e6cb2332bda0dfbc7536"
+      },
+      "forward_axis_candidate": "-X",
+      "up_axis_candidate": "+Z",
+      "rotors": [],
+      "static_internal_fans": [
+        "helice1",
+        "helice2"
+      ],
+      "metric_scale_verified": false,
+      "runtime_admission_allowed": false
+    }
+  ],
+  "scope": "Reviewed geometric motion-component candidates in source coordinates only. No SI scale,RPM,handedness,mechanical/CAD or operational acceptance. Internal jet fans retained static. Not a runtime registry."
+}

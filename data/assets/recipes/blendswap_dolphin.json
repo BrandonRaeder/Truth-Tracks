@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Dolphin",
+  "title": "Douglas Dolphin (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/legacy_migration_6cfe93e42794e38be7a4/derived.blend",
+    "sha256": "7e7db552a3707f2762db2e4f05c231b12a5f90dead548f67ecf482f3e5ebba8f"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/extracted/Douglas-Dolphin/dolphin.blend",
+    "bytes": 32934532,
+    "archive_entry": "Douglas-Dolphin/dolphin.blend",
+    "sha256": "6cfe93e42794e38be7a4af6df8a9aacdde2b2cf1aaa4b2f3c4f9923a277e4447"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "source_url": "http://www.blendswap.com/blends/view/70788",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "7c9c490242ec008c4851993bf8e379a242fe9429701663b69659c9d6c965b1f1"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/extracted/Douglas-Dolphin/Read-Me.txt",
+        "sha256": "fb47eca78df61227de4bc9039ef5b417af48d72dcc4db52599bb1f229983cd2f"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_dolphin.json",
+        "sha256": "ed603e26a577ee971f6670fc375957e416e5ba295624992b3531f727321cac86"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC-BY-3.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 18.288,
+      "length": 13.792200000000001
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/r/rd-4-dolphin.html ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "axeA",
+        "axeD",
+        "axeDB",
+        "axeDH",
+        "axeG",
+        "axeGB",
+        "axeGH",
+        "caches",
+        "centre",
+        "centre.001",
+        "cloison",
+        "coque",
+        "derive",
+        "direction",
+        "flotteurs",
+        "fuseaux",
+        "fuselage",
+        "interieur",
+        "intporte",
+        "inttour",
+        "intvitres",
+        "planchet",
+        "planmoteurs",
+        "porte",
+        "portecabineL",
+        "portecabineR",
+        "portenoze",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "supports",
+        "trous",
+        "vitrecabineL",
+        "vitrecabineR",
+        "vitres",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "RotorLeft",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -4.25662088394165,
+        -1.4140005111694336,
+        1.2749996185302734
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "RotorRight",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -4.25662088394165,
+        1.4139999747276306,
+        1.2749996185302734
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/b48dddc521cd9679592e/legacy_migration_6cfe93e42794e38be7a4/Textures/0c9dcc6114ed363b800c.png",
+        "sha256": "0c9dcc6114ed363b800c7133e59c9f01350487b815e8df620249c76d1dc1ab2e"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_13": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_15": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Source pose for scale validation before static cruise authoring; original flight configuration and retraction mechanics not yet accepted.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

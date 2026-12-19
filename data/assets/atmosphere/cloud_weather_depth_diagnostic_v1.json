@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "material": {
+    "path": "/Game/Materials/Diagnostics/M_TruthCloudWeatherDepthV1.M_TruthCloudWeatherDepthV1",
+    "file": "Content/Materials/Diagnostics/M_TruthCloudWeatherDepthV1.uasset",
+    "bytes": 29646,
+    "sha256": "2dfbe77e1dd39656a4f5c70eabe5d1d29779c5c1e85f428c55989a793a87ba6c"
+  },
+  "textures": {
+    "CloudShapeNoise128": {
+      "path": "/Game/Materials/Textures/T_TruthCloudShape128.T_TruthCloudShape128",
+      "file": "Content/Materials/Textures/T_TruthCloudShape128.uasset",
+      "bytes": 6418670,
+      "sha256": "724106ca6c5153b0cde05e818d6083c7a90b7cbdc6d0eb2b06e0b3372a768fbb",
+      "dimensions": [
+        128,
+        128,
+        128
+      ],
+      "mip_count": 8,
+      "pixel_format": "PF_B8G8R8A8",
+      "srgb": false,
+      "address": "wrap",
+      "filter": "trilinear",
+      "gpu_bytes_with_mips": 9586980
+    },
+    "CloudErosionNoise32": {
+      "path": "/Game/Materials/Textures/T_TruthCloudErosion32.T_TruthCloudErosion32",
+      "file": "Content/Materials/Textures/T_TruthCloudErosion32.uasset",
+      "bytes": 121783,
+      "sha256": "e2dcf75d93eb5a701f6c87a075430a64152f530b156381641ab126f59d1cdd5f",
+      "dimensions": [
+        32,
+        32,
+        32
+      ],
+      "mip_count": 6,
+      "pixel_format": "PF_B8G8R8A8",
+      "srgb": false,
+      "address": "wrap",
+      "filter": "trilinear",
+      "gpu_bytes_with_mips": 149796
+    }
+  },
+  "fog_probe": {
+    "path": "/Game/Materials/M_TruthFogProbeUnlit.M_TruthFogProbeUnlit",
+    "file": "Content/Materials/M_TruthFogProbeUnlit.uasset",
+    "bytes": 5090,
+    "sha256": "10b8bd017f60847d64bad589042bb45927d96ec753513db455b5421e4b2a1421"
+  },
+  "defaults": {
+    "CloudCoverage": 0.55,
+    "CloudType": 1.0,
+    "CloudExtinctionPerM": 0.02,
+    "CloudBaseM": 1500.0,
+    "CloudThicknessM": 1800.0,
+    "CloudCirrusCoverage": 0.15,
+    "CloudCirrusBaseM": 8000.0,
+    "CloudCirrusThicknessM": 1200.0,
+    "CloudSamplingFilterStepM": 78.125,
+    "CloudWeatherDepthMode": 0.0,
+    "CloudWeatherDepthEast": 0.0,
+    "CloudWeatherDepthNorth": 0.0
+  },
+  "phase_periods_m": {
+    "CloudWeatherPhase": 32768.0,
+    "CloudShapePhase": 4096.0,
+    "CloudErosionPhase": 512.0
+  },
+  "storm_vector_defaults": {
+    "StormLightningPositionENU": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "StormLightningEmission": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "advanced": {
+    "const_phase_g": 0.65,
+    "const_phase_g2": -0.2,
+    "const_phase_blend": 0.2,
+    "per_sample_phase_evaluation": false,
+    "multi_scattering_approximation_octave_count": 1,
+    "const_multi_scattering_contribution": 0.5,
+    "const_multi_scattering_occlusion": 0.5,
+    "const_multi_scattering_eccentricity": 0.5,
+    "ground_contribution": true,
+    "gray_scale_material": true,
+    "ray_march_volume_shadow": true,
+    "clamp_multi_scattering_contribution": true
+  },
+  "total_gpu_noise_bytes_with_mips": 9736776,
+  "source_sha256": {
+    "tools/cloud_material.py": "5166f95402665f135911f9e139b7471f3a30acfc4a30f9197896cf5ec1f0d32e",
+    "tools/cloud_noise.py": "a7acd1c4adcf0cd044963d5fbfb07191234957efccc00debe18a75c34b1c3534",
+    "tools/cloud_reference.py": "c95d4f3e9e20f61d79909e68b11253280c7cd3b1a339ecfd2a21186973689611",
+    "tools/author_cloud_materials.py": "fd88338ec7156a7d5c2f7285072008158f7c0c2a392c75e30cf1aaf375346cd2",
+    "tools/audit_cloud_materials.py": "e1bbcfd679887553ea76fa3593fd2e25c8cbde2f4da3ecea4730d2afa3d9603a",
+    "Plugins/TruthAtmosphere/Shaders/TruthCloudDensity.ush": "431df00d5d59cdf61fd94b4278cda205924698311fcc40c6ebeadf93c4cbcc3f",
+    "Plugins/TruthAtmosphere/TruthAtmosphere.uplugin": "01db8c76205600ba1f2952f0b3cd39020062a49ca80af8228be820c4f4d5fe35",
+    "Plugins/TruthAtmosphere/Source/TruthAtmosphere/TruthAtmosphere.Build.cs": "019008739188ac0657d3f836ff88a67783f126397b61fdd391c0f346942fdad8",
+    "Plugins/TruthAtmosphere/Source/TruthAtmosphere/Public/TruthCloudNoiseLibrary.h": "9f3b5ee44d8c575637ef7e7a2c93753388ca2f2b5eec67a1f1f129a917853eaa",
+    "Plugins/TruthAtmosphere/Source/TruthAtmosphere/Private/TruthAtmosphereModule.cpp": "e0b9e7984fd0745a16ad97a518fd3a8b4e6e5502648cd50f284f2d377d1c69d7",
+    "Plugins/TruthAtmosphere/Source/TruthAtmosphere/Private/TruthCloudNoiseLibrary.cpp": "da5200f6f00ec53d4a118ce6ce7be2eb981c8b4508f8a32d50ccdcc698055c45",
+    "Plugins/TruthAtmosphere/Shaders/TruthCloudSamplingV1.ush": "c098a386852558c2b920b1436d67761b120b54c48f061aacdf2a90ec57249512",
+    "Plugins/TruthAtmosphere/Shaders/TruthCloudWeatherDepthV1.ush": "34537342f0c6086e8c7777b07316cfeb157e6867833a1e0746bc0e0c81ad14e5",
+    "tmp/cumulus_weather_depth_v1/contract.py": "6340323df3240d623419dc22b6b09ce2c37751a875d657e61a7d9203bfb61287",
+    "tmp/cumulus_weather_depth_v1/author_material.py": "5ccac1690d46768fa1843a2cb539cc8f347845ce394de8f6336aa8c0bee1a97c",
+    "tmp/cumulus_weather_depth_v1/audit_material.py": "66f430f90867ebb972980f614420c5e056af346bcf65681d92033872ee01cc64"
+  },
+  "noise_generation": {
+    "passed": true,
+    "algorithm": "original_periodic_gradient_cellular_v1",
+    "seed": 64013,
+    "textures": {
+      "CloudShapeNoise128": {
+        "raw_file": "Saved/Diagnostics/cloud_noise/shape128.bgra",
+        "dimensions": [
+          128,
+          128,
+          128
+        ],
+        "bytes": 8388608,
+        "sha256": "1366ee7c93d6badfe78a355ceaa81e7fa5fc15d71667e84c1704934c6ee05b60",
+        "gpu_bytes_with_mips": 9586980,
+        "rgba_channel_mean": [
+          0.5180559102226706,
+          0.5576733308679918,
+          0.5576697891833735,
+          0.5575988937826718
+        ]
+      },
+      "CloudErosionNoise32": {
+        "raw_file": "Saved/Diagnostics/cloud_noise/erosion32.bgra",
+        "dimensions": [
+          32,
+          32,
+          32
+        ],
+        "bytes": 131072,
+        "sha256": "205d6e33078f715bbdf98ac8891509121f87926f1e233d7127e26e1106d64bae",
+        "gpu_bytes_with_mips": 149796,
+        "rgba_channel_mean": [
+          0.5527549594056372,
+          0.5583821614583333,
+          0.5584455901501225,
+          0.5583821614583333
+        ]
+      }
+    },
+    "total_gpu_bytes_with_mips": 9736776,
+    "source_license": "MIT",
+    "source_imagery": false,
+    "scope": "Deterministic original noise cache generation; not rendered cloud or meteorological validation."
+  },
+  "contract": {
+    "height": "CloudSampleAttribute.Altitude centimetres ASL",
+    "noise_coordinates": "WorldPosition east,-south,up metres plus normalized geographic/seed/advection phase",
+    "extinction_unit": "inverse metres",
+    "type_ids": {
+      "off": 0,
+      "cumulus": 1,
+      "stratus": 2,
+      "storm": 3,
+      "cirrus": 4
+    },
+    "volume_noise_filter": "diagnostic_fixed_primary78p125m_v1",
+    "filter_scope": "Explicit trilinear mip selection from camera distance, actual view size/tan-half-FOV and native cloud-pass configured nominal primary/shadow spacing. Not exact filtered nonlinear density or exact depth-clipped/capped interval integration. No derivatives or new native scenario uniforms.",
+    "storm_emission": "Optional original density-weighted localized emission field, defaultoff. Position/radius in localENUmetres; RGB engine emission per metre bounded0..2000, radius0..10000m. Prescribed flash-scattering appearance, not a solved light source or calibrated lightning radiometry. No extinction/noise/profile/advection change.",
+    "type4": "main base/thickness contains cirrus; optional upper deck suppressed",
+    "upper_layer": "types1..3 optional upper cirrus in same material/component",
+    "time": "No shader Time, wall-clock, history, frame random or per-scene noise texture allocation",
+    "weather_depth_scope": "Nonphysical diagnostic height shear of the broad weather domain; original per-height weather/coverage marginals preserved, final extinction/opacity/shadows NOTpreserved."
+  },
+  "scope": "Saved graph, texture dimensions/format/mip budget and source/package provenance only. Actual below/inside/above rendering, replay, shadows and performance require native captures. Procedural optical cloud density and multiple-scattering approximation; no weather forecast or calibrated cloud microphysics.",
+  "sampling_diagnostic": {
+    "version": 1,
+    "model": "fixed_primary_filter_sampling_v1",
+    "filter_step_m": 78.125
+  },
+  "weather_depth_diagnostic": {
+    "version": 1,
+    "model": "altitude_sheared_weather_domain_v1",
+    "shear_east_north_m_per_m": [
+      1.5,
+      0.75
+    ],
+    "height_anchor": "main_cloud_base_asl_m"
+  }
+}

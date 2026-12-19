@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Ar234",
+  "title": "Arado AR 234",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/legacy_migration_bb1d05149ca37199f426/derived.blend",
+    "sha256": "8a00b533bfba78b080f85e42eec440e319d5a494ef6b449414e96f4ce09d9fb7"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/extracted/AR-234/ar234-complet.blend",
+    "bytes": 7410328,
+    "archive_entry": "AR-234/ar234-complet.blend",
+    "sha256": "bb1d05149ca37199f426f616693f3295b70d8b0e23e98a7cd3251fcbc20353c9"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66520",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/extracted/AR-234/Read-Me.txt",
+        "sha256": "d148ac225af1e51e6df557b7202c8ac347337e63053fd5a7a1fb7463b183d064"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "d791d68122f6e51b3cd270303b4977a76ed23fc0c28dd20dd534bab3d7eff14a"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_ar234.json",
+        "sha256": "943a096fa9a34f83bfe3db33e6af3eba05c790c7067752ed5660462237c20e69"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0 source grant selected; retained GPL notice and omitted texture decisions in asset review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 14.4
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://airandspace.si.edu/collection-objects/arado-ar-234-b-2-blitz-lightning/nasm_A19600312000"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "antenne",
+        "articuleD1",
+        "articuleD2",
+        "articuleG1",
+        "articuleG2",
+        "axeA1",
+        "axeA2",
+        "axeD",
+        "axeD1",
+        "axeG",
+        "axeG1",
+        "cables",
+        "canopy",
+        "canopytrans",
+        "centremoteurD",
+        "centremoteurG",
+        "derive",
+        "fuselage",
+        "gouverne",
+        "heliceD1",
+        "heliceD2",
+        "heliceG1",
+        "heliceG2",
+        "moteurD",
+        "moteurG",
+        "pate",
+        "periscope",
+        "pitot",
+        "porteAD",
+        "porteAG",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "tourverriere",
+        "trous",
+        "verriere",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/legacy_migration_bb1d05149ca37199f426/Textures/f325b2bffc83ad0c9fee.png",
+        "sha256": "f325b2bffc83ad0c9feed9af09b86a46a19d74f23c885e8c074e84c786b00d8c"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        0.547091007232666,
+        0.5656239986419678,
+        0.5959810018539429
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    }
+  },
+  "object_material_overrides": {},
+  "configuration": "Source saved pose: landing gear down. Geometry preparation only; retractable gear/cruise configuration is not yet accepted.",
+  "changes": [
+    "Selected exterior/basic cabin meshes and uniform SI normalization.",
+    "Source livery retained; explicit appearance-prior PBR conversion."
+  ]
+}

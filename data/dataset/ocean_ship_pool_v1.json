@@ -1,0 +1,35 @@
+{
+ "schema": "truthtracks_ocean_ship_pool_v1",
+ "note": "Ocean dataset hull pool. base_models: the 17 hulls of the v1 test batch; enabled_new_models: catalogue hulls added after their fleet / seakeeping checks passed (the index records ship_model_pool_size per clip).",
+ "base_models": [
+  "Workboat",
+  "CargoShip",
+  "Ship_ChrisCraft1969",
+  "Ship_NimitzAlexdark",
+  "Ship_NewPlayerBoat",
+  "Ship_Bismarck",
+  "Ship_Roussen",
+  "Ship_Kursk",
+  "Ship_Motoryacht",
+  "Ship_RowBoat",
+  "Ship_Yamato",
+  "Ship_CargoLoopo",
+  "Ship_Sundew",
+  "Ship_Swiftboat",
+  "Ship_Tartane",
+  "Ship_Yacht",
+  "Ship_NimitzKarlabs"
+ ],
+ "enabled_new_models": [
+  "CommercialTanker",
+  "CommercialContainerShip",
+  "CommercialBulkCarrier",
+  "CommercialTug",
+  "CommercialCoaster",
+  "CommercialBarge",
+  "CommercialTrawler",
+  "CommercialSupplyVessel",
+  "CommercialRHIB"
+ ],
+ "enabled_note": "procedural commercial fleet v1 (tools/prepare_commercial_fleet_v1.py, MIT): enabled 2026-11-07 after spectral-pressure fleet prep per hull, a 9-ship Unreal render and the fleet tests (36 passed, 190 subtests)"
+}

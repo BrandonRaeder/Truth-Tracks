@@ -1,0 +1,1912 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "BlendSwap_Caravan_Longbody",
+      "display_name": "Caravan family, long fuselage (experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Caravan_Longbody/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/caravan_longbody_prior_v1.json",
+      "flight_validation": "reports/caravan_flight_prior_validation.json",
+      "propeller_rpm": 1900
+    },
+    {
+      "id": "BlendSwap_AlphaJet_Cruise",
+      "display_name": "AlphaJet (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_AlphaJet_Cruise/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/alphajet_cruise_prior_v1.json",
+      "flight_validation": "reports/alphajet_cruise_prior_v1_validation.json"
+    },
+    {
+      "id": "BlendSwap_Ar234_Cruise",
+      "display_name": "Ar234 (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Ar234_Cruise/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/ar234_cruise_prior_v1.json",
+      "flight_validation": "reports/ar234_cruise_prior_v1_validation.json"
+    },
+    {
+      "id": "BlendSwap_Mirage2000_Cruise",
+      "display_name": "Mirage2000 (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Mirage2000_Cruise/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/mirage2000_cruise_prior_v1.json",
+      "flight_validation": "reports/mirage2000_cruise_prior_v1_validation.json"
+    },
+    {
+      "id": "BlendSwap_Falcon50_Cruise",
+      "display_name": "Falcon50 (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Falcon50_Cruise/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/falcon50_cruise_prior_v1.json",
+      "flight_validation": "reports/falcon50_cruise_prior_v1_validation.json"
+    },
+    {
+      "id": "BlendSwap_APM20",
+      "display_name": "APM 20 \"Lionceau\" (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_APM20/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/apm20_cruise_prior_v1.json",
+      "flight_validation": "reports/apm20_cruise_prior_v1_validation.json",
+      "propeller_rpm": 2300
+    },
+    {
+      "id": "BlendSwap_Ju87",
+      "display_name": "Junkers Ju 87 \"Stuka\" (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Ju87/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/ju87_cruise_prior_v1.json",
+      "flight_validation": "reports/ju87_cruise_prior_v1_validation.json",
+      "propeller_rpm": 2000
+    },
+    {
+      "id": "BlendSwap_S6B",
+      "display_name": "Supermarine S 6B (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_S6B/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/s6b_cruise_prior_v1.json",
+      "flight_validation": "reports/s6b_cruise_prior_v1_validation.json",
+      "propeller_rpm": 2200
+    },
+    {
+      "id": "BlendSwap_Nieuport11",
+      "display_name": "Nieuport 11 \"B\u00e9b\u00e9\" (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Nieuport11/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/nieuport11_cruise_prior_v1.json",
+      "flight_validation": "reports/nieuport11_cruise_prior_v1_validation.json",
+      "propeller_rpm": 1200
+    },
+    {
+      "id": "BlendSwap_GeeBeeR1",
+      "display_name": "Gee Bee R1 (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_GeeBeeR1/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/geebeer1_cruise_prior_v1.json",
+      "flight_validation": "reports/geebeer1_cruise_prior_v1_validation.json",
+      "propeller_rpm": 2200
+    },
+    {
+      "id": "BlendSwap_MC72",
+      "display_name": "Macchi Castoldi M.C. 72 (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_MC72/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/mc72_cruise_prior_v1.json",
+      "flight_validation": "reports/mc72_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RotorRear": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        },
+        "RotorFront": {
+          "spin_rpm": -1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Boeing247",
+      "display_name": "Boeing 247 / 247A (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Boeing247/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/boeing247_cruise_prior_v1.json",
+      "flight_validation": "reports/boeing247_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RotorLeft": {
+          "spin_rpm": 2100,
+          "phase_rad": 0
+        },
+        "RotorRight": {
+          "spin_rpm": 2100,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_H4",
+      "display_name": "Hughes H4 Hercules (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_H4/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/h4_cruise_prior_v1.json",
+      "flight_validation": "reports/h4_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Rotor1": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Rotor2": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Rotor3": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Rotor4": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Rotor5": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Rotor6": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Rotor7": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Rotor8": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Dolphin",
+      "display_name": "Douglas Dolphin (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Dolphin/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/dolphin_cruise_prior_v1.json",
+      "flight_validation": "reports/dolphin_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RotorLeft": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        },
+        "RotorRight": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Noratlas",
+      "display_name": "Nord 2501 - \"Noratlas\" (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Noratlas/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/noratlas_cruise_prior_v1.json",
+      "flight_validation": "reports/noratlas_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RotorLeft": {
+          "spin_rpm": 1600,
+          "phase_rad": 0
+        },
+        "RotorRight": {
+          "spin_rpm": 1600,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_DH88",
+      "display_name": "De Havilland D.H. 88   Comet (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_DH88/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/dh88_cruise_prior_v1.json",
+      "flight_validation": "reports/dh88_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RotorLeft": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        },
+        "RotorRight": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Commander500",
+      "display_name": "Aero Commander 500 (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Commander500/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/commander500_cruise_prior_v1.json",
+      "flight_validation": "reports/commander500_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RotorLeft": {
+          "spin_rpm": 2300,
+          "phase_rad": 0
+        },
+        "RotorRight": {
+          "spin_rpm": 2300,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_P38",
+      "display_name": "lockheed p-38 lightning (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_P38/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/p38_cruise_prior_v1.json",
+      "flight_validation": "reports/p38_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RotorLeft": {
+          "spin_rpm": -2400,
+          "phase_rad": 0
+        },
+        "RotorRight": {
+          "spin_rpm": 2400,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_P40",
+      "display_name": "Curtiss P-40 Warhawk (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_P40/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/p40_cruise_prior_v1.json",
+      "flight_validation": "reports/p40_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_T6",
+      "display_name": "North American T6 Texan (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_T6/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/t6_cruise_prior_v1.json",
+      "flight_validation": "reports/t6_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2000,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_H1",
+      "display_name": "Hughes H1 Racer (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_H1/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/h1_cruise_prior_v1.json",
+      "flight_validation": "reports/h1_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_B17",
+      "display_name": "Boeing B 17 \"Flying Fortress\" (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_B17/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/b17_cruise_prior_v1.json",
+      "flight_validation": "reports/b17_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerDE": {
+          "spin_rpm": 2000,
+          "phase_rad": 0
+        },
+        "PropellerDI": {
+          "spin_rpm": 2000,
+          "phase_rad": 0
+        },
+        "PropellerGE": {
+          "spin_rpm": 2000,
+          "phase_rad": 0
+        },
+        "PropellerGI": {
+          "spin_rpm": 2000,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_I16",
+      "display_name": "Polikarpov I-16 (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_I16/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/i16_cruise_prior_v1.json",
+      "flight_validation": "reports/i16_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2100,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Yak18T",
+      "display_name": "Yakolev Yak 18T (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Yak18T/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/yak18t_cruise_prior_v1.json",
+      "flight_validation": "reports/yak18t_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_C460",
+      "display_name": "Caudron C460 \"Rafale\" (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_C460/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/c460_cruise_prior_v1.json",
+      "flight_validation": "reports/c460_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_MS406",
+      "display_name": "Morane Saulnier MS 406 (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_MS406/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/ms406_cruise_prior_v1.json",
+      "flight_validation": "reports/ms406_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_CaravanAmphibious",
+      "display_name": "Cessna 208 Caravan (Amphibious version) (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_CaravanAmphibious/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/caravanamphibious_cruise_prior_v1.json",
+      "flight_validation": "reports/caravanamphibious_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1900,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Ho229",
+      "display_name": "Horten Ho IX (Gotha Go 229) (cruise, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Ho229/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/ho229_cruise_prior_v1.json",
+      "flight_validation": "reports/ho229_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_R44Clipper",
+      "display_name": "Robinson R44 \"Clipper\" (flight, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_R44Clipper/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_r44clipper_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_r44clipper_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": 408,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": 2427.393939393939,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_R44Raven",
+      "display_name": "Robinson R44 \"Raven\" (flight, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_R44Raven/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_r44raven_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_r44raven_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": 408,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": 2427.393939393939,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Ka50",
+      "display_name": "Kamov Ka 50 \"Black Shark\" (flight, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Ka50/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_ka50_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_ka50_powered_prior_v1_validation.json",
+      "rotors": {
+        "UpperRotor": {
+          "spin_rpm": -350,
+          "phase_rad": 0
+        },
+        "LowerRotor": {
+          "spin_rpm": 350,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_SuperEtendard",
+      "display_name": "Dassault-Breguet Super Etendard (flight, experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_SuperEtendard/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/superetendard_cruise_prior_v1.json",
+      "flight_validation": "reports/superetendard_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_PC7",
+      "display_name": "Piaggio PC7 (hypothetical flight)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_PC7/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/pc7_cruise_prior_v1.json",
+      "flight_validation": "reports/pc7_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2100,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_S510",
+      "display_name": "Bleriot-SPAD S.510 (experimental motion)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_S510/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/s510_cruise_prior_v1.json",
+      "flight_validation": "reports/s510_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_MB5",
+      "display_name": "Martin-Baker MB5 (experimental motion)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_MB5/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/mb5_cruise_prior_v1.json",
+      "flight_validation": "reports/mb5_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller1": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        },
+        "Propeller2": {
+          "spin_rpm": -1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_XB35",
+      "display_name": "Northrop XB-35 (reconstructed, experimental motion)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_XB35/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/xb35_cruise_prior_v1.json",
+      "flight_validation": "reports/xb35_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Engine1Propeller1": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Engine1Propeller2": {
+          "spin_rpm": -1100,
+          "phase_rad": 0
+        },
+        "Engine2Propeller1": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Engine2Propeller2": {
+          "spin_rpm": -1100,
+          "phase_rad": 0
+        },
+        "Engine3Propeller1": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Engine3Propeller2": {
+          "spin_rpm": -1100,
+          "phase_rad": 0
+        },
+        "Engine4Propeller1": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "Engine4Propeller2": {
+          "spin_rpm": -1100,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_DA20",
+      "display_name": "Diamond DA20 Katana (corrected tail, experimental motion)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_DA20/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/da20_cruise_prior_v1.json",
+      "flight_validation": "reports/da20_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Me262",
+      "display_name": "Messerschmitt Me262 (reconstructed proportions, experimental motion)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Me262/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/me262_cruise_prior_v1.json",
+      "flight_validation": "reports/me262_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_F19a",
+      "display_name": "Focke-Wulf F19a Ente (corrected span, experimental motion)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_F19a/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/f19a_cruise_prior_v1.json",
+      "flight_validation": "reports/f19a_cruise_prior_v1_validation.json",
+      "rotors": {
+        "LeftPropeller": {
+          "spin_rpm": 1700,
+          "phase_rad": 0
+        },
+        "RightPropeller": {
+          "spin_rpm": 1700,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_He177",
+      "display_name": "Heinkel He177 A-series approximation (experimental motion)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_He177/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/he177_cruise_prior_v1.json",
+      "flight_validation": "reports/he177_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerG": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        },
+        "PropellerD": {
+          "spin_rpm": -1100,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_VG33",
+      "display_name": "Arsenal VG33 (experimental motion)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_VG33/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/vg33_cruise_prior_v1.json",
+      "flight_validation": "reports/vg33_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_PT17",
+      "display_name": "Boeing-Stearman Model PT 17 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_PT17/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/pt17_cruise_prior_v1.json",
+      "flight_validation": "reports/pt17_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1900,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_G115",
+      "display_name": "Grob G 115 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_G115/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/g115_cruise_prior_v1.json",
+      "flight_validation": "reports/g115_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_DR400",
+      "display_name": "Robin DR 400 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_DR400/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/dr400_cruise_prior_v1.json",
+      "flight_validation": "reports/dr400_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Skyranger",
+      "display_name": "Skyranger (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Skyranger/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/skyranger_cruise_prior_v1.json",
+      "flight_validation": "reports/skyranger_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_F13",
+      "display_name": "Junkers F13 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_F13/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/f13_cruise_prior_v1.json",
+      "flight_validation": "reports/f13_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_F106",
+      "display_name": "Convair F106 Delta Dart (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_F106/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/f106_cruise_prior_v1.json",
+      "flight_validation": "reports/f106_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Staggerwing",
+      "display_name": "Beechcraft Model 17 Staggerwing (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Staggerwing/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/staggerwing_cruise_prior_v1.json",
+      "flight_validation": "reports/staggerwing_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1900,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_B247D",
+      "display_name": "Boeing 247 D (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_B247D/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/b247d_cruise_prior_v1.json",
+      "flight_validation": "reports/b247d_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerD": {
+          "spin_rpm": 2100,
+          "phase_rad": 0
+        },
+        "PropellerG": {
+          "spin_rpm": 2100,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_CL415",
+      "display_name": "Bombardier CL 415 \"Canadair\" (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_CL415/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/cl415_cruise_prior_v1.json",
+      "flight_validation": "reports/cl415_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerD": {
+          "spin_rpm": 1200,
+          "phase_rad": 0
+        },
+        "PropellerG": {
+          "spin_rpm": 1200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Gannet",
+      "display_name": "Fairey Gannet (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Gannet/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/gannet_cruise_prior_v1.json",
+      "flight_validation": "reports/gannet_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerFront": {
+          "spin_rpm": 1000,
+          "phase_rad": 0
+        },
+        "PropellerRear": {
+          "spin_rpm": -1000,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_D510",
+      "display_name": "Dewoitine D.510 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_D510/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/d510_cruise_prior_v1.json",
+      "flight_validation": "reports/d510_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2000,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_GothaGV",
+      "display_name": "Gotha G. V (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_GothaGV/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/gothagv_cruise_prior_v1.json",
+      "flight_validation": "reports/gothagv_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerD": {
+          "spin_rpm": 1300,
+          "phase_rad": 0
+        },
+        "PropellerG": {
+          "spin_rpm": 1300,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_C130_Transport",
+      "display_name": "C-130 Transport (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_C130_Transport/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/c130_transport_cruise_prior_v1.json",
+      "flight_validation": "reports/c130_transport_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Prop_1_L": {
+          "spin_rpm": 1020,
+          "phase_rad": 0
+        },
+        "Prop_1_R": {
+          "spin_rpm": 1020,
+          "phase_rad": 0
+        },
+        "Prop_2_L": {
+          "spin_rpm": 1020,
+          "phase_rad": 0
+        },
+        "Prop_2_R": {
+          "spin_rpm": 1020,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_A320_Indigo",
+      "display_name": "Indigo Flight Model A320 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_A320_Indigo/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/a320_indigo_cruise_prior_v1.json",
+      "flight_validation": "reports/a320_indigo_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_R22",
+      "display_name": "Robinson R22 (experimental powered flight)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_R22/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_r22_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_r22_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": 530.4,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": 3399.381818181818,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Starship",
+      "display_name": "Beechcraft StarShip One (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Starship/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/starship_cruise_prior_v1.json",
+      "flight_validation": "reports/starship_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerD": {
+          "spin_rpm": 1700,
+          "phase_rad": 0
+        },
+        "PropellerG": {
+          "spin_rpm": 1700,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_W34",
+      "display_name": "Junkers W34 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_W34/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/w34_cruise_prior_v1.json",
+      "flight_validation": "reports/w34_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_W34Floats",
+      "display_name": "Junkers W34 \"Floats\" (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_W34Floats/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/w34floats_cruise_prior_v1.json",
+      "flight_validation": "reports/w34floats_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_F16",
+      "display_name": "F16 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_F16/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/f16_cruise_prior_v1.json",
+      "flight_validation": "reports/f16_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Astir",
+      "display_name": "Grob Astir (experimental unpowered glide)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Astir/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_astir_unpowered_prior_v1.json",
+      "flight_validation": "reports/blendswap_astir_unpowered_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_BleriotXI",
+      "display_name": "Bleriot XI (early Anzani-family cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_BleriotXI/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/bleriotxi_cruise_prior_v1.json",
+      "flight_validation": "reports/bleriotxi_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1200.0,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_HSS1",
+      "display_name": "Sikorsky H34/S58 (experimental powered flight)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_HSS1/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_hss1_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_hss1_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": 220.0,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": 1100.0,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_B7478",
+      "display_name": "Boeing747-8 passenger (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_B7478/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/b7478_cruise_prior_v1.json",
+      "flight_validation": "reports/b7478_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Learjet75",
+      "display_name": "Learjet75 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Learjet75/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/learjet75_cruise_prior_v1.json",
+      "flight_validation": "reports/learjet75_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Mosquito",
+      "display_name": "Mosquito DH.98 (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Mosquito/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/mosquito_cruise_prior_v1.json",
+      "flight_validation": "reports/mosquito_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerLeft": {
+          "spin_rpm": 1800.0,
+          "phase_rad": 0
+        },
+        "PropellerRight": {
+          "spin_rpm": 1800.0,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_HarrierII",
+      "display_name": "Harrier II (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_HarrierII/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/harrierii_cruise_prior_v1.json",
+      "flight_validation": "reports/harrierii_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Predator",
+      "display_name": "MQ-1B Predator (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Predator/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/predator_cruise_prior_v1.json",
+      "flight_validation": "reports/predator_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2100.0,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_F22",
+      "display_name": "F22-shaped jet (original coating, experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_F22/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/f22_cruise_prior_v1.json",
+      "flight_validation": "reports/f22_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_B777_Longbody",
+      "display_name": "777-family long airliner (unbranded, approximate cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_B777_Longbody/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/b777_longbody_cruise_prior_v1.json",
+      "flight_validation": "reports/b777_longbody_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Dash8_400",
+      "display_name": "Dash 8-400 (unbranded, experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Dash8_400/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/dash8_400_cruise_prior_v1.json",
+      "flight_validation": "reports/dash8_400_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerLeft": {
+          "spin_rpm": 900.0,
+          "phase_rad": 0
+        },
+        "PropellerRight": {
+          "spin_rpm": 900.0,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_CameraQuad",
+      "display_name": "Generic 10-inch camera quadcopter (experimental powered flight)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_CameraQuad/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/camera_quad_powered_prior_v1.json",
+      "flight_validation": "reports/camera_quad_powered_prior_v1_validation.json",
+      "rotors": {
+        "FrontLeft": {
+          "spin_rpm": 6281.1315731049,
+          "phase_rad": 0.0
+        },
+        "FrontRight": {
+          "spin_rpm": -6281.1315731049,
+          "phase_rad": 0.0
+        },
+        "RearLeft": {
+          "spin_rpm": -6281.1315731049,
+          "phase_rad": 0.0
+        },
+        "RearRight": {
+          "spin_rpm": 6281.1315731049,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Adversary_mig15",
+      "display_name": "MiG-15 family proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_mig15/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_mig15_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_mig15_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_mig_17",
+      "display_name": "MiG-17 family proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_mig_17/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_mig_17_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_mig_17_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_su7",
+      "display_name": "Su-7 family proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_su7/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_su7_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_su7_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_yak23",
+      "display_name": "Yak-23 family proxy with tanks (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_yak23/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_yak23_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_yak23_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_mig_19",
+      "display_name": "MiG-19 family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_mig_19/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_mig_19_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_mig_19_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_mig21",
+      "display_name": "MiG-21 family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_mig21/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_mig21_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_mig21_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_mig29",
+      "display_name": "MiG-29 family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_mig29/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_mig29_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_mig29_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_Mig_25",
+      "display_name": "MiG-25 family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_Mig_25/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_mig_25_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_mig_25_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_su9",
+      "display_name": "Su-9 interceptor family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_su9/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_su9_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_su9_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_Chengdu_J_20",
+      "display_name": "J-20 family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_Chengdu_J_20/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_chengdu_j_20_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_chengdu_j_20_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_J10A",
+      "display_name": "J-10A-shaped family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_J10A/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_j10a_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_j10a_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_J10B",
+      "display_name": "J-10B-shaped family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_J10B/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_j10b_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_j10b_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_shenyang_j8II",
+      "display_name": "Early nose-intake J-8 family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_shenyang_j8II/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_shenyang_j8ii_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_shenyang_j8ii_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_shenyang_j8II_001",
+      "display_name": "Side-intake J-8 family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_shenyang_j8II_001/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_shenyang_j8ii_001_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_shenyang_j8ii_001_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_Xian_JH7",
+      "display_name": "JH-7 family span-scaled proxy (experimental cruise)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_Xian_JH7/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_xian_jh7_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_xian_jh7_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Apache_Family",
+      "display_name": "Apache family with repaired rotor layout (experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Apache_Family/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_apache_family_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_apache_family_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": 289,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": 1403,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_P51_Mustang",
+      "display_name": "P-51 Mustang family with full cruise covers (experimental)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_P51_Mustang/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/p51_mustang_cruise_prior_v1.json",
+      "flight_validation": "reports/p51_mustang_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Typhoon",
+      "display_name": "Eurofighter Typhoon (experimental inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Typhoon/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/typhoon_cruise_prior_v1.json",
+      "flight_validation": "reports/typhoon_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Su34",
+      "display_name": "Suchoi Su-34 (experimental inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Su34/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/su34_cruise_prior_v1.json",
+      "flight_validation": "reports/su34_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_RyanNavion",
+      "display_name": "Navion family (unmarked,gear-down inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_RyanNavion/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/ryannavion_cruise_prior_v1.json",
+      "flight_validation": "reports/ryannavion_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2300,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_AntoinetteIV",
+      "display_name": "Antoinette family (unmarked inspection approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_AntoinetteIV/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/antoinetteiv_cruise_prior_v1.json",
+      "flight_validation": "reports/antoinetteiv_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1100,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Nimrod",
+      "display_name": "Hawker Siddeley Nimrod (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Nimrod/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/nimrod_cruise_prior_v1.json",
+      "flight_validation": "reports/nimrod_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Caravelle12",
+      "display_name": "Sud-Aviation SE 210 Caravelle (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Caravelle12/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/caravelle12_cruise_prior_v1.json",
+      "flight_validation": "reports/caravelle12_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Westwind",
+      "display_name": "IAI Westwind (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Westwind/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/westwind_cruise_prior_v1.json",
+      "flight_validation": "reports/westwind_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Mirage5",
+      "display_name": "Dassault Mirage 5 (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Mirage5/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/mirage5_cruise_prior_v1.json",
+      "flight_validation": "reports/mirage5_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_MirageIV",
+      "display_name": "Mirage IV (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_MirageIV/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/mirageiv_cruise_prior_v1.json",
+      "flight_validation": "reports/mirageiv_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_TBM930",
+      "display_name": "Daher TBM 930 (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_TBM930/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/tbm930_cruise_prior_v1.json",
+      "flight_validation": "reports/tbm930_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1800.0,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_DH89",
+      "display_name": "De Havilland DH 89 Dragon Rapide (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_DH89/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/dh89_cruise_prior_v1.json",
+      "flight_validation": "reports/dh89_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerRight": {
+          "spin_rpm": 1800.0,
+          "phase_rad": 0.0
+        },
+        "PropellerLeft": {
+          "spin_rpm": 1800.0,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_F27",
+      "display_name": "Fokker F27 (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_F27/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/f27_cruise_prior_v1.json",
+      "flight_validation": "reports/f27_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerRight": {
+          "spin_rpm": 1200.0,
+          "phase_rad": 0.0
+        },
+        "PropellerLeft": {
+          "spin_rpm": 1200.0,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_N262",
+      "display_name": "Nord-Aviation N262 Fregate (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_N262/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/n262_cruise_prior_v1.json",
+      "flight_validation": "reports/n262_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerRight": {
+          "spin_rpm": 1500.0,
+          "phase_rad": 0.0
+        },
+        "PropellerLeft": {
+          "spin_rpm": 1500.0,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Caribou",
+      "display_name": "de Havilland Canada DHC 4 Caribou (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Caribou/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/caribou_cruise_prior_v1.json",
+      "flight_validation": "reports/caribou_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerRight": {
+          "spin_rpm": 1800.0,
+          "phase_rad": 0.0
+        },
+        "PropellerLeft": {
+          "spin_rpm": 1800.0,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_DH91",
+      "display_name": "de Havilland DH 91 Albatross (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_DH91/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/dh91_cruise_prior_v1.json",
+      "flight_validation": "reports/dh91_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RightOuter": {
+          "spin_rpm": 1500.0,
+          "phase_rad": 0.0
+        },
+        "RightInner": {
+          "spin_rpm": 1500.0,
+          "phase_rad": 0.0
+        },
+        "LeftOuter": {
+          "spin_rpm": 1500.0,
+          "phase_rad": 0.0
+        },
+        "LeftInner": {
+          "spin_rpm": 1500.0,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_D3A",
+      "display_name": "Aichi D3A Val (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_D3A/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/d3a_cruise_prior_v1.json",
+      "flight_validation": "reports/d3a_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2100,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Alize",
+      "display_name": "Breguet Br 1050 Aliz (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Alize/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/alize_cruise_prior_v1.json",
+      "flight_validation": "reports/alize_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Do28",
+      "display_name": "Dornier Do 28 Skyservant (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Do28/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/do28_cruise_prior_v1.json",
+      "flight_validation": "reports/do28_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerRight": {
+          "spin_rpm": 2200,
+          "phase_rad": 0.0
+        },
+        "PropellerLeft": {
+          "spin_rpm": 2200,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_A26",
+      "display_name": "Douglas A-26 Invader (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_A26/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/a26_cruise_prior_v1.json",
+      "flight_validation": "reports/a26_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerRight": {
+          "spin_rpm": 1600,
+          "phase_rad": 0.0
+        },
+        "PropellerLeft": {
+          "spin_rpm": 1600,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_FW200",
+      "display_name": "Focke-Wulf Fw 200 (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_FW200/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/fw200_cruise_prior_v1.json",
+      "flight_validation": "reports/fw200_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RightOuter": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        "RightInner": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        "LeftOuter": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        "LeftInner": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_HP42",
+      "display_name": "Handley Page HP 42 (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_HP42/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/hp42_cruise_prior_v1.json",
+      "flight_validation": "reports/hp42_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RightOuter": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        "RightInner": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        "LeftOuter": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        },
+        "LeftInner": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_G38",
+      "display_name": "Junkers G 38 (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_G38/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/g38_cruise_prior_v1.json",
+      "flight_validation": "reports/g38_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RightOuter": {
+          "spin_rpm": 1200,
+          "phase_rad": 0.0
+        },
+        "RightInner": {
+          "spin_rpm": 1200,
+          "phase_rad": 0.0
+        },
+        "LeftOuter": {
+          "spin_rpm": 1200,
+          "phase_rad": 0.0
+        },
+        "LeftInner": {
+          "spin_rpm": 1200,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_AirCrane",
+      "display_name": "Erickson S 64 E AirCrane (original unbranded finish)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_AirCrane/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_aircrane_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_aircrane_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": 185,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": 900,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Griffon",
+      "display_name": "Bell CH-146 Griffon (original unbranded finish)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Griffon/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_griffon_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_griffon_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": 324,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": -1660,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_CH37",
+      "display_name": "Sikorsky CH-37 Mojave (original unbranded finish)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_CH37/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_ch37_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_ch37_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": 193,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": 900,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Alouette",
+      "display_name": "SNCASE SE.3130 Alouette II (original unbranded finish)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Alouette/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_alouette_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_alouette_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": -350,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": 2000,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_AlouetteFloats",
+      "display_name": "SNCASE SE.3130 Alouette II Floats version (original unbranded finish)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_AlouetteFloats/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_alouettefloats_powered_prior_v1.json",
+      "flight_validation": "reports/blendswap_alouettefloats_powered_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": -350,
+          "phase_rad": 0
+        },
+        "TailRotor": {
+          "spin_rpm": 2000,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Pioneer200",
+      "display_name": "Alpi Pioneer 200 (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Pioneer200/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/pioneer200_cruise_prior_v1.json",
+      "flight_validation": "reports/pioneer200_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2200,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_TBD",
+      "display_name": "Douglas TBD Devastator (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_TBD/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/tbd_cruise_prior_v1.json",
+      "flight_validation": "reports/tbd_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1800,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_S11",
+      "display_name": "Fokker S-11 (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_S11/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/s11_cruise_prior_v1.json",
+      "flight_validation": "reports/s11_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2000,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_VegaFloats",
+      "display_name": "Lockheed Vega with floats (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_VegaFloats/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/vegafloats_cruise_prior_v1.json",
+      "flight_validation": "reports/vegafloats_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1500,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Me209",
+      "display_name": "Messerschmidtt Me 209 V1 (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Me209/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/me209_cruise_prior_v1.json",
+      "flight_validation": "reports/me209_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1900,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_B36",
+      "display_name": "Convair B-36 Peacemaker (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_B36/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/b36_cruise_prior_v1.json",
+      "flight_validation": "reports/b36_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RightInner": {
+          "spin_rpm": 900,
+          "phase_rad": 0.0
+        },
+        "RightCentre": {
+          "spin_rpm": 900,
+          "phase_rad": 0.0
+        },
+        "RightOuter": {
+          "spin_rpm": 900,
+          "phase_rad": 0.0
+        },
+        "LeftInner": {
+          "spin_rpm": 900,
+          "phase_rad": 0.0
+        },
+        "LeftCentre": {
+          "spin_rpm": 900,
+          "phase_rad": 0.0
+        },
+        "LeftOuter": {
+          "spin_rpm": 900,
+          "phase_rad": 0.0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Jaguar",
+      "display_name": "SEPECAT Jaguar (fixed-gear inspection)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Jaguar/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/jaguar_cruise_prior_v1.json",
+      "flight_validation": "reports/jaguar_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_CaudronG3",
+      "display_name": "Caudron G.3 (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_CaudronG3/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/caudrong3_cruise_prior_v1.json",
+      "flight_validation": "reports/caudrong3_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1200,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_FokkerTV",
+      "display_name": "Fokker T.V bomber (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_FokkerTV/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/fokkertv_cruise_prior_v1.json",
+      "flight_validation": "reports/fokkertv_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerRight": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        },
+        "PropellerLeft": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Draco",
+      "display_name": "PZL 104 wilga 2000 Draco (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Draco/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/draco_cruise_prior_v1.json",
+      "flight_validation": "reports/draco_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 1800,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Saratoga",
+      "display_name": "PA-32R / Lance family (approximate)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Saratoga/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/saratoga_cruise_prior_v1.json",
+      "flight_validation": "reports/saratoga_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2500,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Do26",
+      "display_name": "Dornier Do 26 (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Do26/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/do26_cruise_prior_v1.json",
+      "flight_validation": "reports/do26_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RightFront": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        "RightRear": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        "LeftFront": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        "LeftRear": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_MirageIIING",
+      "display_name": "Dassault Mirage III NG (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_MirageIIING/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/mirageiiing_cruise_prior_v1.json",
+      "flight_validation": "reports/mirageiiing_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_F11Tiger",
+      "display_name": "Grumman F11 Tiger (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_F11Tiger/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/f11tiger_cruise_prior_v1.json",
+      "flight_validation": "reports/f11tiger_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_MewGull",
+      "display_name": "Mew Gull family (approximate)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_MewGull/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/mewgull_cruise_prior_v1.json",
+      "flight_validation": "reports/mewgull_cruise_prior_v1_validation.json",
+      "rotors": {
+        "Propeller": {
+          "spin_rpm": 2300,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_P1101",
+      "display_name": "Me P.1101 (unflown prototype approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_P1101/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/p1101_cruise_prior_v1.json",
+      "flight_validation": "reports/p1101_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_T50",
+      "display_name": "T-50 PAK FA \"Golden Eagle\" Russian Jet Fighter Aircraft (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_T50/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/t50_cruise_prior_v1.json",
+      "flight_validation": "reports/t50_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_X19",
+      "display_name": "Curtiss-Wright X-19 (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_X19/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/x19_cruise_prior_v1.json",
+      "flight_validation": "reports/x19_cruise_prior_v1_validation.json",
+      "rotors": {
+        "PropellerAD": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        "PropellerAG": {
+          "spin_rpm": -1500,
+          "phase_rad": 0
+        },
+        "PropellerBD": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        "PropellerBG": {
+          "spin_rpm": -1500,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Adversary_fuselage",
+      "display_name": "Variable-wing fighter (unidentified approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_fuselage/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_fuselage_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_fuselage_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_TU14_Bison",
+      "display_name": "Twin-engine early jet bomber (approximate)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_TU14_Bison/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_tu14_bison_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_tu14_bison_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_yak_50",
+      "display_name": "Yak50 jet-prototype shape (approximate)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_yak_50/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_yak_50_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_yak_50_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Adversary_j7g",
+      "display_name": "Double-delta J7-family fighter (approximate)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Adversary_j7g/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/adversary_j7g_cruise_prior_v1.json",
+      "flight_validation": "reports/adversary_j7g_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Pe8",
+      "display_name": "Petliakov Pe-8 ANT-42 TB-7 (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Pe8/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/pe8_cruise_prior_v1.json",
+      "flight_validation": "reports/pe8_cruise_prior_v1_validation.json",
+      "rotors": {
+        "RightOuter": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        "RightInner": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        "LeftOuter": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        },
+        "LeftInner": {
+          "spin_rpm": 1500,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Campini",
+      "display_name": "Campini Camproni N1 (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Campini/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/campini_cruise_prior_v1.json",
+      "flight_validation": "reports/campini_cruise_prior_v1_validation.json",
+      "rotors": {}
+    },
+    {
+      "id": "BlendSwap_Hornet",
+      "display_name": "Midwest Hornet (distant approximation)",
+      "manifest": "Saved/AssetReview/prepared/BlendSwap_Hornet/manifest.json",
+      "flight_profile": "data/dynamics/candidate_flight_profiles/hornet_cruise_prior_v1.json",
+      "flight_validation": "reports/hornet_cruise_prior_v1_validation.json",
+      "rotors": {
+        "MainRotor": {
+          "spin_rpm": 450,
+          "phase_rad": 0
+        },
+        "Pusher": {
+          "spin_rpm": 3500,
+          "phase_rad": 0
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_MQ9_Reaper",
+      "display_name": "MQ-9 Reaper (mofx, experimental cruise)",
+      "manifest": "Saved/AssetStaging/mq9_20261017/prepared/BlendSwap_MQ9_Reaper/manifest.json",
+      "flight_profile": "Saved/AssetStaging/mq9_20261017/flight_profile_registration.json",
+      "flight_validation": "Saved/AssetStaging/mq9_20261017/flight_profile_registration_validation.json",
+      "rotors": {}
+    }
+  ]
+}

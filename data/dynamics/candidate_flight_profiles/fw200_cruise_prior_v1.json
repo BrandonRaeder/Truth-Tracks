@@ -1,0 +1,41 @@
+{
+  "id": "fw200_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 23.50694525240359,
+  "wing_span_m": 32.85,
+  "wing_area_m2": 118,
+  "mass_kg": 15500,
+  "inertia_kg_m2": [
+    334527.97500000003,
+    256948.06092126734,
+    561902.2341252039
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.043508228409758036,
+  "nominal_speed_mps": 70,
+  "accepted_speed_range_mps": [
+    55,
+    85
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Focke-Wulf Fw 200-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://freunde-technikmuseum.berlin/pages/arbeitskreise/ak-luft-raumfahrt/lur-projekte/lur-proj-focke-wulf-fw200-condor.php ; Source plain passenger-window exterior treated as a civil-family approximation; exact A configuration unverified. Tyre-contact height about5.869m agrees with6m within5percent,while level envelope is taller. No ground handling or manufacturer-height acceptance.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "power_prior",
+  "power_w": 2118240,
+  "propulsive_efficiency": 0.8
+}

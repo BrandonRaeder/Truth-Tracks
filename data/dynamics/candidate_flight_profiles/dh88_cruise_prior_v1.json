@@ -1,0 +1,40 @@
+{
+  "id": "dh88_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 8.791918128139057,
+  "wing_span_m": 13.411200000000001,
+  "wing_area_m2": 19.7,
+  "mass_kg": 1800,
+  "inertia_kg_m2": [
+    6474.970275840001,
+    4174.08251608261,
+    10116.60015232648
+  ],
+  "propulsion": "power_prior",
+  "power_w": 305000,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.04358038756638506,
+  "nominal_speed_mps": 80,
+  "accepted_speed_range_mps": [
+    55,
+    98
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured De Havilland D.H. 88   Comet-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.shuttleworth.org/discover/collection/aircraft/de-havilland-dh88-comet ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

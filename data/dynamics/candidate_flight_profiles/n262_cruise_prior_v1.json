@@ -1,0 +1,41 @@
+{
+  "id": "n262_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 19.38487789270875,
+  "wing_span_m": 21.9,
+  "wing_area_m2": 55.0,
+  "mass_kg": 9000.0,
+  "inertia_kg_m2": [
+    86329.8,
+    101458.84254711168,
+    178399.21041975607
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.04562833276023354,
+  "nominal_speed_mps": 85.0,
+  "accepted_speed_range_mps": [
+    70.0,
+    100.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Nord-Aviation N262 Fregate-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.museeairespace.fr/aller-plus-haut/collections/nord-aviation-nord-262-e-fregate-72/ ; E is the cited family reference. Source exact civil/naval configuration and engine/propeller calibration remain unverified.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Retained reference subset contains the full selected main-wing lateral extrema. Span bound geometrically; aero area,CG/inertia and control derivatives remain scenario assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "power_prior",
+  "power_w": 1500000.0,
+  "propulsive_efficiency": 0.8
+}

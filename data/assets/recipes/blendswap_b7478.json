@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_B7478",
+  "title": "Boeing 747 Intercontinental (original static cruise finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/internal_airliner_flight/B747/flight.blend",
+    "sha256": "3d6290756a01ef004338a789f5b95fb370f55da26a22987953e7dcdc2d6ac86b"
+  },
+  "original_source": {
+    "sha256": "265c963d0796498c0238c01dafc951bbf223e836889d1470a05300b018cbdb64",
+    "archive_entry": "Boeing-747-8-Int.blend",
+    "file": "Saved/AssetReview/blendswap/e2cd9bbee427fdaaf072/extracted/Boeing-747-8-Int.blend",
+    "bytes": 20561144
+  },
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://blendswap.com/blend/4052",
+    "author": "Patrizio Melis (cobe571)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/e2cd9bbee427fdaaf072/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "873775d4b24fe274c1460d53b3450c0be20331e266b03490e2089c6b09548d70"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_b7478_source_binding.json",
+        "sha256": "9c4a1b61351a3f5784feb12d285426d2957c97eaa0711e03c661cc9673791f22"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_b7478.json",
+        "sha256": "8d2aa9c02b70ffc1ce284fae24782e939811dd1f861a604c64f602339d3c0b26"
+      },
+      {
+        "file": "reports/b747_internal_cruise_authoring.json",
+        "sha256": "4d4b9ecf76c17e3788e4048e8ef499e7c1e6a6e6a7fa5635c784a049948a0ac9"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific source binding,known creator credits and explicit omissions/geometry changes in review. Original finishes; source downloads unchanged."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 68.4,
+      "length": 76.25
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf ; Boeing January2026 RevE,section2.2.2,printed2-5/PDF16 passenger747-8 drawing actually inspected. Span68.40m,length76.25m. No freighter substitution; source local details and cruise height unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Mesh.000",
+        "Mesh.001",
+        "Mesh.002",
+        "Mesh.003",
+        "Mesh.004",
+        "Mesh.007",
+        "Mesh.011",
+        "Mesh.012",
+        "Mesh.013",
+        "Mesh.014",
+        "Mesh.015",
+        "Mesh.016",
+        "Mesh.017",
+        "Mesh.018",
+        "Mesh.019",
+        "Mesh.020",
+        "Mesh.021",
+        "Mesh.022",
+        "Mesh.023",
+        "Mesh.024",
+        "Mesh.025",
+        "Mesh.026",
+        "Mesh.027",
+        "Mesh.028",
+        "Mesh.029",
+        "Mesh.030",
+        "Mesh.031",
+        "Mesh.032",
+        "Mesh.033",
+        "Mesh.034",
+        "Mesh.035",
+        "Mesh.036",
+        "Mesh.037"
+      ]
+    }
+  ],
+  "materials": {
+    "wing": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "body": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "inside": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "tail": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "glass": {
+      "base_color": [
+        0.02,
+        0.035,
+        0.05
+      ],
+      "metallic": 0.0,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "frame": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_rotor": {
+      "base_color": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "metallic": 0.3,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_metal": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_support": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_black": {
+      "base_color": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "metallic": 0.3,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine_trim": {
+      "base_color": [
+        0.84,
+        0.86,
+        0.88
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed cruise exterior with source gear omitted and source airframe/bay-panel geometry retained. No retraction,ground contact or cockpit simulation.",
+  "changes": [
+    {
+      "removed_objects": [
+        "Mesh.005",
+        "Mesh.006",
+        "Mesh.008",
+        "Mesh.009",
+        "Mesh.010"
+      ],
+      "basis": "Explicit wheel/strut/deployed nose-cover omissions for static cruise. Source gear-independent airframe and existing 747 bay-panel meshes retained. No retraction linkage or ground-operation acceptance."
+    },
+    "Original unmarked scalar PBR and opaque dark glossy window priors. No optical/BRDF equivalence or measured cabin model."
+  ]
+}

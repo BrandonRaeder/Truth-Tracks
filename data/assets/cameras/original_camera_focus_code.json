@@ -1,0 +1,80 @@
+{
+  "schema_version": 2,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "publication_state": "implementation_merged_docs_staged_for_root_promotion",
+  "license_text": {
+    "file": "tools/CAMERA_FOCUS_LICENSE",
+    "sha256": "1f0ebba893bab68418fa5b859832e793fabd17c94e11caaaee1988d7722b6147",
+    "bytes": 2302
+  },
+  "grant_scope": "This MIT grant covers only the original explicit CLI camera-focus additions:\n- CameraFocusDistanceCm in Source/TruthTracks/TruthSimulation.cpp;\n- its two automatic-assignment call-site replacements in BuildScene and\n  CameraPreset (honor a finite, valid TTFocusM; retain the automatic fallback);\n- the original tmp/camera_focus_v1/check_readback.py checker and its\n  exact float32 unit-conversion correction tmp/camera_focus_v2/check_readback.py.\nThe exact native additions are identified by explicit_focus_v1.patch and the\ninventory data/assets/cameras/original_camera_focus_code.json. Other camera,\nrenderer, scene, UI and dataset code in the shared CPP is outside this grant.",
+  "original_files": [
+    {
+      "file": "tmp/camera_focus_v1/check_readback.py",
+      "sha256": "cdc54ab27fa06cfb46fb7951d98a50ba243ed130e5d0170d164bd0d5ebbb76b6",
+      "bytes": 2600
+    },
+    {
+      "file": "tmp/camera_focus_v2/check_readback.py",
+      "sha256": "697f5d8e03dbc32454da6a038198ec7e241c7cf38c328137c18232d766d947be",
+      "bytes": 2698
+    }
+  ],
+  "original_integration_contributions_only": [
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "base_sha256": "b5737fb0ca9e1f4694c924b67bc6927dcd37810f7cf5cad81d71dffcc5aed22b",
+      "reviewed_snapshot": "tmp/camera_focus_v1/snapshots/Source/TruthTracks/TruthSimulation.cpp",
+      "reviewed_snapshot_sha256": "3ccdd0c6369a1f54ef1adbdd06408aaae414f8e7df45dd2e5e1e52025cfa6a65",
+      "delta_file": "data/assets/cameras/license_deltas/explicit_focus_v1.patch",
+      "delta_sha256": "e24757bbfd83e843a6dc74a9e07cc56db70282aaa5d58685e6d81bc9fc2ef050",
+      "symbols_or_hunks": [
+        "private CameraFocusDistanceCm helper",
+        "BuildScene automatic ManualFocusDistance assignment",
+        "CameraPreset automatic ManualFocusDistance assignment"
+      ],
+      "grant_scope": "Only the explicit-focus helper/additive replacement hunks, not the remaining shared CPP.",
+      "merged_current_sha256": "ccb4dc319723b2e5b072d73f07dd7f69b6d2888aa0063d1a740adcaa1e6e699b"
+    }
+  ],
+  "identity_notes": [
+    "Native original additions are unchanged from the reviewed v1 delta; only the checker correctly models both native float32 unit conversions.",
+    "The referenced readback report contains the limited actual component verification above; this inventory does not claim wider optical acceptance.",
+    "The original v1 checker/plan and raw capture remain preserved."
+  ],
+  "verification_plan": {
+    "file": "tmp/camera_focus_v2/readback_plan.json",
+    "sha256": "cf7e7efcf1eccfca5ddfa30f9e36a870faafc3599da1d2635b0e6959e42bd88b",
+    "bytes": 2925
+  },
+  "exclusions": "Whole-file hashes identify reviewed versions; they do not broaden this grant\nfor shared snapshots or unchanged diff context. Prior project code keeps its\nexisting terms. Geographic/source records, tree or other downloaded geometry,\ntextures, marks, candidate scenes, derived asset/profile data, original notices,\nUnreal Engine, Blender and other third-party implementations/dependencies keep\ntheir separate licenses. This grant neither replaces asset-level grants nor\nclaims rights in the referenced applications or engine implementations.",
+  "reviewed_source_integration_report": {
+    "file": "reports/focus_canopy_source_integration_v1.json",
+    "sha256": "8bce780e9a17f41d9f03dc59c5d81eec3978ca32cf6602782692da4e5fe6b3dc",
+    "bytes": 1058,
+    "passed": true,
+    "scope": "Exact reviewed merged source identity only; the grants remain limited to named original additions."
+  },
+  "build_or_runtime_acceptance_claimed": false,
+  "verified_recorded_focus": {
+    "report": {
+      "file": "reports/camera_focus_9p696_v1_focus_readback_v2.json",
+      "sha256": "2a4c15f165954017bbdd4094bd8d1b39c4997aeb818e6f12e61bdf676904c7e7",
+      "bytes": 5391
+    },
+    "capture_report": {
+      "file": "reports/camera_focus_9p696_v1.json",
+      "sha256": "f6cc16963ca851ba80b1542a272aa665bcb4eef23c5e344da3f0b8faa2b3a3bc",
+      "bytes": 2889
+    },
+    "run": "Saved/Runs/20261018T010042_14D5CA3A",
+    "requested_m": 9.696,
+    "assigned_component_cm_float32": 969.5999755859375,
+    "recorded_component_m_float32_division": 9.696000099182129,
+    "shutter_samples": 48,
+    "rgb_frames": 6,
+    "precision": "float32(float32(requested double metres*100)/float32(100)), then JSON double widening; exact equality required.",
+    "scope": "Actual recorded component focus survives initialization/presets/StartRun/camera path. No calibrated optical PSF or depth-of-field claim."
+  }
+}

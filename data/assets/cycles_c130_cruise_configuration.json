@@ -1,0 +1,173 @@
+{
+  "models": {
+    "BlendSwap_C130_Transport": {
+      "bays": [],
+      "doors": [],
+      "remove_objects": [
+        "Gear.Front",
+        "Gear.Middle.L",
+        "Gear.Middle.R",
+        "Gear.Rear.R",
+        "Gear.Rear.R.001",
+        "Wheels.Front",
+        "Wheels.Middle.L",
+        "Wheels.Middle.R",
+        "Wheels.Rear.L",
+        "Wheels.Rear.R",
+        "RampPiston.B.L",
+        "RampPiston.B.R"
+      ],
+      "panel_color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "static_matrices": [
+        {
+          "objects": [
+            "GearFlap.Front.L"
+          ],
+          "matrix_source": [
+            [
+              -0.9999489188194275,
+              0.004197142086923122,
+              0.00921332836151123,
+              0.25262891386530884
+            ],
+            [
+              0.003712800331413746,
+              0.9986414909362793,
+              -0.051972128450870514,
+              0.005739543547684356
+            ],
+            [
+              -0.009418994188308716,
+              -0.05193524807691574,
+              -0.9986060261726379,
+              0.2400398193735953
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "basis": "Remove source deployed-door rigid rotation about its original hinge origin; retains authored door shape. Inferred static closed pose, not measured retraction linkage."
+        },
+        {
+          "objects": [
+            "GearFlap.Front.R"
+          ],
+          "matrix_source": [
+            [
+              -0.9999489188194275,
+              -0.004197373986244202,
+              -0.009213298559188843,
+              -0.25262948800283125
+            ],
+            [
+              -0.003713032463565469,
+              0.9986416697502136,
+              -0.05197211354970932,
+              0.005739988792484052
+            ],
+            [
+              0.009418994188308716,
+              -0.051935240626335144,
+              -0.9986059069633484,
+              0.24003956595902864
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "basis": "Remove source deployed-door rigid rotation about its original hinge origin; retains authored door shape. Inferred static closed pose, not measured retraction linkage."
+        },
+        {
+          "objects": [
+            "GearFlap.Rear.L"
+          ],
+          "matrix_source": [
+            [
+              -0.5517327189445496,
+              0.022781770676374435,
+              0.8337094783782959,
+              0.7110992933710518
+            ],
+            [
+              -0.02067495696246624,
+              0.9989458322525024,
+              -0.04097926616668701,
+              0.025921036497226324
+            ],
+            [
+              -0.8337644338607788,
+              -0.039846520870923996,
+              -0.5506801605224609,
+              1.013151115256763
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "basis": "Remove source deployed-door rigid rotation about its original hinge origin; retains authored door shape. Inferred static closed pose, not measured retraction linkage."
+        },
+        {
+          "objects": [
+            "GearFlap.Rear.R"
+          ],
+          "matrix_source": [
+            [
+              -0.47703948616981506,
+              -0.02389969490468502,
+              -0.8785567879676819,
+              -0.6500385825871816
+            ],
+            [
+              0.02189464494585991,
+              0.9989965558052063,
+              -0.0390644297003746,
+              0.026082265965357898
+            ],
+            [
+              0.8786089420318604,
+              -0.03787096589803696,
+              -0.47603747248649597,
+              1.0177404549493256
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "basis": "Remove source deployed-door rigid rotation about its original hinge origin; retains authored door shape. Inferred static closed pose, not measured retraction linkage."
+        }
+      ],
+      "static_rotations": [
+        {
+          "objects": [
+            "Ramp"
+          ],
+          "axis": "X",
+          "angle_deg": 27.775,
+          "pivot_source": [
+            3.6955698511130855e-14,
+            0.980707585811615,
+            0.22960424423217773
+          ],
+          "basis": "Static ramp closure about source hinge; angle inferred from rear-frame vertex proximity. Median aft-side edge-to-frame vertex proximity~.022 source units, not a measured hinge/linkage mechanism."
+        }
+      ],
+      "description": "Authored static cruise: wheels and deployed gear links removed, source gear doors returned to inferred closed poses and source cargo ramp raised to the rear frame. No gear/ramp animation or ground operation."
+    }
+  }
+}

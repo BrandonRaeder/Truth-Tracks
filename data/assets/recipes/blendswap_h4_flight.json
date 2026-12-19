@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_H4",
+  "title": "Hughes H4 Hercules (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_H4/cruise.blend",
+    "sha256": "50fd3408f4ad9038dc4b4802bde71df25eb86e952422b92ed6d81f96fa706bf9"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/extracted/H4-Hercules/h4-hercules.blend",
+    "bytes": 17504156,
+    "archive_entry": "H4-Hercules/h4-hercules.blend",
+    "sha256": "b5fccd0fb9764faa0fb25c044b63d2fa6e2d30480fbc3d497798e263f2c536cf"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/68388",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "1ff2bf83224a6b211459c897587544f0799ba1586e87a94b5262a8011ffad1db"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/extracted/H4-Hercules/Read-Me.txt",
+        "sha256": "d42dc7e494dda8f10fb9baa8d919867f602811e30beb4899273ebca7f54add61"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_h4.json",
+        "sha256": "aff699178266469f4f7a689a964429838a71eb0973150743c13bcd5ff9082be0"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 97.51060000000001,
+      "length": 66.6496,
+      "height": 24.1808
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.evergreenmuseum.org/exhibit/the-spruce-goose/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileron-D",
+        "aileron-G",
+        "ailes",
+        "carter",
+        "carter.001",
+        "carter.002",
+        "carter.003",
+        "carter.004",
+        "carter.005",
+        "carter.006",
+        "carter.007",
+        "creux",
+        "creux.001",
+        "creux.002",
+        "creux.003",
+        "creux.004",
+        "creux.005",
+        "creux.006",
+        "creux.007",
+        "derive",
+        "dessous",
+        "dessousflotteurs",
+        "direction",
+        "flap-D",
+        "flap-G",
+        "flotteurs",
+        "fuselage",
+        "hublot-A-D",
+        "hublot-A-G",
+        "lampe-D",
+        "lampe-G",
+        "porte-A-D",
+        "porte-A-G",
+        "prise-air",
+        "prise-air.001",
+        "prise-air.002",
+        "prise-air.003",
+        "prise-air.004",
+        "prise-air.005",
+        "prise-air.006",
+        "prise-air.007",
+        "profondeur",
+        "trappe-air",
+        "trappe-air.001",
+        "trappe-air.002",
+        "trappe-air.003",
+        "trappe-air.004",
+        "trappe-air.005",
+        "trappe-air.006",
+        "trappe-air.007",
+        "trous",
+        "vitres",
+        "wasp",
+        "wasp.001",
+        "wasp.002",
+        "wasp.003",
+        "wasp.004",
+        "wasp.005",
+        "wasp.006",
+        "wasp.007"
+      ]
+    },
+    {
+      "role": "Rotor1",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -9.634719848632812,
+        -26.155948638916016,
+        6.772853374481201
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bol radial bounds define shaft Y/Z; blade helice axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "Rotor2",
+      "motion": "rotor",
+      "objects": [
+        "helice.001",
+        "bol.001"
+      ],
+      "pivot_source": [
+        -10.485719680786133,
+        -19.94394874572754,
+        6.438853740692139
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bol.001 radial bounds define shaft Y/Z; blade helice.001 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "Rotor3",
+      "motion": "rotor",
+      "objects": [
+        "helice.002",
+        "bol.002"
+      ],
+      "pivot_source": [
+        -10.98971939086914,
+        -13.785949230194092,
+        5.905853748321533
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bol.002 radial bounds define shaft Y/Z; blade helice.002 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "Rotor4",
+      "motion": "rotor",
+      "objects": [
+        "helice.003",
+        "bol.003"
+      ],
+      "pivot_source": [
+        -11.802719116210938,
+        -7.532949209213257,
+        5.420853614807129
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bol.003 radial bounds define shaft Y/Z; blade helice.003 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "Rotor5",
+      "motion": "rotor",
+      "objects": [
+        "helice.004",
+        "bol.004"
+      ],
+      "pivot_source": [
+        -11.802719116210938,
+        7.533051252365112,
+        5.420853614807129
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bol.004 radial bounds define shaft Y/Z; blade helice.004 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "Rotor6",
+      "motion": "rotor",
+      "objects": [
+        "helice.005",
+        "bol.005"
+      ],
+      "pivot_source": [
+        -10.98971939086914,
+        13.786051273345947,
+        5.905853748321533
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bol.005 radial bounds define shaft Y/Z; blade helice.005 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "Rotor7",
+      "motion": "rotor",
+      "objects": [
+        "helice.006",
+        "bol.006"
+      ],
+      "pivot_source": [
+        -10.485719680786133,
+        19.94405174255371,
+        6.438853740692139
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bol.006 radial bounds define shaft Y/Z; blade helice.006 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "Rotor8",
+      "motion": "rotor",
+      "objects": [
+        "helice.007",
+        "bol.007"
+      ],
+      "pivot_source": [
+        -9.634719848632812,
+        26.156051635742188,
+        6.772853374481201
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bol.007 radial bounds define shaft Y/Z; blade helice.007 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/legacy_migration_b5fccd0fb9764faa0fb2/Textures/c8e5cffd552f08116aac.png",
+        "sha256": "c8e5cffd552f08116aace57c8b733872720ece5cb55e85b6af5b40f56913da2c"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_18": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_29": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Flying-boat exterior with eight independent propeller/spinner assemblies. No landing gear. Experimental flight prior, not historically established cruise performance or water operation.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/legacy_migration_b5fccd0fb9764faa0fb2/derived.blend",
+      "sha256": "b17c796968e142b57e778e038a896f2e647335eb145139f96dc1d41946750064"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 0.9994756929009588,
+      "bounds_flu_m": [
+        [
+          -33.36859238670326,
+          -48.755300000000005,
+          -12.241022969211166
+        ],
+        [
+          33.36859238670326,
+          48.75530000000001,
+          12.241022969211164
+        ]
+      ],
+      "dimensions_flu_m": [
+        66.73718477340653,
+        97.51060000000001,
+        24.48204593842233
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.0013141080127490477,
+        "height": 0.012458063356974533
+      },
+      "dimension_basis": "https://www.evergreenmuseum.org/exhibit/the-spruce-goose/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/large_propeller_bays.json",
+      "sha256": "061afcf24c174587d32c3fba39aef3130b632b23147f7b0eeb9386f0570c6104"
+    },
+    "removed_objects": [],
+    "panels": []
+  }
+}

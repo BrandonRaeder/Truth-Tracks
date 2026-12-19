@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_CH37",
+  "title": "Sikorsky CH-37 Mojave (original unbranded inspection finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/helicopter_metric_review/CH37/review.blend",
+    "sha256": "0b086eae0caac104e192b97a20c9c0160c721bb16977031d8987edf3c8b7f538"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/42f1e9cfe4d9f394ed7b/source.blend",
+    "bytes": 59995360,
+    "archive_entry": "Sikorsky CH-37 Mojave.blend",
+    "sha256": "42f1e9cfe4d9f394ed7b43d6f69e08bc33ddd8f8c02a09f5edbc7be5b2b90253"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/28397",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/pending_rotor_review_authoring.json",
+        "sha256": "396560ff979c6ddf682016047137da26ce7bd3533381bedc84f5bbb6d669bdae"
+      },
+      {
+        "file": "reports/remaining_helicopter_metric_authoring.json",
+        "sha256": "3787902805d8ed0be83294a014d2f05d79c7f07a356937ad8a024699c80f7145"
+      },
+      {
+        "file": "reports/remaining_helicopter_metric_inspection.json",
+        "sha256": "dba533d8278d2a0e8eee8b73d82b4498bed9f4f2c41ac8727e12138c7b0a4006"
+      },
+      {
+        "file": "reports/remaining_helicopter_metric_rotors.json",
+        "sha256": "6c6ca2d1bd4e2b3b5b27c3017190ee0f917a1cde349d9a00a83e62bd9e873cd4"
+      },
+      {
+        "file": "reports/remaining_helicopter_primary_references.json",
+        "sha256": "3ebcf238edb2d06db9b21e44c7d4e42cb0405e8e99e3a44eed9f9410ee31a29a"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_ch37.json",
+        "sha256": "cbf165d30b96e95ce8bb167974d5e7c5ff4273f2cd7f62cb8aae0b3a7a1a030a"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current uploader-declared CC BY4.0 geometry; specific derivative span/paint modifications disclosed. No FlightGear GPL code/FDM imported."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 21.009376028742846
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Static width derived from independent full-turn main rotor diameter 21.9456m. Parked blade width is not diameter. https://sikorskyarchives.com/home/sikorsky-product-history/helicopter-innovation-era/sikorsky-s-56/"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "ailes",
+        "antennes",
+        "axe",
+        "axeA",
+        "axeAB",
+        "axeD",
+        "axeD1",
+        "axeD2",
+        "axeDB",
+        "axeG",
+        "axeG1",
+        "axeG2",
+        "axeGB",
+        "bosse",
+        "echappements",
+        "fuselage",
+        "grilleD",
+        "grilleG",
+        "guides",
+        "moteurD",
+        "moteurG",
+        "portecargoA",
+        "portecargoD",
+        "portecargoG",
+        "portecoteA",
+        "portecoteB",
+        "renforts",
+        "roueA",
+        "roueD",
+        "roueG",
+        "trous",
+        "vitrecargoD",
+        "vitrecargoG",
+        "vitrecoteA",
+        "vitrecoteB",
+        "vitres"
+      ]
+    },
+    {
+      "role": "MainRotor",
+      "motion": "rotor",
+      "objects": [
+        "rotor"
+      ],
+      "pivot_source": [
+        -3.5916386122887745,
+        -2.3554876424783097e-07,
+        2.789910078048706
+      ],
+      "axis_source": [
+        -0.05233594528505357,
+        1.357612027418929e-09,
+        0.9986295353288525
+      ],
+      "axis_flu": [
+        0.05233594528505357,
+        -1.357612027418929e-09,
+        0.9986295353288525
+      ],
+      "pivot_basis": "Archived main-head neighbourhood and repeated outer-blade 3D symmetry define a geometric axis. Axial pivot point is arbitrary along that axis; mechanical calibration unverified."
+    },
+    {
+      "role": "TailRotor",
+      "motion": "rotor",
+      "objects": [
+        "rotortail"
+      ],
+      "pivot_source": [
+        9.615909576416014,
+        -1.0314199924468994,
+        2.3978500366207527
+      ],
+      "axis_source": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_flu": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "pivot_basis": "Explicit Y shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum."
+    }
+  ],
+  "materials": {
+    "RotorReview_CH37_0": {
+      "base_color": [
+        0.12,
+        0.145,
+        0.055
+      ],
+      "metallic": 0.0,
+      "roughness": 0.4,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_CH37_1": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_CH37_2": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_CH37_3": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "CH37_OriginalBladeFinish": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "metallic": 0.05,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "rotor": "CH37_OriginalBladeFinish",
+    "rotortail": "CH37_OriginalBladeFinish"
+  },
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "RotorReview_CH37_0": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_CH37_1": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_CH37_2": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_CH37_3": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      },
+      "object_material_overrides": {}
+    },
+    "original_unbranded": {
+      "materials": {
+        "RotorReview_CH37_0": {
+          "base_color": [
+            0.12,
+            0.145,
+            0.055
+          ],
+          "metallic": 0.0,
+          "roughness": 0.4,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_CH37_1": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_CH37_2": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_CH37_3": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "CH37_OriginalBladeFinish": {
+          "base_color": [
+            0.035,
+            0.04,
+            0.045
+          ],
+          "metallic": 0.05,
+          "roughness": 0.48,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      },
+      "object_material_overrides": {
+        "rotor": "CH37_OriginalBladeFinish",
+        "rotortail": "CH37_OriginalBladeFinish"
+      }
+    }
+  },
+  "configuration": "Fixed source gear/skids/floats; separate main/tail rotor assemblies. CH37 geometric mast tilt retained. No payload sling or water-contact operation.",
+  "changes": [
+    "Original scalar unbranded paint palette and dark rotor finish replace supplied neutral paint; no operator marks/logos. Palette is original TruthTracks content,CC0; underlying mesh attribution remains CC BY4.0.",
+    "S64 tail blade and Griffon main blade radial spans corrected in explicit derivatives while preserving root planes,hubs,topology and UV/material corners. Other three meshes unchanged.",
+    "Metric normalization uses full-turn main rotor diameter,with independent tail and overall/body length checks. Height/gear pose remains uncalibrated.",
+    "Alouette main rotors rotate clockwise viewed from above,following primary AAIU text. Constant RPM and tail direction remain uncoupled visual priors."
+  ],
+  "quality": {
+    "use_scope": "distant_view_powered_rotorcraft_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "height_reference_pose_verified": false,
+    "primary_main_rotor_diameter_m": 21.9456,
+    "metric_diagnostics": {
+      "id": "BlendSwap_CH37",
+      "passed": true,
+      "checks": {
+        "overall_swept_length": true,
+        "tail_diameter": true
+      },
+      "uniform_scale": 1.022556305357533,
+      "main_diameter_m": 21.9456,
+      "tail_diameter_m": 4.649488609921945,
+      "body_dimensions_m": [
+        20.212219266803064,
+        8.353117307927516,
+        5.402310256069501
+      ],
+      "full_swept_dimensions_m": [
+        26.76541194969021,
+        21.9456,
+        7.4565760841145075
+      ],
+      "published_height_m": 6.7056,
+      "height_reference_pose_verified": false
+    },
+    "appearance_selection_ui_available": false,
+    "limitations": "Three-degree geometric mast tilt corroborated by fivefold outer-blade 3D symmetry. Exact A/B/C variant and height/ground/gear datum remain unverified. Preserve the original tilted rotor geometry; no vertical forcing or automatic measured-axis claim."
+  }
+}

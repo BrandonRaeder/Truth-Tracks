@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_MC72",
+  "title": "Macchi Castoldi M.C. 72 (original finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/legacy_migration_956a5f9bbac086b5bffe/derived.blend",
+    "sha256": "014d89358e2e233675d08180f7e58df38866c5ead2890bac179f0da89949753b"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/extracted/Macchi-Castoldi-MC72/mc72.blend",
+    "bytes": 3102460,
+    "archive_entry": "Macchi-Castoldi-MC72/mc72.blend",
+    "sha256": "956a5f9bbac086b5bffe9baf62255861a52206f7345d2c71b5b6dff9c172cbb3"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "source_url": "http://www.blendswap.com/blends/view/70556",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "739882df29a49052f4e2407223fe7010d0ca31b97aa42454b168bcd35481aba4"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/extracted/Macchi-Castoldi-MC72/Read-Me.txt",
+        "sha256": "a34508991de52f70531a7e6782ee0bd084c033b2bd87a4b0c0af5c4d4083fcdc"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_mc72.json",
+        "sha256": "6804e5a5f1fa33e7985af67e93377f66328cdbdf519b4f5ad7a3a9cab10571aa"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC-BY-3.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.48,
+      "length": 8.32
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.aeronautica.difesa.it/2022/12/22/macchi-mc72/ ; span and length. Museum height 3.30 m differs from the source pose's approximately 3.52 m blade-inclusive envelope; height is retained from the source, not independently validated. No nonuniform stretching."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile",
+        "aile2",
+        "aileronD",
+        "aileronG",
+        "appuis",
+        "armature1",
+        "armature2",
+        "armature3",
+        "cables",
+        "cache.001",
+        "Cube",
+        "cylinder",
+        "direction",
+        "echappe",
+        "floteurs",
+        "fuselage",
+        "interieur",
+        "inttourvitre",
+        "intvitres",
+        "pedaleD",
+        "pedaleG",
+        "poteau",
+        "profondeur",
+        "sousfloteurs",
+        "tourvitre",
+        "vitres"
+      ]
+    },
+    {
+      "role": "RotorRear",
+      "motion": "rotor",
+      "objects": [
+        "helice1",
+        "bol1"
+      ],
+      "pivot_source": [
+        -3.272820472717285,
+        0,
+        0.5303599983453751
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner bol1 radial bounds centre defines source Y/Z shaft centre. Blade bounds midpoint along X defines axial pivot; axial location does not change this rotation. Blades extend asymmetrically by 2.8 cm about their spinner axis."
+    },
+    {
+      "role": "RotorFront",
+      "motion": "rotor",
+      "objects": [
+        "helice2",
+        "bol2"
+      ],
+      "pivot_source": [
+        -3.50600004196167,
+        0,
+        0.5303599983453751
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Coaxial spinner bol2 centre agrees with bol1. Opposite signed visual RPM; engine coupling, measured RPM and historical absolute rotation direction uncalibrated."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.55,
+        0.025,
+        0.015
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_2": {
+      "base_color": [
+        0.55,
+        0.025,
+        0.015
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_11": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_13": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Silver": {
+      "base_color": [
+        0.5,
+        0.52,
+        0.55
+      ],
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.42,
+        0.3,
+        0.105
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "aile2": "TT_Original_Accent",
+    "bol1": "TT_Original_Silver",
+    "bol2": "TT_Original_Silver",
+    "echappe": "TT_Original_DarkMetal",
+    "helice1": "TT_Original_DarkMetal",
+    "helice2": "TT_Original_DarkMetal",
+    "poteau": "TT_Original_Accent",
+    "sousfloteurs": "TT_Original_Accent"
+  },
+  "configuration": "Fixed floats and two separately spinning coaxial propeller/spinner assemblies. No pilot, float/water contact, takeoff, landing or record-speed performance calibration. Source geometric proportions retained at uniformly normalized span; height discrepancy remains disclosed.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

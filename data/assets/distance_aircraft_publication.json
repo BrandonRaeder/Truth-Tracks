@@ -1,0 +1,30 @@
+{
+  "prefix": "distance_aircraft",
+  "baseline": "Saved/Diagnostics/distance_aircraft_existing_fleet",
+  "visual_review": "reports/distance_aircraft_runtime_visual_review.json",
+  "expected_new_models": 18,
+  "expected_runtime_models": 141,
+  "expected_unresolved_sources": 1,
+  "additional_evidence": [
+    "tools/create_distance_aircraft_batch.py",
+    "tools/inspect_distance_batch_rotors_blender.py",
+    "tools/publish_propeller_checkpoint.py",
+    "tools/ASSET_PIPELINE_LICENSE",
+    "data/assets/distance_aircraft_batch.json",
+    "data/assets/aircraft_dispositions.json",
+    "data/assets/source_model_collections.json",
+    "reports/distance_aircraft_scope.json",
+    "reports/distance_batch_rotor_geometry.json",
+    "reports/distance_aircraft_preparation_visual_review.json",
+    "reports/historical_review_authoring.json",
+    "reports/held_configuration_batch_authoring.json",
+    "reports/held_configuration_batch_repairs.json",
+    "reports/blendswap_pending_metadata_bound.json",
+    "reports/blendswap_duplicate_filename_correspondence.json",
+    "reports/versionless_legacy_source_notices.json",
+    "Saved/Diagnostics/distance_aircraft/exterior_contact.png",
+    "Saved/Diagnostics/distance_aircraft/underside_contact.png",
+    "Saved/Diagnostics/distance_aircraft/native_frame_0_contact.png",
+    "Saved/Diagnostics/distance_aircraft/native_frame_3_contact.png"
+  ]
+}

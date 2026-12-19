@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Typhoon",
+  "title": "Eurofighter Typhoon (reference-family approximation)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/exterior_texture_revision/BlendSwap_Typhoon/source.blend",
+    "sha256": "3a13532effabe3c0c0c42421eb6cfb22ce23b9ff071a2fe941558bc478b4532c"
+  },
+  "original_source": {
+    "sha256": "bc73e73a5fc40bb85a735bf113e35a5950bd4801120d71d81bea3854dc5646ef",
+    "archive_entry": "typhoon_cycles.blend",
+    "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/extracted/typhoon_cycles.blend",
+    "bytes": 9724756
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "dundaglan",
+    "source_url": "http://www.blendswap.com/blends/view/39465",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "5780bd65045fe6524956468e21f3ff2719b2ce4cdc8e63db074ad4d479ce60f6"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_typhoon.json",
+        "sha256": "c7cf4848b2e4e43614404defaeb9248e8da21c09ecbc7f2d7100de0b27e4bab5"
+      },
+      {
+        "file": "reports/remaining_jet_authoring.json",
+        "sha256": "6efb3b2c303dcffcde7948adb707814ff3d0eac43b297bba9182f668607fd5ab"
+      },
+      {
+        "file": "reports/remaining_jet_primary_references.json",
+        "sha256": "f68da3cb9c95a6d61a7882e787e39ac1133ba7161bb42c654772da94e88b4ffc"
+      },
+      {
+        "file": "data/assets/rights_reviews/typhoon_exterior_texture.json",
+        "sha256": "1bba876a3ca2408f852fbea9ad52bb68aa59085ef8b899c37e439728df9ea966"
+      },
+      {
+        "file": "reports/exterior_texture_uv_authoring.json",
+        "sha256": "8c07347ad210ed4d85377d19dc651fa5bc444dc3995ea22d1dea9ef14a8ecdc2"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific packaged versioned mesh grant. Publisher bitmap/script graphs omitted; known borrowed components excluded. Source and approximation details retained."
+  },
+  "geometry": {
+    "forward_axis": "+X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 10.95,
+      "length": 15.96
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.eurofighter.com/ ; Maker family span10.95m and length15.96m; rigid source neutralization. RAF FGR4 publishes11.09m span; source variant unverified. Full mesh length must remain within5percent of family length."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Canpee_Fuselage",
+        "Canpee_Glass",
+        "Circle",
+        "Fuselage_Fuselage",
+        "Fuselage_Fuselage.006",
+        "Fuselage_Fuselage.007",
+        "Fuselage_Fuselage.008",
+        "Fuselage_Fuselage.010",
+        "Fuselage_Fuselage.011",
+        "Tail_CS_Fuselage"
+      ]
+    }
+  ],
+  "materials": {
+    "Fuselage": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/extracted/typhoon_hires.png",
+        "sha256": "1389625e94af61fa20d32c8de81347ca4812d967c86b3f23c1d59280ab24b4ab"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "TTExteriorUV"
+    },
+    "Glass": {
+      "base_color": [
+        0.11,
+        0.17,
+        0.19
+      ],
+      "metallic": 0.12,
+      "roughness": 0.07,
+      "opacity": 0.23,
+      "alpha_mode": "blend"
+    },
+    "light_top": {
+      "base_color": [
+        0.11,
+        0.17,
+        0.19
+      ],
+      "metallic": 0.12,
+      "roughness": 0.07,
+      "opacity": 0.23,
+      "alpha_mode": "blend"
+    },
+    "HARRtxTP.001": {
+      "base_color": [
+        0.64,
+        0.68,
+        0.72
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "afterburners": {
+      "base_color": [
+        0.64,
+        0.68,
+        0.72
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "greenlights": {
+      "base_color": [
+        0.64,
+        0.68,
+        0.72
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Source exterior in rigid neutral flight pose; retained ejection seat/controls,all known borrowed Nanosuit/HARRdLta geometry omitted. Static source stores and control surfaces; no combat-system functionality.",
+  "changes": [
+    {
+      "type": "rigid_source_pose_normalization",
+      "basis": "Source nose/nozzle centres define forward; paired wingtip-light centres define transverse axis. Geometric neutralization,not measured manufacturer datum.",
+      "source_to_flu_rotation": [
+        [
+          0.002055623761579396,
+          -0.9999149956054607,
+          0.012875401907599747
+        ],
+        [
+          0.9968752393590052,
+          0.0010323195696637464,
+          -0.0789853876943829
+        ],
+        [
+          0.07896538205996799,
+          0.012997533598244024,
+          0.9967926226434893
+        ]
+      ],
+      "cockpit_review": "reports/typhoon_cockpit_component_review.json",
+      "retained_seat": true,
+      "mesh_faces_removed": 0,
+      "unassigned_material_repair": []
+    },
+    "Restore the independently CC0 supplied typhoon_hires.png exterior atlas on Fuselage only,using exact per-object source render-active UV coordinates. Glass,other materials,geometry,scale and motion profile retained;source pilot and other image components remain omitted."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "reference_envelope_checked": true,
+    "source_shape_fit": "rigid_source_pose_normalization",
+    "fixed_gear_down": false,
+    "high_poly_source": false
+  }
+}

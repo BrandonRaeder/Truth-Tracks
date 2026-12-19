@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "prepared_only": true,
+  "copyright": "2026 TruthTracks contributors",
+  "snapshot_utc": "2026-10-18T02:05:03.049399+00:00",
+  "license_text": {
+    "destination": "Source/TruthTracks/BUILDING_WALL_COMPILE_FIX_LICENSE",
+    "snapshot": {
+      "file": "tmp/building_wall_appearance_v1/deployment_v2_compile_fix/snapshots/Source/TruthTracks/BUILDING_WALL_COMPILE_FIX_LICENSE",
+      "sha256": "9c6f429ff1739bb377432780719d416e0e5dfe91787da3541c5ca8a03ac8207b",
+      "bytes": 1622
+    }
+  },
+  "original_files": [
+    {
+      "file": "tmp/building_wall_appearance_v1/deployment_v2_compile_fix/refork_tree_profiles_v2.py",
+      "sha256": "d758d4816533e59eff2d95f1bac46bd4119c206c94839207cb58f36e5c9bb65d",
+      "bytes": 10941
+    }
+  ],
+  "original_integration_contributions_only": [
+    {
+      "file": "Source/TruthTracks/TruthContextFeatures.cpp",
+      "base_sha256": "6266bf4cffa6ca0f7ab7afd79f2075793f3a6d4a86e616c8ca1073caaa588052",
+      "sha256_snapshot": "819db599bf08c2eb873b03a582d6cb2a77ce883af2d3e6f2e8aad6882d1e25b2",
+      "snapshot": "tmp/building_wall_appearance_v1/deployment_v2_compile_fix/snapshots/Source/TruthTracks/TruthContextFeatures.cpp",
+      "scope": "Only five identifier substitutions avoiding inherited AActor::Role shadowing; lambda parameter/use and loop local/two uses. All source bytes otherwise identical."
+    }
+  ],
+  "compile_fix_manifest": {
+    "file": "tmp/building_wall_appearance_v1/deployment_v2_compile_fix/compile_fix_manifest.json",
+    "sha256": "583a61ba1f0dff161fee07ec1ee700e028cd1567a2a2bd1b8c3e262332cd5460",
+    "bytes": 2387
+  },
+  "exact_delta": {
+    "file": "tmp/building_wall_appearance_v1/deployment_v2_compile_fix/identifier_compile_fix.patch",
+    "sha256": "d0d965ec674851de5b0daa3dec23d92c60947c055ee95bfa311b1f0da3b71676",
+    "bytes": 3742
+  },
+  "base_wall_inventory": {
+    "file": "tmp/building_wall_appearance_v1/deployment_v1/snapshots/data/assets/buildings/original_wall_appearance_code.json",
+    "sha256": "d044641f7183ce989b460ac855dcbef7a8423911a3a55bcc28e4de97c759f5a5",
+    "bytes": 8970
+  },
+  "online_manifest": {
+    "file": "tmp/building_wall_online_v1/readiness.json",
+    "sha256": "7992f4cea12745477063892d123d1c25d354fd45d8c16545e41df9fef1d48608",
+    "bytes": 6678
+  },
+  "cpu_reconstruction": {
+    "passed": true,
+    "exact_byte_reconstruction": true,
+    "substitutions": 5,
+    "tree_suffix_unchanged": true,
+    "tree_suffix_sha256": "c2fc3b9f7deccd1abcc18161f5986aa8ad1e393a31adbb765eec316c4b0ce49d",
+    "profile_fork_dry_run": {
+      "file": "tmp/building_wall_appearance_v1/deployment_v2_compile_fix/profile_fork_dry_run.json",
+      "sha256": "2b4fde9d79bf75471c55281cf650fb78477389d87ddcae7ca8befeadf28b4ef7",
+      "bytes": 1862
+    },
+    "scope": "Actual current source/asset/hash gate passed in dry-run; no helper execution or native build/UE launch by preparer."
+  },
+  "native_acceptance": {
+    "status": "Root owns current builds and subsequent native renders; no claim here."
+  },
+  "grant_boundary": "New helper and exact narrow identifier-only delta only. Existing source, third-party assets/engine/data retain their original terms. Prior frozen helper, manifests and metadata remain unchanged."
+}

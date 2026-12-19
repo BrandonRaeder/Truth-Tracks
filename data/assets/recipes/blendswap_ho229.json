@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Ho229",
+  "title": "Horten Ho IX (Gotha Go 229) (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/legacy_migration_e04580d1bbdbc7998ad4/derived.blend",
+    "sha256": "8791a10f42764e204f7dd30dc4b246efa55744a071819791bc9ecf1f875842d3"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/extracted/Horten-Ho-IX/ho-ix-complet.blend",
+    "bytes": 5925568,
+    "archive_entry": "Horten-Ho-IX/ho-ix-complet.blend",
+    "sha256": "e04580d1bbdbc7998ad40f86cac68b9fd90502771d18f6c64d79bff05a952e7b"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66425",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "2fd6b51471d26afef00e81f59d01e6915e1ebc13250e955722c7a1b14259986a"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/extracted/Horten-Ho-IX/Read-Me.txt",
+        "sha256": "1d75ea62432696847bf04021e83d86e8ff0ae60455721ddf9f8d489345bf3421"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_ho229.json",
+        "sha256": "6528cecd8478b8204405cc972759acb1ee3f1783efa307779403dca6d2bb57e0"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 16.8,
+      "length": 7.47
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://airandspace.si.edu/collection-objects/horten-ho-229-v3/nasm_A19600324000 ; Museum V3 dimensions provide family span/length reference; source subtype and height not established. Museum V3 never flew; experimental motion is not a historically verified flight envelope."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "antennes",
+        "avantvitres",
+        "axeA",
+        "axeAB",
+        "axeD",
+        "axeDB",
+        "axeG",
+        "axeGB",
+        "boutsmoteurs",
+        "cadre",
+        "cadrecanope",
+        "canope",
+        "fuselage",
+        "guns",
+        "heliceD1",
+        "heliceD2",
+        "heliceG1",
+        "heliceG2",
+        "pito",
+        "porteA",
+        "porteAD",
+        "porteAG",
+        "porteD1",
+        "porteD2",
+        "porteD3",
+        "porteG1",
+        "porteG2",
+        "porteG3",
+        "roueA",
+        "roueD",
+        "roueG",
+        "sortiesmoteurs",
+        "spoilerDB",
+        "spoilerDH",
+        "spoilerGB",
+        "spoilerGH",
+        "trous",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/legacy_migration_e04580d1bbdbc7998ad4/Textures/6c69116cb5fe47954d1a.png",
+        "sha256": "6c69116cb5fe47954d1ac018f93f5dce69093539f5115df585c69cc777bc8a39"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_1": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/legacy_migration_e04580d1bbdbc7998ad4/Textures/6c69116cb5fe47954d1a.png",
+        "sha256": "6c69116cb5fe47954d1ac018f93f5dce69093539f5115df585c69cc777bc8a39"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_2": {
+      "base_color": [
+        0.547091007232666,
+        0.5656239986419678,
+        0.5959810018539429
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "guns": "TT_Original_DarkMetal",
+    "heliceD1": "TT_Original_DarkMetal",
+    "heliceD2": "TT_Original_DarkMetal",
+    "heliceG1": "TT_Original_DarkMetal",
+    "heliceG2": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Original source pose for span/length validation before static airborne configuration; no landing or ground operations.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

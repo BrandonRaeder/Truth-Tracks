@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "publication_state": "staged_not_activated",
+  "grant": {
+    "file": "tools/BUILDING_WALL_ONLINE_LICENSE",
+    "sha256": "1d1587b0c198775776d7694ddffc511b8facb503d78924be3ce0ab054cecd358",
+    "bytes": 1798
+  },
+  "original_files": [
+    {
+      "file": "tools/prepare_building_walls.py",
+      "sha256": "f96f2fc8a19c524eaad021ccbfb9df840c280e4faab02e1236e88486a995e890",
+      "bytes": 2914
+    },
+    {
+      "file": "tmp/building_wall_online_v1/check_transaction.py",
+      "sha256": "9e98a34ff3055212037b739558826fa60be31054091096a6f63fe563372e6ee4",
+      "bytes": 5546
+    }
+  ],
+  "original_additive_hunks_only": [
+    {
+      "file": "tools/prepare_location.py",
+      "base_sha256": "626d07e8efe7136a2c829417adf91f71177fa0a151956f4d33af388aadace43c",
+      "snapshot": "tmp/building_wall_online_v1/snapshots/tools/prepare_location.py",
+      "sha256": "382d4a3a5d41c3b3c081268ec9493a5978f83101e7fcc5ce8ee499973a808b88",
+      "base_file": "tools/prepare_location.py"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "base_sha256": "32f065d8530153809cba9f14519dcc97edd7244068b4c0cb47e62bfea1db2d89",
+      "snapshot": "tmp/building_wall_online_v1/snapshots/Source/TruthTracks/TruthSimulation.h",
+      "sha256": "1484136822dc29c0f27b1549559239944bd6872096b0d798a95d983b40af8026",
+      "base_file": "tmp/building_wall_appearance_v1/snapshots/Source/TruthTracks/TruthSimulation.h"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "base_sha256": "cb808f0dd26bc2998a44302056bb8b51f290a4857b971b49a1d86fc26c29212d",
+      "snapshot": "tmp/building_wall_online_v1/snapshots/Source/TruthTracks/TruthSimulation.cpp",
+      "sha256": "fe5b159ac1657941fdd28b3522c765ee4ab6a0ac043dd9550ba8d9d37bfe419c",
+      "base_file": "tmp/building_wall_appearance_v1/snapshots/Source/TruthTracks/TruthSimulation.cpp"
+    },
+    {
+      "file": "Source/TruthTracks/TruthUI.cpp",
+      "base_sha256": "cdc49bd07087cf8fb2f18c7e6a0d4bbd237afe86e289c9b038b72e3ad5a82807",
+      "snapshot": "tmp/building_wall_online_v1/snapshots/Source/TruthTracks/TruthUI.cpp",
+      "sha256": "593d51e7d66bc19c0c534e985d49b6966a735d3bdf2d944d76525169357a8d38",
+      "base_file": "Source/TruthTracks/TruthUI.cpp"
+    },
+    {
+      "file": "tools/prepare_urban_canopy_optional.py",
+      "base_sha256": "74963b76eff5de53d41df16624fffc65443697f8dd482427405119ea7136afa1",
+      "snapshot": "tmp/building_wall_online_v1/snapshots/tools/prepare_urban_canopy_optional.py",
+      "sha256": "adcf9d4ae3d863d0a174d22d288f5b34ea8a0aea8732c4caf0a2c262b88d237d",
+      "base_file": "tools/prepare_urban_canopy_optional.py"
+    },
+    {
+      "file": "tools/prepare_urban_canopy_sway.py",
+      "base_sha256": "2f2f9892dc726a2d1d0c21177e00a474a76e8c732229191468a84d4f3010c8fe",
+      "snapshot": "tmp/building_wall_online_v1/snapshots/tools/prepare_urban_canopy_sway.py",
+      "sha256": "d11a0740a1e7279885dde588a3d7a56ba2bc2ef14da6ec558494d48c84bd5bc4",
+      "base_file": "tools/prepare_urban_canopy_sway.py"
+    },
+    {
+      "file": "tools/prepare_urban_canopy.py",
+      "base_sha256": "dfccfa7041384b0a81bfaeca68784852785c43a468235de62245e79463ab7d76",
+      "snapshot": "tmp/building_wall_online_v1/snapshots/tools/prepare_urban_canopy.py",
+      "sha256": "29a2dec183c045ac1ce3cbd56fa87935d65c66bf74f8a6ead76398f26f20156a",
+      "base_file": "tools/prepare_urban_canopy.py"
+    }
+  ],
+  "delta": {
+    "file": "tmp/building_wall_online_v1/integration.patch",
+    "sha256": "ec8262ef8d2076b1baf1e04c595abeb86abc9e7134934de9c23d9f060a3c9380",
+    "bytes": 12062
+  },
+  "scope": "This MIT grant covers only original tools/prepare_building_walls.py and\ntmp/building_wall_online_v1/check_transaction.py, plus the exact original\nadditive hunks in this stage's integration.patch: Detailed buildings checkbox,\nits default-true UI field/cache suffix/CLI/status hooks, opt-in location wall\nstep/flag/status, and selection-only CLI profile defaults in the three canopy\nentry points. Exact base/output hashes identify shared snapshots; unchanged\nproject code and the separate wall/native/material producers are not broadly\nrelicensed. Unreal Engine, geographic/source records, derived scene/profile\ndata, textures/assets and third-party dependencies retain their own terms."
+}

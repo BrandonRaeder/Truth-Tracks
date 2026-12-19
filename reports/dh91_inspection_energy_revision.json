@@ -1,0 +1,18 @@
+{
+  "classification": "rejected_insufficient_trim_thrust",
+  "model": "BlendSwap_DH91",
+  "old_nominal_speed_mps": 80,
+  "old_power_w": 1300000,
+  "old_envelope_mps": [
+    65,
+    95
+  ],
+  "changed_nominal_speed_mps": 65,
+  "changed_power_w": 1566000,
+  "changed_envelope_mps": [
+    55,
+    72
+  ],
+  "reason": "Fixed-gear inspection drag assumption0.045 makes the prior80m/s condition exceed available propulsive thrust. Keep the trim-throttle gate and use a lower inspection envelope; maximum scenario power now follows the contemporary2100hp takeoff rating. This does not calibrate drag,power lapse,governor or actual gear speed limits.",
+  "checks_relaxed": false
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Commander500",
+  "title": "Aero Commander 500 (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/legacy_migration_d911186b9a7894e2f866/derived.blend",
+    "sha256": "ccf09d2aafdaff3b1be0d15eda55025ab4dbebef341c4caf7866027be7808789"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/extracted/Aero-Commander/commander.blend",
+    "bytes": 6237444,
+    "archive_entry": "Aero-Commander/commander.blend",
+    "sha256": "d911186b9a7894e2f866a0102819ccbe7cc9dfbcce10e1e08abcec3b482b037f"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66578",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/extracted/Aero-Commander/Read-Me.txt",
+        "sha256": "a3a12eb28489602262a746fceec82a022254085ed37ff6b820f48590a68d1d0c"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "5ce3d5210cd3568e8c0146a1e43af75ab92c750c9aa92076e05f3acb5d63db33"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_commander500.json",
+        "sha256": "72ec8ed221125a4903aac3c55177edc811252f7014a6b4116b10f8a3260cc798"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 14.95,
+      "length": 10.7,
+      "height": 4.42
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.twincommander.com/models/500 ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions. Family reference; source has three-bladed props and a longer nose, subtype not independently established."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "airs",
+        "antennes",
+        "axeA",
+        "axeDB",
+        "axeDH",
+        "axeGB",
+        "axeGH",
+        "beacontrs",
+        "cables",
+        "cachescables",
+        "charniere1",
+        "charniere2",
+        "direction",
+        "echappes",
+        "fuselage",
+        "interieur",
+        "intportecargo",
+        "intportecrew",
+        "intportemain",
+        "inttour",
+        "intvitrecrew",
+        "intvitremain",
+        "intvitres",
+        "lampes",
+        "moteurs",
+        "phares",
+        "planchet",
+        "porteAD1",
+        "porteAD2",
+        "porteAG1",
+        "porteAG2",
+        "portecargo",
+        "portecrew",
+        "porteDE",
+        "porteDI",
+        "porteGE",
+        "porteGI",
+        "portemain",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "supportlampes",
+        "trous",
+        "vitrecrew",
+        "vitremain",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    },
+    {
+      "role": "RotorLeft",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -2.488401174545288,
+        -1.9540525078773499,
+        -0.3731689602136612
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "RotorRight",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -2.488401174545288,
+        1.9540523886680603,
+        -0.3731689229607582
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_1": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.20000000298023224,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_28": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_29": {
+      "base_color": [
+        0.7029150128364563,
+        0.7653639912605286,
+        0.8387460112571716
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Silver": {
+      "base_color": [
+        0.5,
+        0.52,
+        0.55
+      ],
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.06,
+        0.12,
+        0.22
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "bolD": "TT_Original_Silver",
+    "bolG": "TT_Original_Silver",
+    "direction": "TT_Original_Accent",
+    "echappes": "TT_Original_DarkMetal",
+    "heliceD": "TT_Original_DarkMetal",
+    "heliceG": "TT_Original_DarkMetal",
+    "profondeurD": "TT_Original_Accent",
+    "profondeurG": "TT_Original_Accent",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Source pose for scale validation before static cruise authoring; original flight configuration and retraction mechanics not yet accepted.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

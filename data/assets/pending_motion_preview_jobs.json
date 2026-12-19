@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "jobs": [
+    {
+      "id": "PendingRotor_AirCrane_Complete",
+      "source_id": "AirCrane",
+      "selection": "data/assets/review_selections/PendingRotor_AirCrane_Complete.json"
+    },
+    {
+      "id": "PendingRotor_Hornet_Complete",
+      "source_id": "Hornet",
+      "selection": "data/assets/review_selections/PendingRotor_Hornet_Complete.json"
+    },
+    {
+      "id": "PendingRotor_Griffon_Complete",
+      "source_id": "Griffon",
+      "selection": "data/assets/review_selections/PendingRotor_Griffon_Complete.json"
+    },
+    {
+      "id": "PendingRotor_CH37_Complete",
+      "source_id": "CH37",
+      "selection": "data/assets/review_selections/PendingRotor_CH37_Complete.json"
+    },
+    {
+      "id": "PendingRotor_Alouette_Complete",
+      "source_id": "Alouette",
+      "selection": "data/assets/review_selections/PendingRotor_Alouette_Complete.json"
+    },
+    {
+      "id": "PendingRotor_AlouetteFloats_Complete",
+      "source_id": "AlouetteFloats",
+      "selection": "data/assets/review_selections/PendingRotor_AlouetteFloats_Complete.json"
+    },
+    {
+      "id": "PendingRotor_X19_Complete",
+      "source_id": "X19",
+      "selection": "data/assets/review_selections/PendingRotor_X19_Complete.json"
+    },
+    {
+      "id": "PendingRotor_AirCrane_Main",
+      "source_id": "AirCrane",
+      "objects": [
+        "rotor",
+        "axerotor",
+        "blade1",
+        "blade1.006",
+        "blade1.007",
+        "blade1.008",
+        "blade1.009",
+        "blade1.010",
+        "blade2",
+        "blade2.006",
+        "blade2.007",
+        "blade2.008",
+        "blade2.009",
+        "blade2.010",
+        "blade3",
+        "blade3.006",
+        "blade3.007",
+        "blade3.008",
+        "blade3.009",
+        "blade3.010",
+        "blade4",
+        "blade4.006",
+        "blade4.007",
+        "blade4.008",
+        "blade4.009",
+        "blade4.010"
+      ],
+      "selection": "data/assets/review_selections/PendingRotor_AirCrane_Main.json"
+    },
+    {
+      "id": "PendingRotor_AirCrane_Tail",
+      "source_id": "AirCrane",
+      "objects": [
+        "rotortail",
+        "axetail",
+        "blade",
+        "blade.001",
+        "blade.002",
+        "blade.003"
+      ],
+      "selection": "data/assets/review_selections/PendingRotor_AirCrane_Tail.json"
+    },
+    {
+      "id": "PendingRotor_Hornet_Main",
+      "source_id": "Hornet",
+      "objects": [
+        "pale1",
+        "pale2",
+        "rotor",
+        "rotor2",
+        "rotor3",
+        "rotor4"
+      ],
+      "selection": "data/assets/review_selections/PendingRotor_Hornet_Main.json"
+    },
+    {
+      "id": "PendingRotor_Hornet_Pusher",
+      "source_id": "Hornet",
+      "objects": [
+        "helice",
+        "moyeu"
+      ],
+      "selection": "data/assets/review_selections/PendingRotor_Hornet_Pusher.json"
+    },
+    {
+      "id": "PendingRotor_Griffon_Main",
+      "source_id": "Griffon",
+      "objects": [
+        "starflex",
+        "starflex2",
+        "blade1",
+        "blade1.001",
+        "blade1.002",
+        "blade1.003",
+        "blade2",
+        "blade2.001",
+        "blade2.002",
+        "blade2.003",
+        "blade3",
+        "blade3.001",
+        "blade3.002",
+        "blade3.003",
+        "blade4",
+        "blade4.001",
+        "blade4.002",
+        "blade4.003"
+      ],
+      "selection": "data/assets/review_selections/PendingRotor_Griffon_Main.json"
+    },
+    {
+      "id": "PendingRotor_X19_FourProps",
+      "source_id": "X19",
+      "objects": [
+        "bolAD",
+        "bolAG",
+        "bolBD",
+        "bolBG",
+        "heliceAD",
+        "heliceAG",
+        "heliceBD",
+        "heliceBG"
+      ],
+      "selection": "data/assets/review_selections/PendingRotor_X19_FourProps.json"
+    }
+  ]
+}

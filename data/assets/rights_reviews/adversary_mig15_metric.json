@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_mig15",
+  "source_mesh_grant": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+  "primary_reference": {
+    "url": "https://www.planesoffame.org/aircraft/plane-MiG-15-flyer",
+    "evidence": {
+      "file": "Saved/AssetReview/adversary_evidence/mig15_flyable.html",
+      "sha256": "d6ce4e7d2d9046634a90e7f8b7682a081ce86d44fa65978a78526c073ac05045"
+    }
+  },
+  "target_span_m": 10.0838,
+  "target_length_m": 10.1092,
+  "reference_objects": [
+    "mig15"
+  ],
+  "reference_definition": "Planes of Fame flying MiG-15bis exhibit: span33ft1in,length33ft2in. Source family proxy fitted to this envelope; not identified as that serial or modification state.",
+  "authoring": {
+    "file": "reports/adversary_mig15_metric_authoring.json",
+    "sha256": "93f8337fd182e776f778fb65ed8a43f28cb6ee0ff74c4913d6834e24914d7189"
+  },
+  "limitations": [
+    "Family/reference-envelope approximation,not a certified manufacturer digital twin or exact source serial identification.",
+    "Ground height,CG,mass properties,engine/aero behavior and cockpit detail remain unmeasured. Source proxy geometry is low polygon.",
+    "Forward source fit is recorded separately from the uniform SI scale. Public reference values can differ by variant/probe/gear definition."
+  ]
+}

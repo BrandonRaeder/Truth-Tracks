@@ -1,0 +1,4557 @@
+{
+  "generated_utc": "2026-10-18T12:03:49.018984+00:00",
+  "blender": "5.0.0",
+  "assets": [
+    {
+      "asset_id": "grass_temperate_lawn_a",
+      "species": "grass_temperate_lawn",
+      "type": "temperate_lawn",
+      "variant": "a",
+      "biomes": [
+        "temperate",
+        "mediterranean",
+        "boreal"
+      ],
+      "land_use": [
+        "urban_lawn",
+        "park",
+        "residential",
+        "sports_field",
+        "golf"
+      ],
+      "height_m": 0.067,
+      "height_range_m": [
+        0.05,
+        0.1
+      ],
+      "footprint_diameter_m": 0.631,
+      "density_per_m2": 5.0,
+      "density_note": "0.6 m disc patches: 5 per m2 (grid ~0.45 m + jitter, random yaw) closes the turf",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261100,
+      "material_slots": [
+        "M_grass_temperate_lawn_Leaf"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 450,
+          "vertices": 900,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_a_LOD0.fbx",
+            "sha256": "4a767c0f0224b136adb75114c15373ef045e83e34e22840aff3c4e166116e8b2",
+            "bytes": 52460
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 198,
+          "vertices": 396,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_a_LOD1.fbx",
+            "sha256": "769eaf3938617af43904e9ed610f58d4de299e2c7c2a4a30798daf587b295735",
+            "bytes": 35180
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 78,
+          "vertices": 156,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_a_LOD2.fbx",
+            "sha256": "2fb65f12a7cd35779a255420b9d3c60a662e3e4c5f569fb6c4a10968a0bc9224",
+            "bytes": 26924
+          }
+        }
+      ],
+      "cards_lod0": 225,
+      "leaf_scale": 0.5,
+      "panicle_scale": 0,
+      "tris_per_lod": {
+        "LOD0": 450,
+        "LOD1": 198,
+        "LOD2": 78
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_lawn_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_BaseColor.png",
+              "sha256": "0c481c70a53dd9bd352ebf7d7cb15340c37cc7415978e77799eb4c56e6ab2bd8"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_GL.png",
+              "sha256": "1b12961e050b0cfaf9ed4e3506ef54669b39a692a1474179c86318be3e02c441"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_DX.png",
+              "sha256": "46af9563e20981056f39b5e6a1993c73c783c238cbd2e1d1bacecfa571fcf396"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_temperate_lawn_b",
+      "species": "grass_temperate_lawn",
+      "type": "temperate_lawn",
+      "variant": "b",
+      "biomes": [
+        "temperate",
+        "mediterranean",
+        "boreal"
+      ],
+      "land_use": [
+        "urban_lawn",
+        "park",
+        "residential",
+        "sports_field",
+        "golf"
+      ],
+      "height_m": 0.077,
+      "height_range_m": [
+        0.05,
+        0.1
+      ],
+      "footprint_diameter_m": 0.657,
+      "density_per_m2": 5.0,
+      "density_note": "0.6 m disc patches: 5 per m2 (grid ~0.45 m + jitter, random yaw) closes the turf",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261107,
+      "material_slots": [
+        "M_grass_temperate_lawn_Leaf"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 456,
+          "vertices": 912,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_b_LOD0.fbx",
+            "sha256": "e6290d6fcbbed17873f687d4ff95422a4d8b347ae40057907e12535d60f67650",
+            "bytes": 52924
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 214,
+          "vertices": 428,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_b_LOD1.fbx",
+            "sha256": "6daf9a371a800cefa120a03ad2c1a7750194fae010b8c220b4cf5eff4d6deb4b",
+            "bytes": 36316
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 96,
+          "vertices": 192,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_b_LOD2.fbx",
+            "sha256": "ef440bf7757650db4b2688bffe15cfa8ac3d031d209b65300480e7744dacce04",
+            "bytes": 28140
+          }
+        }
+      ],
+      "cards_lod0": 228,
+      "leaf_scale": 0.571,
+      "panicle_scale": 0,
+      "tris_per_lod": {
+        "LOD0": 456,
+        "LOD1": 214,
+        "LOD2": 96
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_lawn_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_BaseColor.png",
+              "sha256": "0c481c70a53dd9bd352ebf7d7cb15340c37cc7415978e77799eb4c56e6ab2bd8"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_GL.png",
+              "sha256": "1b12961e050b0cfaf9ed4e3506ef54669b39a692a1474179c86318be3e02c441"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_DX.png",
+              "sha256": "46af9563e20981056f39b5e6a1993c73c783c238cbd2e1d1bacecfa571fcf396"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_temperate_lawn_c",
+      "species": "grass_temperate_lawn",
+      "type": "temperate_lawn",
+      "variant": "c",
+      "biomes": [
+        "temperate",
+        "mediterranean",
+        "boreal"
+      ],
+      "land_use": [
+        "urban_lawn",
+        "park",
+        "residential",
+        "sports_field",
+        "golf"
+      ],
+      "height_m": 0.087,
+      "height_range_m": [
+        0.05,
+        0.1
+      ],
+      "footprint_diameter_m": 0.652,
+      "density_per_m2": 5.0,
+      "density_note": "0.6 m disc patches: 5 per m2 (grid ~0.45 m + jitter, random yaw) closes the turf",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261114,
+      "material_slots": [
+        "M_grass_temperate_lawn_Leaf"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 418,
+          "vertices": 836,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_c_LOD0.fbx",
+            "sha256": "09302ff4e7ce11a61b0858810961a240cd724173e8c1742f973cc8a1ab639274",
+            "bytes": 50380
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 196,
+          "vertices": 392,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_c_LOD1.fbx",
+            "sha256": "1ce84bc2104cf5d99f458adec1184210502496a2cd6b96a51b2be9a50c25f74a",
+            "bytes": 35084
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 70,
+          "vertices": 140,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_c_LOD2.fbx",
+            "sha256": "934e89b9ddaf299675e68dd721e13037db6b27c771af4f5d4cb36b2031cea0e1",
+            "bytes": 26364
+          }
+        }
+      ],
+      "cards_lod0": 209,
+      "leaf_scale": 0.646,
+      "panicle_scale": 0,
+      "tris_per_lod": {
+        "LOD0": 418,
+        "LOD1": 196,
+        "LOD2": 70
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_lawn_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_BaseColor.png",
+              "sha256": "0c481c70a53dd9bd352ebf7d7cb15340c37cc7415978e77799eb4c56e6ab2bd8"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_GL.png",
+              "sha256": "1b12961e050b0cfaf9ed4e3506ef54669b39a692a1474179c86318be3e02c441"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_DX.png",
+              "sha256": "46af9563e20981056f39b5e6a1993c73c783c238cbd2e1d1bacecfa571fcf396"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_temperate_lawn_d",
+      "species": "grass_temperate_lawn",
+      "type": "temperate_lawn",
+      "variant": "d",
+      "biomes": [
+        "temperate",
+        "mediterranean",
+        "boreal"
+      ],
+      "land_use": [
+        "urban_lawn",
+        "park",
+        "residential",
+        "sports_field",
+        "golf"
+      ],
+      "height_m": 0.095,
+      "height_range_m": [
+        0.05,
+        0.1
+      ],
+      "footprint_diameter_m": 0.681,
+      "density_per_m2": 5.0,
+      "density_note": "0.6 m disc patches: 5 per m2 (grid ~0.45 m + jitter, random yaw) closes the turf",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261121,
+      "material_slots": [
+        "M_grass_temperate_lawn_Leaf"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 476,
+          "vertices": 952,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_d_LOD0.fbx",
+            "sha256": "10d64d8f0c0fe71f255e8209efbd8592696085238c4199f8f6a2df5b1c2c096f",
+            "bytes": 54252
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 222,
+          "vertices": 444,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_d_LOD1.fbx",
+            "sha256": "2b4806b58b71e1acd23d16e5d77d8c4f722418a910021f601a8d59bb7a46ddd7",
+            "bytes": 36828
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 82,
+          "vertices": 164,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_d_LOD2.fbx",
+            "sha256": "490007aa00cf63c941ff400a0bb4a42902ad04170de01f460055c105c13fb472",
+            "bytes": 27212
+          }
+        }
+      ],
+      "cards_lod0": 238,
+      "leaf_scale": 0.709,
+      "panicle_scale": 0,
+      "tris_per_lod": {
+        "LOD0": 476,
+        "LOD1": 222,
+        "LOD2": 82
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_lawn_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_BaseColor.png",
+              "sha256": "0c481c70a53dd9bd352ebf7d7cb15340c37cc7415978e77799eb4c56e6ab2bd8"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_GL.png",
+              "sha256": "1b12961e050b0cfaf9ed4e3506ef54669b39a692a1474179c86318be3e02c441"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_DX.png",
+              "sha256": "46af9563e20981056f39b5e6a1993c73c783c238cbd2e1d1bacecfa571fcf396"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_temperate_lawn_e",
+      "species": "grass_temperate_lawn",
+      "type": "temperate_lawn",
+      "variant": "e",
+      "biomes": [
+        "temperate",
+        "mediterranean",
+        "boreal"
+      ],
+      "land_use": [
+        "urban_lawn",
+        "park",
+        "residential",
+        "sports_field",
+        "golf"
+      ],
+      "height_m": 0.106,
+      "height_range_m": [
+        0.05,
+        0.1
+      ],
+      "footprint_diameter_m": 0.667,
+      "density_per_m2": 5.0,
+      "density_note": "0.6 m disc patches: 5 per m2 (grid ~0.45 m + jitter, random yaw) closes the turf",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261128,
+      "material_slots": [
+        "M_grass_temperate_lawn_Leaf"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 456,
+          "vertices": 912,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_e_LOD0.fbx",
+            "sha256": "6656f325793333e49f223aa3364154364412ec915269a2454335180d0ee3f9e6",
+            "bytes": 52972
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 204,
+          "vertices": 408,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_e_LOD1.fbx",
+            "sha256": "ada4b256386ba97bfccc3c801860e369258140a1984cb9ae6e433948c4268964",
+            "bytes": 35644
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 86,
+          "vertices": 172,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_lawn/grass_temperate_lawn_e_LOD2.fbx",
+            "sha256": "320dd86cad61eba01d54f964f727aff16350336e3e2fee2e999c34b753a42fd8",
+            "bytes": 27500
+          }
+        }
+      ],
+      "cards_lod0": 228,
+      "leaf_scale": 0.79,
+      "panicle_scale": 0,
+      "tris_per_lod": {
+        "LOD0": 456,
+        "LOD1": 204,
+        "LOD2": 86
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_lawn_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_BaseColor.png",
+              "sha256": "0c481c70a53dd9bd352ebf7d7cb15340c37cc7415978e77799eb4c56e6ab2bd8"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_GL.png",
+              "sha256": "1b12961e050b0cfaf9ed4e3506ef54669b39a692a1474179c86318be3e02c441"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_DX.png",
+              "sha256": "46af9563e20981056f39b5e6a1993c73c783c238cbd2e1d1bacecfa571fcf396"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_temperate_meadow_a",
+      "species": "grass_temperate_meadow",
+      "type": "temperate_meadow",
+      "variant": "a",
+      "biomes": [
+        "temperate",
+        "boreal"
+      ],
+      "land_use": [
+        "meadow",
+        "pasture",
+        "grassland",
+        "roadside_verge",
+        "fallow"
+      ],
+      "height_m": 0.386,
+      "height_range_m": [
+        0.3,
+        0.6
+      ],
+      "footprint_diameter_m": 0.688,
+      "density_per_m2": 8.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261200,
+      "material_slots": [
+        "M_grass_temperate_meadow_Leaf",
+        "M_grass_temperate_meadow_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 924,
+          "vertices": 1232,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_a_LOD0.fbx",
+            "sha256": "1a7a8386e7d0777e3e4ed3165bb57e4b93e0815a6bf31659e91bf98ad6633adb",
+            "bytes": 73500
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 296,
+          "vertices": 444,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_a_LOD1.fbx",
+            "sha256": "b64a21b823851e3670bc954464490cce10f652855efbf0e5aae5f9285874c00e",
+            "bytes": 42684
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 30,
+          "vertices": 60,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_a_LOD2.fbx",
+            "sha256": "556fd1faa930c1bd02271ee4f66f20ba471fe38f707f015db8d54b2200a34dfd",
+            "bytes": 28092
+          }
+        }
+      ],
+      "cards_lod0": 154,
+      "leaf_scale": 0.6,
+      "panicle_scale": 0.5,
+      "tris_per_lod": {
+        "LOD0": 924,
+        "LOD1": 296,
+        "LOD2": 30
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_meadow_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_BaseColor.png",
+              "sha256": "01cba03a633b7458f499713f0e90b0338e51c848c2e1060d37a0e70aba3a2a14"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_GL.png",
+              "sha256": "e9440da4b6817fd1ba134f6dc8d8553cc03206b45d608ed68781f2654053ca00"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_DX.png",
+              "sha256": "22d7b217f9632dbf510b8628527450e569d62a09c3dff7bdc90468b6cf491368"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_temperate_meadow_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_BaseColor.png",
+              "sha256": "04a028de1195fcd43dcbf906231d3016b4916b4fbb277f70968ae46704e08cb6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_GL.png",
+              "sha256": "256a8b63dc861a16fc1ece99d37782ff04afbf6828aa36783e5532d4cd2a1fca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_DX.png",
+              "sha256": "616d219d9f1cd0db9f871433e20bf14bf845a9024146f5bc19c21dde2b002fe1"
+            }
+          ],
+          "license": "CC0-1.0 (generated, derived from CC0 inputs)",
+          "derived_from": [
+            "ambientcg:Foliage002",
+            "ambientcg:Foliage003"
+          ],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_temperate_meadow_b",
+      "species": "grass_temperate_meadow",
+      "type": "temperate_meadow",
+      "variant": "b",
+      "biomes": [
+        "temperate",
+        "boreal"
+      ],
+      "land_use": [
+        "meadow",
+        "pasture",
+        "grassland",
+        "roadside_verge",
+        "fallow"
+      ],
+      "height_m": 0.447,
+      "height_range_m": [
+        0.3,
+        0.6
+      ],
+      "footprint_diameter_m": 0.715,
+      "density_per_m2": 8.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261207,
+      "material_slots": [
+        "M_grass_temperate_meadow_Leaf",
+        "M_grass_temperate_meadow_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 840,
+          "vertices": 1120,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_b_LOD0.fbx",
+            "sha256": "1d5a6841460927e5a73e3de42f173451d4a328c12a315c5d1e4d844391631750",
+            "bytes": 69516
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 276,
+          "vertices": 414,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_b_LOD1.fbx",
+            "sha256": "5fe8425d4b0d1fd4126ce2802562b9a4ae2562083d4724ddafb012bfbcc7d0f5",
+            "bytes": 41740
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 66,
+          "vertices": 132,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_b_LOD2.fbx",
+            "sha256": "ac3a410b3ee4f143c118cd7c48477e261144798a9897ef8ad8611928fbd0997c",
+            "bytes": 30652
+          }
+        }
+      ],
+      "cards_lod0": 140,
+      "leaf_scale": 0.703,
+      "panicle_scale": 0.574,
+      "tris_per_lod": {
+        "LOD0": 840,
+        "LOD1": 276,
+        "LOD2": 66
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_meadow_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_BaseColor.png",
+              "sha256": "01cba03a633b7458f499713f0e90b0338e51c848c2e1060d37a0e70aba3a2a14"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_GL.png",
+              "sha256": "e9440da4b6817fd1ba134f6dc8d8553cc03206b45d608ed68781f2654053ca00"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_DX.png",
+              "sha256": "22d7b217f9632dbf510b8628527450e569d62a09c3dff7bdc90468b6cf491368"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_temperate_meadow_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_BaseColor.png",
+              "sha256": "04a028de1195fcd43dcbf906231d3016b4916b4fbb277f70968ae46704e08cb6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_GL.png",
+              "sha256": "256a8b63dc861a16fc1ece99d37782ff04afbf6828aa36783e5532d4cd2a1fca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_DX.png",
+              "sha256": "616d219d9f1cd0db9f871433e20bf14bf845a9024146f5bc19c21dde2b002fe1"
+            }
+          ],
+          "license": "CC0-1.0 (generated, derived from CC0 inputs)",
+          "derived_from": [
+            "ambientcg:Foliage002",
+            "ambientcg:Foliage003"
+          ],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_temperate_meadow_c",
+      "species": "grass_temperate_meadow",
+      "type": "temperate_meadow",
+      "variant": "c",
+      "biomes": [
+        "temperate",
+        "boreal"
+      ],
+      "land_use": [
+        "meadow",
+        "pasture",
+        "grassland",
+        "roadside_verge",
+        "fallow"
+      ],
+      "height_m": 0.485,
+      "height_range_m": [
+        0.3,
+        0.6
+      ],
+      "footprint_diameter_m": 0.707,
+      "density_per_m2": 8.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261214,
+      "material_slots": [
+        "M_grass_temperate_meadow_Leaf",
+        "M_grass_temperate_meadow_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 840,
+          "vertices": 1120,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_c_LOD0.fbx",
+            "sha256": "59339529fbfbbcf2dd99ed56f06ca8e685701833332d2e870533177bcefeacca",
+            "bytes": 69276
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 304,
+          "vertices": 456,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_c_LOD1.fbx",
+            "sha256": "4e13e33a8cab5f8323201effbfae011b61bf19efefc572c414193739bc73d4d7",
+            "bytes": 43196
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 66,
+          "vertices": 132,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_c_LOD2.fbx",
+            "sha256": "d94c6ed046b95683a9bac4346845fd90f30717702f50931c92e66cb2ee0b986f",
+            "bytes": 30604
+          }
+        }
+      ],
+      "cards_lod0": 140,
+      "leaf_scale": 0.798,
+      "panicle_scale": 0.655,
+      "tris_per_lod": {
+        "LOD0": 840,
+        "LOD1": 304,
+        "LOD2": 66
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_meadow_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_BaseColor.png",
+              "sha256": "01cba03a633b7458f499713f0e90b0338e51c848c2e1060d37a0e70aba3a2a14"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_GL.png",
+              "sha256": "e9440da4b6817fd1ba134f6dc8d8553cc03206b45d608ed68781f2654053ca00"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_DX.png",
+              "sha256": "22d7b217f9632dbf510b8628527450e569d62a09c3dff7bdc90468b6cf491368"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_temperate_meadow_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_BaseColor.png",
+              "sha256": "04a028de1195fcd43dcbf906231d3016b4916b4fbb277f70968ae46704e08cb6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_GL.png",
+              "sha256": "256a8b63dc861a16fc1ece99d37782ff04afbf6828aa36783e5532d4cd2a1fca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_DX.png",
+              "sha256": "616d219d9f1cd0db9f871433e20bf14bf845a9024146f5bc19c21dde2b002fe1"
+            }
+          ],
+          "license": "CC0-1.0 (generated, derived from CC0 inputs)",
+          "derived_from": [
+            "ambientcg:Foliage002",
+            "ambientcg:Foliage003"
+          ],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_temperate_meadow_d",
+      "species": "grass_temperate_meadow",
+      "type": "temperate_meadow",
+      "variant": "d",
+      "biomes": [
+        "temperate",
+        "boreal"
+      ],
+      "land_use": [
+        "meadow",
+        "pasture",
+        "grassland",
+        "roadside_verge",
+        "fallow"
+      ],
+      "height_m": 0.539,
+      "height_range_m": [
+        0.3,
+        0.6
+      ],
+      "footprint_diameter_m": 0.854,
+      "density_per_m2": 8.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261221,
+      "material_slots": [
+        "M_grass_temperate_meadow_Leaf",
+        "M_grass_temperate_meadow_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 810,
+          "vertices": 1080,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_d_LOD0.fbx",
+            "sha256": "dcffccdb7ecee8963cb1362f619b7f80c6a62304af4b77c44c0d1355ad9b8973",
+            "bytes": 67788
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 264,
+          "vertices": 396,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_d_LOD1.fbx",
+            "sha256": "b7743492fe9d0983e2f0278ae55c42e4f3dee9b7a0148b5ac91a63efa1fae093",
+            "bytes": 40972
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 46,
+          "vertices": 92,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_d_LOD2.fbx",
+            "sha256": "b859aee5e8886fc909579a6ba4400180a3b3b49916ae8cbdb8065667a207a997",
+            "bytes": 29372
+          }
+        }
+      ],
+      "cards_lod0": 135,
+      "leaf_scale": 0.908,
+      "panicle_scale": 0.708,
+      "tris_per_lod": {
+        "LOD0": 810,
+        "LOD1": 264,
+        "LOD2": 46
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_meadow_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_BaseColor.png",
+              "sha256": "01cba03a633b7458f499713f0e90b0338e51c848c2e1060d37a0e70aba3a2a14"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_GL.png",
+              "sha256": "e9440da4b6817fd1ba134f6dc8d8553cc03206b45d608ed68781f2654053ca00"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_DX.png",
+              "sha256": "22d7b217f9632dbf510b8628527450e569d62a09c3dff7bdc90468b6cf491368"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_temperate_meadow_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_BaseColor.png",
+              "sha256": "04a028de1195fcd43dcbf906231d3016b4916b4fbb277f70968ae46704e08cb6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_GL.png",
+              "sha256": "256a8b63dc861a16fc1ece99d37782ff04afbf6828aa36783e5532d4cd2a1fca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_DX.png",
+              "sha256": "616d219d9f1cd0db9f871433e20bf14bf845a9024146f5bc19c21dde2b002fe1"
+            }
+          ],
+          "license": "CC0-1.0 (generated, derived from CC0 inputs)",
+          "derived_from": [
+            "ambientcg:Foliage002",
+            "ambientcg:Foliage003"
+          ],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_temperate_meadow_e",
+      "species": "grass_temperate_meadow",
+      "type": "temperate_meadow",
+      "variant": "e",
+      "biomes": [
+        "temperate",
+        "boreal"
+      ],
+      "land_use": [
+        "meadow",
+        "pasture",
+        "grassland",
+        "roadside_verge",
+        "fallow"
+      ],
+      "height_m": 0.601,
+      "height_range_m": [
+        0.3,
+        0.6
+      ],
+      "footprint_diameter_m": 0.937,
+      "density_per_m2": 8.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261228,
+      "material_slots": [
+        "M_grass_temperate_meadow_Leaf",
+        "M_grass_temperate_meadow_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 906,
+          "vertices": 1208,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_e_LOD0.fbx",
+            "sha256": "31cce6a68c75679e2ba3524e843ed75f61a17e8aad6b55e9d7edcd8169edf97e",
+            "bytes": 72604
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 292,
+          "vertices": 438,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_e_LOD1.fbx",
+            "sha256": "97428310ee1ef7e1a70ad81cbf5aedd76ae8b05645124f3b9e4ab29f54186fdd",
+            "bytes": 42540
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 46,
+          "vertices": 92,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_temperate_meadow/grass_temperate_meadow_e_LOD2.fbx",
+            "sha256": "225aa30535f75af5d311122ce680d1b4a11bca3c4cd7ed4207337aebb0d70cdb",
+            "bytes": 29356
+          }
+        }
+      ],
+      "cards_lod0": 151,
+      "leaf_scale": 1.012,
+      "panicle_scale": 0.804,
+      "tris_per_lod": {
+        "LOD0": 906,
+        "LOD1": 292,
+        "LOD2": 46
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_temperate_meadow_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_BaseColor.png",
+              "sha256": "01cba03a633b7458f499713f0e90b0338e51c848c2e1060d37a0e70aba3a2a14"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_GL.png",
+              "sha256": "e9440da4b6817fd1ba134f6dc8d8553cc03206b45d608ed68781f2654053ca00"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_DX.png",
+              "sha256": "22d7b217f9632dbf510b8628527450e569d62a09c3dff7bdc90468b6cf491368"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_temperate_meadow_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_BaseColor.png",
+              "sha256": "04a028de1195fcd43dcbf906231d3016b4916b4fbb277f70968ae46704e08cb6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_GL.png",
+              "sha256": "256a8b63dc861a16fc1ece99d37782ff04afbf6828aa36783e5532d4cd2a1fca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_DX.png",
+              "sha256": "616d219d9f1cd0db9f871433e20bf14bf845a9024146f5bc19c21dde2b002fe1"
+            }
+          ],
+          "license": "CC0-1.0 (generated, derived from CC0 inputs)",
+          "derived_from": [
+            "ambientcg:Foliage002",
+            "ambientcg:Foliage003"
+          ],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tallgrass_prairie_a",
+      "species": "grass_tallgrass_prairie",
+      "type": "tallgrass_prairie",
+      "variant": "a",
+      "biomes": [
+        "temperate"
+      ],
+      "land_use": [
+        "grassland",
+        "tallgrass_prairie",
+        "pasture",
+        "conservation_reserve"
+      ],
+      "height_m": 0.907,
+      "height_range_m": [
+        0.8,
+        1.8
+      ],
+      "footprint_diameter_m": 0.891,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261300,
+      "material_slots": [
+        "M_grass_tallgrass_prairie_Leaf",
+        "M_grass_tallgrass_prairie_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 762,
+          "vertices": 1016,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_a_LOD0.fbx",
+            "sha256": "90748bf5d8cf7bf5692e780678054440080a0998dd8f4cbd5e43a1a6ce7ce276",
+            "bytes": 65324
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 212,
+          "vertices": 318,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_a_LOD1.fbx",
+            "sha256": "e30e315c8e45dc6af0b403c8be817e7d25f2add2d808035e664ece6c9a8518f6",
+            "bytes": 38140
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 44,
+          "vertices": 88,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_a_LOD2.fbx",
+            "sha256": "1f725a8b3870e17cba7e7759afb1b15e188245efc547a30edebf271a3abb54e1",
+            "bytes": 29244
+          }
+        }
+      ],
+      "cards_lod0": 127,
+      "leaf_scale": 0.72,
+      "panicle_scale": 0.5,
+      "tris_per_lod": {
+        "LOD0": 762,
+        "LOD1": 212,
+        "LOD2": 44
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_BaseColor.png",
+              "sha256": "1ba45c71ffa8c7d58ed8cda7d744ad89a0f7638d2322cd78862072112eef6c71"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_GL.png",
+              "sha256": "7ed39ed9502569a0edcee2a519e6cc9dcc5d4966cac592762cc3717e174fefe9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_DX.png",
+              "sha256": "be7763259dc5c28d2432a41bf0803c744ed8b25fef7fe3b891d65b27e3f4f42c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_BaseColor.png",
+              "sha256": "c10c1170e325c7c57bfcc8238d7d6f8d22b6cd1cf30f5c52a05d3e537071a152"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_GL.png",
+              "sha256": "8f84168b5066bb8fb06f04feae24a8fb193d22bcb9c4d61eba34b6b0fabe7926"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_DX.png",
+              "sha256": "808f78bf8d35beb7ccbdb0deb96d2da9a559236cea5950d5e55c472a00592091"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tallgrass_prairie_b",
+      "species": "grass_tallgrass_prairie",
+      "type": "tallgrass_prairie",
+      "variant": "b",
+      "biomes": [
+        "temperate"
+      ],
+      "land_use": [
+        "grassland",
+        "tallgrass_prairie",
+        "pasture",
+        "conservation_reserve"
+      ],
+      "height_m": 1.023,
+      "height_range_m": [
+        0.8,
+        1.8
+      ],
+      "footprint_diameter_m": 0.968,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261307,
+      "material_slots": [
+        "M_grass_tallgrass_prairie_Leaf",
+        "M_grass_tallgrass_prairie_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 720,
+          "vertices": 960,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_b_LOD0.fbx",
+            "sha256": "701668ebac6a1f9eaa883ca22629ca776b9880d8b9ea49f2061e72d9c890dac1",
+            "bytes": 63260
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 204,
+          "vertices": 306,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_b_LOD1.fbx",
+            "sha256": "463fc153cc1ccad606b0b20bb2fe940d54ceb448cf47c08f215e217ec73fbb0b",
+            "bytes": 37692
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 46,
+          "vertices": 92,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_b_LOD2.fbx",
+            "sha256": "f7caea547382bb5f98b1482beccffdde03088afb345811e7f578c85db32efad9",
+            "bytes": 29404
+          }
+        }
+      ],
+      "cards_lod0": 120,
+      "leaf_scale": 0.786,
+      "panicle_scale": 0.597,
+      "tris_per_lod": {
+        "LOD0": 720,
+        "LOD1": 204,
+        "LOD2": 46
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_BaseColor.png",
+              "sha256": "1ba45c71ffa8c7d58ed8cda7d744ad89a0f7638d2322cd78862072112eef6c71"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_GL.png",
+              "sha256": "7ed39ed9502569a0edcee2a519e6cc9dcc5d4966cac592762cc3717e174fefe9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_DX.png",
+              "sha256": "be7763259dc5c28d2432a41bf0803c744ed8b25fef7fe3b891d65b27e3f4f42c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_BaseColor.png",
+              "sha256": "c10c1170e325c7c57bfcc8238d7d6f8d22b6cd1cf30f5c52a05d3e537071a152"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_GL.png",
+              "sha256": "8f84168b5066bb8fb06f04feae24a8fb193d22bcb9c4d61eba34b6b0fabe7926"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_DX.png",
+              "sha256": "808f78bf8d35beb7ccbdb0deb96d2da9a559236cea5950d5e55c472a00592091"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tallgrass_prairie_c",
+      "species": "grass_tallgrass_prairie",
+      "type": "tallgrass_prairie",
+      "variant": "c",
+      "biomes": [
+        "temperate"
+      ],
+      "land_use": [
+        "grassland",
+        "tallgrass_prairie",
+        "pasture",
+        "conservation_reserve"
+      ],
+      "height_m": 1.379,
+      "height_range_m": [
+        0.8,
+        1.8
+      ],
+      "footprint_diameter_m": 1.046,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261314,
+      "material_slots": [
+        "M_grass_tallgrass_prairie_Leaf",
+        "M_grass_tallgrass_prairie_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 780,
+          "vertices": 1040,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_c_LOD0.fbx",
+            "sha256": "b3c143189a2d0ae23d4246f3e0136e03cb0a5e1220a35eec488d200d6d655cd7",
+            "bytes": 66284
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 260,
+          "vertices": 390,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_c_LOD1.fbx",
+            "sha256": "b000a2dd08ebc495bcbd38fdd59bf14e5a3a5cdf1c7468b10ba0053f8b3c2764",
+            "bytes": 40780
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 58,
+          "vertices": 116,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_c_LOD2.fbx",
+            "sha256": "ef039dcc59c5cafff6ca01070540655a3cc20907bfc9ba86c4d15867d7f5dccb",
+            "bytes": 30252
+          }
+        }
+      ],
+      "cards_lod0": 130,
+      "leaf_scale": 0.857,
+      "panicle_scale": 0.713,
+      "tris_per_lod": {
+        "LOD0": 780,
+        "LOD1": 260,
+        "LOD2": 58
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_BaseColor.png",
+              "sha256": "1ba45c71ffa8c7d58ed8cda7d744ad89a0f7638d2322cd78862072112eef6c71"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_GL.png",
+              "sha256": "7ed39ed9502569a0edcee2a519e6cc9dcc5d4966cac592762cc3717e174fefe9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_DX.png",
+              "sha256": "be7763259dc5c28d2432a41bf0803c744ed8b25fef7fe3b891d65b27e3f4f42c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_BaseColor.png",
+              "sha256": "c10c1170e325c7c57bfcc8238d7d6f8d22b6cd1cf30f5c52a05d3e537071a152"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_GL.png",
+              "sha256": "8f84168b5066bb8fb06f04feae24a8fb193d22bcb9c4d61eba34b6b0fabe7926"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_DX.png",
+              "sha256": "808f78bf8d35beb7ccbdb0deb96d2da9a559236cea5950d5e55c472a00592091"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tallgrass_prairie_d",
+      "species": "grass_tallgrass_prairie",
+      "type": "tallgrass_prairie",
+      "variant": "d",
+      "biomes": [
+        "temperate"
+      ],
+      "land_use": [
+        "grassland",
+        "tallgrass_prairie",
+        "pasture",
+        "conservation_reserve"
+      ],
+      "height_m": 1.459,
+      "height_range_m": [
+        0.8,
+        1.8
+      ],
+      "footprint_diameter_m": 1.138,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261321,
+      "material_slots": [
+        "M_grass_tallgrass_prairie_Leaf",
+        "M_grass_tallgrass_prairie_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 696,
+          "vertices": 928,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_d_LOD0.fbx",
+            "sha256": "5fb5349a1ce31bdff41fdcd8f80a55973496121087ca55db4763f61d0970f1d3",
+            "bytes": 62140
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 192,
+          "vertices": 288,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_d_LOD1.fbx",
+            "sha256": "b70b1dcc3f0910483e8158589d8fa6443a9c3b7d77aaa1cb5256fc5c0b28061a",
+            "bytes": 37084
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 46,
+          "vertices": 92,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_d_LOD2.fbx",
+            "sha256": "73b9385ad09ee28b51dc820478024916a724ad5342d8b5d34f7b1c07a3d65e5f",
+            "bytes": 29404
+          }
+        }
+      ],
+      "cards_lod0": 116,
+      "leaf_scale": 0.918,
+      "panicle_scale": 0.828,
+      "tris_per_lod": {
+        "LOD0": 696,
+        "LOD1": 192,
+        "LOD2": 46
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_BaseColor.png",
+              "sha256": "1ba45c71ffa8c7d58ed8cda7d744ad89a0f7638d2322cd78862072112eef6c71"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_GL.png",
+              "sha256": "7ed39ed9502569a0edcee2a519e6cc9dcc5d4966cac592762cc3717e174fefe9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_DX.png",
+              "sha256": "be7763259dc5c28d2432a41bf0803c744ed8b25fef7fe3b891d65b27e3f4f42c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_BaseColor.png",
+              "sha256": "c10c1170e325c7c57bfcc8238d7d6f8d22b6cd1cf30f5c52a05d3e537071a152"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_GL.png",
+              "sha256": "8f84168b5066bb8fb06f04feae24a8fb193d22bcb9c4d61eba34b6b0fabe7926"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_DX.png",
+              "sha256": "808f78bf8d35beb7ccbdb0deb96d2da9a559236cea5950d5e55c472a00592091"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tallgrass_prairie_e",
+      "species": "grass_tallgrass_prairie",
+      "type": "tallgrass_prairie",
+      "variant": "e",
+      "biomes": [
+        "temperate"
+      ],
+      "land_use": [
+        "grassland",
+        "tallgrass_prairie",
+        "pasture",
+        "conservation_reserve"
+      ],
+      "height_m": 1.787,
+      "height_range_m": [
+        0.8,
+        1.8
+      ],
+      "footprint_diameter_m": 1.211,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261328,
+      "material_slots": [
+        "M_grass_tallgrass_prairie_Leaf",
+        "M_grass_tallgrass_prairie_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 780,
+          "vertices": 1040,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_e_LOD0.fbx",
+            "sha256": "cacc1bfedfb3f6f53274fde846d1c96b64072fd1dd95125e1e01927516e920cf",
+            "bytes": 66620
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 196,
+          "vertices": 294,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_e_LOD1.fbx",
+            "sha256": "7a04dc9e8536449aa96ac79a3e510e6f97e4b25e28867f319b24042ce2490057",
+            "bytes": 37292
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 44,
+          "vertices": 88,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tallgrass_prairie/grass_tallgrass_prairie_e_LOD2.fbx",
+            "sha256": "d0b345c63d3917bbd9d16915ff30e49429717cf43cf31017c3f1880dd360d084",
+            "bytes": 29276
+          }
+        }
+      ],
+      "cards_lod0": 130,
+      "leaf_scale": 0.976,
+      "panicle_scale": 0.948,
+      "tris_per_lod": {
+        "LOD0": 780,
+        "LOD1": 196,
+        "LOD2": 44
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_BaseColor.png",
+              "sha256": "1ba45c71ffa8c7d58ed8cda7d744ad89a0f7638d2322cd78862072112eef6c71"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_GL.png",
+              "sha256": "7ed39ed9502569a0edcee2a519e6cc9dcc5d4966cac592762cc3717e174fefe9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_DX.png",
+              "sha256": "be7763259dc5c28d2432a41bf0803c744ed8b25fef7fe3b891d65b27e3f4f42c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tallgrass_prairie_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_BaseColor.png",
+              "sha256": "c10c1170e325c7c57bfcc8238d7d6f8d22b6cd1cf30f5c52a05d3e537071a152"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_GL.png",
+              "sha256": "8f84168b5066bb8fb06f04feae24a8fb193d22bcb9c4d61eba34b6b0fabe7926"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_DX.png",
+              "sha256": "808f78bf8d35beb7ccbdb0deb96d2da9a559236cea5950d5e55c472a00592091"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_savanna_tussock_a",
+      "species": "grass_savanna_tussock",
+      "type": "savanna_tussock",
+      "variant": "a",
+      "biomes": [
+        "tropical_savanna",
+        "arid_desert"
+      ],
+      "land_use": [
+        "savanna",
+        "grassland",
+        "pasture",
+        "rangeland"
+      ],
+      "height_m": 0.375,
+      "height_range_m": [
+        0.3,
+        1.0
+      ],
+      "footprint_diameter_m": 0.553,
+      "density_per_m2": 2.5,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261400,
+      "material_slots": [
+        "M_grass_savanna_tussock_Leaf",
+        "M_grass_savanna_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 786,
+          "vertices": 1048,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_a_LOD0.fbx",
+            "sha256": "0c2dba47c41809c15648d15faf972839014c7f2ebdd38cb02202d40dc1673d6a",
+            "bytes": 66444
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 244,
+          "vertices": 366,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_a_LOD1.fbx",
+            "sha256": "c08ff2cf66e50ad1b74c5284ede640a4c50313d748499329c884557901e23edb",
+            "bytes": 39884
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 50,
+          "vertices": 100,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_a_LOD2.fbx",
+            "sha256": "8df9cd31d75e1c341cb0cf49fa16021ad47c09d580d58f82cdb4420003516308",
+            "bytes": 29612
+          }
+        }
+      ],
+      "cards_lod0": 131,
+      "leaf_scale": 0.5,
+      "panicle_scale": 0.4,
+      "tris_per_lod": {
+        "LOD0": 786,
+        "LOD1": 244,
+        "LOD2": 50
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_savanna_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_BaseColor.png",
+              "sha256": "5090ebd1c6a81e650d7dbc55cb552cced76f8add3cdaf96e264ce23826fbbc34"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_GL.png",
+              "sha256": "b9e8342a73b193a2f42006a865e8a00e97abfe1f2f22df1bbb7cab1bd9ba9d48"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_DX.png",
+              "sha256": "86150474fc604c5c33f0a2ed1757d913efda396296b281ca4d1ca7812aebddfe"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_savanna_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_BaseColor.png",
+              "sha256": "f20db936e31b8b60ba722418d504b89a23a6387fb96b7104d0b9d9b1aaa9f6e9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_GL.png",
+              "sha256": "71ad438ff0578f41793cb8a09154c52d3376d28869feb1dbb8bf2567bf638aca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_DX.png",
+              "sha256": "e2d63280eec05f8245192c8d7c2848b08ca7478ec9773c4f4ec7d5c7130de5cc"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_savanna_tussock_b",
+      "species": "grass_savanna_tussock",
+      "type": "savanna_tussock",
+      "variant": "b",
+      "biomes": [
+        "tropical_savanna",
+        "arid_desert"
+      ],
+      "land_use": [
+        "savanna",
+        "grassland",
+        "pasture",
+        "rangeland"
+      ],
+      "height_m": 0.579,
+      "height_range_m": [
+        0.3,
+        1.0
+      ],
+      "footprint_diameter_m": 0.643,
+      "density_per_m2": 2.5,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261407,
+      "material_slots": [
+        "M_grass_savanna_tussock_Leaf",
+        "M_grass_savanna_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 762,
+          "vertices": 1016,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_b_LOD0.fbx",
+            "sha256": "49f180d9f1816d711f7c5a09de1cedccec151eb8ad20da4d0f72bee200e066c5",
+            "bytes": 65324
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 200,
+          "vertices": 300,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_b_LOD1.fbx",
+            "sha256": "5cc284db4549115dc21a8fad8c8d38fb4c23302d49299536e246675f4cbf083f",
+            "bytes": 37388
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 34,
+          "vertices": 68,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_b_LOD2.fbx",
+            "sha256": "fac310c37e212b4b08c17a29fc78df48b3f5885cd2a76de61a4439995327b323",
+            "bytes": 28428
+          }
+        }
+      ],
+      "cards_lod0": 127,
+      "leaf_scale": 0.628,
+      "panicle_scale": 0.548,
+      "tris_per_lod": {
+        "LOD0": 762,
+        "LOD1": 200,
+        "LOD2": 34
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_savanna_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_BaseColor.png",
+              "sha256": "5090ebd1c6a81e650d7dbc55cb552cced76f8add3cdaf96e264ce23826fbbc34"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_GL.png",
+              "sha256": "b9e8342a73b193a2f42006a865e8a00e97abfe1f2f22df1bbb7cab1bd9ba9d48"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_DX.png",
+              "sha256": "86150474fc604c5c33f0a2ed1757d913efda396296b281ca4d1ca7812aebddfe"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_savanna_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_BaseColor.png",
+              "sha256": "f20db936e31b8b60ba722418d504b89a23a6387fb96b7104d0b9d9b1aaa9f6e9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_GL.png",
+              "sha256": "71ad438ff0578f41793cb8a09154c52d3376d28869feb1dbb8bf2567bf638aca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_DX.png",
+              "sha256": "e2d63280eec05f8245192c8d7c2848b08ca7478ec9773c4f4ec7d5c7130de5cc"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_savanna_tussock_c",
+      "species": "grass_savanna_tussock",
+      "type": "savanna_tussock",
+      "variant": "c",
+      "biomes": [
+        "tropical_savanna",
+        "arid_desert"
+      ],
+      "land_use": [
+        "savanna",
+        "grassland",
+        "pasture",
+        "rangeland"
+      ],
+      "height_m": 0.682,
+      "height_range_m": [
+        0.3,
+        1.0
+      ],
+      "footprint_diameter_m": 0.65,
+      "density_per_m2": 2.5,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261414,
+      "material_slots": [
+        "M_grass_savanna_tussock_Leaf",
+        "M_grass_savanna_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 780,
+          "vertices": 1040,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_c_LOD0.fbx",
+            "sha256": "6e4481cf5341bc01c0e49d225cd2b4eabd8328d5aa77da34babd036ad079a4b5",
+            "bytes": 66732
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 228,
+          "vertices": 342,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_c_LOD1.fbx",
+            "sha256": "e36fcdcd69a069830a9b8b6378e3fe5a41fecc6d95c4f137bafe9205320297a0",
+            "bytes": 39084
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 36,
+          "vertices": 72,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_c_LOD2.fbx",
+            "sha256": "78d58f109277ba13acf735bbe580bf6448789d1fa86f0f7c5067d195de8dfefc",
+            "bytes": 28604
+          }
+        }
+      ],
+      "cards_lod0": 130,
+      "leaf_scale": 0.746,
+      "panicle_scale": 0.705,
+      "tris_per_lod": {
+        "LOD0": 780,
+        "LOD1": 228,
+        "LOD2": 36
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_savanna_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_BaseColor.png",
+              "sha256": "5090ebd1c6a81e650d7dbc55cb552cced76f8add3cdaf96e264ce23826fbbc34"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_GL.png",
+              "sha256": "b9e8342a73b193a2f42006a865e8a00e97abfe1f2f22df1bbb7cab1bd9ba9d48"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_DX.png",
+              "sha256": "86150474fc604c5c33f0a2ed1757d913efda396296b281ca4d1ca7812aebddfe"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_savanna_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_BaseColor.png",
+              "sha256": "f20db936e31b8b60ba722418d504b89a23a6387fb96b7104d0b9d9b1aaa9f6e9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_GL.png",
+              "sha256": "71ad438ff0578f41793cb8a09154c52d3376d28869feb1dbb8bf2567bf638aca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_DX.png",
+              "sha256": "e2d63280eec05f8245192c8d7c2848b08ca7478ec9773c4f4ec7d5c7130de5cc"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_savanna_tussock_d",
+      "species": "grass_savanna_tussock",
+      "type": "savanna_tussock",
+      "variant": "d",
+      "biomes": [
+        "tropical_savanna",
+        "arid_desert"
+      ],
+      "land_use": [
+        "savanna",
+        "grassland",
+        "pasture",
+        "rangeland"
+      ],
+      "height_m": 0.84,
+      "height_range_m": [
+        0.3,
+        1.0
+      ],
+      "footprint_diameter_m": 0.868,
+      "density_per_m2": 2.5,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261421,
+      "material_slots": [
+        "M_grass_savanna_tussock_Leaf",
+        "M_grass_savanna_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 768,
+          "vertices": 1024,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_d_LOD0.fbx",
+            "sha256": "0278f1c4fc590a2d743edb2dec2b3f4b179ee596865c16b80dc261a8187c7eb3",
+            "bytes": 65500
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 240,
+          "vertices": 360,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_d_LOD1.fbx",
+            "sha256": "9c76e614fd7d5d51b945d97021c833104b6ddbf429c08e6465f805ec9de45053",
+            "bytes": 39708
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 44,
+          "vertices": 88,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_d_LOD2.fbx",
+            "sha256": "049457a050deba8e338454ba4333f7324a4e6b2b78baf5a771a04d79c00bb0d2",
+            "bytes": 29180
+          }
+        }
+      ],
+      "cards_lod0": 128,
+      "leaf_scale": 0.852,
+      "panicle_scale": 0.839,
+      "tris_per_lod": {
+        "LOD0": 768,
+        "LOD1": 240,
+        "LOD2": 44
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_savanna_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_BaseColor.png",
+              "sha256": "5090ebd1c6a81e650d7dbc55cb552cced76f8add3cdaf96e264ce23826fbbc34"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_GL.png",
+              "sha256": "b9e8342a73b193a2f42006a865e8a00e97abfe1f2f22df1bbb7cab1bd9ba9d48"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_DX.png",
+              "sha256": "86150474fc604c5c33f0a2ed1757d913efda396296b281ca4d1ca7812aebddfe"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_savanna_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_BaseColor.png",
+              "sha256": "f20db936e31b8b60ba722418d504b89a23a6387fb96b7104d0b9d9b1aaa9f6e9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_GL.png",
+              "sha256": "71ad438ff0578f41793cb8a09154c52d3376d28869feb1dbb8bf2567bf638aca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_DX.png",
+              "sha256": "e2d63280eec05f8245192c8d7c2848b08ca7478ec9773c4f4ec7d5c7130de5cc"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_savanna_tussock_e",
+      "species": "grass_savanna_tussock",
+      "type": "savanna_tussock",
+      "variant": "e",
+      "biomes": [
+        "tropical_savanna",
+        "arid_desert"
+      ],
+      "land_use": [
+        "savanna",
+        "grassland",
+        "pasture",
+        "rangeland"
+      ],
+      "height_m": 1.013,
+      "height_range_m": [
+        0.3,
+        1.0
+      ],
+      "footprint_diameter_m": 0.998,
+      "density_per_m2": 2.5,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261428,
+      "material_slots": [
+        "M_grass_savanna_tussock_Leaf",
+        "M_grass_savanna_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 762,
+          "vertices": 1016,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_e_LOD0.fbx",
+            "sha256": "25fe1639310b2e724901e451df5bdc63d9219d76bb7b23698cd78a1a80f5f6a2",
+            "bytes": 65468
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 220,
+          "vertices": 330,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_e_LOD1.fbx",
+            "sha256": "cb141bbce99c455b419af93b6eb9c6d13b0206d0e0a21b082f3ac91aa3ba1187",
+            "bytes": 38540
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 38,
+          "vertices": 76,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_savanna_tussock/grass_savanna_tussock_e_LOD2.fbx",
+            "sha256": "d969eb715028e5a9fee68592d0e25b9025e707dd3a174927373054c8dbfffb97",
+            "bytes": 28748
+          }
+        }
+      ],
+      "cards_lod0": 127,
+      "leaf_scale": 1.002,
+      "panicle_scale": 1.007,
+      "tris_per_lod": {
+        "LOD0": 762,
+        "LOD1": 220,
+        "LOD2": 38
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_savanna_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_BaseColor.png",
+              "sha256": "5090ebd1c6a81e650d7dbc55cb552cced76f8add3cdaf96e264ce23826fbbc34"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_GL.png",
+              "sha256": "b9e8342a73b193a2f42006a865e8a00e97abfe1f2f22df1bbb7cab1bd9ba9d48"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_DX.png",
+              "sha256": "86150474fc604c5c33f0a2ed1757d913efda396296b281ca4d1ca7812aebddfe"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_savanna_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_BaseColor.png",
+              "sha256": "f20db936e31b8b60ba722418d504b89a23a6387fb96b7104d0b9d9b1aaa9f6e9"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_GL.png",
+              "sha256": "71ad438ff0578f41793cb8a09154c52d3376d28869feb1dbb8bf2567bf638aca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_DX.png",
+              "sha256": "e2d63280eec05f8245192c8d7c2848b08ca7478ec9773c4f4ec7d5c7130de5cc"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_arid_sparse_a",
+      "species": "grass_arid_sparse",
+      "type": "arid_sparse",
+      "variant": "a",
+      "biomes": [
+        "arid_desert",
+        "mediterranean",
+        "tropical_savanna"
+      ],
+      "land_use": [
+        "desert_scrub",
+        "steppe",
+        "rangeland",
+        "bare_rock_edges"
+      ],
+      "height_m": 0.136,
+      "height_range_m": [
+        0.1,
+        0.4
+      ],
+      "footprint_diameter_m": 0.206,
+      "density_per_m2": 0.4,
+      "density_note": "sparse: 0.2-0.6 clumps per m2 with clustering; leave bare soil between",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261500,
+      "material_slots": [
+        "M_grass_arid_sparse_Leaf",
+        "M_grass_arid_sparse_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 228,
+          "vertices": 342,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_a_LOD0.fbx",
+            "sha256": "4eab8b3217b22f835207caf60a84056b5b7b3f60449651aaf3d4523658210d20",
+            "bytes": 38732
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 46,
+          "vertices": 92,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_a_LOD1.fbx",
+            "sha256": "72a4f234917d4097df100edb24853daf59a0b1accc4f66ee49364881630ad914",
+            "bytes": 29180
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 26,
+          "vertices": 52,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_a_LOD2.fbx",
+            "sha256": "b80faf68cb8b078a1288c861eb34e090c95b14012d8eea4995090afabf6f586d",
+            "bytes": 27628
+          }
+        }
+      ],
+      "cards_lod0": 57,
+      "leaf_scale": 0.3,
+      "panicle_scale": 0.3,
+      "tris_per_lod": {
+        "LOD0": 228,
+        "LOD1": 46,
+        "LOD2": 26
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_arid_sparse_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_BaseColor.png",
+              "sha256": "f78f633b4ab70697703fe4822070f555c37e60d8717d4e1cef63a36b626db20f"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_GL.png",
+              "sha256": "4d1bb647afb4dcada1757e8b2d17bc41112890669b4e60b20a91d3b1ba353122"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_DX.png",
+              "sha256": "07d89c71051da2c5f6c95db0c8d9aeaf59e0eb33216433776cd0b9d60f6738a6"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_arid_sparse_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_BaseColor.png",
+              "sha256": "83440b637755024666e71b672acdeacd2ffb55093d83bb03463688cff36e38ca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_GL.png",
+              "sha256": "3889684529017f2f4930baa474b2fe8adcfecf93d127cec3ae3b68d494f5a72e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_DX.png",
+              "sha256": "03f15bd5df674346c823909701c33294b79230def9aaaa80a064734a12cbee4d"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_arid_sparse_b",
+      "species": "grass_arid_sparse",
+      "type": "arid_sparse",
+      "variant": "b",
+      "biomes": [
+        "arid_desert",
+        "mediterranean",
+        "tropical_savanna"
+      ],
+      "land_use": [
+        "desert_scrub",
+        "steppe",
+        "rangeland",
+        "bare_rock_edges"
+      ],
+      "height_m": 0.186,
+      "height_range_m": [
+        0.1,
+        0.4
+      ],
+      "footprint_diameter_m": 0.25,
+      "density_per_m2": 0.4,
+      "density_note": "sparse: 0.2-0.6 clumps per m2 with clustering; leave bare soil between",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261507,
+      "material_slots": [
+        "M_grass_arid_sparse_Leaf",
+        "M_grass_arid_sparse_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 228,
+          "vertices": 342,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_b_LOD0.fbx",
+            "sha256": "c705ef5d2928fcc50273ea8d8e95989fa0e5ee22216822b2bef59e2b60f69116",
+            "bytes": 38684
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 46,
+          "vertices": 92,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_b_LOD1.fbx",
+            "sha256": "bb7c77ef0ff48aca23241157d3591aa1222d25e5cd315591ba11242e4e46765e",
+            "bytes": 29180
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 14,
+          "vertices": 28,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_b_LOD2.fbx",
+            "sha256": "0b520a57dc7933a56fb5df3144be96ef7908d902f9bf62f8d543e547a06c916e",
+            "bytes": 26972
+          }
+        }
+      ],
+      "cards_lod0": 57,
+      "leaf_scale": 0.461,
+      "panicle_scale": 0.433,
+      "tris_per_lod": {
+        "LOD0": 228,
+        "LOD1": 46,
+        "LOD2": 14
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_arid_sparse_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_BaseColor.png",
+              "sha256": "f78f633b4ab70697703fe4822070f555c37e60d8717d4e1cef63a36b626db20f"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_GL.png",
+              "sha256": "4d1bb647afb4dcada1757e8b2d17bc41112890669b4e60b20a91d3b1ba353122"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_DX.png",
+              "sha256": "07d89c71051da2c5f6c95db0c8d9aeaf59e0eb33216433776cd0b9d60f6738a6"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_arid_sparse_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_BaseColor.png",
+              "sha256": "83440b637755024666e71b672acdeacd2ffb55093d83bb03463688cff36e38ca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_GL.png",
+              "sha256": "3889684529017f2f4930baa474b2fe8adcfecf93d127cec3ae3b68d494f5a72e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_DX.png",
+              "sha256": "03f15bd5df674346c823909701c33294b79230def9aaaa80a064734a12cbee4d"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_arid_sparse_c",
+      "species": "grass_arid_sparse",
+      "type": "arid_sparse",
+      "variant": "c",
+      "biomes": [
+        "arid_desert",
+        "mediterranean",
+        "tropical_savanna"
+      ],
+      "land_use": [
+        "desert_scrub",
+        "steppe",
+        "rangeland",
+        "bare_rock_edges"
+      ],
+      "height_m": 0.248,
+      "height_range_m": [
+        0.1,
+        0.4
+      ],
+      "footprint_diameter_m": 0.279,
+      "density_per_m2": 0.4,
+      "density_note": "sparse: 0.2-0.6 clumps per m2 with clustering; leave bare soil between",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261514,
+      "material_slots": [
+        "M_grass_arid_sparse_Leaf",
+        "M_grass_arid_sparse_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 232,
+          "vertices": 348,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_c_LOD0.fbx",
+            "sha256": "ed6f8b03afede4a189c37f786ca5f4a27a843729bb175cf3660fad6aaa49982d",
+            "bytes": 39164
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 48,
+          "vertices": 96,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_c_LOD1.fbx",
+            "sha256": "52f5dc5d7f66038c620bc7b1f809afb5115b04f2002935d52c29c8478dd490e3",
+            "bytes": 29340
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 22,
+          "vertices": 44,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_c_LOD2.fbx",
+            "sha256": "f973a96085e90bec364d7fca9b8a50f983b7cf5706f99fa46b7ff7b6ad2ac262",
+            "bytes": 27340
+          }
+        }
+      ],
+      "cards_lod0": 58,
+      "leaf_scale": 0.644,
+      "panicle_scale": 0.544,
+      "tris_per_lod": {
+        "LOD0": 232,
+        "LOD1": 48,
+        "LOD2": 22
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_arid_sparse_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_BaseColor.png",
+              "sha256": "f78f633b4ab70697703fe4822070f555c37e60d8717d4e1cef63a36b626db20f"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_GL.png",
+              "sha256": "4d1bb647afb4dcada1757e8b2d17bc41112890669b4e60b20a91d3b1ba353122"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_DX.png",
+              "sha256": "07d89c71051da2c5f6c95db0c8d9aeaf59e0eb33216433776cd0b9d60f6738a6"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_arid_sparse_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_BaseColor.png",
+              "sha256": "83440b637755024666e71b672acdeacd2ffb55093d83bb03463688cff36e38ca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_GL.png",
+              "sha256": "3889684529017f2f4930baa474b2fe8adcfecf93d127cec3ae3b68d494f5a72e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_DX.png",
+              "sha256": "03f15bd5df674346c823909701c33294b79230def9aaaa80a064734a12cbee4d"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_arid_sparse_d",
+      "species": "grass_arid_sparse",
+      "type": "arid_sparse",
+      "variant": "d",
+      "biomes": [
+        "arid_desert",
+        "mediterranean",
+        "tropical_savanna"
+      ],
+      "land_use": [
+        "desert_scrub",
+        "steppe",
+        "rangeland",
+        "bare_rock_edges"
+      ],
+      "height_m": 0.319,
+      "height_range_m": [
+        0.1,
+        0.4
+      ],
+      "footprint_diameter_m": 0.334,
+      "density_per_m2": 0.4,
+      "density_note": "sparse: 0.2-0.6 clumps per m2 with clustering; leave bare soil between",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261521,
+      "material_slots": [
+        "M_grass_arid_sparse_Leaf",
+        "M_grass_arid_sparse_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 224,
+          "vertices": 336,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_d_LOD0.fbx",
+            "sha256": "2e086c16f90893356032a0161d8c6dd1095660ff910f1ae7d1fb230ecb62509a",
+            "bytes": 38508
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 42,
+          "vertices": 84,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_d_LOD1.fbx",
+            "sha256": "c16fe8ffdc69e210c176abb4ff66b399e3986b333d1af42ae4455385ef0ad552",
+            "bytes": 28860
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 28,
+          "vertices": 56,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_d_LOD2.fbx",
+            "sha256": "de19989a0e82c4c290bd98404fac7d9bb856c6f830dd2e6b9d56f734d06acd16",
+            "bytes": 27756
+          }
+        }
+      ],
+      "cards_lod0": 56,
+      "leaf_scale": 0.795,
+      "panicle_scale": 0.679,
+      "tris_per_lod": {
+        "LOD0": 224,
+        "LOD1": 42,
+        "LOD2": 28
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_arid_sparse_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_BaseColor.png",
+              "sha256": "f78f633b4ab70697703fe4822070f555c37e60d8717d4e1cef63a36b626db20f"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_GL.png",
+              "sha256": "4d1bb647afb4dcada1757e8b2d17bc41112890669b4e60b20a91d3b1ba353122"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_DX.png",
+              "sha256": "07d89c71051da2c5f6c95db0c8d9aeaf59e0eb33216433776cd0b9d60f6738a6"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_arid_sparse_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_BaseColor.png",
+              "sha256": "83440b637755024666e71b672acdeacd2ffb55093d83bb03463688cff36e38ca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_GL.png",
+              "sha256": "3889684529017f2f4930baa474b2fe8adcfecf93d127cec3ae3b68d494f5a72e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_DX.png",
+              "sha256": "03f15bd5df674346c823909701c33294b79230def9aaaa80a064734a12cbee4d"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_arid_sparse_e",
+      "species": "grass_arid_sparse",
+      "type": "arid_sparse",
+      "variant": "e",
+      "biomes": [
+        "arid_desert",
+        "mediterranean",
+        "tropical_savanna"
+      ],
+      "land_use": [
+        "desert_scrub",
+        "steppe",
+        "rangeland",
+        "bare_rock_edges"
+      ],
+      "height_m": 0.393,
+      "height_range_m": [
+        0.1,
+        0.4
+      ],
+      "footprint_diameter_m": 0.408,
+      "density_per_m2": 0.4,
+      "density_note": "sparse: 0.2-0.6 clumps per m2 with clustering; leave bare soil between",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261528,
+      "material_slots": [
+        "M_grass_arid_sparse_Leaf",
+        "M_grass_arid_sparse_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 232,
+          "vertices": 348,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_e_LOD0.fbx",
+            "sha256": "60a053070932ebaad9ba94a25fa5f36d3b22695719ff2433e1dc630e1c9a60ba",
+            "bytes": 39020
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 50,
+          "vertices": 100,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_e_LOD1.fbx",
+            "sha256": "4a51f168a2b7d76848e046b751845ef2f090b4901cfac52945a6ed3737111fec",
+            "bytes": 29484
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 20,
+          "vertices": 40,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_arid_sparse/grass_arid_sparse_e_LOD2.fbx",
+            "sha256": "6078b93fddb71ffcd904958cf522a4893e5f01af3c2b8a0808b42d893219b375",
+            "bytes": 27180
+          }
+        }
+      ],
+      "cards_lod0": 58,
+      "leaf_scale": 0.958,
+      "panicle_scale": 0.838,
+      "tris_per_lod": {
+        "LOD0": 232,
+        "LOD1": 50,
+        "LOD2": 20
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_arid_sparse_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_BaseColor.png",
+              "sha256": "f78f633b4ab70697703fe4822070f555c37e60d8717d4e1cef63a36b626db20f"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_GL.png",
+              "sha256": "4d1bb647afb4dcada1757e8b2d17bc41112890669b4e60b20a91d3b1ba353122"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_DX.png",
+              "sha256": "07d89c71051da2c5f6c95db0c8d9aeaf59e0eb33216433776cd0b9d60f6738a6"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_arid_sparse_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_BaseColor.png",
+              "sha256": "83440b637755024666e71b672acdeacd2ffb55093d83bb03463688cff36e38ca"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_GL.png",
+              "sha256": "3889684529017f2f4930baa474b2fe8adcfecf93d127cec3ae3b68d494f5a72e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_DX.png",
+              "sha256": "03f15bd5df674346c823909701c33294b79230def9aaaa80a064734a12cbee4d"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_alpine_tussock_a",
+      "species": "grass_alpine_tussock",
+      "type": "alpine_tussock",
+      "variant": "a",
+      "biomes": [
+        "alpine",
+        "arctic_tundra",
+        "boreal"
+      ],
+      "land_use": [
+        "alpine_meadow",
+        "grassland",
+        "pasture"
+      ],
+      "height_m": 0.133,
+      "height_range_m": [
+        0.1,
+        0.25
+      ],
+      "footprint_diameter_m": 0.27,
+      "density_per_m2": 6.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261600,
+      "material_slots": [
+        "M_grass_alpine_tussock_Leaf",
+        "M_grass_alpine_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 464,
+          "vertices": 696,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_a_LOD0.fbx",
+            "sha256": "5adb1e683d9f1f39165e40a525e43fb1449e778ac025800b4e8329d3591e357c",
+            "bytes": 52172
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 116,
+          "vertices": 232,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_a_LOD1.fbx",
+            "sha256": "f9411ac6b53feb9f0c395e84f4fb94a8e5ed5f9d0bb90dc863ea7579d18e43fc",
+            "bytes": 34060
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 56,
+          "vertices": 112,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_a_LOD2.fbx",
+            "sha256": "3aba53d49032b6c9ff62c9b4be066dc9f3173a25b501fbb72b3e8a450bbec28e",
+            "bytes": 30044
+          }
+        }
+      ],
+      "cards_lod0": 116,
+      "leaf_scale": 0.4,
+      "panicle_scale": 0.4,
+      "tris_per_lod": {
+        "LOD0": 464,
+        "LOD1": 116,
+        "LOD2": 56
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_alpine_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_BaseColor.png",
+              "sha256": "9fda0eb247d781544ef439a7f9a5c8d2926a8ba2719976555d687ea0f25c94a4"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_GL.png",
+              "sha256": "435e2803e1668dd1b1e0fac96dbeacef7420c9c013f5c94c2e6ca6ee4ce83513"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_DX.png",
+              "sha256": "9d66a44efb0793aa6af6ab9c9e667775ca1118dc6a0114f02317aa80916cdaba"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_alpine_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_BaseColor.png",
+              "sha256": "711668eedf01b5b6dbbe475498536e28be2fbfe76b4da9c2464fe2213dbb3d62"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_GL.png",
+              "sha256": "79bf18f0a2899f8602814ded99dfe8da812190e05f179b7060c4af379de0bc5e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_DX.png",
+              "sha256": "78c9e3032421af2b46762bbf4851e20d748063bc309f5358de67c8cd2b898378"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_alpine_tussock_b",
+      "species": "grass_alpine_tussock",
+      "type": "alpine_tussock",
+      "variant": "b",
+      "biomes": [
+        "alpine",
+        "arctic_tundra",
+        "boreal"
+      ],
+      "land_use": [
+        "alpine_meadow",
+        "grassland",
+        "pasture"
+      ],
+      "height_m": 0.155,
+      "height_range_m": [
+        0.1,
+        0.25
+      ],
+      "footprint_diameter_m": 0.268,
+      "density_per_m2": 6.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261607,
+      "material_slots": [
+        "M_grass_alpine_tussock_Leaf",
+        "M_grass_alpine_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 416,
+          "vertices": 624,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_b_LOD0.fbx",
+            "sha256": "41b5abf424a35c7f2f21fb1be46cc9b3fd7f2a6345fcc9e0f8882e5e0befdada",
+            "bytes": 49420
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 114,
+          "vertices": 228,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_b_LOD1.fbx",
+            "sha256": "0db51e56ccc0ecec152852cd84f601225f9a54faeb6c3ac99838e80685ff4c15",
+            "bytes": 33916
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 56,
+          "vertices": 112,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_b_LOD2.fbx",
+            "sha256": "94365575468a7e55bd0963c42e54b50c61ccde1fd3e81ba0d68488eeea9259eb",
+            "bytes": 29996
+          }
+        }
+      ],
+      "cards_lod0": 104,
+      "leaf_scale": 0.525,
+      "panicle_scale": 0.502,
+      "tris_per_lod": {
+        "LOD0": 416,
+        "LOD1": 114,
+        "LOD2": 56
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_alpine_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_BaseColor.png",
+              "sha256": "9fda0eb247d781544ef439a7f9a5c8d2926a8ba2719976555d687ea0f25c94a4"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_GL.png",
+              "sha256": "435e2803e1668dd1b1e0fac96dbeacef7420c9c013f5c94c2e6ca6ee4ce83513"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_DX.png",
+              "sha256": "9d66a44efb0793aa6af6ab9c9e667775ca1118dc6a0114f02317aa80916cdaba"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_alpine_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_BaseColor.png",
+              "sha256": "711668eedf01b5b6dbbe475498536e28be2fbfe76b4da9c2464fe2213dbb3d62"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_GL.png",
+              "sha256": "79bf18f0a2899f8602814ded99dfe8da812190e05f179b7060c4af379de0bc5e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_DX.png",
+              "sha256": "78c9e3032421af2b46762bbf4851e20d748063bc309f5358de67c8cd2b898378"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_alpine_tussock_c",
+      "species": "grass_alpine_tussock",
+      "type": "alpine_tussock",
+      "variant": "c",
+      "biomes": [
+        "alpine",
+        "arctic_tundra",
+        "boreal"
+      ],
+      "land_use": [
+        "alpine_meadow",
+        "grassland",
+        "pasture"
+      ],
+      "height_m": 0.189,
+      "height_range_m": [
+        0.1,
+        0.25
+      ],
+      "footprint_diameter_m": 0.351,
+      "density_per_m2": 6.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261614,
+      "material_slots": [
+        "M_grass_alpine_tussock_Leaf",
+        "M_grass_alpine_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 472,
+          "vertices": 708,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_c_LOD0.fbx",
+            "sha256": "f306a5cfba65f331b8fb428a0478bdd448b09b0fe67cd218eb9af1ce29b6cb49",
+            "bytes": 52636
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 116,
+          "vertices": 232,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_c_LOD1.fbx",
+            "sha256": "4d83268dd27199f6adf142b4a155f86d6b43f119cde02681580b46cf24cdc7ec",
+            "bytes": 34028
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 40,
+          "vertices": 80,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_c_LOD2.fbx",
+            "sha256": "956996eb4be62145c9c8b99646209f8b56ec02f8b8110b21e168f3e9e70af196",
+            "bytes": 28828
+          }
+        }
+      ],
+      "cards_lod0": 118,
+      "leaf_scale": 0.651,
+      "panicle_scale": 0.591,
+      "tris_per_lod": {
+        "LOD0": 472,
+        "LOD1": 116,
+        "LOD2": 40
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_alpine_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_BaseColor.png",
+              "sha256": "9fda0eb247d781544ef439a7f9a5c8d2926a8ba2719976555d687ea0f25c94a4"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_GL.png",
+              "sha256": "435e2803e1668dd1b1e0fac96dbeacef7420c9c013f5c94c2e6ca6ee4ce83513"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_DX.png",
+              "sha256": "9d66a44efb0793aa6af6ab9c9e667775ca1118dc6a0114f02317aa80916cdaba"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_alpine_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_BaseColor.png",
+              "sha256": "711668eedf01b5b6dbbe475498536e28be2fbfe76b4da9c2464fe2213dbb3d62"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_GL.png",
+              "sha256": "79bf18f0a2899f8602814ded99dfe8da812190e05f179b7060c4af379de0bc5e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_DX.png",
+              "sha256": "78c9e3032421af2b46762bbf4851e20d748063bc309f5358de67c8cd2b898378"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_alpine_tussock_d",
+      "species": "grass_alpine_tussock",
+      "type": "alpine_tussock",
+      "variant": "d",
+      "biomes": [
+        "alpine",
+        "arctic_tundra",
+        "boreal"
+      ],
+      "land_use": [
+        "alpine_meadow",
+        "grassland",
+        "pasture"
+      ],
+      "height_m": 0.212,
+      "height_range_m": [
+        0.1,
+        0.25
+      ],
+      "footprint_diameter_m": 0.448,
+      "density_per_m2": 6.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261621,
+      "material_slots": [
+        "M_grass_alpine_tussock_Leaf",
+        "M_grass_alpine_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 432,
+          "vertices": 648,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_d_LOD0.fbx",
+            "sha256": "00b989abacc1514e732af51c712156ce6face138f6aeda6f4dcfa05f80726329",
+            "bytes": 50460
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 92,
+          "vertices": 184,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_d_LOD1.fbx",
+            "sha256": "26703270de9e78622bd986ef862e77eecf20805ef3fa93aaae74cc6404ecc2d9",
+            "bytes": 32412
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 38,
+          "vertices": 76,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_d_LOD2.fbx",
+            "sha256": "d14943152cdf029d428ec3e50f068eb056b23db6cef48ed723a5c96614826132",
+            "bytes": 28716
+          }
+        }
+      ],
+      "cards_lod0": 108,
+      "leaf_scale": 0.809,
+      "panicle_scale": 0.694,
+      "tris_per_lod": {
+        "LOD0": 432,
+        "LOD1": 92,
+        "LOD2": 38
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_alpine_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_BaseColor.png",
+              "sha256": "9fda0eb247d781544ef439a7f9a5c8d2926a8ba2719976555d687ea0f25c94a4"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_GL.png",
+              "sha256": "435e2803e1668dd1b1e0fac96dbeacef7420c9c013f5c94c2e6ca6ee4ce83513"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_DX.png",
+              "sha256": "9d66a44efb0793aa6af6ab9c9e667775ca1118dc6a0114f02317aa80916cdaba"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_alpine_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_BaseColor.png",
+              "sha256": "711668eedf01b5b6dbbe475498536e28be2fbfe76b4da9c2464fe2213dbb3d62"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_GL.png",
+              "sha256": "79bf18f0a2899f8602814ded99dfe8da812190e05f179b7060c4af379de0bc5e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_DX.png",
+              "sha256": "78c9e3032421af2b46762bbf4851e20d748063bc309f5358de67c8cd2b898378"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_alpine_tussock_e",
+      "species": "grass_alpine_tussock",
+      "type": "alpine_tussock",
+      "variant": "e",
+      "biomes": [
+        "alpine",
+        "arctic_tundra",
+        "boreal"
+      ],
+      "land_use": [
+        "alpine_meadow",
+        "grassland",
+        "pasture"
+      ],
+      "height_m": 0.269,
+      "height_range_m": [
+        0.1,
+        0.25
+      ],
+      "footprint_diameter_m": 0.482,
+      "density_per_m2": 6.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261628,
+      "material_slots": [
+        "M_grass_alpine_tussock_Leaf",
+        "M_grass_alpine_tussock_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 448,
+          "vertices": 672,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_e_LOD0.fbx",
+            "sha256": "43100df17237991ad00ea27505242ae2fd8661591dc0f82d378d22687d5dc2e9",
+            "bytes": 51324
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 102,
+          "vertices": 204,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_e_LOD1.fbx",
+            "sha256": "4f94d640343e06e7259954947c8d016a638569fff092f15866eca4627c6f7eb8",
+            "bytes": 33116
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 36,
+          "vertices": 72,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_alpine_tussock/grass_alpine_tussock_e_LOD2.fbx",
+            "sha256": "279e5c940affad2a127e0bc92b6ed2baeda1065bf820a1dc9c16d5bb5c340352",
+            "bytes": 28508
+          }
+        }
+      ],
+      "cards_lod0": 112,
+      "leaf_scale": 0.951,
+      "panicle_scale": 0.805,
+      "tris_per_lod": {
+        "LOD0": 448,
+        "LOD1": 102,
+        "LOD2": 36
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_alpine_tussock_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_BaseColor.png",
+              "sha256": "9fda0eb247d781544ef439a7f9a5c8d2926a8ba2719976555d687ea0f25c94a4"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_GL.png",
+              "sha256": "435e2803e1668dd1b1e0fac96dbeacef7420c9c013f5c94c2e6ca6ee4ce83513"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_DX.png",
+              "sha256": "9d66a44efb0793aa6af6ab9c9e667775ca1118dc6a0114f02317aa80916cdaba"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_alpine_tussock_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_BaseColor.png",
+              "sha256": "711668eedf01b5b6dbbe475498536e28be2fbfe76b4da9c2464fe2213dbb3d62"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_GL.png",
+              "sha256": "79bf18f0a2899f8602814ded99dfe8da812190e05f179b7060c4af379de0bc5e"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_DX.png",
+              "sha256": "78c9e3032421af2b46762bbf4851e20d748063bc309f5358de67c8cd2b898378"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tundra_sedge_a",
+      "species": "grass_tundra_sedge",
+      "type": "tundra_sedge",
+      "variant": "a",
+      "biomes": [
+        "arctic_tundra",
+        "alpine",
+        "boreal",
+        "wetland"
+      ],
+      "land_use": [
+        "tundra",
+        "bog",
+        "fen"
+      ],
+      "height_m": 0.098,
+      "height_range_m": [
+        0.03,
+        0.1
+      ],
+      "footprint_diameter_m": 0.384,
+      "density_per_m2": 8.0,
+      "density_note": "0.36 m patch of sedge tufts + cotton-grass (moss left to the terrain material); 6-8 per m2; cotton-grass heads reach ~0.18 m",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261700,
+      "material_slots": [
+        "M_grass_tundra_sedge_Leaf",
+        "M_grass_tundra_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 400,
+          "vertices": 800,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_a_LOD0.fbx",
+            "sha256": "30d2a4ffc017c4ccc22eb18906702045cc31bdd4b1097011b1b8acd2a60a1b15",
+            "bytes": 53340
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 186,
+          "vertices": 372,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_a_LOD1.fbx",
+            "sha256": "7916a78517a8d48c9d8ce13c2f94c8aa11aee104603a952381fe75986ac9e38a",
+            "bytes": 38732
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 86,
+          "vertices": 172,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_a_LOD2.fbx",
+            "sha256": "ab4399aa10e4198b2acc59b8cce8b8c8a78442411a676e33c6ae9e65fc371c90",
+            "bytes": 31836
+          }
+        }
+      ],
+      "cards_lod0": 200,
+      "leaf_scale": 0.3,
+      "panicle_scale": 0.5,
+      "tris_per_lod": {
+        "LOD0": 400,
+        "LOD1": 186,
+        "LOD2": 86
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tundra_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_BaseColor.png",
+              "sha256": "fb6d8702efbe8f43da72a3fbe8eb7afe356befcf4e1ad523f64bf793a851f1e6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_GL.png",
+              "sha256": "8d946d40d979da3f8865121b9cb7edb679e3d4951d90ad66346b59a9c1222e49"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_DX.png",
+              "sha256": "f38dc54ffc4124678a13e6923ed955e000a71fabcd433e41f2143596060bf69c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tundra_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_BaseColor.png",
+              "sha256": "f397064c56d4f1c6449f760bfffa1d37ae2071cbd7d51f75d4ba90a2ffbc9160"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_GL.png",
+              "sha256": "98bad4f6db0bfd24d12af2af4e2e142170e51cca7c3d02e6a2eae1bdd4b8b8b7"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_DX.png",
+              "sha256": "e6acf3700b15a6343b4c5da51aee8e884f9e7993d633103bc78c29e9bca6b264"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tundra_sedge_b",
+      "species": "grass_tundra_sedge",
+      "type": "tundra_sedge",
+      "variant": "b",
+      "biomes": [
+        "arctic_tundra",
+        "alpine",
+        "boreal",
+        "wetland"
+      ],
+      "land_use": [
+        "tundra",
+        "bog",
+        "fen"
+      ],
+      "height_m": 0.122,
+      "height_range_m": [
+        0.03,
+        0.1
+      ],
+      "footprint_diameter_m": 0.459,
+      "density_per_m2": 8.0,
+      "density_note": "0.36 m patch of sedge tufts + cotton-grass (moss left to the terrain material); 6-8 per m2; cotton-grass heads reach ~0.18 m",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261707,
+      "material_slots": [
+        "M_grass_tundra_sedge_Leaf",
+        "M_grass_tundra_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 382,
+          "vertices": 764,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_b_LOD0.fbx",
+            "sha256": "b9dcc01372f2b5814db58f9a91fd08877f23558dae9515dd6adc5d027b6481dc",
+            "bytes": 52172
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 186,
+          "vertices": 372,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_b_LOD1.fbx",
+            "sha256": "8a34d4fc7cb1d0092821eb69e248dc63bef0d2373be62fcd4013c02fc5ee87ed",
+            "bytes": 38812
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 66,
+          "vertices": 132,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_b_LOD2.fbx",
+            "sha256": "6a7aa901a96422d3f4b57fd41911bd072c240f941cdb562eb64e93095f4e5f06",
+            "bytes": 30428
+          }
+        }
+      ],
+      "cards_lod0": 191,
+      "leaf_scale": 0.443,
+      "panicle_scale": 0.627,
+      "tris_per_lod": {
+        "LOD0": 382,
+        "LOD1": 186,
+        "LOD2": 66
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tundra_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_BaseColor.png",
+              "sha256": "fb6d8702efbe8f43da72a3fbe8eb7afe356befcf4e1ad523f64bf793a851f1e6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_GL.png",
+              "sha256": "8d946d40d979da3f8865121b9cb7edb679e3d4951d90ad66346b59a9c1222e49"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_DX.png",
+              "sha256": "f38dc54ffc4124678a13e6923ed955e000a71fabcd433e41f2143596060bf69c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tundra_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_BaseColor.png",
+              "sha256": "f397064c56d4f1c6449f760bfffa1d37ae2071cbd7d51f75d4ba90a2ffbc9160"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_GL.png",
+              "sha256": "98bad4f6db0bfd24d12af2af4e2e142170e51cca7c3d02e6a2eae1bdd4b8b8b7"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_DX.png",
+              "sha256": "e6acf3700b15a6343b4c5da51aee8e884f9e7993d633103bc78c29e9bca6b264"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tundra_sedge_c",
+      "species": "grass_tundra_sedge",
+      "type": "tundra_sedge",
+      "variant": "c",
+      "biomes": [
+        "arctic_tundra",
+        "alpine",
+        "boreal",
+        "wetland"
+      ],
+      "land_use": [
+        "tundra",
+        "bog",
+        "fen"
+      ],
+      "height_m": 0.148,
+      "height_range_m": [
+        0.03,
+        0.1
+      ],
+      "footprint_diameter_m": 0.453,
+      "density_per_m2": 8.0,
+      "density_note": "0.36 m patch of sedge tufts + cotton-grass (moss left to the terrain material); 6-8 per m2; cotton-grass heads reach ~0.18 m",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261714,
+      "material_slots": [
+        "M_grass_tundra_sedge_Leaf",
+        "M_grass_tundra_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 398,
+          "vertices": 796,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_c_LOD0.fbx",
+            "sha256": "e48ab05a481eed3d5687b96bb989edfa45d1269eed1a0019fabbbb241d5acb70",
+            "bytes": 53436
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 186,
+          "vertices": 372,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_c_LOD1.fbx",
+            "sha256": "8e4f932f0e406ce1f1da1b8ca3248bc90fc7bd8951b8215d75aecc72ef6bdbbc",
+            "bytes": 38892
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 100,
+          "vertices": 200,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_c_LOD2.fbx",
+            "sha256": "587133758b38a7b21edb104d87b416bf93df4ae386c5182fafd435534d0a0eb2",
+            "bytes": 32892
+          }
+        }
+      ],
+      "cards_lod0": 199,
+      "leaf_scale": 0.582,
+      "panicle_scale": 0.748,
+      "tris_per_lod": {
+        "LOD0": 398,
+        "LOD1": 186,
+        "LOD2": 100
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tundra_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_BaseColor.png",
+              "sha256": "fb6d8702efbe8f43da72a3fbe8eb7afe356befcf4e1ad523f64bf793a851f1e6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_GL.png",
+              "sha256": "8d946d40d979da3f8865121b9cb7edb679e3d4951d90ad66346b59a9c1222e49"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_DX.png",
+              "sha256": "f38dc54ffc4124678a13e6923ed955e000a71fabcd433e41f2143596060bf69c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tundra_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_BaseColor.png",
+              "sha256": "f397064c56d4f1c6449f760bfffa1d37ae2071cbd7d51f75d4ba90a2ffbc9160"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_GL.png",
+              "sha256": "98bad4f6db0bfd24d12af2af4e2e142170e51cca7c3d02e6a2eae1bdd4b8b8b7"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_DX.png",
+              "sha256": "e6acf3700b15a6343b4c5da51aee8e884f9e7993d633103bc78c29e9bca6b264"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tundra_sedge_d",
+      "species": "grass_tundra_sedge",
+      "type": "tundra_sedge",
+      "variant": "d",
+      "biomes": [
+        "arctic_tundra",
+        "alpine",
+        "boreal",
+        "wetland"
+      ],
+      "land_use": [
+        "tundra",
+        "bog",
+        "fen"
+      ],
+      "height_m": 0.169,
+      "height_range_m": [
+        0.03,
+        0.1
+      ],
+      "footprint_diameter_m": 0.511,
+      "density_per_m2": 8.0,
+      "density_note": "0.36 m patch of sedge tufts + cotton-grass (moss left to the terrain material); 6-8 per m2; cotton-grass heads reach ~0.18 m",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261721,
+      "material_slots": [
+        "M_grass_tundra_sedge_Leaf",
+        "M_grass_tundra_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 396,
+          "vertices": 792,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_d_LOD0.fbx",
+            "sha256": "956c2f627aee8202b2037c5ab631e599cfabd9a73d368f9a687d28e4a13911e6",
+            "bytes": 53340
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 178,
+          "vertices": 356,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_d_LOD1.fbx",
+            "sha256": "e2ad1db50043f7d48bd50b7d7ba9f260eca5bfc778dba9f7deae01d9381aed9a",
+            "bytes": 38300
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 72,
+          "vertices": 144,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_d_LOD2.fbx",
+            "sha256": "eea27b368e36ab22b2a80caa628d3a9daa7fb90769ad7485750b9b14d03b63df",
+            "bytes": 30876
+          }
+        }
+      ],
+      "cards_lod0": 198,
+      "leaf_scale": 0.768,
+      "panicle_scale": 0.88,
+      "tris_per_lod": {
+        "LOD0": 396,
+        "LOD1": 178,
+        "LOD2": 72
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tundra_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_BaseColor.png",
+              "sha256": "fb6d8702efbe8f43da72a3fbe8eb7afe356befcf4e1ad523f64bf793a851f1e6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_GL.png",
+              "sha256": "8d946d40d979da3f8865121b9cb7edb679e3d4951d90ad66346b59a9c1222e49"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_DX.png",
+              "sha256": "f38dc54ffc4124678a13e6923ed955e000a71fabcd433e41f2143596060bf69c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tundra_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_BaseColor.png",
+              "sha256": "f397064c56d4f1c6449f760bfffa1d37ae2071cbd7d51f75d4ba90a2ffbc9160"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_GL.png",
+              "sha256": "98bad4f6db0bfd24d12af2af4e2e142170e51cca7c3d02e6a2eae1bdd4b8b8b7"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_DX.png",
+              "sha256": "e6acf3700b15a6343b4c5da51aee8e884f9e7993d633103bc78c29e9bca6b264"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_tundra_sedge_e",
+      "species": "grass_tundra_sedge",
+      "type": "tundra_sedge",
+      "variant": "e",
+      "biomes": [
+        "arctic_tundra",
+        "alpine",
+        "boreal",
+        "wetland"
+      ],
+      "land_use": [
+        "tundra",
+        "bog",
+        "fen"
+      ],
+      "height_m": 0.188,
+      "height_range_m": [
+        0.03,
+        0.1
+      ],
+      "footprint_diameter_m": 0.459,
+      "density_per_m2": 8.0,
+      "density_note": "0.36 m patch of sedge tufts + cotton-grass (moss left to the terrain material); 6-8 per m2; cotton-grass heads reach ~0.18 m",
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261728,
+      "material_slots": [
+        "M_grass_tundra_sedge_Leaf",
+        "M_grass_tundra_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 408,
+          "vertices": 816,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_e_LOD0.fbx",
+            "sha256": "874386e3de5ae25780808d27a72b5f44522a1ae15dc68a06272dad2b53d51e0d",
+            "bytes": 54316
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 200,
+          "vertices": 400,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_e_LOD1.fbx",
+            "sha256": "31962349853bac05766eb9a29e7544a82d005fca7bf60b88513954c7d3081d00",
+            "bytes": 39836
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 76,
+          "vertices": 152,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_tundra_sedge/grass_tundra_sedge_e_LOD2.fbx",
+            "sha256": "291c59ddb3197440f85f28d4e6e659038b9b3671b3d0e174e14a3f10b5b04165",
+            "bytes": 31180
+          }
+        }
+      ],
+      "cards_lod0": 204,
+      "leaf_scale": 0.886,
+      "panicle_scale": 0.979,
+      "tris_per_lod": {
+        "LOD0": 408,
+        "LOD1": 200,
+        "LOD2": 76
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_tundra_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_BaseColor.png",
+              "sha256": "fb6d8702efbe8f43da72a3fbe8eb7afe356befcf4e1ad523f64bf793a851f1e6"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_GL.png",
+              "sha256": "8d946d40d979da3f8865121b9cb7edb679e3d4951d90ad66346b59a9c1222e49"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_DX.png",
+              "sha256": "f38dc54ffc4124678a13e6923ed955e000a71fabcd433e41f2143596060bf69c"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_tundra_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_BaseColor.png",
+              "sha256": "f397064c56d4f1c6449f760bfffa1d37ae2071cbd7d51f75d4ba90a2ffbc9160"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_GL.png",
+              "sha256": "98bad4f6db0bfd24d12af2af4e2e142170e51cca7c3d02e6a2eae1bdd4b8b8b7"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_DX.png",
+              "sha256": "e6acf3700b15a6343b4c5da51aee8e884f9e7993d633103bc78c29e9bca6b264"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_wetland_sedge_a",
+      "species": "grass_wetland_sedge",
+      "type": "wetland_sedge",
+      "variant": "a",
+      "biomes": [
+        "wetland",
+        "temperate",
+        "boreal",
+        "tropical_savanna",
+        "tropical_rainforest"
+      ],
+      "land_use": [
+        "marsh",
+        "riparian",
+        "wetland",
+        "wet_meadow",
+        "lake_shore"
+      ],
+      "height_m": 0.638,
+      "height_range_m": [
+        0.5,
+        1.2
+      ],
+      "footprint_diameter_m": 0.58,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261800,
+      "material_slots": [
+        "M_grass_wetland_sedge_Leaf",
+        "M_grass_wetland_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 924,
+          "vertices": 1232,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_a_LOD0.fbx",
+            "sha256": "f22ca11c0504ac64619b48eccda3508cc7b634c70d1e0585dd628533c3f1514a",
+            "bytes": 73740
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 232,
+          "vertices": 348,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_a_LOD1.fbx",
+            "sha256": "095f53cfacfc4122f8c527fed732fe2344a27d9f36319369472231b73ede6d67",
+            "bytes": 39068
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 46,
+          "vertices": 92,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_a_LOD2.fbx",
+            "sha256": "c7de70a6a7d2b4a3b10c12747988064e6ea74f2ad8b7973f79700ae4cf984331",
+            "bytes": 29276
+          }
+        }
+      ],
+      "cards_lod0": 154,
+      "leaf_scale": 0.5,
+      "panicle_scale": 0.5,
+      "tris_per_lod": {
+        "LOD0": 924,
+        "LOD1": 232,
+        "LOD2": 46
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_wetland_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_BaseColor.png",
+              "sha256": "ab8411b25d5842f622aeb16968be420f7ff34f18494d4e821da1745247dd35e5"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_GL.png",
+              "sha256": "f3d5c37b6c2e54e39b14dd92c05928b27bf3a6638691c8b28ce7faf2e48b5bcf"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_DX.png",
+              "sha256": "b3fca8ae27947f3c5dd2e24a61f20ed40678222d0ddb2262ad422602864c6794"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_wetland_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_BaseColor.png",
+              "sha256": "e0bc11a709c05dbd892a7015ec2f6a57b5ed17be2dc0956c7eebfacadd8072ad"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_GL.png",
+              "sha256": "e0e04110266183e37771268b5c1a8706b512a522129f75a9ccc784fd80ce50fe"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_DX.png",
+              "sha256": "6243dbfffbb7de28992bbf2d5d64958b01abb3175395b1e73e6ce7fd6becad1f"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_wetland_sedge_b",
+      "species": "grass_wetland_sedge",
+      "type": "wetland_sedge",
+      "variant": "b",
+      "biomes": [
+        "wetland",
+        "temperate",
+        "boreal",
+        "tropical_savanna",
+        "tropical_rainforest"
+      ],
+      "land_use": [
+        "marsh",
+        "riparian",
+        "wetland",
+        "wet_meadow",
+        "lake_shore"
+      ],
+      "height_m": 0.754,
+      "height_range_m": [
+        0.5,
+        1.2
+      ],
+      "footprint_diameter_m": 0.597,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261807,
+      "material_slots": [
+        "M_grass_wetland_sedge_Leaf",
+        "M_grass_wetland_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 882,
+          "vertices": 1176,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_b_LOD0.fbx",
+            "sha256": "cbc90ed2075beb99d524bc44b3358965cdade8977e6a19f61e4ad59dfb8f5a04",
+            "bytes": 71740
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 268,
+          "vertices": 402,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_b_LOD1.fbx",
+            "sha256": "48be295c90013e43e5461d426880a188126f481a1ab63a247bd0e1abbce8d155",
+            "bytes": 41180
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 46,
+          "vertices": 92,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_b_LOD2.fbx",
+            "sha256": "1d5fb2bbb5aa734fac6cda4fd120eea816ca829d562a7fd94b06d06d70550f3c",
+            "bytes": 29276
+          }
+        }
+      ],
+      "cards_lod0": 147,
+      "leaf_scale": 0.629,
+      "panicle_scale": 0.584,
+      "tris_per_lod": {
+        "LOD0": 882,
+        "LOD1": 268,
+        "LOD2": 46
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_wetland_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_BaseColor.png",
+              "sha256": "ab8411b25d5842f622aeb16968be420f7ff34f18494d4e821da1745247dd35e5"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_GL.png",
+              "sha256": "f3d5c37b6c2e54e39b14dd92c05928b27bf3a6638691c8b28ce7faf2e48b5bcf"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_DX.png",
+              "sha256": "b3fca8ae27947f3c5dd2e24a61f20ed40678222d0ddb2262ad422602864c6794"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_wetland_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_BaseColor.png",
+              "sha256": "e0bc11a709c05dbd892a7015ec2f6a57b5ed17be2dc0956c7eebfacadd8072ad"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_GL.png",
+              "sha256": "e0e04110266183e37771268b5c1a8706b512a522129f75a9ccc784fd80ce50fe"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_DX.png",
+              "sha256": "6243dbfffbb7de28992bbf2d5d64958b01abb3175395b1e73e6ce7fd6becad1f"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_wetland_sedge_c",
+      "species": "grass_wetland_sedge",
+      "type": "wetland_sedge",
+      "variant": "c",
+      "biomes": [
+        "wetland",
+        "temperate",
+        "boreal",
+        "tropical_savanna",
+        "tropical_rainforest"
+      ],
+      "land_use": [
+        "marsh",
+        "riparian",
+        "wetland",
+        "wet_meadow",
+        "lake_shore"
+      ],
+      "height_m": 0.918,
+      "height_range_m": [
+        0.5,
+        1.2
+      ],
+      "footprint_diameter_m": 0.745,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261814,
+      "material_slots": [
+        "M_grass_wetland_sedge_Leaf",
+        "M_grass_wetland_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 966,
+          "vertices": 1288,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_c_LOD0.fbx",
+            "sha256": "08e269b32654dc20289ca479c44cfd03f8f745d867b940dfc26c7c93f3c973f0",
+            "bytes": 76156
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 276,
+          "vertices": 414,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_c_LOD1.fbx",
+            "sha256": "63be7460c636db1fb98b04a62bb948580bb08ded47bd2a9b11c91aa978637d27",
+            "bytes": 41612
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 30,
+          "vertices": 60,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_c_LOD2.fbx",
+            "sha256": "2b5a162bbf1af89babca9445ad149c8a6536ef2f88c8d3d972bb4f68b42282ce",
+            "bytes": 28012
+          }
+        }
+      ],
+      "cards_lod0": 161,
+      "leaf_scale": 0.742,
+      "panicle_scale": 0.665,
+      "tris_per_lod": {
+        "LOD0": 966,
+        "LOD1": 276,
+        "LOD2": 30
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_wetland_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_BaseColor.png",
+              "sha256": "ab8411b25d5842f622aeb16968be420f7ff34f18494d4e821da1745247dd35e5"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_GL.png",
+              "sha256": "f3d5c37b6c2e54e39b14dd92c05928b27bf3a6638691c8b28ce7faf2e48b5bcf"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_DX.png",
+              "sha256": "b3fca8ae27947f3c5dd2e24a61f20ed40678222d0ddb2262ad422602864c6794"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_wetland_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_BaseColor.png",
+              "sha256": "e0bc11a709c05dbd892a7015ec2f6a57b5ed17be2dc0956c7eebfacadd8072ad"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_GL.png",
+              "sha256": "e0e04110266183e37771268b5c1a8706b512a522129f75a9ccc784fd80ce50fe"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_DX.png",
+              "sha256": "6243dbfffbb7de28992bbf2d5d64958b01abb3175395b1e73e6ce7fd6becad1f"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_wetland_sedge_d",
+      "species": "grass_wetland_sedge",
+      "type": "wetland_sedge",
+      "variant": "d",
+      "biomes": [
+        "wetland",
+        "temperate",
+        "boreal",
+        "tropical_savanna",
+        "tropical_rainforest"
+      ],
+      "land_use": [
+        "marsh",
+        "riparian",
+        "wetland",
+        "wet_meadow",
+        "lake_shore"
+      ],
+      "height_m": 0.987,
+      "height_range_m": [
+        0.5,
+        1.2
+      ],
+      "footprint_diameter_m": 0.818,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261821,
+      "material_slots": [
+        "M_grass_wetland_sedge_Leaf",
+        "M_grass_wetland_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 906,
+          "vertices": 1208,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_d_LOD0.fbx",
+            "sha256": "e18393e2f5e0b6f54a0fad7205563551f2d17bd55b9bdab19ec55d02333f08b4",
+            "bytes": 72876
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 256,
+          "vertices": 384,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_d_LOD1.fbx",
+            "sha256": "c9a002e609953495d744d843d87d25370c270d228f3a36570eb792807c47ca01",
+            "bytes": 40364
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 60,
+          "vertices": 120,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_d_LOD2.fbx",
+            "sha256": "0b2beaf5c45ecc7fe3f4c3c83c45397bb95927c437e6f846656a046151f877aa",
+            "bytes": 30252
+          }
+        }
+      ],
+      "cards_lod0": 151,
+      "leaf_scale": 0.856,
+      "panicle_scale": 0.764,
+      "tris_per_lod": {
+        "LOD0": 906,
+        "LOD1": 256,
+        "LOD2": 60
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_wetland_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_BaseColor.png",
+              "sha256": "ab8411b25d5842f622aeb16968be420f7ff34f18494d4e821da1745247dd35e5"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_GL.png",
+              "sha256": "f3d5c37b6c2e54e39b14dd92c05928b27bf3a6638691c8b28ce7faf2e48b5bcf"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_DX.png",
+              "sha256": "b3fca8ae27947f3c5dd2e24a61f20ed40678222d0ddb2262ad422602864c6794"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_wetland_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_BaseColor.png",
+              "sha256": "e0bc11a709c05dbd892a7015ec2f6a57b5ed17be2dc0956c7eebfacadd8072ad"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_GL.png",
+              "sha256": "e0e04110266183e37771268b5c1a8706b512a522129f75a9ccc784fd80ce50fe"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_DX.png",
+              "sha256": "6243dbfffbb7de28992bbf2d5d64958b01abb3175395b1e73e6ce7fd6becad1f"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    },
+    {
+      "asset_id": "grass_wetland_sedge_e",
+      "species": "grass_wetland_sedge",
+      "type": "wetland_sedge",
+      "variant": "e",
+      "biomes": [
+        "wetland",
+        "temperate",
+        "boreal",
+        "tropical_savanna",
+        "tropical_rainforest"
+      ],
+      "land_use": [
+        "marsh",
+        "riparian",
+        "wetland",
+        "wet_meadow",
+        "lake_shore"
+      ],
+      "height_m": 1.188,
+      "height_range_m": [
+        0.5,
+        1.2
+      ],
+      "footprint_diameter_m": 0.842,
+      "density_per_m2": 4.0,
+      "density_note": null,
+      "generator": "tools/generate_grass_clumps_v1_blender.py",
+      "seed": 20261828,
+      "material_slots": [
+        "M_grass_wetland_sedge_Leaf",
+        "M_grass_wetland_sedge_Panicle"
+      ],
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 876,
+          "vertices": 1168,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_e_LOD0.fbx",
+            "sha256": "67a8d04d0b02dcef843f3ae543a48193f04e83081e9a91cd8576ca54130e811b",
+            "bytes": 71708
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 288,
+          "vertices": 432,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_e_LOD1.fbx",
+            "sha256": "22540228f0acc83b860ab1e57368b87de61dd8318bcee180b2a89dfa3a4eb6df",
+            "bytes": 42364
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 60,
+          "vertices": 120,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_procedural_v1/grass_wetland_sedge/grass_wetland_sedge_e_LOD2.fbx",
+            "sha256": "765dcec8b7b26eec5f466a2ce7b0d21031e83471b416742c8df1a7e714daec11",
+            "bytes": 30252
+          }
+        }
+      ],
+      "cards_lod0": 146,
+      "leaf_scale": 1.014,
+      "panicle_scale": 0.871,
+      "tris_per_lod": {
+        "LOD0": 876,
+        "LOD1": 288,
+        "LOD2": 60
+      },
+      "textures": [
+        {
+          "texture_set": "T_grass_wetland_sedge_Leaf",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_BaseColor.png",
+              "sha256": "ab8411b25d5842f622aeb16968be420f7ff34f18494d4e821da1745247dd35e5"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_GL.png",
+              "sha256": "f3d5c37b6c2e54e39b14dd92c05928b27bf3a6638691c8b28ce7faf2e48b5bcf"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_DX.png",
+              "sha256": "b3fca8ae27947f3c5dd2e24a61f20ed40678222d0ddb2262ad422602864c6794"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        },
+        {
+          "texture_set": "T_grass_wetland_sedge_Panicle",
+          "files": [
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_BaseColor.png",
+              "sha256": "e0bc11a709c05dbd892a7015ec2f6a57b5ed17be2dc0956c7eebfacadd8072ad"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_GL.png",
+              "sha256": "e0e04110266183e37771268b5c1a8706b512a522129f75a9ccc784fd80ce50fe"
+            },
+            {
+              "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_DX.png",
+              "sha256": "6243dbfffbb7de28992bbf2d5d64958b01abb3175395b1e73e6ce7fd6becad1f"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "derived_from": [],
+          "generator": "tools/build_grass_textures_v1.py"
+        }
+      ]
+    }
+  ],
+  "seconds": 0.6
+}

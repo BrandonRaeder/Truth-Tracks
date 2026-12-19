@@ -1,0 +1,1395 @@
+{
+  "id": "Cycles_PBR_Su34",
+  "title": "Suchoi Su-34 PBR reconstruction",
+  "source": {
+    "file": "Saved/AssetReview/cycles_pbr/Su34/pbr.blend",
+    "sha256": "cc5f928dbbb4dac6eef98c77c0061437f87d581ff7cfe9f2a0a15507dc8f101e"
+  },
+  "objects": [
+    "Circle",
+    "Circle.001",
+    "Circle.002",
+    "Circle.003",
+    "Cube",
+    "Cube.001",
+    "Cube.002",
+    "Cube.003",
+    "Cube.004",
+    "Cube.013",
+    "Cube.014",
+    "Cube.015",
+    "Cube.016",
+    "Cube.017",
+    "Cube.018",
+    "Cube.019",
+    "Cube.020",
+    "Cube.021",
+    "Cube.022",
+    "Cube.023",
+    "Cube.024",
+    "Cube.025",
+    "Cube.026",
+    "Cube.027",
+    "Cube.028",
+    "Cube.029",
+    "Cube.030",
+    "Cube.031",
+    "Cube.032",
+    "Cube.033",
+    "Cube.034",
+    "Cube.035",
+    "Cube.036",
+    "Cube.037",
+    "Cube.038",
+    "Cube.039",
+    "Cube.040",
+    "Cube.041",
+    "Cube.042",
+    "Cube.043",
+    "Cube.044",
+    "Cube.045",
+    "Cube.046",
+    "Cube.047",
+    "Cube.048",
+    "Cube.049",
+    "Cube.050",
+    "Cube.051",
+    "Cube.052",
+    "Cube.053",
+    "Cube.054",
+    "Cube.055",
+    "Cube.056",
+    "Cube.069",
+    "Cube.070",
+    "Cube.071",
+    "Cube.072",
+    "Cube.073",
+    "Cube.074",
+    "Cube.075",
+    "Cube.076",
+    "Cube.077",
+    "Cube.078",
+    "Cube.079",
+    "Cube.080",
+    "Cube.081",
+    "Cube.082",
+    "Cube.083",
+    "Cube.084",
+    "Cube.085",
+    "Cube.086",
+    "Cube.087",
+    "Cube.088",
+    "Cube.089",
+    "Cube.090",
+    "Cube.091",
+    "Cube.092",
+    "Cube.093",
+    "Cube.094",
+    "Cube.095",
+    "Cube.096",
+    "Cube.097",
+    "Cube.098",
+    "Cube.099",
+    "Cube.100",
+    "Cube.101",
+    "Cube.102",
+    "Cube.103",
+    "Cube.104",
+    "Cube.105",
+    "Cube.106",
+    "Cube.107",
+    "Cube.108",
+    "Cube.109",
+    "Cube.110",
+    "Cube.111",
+    "Cube.112",
+    "Cube.113",
+    "Cube.114",
+    "Cube.115",
+    "Cube.116",
+    "Cube.117",
+    "Curve.003",
+    "Curve.005",
+    "Curve.006",
+    "Curve.008",
+    "Curve.009",
+    "Curve.010",
+    "Curve.011",
+    "Curve.012",
+    "Curve.014",
+    "Curve.015",
+    "Curve.016",
+    "Curve.017",
+    "Curve.018",
+    "Curve.019",
+    "Curve.020",
+    "Curve.021",
+    "Curve.022",
+    "Curve.023",
+    "Curve.024",
+    "Curve.025",
+    "Curve.026",
+    "Curve.027",
+    "Curve.030",
+    "Curve.032",
+    "Curve.033",
+    "Curve.037",
+    "Curve.038",
+    "Curve.039",
+    "Curve.040",
+    "Curve.043",
+    "Curve.047",
+    "Curve.048",
+    "Curve.049",
+    "Curve.050",
+    "Curve.051",
+    "Curve.052",
+    "Curve.053",
+    "Cylinder",
+    "Cylinder.001",
+    "Cylinder.002",
+    "Cylinder.003",
+    "Cylinder.004",
+    "Cylinder.005",
+    "Cylinder.007",
+    "Cylinder.008",
+    "Cylinder.009",
+    "Cylinder.010",
+    "Cylinder.011",
+    "Cylinder.012",
+    "Cylinder.013",
+    "Cylinder.014",
+    "Cylinder.015",
+    "Cylinder.017",
+    "Cylinder.018",
+    "Cylinder.019",
+    "Cylinder.020",
+    "Cylinder.021",
+    "Cylinder.023",
+    "Cylinder.024",
+    "Cylinder.025",
+    "Cylinder.026",
+    "Cylinder.027",
+    "Plane.001",
+    "Plane.002",
+    "Plane.003",
+    "Plane.004",
+    "Plane.005",
+    "Plane.011",
+    "Plane.012",
+    "Plane.013",
+    "Plane.014",
+    "Plane.015",
+    "Plane.016",
+    "Plane.017",
+    "Plane.018",
+    "Plane.019",
+    "Plane.020",
+    "Plane.021",
+    "Plane.022",
+    "Plane.023",
+    "Plane.024",
+    "Plane.025",
+    "Plane.026",
+    "Plane.027",
+    "Plane.028",
+    "Plane.029",
+    "Plane.030",
+    "Plane.031",
+    "Plane.032",
+    "Plane.033",
+    "Plane.034",
+    "Plane.035",
+    "Plane.044",
+    "Plane.045",
+    "Plane.046",
+    "Plane.047",
+    "Plane.048",
+    "Plane.049",
+    "Plane.050",
+    "Plane.051",
+    "Plane.052",
+    "Plane.053",
+    "Plane.054",
+    "Plane.055",
+    "Plane.056",
+    "Plane.057",
+    "Plane.058",
+    "Plane.059",
+    "Plane.060",
+    "Plane.061",
+    "Plane.062",
+    "Plane.063",
+    "Plane.064",
+    "Plane.065",
+    "Plane.066",
+    "Plane.067",
+    "Plane.070",
+    "Plane.071",
+    "Plane.072",
+    "Plane.073",
+    "Plane.074",
+    "Plane.075",
+    "Plane.076",
+    "Plane.077",
+    "Plane.078",
+    "Plane.079",
+    "Plane.080",
+    "Plane.081",
+    "Plane.082",
+    "Sphere",
+    "Sphere.001",
+    "Tube",
+    "Tube.001",
+    "Tube.003",
+    "Tube.004",
+    "Tube.005",
+    "Tube.006",
+    "Tube.007",
+    "Tube.008",
+    "Tube.009",
+    "Tube.010",
+    "Tube.011",
+    "Tube.012",
+    "Tube.013",
+    "Tube.014",
+    "Tube.015",
+    "Tube.016",
+    "Tube.017",
+    "Tube.019",
+    "Tube.020",
+    "Tube.021",
+    "Tube.022",
+    "Tube.023",
+    "Tube.024",
+    "Tube.025",
+    "Tube.026",
+    "Tube.028",
+    "Tube.029",
+    "Tube.030",
+    "Tube.031",
+    "Tube.032"
+  ],
+  "preserve_source_shader": true,
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 5.72381854057312
+    },
+    "origin": "bounds_center",
+    "dimension_basis": "Private source-unit review, no independent metric scale or orientation acceptance."
+  },
+  "omissions": [
+    {
+      "name": "Circle.007",
+      "reason": "Lower studio copy: indexed vertices match Circle after vertical translation."
+    },
+    {
+      "name": "Circle.006",
+      "reason": "Lower studio copy: indexed vertices match Circle.001 after vertical translation."
+    },
+    {
+      "name": "Circle.005",
+      "reason": "Lower studio copy: indexed vertices match Circle.002 after vertical translation."
+    },
+    {
+      "name": "Circle.004",
+      "reason": "Lower studio copy: indexed vertices match Circle.003 after vertical translation."
+    },
+    {
+      "name": "Cube.207",
+      "reason": "Lower studio copy: indexed vertices match Cube after vertical translation."
+    },
+    {
+      "name": "Cube.206",
+      "reason": "Lower studio copy: indexed vertices match Cube.001 after vertical translation."
+    },
+    {
+      "name": "Cube.205",
+      "reason": "Lower studio copy: indexed vertices match Cube.002 after vertical translation."
+    },
+    {
+      "name": "Cube.204",
+      "reason": "Lower studio copy: indexed vertices match Cube.003 after vertical translation."
+    },
+    {
+      "name": "Cube.203",
+      "reason": "Lower studio copy: indexed vertices match Cube.004 after vertical translation."
+    },
+    {
+      "name": "Cube.005",
+      "reason": "Lower studio copy: indexed vertices match Cube.117 after vertical translation."
+    },
+    {
+      "name": "Cube.006",
+      "reason": "Lower studio copy: indexed vertices match Cube.116 after vertical translation."
+    },
+    {
+      "name": "Cube.007",
+      "reason": "Lower studio copy: indexed vertices match Cube.115 after vertical translation."
+    },
+    {
+      "name": "Cube.008",
+      "reason": "Lower studio copy: indexed vertices match Cube.114 after vertical translation."
+    },
+    {
+      "name": "Cube.009",
+      "reason": "Lower studio copy: indexed vertices match Cube.113 after vertical translation."
+    },
+    {
+      "name": "Cube.010",
+      "reason": "Lower studio copy: indexed vertices match Cube.112 after vertical translation."
+    },
+    {
+      "name": "Cube.011",
+      "reason": "Lower studio copy: indexed vertices match Cube.111 after vertical translation."
+    },
+    {
+      "name": "Cube.012",
+      "reason": "Lower studio copy: indexed vertices match Cube.110 after vertical translation."
+    },
+    {
+      "name": "Cube.195",
+      "reason": "Lower studio copy: indexed vertices match Cube.020 after vertical translation."
+    },
+    {
+      "name": "Cube.202",
+      "reason": "Lower studio copy: indexed vertices match Cube.013 after vertical translation."
+    },
+    {
+      "name": "Cube.196",
+      "reason": "Lower studio copy: indexed vertices match Cube.019 after vertical translation."
+    },
+    {
+      "name": "Cube.201",
+      "reason": "Lower studio copy: indexed vertices match Cube.014 after vertical translation."
+    },
+    {
+      "name": "Cube.197",
+      "reason": "Lower studio copy: indexed vertices match Cube.018 after vertical translation."
+    },
+    {
+      "name": "Cube.200",
+      "reason": "Lower studio copy: indexed vertices match Cube.015 after vertical translation."
+    },
+    {
+      "name": "Cube.198",
+      "reason": "Lower studio copy: indexed vertices match Cube.017 after vertical translation."
+    },
+    {
+      "name": "Cube.199",
+      "reason": "Lower studio copy: indexed vertices match Cube.016 after vertical translation."
+    },
+    {
+      "name": "Cube.187",
+      "reason": "Lower studio copy: indexed vertices match Cube.028 after vertical translation."
+    },
+    {
+      "name": "Cube.194",
+      "reason": "Lower studio copy: indexed vertices match Cube.021 after vertical translation."
+    },
+    {
+      "name": "Cube.193",
+      "reason": "Lower studio copy: indexed vertices match Cube.022 after vertical translation."
+    },
+    {
+      "name": "Cube.192",
+      "reason": "Lower studio copy: indexed vertices match Cube.023 after vertical translation."
+    },
+    {
+      "name": "Cube.190",
+      "reason": "Lower studio copy: indexed vertices match Cube.025 after vertical translation."
+    },
+    {
+      "name": "Cube.191",
+      "reason": "Lower studio copy: indexed vertices match Cube.024 after vertical translation."
+    },
+    {
+      "name": "Cube.189",
+      "reason": "Lower studio copy: indexed vertices match Cube.026 after vertical translation."
+    },
+    {
+      "name": "Cube.188",
+      "reason": "Lower studio copy: indexed vertices match Cube.027 after vertical translation."
+    },
+    {
+      "name": "Cube.179",
+      "reason": "Lower studio copy: indexed vertices match Cube.036 after vertical translation."
+    },
+    {
+      "name": "Cube.186",
+      "reason": "Lower studio copy: indexed vertices match Cube.029 after vertical translation."
+    },
+    {
+      "name": "Cube.180",
+      "reason": "Lower studio copy: indexed vertices match Cube.035 after vertical translation."
+    },
+    {
+      "name": "Cube.185",
+      "reason": "Lower studio copy: indexed vertices match Cube.030 after vertical translation."
+    },
+    {
+      "name": "Cube.181",
+      "reason": "Lower studio copy: indexed vertices match Cube.034 after vertical translation."
+    },
+    {
+      "name": "Cube.184",
+      "reason": "Lower studio copy: indexed vertices match Cube.031 after vertical translation."
+    },
+    {
+      "name": "Cube.182",
+      "reason": "Lower studio copy: indexed vertices match Cube.033 after vertical translation."
+    },
+    {
+      "name": "Cube.183",
+      "reason": "Lower studio copy: indexed vertices match Cube.032 after vertical translation."
+    },
+    {
+      "name": "Cube.171",
+      "reason": "Lower studio copy: indexed vertices match Cube.044 after vertical translation."
+    },
+    {
+      "name": "Cube.178",
+      "reason": "Lower studio copy: indexed vertices match Cube.037 after vertical translation."
+    },
+    {
+      "name": "Cube.177",
+      "reason": "Lower studio copy: indexed vertices match Cube.038 after vertical translation."
+    },
+    {
+      "name": "Cube.176",
+      "reason": "Lower studio copy: indexed vertices match Cube.039 after vertical translation."
+    },
+    {
+      "name": "Cube.174",
+      "reason": "Lower studio copy: indexed vertices match Cube.041 after vertical translation."
+    },
+    {
+      "name": "Cube.175",
+      "reason": "Lower studio copy: indexed vertices match Cube.040 after vertical translation."
+    },
+    {
+      "name": "Cube.173",
+      "reason": "Lower studio copy: indexed vertices match Cube.042 after vertical translation."
+    },
+    {
+      "name": "Cube.172",
+      "reason": "Lower studio copy: indexed vertices match Cube.043 after vertical translation."
+    },
+    {
+      "name": "Cube.170",
+      "reason": "Lower studio copy: indexed vertices match Cube.045 after vertical translation."
+    },
+    {
+      "name": "Cube.169",
+      "reason": "Lower studio copy: indexed vertices match Cube.046 after vertical translation."
+    },
+    {
+      "name": "Cube.168",
+      "reason": "Lower studio copy: indexed vertices match Cube.047 after vertical translation."
+    },
+    {
+      "name": "Cube.167",
+      "reason": "Lower studio copy: indexed vertices match Cube.048 after vertical translation."
+    },
+    {
+      "name": "Cube.166",
+      "reason": "Lower studio copy: indexed vertices match Cube.049 after vertical translation."
+    },
+    {
+      "name": "Cube.165",
+      "reason": "Lower studio copy: indexed vertices match Cube.050 after vertical translation."
+    },
+    {
+      "name": "Cube.164",
+      "reason": "Lower studio copy: indexed vertices match Cube.051 after vertical translation."
+    },
+    {
+      "name": "Cube.163",
+      "reason": "Lower studio copy: indexed vertices match Cube.052 after vertical translation."
+    },
+    {
+      "name": "Cube.162",
+      "reason": "Lower studio copy: indexed vertices match Cube.053 after vertical translation."
+    },
+    {
+      "name": "Cube.161",
+      "reason": "Lower studio copy: indexed vertices match Cube.054 after vertical translation."
+    },
+    {
+      "name": "Cube.160",
+      "reason": "Lower studio copy: indexed vertices match Cube.055 after vertical translation."
+    },
+    {
+      "name": "Cube.159",
+      "reason": "Lower studio copy: indexed vertices match Cube.056 after vertical translation."
+    },
+    {
+      "name": "Cube.158",
+      "reason": "Lower studio copy: indexed vertices match Cube.069 after vertical translation."
+    },
+    {
+      "name": "Cube.157",
+      "reason": "Lower studio copy: indexed vertices match Cube.070 after vertical translation."
+    },
+    {
+      "name": "Cube.156",
+      "reason": "Lower studio copy: indexed vertices match Cube.071 after vertical translation."
+    },
+    {
+      "name": "Cube.155",
+      "reason": "Lower studio copy: indexed vertices match Cube.072 after vertical translation."
+    },
+    {
+      "name": "Cube.154",
+      "reason": "Lower studio copy: indexed vertices match Cube.073 after vertical translation."
+    },
+    {
+      "name": "Cube.153",
+      "reason": "Lower studio copy: indexed vertices match Cube.074 after vertical translation."
+    },
+    {
+      "name": "Cube.152",
+      "reason": "Lower studio copy: indexed vertices match Cube.075 after vertical translation."
+    },
+    {
+      "name": "Cube.151",
+      "reason": "Lower studio copy: indexed vertices match Cube.076 after vertical translation."
+    },
+    {
+      "name": "Cube.150",
+      "reason": "Lower studio copy: indexed vertices match Cube.077 after vertical translation."
+    },
+    {
+      "name": "Cube.149",
+      "reason": "Lower studio copy: indexed vertices match Cube.078 after vertical translation."
+    },
+    {
+      "name": "Cube.148",
+      "reason": "Lower studio copy: indexed vertices match Cube.079 after vertical translation."
+    },
+    {
+      "name": "Cube.147",
+      "reason": "Lower studio copy: indexed vertices match Cube.080 after vertical translation."
+    },
+    {
+      "name": "Cube.146",
+      "reason": "Lower studio copy: indexed vertices match Cube.081 after vertical translation."
+    },
+    {
+      "name": "Cube.145",
+      "reason": "Lower studio copy: indexed vertices match Cube.082 after vertical translation."
+    },
+    {
+      "name": "Cube.144",
+      "reason": "Lower studio copy: indexed vertices match Cube.083 after vertical translation."
+    },
+    {
+      "name": "Cube.143",
+      "reason": "Lower studio copy: indexed vertices match Cube.084 after vertical translation."
+    },
+    {
+      "name": "Cube.142",
+      "reason": "Lower studio copy: indexed vertices match Cube.085 after vertical translation."
+    },
+    {
+      "name": "Cube.141",
+      "reason": "Lower studio copy: indexed vertices match Cube.086 after vertical translation."
+    },
+    {
+      "name": "Cube.140",
+      "reason": "Lower studio copy: indexed vertices match Cube.087 after vertical translation."
+    },
+    {
+      "name": "Cube.139",
+      "reason": "Lower studio copy: indexed vertices match Cube.088 after vertical translation."
+    },
+    {
+      "name": "Cube.138",
+      "reason": "Lower studio copy: indexed vertices match Cube.089 after vertical translation."
+    },
+    {
+      "name": "Cube.137",
+      "reason": "Lower studio copy: indexed vertices match Cube.090 after vertical translation."
+    },
+    {
+      "name": "Cube.136",
+      "reason": "Lower studio copy: indexed vertices match Cube.091 after vertical translation."
+    },
+    {
+      "name": "Cube.135",
+      "reason": "Lower studio copy: indexed vertices match Cube.092 after vertical translation."
+    },
+    {
+      "name": "Cube.134",
+      "reason": "Lower studio copy: indexed vertices match Cube.093 after vertical translation."
+    },
+    {
+      "name": "Cube.133",
+      "reason": "Lower studio copy: indexed vertices match Cube.094 after vertical translation."
+    },
+    {
+      "name": "Cube.132",
+      "reason": "Lower studio copy: indexed vertices match Cube.095 after vertical translation."
+    },
+    {
+      "name": "Cube.131",
+      "reason": "Lower studio copy: indexed vertices match Cube.096 after vertical translation."
+    },
+    {
+      "name": "Cube.130",
+      "reason": "Lower studio copy: indexed vertices match Cube.097 after vertical translation."
+    },
+    {
+      "name": "Cube.129",
+      "reason": "Lower studio copy: indexed vertices match Cube.098 after vertical translation."
+    },
+    {
+      "name": "Cube.128",
+      "reason": "Lower studio copy: indexed vertices match Cube.099 after vertical translation."
+    },
+    {
+      "name": "Cube.127",
+      "reason": "Lower studio copy: indexed vertices match Cube.100 after vertical translation."
+    },
+    {
+      "name": "Cube.126",
+      "reason": "Lower studio copy: indexed vertices match Cube.101 after vertical translation."
+    },
+    {
+      "name": "Cube.125",
+      "reason": "Lower studio copy: indexed vertices match Cube.102 after vertical translation."
+    },
+    {
+      "name": "Cube.124",
+      "reason": "Lower studio copy: indexed vertices match Cube.103 after vertical translation."
+    },
+    {
+      "name": "Cube.123",
+      "reason": "Lower studio copy: indexed vertices match Cube.104 after vertical translation."
+    },
+    {
+      "name": "Cube.122",
+      "reason": "Lower studio copy: indexed vertices match Cube.105 after vertical translation."
+    },
+    {
+      "name": "Cube.121",
+      "reason": "Lower studio copy: indexed vertices match Cube.106 after vertical translation."
+    },
+    {
+      "name": "Cube.120",
+      "reason": "Lower studio copy: indexed vertices match Cube.107 after vertical translation."
+    },
+    {
+      "name": "Cube.119",
+      "reason": "Lower studio copy: indexed vertices match Cube.108 after vertical translation."
+    },
+    {
+      "name": "Cube.118",
+      "reason": "Lower studio copy: indexed vertices match Cube.109 after vertical translation."
+    },
+    {
+      "name": "Curve.000",
+      "reason": "Lower studio copy: indexed vertices match Curve.053 after vertical translation."
+    },
+    {
+      "name": "Curve.001",
+      "reason": "Lower studio copy: indexed vertices match Curve.052 after vertical translation."
+    },
+    {
+      "name": "Curve.002",
+      "reason": "Lower studio copy: indexed vertices match Curve.051 after vertical translation."
+    },
+    {
+      "name": "Curve.086",
+      "reason": "Lower studio copy: indexed vertices match Curve.003 after vertical translation."
+    },
+    {
+      "name": "Curve.004",
+      "reason": "Lower studio copy: indexed vertices match Curve.050 after vertical translation."
+    },
+    {
+      "name": "Curve.085",
+      "reason": "Lower studio copy: indexed vertices match Curve.005 after vertical translation."
+    },
+    {
+      "name": "Curve.084",
+      "reason": "Lower studio copy: indexed vertices match Curve.006 after vertical translation."
+    },
+    {
+      "name": "Curve.007",
+      "reason": "Lower studio copy: indexed vertices match Curve.049 after vertical translation."
+    },
+    {
+      "name": "Curve.083",
+      "reason": "Lower studio copy: indexed vertices match Curve.008 after vertical translation."
+    },
+    {
+      "name": "Curve.082",
+      "reason": "Lower studio copy: indexed vertices match Curve.009 after vertical translation."
+    },
+    {
+      "name": "Curve.081",
+      "reason": "Lower studio copy: indexed vertices match Curve.010 after vertical translation."
+    },
+    {
+      "name": "Curve.080",
+      "reason": "Lower studio copy: indexed vertices match Curve.011 after vertical translation."
+    },
+    {
+      "name": "Curve.079",
+      "reason": "Lower studio copy: indexed vertices match Curve.012 after vertical translation."
+    },
+    {
+      "name": "Curve.013",
+      "reason": "Lower studio copy: indexed vertices match Curve.048 after vertical translation."
+    },
+    {
+      "name": "Curve.078",
+      "reason": "Lower studio copy: indexed vertices match Curve.014 after vertical translation."
+    },
+    {
+      "name": "Curve.077",
+      "reason": "Lower studio copy: indexed vertices match Curve.015 after vertical translation."
+    },
+    {
+      "name": "Curve.076",
+      "reason": "Lower studio copy: indexed vertices match Curve.016 after vertical translation."
+    },
+    {
+      "name": "Curve.075",
+      "reason": "Lower studio copy: indexed vertices match Curve.017 after vertical translation."
+    },
+    {
+      "name": "Curve.074",
+      "reason": "Lower studio copy: indexed vertices match Curve.018 after vertical translation."
+    },
+    {
+      "name": "Curve.073",
+      "reason": "Lower studio copy: indexed vertices match Curve.019 after vertical translation."
+    },
+    {
+      "name": "Curve.072",
+      "reason": "Lower studio copy: indexed vertices match Curve.020 after vertical translation."
+    },
+    {
+      "name": "Curve.071",
+      "reason": "Lower studio copy: indexed vertices match Curve.021 after vertical translation."
+    },
+    {
+      "name": "Curve.070",
+      "reason": "Lower studio copy: indexed vertices match Curve.022 after vertical translation."
+    },
+    {
+      "name": "Curve.069",
+      "reason": "Lower studio copy: indexed vertices match Curve.023 after vertical translation."
+    },
+    {
+      "name": "Curve.068",
+      "reason": "Lower studio copy: indexed vertices match Curve.024 after vertical translation."
+    },
+    {
+      "name": "Curve.067",
+      "reason": "Lower studio copy: indexed vertices match Curve.025 after vertical translation."
+    },
+    {
+      "name": "Curve.066",
+      "reason": "Lower studio copy: indexed vertices match Curve.026 after vertical translation."
+    },
+    {
+      "name": "Curve.065",
+      "reason": "Lower studio copy: indexed vertices match Curve.027 after vertical translation."
+    },
+    {
+      "name": "Curve.028",
+      "reason": "Lower studio copy: indexed vertices match Curve.047 after vertical translation."
+    },
+    {
+      "name": "Curve.029",
+      "reason": "Lower studio copy: indexed vertices match Curve.046 after vertical translation."
+    },
+    {
+      "name": "Curve.064",
+      "reason": "Lower studio copy: indexed vertices match Curve.030 after vertical translation."
+    },
+    {
+      "name": "Curve.031",
+      "reason": "Lower studio copy: indexed vertices match Curve.045 after vertical translation."
+    },
+    {
+      "name": "Curve.063",
+      "reason": "Lower studio copy: indexed vertices match Curve.032 after vertical translation."
+    },
+    {
+      "name": "Curve.062",
+      "reason": "Lower studio copy: indexed vertices match Curve.033 after vertical translation."
+    },
+    {
+      "name": "Curve.061",
+      "reason": "Lower studio copy: indexed vertices match Curve.034 after vertical translation."
+    },
+    {
+      "name": "Curve.060",
+      "reason": "Lower studio copy: indexed vertices match Curve.036 after vertical translation."
+    },
+    {
+      "name": "Curve.059",
+      "reason": "Lower studio copy: indexed vertices match Curve.037 after vertical translation."
+    },
+    {
+      "name": "Curve.058",
+      "reason": "Lower studio copy: indexed vertices match Curve.038 after vertical translation."
+    },
+    {
+      "name": "Curve.057",
+      "reason": "Lower studio copy: indexed vertices match Curve.039 after vertical translation."
+    },
+    {
+      "name": "Curve.056",
+      "reason": "Lower studio copy: indexed vertices match Curve.040 after vertical translation."
+    },
+    {
+      "name": "Curve.055",
+      "reason": "Lower studio copy: indexed vertices match Curve.043 after vertical translation."
+    },
+    {
+      "name": "Curve.054",
+      "reason": "Lower studio copy: indexed vertices match Curve.044 after vertical translation."
+    },
+    {
+      "name": "Cylinder.051",
+      "reason": "Lower studio copy: indexed vertices match Cylinder after vertical translation."
+    },
+    {
+      "name": "Cylinder.050",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.001 after vertical translation."
+    },
+    {
+      "name": "Cylinder.049",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.002 after vertical translation."
+    },
+    {
+      "name": "Cylinder.048",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.003 after vertical translation."
+    },
+    {
+      "name": "Cylinder.047",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.004 after vertical translation."
+    },
+    {
+      "name": "Cylinder.046",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.005 after vertical translation."
+    },
+    {
+      "name": "Cylinder.044",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.007 after vertical translation."
+    },
+    {
+      "name": "Cylinder.043",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.008 after vertical translation."
+    },
+    {
+      "name": "Cylinder.042",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.009 after vertical translation."
+    },
+    {
+      "name": "Cylinder.041",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.010 after vertical translation."
+    },
+    {
+      "name": "Cylinder.040",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.011 after vertical translation."
+    },
+    {
+      "name": "Cylinder.039",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.012 after vertical translation."
+    },
+    {
+      "name": "Cylinder.036",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.013 after vertical translation."
+    },
+    {
+      "name": "Cylinder.038",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.014 after vertical translation."
+    },
+    {
+      "name": "Cylinder.037",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.015 after vertical translation."
+    },
+    {
+      "name": "Cylinder.016",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.027 after vertical translation."
+    },
+    {
+      "name": "Cylinder.035",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.017 after vertical translation."
+    },
+    {
+      "name": "Cylinder.034",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.018 after vertical translation."
+    },
+    {
+      "name": "Cylinder.033",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.019 after vertical translation."
+    },
+    {
+      "name": "Cylinder.032",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.020 after vertical translation."
+    },
+    {
+      "name": "Cylinder.031",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.021 after vertical translation."
+    },
+    {
+      "name": "Cylinder.022",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.026 after vertical translation."
+    },
+    {
+      "name": "Cylinder.030",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.023 after vertical translation."
+    },
+    {
+      "name": "Cylinder.029",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.024 after vertical translation."
+    },
+    {
+      "name": "Cylinder.028",
+      "reason": "Lower studio copy: indexed vertices match Cylinder.025 after vertical translation."
+    },
+    {
+      "name": "Plane.148",
+      "reason": "Lower studio copy: indexed vertices match Plane.001 after vertical translation."
+    },
+    {
+      "name": "Plane.147",
+      "reason": "Lower studio copy: indexed vertices match Plane.002 after vertical translation."
+    },
+    {
+      "name": "Plane.146",
+      "reason": "Lower studio copy: indexed vertices match Plane.003 after vertical translation."
+    },
+    {
+      "name": "Plane.145",
+      "reason": "Lower studio copy: indexed vertices match Plane.004 after vertical translation."
+    },
+    {
+      "name": "Plane.144",
+      "reason": "Lower studio copy: indexed vertices match Plane.005 after vertical translation."
+    },
+    {
+      "name": "Plane.009",
+      "reason": "Lower studio copy: indexed vertices match Plane.082 after vertical translation."
+    },
+    {
+      "name": "Plane.010",
+      "reason": "Lower studio copy: indexed vertices match Plane.081 after vertical translation."
+    },
+    {
+      "name": "Plane.143",
+      "reason": "Lower studio copy: indexed vertices match Plane.011 after vertical translation."
+    },
+    {
+      "name": "Plane.142",
+      "reason": "Lower studio copy: indexed vertices match Plane.012 after vertical translation."
+    },
+    {
+      "name": "Plane.141",
+      "reason": "Lower studio copy: indexed vertices match Plane.013 after vertical translation."
+    },
+    {
+      "name": "Plane.140",
+      "reason": "Lower studio copy: indexed vertices match Plane.014 after vertical translation."
+    },
+    {
+      "name": "Plane.136",
+      "reason": "Lower studio copy: indexed vertices match Plane.018 after vertical translation."
+    },
+    {
+      "name": "Plane.139",
+      "reason": "Lower studio copy: indexed vertices match Plane.015 after vertical translation."
+    },
+    {
+      "name": "Plane.138",
+      "reason": "Lower studio copy: indexed vertices match Plane.016 after vertical translation."
+    },
+    {
+      "name": "Plane.137",
+      "reason": "Lower studio copy: indexed vertices match Plane.017 after vertical translation."
+    },
+    {
+      "name": "Plane.135",
+      "reason": "Lower studio copy: indexed vertices match Plane.019 after vertical translation."
+    },
+    {
+      "name": "Plane.133",
+      "reason": "Lower studio copy: indexed vertices match Plane.021 after vertical translation."
+    },
+    {
+      "name": "Plane.134",
+      "reason": "Lower studio copy: indexed vertices match Plane.020 after vertical translation."
+    },
+    {
+      "name": "Plane.132",
+      "reason": "Lower studio copy: indexed vertices match Plane.022 after vertical translation."
+    },
+    {
+      "name": "Plane.128",
+      "reason": "Lower studio copy: indexed vertices match Plane.026 after vertical translation."
+    },
+    {
+      "name": "Plane.131",
+      "reason": "Lower studio copy: indexed vertices match Plane.023 after vertical translation."
+    },
+    {
+      "name": "Plane.129",
+      "reason": "Lower studio copy: indexed vertices match Plane.025 after vertical translation."
+    },
+    {
+      "name": "Plane.130",
+      "reason": "Lower studio copy: indexed vertices match Plane.024 after vertical translation."
+    },
+    {
+      "name": "Plane.127",
+      "reason": "Lower studio copy: indexed vertices match Plane.027 after vertical translation."
+    },
+    {
+      "name": "Plane.123",
+      "reason": "Lower studio copy: indexed vertices match Plane.031 after vertical translation."
+    },
+    {
+      "name": "Plane.126",
+      "reason": "Lower studio copy: indexed vertices match Plane.028 after vertical translation."
+    },
+    {
+      "name": "Plane.125",
+      "reason": "Lower studio copy: indexed vertices match Plane.029 after vertical translation."
+    },
+    {
+      "name": "Plane.124",
+      "reason": "Lower studio copy: indexed vertices match Plane.030 after vertical translation."
+    },
+    {
+      "name": "Plane.122",
+      "reason": "Lower studio copy: indexed vertices match Plane.032 after vertical translation."
+    },
+    {
+      "name": "Plane.121",
+      "reason": "Lower studio copy: indexed vertices match Plane.033 after vertical translation."
+    },
+    {
+      "name": "Plane.120",
+      "reason": "Lower studio copy: indexed vertices match Plane.034 after vertical translation."
+    },
+    {
+      "name": "Plane.119",
+      "reason": "Lower studio copy: indexed vertices match Plane.035 after vertical translation."
+    },
+    {
+      "name": "Plane.115",
+      "reason": "Lower studio copy: indexed vertices match Plane.047 after vertical translation."
+    },
+    {
+      "name": "Plane.118",
+      "reason": "Lower studio copy: indexed vertices match Plane.044 after vertical translation."
+    },
+    {
+      "name": "Plane.117",
+      "reason": "Lower studio copy: indexed vertices match Plane.045 after vertical translation."
+    },
+    {
+      "name": "Plane.116",
+      "reason": "Lower studio copy: indexed vertices match Plane.046 after vertical translation."
+    },
+    {
+      "name": "Plane.111",
+      "reason": "Lower studio copy: indexed vertices match Plane.051 after vertical translation."
+    },
+    {
+      "name": "Plane.114",
+      "reason": "Lower studio copy: indexed vertices match Plane.048 after vertical translation."
+    },
+    {
+      "name": "Plane.113",
+      "reason": "Lower studio copy: indexed vertices match Plane.049 after vertical translation."
+    },
+    {
+      "name": "Plane.112",
+      "reason": "Lower studio copy: indexed vertices match Plane.050 after vertical translation."
+    },
+    {
+      "name": "Plane.107",
+      "reason": "Lower studio copy: indexed vertices match Plane.055 after vertical translation."
+    },
+    {
+      "name": "Plane.110",
+      "reason": "Lower studio copy: indexed vertices match Plane.052 after vertical translation."
+    },
+    {
+      "name": "Plane.109",
+      "reason": "Lower studio copy: indexed vertices match Plane.053 after vertical translation."
+    },
+    {
+      "name": "Plane.108",
+      "reason": "Lower studio copy: indexed vertices match Plane.054 after vertical translation."
+    },
+    {
+      "name": "Plane.103",
+      "reason": "Lower studio copy: indexed vertices match Plane.059 after vertical translation."
+    },
+    {
+      "name": "Plane.106",
+      "reason": "Lower studio copy: indexed vertices match Plane.056 after vertical translation."
+    },
+    {
+      "name": "Plane.105",
+      "reason": "Lower studio copy: indexed vertices match Plane.057 after vertical translation."
+    },
+    {
+      "name": "Plane.104",
+      "reason": "Lower studio copy: indexed vertices match Plane.058 after vertical translation."
+    },
+    {
+      "name": "Plane.099",
+      "reason": "Lower studio copy: indexed vertices match Plane.063 after vertical translation."
+    },
+    {
+      "name": "Plane.102",
+      "reason": "Lower studio copy: indexed vertices match Plane.060 after vertical translation."
+    },
+    {
+      "name": "Plane.101",
+      "reason": "Lower studio copy: indexed vertices match Plane.061 after vertical translation."
+    },
+    {
+      "name": "Plane.100",
+      "reason": "Lower studio copy: indexed vertices match Plane.062 after vertical translation."
+    },
+    {
+      "name": "Plane.095",
+      "reason": "Lower studio copy: indexed vertices match Plane.067 after vertical translation."
+    },
+    {
+      "name": "Plane.098",
+      "reason": "Lower studio copy: indexed vertices match Plane.064 after vertical translation."
+    },
+    {
+      "name": "Plane.097",
+      "reason": "Lower studio copy: indexed vertices match Plane.065 after vertical translation."
+    },
+    {
+      "name": "Plane.096",
+      "reason": "Lower studio copy: indexed vertices match Plane.066 after vertical translation."
+    },
+    {
+      "name": "Plane.093",
+      "reason": "Lower studio copy: indexed vertices match Plane.070 after vertical translation."
+    },
+    {
+      "name": "Plane.092",
+      "reason": "Lower studio copy: indexed vertices match Plane.071 after vertical translation."
+    },
+    {
+      "name": "Plane.091",
+      "reason": "Lower studio copy: indexed vertices match Plane.072 after vertical translation."
+    },
+    {
+      "name": "Plane.090",
+      "reason": "Lower studio copy: indexed vertices match Plane.073 after vertical translation."
+    },
+    {
+      "name": "Plane.089",
+      "reason": "Lower studio copy: indexed vertices match Plane.074 after vertical translation."
+    },
+    {
+      "name": "Plane.088",
+      "reason": "Lower studio copy: indexed vertices match Plane.075 after vertical translation."
+    },
+    {
+      "name": "Plane.087",
+      "reason": "Lower studio copy: indexed vertices match Plane.076 after vertical translation."
+    },
+    {
+      "name": "Plane.086",
+      "reason": "Lower studio copy: indexed vertices match Plane.077 after vertical translation."
+    },
+    {
+      "name": "Plane.085",
+      "reason": "Lower studio copy: indexed vertices match Plane.078 after vertical translation."
+    },
+    {
+      "name": "Plane.084",
+      "reason": "Lower studio copy: indexed vertices match Plane.079 after vertical translation."
+    },
+    {
+      "name": "Plane.083",
+      "reason": "Lower studio copy: indexed vertices match Plane.080 after vertical translation."
+    },
+    {
+      "name": "Sphere.003",
+      "reason": "Lower studio copy: indexed vertices match Sphere after vertical translation."
+    },
+    {
+      "name": "Sphere.002",
+      "reason": "Lower studio copy: indexed vertices match Sphere.001 after vertical translation."
+    },
+    {
+      "name": "Tube.059",
+      "reason": "Lower studio copy: indexed vertices match Tube after vertical translation."
+    },
+    {
+      "name": "Tube.058",
+      "reason": "Lower studio copy: indexed vertices match Tube.001 after vertical translation."
+    },
+    {
+      "name": "Tube.002",
+      "reason": "Lower studio copy: indexed vertices match Tube.032 after vertical translation."
+    },
+    {
+      "name": "Tube.057",
+      "reason": "Lower studio copy: indexed vertices match Tube.003 after vertical translation."
+    },
+    {
+      "name": "Tube.056",
+      "reason": "Lower studio copy: indexed vertices match Tube.004 after vertical translation."
+    },
+    {
+      "name": "Tube.055",
+      "reason": "Lower studio copy: indexed vertices match Tube.005 after vertical translation."
+    },
+    {
+      "name": "Tube.054",
+      "reason": "Lower studio copy: indexed vertices match Tube.006 after vertical translation."
+    },
+    {
+      "name": "Tube.053",
+      "reason": "Lower studio copy: indexed vertices match Tube.007 after vertical translation."
+    },
+    {
+      "name": "Tube.052",
+      "reason": "Lower studio copy: indexed vertices match Tube.008 after vertical translation."
+    },
+    {
+      "name": "Tube.051",
+      "reason": "Lower studio copy: indexed vertices match Tube.009 after vertical translation."
+    },
+    {
+      "name": "Tube.050",
+      "reason": "Lower studio copy: indexed vertices match Tube.010 after vertical translation."
+    },
+    {
+      "name": "Tube.049",
+      "reason": "Lower studio copy: indexed vertices match Tube.011 after vertical translation."
+    },
+    {
+      "name": "Tube.048",
+      "reason": "Lower studio copy: indexed vertices match Tube.012 after vertical translation."
+    },
+    {
+      "name": "Tube.047",
+      "reason": "Lower studio copy: indexed vertices match Tube.013 after vertical translation."
+    },
+    {
+      "name": "Tube.046",
+      "reason": "Lower studio copy: indexed vertices match Tube.014 after vertical translation."
+    },
+    {
+      "name": "Tube.045",
+      "reason": "Lower studio copy: indexed vertices match Tube.015 after vertical translation."
+    },
+    {
+      "name": "Tube.044",
+      "reason": "Lower studio copy: indexed vertices match Tube.016 after vertical translation."
+    },
+    {
+      "name": "Tube.043",
+      "reason": "Lower studio copy: indexed vertices match Tube.017 after vertical translation."
+    },
+    {
+      "name": "Tube.018",
+      "reason": "Lower studio copy: indexed vertices match Tube.031 after vertical translation."
+    },
+    {
+      "name": "Tube.042",
+      "reason": "Lower studio copy: indexed vertices match Tube.019 after vertical translation."
+    },
+    {
+      "name": "Tube.041",
+      "reason": "Lower studio copy: indexed vertices match Tube.020 after vertical translation."
+    },
+    {
+      "name": "Tube.040",
+      "reason": "Lower studio copy: indexed vertices match Tube.021 after vertical translation."
+    },
+    {
+      "name": "Tube.039",
+      "reason": "Lower studio copy: indexed vertices match Tube.022 after vertical translation."
+    },
+    {
+      "name": "Tube.038",
+      "reason": "Lower studio copy: indexed vertices match Tube.023 after vertical translation."
+    },
+    {
+      "name": "Tube.037",
+      "reason": "Lower studio copy: indexed vertices match Tube.024 after vertical translation."
+    },
+    {
+      "name": "Tube.036",
+      "reason": "Lower studio copy: indexed vertices match Tube.025 after vertical translation."
+    },
+    {
+      "name": "Tube.035",
+      "reason": "Lower studio copy: indexed vertices match Tube.026 after vertical translation."
+    },
+    {
+      "name": "Tube.027",
+      "reason": "Lower studio copy: indexed vertices match Tube.030 after vertical translation."
+    },
+    {
+      "name": "Tube.034",
+      "reason": "Lower studio copy: indexed vertices match Tube.028 after vertical translation."
+    },
+    {
+      "name": "Tube.033",
+      "reason": "Lower studio copy: indexed vertices match Tube.029 after vertical translation."
+    },
+    {
+      "name": "Cylinder.052",
+      "reason": "Reviewed studio shelter, ground, lighting or runway geometry; not aircraft."
+    },
+    {
+      "name": "Cylinder.053",
+      "reason": "Reviewed studio shelter, ground, lighting or runway geometry; not aircraft."
+    },
+    {
+      "name": "Cylinder.054",
+      "reason": "Reviewed studio shelter, ground, lighting or runway geometry; not aircraft."
+    },
+    {
+      "name": "Plane.068",
+      "reason": "Reviewed studio shelter, ground, lighting or runway geometry; not aircraft."
+    },
+    {
+      "name": "Plane.094",
+      "reason": "Reviewed studio shelter, ground, lighting or runway geometry; not aircraft."
+    },
+    {
+      "name": "Plane",
+      "reason": "Reviewed distant studio emissive panel, not an aircraft component."
+    },
+    {
+      "name": "Plane.006",
+      "reason": "Reviewed distant studio emissive panel, not an aircraft component."
+    },
+    {
+      "name": "Plane.007",
+      "reason": "Reviewed distant studio emissive panel, not an aircraft component."
+    },
+    {
+      "name": "Plane.008",
+      "reason": "Reviewed distant studio emissive panel, not an aircraft component."
+    }
+  ],
+  "scope": "Source shader/component review with explicit studio/duplicate omissions. No metric-scale, rights or runtime acceptance."
+}

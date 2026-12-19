@@ -1,0 +1,28 @@
+MIT License — original diagnostic additions only
+
+Copyright (c) 2026 TruthTracks contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original diagnostic code and associated documentation listed below
+(the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Scope: contract.py, stage_sources.py, author_material.py, audit_material.py,
+run_ab.py, check_stage.py, freeze.py and the original new
+TruthCloudWeatherDepthV1.ush; only the additive diagnostic hunks in integration.patch
+for TruthClouds.cpp, run_dataset_export.py and cloud_replay.py. Existing source
+grants remain in force. This grant does not relicense Unreal Engine, copied
+engine interfaces, external assets, material packages, noise resources or data.

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "asset": "Boeing 247 / 247A",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/source.zip",
+    "sha256": "8ae8929117921ba6214582b2f91a7be4af285e5e5f7c089e2b615ef361a3803e",
+    "bytes": 10841232
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/extracted/Boeing-247/b247.blend",
+    "bytes": 32976972,
+    "archive_entry": "Boeing-247/b247.blend",
+    "sha256": "d869aa349ea5bdac21f2ec1cb267afcbfb94a9744434b9fbb54264636277bf73"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69993",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "01f396a703ffbaa8bd5f32d5faf90ae7d31cf24be27e58b1795ea44c85b16b25"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/extracted/Boeing-247/Read-Me.txt",
+      "sha256": "9bd900e6b82e25d126ce910414daaf2ec4cef6a6ae48e106558137a26b1206e3"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected main exterior image visibly credits Emmanuel BARANGER, matching Helijah's archive CC0 notice and author Read-Me. All other images and detailed instrument layers excluded. Airline markings retained as source depiction; no endorsement claimed."
+  ],
+  "selected_objects": [
+    "acoudoir",
+    "acoudoir.001",
+    "acoudoir.002",
+    "acoudoir.003",
+    "acoudoir.004",
+    "acoudoir.005",
+    "acoudoir.006",
+    "acoudoir.007",
+    "acoudoir.008",
+    "acoudoir.009",
+    "acoudoir.010",
+    "acoudoir.011",
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "axeA",
+    "axeD",
+    "axeG",
+    "caches",
+    "cargo",
+    "centre",
+    "centre.001",
+    "cloison",
+    "cockpit",
+    "coussin",
+    "coussin.001",
+    "coussin.002",
+    "coussin.003",
+    "coussin.004",
+    "coussin.005",
+    "coussin.006",
+    "coussin.007",
+    "coussin.008",
+    "coussin.009",
+    "coussin.010",
+    "coussin.011",
+    "creux",
+    "direction",
+    "fond.006",
+    "fond.007",
+    "fond.008",
+    "fond.009",
+    "fond.010",
+    "fond.011",
+    "fond.012",
+    "fond.013",
+    "fond.014",
+    "fond.015",
+    "fond.016",
+    "fond.017",
+    "fuselage",
+    "heliceD",
+    "heliceG",
+    "intcargo",
+    "intcockpit",
+    "interior",
+    "intporte",
+    "inttour",
+    "inttourcockpit",
+    "intverriere",
+    "intvitres",
+    "moteurs",
+    "planchet",
+    "porte",
+    "portecabine",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "structure",
+    "structure.001",
+    "structure.002",
+    "structure.003",
+    "structure.004",
+    "structure.005",
+    "structure.006",
+    "structure.007",
+    "structure.008",
+    "structure.009",
+    "structure.010",
+    "structure.011",
+    "trous",
+    "verriere",
+    "vitres"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/legacy_migration_d869aa349ea5bdac21f2/Textures/5cef98630b6ec19a314d.png",
+      "sha256": "5cef98630b6ec19a314dfa29b4587bd90c990f226c0e083e88a2690a3cfd8e96"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/legacy_migration_d869aa349ea5bdac21f2/Textures/90b3c35f32012d2dbab0.png",
+      "sha256": "90b3c35f32012d2dbab09bc6c504d8fd0d1e498af425af7bef5bd0b0e2510691",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior texture visibly credits Emmanuel BARANGER 2011. Other images, including engine and cabin images, excluded."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/legacy_migration_d869aa349ea5bdac21f2/Textures/96613403c213be91ff43.png",
+      "sha256": "96613403c213be91ff43109e9e183f9437c81977f39280d6f4f7364599b60328",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior texture visibly credits Emmanuel BARANGER 2011. Other images, including engine and cabin images, excluded."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/legacy_migration_d869aa349ea5bdac21f2/Textures/0e8ed0e9c6fd9ed62c34.png",
+      "sha256": "0e8ed0e9c6fd9ed62c34015ee37e8d69f85785511ff47b7134bde51ed48a826c",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior texture visibly credits Emmanuel BARANGER 2011. Other images, including engine and cabin images, excluded."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

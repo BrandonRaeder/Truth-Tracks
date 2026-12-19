@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_B777_Longbody",
+  "title": "777-family long airliner (unbranded, approximate cruise)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/modern_fixed_wing/B777_Longbody/flight.blend",
+    "sha256": "3fe7459343f4d1865599db5b7a869835f60bc103c60d2770e42b28ba49b17535"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/f0d07d4c7d25ca1b1980/source.blend",
+    "sha256": "f0d07d4c7d25ca1b1980ce7fa208b50e522f3680b23bc24f3b9718da3da4cb1b",
+    "bytes": 1375652,
+    "archive_entry": "United Airlines Boeing 777 (1).blend"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/30085",
+    "author": "CFUdd",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/b777_page.html",
+        "sha256": "06ff096287fa695326c5368e9a3f79241bc838b2a31c1e10ca35061135607fb5"
+      },
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/license_mapping.html",
+        "sha256": "01eae688fec5b89738bb719285583175cc4d64b2c8eec22b07e60f76579daeea"
+      },
+      {
+        "file": "Saved/AssetReview/modern_fixed_wing/B777_Longbody/ORIGINAL_PAINT_NOTICE.txt",
+        "sha256": "9dd1926295b8592d68cb1c977a9af535f02916c3edee6973d0c9522d3e98c9a0"
+      },
+      {
+        "file": "reports/b777_longbody_modern_flight_authoring.json",
+        "sha256": "3cf3f5a1ba5fc79c63ccb48e94542c2b4710c23ba2e203b75b930c9608292b9b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_b777_longbody_source_binding.json",
+        "sha256": "8951d5d124737f9070a11832b5732a949c9a80de02efbedc04ae356d64a60225"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_b777_longbody.json",
+        "sha256": "94cca1ac017e4d5b648911c8ba97fe15337d22f067bd2c3dab10391dd70ba208"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific current creator mesh grant/file binding. Original unbranded CC0 paint; canonical ambientCG CC0 normal for F22. Source images,brand graphics,shaders and scripts omitted. Title/non-copyright-rights limitations retained in review."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 64.8,
+      "length": 73.86
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.boeing.com/commercial/777/design-highlights :777-300ER reference span64.8m,length73.9m; Boeing airport-planning drawing indexed at https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/777-200LR-300ER-F_Rev_G.pdf lists length73.86m. Source exactvariant not supplied. Long-fuselage source fitted to this reference envelope,not relabeled as a certified300ER; no short200-series dimensions substituted. Gear-up height unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Cockpit Windows",
+        "Fan Blades Port",
+        "Fan Blades Starboard",
+        "Flap struts",
+        "Fuselage",
+        "Jet Engines",
+        "Wings"
+      ]
+    }
+  ],
+  "materials": {
+    "Plane Texture": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/B777_Longbody/original_paint.png",
+        "sha256": "9a7441dcae949652addbd3bff2e4ed4c9f7cfa88a0d8bb4f7a4e7091f8f2f692"
+      },
+      "base_color_encoding": "srgb",
+      "roughness_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/B777_Longbody/original_roughness.png",
+        "sha256": "e767ab93f8999bd72f43e9af6b320661b8ed3a97b714f82338e65c3cda660cec"
+      },
+      "roughness_channel": "r",
+      "uv_layer": "UVMap"
+    },
+    "Stainless": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Stainless.001": {
+      "base_color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "roughness": 0.5,
+      "metallic": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "cockpit": {
+      "base_color": [
+        0.025,
+        0.036,
+        0.045
+      ],
+      "roughness": 0.12,
+      "metallic": 0.0,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "engine": {
+      "base_color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "roughness": 0.5,
+      "metallic": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "changes": [
+    "Source originals unchanged; small source-forward proportion fit before uniform span/SI normalization.",
+    "Original unbranded coating replaces all publisher images/shaders. Canonical CC0 normal used for F22; source studio/HDRI omitted."
+  ],
+  "configuration": "Static airborne exterior with original coating; no gear/control animation,ground contact or named-manufacturer dynamics. Important Dash8 propellers separately driven. Long-body777 is an explicit family/reference-envelope approximation."
+}

@@ -1,0 +1,345 @@
+{
+  "passed": true,
+  "source": {
+    "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/legacy_migration_e5609e84c64bf2d26b1a/derived.blend",
+    "sha256": "fb5714ed20e0b082469dc7598ae57f72830e7474cdf64694252804181ac21f12"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/recovered/BlendSwap_XB35/recovered.blend",
+    "sha256": "32663dc97d9a1d057fae27b21c9185affa962d23d9dce4f0924405a1988d1c61"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/extracted/Northrop-xb35/xb35.blend",
+    "bytes": 8147796,
+    "archive_entry": "Northrop-xb35/xb35.blend",
+    "sha256": "e5609e84c64bf2d26b1a199c6bf7282a29e4a10d9b2578b076cc0236d5a7ee6c"
+  },
+  "removed_corrupt_objects": [
+    "tourelles"
+  ],
+  "replacement_fairings": [
+    {
+      "name": "TT_UpperWingFairing_-1",
+      "x": 1.6511663874413554,
+      "y": -13.843507999999998,
+      "up": true,
+      "height": 0.18,
+      "basis": "Span station77.86in on 1:7 NACA L5L27 figure3. X estimated from drawing root chord; profile approximate.",
+      "center_source": [
+        1.6459784507751465,
+        -13.80001163482666,
+        0.6242236495018005
+      ],
+      "radii_source": [
+        0.6678948402404785,
+        0.5083975791931152,
+        0.2043558955192566
+      ]
+    },
+    {
+      "name": "TT_LowerWingFairing_-1",
+      "x": 1.29841996768827,
+      "y": -12.725145999999997,
+      "up": false,
+      "height": 0.22,
+      "basis": "Span station71.57in on 1:7 NACA L5L27 figure3. X estimated from drawing root chord; profile approximate.",
+      "center_source": [
+        1.2943403720855713,
+        -12.685163497924805,
+        -0.5627688765525818
+      ],
+      "radii_source": [
+        0.6678948402404785,
+        0.5083975791931152,
+        0.2442302107810974
+      ]
+    },
+    {
+      "name": "TT_UpperWingFairing_1",
+      "x": 1.6511663874413554,
+      "y": 13.843507999999998,
+      "up": true,
+      "height": 0.18,
+      "basis": "Span station77.86in on 1:7 NACA L5L27 figure3. X estimated from drawing root chord; profile approximate.",
+      "center_source": [
+        1.6459784507751465,
+        13.80001163482666,
+        0.6242179274559021
+      ],
+      "radii_source": [
+        0.6678948402404785,
+        0.5083975791931152,
+        0.2043558955192566
+      ]
+    },
+    {
+      "name": "TT_LowerWingFairing_1",
+      "x": 1.29841996768827,
+      "y": 12.725145999999997,
+      "up": false,
+      "height": 0.22,
+      "basis": "Span station71.57in on 1:7 NACA L5L27 figure3. X estimated from drawing root chord; profile approximate.",
+      "center_source": [
+        1.2943403720855713,
+        12.685163497924805,
+        -0.5627498030662537
+      ],
+      "radii_source": [
+        0.6678948402404785,
+        0.5083975791931152,
+        0.2442302107810974
+      ]
+    },
+    {
+      "name": "TT_UpperCenterFairing",
+      "x": -3.2,
+      "y": 0.0,
+      "up": true,
+      "height": 0.24,
+      "basis": "Approximate centerline placement; contemporary report specifies three upper turrets but semispan drawing omits centerline installation. Requires better full-airframe reference.",
+      "center_source": [
+        -3.189945697784424,
+        0.0,
+        0.7364577651023865
+      ],
+      "radii_source": [
+        0.6678948402404785,
+        0.5083975791931152,
+        0.2641673684120178
+      ]
+    },
+    {
+      "name": "TT_LowerCenterFairing",
+      "x": -4.4,
+      "y": 0.0,
+      "up": false,
+      "height": 0.24,
+      "basis": "Approximate centerline placement; contemporary report specifies three lower turrets. Exact location/profile unverified.",
+      "center_source": [
+        -4.386175155639648,
+        0.0,
+        -1.1682281494140625
+      ],
+      "radii_source": [
+        0.6678948402404785,
+        0.5083975791931152,
+        0.2641673684120178
+      ]
+    }
+  ],
+  "rotors": [
+    {
+      "name": "helice",
+      "pivot_source": [
+        6.480999946594238,
+        -9.223999977111816,
+        1.1260000467300415
+      ],
+      "axis_source": [
+        0.9702957272529602,
+        -3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "swept_diameter_m": 4.673600312981783
+    },
+    {
+      "name": "helice.001",
+      "pivot_source": [
+        5.646999835968018,
+        -3.875999927520752,
+        1.149999976158142
+      ],
+      "axis_source": [
+        0.9702957272529602,
+        -3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "swept_diameter_m": 4.673600312981783
+    },
+    {
+      "name": "helice.002",
+      "pivot_source": [
+        5.646999835968018,
+        3.875999927520752,
+        1.149999976158142
+      ],
+      "axis_source": [
+        0.9702957272529602,
+        -3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "swept_diameter_m": 4.673600312981783
+    },
+    {
+      "name": "helice.003",
+      "pivot_source": [
+        6.480999946594238,
+        9.223999977111816,
+        1.1260000467300415
+      ],
+      "axis_source": [
+        0.9702957272529602,
+        -3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "swept_diameter_m": 4.673600312981783
+    },
+    {
+      "name": "helice.004",
+      "pivot_source": [
+        6.119991779327393,
+        -9.223999977111816,
+        1.035990595817566
+      ],
+      "axis_source": [
+        0.9702957272529602,
+        -3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "swept_diameter_m": 4.6736004541557445
+    },
+    {
+      "name": "helice.005",
+      "pivot_source": [
+        6.119991779327393,
+        9.223999977111816,
+        1.035990595817566
+      ],
+      "axis_source": [
+        0.9702957272529602,
+        -3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "swept_diameter_m": 4.673599940795861
+    },
+    {
+      "name": "helice.006",
+      "pivot_source": [
+        5.219614028930664,
+        -3.875999927520752,
+        1.0434406995773315
+      ],
+      "axis_source": [
+        0.9702957272529602,
+        -3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "swept_diameter_m": 4.6736004541557445
+    },
+    {
+      "name": "helice.007",
+      "pivot_source": [
+        5.219614028930664,
+        3.875999927520752,
+        1.0434406995773315
+      ],
+      "axis_source": [
+        0.9702957272529602,
+        -3.250434588153439e-08,
+        0.24192190170288086
+      ],
+      "swept_diameter_m": 4.6736004541557445
+    }
+  ],
+  "rotor_repairs": [
+    {
+      "name": "helice",
+      "translation_source": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radial_factor": 1.0406151465415225,
+      "previous_diameter_m": 4.491189673274196,
+      "reason": "Align each opposed pair on one shaft; match contemporary 15ft4in propeller diameter. Preserve source shaft tilt; no airframe stretching."
+    },
+    {
+      "name": "helice.004",
+      "translation_source": [
+        0.003991603851318359,
+        0.0,
+        -0.01600944995880127
+      ],
+      "radial_factor": 1.040615022764293,
+      "previous_diameter_m": 4.491190207484258,
+      "reason": "Align each opposed pair on one shaft; match contemporary 15ft4in propeller diameter. Preserve source shaft tilt; no airframe stretching."
+    },
+    {
+      "name": "helice.001",
+      "translation_source": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radial_factor": 1.0406151465415225,
+      "previous_diameter_m": 4.491189673274196,
+      "reason": "Align each opposed pair on one shaft; match contemporary 15ft4in propeller diameter. Preserve source shaft tilt; no airframe stretching."
+    },
+    {
+      "name": "helice.006",
+      "translation_source": [
+        0.009613990783691406,
+        4.76837158203125e-07,
+        -0.03855931758880615
+      ],
+      "radial_factor": 1.040615022764293,
+      "previous_diameter_m": 4.491190207484258,
+      "reason": "Align each opposed pair on one shaft; match contemporary 15ft4in propeller diameter. Preserve source shaft tilt; no airframe stretching."
+    },
+    {
+      "name": "helice.002",
+      "translation_source": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radial_factor": 1.0406151465415225,
+      "previous_diameter_m": 4.491189673274196,
+      "reason": "Align each opposed pair on one shaft; match contemporary 15ft4in propeller diameter. Preserve source shaft tilt; no airframe stretching."
+    },
+    {
+      "name": "helice.007",
+      "translation_source": [
+        0.009613990783691406,
+        0.0,
+        -0.03855931758880615
+      ],
+      "radial_factor": 1.040615022764293,
+      "previous_diameter_m": 4.491190207484258,
+      "reason": "Align each opposed pair on one shaft; match contemporary 15ft4in propeller diameter. Preserve source shaft tilt; no airframe stretching."
+    },
+    {
+      "name": "helice.003",
+      "translation_source": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radial_factor": 1.0406151465415225,
+      "previous_diameter_m": 4.491189673274196,
+      "reason": "Align each opposed pair on one shaft; match contemporary 15ft4in propeller diameter. Preserve source shaft tilt; no airframe stretching."
+    },
+    {
+      "name": "helice.005",
+      "translation_source": [
+        0.003991603851318359,
+        0.0,
+        -0.01600944995880127
+      ],
+      "radial_factor": 1.040615022764293,
+      "previous_diameter_m": 4.491190207484258,
+      "reason": "Align each opposed pair on one shaft; match contemporary 15ft4in propeller diameter. Preserve source shaft tilt; no airframe stretching."
+    }
+  ],
+  "uniform_scale_to_reference": 1.003151888849213,
+  "runtime_admitted": false,
+  "references": [
+    "https://ntrs.nasa.gov/api/citations/20040085365/downloads/20040085365.pdf",
+    "https://www.airandspaceforces.com/app/uploads/2025/11/0746_July1946_LR.pdf"
+  ],
+  "limitations": [
+    "All replacement fairing profiles approximate; two centerline placements unverified. No weapons or turret mechanics.",
+    "Source14degree shaft tilt retained; pair alignment and diameter repaired, exact shaft incidence remains provisional.",
+    "Ground gear configuration retained at this recovery stage. Source author paint retained for private review only."
+  ]
+}

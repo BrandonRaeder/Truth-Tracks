@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Hornet",
+  "title": "Midwest Hornet (distant approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/pending_rotor_review/Hornet/review.blend",
+    "sha256": "caa8007b45ebfbc126f62983519737e90d8a3e37d59cd714b2ed13c347bdc891"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/b11e87a15f94c20d7166/source.blend",
+    "bytes": 6017192,
+    "archive_entry": "Midwest Hornet.blend",
+    "sha256": "b11e87a15f94c20d716648de111d71bd0d75ea8ce2211afb691f3577f4751719"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/28189",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_hornet.json",
+        "sha256": "50df9c8018a1dbcdcaf6094a7f4e275d3150344afcf869a177279af136217c4d"
+      }
+    ],
+    "notice": "Corresponding uploader-declared CC BY4 plain selected exterior. Account declaration does not independently warrant upstream ownership. No GPL code/FDM, source scripts, bitmaps or detailed instruments imported.",
+    "third_party_rights_pending": false,
+    "conflicting_terms": false
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 6.573229
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Source SI-like geometry retained near1m/source-unit.6.57m swept main-rotor diameter is an approximate small-autogyro envelope; exact Midwest variant unverified. Lateral initial rotor phase supplies a useful full visual beam for the generic equivalent-lifting-disk forward-flight model."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile",
+        "attache",
+        "axeBD",
+        "axeBG",
+        "axeD0",
+        "axeD1",
+        "axeD2",
+        "axeG0",
+        "axeG1",
+        "axeG2",
+        "axeHD",
+        "axeHG",
+        "basmanche",
+        "bidons",
+        "cableAD",
+        "cableAG",
+        "cableBD",
+        "cableBG",
+        "cableCD",
+        "cableCG",
+        "direction",
+        "fuselage",
+        "fuselage2",
+        "fuselage3",
+        "fuselage4",
+        "manche",
+        "moyeuD",
+        "moyeuG",
+        "panel",
+        "posepied",
+        "relais0",
+        "relaisD",
+        "relaisG",
+        "roueA",
+        "roueB",
+        "roueD",
+        "roueG",
+        "siege",
+        "throttle",
+        "transfert",
+        "verrinD",
+        "verrinG",
+        "rotor2",
+        "rotor3",
+        "rotor4"
+      ]
+    },
+    {
+      "role": "MainRotor",
+      "objects": [
+        "pale1",
+        "pale2",
+        "rotor"
+      ],
+      "pivot_source": [
+        -0.12942350985,
+        -4.61556e-05,
+        1.1754
+      ],
+      "axis_source": [
+        0,
+        0,
+        1
+      ],
+      "axis_flu": [
+        0,
+        0,
+        1
+      ],
+      "motion": "rotor"
+    },
+    {
+      "role": "Pusher",
+      "objects": [
+        "helice",
+        "moyeu"
+      ],
+      "pivot_source": [
+        0.5011887090679998,
+        -3.7938631633413205e-06,
+        -0.09051984477735742
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "motion": "rotor"
+    }
+  ],
+  "materials": {
+    "RotorReview_Hornet_0": {
+      "base_color": [
+        0.5,
+        0.04,
+        0.025
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_Hornet_1": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_Hornet_2": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Autogyro forward flight only, separate visual free-spinning main rotor and powered pusher. No powered main-rotor hover, autorotation dynamics or measured rotor-speed coupling.",
+  "changes": [
+    "Uniform size normalization and explicit exterior selection; source indexed shape preserved unless a separately recorded rigid pose is applied.",
+    "Original unbranded scalar finish; publisher images/scripts and detailed instrument/font layers omitted. Explicit Unreal sidedness/winding preparation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_or_class_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "calibrated_dimensions": false,
+    "approximate_scale_basis": "Source SI-like geometry retained near1m/source-unit.6.57m swept main-rotor diameter is an approximate small-autogyro envelope; exact Midwest variant unverified. Lateral initial rotor phase supplies a useful full visual beam for the generic equivalent-lifting-disk forward-flight model.",
+    "default_scene_allowed": false,
+    "limitations": [
+      "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+      "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+      "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+      "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+      "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+    ]
+  },
+  "source_poses": [
+    {
+      "objects": [
+        "pale1",
+        "pale2",
+        "rotor"
+      ],
+      "pivot_source": [
+        -0.12942350985,
+        -4.61556e-05,
+        1.1754
+      ],
+      "axis_source": [
+        0,
+        0,
+        1
+      ],
+      "angle_deg": 90.0,
+      "basis": "Equivalent initial rotor phase only: blades start laterally, retaining the same shaft and full-turn envelope. No rotor aerodynamic calibration."
+    }
+  ],
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "RotorReview_Hornet_0": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_Hornet_1": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_Hornet_2": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    },
+    "original_unbranded": {
+      "materials": {
+        "RotorReview_Hornet_0": {
+          "base_color": [
+            0.5,
+            0.04,
+            0.025
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_Hornet_1": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_Hornet_2": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "schema_version": 1,
+  "description": "Open elevation (DTM bare earth + DSM surface) providers for TruthTracks location preparation. Selection is by coverage metadata only (envelopes below, then the live per-pixel validity of the fetched window), never by scene or place names. Official endpoints only; licences verified 2026-10-19 (see licence_evidence per entry). Rejected and credential-gated providers are listed so they are not silently re-added.",
+  "ranking": "Candidates = status 'active' providers whose envelope contains the request bbox and (when 'countries' is declared) whose country list contains the bbox centre's Natural Earth admin-0 country (tools/country_lookup_v1.py) and whose vertical reference can be converted to the scene's datum. Order: finest native GSD, then newest vintage, then licence rank. The first candidate whose fetched DTM window is >= min_observed_fraction valid wins; gaps (buildings, water, voids) are filled (small: harmonic push-pull of the DTM; large: the scene's baseline DEM + push-pulled residual) and flagged in the quality mask. Otherwise the global baseline (Copernicus GLO-30 DSM) is kept.",
+  "accepted_licence_families": {
+    "public_domain": 0,
+    "CC0-1.0": 0,
+    "dl-de/zero-2.0": 1,
+    "Copernicus-DEM-free-licence": 1,
+    "OGL-UK-3.0": 2,
+    "OGD-CH": 2,
+    "Etalab-2.0": 2,
+    "CC-BY-4.0": 2
+  },
+  "min_observed_fraction": 0.6,
+  "user_agent": "TruthTracks/0.1 bounded open-elevation acquisition (research; respects provider fair use)",
+  "geoid_grids": {
+    "egm2008": {
+      "url": "https://cdn.proj.org/us_nga_egm08_25.tif",
+      "licence": "Public Domain",
+      "licence_url": "https://cdn.proj.org/us_nga_README.txt",
+      "ellipsoid_frame": "WGS84"
+    },
+    "nl_nlgeo2018": {
+      "url": "https://cdn.proj.org/nl_nsgi_nlgeo2018.tif",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://cdn.proj.org/nl_nsgi_README.txt",
+      "ellipsoid_frame": "ETRS89 (EPSG:7931)"
+    },
+    "nz_nzgeoid2016": {
+      "url": "https://cdn.proj.org/nz_linz_nzgeoid2016.tif",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://cdn.proj.org/nz_linz_README.txt",
+      "ellipsoid_frame": "NZGD2000 (EPSG:4959)"
+    },
+    "fr_raf20": {
+      "url": "https://cdn.proj.org/fr_ign_RAF20.tif",
+      "licence": "Etalab-2.0",
+      "licence_url": "https://cdn.proj.org/fr_ign_README.txt",
+      "ellipsoid_frame": "RGF93 v2b (EPSG:9781)"
+    },
+    "uk_osgm15": {
+      "url": "https://cdn.proj.org/uk_os_OSGM15_GB.tif",
+      "licence": "BSD-2-Clause",
+      "licence_url": "https://cdn.proj.org/uk_os_README.txt",
+      "ellipsoid_frame": "ETRS89 (EPSG:4937)"
+    },
+    "no_href2018b": {
+      "url": "https://cdn.proj.org/no_kv_HREF2018B_NN2000_EUREF89.tif",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://cdn.proj.org/no_kv_README.txt",
+      "ellipsoid_frame": "ETRS89 (EPSG:4937)"
+    },
+    "de_gcg2016": {
+      "url": "https://cdn.proj.org/de_bkg_gcg2016.tif",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://cdn.proj.org/de_bkg_README.txt",
+      "ellipsoid_frame": "ETRS89/DREF91/2016 (EPSG:10283)"
+    }
+  },
+  "providers": [
+    {
+      "id": "copernicus_glo30",
+      "name": "Copernicus GLO-30 DEM (global baseline DSM)",
+      "status": "fallback",
+      "pipeline": "tools/prepare_global_rasters.py (global_rasters.download_global)",
+      "product_type": "dsm",
+      "native_gsd_m": 30,
+      "envelopes": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ],
+      "vertical": {
+        "datum": "EGM2008 orthometric height (EPSG:3855)",
+        "geoid": "egm2008"
+      },
+      "licence_family": "Copernicus-DEM-free-licence",
+      "licence_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "attribution": "Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA",
+      "notes": "Surface model (vegetation/buildings), 2011-2015 TanDEM-X. Kept when no regional DTM fully supports the window; also the context ring DEM of global-baseline scenes."
+    },
+    {
+      "id": "usgs_3dep_derived",
+      "name": "USGS 3DEP derived DEM ImageServer",
+      "status": "existing_pipeline",
+      "pipeline": "tools/prepare_rasters.py --native-dem (prepare_location.py CONUS --quality native)",
+      "product_type": "dtm",
+      "native_gsd_m": 1,
+      "envelopes": [
+        [
+          -125,
+          24,
+          -66,
+          50
+        ]
+      ],
+      "vertical": {
+        "datum": "North American Vertical Datum of 1988 (NAVD 88)"
+      },
+      "licence_family": "public_domain",
+      "licence_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "attribution": "U.S. Geological Survey 3D Elevation Program"
+    },
+    {
+      "id": "usgs_3dep_opr",
+      "name": "USGS 3DEP Original Product Resolution (OPR) DEM",
+      "status": "active",
+      "opt_in": "us_opr",
+      "adapter": "usgs_opr",
+      "product_type": "dtm",
+      "native_gsd_m": 0.5,
+      "rank_gsd_m": 0.5,
+      "vintage_year": 2021,
+      "envelopes": [
+        [
+          -125,
+          24,
+          -66,
+          50
+        ]
+      ],
+      "vertical": {
+        "datum": "North American Vertical Datum of 1988 (NAVD 88)",
+        "native_module": "tools/usgs_opr.py (EPSG:5703/6360/8228 only; other references hold)"
+      },
+      "licence_family": "public_domain",
+      "licence_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "licence_evidence": "tools/usgs_opr.py LICENSE: USGS 3DEP products are U.S. public domain; project dedications retained in per-tile metaUrl.",
+      "attribution": "U.S. Geological Survey 3D Elevation Program (OPR) and project partners",
+      "notes": "Opt-in (--us-opr): the CONUS native path's fine context collar (prepare_best_context.py) requires the derived 3DEP core, so OPR replacement trades the collar for a finer core.",
+      "probe_bbox": [
+        -105.2715,
+        40.014,
+        -105.2685,
+        40.016
+      ],
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "id": "pdok_nl_ahn",
+      "name": "PDOK Actueel Hoogtebestand Nederland (AHN) 0.5 m",
+      "status": "active",
+      "adapter": "wcs20",
+      "endpoint": "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+      "products": {
+        "dtm": "dtm_05m",
+        "dsm": "dsm_05m"
+      },
+      "subset_axes": [
+        "x",
+        "y"
+      ],
+      "request_crs": "EPSG:28992",
+      "format": "image/tiff",
+      "max_request_px": 2000,
+      "min_interval_s": 0.2,
+      "product_type": "dtm",
+      "native_gsd_m": 0.5,
+      "vintage": "AHN4/AHN5 (2020-2025)",
+      "vintage_year": 2023,
+      "envelopes": [
+        [
+          3.2,
+          50.7,
+          7.3,
+          53.6
+        ]
+      ],
+      "vertical": {
+        "datum": "Normaal Amsterdams Peil (NAP, EPSG:5709)",
+        "geoid": "nl_nlgeo2018"
+      },
+      "licence_family": "CC0-1.0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+      "licence_evidence": "WCS GetCapabilities AccessConstraints: 'otherRestrictions; Geen beperkingen; http://creativecommons.org/publicdomain/zero/1.0/deed.nl', Fees NONE; DescribeCoverage: 'hoogte t.o.v Normaal Amsterdams Peil (NAP) in meter'.",
+      "attribution": "Actueel Hoogtebestand Nederland (AHN), Rijkswaterstaat / Het Waterschapshuis (CC0)",
+      "notes": "DTM has no-data under buildings and over water (filled, quality-flagged).",
+      "probe_bbox": [
+        5.825,
+        50.862,
+        5.829,
+        50.865
+      ],
+      "countries": [
+        "NL"
+      ]
+    },
+    {
+      "id": "ign_fr_lidarhd_mnt",
+      "name": "IGN LiDAR HD MNT 0.5 m (Geoplateforme WMS-R float BIL)",
+      "status": "active",
+      "adapter": "wms_bil",
+      "endpoint": "https://data.geopf.fr/wms-r/wms",
+      "products": {
+        "dtm": "IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93",
+        "dsm": "IGNF_LIDAR-HD_MNS_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93"
+      },
+      "request_crs": "EPSG:2154",
+      "format": "image/x-bil;bits=32",
+      "max_request_px": 2048,
+      "min_interval_s": 0.25,
+      "product_type": "dtm",
+      "native_gsd_m": 0.5,
+      "vintage": "LiDAR HD programme 2021-2026 (progressive national coverage)",
+      "vintage_year": 2024,
+      "envelopes": [
+        [
+          -5.3,
+          41.3,
+          9.6,
+          51.2
+        ]
+      ],
+      "vertical": {
+        "datum": "NGF-IGN69 (EPSG:5720)",
+        "geoid": "fr_raf20"
+      },
+      "licence_family": "Etalab-2.0",
+      "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "licence_evidence": "LiDAR HD point clouds and derived MNT/MNS/MNH published as open data under Licence Ouverte Etalab 2.0 (IGN programme; summary https://blog.landot-avocats.net/2023/11/24/une-cartographie-en-acces-libre-et-gratuit-3d-du-sol-et-du-sursol-de-la-france/); Geoplateforme CGU https://cartes.gouv.fr/cgu.",
+      "attribution": "IGN - LiDAR HD (Licence Ouverte Etalab 2.0)",
+      "nodata_below_m": -1000,
+      "notes": "Partial national coverage; incomplete windows fall through to RGE ALTI.",
+      "probe_bbox": [
+        2.34,
+        48.85,
+        2.344,
+        48.853
+      ],
+      "countries": [
+        "FR"
+      ]
+    },
+    {
+      "id": "ign_fr_rgealti",
+      "name": "IGN RGE ALTI 1 m (Geoplateforme WMS-R float BIL)",
+      "status": "active",
+      "adapter": "wms_bil",
+      "endpoint": "https://data.geopf.fr/wms-r/wms",
+      "products": {
+        "dtm": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES",
+        "dsm": "ELEVATION.ELEVATIONGRIDCOVERAGE.HIGHRES.MNS"
+      },
+      "request_crs": "EPSG:2154",
+      "format": "image/x-bil;bits=32",
+      "max_request_px": 2048,
+      "min_interval_s": 0.25,
+      "product_type": "dtm",
+      "native_gsd_m": 1,
+      "vintage": "RGE ALTI v2 (2009-2021 departmental LiDAR / correlation)",
+      "vintage_year": 2018,
+      "envelopes": [
+        [
+          -5.3,
+          41.3,
+          9.6,
+          51.2
+        ]
+      ],
+      "vertical": {
+        "datum": "NGF-IGN69 (EPSG:5720)",
+        "geoid": "fr_raf20"
+      },
+      "licence_family": "Etalab-2.0",
+      "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "licence_evidence": "IGN open data from 2021-01-01 under Licence Ouverte Etalab 2.0, RGE ALTI named among the opened datasets (government release https://trameverteetbleue.fr/sites/default/files/cp_gratuite_donnees_2020.pdf); Geoplateforme CGU https://cartes.gouv.fr/cgu.",
+      "attribution": "IGN - RGE ALTI (Licence Ouverte Etalab 2.0)",
+      "nodata_below_m": -1000,
+      "notes": "Metropolitan France (Lambert-93). Overseas departments use other CRS/geoids: not registered.",
+      "probe_bbox": [
+        2.34,
+        48.85,
+        2.344,
+        48.853
+      ],
+      "countries": [
+        "FR"
+      ]
+    },
+    {
+      "id": "ea_uk_lidar_composite",
+      "name": "Environment Agency LIDAR Composite DTM 1 m (England)",
+      "status": "active",
+      "adapter": "wcs20",
+      "endpoint": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs",
+      "products": {
+        "dtm": "13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m"
+      },
+      "dsm_provider": {
+        "endpoint": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs",
+        "coverage": "9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m"
+      },
+      "subset_axes": [
+        "E",
+        "N"
+      ],
+      "request_crs": "EPSG:27700",
+      "format": "image/tiff",
+      "max_request_px": 2000,
+      "min_interval_s": 0.3,
+      "product_type": "dtm",
+      "native_gsd_m": 1,
+      "vintage": "LIDAR Composite 2022 (survey 1998-2022)",
+      "vintage_year": 2022,
+      "envelopes": [
+        [
+          -6.5,
+          49.8,
+          2.0,
+          55.9
+        ]
+      ],
+      "vertical": {
+        "datum": "Ordnance Datum Newlyn (ODN, EPSG:5701)",
+        "geoid": "uk_osgm15"
+      },
+      "licence_family": "OGL-UK-3.0",
+      "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "licence_evidence": "data.gov.uk dataset 'National LIDAR Programme' / LIDAR Composite: licence 'Open Government Licence' (v3.0); WCS Fees NONE, AccessConstraints NONE.",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (Environment Agency LIDAR Composite)",
+      "notes": "England only (Wales/Scotland are separate open programmes, not yet registered); envelope covers GB, coverage decided per pixel.",
+      "probe_bbox": [
+        -0.128,
+        51.505,
+        -0.124,
+        51.508
+      ],
+      "countries": [
+        "GB"
+      ]
+    },
+    {
+      "id": "geobasis_nrw_dgm1",
+      "name": "Geobasis NRW DGM1 (WCS NW DGM)",
+      "status": "active",
+      "adapter": "wcs20",
+      "endpoint": "https://www.wcs.nrw.de/geobasis/wcs_nw_dgm",
+      "products": {
+        "dtm": "nw_dgm"
+      },
+      "dsm_provider": {
+        "endpoint": "https://www.wcs.nrw.de/geobasis/wcs_nw_dom",
+        "coverage": "nw_dom"
+      },
+      "subset_axes": [
+        "x",
+        "y"
+      ],
+      "request_crs": "EPSG:25832",
+      "format": "image/tiff",
+      "max_request_px": 2000,
+      "min_interval_s": 0.3,
+      "product_type": "dtm",
+      "native_gsd_m": 1,
+      "vintage": "DGM1 (ALS, rolling updates)",
+      "vintage_year": 2022,
+      "envelopes": [
+        [
+          5.8,
+          50.3,
+          9.5,
+          52.6
+        ]
+      ],
+      "vertical": {
+        "datum": "DHHN2016 (EPSG:7837)",
+        "geoid": "de_gcg2016"
+      },
+      "licence_family": "dl-de/zero-2.0",
+      "licence_url": "https://www.govdata.de/dl-de/zero-2-0",
+      "licence_evidence": "WCS GetCapabilities Fees: 'Datenlizenz Deutschland - Zero (https://www.govdata.de/dl-de/zero-2-0). Jede Nutzung ist ohne Einschraenkungen oder Bedingungen zulaessig.'",
+      "attribution": "Geobasis NRW (dl-de/zero-2.0)",
+      "nodata_below_m": -1000,
+      "probe_bbox": [
+        6.955,
+        50.938,
+        6.959,
+        50.941
+      ],
+      "countries": [
+        "DE"
+      ]
+    },
+    {
+      "id": "kartverket_no_nhm_dtm",
+      "name": "Kartverket Nasjonal hoeydemodell DTM (WCS, EPSG:25833)",
+      "status": "active",
+      "adapter": "wcs10",
+      "endpoint": "https://wcs.geonorge.no/skwms1/wcs.hoyde-dtm-nhm-25833",
+      "products": {
+        "dtm": "nhm_dtm_topo_25833"
+      },
+      "dsm_provider": {
+        "endpoint": "https://wcs.geonorge.no/skwms1/wcs.hoyde-dom-nhm-25833",
+        "coverage": "nhm_dom_topo_25833"
+      },
+      "request_crs": "EPSG:25833",
+      "format": "GeoTIFF",
+      "max_request_px": 2000,
+      "min_interval_s": 0.5,
+      "product_type": "dtm",
+      "native_gsd_m": 1,
+      "vintage": "Nasjonal detaljert hoeydemodell (ALS 2016-2024)",
+      "vintage_year": 2021,
+      "envelopes": [
+        [
+          4.0,
+          57.9,
+          31.5,
+          71.5
+        ]
+      ],
+      "vertical": {
+        "datum": "NN2000 (EPSG:5941)",
+        "geoid": "no_href2018b"
+      },
+      "licence_family": "CC-BY-4.0",
+      "licence_url": "https://www.kartverket.no/en/api-and-data/terms-of-use",
+      "licence_evidence": "Kartverket terms of use: free products licensed under CC BY 4.0, credit (c)Kartverket; WCS fees 'free', accessConstraints None.",
+      "attribution": "(c) Kartverket (CC BY 4.0)",
+      "nodata_below_m": -500,
+      "notes": "Mainland Norway; Svalbard is not covered by this service.",
+      "probe_bbox": [
+        10.74,
+        59.91,
+        10.745,
+        59.913
+      ],
+      "countries": [
+        "NO"
+      ]
+    },
+    {
+      "id": "linz_nz_elevation",
+      "name": "LINZ New Zealand LiDAR 1 m DEM/DSM (nz-elevation STAC COGs)",
+      "status": "active",
+      "adapter": "linz_stac",
+      "catalog": "https://nz-elevation.s3.ap-southeast-2.amazonaws.com/catalog.json",
+      "asset_host": "https://nz-elevation.s3.ap-southeast-2.amazonaws.com/",
+      "products": {
+        "dtm": "dem_1m",
+        "dsm": "dsm_1m"
+      },
+      "request_crs": "EPSG:2193",
+      "max_items": 24,
+      "min_interval_s": 0.05,
+      "product_type": "dtm",
+      "native_gsd_m": 1,
+      "vintage": "Regional LiDAR collections 2013-2025 (newest fully covering collection first)",
+      "vintage_year": 2023,
+      "envelopes": [
+        [
+          166.0,
+          -47.6,
+          179.0,
+          -34.0
+        ]
+      ],
+      "vertical": {
+        "datum": "NZVD2016 (EPSG:7839)",
+        "geoid": "nz_nzgeoid2016"
+      },
+      "licence_family": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "licence_evidence": "STAC collection 'license': 'CC-BY-4.0' (checked per collection by the adapter); catalog description: 'freely available to use under an open licence'.",
+      "attribution": "Sourced from Toitu Te Whenua Land Information New Zealand and the collection licensor, licensed for reuse under CC BY 4.0",
+      "notes": "Heights NZVD2016 per the LINZ elevation data README; collections without CC-BY-4.0 are skipped.",
+      "probe_bbox": [
+        174.786,
+        -41.296,
+        174.791,
+        -41.292
+      ],
+      "countries": [
+        "NZ"
+      ]
+    },
+    {
+      "id": "swisstopo_swissalti3d",
+      "name": "swisstopo swissALTI3D",
+      "status": "existing_pipeline",
+      "pipeline": "tools/prepare_swiss_rasters.py (core + context, LN02 kept)",
+      "product_type": "dtm",
+      "native_gsd_m": 0.5,
+      "envelopes": [
+        [
+          5.9,
+          45.8,
+          10.5,
+          47.9
+        ]
+      ],
+      "vertical": {
+        "datum": "Swiss LN02 height (EPSG:5728)"
+      },
+      "licence_family": "OGD-CH",
+      "licence_url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
+      "attribution": "(c) swisstopo"
+    },
+    {
+      "id": "ign_es_mdt05",
+      "name": "IGN Spain MDT05 (WCS, aligned to EGM2008)",
+      "status": "existing_pipeline",
+      "pipeline": "tools/prepare_spain_elevation.py (tools/spain_elevation.py + geoid_alignment.py)",
+      "product_type": "dtm",
+      "native_gsd_m": 5,
+      "envelopes": [
+        [
+          -18.5,
+          27.5,
+          4.5,
+          44
+        ]
+      ],
+      "vertical": {
+        "datum": "EGM2008 orthometric height (EPSG:3855)"
+      },
+      "licence_family": "CC-BY-4.0",
+      "licence_url": "https://www.ign.es/web/ign/portal/politica-datos",
+      "attribution": "(c) Instituto Geografico Nacional / PNOA-LiDAR",
+      "notes": "Finer MDT02 / PNOA LiDAR 2nd coverage (CC-BY 4.0) needs a supported unattended path (CNIG download centre)."
+    },
+    {
+      "id": "fabdem",
+      "name": "FABDEM (Forest And Buildings removed Copernicus DEM)",
+      "status": "rejected",
+      "licence_family": "CC-BY-NC-SA-4.0",
+      "licence_url": "https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn",
+      "reason": "Non-commercial ShareAlike licence; incompatible with the project's open-licence policy."
+    },
+    {
+      "id": "sdfi_dk_dhm",
+      "name": "SDFI Danmarks Hoejdemodel (DHM)",
+      "status": "credential_required",
+      "licence_family": "CC-BY-4.0",
+      "licence_url": "https://sdfi.dk/",
+      "reason": "Open data, but the Dataforsyningen/Datafordeler services require a user token; no accounts are created by tooling."
+    },
+    {
+      "id": "nls_fi_dem",
+      "name": "Maanmittauslaitos elevation model 2 m",
+      "status": "credential_required",
+      "licence_family": "CC-BY-4.0",
+      "licence_url": "https://www.maanmittauslaitos.fi/en/opendata-licence-cc40",
+      "reason": "Open data, but the OGC API/WCS requires an API key."
+    },
+    {
+      "id": "gsi_jp_dem5",
+      "name": "GSI Japan DEM5A/DEM10B elevation tiles",
+      "status": "pending_licence_review",
+      "licence_family": "PDL-1.0",
+      "licence_url": "https://www.gsi.go.jp/ENGLISH/page_e30286.html",
+      "reason": "Website content terms are PDL 1.0, but the same page states that duplicating/using Basic Survey Results (the DEM) under the Survey Act requires an application; not used until that is resolved."
+    },
+    {
+      "id": "ga_au_elvis",
+      "name": "Geoscience Australia ELVIS LiDAR DEM",
+      "status": "pending_adapter",
+      "licence_family": "CC-BY-4.0",
+      "licence_url": "https://elevation.fsdf.org.au/",
+      "reason": "CC BY 4.0, but delivered through an order/email bulk download portal; no bounded unattended window endpoint registered."
+    },
+    {
+      "id": "bev_at_als_dgm",
+      "name": "BEV / Laender Austria ALS DGM 1 m",
+      "status": "pending_adapter",
+      "licence_family": "CC-BY-4.0",
+      "licence_url": "https://www.data.gv.at/katalog/dataset/dgm",
+      "reason": "Open (CC BY 4.0) but distributed as large per-state file downloads; no bounded window service registered."
+    },
+    {
+      "id": "ldbv_by_dgm1",
+      "name": "LDBV Bavaria DGM1",
+      "status": "pending_adapter",
+      "licence_family": "CC-BY-4.0",
+      "licence_url": "https://geodaten.bayern.de/opengeodata/",
+      "reason": "Open data (CC BY 4.0) as 1 km tile downloads; tile-index adapter not implemented."
+    }
+  ],
+  "probe_note": "probe_bbox = a small window inside each provider's coverage used only by tools/check_elevation_providers_v1.py (service health/licence/datum check); never used for selection."
+}

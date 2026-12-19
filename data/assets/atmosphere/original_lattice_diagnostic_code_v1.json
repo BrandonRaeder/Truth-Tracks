@@ -1,0 +1,33 @@
+{
+  "stage": {
+    "file": "tmp/cumulus_lattice_v1/readiness.json",
+    "sha256": "2cf2cfca27e6e562d2e869b2a9f4a82c17d73232c8938aa24d7891b959e6e2e3"
+  },
+  "patch": {
+    "file": "tmp/cumulus_lattice_v1/integration.patch",
+    "sha256": "a8219e0a2a1fe2d116cde96b46606edb8b5ef2e682a6d3408ec245ee6fd0d8c7"
+  },
+  "files": [
+    {
+      "file": "Source/TruthTracks/TruthClouds.cpp",
+      "sha256": "d2ad94f5d21fa80abf7d00a47b4cdc5254915ab8420d9e4cff2dfb488f877ee2"
+    },
+    {
+      "file": "tools/run_dataset_export.py",
+      "sha256": "6c7cf7f0cd2124e4f69e108127a4086ab77ff1161da2c70def24f58ae70822ab"
+    },
+    {
+      "file": "tools/cloud_replay.py",
+      "sha256": "ef0ce0cd504a906f5fca5de7290fa6ef69d4622bff282c43d0a95994ca45384b"
+    },
+    {
+      "file": "Plugins/TruthAtmosphere/Shaders/TruthCloudLatticeV1.ush",
+      "sha256": "383f6eac06a133e9ddfcad4e7e14f05baf719c291167f19d3be69baffef9c818"
+    }
+  ],
+  "license_receipt": {
+    "file": "Plugins/TruthAtmosphere/CLOUD_LATTICE_LICENSE",
+    "sha256": "fed17a9c0d3079c73d3b21f592bf4b2d477972628fe62281c238695fbd8e4044"
+  },
+  "license": "MIT for original additive code only; existing engine, sources, assets and data retain terms."
+}

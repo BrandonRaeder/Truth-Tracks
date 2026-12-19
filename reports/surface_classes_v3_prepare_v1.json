@@ -1,0 +1,5087 @@
+{
+ "schema_version": 1,
+ "generator": "tools/prepare_surface_classes.py",
+ "prepared_utc": "2026-10-18T08:14:17+00:00",
+ "scenes": {
+  "ecology_alki": {
+   "status": "ok",
+   "derived_scene": "data/scenes/ecology_alki_classes_v3.json",
+   "parent_scene": "data/scenes/ecology_alki.json",
+   "parent_sha256": "1634a07e8d1be77d50c2f48e5cb0bb49a67068e241143beea3022e8f8259a38c",
+   "imagery_file": "data/rasters/online_alki_fd4c7b8881f003ac_imagery.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_d8ba26555ccbb38e.png",
+     "sha256": "d8ba26555ccbb38eb799345c745b429878a792d61b192aa5aa3b6443a5e283d1",
+     "width": 2093,
+     "height": 2086
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_951485de93c7dea2.png",
+     "sha256": "951485de93c7dea2e79e76aa23a8b932c1a1b525a931e2df4f2d40d22f3b54d4",
+     "width": 2093,
+     "height": 2086
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_b90cdd15af87a15c.png",
+     "sha256": "b90cdd15af87a15c9183fe0fb2cb34f505a40e378eb9dc2850cebda81d476013",
+     "width": 2093,
+     "height": 2086
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_bf608f0244cef463.png",
+     "sha256": "bf608f0244cef46376e4bd43fc6c4a71565987bce0fc8beb7de82b3f3a5c8297",
+     "width": 2093,
+     "height": 2086
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_1d5c946e81c55cec.png",
+     "sha256": "1d5c946e81c55cec54063b0ac74440b1e181a351ac454e5f314cdd47cb6a75ad",
+     "width": 2093,
+     "height": 2086
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_3b0f140d39fe86ac.png",
+     "sha256": "3b0f140d39fe86acbb4486ae17e682cd1fb2d73d95a15f62280a480917133d6a",
+     "width": 698,
+     "height": 696
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_ea6ae76dfcfebf4b.png",
+    "sha256": "ea6ae76dfcfebf4b51c055a805b98b2397cb06ba2744c00a8185f2649b85bdfb",
+    "width": 698,
+    "height": 696
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 17,
+    "polygon_pixel_fraction": 0.0783,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.798,
+     1.797
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 2093,
+    "height": 2086,
+    "spacing_m": [
+     0.59956,
+     0.59974
+    ],
+    "tint_spacing_m": [
+     1.7978,
+     1.7975
+    ]
+   },
+   "biome": {
+    "id": "temperate",
+    "confidence": 1.0,
+    "scores": {
+     "temperate": 3.0
+    },
+    "reasons": [
+     "Koppen-Geiger Csb -> temperate (+3)"
+    ],
+    "aridity": "humid",
+    "koppen": "Csb",
+    "treeline_m": 1755,
+    "elevation_m": 5
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 1% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.08432,
+    "dry_grass": 0.10954,
+    "forest_floor": 0.20324,
+    "soil": 0.10795,
+    "sand": 0.01628,
+    "rock": 0.00507,
+    "snow_ice": 0.0,
+    "gravel": 0.00284,
+    "asphalt": 0.08324,
+    "concrete": 0.38724,
+    "paving": 0.0,
+    "mud_wetland": 0.0,
+    "crop_green": 0.00022,
+    "crop_bare": 5e-05,
+    "pasture": 0.0,
+    "special": 0.0
+   },
+   "dominant_classes": [
+    "concrete",
+    "forest_floor",
+    "dry_grass",
+    "soil"
+   ],
+   "land_fraction": 0.49229,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 106639,
+     "observed_median_linear_y": 0.2328,
+     "target_albedo": 0.17,
+     "gain": 0.7302,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 112368,
+     "observed_median_linear_y": 0.2137,
+     "target_albedo": 0.25,
+     "gain": 1.1701,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "forest_floor": {
+     "clean_pixels": 294839,
+     "observed_median_linear_y": 0.146,
+     "target_albedo": 0.1,
+     "gain": 0.685,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 158512,
+     "observed_median_linear_y": 0.4826,
+     "target_albedo": 0.26,
+     "gain": 0.5387,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "sand": {
+     "clean_pixels": 34847,
+     "observed_median_linear_y": 0.6797,
+     "target_albedo": 0.42,
+     "gain": 0.618,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "rock": {
+     "clean_pixels": 9041,
+     "observed_median_linear_y": 0.42,
+     "target_albedo": 0.2691,
+     "gain": 0.6408,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "gravel": {
+     "clean_pixels": 2764,
+     "observed_median_linear_y": 0.1716,
+     "target_albedo": 0.25,
+     "gain": 1.4569,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "asphalt": {
+     "clean_pixels": 124484,
+     "observed_median_linear_y": 0.5514,
+     "target_albedo": 0.08,
+     "gain": 0.1451,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "concrete": {
+     "clean_pixels": 494395,
+     "observed_median_linear_y": 0.5307,
+     "target_albedo": 0.3,
+     "gain": 0.5653,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "crop_green": {
+     "clean_pixels": 297,
+     "observed_median_linear_y": 0.1379,
+     "target_albedo": 0.18,
+     "gain": 1.3054,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "crop_bare": {
+     "clean_pixels": 12,
+     "observed_median_linear_y": null,
+     "target_albedo": 0.17,
+     "gain": 4.6763,
+     "evidence": "fallback_same_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0033,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "special_candidates_m2": {},
+    "crop_types": {
+     "unknown": "no OSM crop=* or CDL; prior only: maize/soy/wheat"
+    },
+    "sources": [
+     "ESA WorldCover 40 cropland (CC BY 4.0)"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": null,
+    "special_fallback": null,
+    "seasonal_state": {
+     "scene_month": 6,
+     "month_source": "default_june",
+     "hemisphere": "north",
+     "expected_crop_state": "green",
+     "rule": "temperate summer-crop calendar"
+    },
+    "aux": {
+     "fields": 2,
+     "mean_row_strength": 0.0
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.42334,
+    "vehicle": 0.01556,
+    "glint": 0.00407
+   },
+   "clean_pixel_fraction": 0.3055,
+   "timing": {
+    "load_scene_s": 0.94,
+    "inputs_s": 1.27,
+    "osm_rasterize_s": 1.66,
+    "features_biome_s": 0.47,
+    "classify_s": 5.74,
+    "tint_s": 5.78,
+    "aux_s": 0.49,
+    "write_rasters_s": 0.5,
+    "context_s": 89.85,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 1.35,
+    "total_s": 108.25
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/online_alki_fd4c7b8881f003ac_imagery.png",
+     "native_resolution_m": 0.6,
+     "size": [
+      2094,
+      2087
+     ],
+     "provider": "USDA NAIP via Microsoft Planetary Computer"
+    },
+    "nir": {
+     "file": "data/rasters/vegetation_evidence_ef3abcb24dbb0dac.npz",
+     "size": [
+      2094,
+      2087
+     ]
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_0f65156f470160b5.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/850b7ffbaed001a8db20.json",
+     "sampling": "nearest_land_cell_within_2km"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_699d1cf27727b4a8a19c.npz"
+     ],
+     "resolution_m": [
+      1.6110727220438597,
+      1.6110727220438597
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_437bf37336c7d68d.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      1251,
+      1251
+     ],
+     "max_slope_deg": 66.1
+    },
+    "osm": {
+     "osm_family_polygons": 15,
+     "osm_hard_polygons": 2,
+     "road_centrelines": 133,
+     "road_mesh_triangles": 68238,
+     "sidewalk_mesh_triangles": 29194,
+     "buildings": 980
+    }
+   },
+   "inputs_missing": [
+    "prior:natural_surfaces",
+    "prior:forest_floor",
+    "prior:urban_paving",
+    "usda_cdl (not fetched)"
+   ],
+   "limits": [
+    "3.1% of pixels flagged as building cast shadow (relative darkness near buildings)",
+    "untagged roads: 67 of 76 resolved to concrete from imagery brightness (median linear Y > 0.20)",
+    "1.4% of pixels removed from tint evidence as relative cast shadow",
+    "73% of clean pixels on roads defaulted to asphalt (no surface tag) look bright like concrete; tint calibration darkens them to asphalt albedo",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ],
+   "context": {
+    "extent_m": {
+     "west_m": -10047.1263,
+     "east_m": 10047.1263,
+     "south_m": -10016.4083,
+     "north_m": 10016.4083
+    },
+    "weights": [
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights0_d05b665aca2da46e.png",
+      "sha256": "d05b665aca2da46e3b75535521c4769bc2afae1df586080b4e03e40a0f1a363d",
+      "width": 4096,
+      "height": 4084
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights1_ff6a78002845c984.png",
+      "sha256": "ff6a78002845c984f95f2a8adc583f91e6293f614e22beb476740a58541dd951",
+      "width": 4096,
+      "height": 4084
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights2_95c89aef370dc4c6.png",
+      "sha256": "95c89aef370dc4c6fa920fa01720d1646e17549cbf969b304064c8eafb851f9d",
+      "width": 4096,
+      "height": 4084
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights3_1a2293542b6a2b53.png",
+      "sha256": "1a2293542b6a2b5309e8d39c9943fdf2f3ee32c5310213da7c027c1660b6e4ba",
+      "width": 4096,
+      "height": 4084
+     }
+    ],
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/ctx_aux_e391f63a8fd5f02d.png",
+     "sha256": "e391f63a8fd5f02dfdef385393cd059c0084b33bc07138fc7b38eb9dc31724e3",
+     "width": 4096,
+     "height": 4084
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/ctx_tint_f2b391327cdbeed1.png",
+     "sha256": "f2b391327cdbeed1f787c21af8db5ffabc4948cc427cca64ad647e1d7d39f118",
+     "width": 2049,
+     "height": 2042
+    },
+    "grid": {
+     "width": 4096,
+     "height": 4084,
+     "spacing_m": [
+      4.9058,
+      4.9052
+     ],
+     "tint_spacing_m": [
+      9.8069,
+      9.8104
+     ]
+    },
+    "class_fractions": {
+     "grass": 0.78655,
+     "dry_grass": 0.15608,
+     "forest_floor": 0.00986,
+     "soil": 0.03612,
+     "sand": 0.00224,
+     "rock": 0.00043,
+     "snow_ice": 0.0,
+     "gravel": 2e-05,
+     "asphalt": 0.00339,
+     "concrete": 0.00499,
+     "paving": 0.0,
+     "mud_wetland": 0.00029,
+     "crop_green": 1e-05,
+     "crop_bare": 1e-05,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "inputs_used": {
+     "imagery": {
+      "file": "data/surroundings/80df4c2e2938c37c30c8/imagery.jpg",
+      "native_resolution_m": 9.8
+     },
+     "collar_imagery": [
+      "data/surroundings/features_2a986422b556c5e1/imagery.jpg",
+      "data/surroundings/80df4c2e2938c37c30c8/collar.jpg"
+     ],
+     "worldcover": [
+      "data/rasters/worldcover_f7dc7556ab9db98c.png",
+      "data/rasters/worldcover_0f65156f470160b5.png"
+     ],
+     "terrain": {
+      "land_mesh": "data/surroundings/80df4c2e2938c37c30c8/land.bin",
+      "vertices": 71926
+     },
+     "water_mesh": "data/surroundings/80df4c2e2938c37c30c8/water.bin",
+     "osm_roads": 4933,
+     "osm_buildings": 7345
+    },
+    "inputs_missing": [
+     "context ground masks"
+    ],
+    "limitations": [
+     "0.8% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+     "Display-only context ring at 4.9 m/px (4096 px cap over the full context imagery extent); source imagery 10 m outside the finer collars",
+     "Context OSM fetch has buildings + highways only (no landuse polygons): land use from WorldCover cropland, no crop rows",
+     "Context canopy from placed display-tree density, not CHM rasters",
+     "Inner core area is classified too but is covered by core meshes"
+    ]
+   }
+  },
+  "ecology_denver": {
+   "status": "ok",
+   "derived_scene": "data/scenes/ecology_denver_classes_v3.json",
+   "parent_scene": "data/scenes/ecology_denver.json",
+   "parent_sha256": "69bd9d69a607d8fb464b9aa42b66846ce25bec44d360b7b17f26c110d6ca6be4",
+   "imagery_file": "data/rasters/drapp_a3b20e0dc15a3849.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_6e830d0b35938830.png",
+     "sha256": "6e830d0b3593883007785d5b9168b1a66530573e4320852585318e7d1484546e",
+     "width": 2258,
+     "height": 2249
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_ce755d86d85d1afb.png",
+     "sha256": "ce755d86d85d1afb7662cdf2071ad14786764a8a7ce627f66e7d9b55dbbe4a8b",
+     "width": 2258,
+     "height": 2249
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_832f3a85f30d0d8c.png",
+     "sha256": "832f3a85f30d0d8cbb880c4f6c4a6161cf3dce1a02a7e6af7c57e4c9ed83bac4",
+     "width": 2258,
+     "height": 2249
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_fe145bb28a8d4a75.png",
+     "sha256": "fe145bb28a8d4a750f7aae3ffecfd439f55dc448a422005b561267403a97683c",
+     "width": 2258,
+     "height": 2249
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_fe145bb28a8d4a75.png",
+     "sha256": "fe145bb28a8d4a750f7aae3ffecfd439f55dc448a422005b561267403a97683c",
+     "width": 2258,
+     "height": 2249
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_6675949f9a28427a.png",
+     "sha256": "6675949f9a28427a87e87d33dc22409af5923a391fa981565b841ff4aeb6655d",
+     "width": 565,
+     "height": 563
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_710a163daacf9c76.png",
+    "sha256": "710a163daacf9c7623a68a9cb2ddf4921cafda1e87f80b2585994cc9bd3c84f1",
+    "width": 565,
+    "height": 563
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 57,
+    "polygon_pixel_fraction": 0.0221,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.998,
+     1.997
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 2258,
+    "height": 2249,
+    "spacing_m": [
+     0.4999,
+     0.49991
+    ],
+    "tint_spacing_m": [
+     1.9978,
+     1.997
+    ]
+   },
+   "biome": {
+    "id": "temperate",
+    "confidence": 0.75,
+    "scores": {
+     "arid_desert": 1.0,
+     "temperate": 3.0
+    },
+    "reasons": [
+     "Koppen-Geiger Dfa -> temperate (+3)",
+     "imagery vegetation fraction 0.07 (+1 desert)"
+    ],
+    "aridity": "semi_arid",
+    "koppen": "Dfa",
+    "treeline_m": 2499,
+    "elevation_m": 1589
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 1% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.01366,
+    "dry_grass": 0.06181,
+    "forest_floor": 0.00026,
+    "soil": 0.04964,
+    "sand": 0.00093,
+    "rock": 0.00828,
+    "snow_ice": 0.0,
+    "gravel": 0.0,
+    "asphalt": 0.18073,
+    "concrete": 0.66569,
+    "paving": 0.01839,
+    "mud_wetland": 0.0006,
+    "crop_green": 0.0,
+    "crop_bare": 0.0,
+    "pasture": 0.0,
+    "special": 0.0
+   },
+   "dominant_classes": [
+    "concrete",
+    "asphalt",
+    "dry_grass",
+    "soil"
+   ],
+   "land_fraction": 0.66631,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 26113,
+     "observed_median_linear_y": 0.2199,
+     "target_albedo": 0.17,
+     "gain": 0.773,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 146832,
+     "observed_median_linear_y": 0.2455,
+     "target_albedo": 0.25,
+     "gain": 1.0184,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "forest_floor": {
+     "clean_pixels": 667,
+     "observed_median_linear_y": 0.3261,
+     "target_albedo": 0.1,
+     "gain": 0.3066,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 110378,
+     "observed_median_linear_y": 0.4043,
+     "target_albedo": 0.26,
+     "gain": 0.6431,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "sand": {
+     "clean_pixels": 1989,
+     "observed_median_linear_y": 0.4546,
+     "target_albedo": 0.3989,
+     "gain": 0.8774,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "rock": {
+     "clean_pixels": 14612,
+     "observed_median_linear_y": 0.3634,
+     "target_albedo": 0.254,
+     "gain": 0.6989,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "asphalt": {
+     "clean_pixels": 216107,
+     "observed_median_linear_y": 0.1828,
+     "target_albedo": 0.08,
+     "gain": 0.4377,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "concrete": {
+     "clean_pixels": 1221852,
+     "observed_median_linear_y": 0.3419,
+     "target_albedo": 0.3,
+     "gain": 0.8775,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "paving": {
+     "clean_pixels": 18408,
+     "observed_median_linear_y": 0.3132,
+     "target_albedo": 0.25,
+     "gain": 0.7981,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "mud_wetland": {
+     "clean_pixels": 0,
+     "observed_median_linear_y": null,
+     "target_albedo": 0.1,
+     "gain": 7.8712,
+     "evidence": "fallback_same_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "special_candidates_m2": {},
+    "crop_types": {
+     "unknown": "no OSM crop=* or CDL; prior only: maize/soy/wheat"
+    },
+    "sources": [
+     "none: no land-use evidence in scene"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": null,
+    "special_fallback": null,
+    "seasonal_state": {
+     "scene_month": 6,
+     "month_source": "default_june",
+     "hemisphere": "north",
+     "expected_crop_state": "green",
+     "rule": "temperate summer-crop calendar"
+    },
+    "aux": {
+     "fields": 0,
+     "mean_row_strength": 0.0
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.24639,
+    "vehicle": 0.01215,
+    "glint": 0.01113
+   },
+   "clean_pixel_fraction": 0.3442,
+   "timing": {
+    "load_scene_s": 1.07,
+    "inputs_s": 2.56,
+    "osm_rasterize_s": 2.75,
+    "features_biome_s": 0.54,
+    "classify_s": 5.62,
+    "tint_s": 5.92,
+    "aux_s": 0.36,
+    "write_rasters_s": 0.48,
+    "context_s": 30.7,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 1.51,
+    "total_s": 51.72
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/drapp_a3b20e0dc15a3849.png",
+     "native_resolution_m": 0.138,
+     "size": [
+      8192,
+      8160
+     ],
+     "provider": "DRCOG DRAPP 2022"
+    },
+    "nir": {
+     "file": "data/rasters/vegetation_evidence_fb28b2da66bc4d03.npz",
+     "size": [
+      3766,
+      3752
+     ]
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_3977ef1d855b6bd8.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/0d35c1e20658f5116e95.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_a6fe8cecc89f7c459346.npz"
+     ],
+     "resolution_m": [
+      0.9182684239596978,
+      0.9182684239596759
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_d2d7a752158188a2.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      1126,
+      1126
+     ],
+     "max_slope_deg": 67.3
+    },
+    "osm": {
+     "osm_hard_polygons": 4,
+     "osm_family_polygons": 53,
+     "osm_water_polygons": 2,
+     "road_centrelines": 370,
+     "road_mesh_triangles": 153625,
+     "sidewalk_mesh_triangles": 27579,
+     "buildings": 314
+    }
+   },
+   "inputs_missing": [
+    "prior:natural_surfaces",
+    "prior:forest_floor",
+    "prior:urban_paving",
+    "usda_cdl (not fetched)"
+   ],
+   "limits": [
+    "5% of pixels are extensive near-saturated imagery (kept as surface; hue/luminance clipped)",
+    "5.0% of pixels flagged as building cast shadow (relative darkness near buildings)",
+    "untagged roads: 129 of 165 resolved to concrete from imagery brightness (median linear Y > 0.20)",
+    "1.8% of pixels removed from tint evidence as relative cast shadow",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ],
+   "context": {
+    "extent_m": {
+     "west_m": -2008.5072,
+     "east_m": 2008.5072,
+     "south_m": -2000.537,
+     "north_m": 2000.537
+    },
+    "weights": [
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights0_679d8ce2a8858304.png",
+      "sha256": "679d8ce2a8858304f15f00913c5237df5780cd48810dc20453ed4fdaf3d6d7d5",
+      "width": 2009,
+      "height": 2001
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights1_4140c7d97eee1b66.png",
+      "sha256": "4140c7d97eee1b66fbcb313957a01918137f1244b9b4605bd5c476ba416213ed",
+      "width": 2009,
+      "height": 2001
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights2_19775abba3c5d9a4.png",
+      "sha256": "19775abba3c5d9a4fb376c965218be46a393e72890cd5dc14c947a93ddfa851e",
+      "width": 2009,
+      "height": 2001
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights3_5a7645b6eff53b50.png",
+      "sha256": "5a7645b6eff53b50301d212b65f36bfc7e140ad42778fb96a735a9148d724b05",
+      "width": 2009,
+      "height": 2001
+     }
+    ],
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/ctx_aux_5a7645b6eff53b50.png",
+     "sha256": "5a7645b6eff53b50301d212b65f36bfc7e140ad42778fb96a735a9148d724b05",
+     "width": 2009,
+     "height": 2001
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/ctx_tint_94b6900bfaf70c2c.png",
+     "sha256": "94b6900bfaf70c2ce597766d1a8204ad77f47c6467d9e340e76d8c9b1b953b0c",
+     "width": 503,
+     "height": 501
+    },
+    "grid": {
+     "width": 2009,
+     "height": 2001,
+     "spacing_m": [
+      1.9995,
+      1.9995
+     ],
+     "tint_spacing_m": [
+      7.9861,
+      7.9862
+     ]
+    },
+    "class_fractions": {
+     "grass": 0.14261,
+     "dry_grass": 0.64999,
+     "forest_floor": 0.00955,
+     "soil": 0.00604,
+     "sand": 0.00325,
+     "rock": 0.01075,
+     "snow_ice": 0.0,
+     "gravel": 7e-05,
+     "asphalt": 0.04553,
+     "concrete": 0.12987,
+     "paving": 0.00234,
+     "mud_wetland": 0.0,
+     "crop_green": 0.0,
+     "crop_bare": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "inputs_used": {
+     "imagery": {
+      "file": "data/surroundings/bd50b66071bac8402b82/imagery.jpg",
+      "native_resolution_m": 1.96
+     },
+     "collar_imagery": [
+      "data/surroundings/features_c6eb6853085fbf3a/imagery.jpg",
+      "data/surroundings/bd50b66071bac8402b82/collar.jpg"
+     ],
+     "worldcover": [
+      "data/rasters/worldcover_24765d27a97fc6af.png",
+      "data/rasters/worldcover_3977ef1d855b6bd8.png"
+     ],
+     "terrain": {
+      "land_mesh": "data/surroundings/bd50b66071bac8402b82/land.bin",
+      "vertices": 8704
+     },
+     "osm_roads": 5216,
+     "osm_buildings": 2912
+    },
+    "inputs_missing": [
+     "context ground masks"
+    ],
+    "limitations": [
+     "3% of pixels are extensive near-saturated imagery (kept as surface; hue/luminance clipped)",
+     "untagged roads: 804 of 1400 resolved to concrete from imagery brightness (median linear Y > 0.20)",
+     "Display-only context ring at 2.0 m/px (4096 px cap over the full context imagery extent); source imagery 2 m outside the finer collars",
+     "Context OSM fetch has buildings + highways only (no landuse polygons): land use from WorldCover cropland, no crop rows",
+     "Context canopy from placed display-tree density, not CHM rasters",
+     "Inner core area is classified too but is covered by core meshes"
+    ]
+   }
+  },
+  "ecology_nairobi": {
+   "status": "ok",
+   "derived_scene": "data/scenes/ecology_nairobi_classes_v3.json",
+   "parent_scene": "data/scenes/ecology_nairobi.json",
+   "parent_sha256": "314d9e63337012aa9ba94b6276df804d25218dc1d6b9ae07afd9b40bbcbb005e",
+   "imagery_file": "data/rasters/global_54f59f48e0eb7e5f.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_6170c8aaea884823.png",
+     "sha256": "6170c8aaea88482337bfe10b1d91afecb3fa62a16de840170e7e75679c5a5842",
+     "width": 724,
+     "height": 718
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_53a147c8c164345b.png",
+     "sha256": "53a147c8c164345b844b7bea12058477d28fdeb48b59ea61ca3b6b21af9768c6",
+     "width": 724,
+     "height": 718
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_6e34f7dd78810a23.png",
+     "sha256": "6e34f7dd78810a23cbfa9e88082c4d2f18bf73e715bd035caa26f21e7936dbd7",
+     "width": 724,
+     "height": 718
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_50ebc87612912f91.png",
+     "sha256": "50ebc87612912f9122988ee1b9cb60afbd90eb1f2af9b2097f66c1d8bcad902a",
+     "width": 724,
+     "height": 718
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_5f1bdd7ec55edcd5.png",
+     "sha256": "5f1bdd7ec55edcd50dd9a7ffe30223788bfe8fac77c8947e93c4e73d10cf90c6",
+     "width": 724,
+     "height": 718
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_20b8a39dc1c724bf.png",
+     "sha256": "20b8a39dc1c724bfa6b612df710224a3351f53b7e89a6d947b7b3883f12d9184",
+     "width": 362,
+     "height": 360
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_c052f4608ac96436.png",
+    "sha256": "c052f4608ac96436364bb4ccf587d490d1cd25c71ae4f9d93220343d509b8cd7",
+    "width": 362,
+    "height": 360
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 12,
+    "polygon_pixel_fraction": 0.0529,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.998,
+     1.992
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 724,
+    "height": 718,
+    "spacing_m": [
+     0.99894,
+     0.99894
+    ],
+    "tint_spacing_m": [
+     1.9979,
+     1.9923
+    ]
+   },
+   "biome": {
+    "id": "tropical_savanna",
+    "confidence": 1.0,
+    "scores": {
+     "tropical_savanna": 3.0
+    },
+    "reasons": [
+     "Koppen-Geiger Aw -> tropical_savanna (+3)"
+    ],
+    "aridity": "semi_arid",
+    "koppen": "Aw",
+    "treeline_m": 3900,
+    "elevation_m": 1673
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 0% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.11163,
+    "dry_grass": 0.07759,
+    "forest_floor": 0.24528,
+    "soil": 0.13654,
+    "sand": 0.00229,
+    "rock": 4e-05,
+    "snow_ice": 0.0,
+    "gravel": 0.0,
+    "asphalt": 0.27649,
+    "concrete": 0.10068,
+    "paving": 0.0,
+    "mud_wetland": 0.0,
+    "crop_green": 0.02106,
+    "crop_bare": 0.0284,
+    "pasture": 0.0,
+    "special": 0.0
+   },
+   "dominant_classes": [
+    "asphalt",
+    "forest_floor",
+    "soil",
+    "grass"
+   ],
+   "land_fraction": 0.87333,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 49319,
+     "observed_median_linear_y": 0.0624,
+     "target_albedo": 0.17,
+     "gain": 2.7233,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 33056,
+     "observed_median_linear_y": 0.0914,
+     "target_albedo": 0.25,
+     "gain": 2.7355,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "forest_floor": {
+     "clean_pixels": 105096,
+     "observed_median_linear_y": 0.0556,
+     "target_albedo": 0.1,
+     "gain": 1.7978,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 49005,
+     "observed_median_linear_y": 0.1114,
+     "target_albedo": 0.1416,
+     "gain": 1.2713,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "sand": {
+     "clean_pixels": 885,
+     "observed_median_linear_y": 0.2907,
+     "target_albedo": 0.319,
+     "gain": 1.0973,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "rock": {
+     "clean_pixels": 6,
+     "observed_median_linear_y": null,
+     "target_albedo": 0.2,
+     "gain": 7.3586,
+     "evidence": "fallback_same_class_pixels",
+     "hue": "imagery"
+    },
+    "asphalt": {
+     "clean_pixels": 102625,
+     "observed_median_linear_y": 0.0915,
+     "target_albedo": 0.08,
+     "gain": 0.8743,
+     "evidence": "clean_class_pixels",
+     "hue": "30% imagery, 70% neutral (sub-resolution mapped surface)"
+    },
+    "concrete": {
+     "clean_pixels": 32644,
+     "observed_median_linear_y": 0.1494,
+     "target_albedo": 0.3,
+     "gain": 2.0087,
+     "evidence": "clean_class_pixels",
+     "hue": "30% imagery, 70% neutral (sub-resolution mapped surface)"
+    },
+    "crop_green": {
+     "clean_pixels": 9289,
+     "observed_median_linear_y": 0.0715,
+     "target_albedo": 0.18,
+     "gain": 2.5179,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "crop_bare": {
+     "clean_pixels": 12320,
+     "observed_median_linear_y": 0.0832,
+     "target_albedo": 0.12,
+     "gain": 1.4432,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0522,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "special_candidates_m2": {},
+    "crop_types": {
+     "unknown": "no OSM crop=* or CDL; prior only: maize/sorghum/millet"
+    },
+    "sources": [
+     "ESA WorldCover 40 cropland (CC BY 4.0)"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": null,
+    "special_fallback": null,
+    "seasonal_state": {
+     "scene_month": 6,
+     "month_source": "default_june",
+     "hemisphere": "south",
+     "expected_crop_state": "harvested",
+     "rule": "tropical: multiple/seasonal cycles; imagery state preferred"
+    },
+    "aux": {
+     "fields": 14,
+     "mean_row_strength": 0.0
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.00027,
+    "vehicle": 0.0,
+    "glint": 4e-05
+   },
+   "clean_pixel_fraction": 0.7584,
+   "timing": {
+    "load_scene_s": 0.09,
+    "inputs_s": 0.15,
+    "osm_rasterize_s": 0.86,
+    "features_biome_s": 0.05,
+    "classify_s": 0.47,
+    "tint_s": 0.65,
+    "aux_s": 0.05,
+    "write_rasters_s": 0.09,
+    "context_s": 29.15,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 0.12,
+    "total_s": 31.69
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/global_54f59f48e0eb7e5f.png",
+     "native_resolution_m": 9.897,
+     "size": [
+      76,
+      75
+     ],
+     "provider": "Copernicus Sentinel-2 L2A TCI via Earth Search/AWS"
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_17bd2922bd97bc21.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/675a6770e47bd0f14e29.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_7799cb7f3282340d84d4.npz"
+     ],
+     "resolution_m": [
+      1.1940275559472828,
+      1.1940275559472873
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_25725cf63bd23029.png",
+     "forest_floor": "data/rasters/forest_floor_8d7aaeed6ae71238.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      26,
+      25
+     ],
+     "max_slope_deg": 11.9
+    },
+    "osm": {
+     "osm_water_polygons": 12,
+     "osm_family_polygons": 12,
+     "road_centrelines": 94,
+     "road_mesh_triangles": 52415,
+     "sidewalk_mesh_triangles": 6005,
+     "buildings": 112
+    }
+   },
+   "inputs_missing": [
+    "nir (RGB ExG/VARI fallback)",
+    "prior:natural_surfaces",
+    "prior:urban_paving"
+   ],
+   "limits": [
+    "Imagery native 9.9 m upsampled to 1.00 m: class edges follow 10 m source pixels, no vehicle/row-scale evidence",
+    "0.0% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+    "0.0% of pixels flagged as building cast shadow (relative darkness near buildings)",
+    "0.0% of pixels removed from tint evidence as relative cast shadow",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ],
+   "context": {
+    "extent_m": {
+     "west_m": -2005.76,
+     "east_m": 2005.76,
+     "south_m": -1992.3394,
+     "north_m": 1992.3394
+    },
+    "weights": [
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights0_5de39b9dc143ca9a.png",
+      "sha256": "5de39b9dc143ca9a5fa49028b728348ec1eaccfb56b37ee8ec0d8432632afe85",
+      "width": 2006,
+      "height": 1993
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights1_ef2c426614adc5f5.png",
+      "sha256": "ef2c426614adc5f5e8963af2a50c512e8acd654ce5f15aa5fb73eea2dd96e720",
+      "width": 2006,
+      "height": 1993
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights2_ebb2fa1f9d726f76.png",
+      "sha256": "ebb2fa1f9d726f76bea0e3729211a11d31d27c0bfa058af5ad9fdb86a542b6d1",
+      "width": 2006,
+      "height": 1993
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights3_4a99e4603d106b2e.png",
+      "sha256": "4a99e4603d106b2e760156047fe52faaced15421dca74b8925ac33fb82020d99",
+      "width": 2006,
+      "height": 1993
+     }
+    ],
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/ctx_aux_c266f5ece15a181d.png",
+     "sha256": "c266f5ece15a181d2e39a89615de03905e33f5984b054d8b8a639977c7ee99a2",
+     "width": 2006,
+     "height": 1993
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/ctx_tint_69698b041b5f5a9b.png",
+     "sha256": "69698b041b5f5a9bd4b9a0fb6f267748ae06b83d1c70e9450e45c6afaba08eca",
+     "width": 502,
+     "height": 499
+    },
+    "grid": {
+     "width": 2006,
+     "height": 1993,
+     "spacing_m": [
+      1.9998,
+      1.9993
+     ],
+     "tint_spacing_m": [
+      7.9911,
+      7.9853
+     ]
+    },
+    "class_fractions": {
+     "grass": 0.20487,
+     "dry_grass": 0.24004,
+     "forest_floor": 0.05174,
+     "soil": 0.35467,
+     "sand": 0.04087,
+     "rock": 0.00271,
+     "snow_ice": 0.0,
+     "gravel": 0.0,
+     "asphalt": 0.07871,
+     "concrete": 0.02321,
+     "paving": 0.00033,
+     "mud_wetland": 0.0,
+     "crop_green": 0.00138,
+     "crop_bare": 0.00147,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "inputs_used": {
+     "imagery": {
+      "file": "data/surroundings/f539d67cfdc0b48eeb60/imagery.jpg",
+      "native_resolution_m": 9.98
+     },
+     "collar_imagery": [
+      "data/surroundings/features_1d9ad42d6700c86c/imagery.jpg",
+      "data/surroundings/f539d67cfdc0b48eeb60/collar.jpg"
+     ],
+     "worldcover": [
+      "data/rasters/worldcover_7b7d45466c8e75f7.png",
+      "data/rasters/worldcover_17bd2922bd97bc21.png"
+     ],
+     "terrain": {
+      "land_mesh": "data/surroundings/f539d67cfdc0b48eeb60/land.bin",
+      "vertices": 4490
+     },
+     "osm_roads": 1368,
+     "osm_buildings": 1853
+    },
+    "inputs_missing": [
+     "context ground masks"
+    ],
+    "limitations": [
+     "0.4% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+     "Display-only context ring at 2.0 m/px (4096 px cap over the full context imagery extent); source imagery 10 m outside the finer collars",
+     "Context OSM fetch has buildings + highways only (no landuse polygons): land use from WorldCover cropland, no crop rows",
+     "Context canopy from placed display-tree density, not CHM rasters",
+     "Inner core area is classified too but is covered by core meshes"
+    ]
+   }
+  },
+  "demo_corcovado": {
+   "status": "ok",
+   "derived_scene": "data/scenes/demo_corcovado_classes_v3.json",
+   "parent_scene": "data/scenes/demo_corcovado.json",
+   "parent_sha256": "45a2c1d04beda7c64c93d45cf47bc40a251062b623ba9e04a722fc2fd6c1d5e9",
+   "imagery_file": "data/rasters/global_1420d41bd7e3a90f.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_79cc4491639777e2.png",
+     "sha256": "79cc4491639777e253de6861aabdb593c06957dd598fa2bd9b117ea3b1039689",
+     "width": 1475,
+     "height": 1465
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_05c840846c51b62d.png",
+     "sha256": "05c840846c51b62db2e907ec39f95e4b6cdf8518e511048f257e47cfb98b0949",
+     "width": 1475,
+     "height": 1465
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_687a7dd4b3c2a642.png",
+     "sha256": "687a7dd4b3c2a642c2e286c15c64478bc54fc51e2e5abba28282379643275e1d",
+     "width": 1475,
+     "height": 1465
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_19ad544befd4b3e3.png",
+     "sha256": "19ad544befd4b3e34230d264c6697df8009fc797b1df48fc512e4c9f38c2d842",
+     "width": 1475,
+     "height": 1465
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_19ad544befd4b3e3.png",
+     "sha256": "19ad544befd4b3e34230d264c6697df8009fc797b1df48fc512e4c9f38c2d842",
+     "width": 1475,
+     "height": 1465
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_276739c11d5568bf.png",
+     "sha256": "276739c11d5568bf013a638b56630c3da2fa414e0a1061cd2ac9b6af84242dfd",
+     "width": 738,
+     "height": 733
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_276739c11d5568bf.png",
+    "sha256": "276739c11d5568bf013a638b56630c3da2fa414e0a1061cd2ac9b6af84242dfd",
+    "width": 738,
+    "height": 733
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 0,
+    "polygon_pixel_fraction": 0.0,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.999,
+     1.998
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 1475,
+    "height": 1465,
+    "spacing_m": [
+     0.99995,
+     0.99978
+    ],
+    "tint_spacing_m": [
+     1.9985,
+     1.9982
+    ]
+   },
+   "biome": {
+    "id": "tropical_rainforest",
+    "confidence": 1.0,
+    "scores": {
+     "tropical_rainforest": 4.5
+    },
+    "reasons": [
+     "Koppen-Geiger Af -> tropical_rainforest (+3)",
+     "tropical tree cover 92% (+1.5)"
+    ],
+    "aridity": "humid",
+    "koppen": "Af",
+    "treeline_m": 3900,
+    "elevation_m": 28
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 1% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.0118,
+    "dry_grass": 0.00079,
+    "forest_floor": 0.97619,
+    "soil": 0.00296,
+    "sand": 0.00014,
+    "rock": 0.00769,
+    "snow_ice": 0.0,
+    "gravel": 0.0,
+    "asphalt": 0.0,
+    "concrete": 0.0,
+    "paving": 0.0,
+    "mud_wetland": 0.00043,
+    "crop_green": 0.0,
+    "crop_bare": 0.0,
+    "pasture": 0.0,
+    "special": 0.0
+   },
+   "dominant_classes": [
+    "forest_floor",
+    "grass"
+   ],
+   "land_fraction": 0.94294,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 22553,
+     "observed_median_linear_y": 0.0178,
+     "target_albedo": 0.17,
+     "gain": 8.0,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 1565,
+     "observed_median_linear_y": 0.0605,
+     "target_albedo": 0.25,
+     "gain": 4.1341,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "forest_floor": {
+     "clean_pixels": 1986069,
+     "observed_median_linear_y": 0.0178,
+     "target_albedo": 0.1,
+     "gain": 5.6268,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 6043,
+     "observed_median_linear_y": 0.0934,
+     "target_albedo": 0.13,
+     "gain": 1.3917,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "sand": {
+     "clean_pixels": 291,
+     "observed_median_linear_y": 0.1574,
+     "target_albedo": 0.28,
+     "gain": 1.7787,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "rock": {
+     "clean_pixels": 15196,
+     "observed_median_linear_y": 0.0552,
+     "target_albedo": 0.14,
+     "gain": 2.5375,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "mud_wetland": {
+     "clean_pixels": 864,
+     "observed_median_linear_y": 0.0693,
+     "target_albedo": 0.1,
+     "gain": 1.4439,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "special_candidates_m2": {},
+    "crop_types": {
+     "unknown": "no OSM crop=* or CDL; prior only: rice/oil palm/cassava"
+    },
+    "sources": [
+     "none: no land-use evidence in scene"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": null,
+    "special_fallback": null,
+    "seasonal_state": {
+     "scene_month": 6,
+     "month_source": "default_june",
+     "hemisphere": "north",
+     "expected_crop_state": "green",
+     "rule": "tropical: multiple/seasonal cycles; imagery state preferred"
+    },
+    "aux": {
+     "fields": 0,
+     "mean_row_strength": 0.0
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.00303,
+    "vehicle": 0.0,
+    "glint": 0.0
+   },
+   "clean_pixel_fraction": 0.9394,
+   "timing": {
+    "load_scene_s": 0.09,
+    "inputs_s": 0.73,
+    "osm_rasterize_s": 0.01,
+    "features_biome_s": 0.23,
+    "classify_s": 1.32,
+    "tint_s": 2.39,
+    "aux_s": 0.15,
+    "write_rasters_s": 0.24,
+    "context_s": 88.27,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 0.1,
+    "total_s": 93.55
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/global_1420d41bd7e3a90f.png",
+     "native_resolution_m": 9.963,
+     "size": [
+      151,
+      150
+     ],
+     "provider": "Copernicus Sentinel-2 L2A TCI via Earth Search/AWS"
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_86fe956198e7e197.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/293120fc8a4ba59e2d85.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_aeac77f9871e0986d316.npz"
+     ],
+     "resolution_m": [
+      2.362481383231779,
+      2.362481383231842
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_fedcb06dd07af015.png",
+     "natural_surfaces": "data/rasters/natural_surfaces_63568312f8b5aa1a9992.png",
+     "forest_floor": "data/rasters/forest_floor_e8c42cc0750fd585.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      51,
+      50
+     ],
+     "max_slope_deg": 23.2
+    },
+    "osm": {
+     "osm_water_polygons": 1,
+     "road_centrelines": 0,
+     "road_mesh_triangles": 0,
+     "sidewalk_mesh_triangles": 0,
+     "buildings": 0
+    }
+   },
+   "inputs_missing": [
+    "nir (RGB ExG/VARI fallback)",
+    "prior:urban_paving"
+   ],
+   "limits": [
+    "Imagery native 10.0 m upsampled to 1.00 m: class edges follow 10 m source pixels, no vehicle/row-scale evidence",
+    "0.3% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+    "0.0% of pixels removed from tint evidence as relative cast shadow",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ],
+   "context": {
+    "extent_m": {
+     "west_m": -10029.5147,
+     "east_m": 10029.5147,
+     "south_m": -9963.8272,
+     "north_m": 9963.8272
+    },
+    "weights": [
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights0_edd3a1d55ba3b8b5.png",
+      "sha256": "edd3a1d55ba3b8b5af915a0bffd6961582d97b8d9b8e1ca9ca635674096890e5",
+      "width": 4096,
+      "height": 4069
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights1_a4e99041edbb65f9.png",
+      "sha256": "a4e99041edbb65f94ddda3b1942c891a5afbf1dc89341a8979c42f7ce70741a0",
+      "width": 4096,
+      "height": 4069
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights2_2170bc3afe0a4a4f.png",
+      "sha256": "2170bc3afe0a4a4f14e58b46f3a12e6e5f7147499e87562718457ac54e4718ee",
+      "width": 4096,
+      "height": 4069
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights3_55b7b29413b1822d.png",
+      "sha256": "55b7b29413b1822db31b9453b626b56b4220bffbdacd3ddaba49dedb9353b59e",
+      "width": 4096,
+      "height": 4069
+     }
+    ],
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/ctx_aux_1bbe88bc33f12188.png",
+     "sha256": "1bbe88bc33f121880771028af56bcf7f096b266bf8c06aaf81198398b0337b64",
+     "width": 4096,
+     "height": 4069
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/ctx_tint_3f804b71342614ec.png",
+     "sha256": "3f804b71342614ecc1fbf01a1770b63c21c045efd1ad21eac1da00b1c4768cd3",
+     "width": 2048,
+     "height": 2035
+    },
+    "grid": {
+     "width": 4096,
+     "height": 4069,
+     "spacing_m": [
+      4.8972,
+      4.8974
+     ],
+     "tint_spacing_m": [
+      9.7944,
+      9.7925
+     ]
+    },
+    "class_fractions": {
+     "grass": 0.86873,
+     "dry_grass": 0.00524,
+     "forest_floor": 0.11736,
+     "soil": 0.00655,
+     "sand": 0.00011,
+     "rock": 0.002,
+     "snow_ice": 0.0,
+     "gravel": 0.0,
+     "asphalt": 0.0,
+     "concrete": 0.0,
+     "paving": 0.0,
+     "mud_wetland": 0.0,
+     "crop_green": 0.0,
+     "crop_bare": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "inputs_used": {
+     "imagery": {
+      "file": "data/surroundings/7c5950bb9024b084356f/imagery.jpg",
+      "native_resolution_m": 10.0
+     },
+     "collar_imagery": [
+      "data/surroundings/features_fe47d676189fc930/imagery.jpg",
+      "data/surroundings/7c5950bb9024b084356f/collar.jpg"
+     ],
+     "worldcover": [
+      "data/rasters/worldcover_0d0620ed32cbb497.png",
+      "data/rasters/worldcover_86fe956198e7e197.png"
+     ],
+     "context_ground_masks": {
+      "base": "data/surroundings/ground_8c12b6c1758368dc7491.png",
+      "natural": "data/surroundings/ground_0b9c472bf1cf61dd50e1.png",
+      "forest": "data/surroundings/ground_57508d8ddb0a8aeed7d7.png"
+     },
+     "terrain": {
+      "land_mesh": "data/surroundings/7c5950bb9024b084356f/land.bin",
+      "vertices": 59786
+     },
+     "water_mesh": "data/surroundings/7c5950bb9024b084356f/water.bin",
+     "osm_roads": 43,
+     "osm_buildings": 9
+    },
+    "inputs_missing": [],
+    "limitations": [
+     "0.3% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+     "Display-only context ring at 4.9 m/px (4096 px cap over the full context imagery extent); source imagery 10 m outside the finer collars",
+     "Context OSM fetch has buildings + highways only (no landuse polygons): land use from WorldCover cropland, no crop rows",
+     "Context canopy from placed display-tree density, not CHM rasters",
+     "Inner core area is classified too but is covered by core meshes"
+    ]
+   }
+  },
+  "demo_melakwa": {
+   "status": "ok",
+   "derived_scene": "data/scenes/demo_melakwa_classes_v3.json",
+   "parent_scene": "data/scenes/demo_melakwa.json",
+   "parent_sha256": "ee3697303f0b8e9dfed815cef0b86b37d4e11ac4454abff3ef97c3df1e80a047",
+   "imagery_file": "data/rasters/demo_melakwa_2ec5e5171a941dad_imagery.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_166fa8012989c986.png",
+     "sha256": "166fa8012989c986fad66882d0c4402cbc92dd6f5aad86fd1d773db26c1faadf",
+     "width": 2512,
+     "height": 2504
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_12be55d56599b7db.png",
+     "sha256": "12be55d56599b7db8c0a4b9a25a56ccaf8e6c176c6b543156d2a1a930e1afa99",
+     "width": 2512,
+     "height": 2504
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_2b1f83269bd63670.png",
+     "sha256": "2b1f83269bd6367081d10b09f76ca7c6f8fdca009642f1f1206475d29d993250",
+     "width": 2512,
+     "height": 2504
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_2b1f83269bd63670.png",
+     "sha256": "2b1f83269bd6367081d10b09f76ca7c6f8fdca009642f1f1206475d29d993250",
+     "width": 2512,
+     "height": 2504
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_2b1f83269bd63670.png",
+     "sha256": "2b1f83269bd6367081d10b09f76ca7c6f8fdca009642f1f1206475d29d993250",
+     "width": 2512,
+     "height": 2504
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_39ced2d8bcfad51d.png",
+     "sha256": "39ced2d8bcfad51d6c6661428d0a0dfa04335b3a092359ab775fc615752ace44",
+     "width": 838,
+     "height": 835
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_39ced2d8bcfad51d.png",
+    "sha256": "39ced2d8bcfad51d6c6661428d0a0dfa04335b3a092359ab775fc615752ace44",
+    "width": 838,
+    "height": 835
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 4,
+    "polygon_pixel_fraction": 0.0175,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.797,
+     1.798
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 2512,
+    "height": 2504,
+    "spacing_m": [
+     0.59954,
+     0.59961
+    ],
+    "tint_spacing_m": [
+     1.7972,
+     1.7981
+    ]
+   },
+   "biome": {
+    "id": "boreal",
+    "confidence": 0.75,
+    "scores": {
+     "boreal": 3.0,
+     "alpine": 1.0
+    },
+    "reasons": [
+     "Koppen-Geiger Dsc -> boreal (+3)",
+     "scene maximum 1840 m above treeline ~1767 m (+1)"
+    ],
+    "aridity": "humid",
+    "koppen": "Dsc",
+    "treeline_m": 1767,
+    "elevation_m": 1447
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 22% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.00264,
+    "dry_grass": 0.01314,
+    "forest_floor": 0.55673,
+    "soil": 0.1944,
+    "sand": 0.01151,
+    "rock": 0.21437,
+    "snow_ice": 0.00434,
+    "gravel": 0.00287,
+    "asphalt": 0.0,
+    "concrete": 0.0,
+    "paving": 0.0,
+    "mud_wetland": 0.0,
+    "crop_green": 0.0,
+    "crop_bare": 0.0,
+    "pasture": 0.0,
+    "special": 0.0
+   },
+   "dominant_classes": [
+    "forest_floor",
+    "rock",
+    "soil",
+    "dry_grass"
+   ],
+   "land_fraction": 0.97893,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 14521,
+     "observed_median_linear_y": 0.1222,
+     "target_albedo": 0.17,
+     "gain": 1.3916,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 76731,
+     "observed_median_linear_y": 0.2306,
+     "target_albedo": 0.25,
+     "gain": 1.0843,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "forest_floor": {
+     "clean_pixels": 3241383,
+     "observed_median_linear_y": 0.0889,
+     "target_albedo": 0.1,
+     "gain": 1.1248,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 1158713,
+     "observed_median_linear_y": 0.6183,
+     "target_albedo": 0.26,
+     "gain": 0.4205,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "sand": {
+     "clean_pixels": 70566,
+     "observed_median_linear_y": 0.6218,
+     "target_albedo": 0.42,
+     "gain": 0.6755,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "rock": {
+     "clean_pixels": 1069778,
+     "observed_median_linear_y": 0.4349,
+     "target_albedo": 0.2729,
+     "gain": 0.6274,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "snow_ice": {
+     "clean_pixels": 26148,
+     "observed_median_linear_y": 0.7065,
+     "target_albedo": 0.8,
+     "gain": 1.1323,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "gravel": {
+     "clean_pixels": 16362,
+     "observed_median_linear_y": 0.7648,
+     "target_albedo": 0.25,
+     "gain": 0.3269,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "special_candidates_m2": {},
+    "crop_types": {
+     "unknown": "no OSM crop=* or CDL; prior only: barley/hay"
+    },
+    "sources": [
+     "none: no land-use evidence in scene"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": null,
+    "special_fallback": null,
+    "seasonal_state": {
+     "scene_month": 6,
+     "month_source": "default_june",
+     "hemisphere": "north",
+     "expected_crop_state": "green",
+     "rule": "short-season calendar"
+    },
+    "aux": {
+     "fields": 0,
+     "mean_row_strength": 0.0
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.06894,
+    "vehicle": 0.01034,
+    "glint": 0.00259
+   },
+   "clean_pixel_fraction": 0.901,
+   "timing": {
+    "load_scene_s": 0.39,
+    "inputs_s": 3.82,
+    "osm_rasterize_s": 0.02,
+    "features_biome_s": 0.81,
+    "classify_s": 6.39,
+    "tint_s": 7.99,
+    "aux_s": 0.62,
+    "write_rasters_s": 1.03,
+    "context_s": 108.64,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 0.45,
+    "total_s": 130.26
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/demo_melakwa_2ec5e5171a941dad_imagery.png",
+     "native_resolution_m": 0.6,
+     "size": [
+      2512,
+      2505
+     ],
+     "provider": "USDA NAIP via Microsoft Planetary Computer"
+    },
+    "nir": {
+     "file": "data/rasters/vegetation_evidence_de175dc75afdacfa.npz",
+     "size": [
+      2512,
+      2505
+     ]
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_2dead7899eb65d48.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/1f5c6aa21b2306906eb7.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_ccdccc5948efc6c128fe.npz"
+     ],
+     "resolution_m": [
+      3.230573500371027,
+      3.230573500371027
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_10fac7ac7135e439.png",
+     "natural_surfaces": "data/rasters/natural_surfaces_112889296a0fead8bd6f.png",
+     "forest_floor": "data/rasters/forest_floor_10493064eb2e5446.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      1501,
+      1501
+     ],
+     "max_slope_deg": 87.8
+    },
+    "osm": {
+     "osm_family_polygons": 4,
+     "road_centrelines": 0,
+     "road_mesh_triangles": 0,
+     "sidewalk_mesh_triangles": 0,
+     "buildings": 0
+    }
+   },
+   "inputs_missing": [
+    "prior:urban_paving",
+    "usda_cdl (not fetched)"
+   ],
+   "limits": [
+    "2.8% of pixels removed from tint evidence as relative cast shadow",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ],
+   "context": {
+    "extent_m": {
+     "west_m": -10047.0506,
+     "east_m": 10047.0506,
+     "south_m": -10016.1817,
+     "north_m": 10016.1817
+    },
+    "weights": [
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights0_8c6dd342bad24ea7.png",
+      "sha256": "8c6dd342bad24ea7649ff1d73e9df64c547137aaa35270efc26d121af8491cd8",
+      "width": 4096,
+      "height": 4084
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights1_6774c072fdf7ab2b.png",
+      "sha256": "6774c072fdf7ab2b6a9ae4fdd98b81ab11ba4277fb660b8e97abe8df48ea9ff0",
+      "width": 4096,
+      "height": 4084
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights2_911b1179c21402d6.png",
+      "sha256": "911b1179c21402d62db5bbe1e0e77aefad731cd93e00ad14cf8e573733393956",
+      "width": 4096,
+      "height": 4084
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights3_fe78e411e5374607.png",
+      "sha256": "fe78e411e5374607214fa68e1d163d1a42c4f9ece9e4567bb702b2ac816deb0a",
+      "width": 4096,
+      "height": 4084
+     }
+    ],
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/ctx_aux_fe78e411e5374607.png",
+     "sha256": "fe78e411e5374607214fa68e1d163d1a42c4f9ece9e4567bb702b2ac816deb0a",
+     "width": 4096,
+     "height": 4084
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/ctx_tint_738feb9d1fbd95ed.png",
+     "sha256": "738feb9d1fbd95ed3eecd0fbfac8af32049da4ac33ab5456b3dba722637eda11",
+     "width": 2049,
+     "height": 2042
+    },
+    "grid": {
+     "width": 4096,
+     "height": 4084,
+     "spacing_m": [
+      4.9058,
+      4.9051
+     ],
+     "tint_spacing_m": [
+      9.8068,
+      9.8102
+     ]
+    },
+    "class_fractions": {
+     "grass": 0.65649,
+     "dry_grass": 0.07285,
+     "forest_floor": 0.07078,
+     "soil": 0.16746,
+     "sand": 0.00024,
+     "rock": 0.03068,
+     "snow_ice": 0.0,
+     "gravel": 0.0,
+     "asphalt": 0.00019,
+     "concrete": 0.00036,
+     "paving": 0.0,
+     "mud_wetland": 0.00095,
+     "crop_green": 0.0,
+     "crop_bare": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "inputs_used": {
+     "imagery": {
+      "file": "data/surroundings/267a9f5dae4127b81fbb/imagery.jpg",
+      "native_resolution_m": 9.8
+     },
+     "collar_imagery": [
+      "data/surroundings/features_6a3e15e6def4b997/imagery.png",
+      "data/surroundings/267a9f5dae4127b81fbb/collar.jpg"
+     ],
+     "worldcover": [
+      "data/rasters/worldcover_626a25da9fcb3529.png",
+      "data/rasters/worldcover_2dead7899eb65d48.png"
+     ],
+     "context_ground_masks": {
+      "base": "data/surroundings/ground_b52f0c1a733d5b0dcfaf.png",
+      "natural": "data/surroundings/ground_08a57beb10c1cab9345b.png",
+      "forest": "data/surroundings/ground_059ad57fc528a25edc6b.png"
+     },
+     "terrain": {
+      "land_mesh": "data/surroundings/relief_e2af2ea6ef82ba128a1d/land.bin",
+      "vertices": 720538
+     },
+     "osm_roads": 84,
+     "osm_buildings": 8
+    },
+    "inputs_missing": [],
+    "limitations": [
+     "1.1% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+     "Display-only context ring at 4.9 m/px (4096 px cap over the full context imagery extent); source imagery 10 m outside the finer collars",
+     "Context OSM fetch has buildings + highways only (no landuse polygons): land use from WorldCover cropland, no crop rows",
+     "Context canopy from placed display-tree density, not CHM rasters",
+     "Inner core area is classified too but is covered by core meshes"
+    ]
+   }
+  },
+  "demo_konza": {
+   "status": "ok",
+   "derived_scene": "data/scenes/demo_konza_classes_v3.json",
+   "parent_scene": "data/scenes/demo_konza.json",
+   "parent_sha256": "648d99693b53c211c6aef5f21d18741fa6ea919ee950fc722fb4c1d1cd19080a",
+   "imagery_file": "data/rasters/demo_konza_f5448fc7c84f9181_imagery.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_e5bf73df9193d3af.png",
+     "sha256": "e5bf73df9193d3af6ab15ad689224a4b28f6ccdf7b4479d420cb89cf1fbcfc9a",
+     "width": 3011,
+     "height": 2999
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_d1e90ed92ffa800e.png",
+     "sha256": "d1e90ed92ffa800ebb5b5bd80b896f66657ddb6c47653f457837658e0bed9f87",
+     "width": 3011,
+     "height": 2999
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_a924e374241d0988.png",
+     "sha256": "a924e374241d0988ffff2879c5ea89207184b7278d688cef7a8218d6fb3d05e1",
+     "width": 3011,
+     "height": 2999
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_a924e374241d0988.png",
+     "sha256": "a924e374241d0988ffff2879c5ea89207184b7278d688cef7a8218d6fb3d05e1",
+     "width": 3011,
+     "height": 2999
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_a924e374241d0988.png",
+     "sha256": "a924e374241d0988ffff2879c5ea89207184b7278d688cef7a8218d6fb3d05e1",
+     "width": 3011,
+     "height": 2999
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_aba5bdc47190c27a.png",
+     "sha256": "aba5bdc47190c27a5d640c9f9996a3e37558d76ba48882f50b6eff258a82e427",
+     "width": 753,
+     "height": 750
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_aba5bdc47190c27a.png",
+    "sha256": "aba5bdc47190c27a5d640c9f9996a3e37558d76ba48882f50b6eff258a82e427",
+    "width": 753,
+    "height": 750
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 23,
+    "polygon_pixel_fraction": 0.1173,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.999,
+     1.999
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 3011,
+    "height": 2999,
+    "spacing_m": [
+     0.49994,
+     0.49991
+    ],
+    "tint_spacing_m": [
+     1.9991,
+     1.999
+    ]
+   },
+   "biome": {
+    "id": "temperate",
+    "confidence": 1.0,
+    "scores": {
+     "temperate": 3.0
+    },
+    "reasons": [
+     "Koppen-Geiger Dfa -> temperate (+3)"
+    ],
+    "aridity": "humid",
+    "koppen": "Dfa",
+    "treeline_m": 2562,
+    "elevation_m": 407
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 0% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.62021,
+    "dry_grass": 0.27637,
+    "forest_floor": 0.08663,
+    "soil": 0.01678,
+    "sand": 0.0,
+    "rock": 0.0,
+    "snow_ice": 0.0,
+    "gravel": 0.0,
+    "asphalt": 0.0,
+    "concrete": 0.0,
+    "paving": 0.0,
+    "mud_wetland": 0.0,
+    "crop_green": 0.0,
+    "crop_bare": 0.0,
+    "pasture": 0.0,
+    "special": 0.0
+   },
+   "dominant_classes": [
+    "grass",
+    "dry_grass",
+    "forest_floor",
+    "soil"
+   ],
+   "land_fraction": 1.0,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 5585685,
+     "observed_median_linear_y": 0.1059,
+     "target_albedo": 0.17,
+     "gain": 1.6058,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 2483046,
+     "observed_median_linear_y": 0.1469,
+     "target_albedo": 0.25,
+     "gain": 1.7019,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "forest_floor": {
+     "clean_pixels": 739967,
+     "observed_median_linear_y": 0.0865,
+     "target_albedo": 0.1,
+     "gain": 1.1565,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 151409,
+     "observed_median_linear_y": 0.2774,
+     "target_albedo": 0.2235,
+     "gain": 0.8055,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "rock": {
+     "clean_pixels": 20,
+     "observed_median_linear_y": 0.3993,
+     "target_albedo": 0.2637,
+     "gain": 0.6605,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "special_candidates_m2": {},
+    "crop_types": {
+     "unknown": "no OSM crop=* or CDL; prior only: maize/soy/wheat"
+    },
+    "sources": [
+     "none: no land-use evidence in scene"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": null,
+    "special_fallback": null,
+    "seasonal_state": {
+     "scene_month": 6,
+     "month_source": "default_june",
+     "hemisphere": "north",
+     "expected_crop_state": "green",
+     "rule": "temperate summer-crop calendar"
+    },
+    "aux": {
+     "fields": 0,
+     "mean_row_strength": 0.0
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.00838,
+    "vehicle": 2e-05,
+    "glint": 0.0
+   },
+   "clean_pixel_fraction": 0.9916,
+   "timing": {
+    "load_scene_s": 0.21,
+    "inputs_s": 4.28,
+    "osm_rasterize_s": 0.02,
+    "features_biome_s": 0.98,
+    "classify_s": 6.82,
+    "tint_s": 7.53,
+    "aux_s": 0.69,
+    "write_rasters_s": 0.8,
+    "context_s": 86.06,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 0.48,
+    "total_s": 107.95
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/demo_konza_f5448fc7c84f9181_imagery.png",
+     "native_resolution_m": 0.3,
+     "size": [
+      5022,
+      5001
+     ],
+     "provider": "USDA NAIP via Microsoft Planetary Computer"
+    },
+    "nir": {
+     "file": "data/rasters/vegetation_evidence_175442182cc9e2a6.npz",
+     "size": [
+      5022,
+      5001
+     ]
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_7a8181e520baba97.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/746150e4390a7b3bbb31.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_7092a613198d5420e044.npz",
+      "data/ecology/canopy_81dcae33e12e7833c71b.npz"
+     ],
+     "resolution_m": [
+      1.8539127956021033,
+      1.8541293995039145
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_b9e2e3db1543c9b7.png",
+     "natural_surfaces": "data/rasters/natural_surfaces_947e9b66a40097b4feec.png",
+     "forest_floor": "data/rasters/forest_floor_0f15f75afb58699b.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      1501,
+      1501
+     ],
+     "max_slope_deg": 44.4
+    },
+    "osm": {
+     "osm_family_polygons": 23,
+     "road_centrelines": 0,
+     "road_mesh_triangles": 0,
+     "sidewalk_mesh_triangles": 0,
+     "buildings": 0
+    }
+   },
+   "inputs_missing": [
+    "prior:urban_paving",
+    "usda_cdl (not fetched)"
+   ],
+   "limits": [
+    "0.0% of pixels removed from tint evidence as relative cast shadow",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ],
+   "context": {
+    "extent_m": {
+     "west_m": -10042.1523,
+     "east_m": 10042.1523,
+     "south_m": -10001.5391,
+     "north_m": 10001.5391
+    },
+    "weights": [
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights0_e04290a0c430266b.png",
+      "sha256": "e04290a0c430266b1fa6ad6931d6b04befe54330be8dd412475e09fc2ec447d8",
+      "width": 4096,
+      "height": 4080
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights1_788d9981e90b6133.png",
+      "sha256": "788d9981e90b6133d51562d064bd57dc5c9ed5ccd53c8b188d243e371dfdf46b",
+      "width": 4096,
+      "height": 4080
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights2_fffac32d28f07c91.png",
+      "sha256": "fffac32d28f07c910f80994abf7994436afe4a5e73dde5cc469e1f43e2cdfd52",
+      "width": 4096,
+      "height": 4080
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights3_aa43ab187050ceb3.png",
+      "sha256": "aa43ab187050ceb3206add1e1571275ae36f4ef98b03e268edff2face6ae60a8",
+      "width": 4096,
+      "height": 4080
+     }
+    ],
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/ctx_aux_f4c944c962fce1c8.png",
+     "sha256": "f4c944c962fce1c8131edcd7cc8228f2d83855ea31c18cb527d1c73df6e61591",
+     "width": 4096,
+     "height": 4080
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/ctx_tint_30d49d75c9ea39bd.png",
+     "sha256": "30d49d75c9ea39bdd980c46a23aac2d018c3043dc89c7f293d0d0f5a72b018d6",
+     "width": 2049,
+     "height": 2040
+    },
+    "grid": {
+     "width": 4096,
+     "height": 4080,
+     "spacing_m": [
+      4.9034,
+      4.9027
+     ],
+     "tint_spacing_m": [
+      9.802,
+      9.8054
+     ]
+    },
+    "class_fractions": {
+     "grass": 0.87296,
+     "dry_grass": 0.11166,
+     "forest_floor": 0.01131,
+     "soil": 0.00036,
+     "sand": 0.00032,
+     "rock": 0.0,
+     "snow_ice": 0.0,
+     "gravel": 0.00021,
+     "asphalt": 0.0003,
+     "concrete": 0.00068,
+     "paving": 0.0,
+     "mud_wetland": 0.0,
+     "crop_green": 0.00135,
+     "crop_bare": 0.00084,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "inputs_used": {
+     "imagery": {
+      "file": "data/surroundings/3d0aecef447a7ffd4bfd/imagery.jpg",
+      "native_resolution_m": 9.79
+     },
+     "collar_imagery": [
+      "data/surroundings/features_856e4eb82906ff4c/imagery.png",
+      "data/surroundings/3d0aecef447a7ffd4bfd/collar.jpg"
+     ],
+     "worldcover": [
+      "data/rasters/worldcover_f5bd42879a924e8c.png",
+      "data/rasters/worldcover_7a8181e520baba97.png"
+     ],
+     "context_ground_masks": {
+      "base": "data/surroundings/ground_436bcb2d40901bfb5192.png",
+      "natural": "data/surroundings/ground_ecfcbe0d4f5d5a9e0ad8.png",
+      "forest": "data/surroundings/ground_15753a21f9bb6077d129.png"
+     },
+     "terrain": {
+      "land_mesh": "data/surroundings/relief_37ad7ccb20c2c3bae8df/land.bin",
+      "vertices": 650630
+     },
+     "osm_roads": 101,
+     "osm_buildings": 28
+    },
+    "inputs_missing": [],
+    "limitations": [
+     "0.1% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+     "Display-only context ring at 4.9 m/px (4096 px cap over the full context imagery extent); source imagery 10 m outside the finer collars",
+     "Context OSM fetch has buildings + highways only (no landuse polygons): land use from WorldCover cropland, no crop rows",
+     "Context canopy from placed display-tree density, not CHM rasters",
+     "Inner core area is classified too but is covered by core meshes"
+    ]
+   }
+  },
+  "demo_sossusvlei": {
+   "status": "ok",
+   "derived_scene": "data/scenes/demo_sossusvlei_classes_v3.json",
+   "parent_scene": "data/scenes/demo_sossusvlei.json",
+   "parent_sha256": "b9e9fbdf2948125a88456a46fa6e11952361c0690e4038f4333a28b283dd748f",
+   "imagery_file": "data/rasters/global_34453847598d8359.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_2069a1960b18b7bf.png",
+     "sha256": "2069a1960b18b7bf602df423c80b5b92d4b3dd07b3370f882f9e74b0a4a2491d",
+     "width": 1476,
+     "height": 1467
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_dd0f59a95b3df311.png",
+     "sha256": "dd0f59a95b3df311c1199dd74d5c6528d561de7645faa8c8d9a13f7c2a9fd034",
+     "width": 1476,
+     "height": 1467
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_cee65e89643a1810.png",
+     "sha256": "cee65e89643a1810eb6e602e95c8569738a1904ba4cfdce55537200457a5f1aa",
+     "width": 1476,
+     "height": 1467
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_c9789b02b37ab999.png",
+     "sha256": "c9789b02b37ab99977ed5d518d31447351c0ba034f91de927c0aa0eab7f63726",
+     "width": 1476,
+     "height": 1467
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_d45705ea321dd902.png",
+     "sha256": "d45705ea321dd9025008346c564d74f75877b3c9a5a3de67238467fbd670d71d",
+     "width": 1476,
+     "height": 1467
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_fd759f8075ea353f.png",
+     "sha256": "fd759f8075ea353ff020963daee63572106f1705120d3ac87dd56fef69b6850a",
+     "width": 738,
+     "height": 734
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_fd759f8075ea353f.png",
+    "sha256": "fd759f8075ea353ff020963daee63572106f1705120d3ac87dd56fef69b6850a",
+    "width": 738,
+    "height": 734
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 1,
+    "polygon_pixel_fraction": 0.1444,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     2.0,
+     1.999
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 1476,
+    "height": 1467,
+    "spacing_m": [
+     0.99979,
+     0.99996
+    ],
+    "tint_spacing_m": [
+     1.9996,
+     1.9986
+    ]
+   },
+   "biome": {
+    "id": "arid_desert",
+    "confidence": 1.0,
+    "scores": {
+     "arid_desert": 5.5
+    },
+    "reasons": [
+     "Koppen-Geiger BWh -> arid_desert (+3)",
+     "WorldCover bare 99% with low vegetation (+1.5 desert)",
+     "imagery vegetation fraction 0.00 (+1 desert)"
+    ],
+    "aridity": "arid",
+    "koppen": "BWh",
+    "treeline_m": 3900,
+    "elevation_m": 575
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 0% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.00064,
+    "dry_grass": 0.00033,
+    "forest_floor": 0.0,
+    "soil": 0.64153,
+    "sand": 0.34981,
+    "rock": 0.0,
+    "snow_ice": 0.0,
+    "gravel": 0.0,
+    "asphalt": 0.00505,
+    "concrete": 0.00205,
+    "paving": 0.0,
+    "mud_wetland": 0.0,
+    "crop_green": 0.0,
+    "crop_bare": 0.0006,
+    "pasture": 0.0,
+    "special": 0.0
+   },
+   "dominant_classes": [
+    "soil",
+    "sand"
+   ],
+   "land_fraction": 1.0,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 0,
+     "observed_median_linear_y": null,
+     "target_albedo": 0.17,
+     "gain": 0.1701,
+     "evidence": "fallback_same_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 0,
+     "observed_median_linear_y": null,
+     "target_albedo": 0.25,
+     "gain": 0.2658,
+     "evidence": "fallback_same_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 1027,
+     "observed_median_linear_y": 0.4801,
+     "target_albedo": 0.26,
+     "gain": 0.5415,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "sand": {
+     "clean_pixels": 78221,
+     "observed_median_linear_y": 0.4021,
+     "target_albedo": 0.3751,
+     "gain": 0.933,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "asphalt": {
+     "clean_pixels": 1860,
+     "observed_median_linear_y": 0.4128,
+     "target_albedo": 0.08,
+     "gain": 0.1938,
+     "evidence": "clean_class_pixels",
+     "hue": "30% imagery, 70% neutral (sub-resolution mapped surface)"
+    },
+    "concrete": {
+     "clean_pixels": 744,
+     "observed_median_linear_y": 0.4189,
+     "target_albedo": 0.3,
+     "gain": 0.7161,
+     "evidence": "clean_class_pixels",
+     "hue": "30% imagery, 70% neutral (sub-resolution mapped surface)"
+    },
+    "crop_bare": {
+     "clean_pixels": 0,
+     "observed_median_linear_y": null,
+     "target_albedo": 0.17,
+     "gain": 0.1806,
+     "evidence": "fallback_same_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0006,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "special_candidates_m2": {},
+    "crop_types": {
+     "unknown": "no OSM crop=* or CDL; prior only: irrigated cereals/dates"
+    },
+    "sources": [
+     "ESA WorldCover 40 cropland (CC BY 4.0)"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": null,
+    "special_fallback": null,
+    "seasonal_state": {
+     "scene_month": 6,
+     "month_source": "default_june",
+     "hemisphere": "south",
+     "expected_crop_state": "bare",
+     "rule": "temperate summer-crop calendar"
+    },
+    "aux": {
+     "fields": 3,
+     "mean_row_strength": 0.0
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.0,
+    "vehicle": 0.0,
+    "glint": 0.0
+   },
+   "clean_pixel_fraction": 0.0377,
+   "timing": {
+    "load_scene_s": 0.01,
+    "inputs_s": 0.76,
+    "osm_rasterize_s": 0.05,
+    "features_biome_s": 0.24,
+    "classify_s": 1.89,
+    "tint_s": 2.44,
+    "aux_s": 0.19,
+    "write_rasters_s": 0.19,
+    "context_s": 80.0,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 0.02,
+    "total_s": 85.81
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/global_34453847598d8359.png",
+     "native_resolution_m": 9.968,
+     "size": [
+      151,
+      150
+     ],
+     "provider": "Copernicus Sentinel-2 L2A TCI via Earth Search/AWS"
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_ab6880659799c9f0.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/415a5fc050e452703624.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_03be202d2762366790c3.npz"
+     ],
+     "resolution_m": [
+      2.1696439355857984,
+      2.1693473740855427
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_e5fdf276c77f09f9.png",
+     "natural_surfaces": "data/rasters/natural_surfaces_e6ca126d1c2995148a9f.png",
+     "forest_floor": "data/rasters/forest_floor_02955c4cd2a464dd.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      51,
+      50
+     ],
+     "max_slope_deg": 1.7
+    },
+    "osm": {
+     "osm_hard_polygons": 1,
+     "road_centrelines": 1,
+     "road_mesh_triangles": 1501,
+     "sidewalk_mesh_triangles": 1596,
+     "buildings": 0
+    }
+   },
+   "inputs_missing": [
+    "nir (RGB ExG/VARI fallback)",
+    "prior:urban_paving"
+   ],
+   "limits": [
+    "Imagery native 10.0 m upsampled to 1.00 m: class edges follow 10 m source pixels, no vehicle/row-scale evidence",
+    "94% of pixels are extensive near-saturated imagery (kept as surface; hue/luminance clipped)",
+    "68.8% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+    "0.0% of pixels removed from tint evidence as relative cast shadow",
+    "100% of clean pixels on roads defaulted to asphalt (no surface tag) look bright like concrete; tint calibration darkens them to asphalt albedo",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ],
+   "context": {
+    "extent_m": {
+     "west_m": -10034.6616,
+     "east_m": 10034.6616,
+     "south_m": -9979.1746,
+     "north_m": 9979.1746
+    },
+    "weights": [
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights0_4db2c97aae391f8d.png",
+      "sha256": "4db2c97aae391f8db6dbfbe848de9eb7a4d2bf8ad0260e9d8983bc771b14a761",
+      "width": 4096,
+      "height": 4073
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights1_30f9b4318cd425d1.png",
+      "sha256": "30f9b4318cd425d104ef8ea407d689362847b61ba52d0d2f979b6bdfc8bab1de",
+      "width": 4096,
+      "height": 4073
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights2_904c6f553f00b73f.png",
+      "sha256": "904c6f553f00b73f9ae5008b39252cf062e1567357a8559633930fe1ebcdc837",
+      "width": 4096,
+      "height": 4073
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights3_de2fbdcc9de7ded0.png",
+      "sha256": "de2fbdcc9de7ded02b01e0aac5f8027edc0831d835d5c724eb8d6afa1c86003b",
+      "width": 4096,
+      "height": 4073
+     }
+    ],
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/ctx_aux_3a0459dc09426e79.png",
+     "sha256": "3a0459dc09426e79dd4c1e66d878990e05707b2d6d23251b62281b3c21d47cf2",
+     "width": 4096,
+     "height": 4073
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/ctx_tint_e20c8b736d390346.png",
+     "sha256": "e20c8b736d390346886d339b18afd3d3961e0e82d5168b7874590268ba1d7716",
+     "width": 2048,
+     "height": 2037
+    },
+    "grid": {
+     "width": 4096,
+     "height": 4073,
+     "spacing_m": [
+      4.8997,
+      4.9002
+     ],
+     "tint_spacing_m": [
+      9.7995,
+      9.7979
+     ]
+    },
+    "class_fractions": {
+     "grass": 0.0,
+     "dry_grass": 0.01869,
+     "forest_floor": 0.0,
+     "soil": 0.01928,
+     "sand": 0.96153,
+     "rock": 8e-05,
+     "snow_ice": 0.0,
+     "gravel": 0.0,
+     "asphalt": 0.00029,
+     "concrete": 0.0,
+     "paving": 0.0,
+     "mud_wetland": 0.0,
+     "crop_green": 0.0,
+     "crop_bare": 0.00013,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "inputs_used": {
+     "imagery": {
+      "file": "data/surroundings/1228eeb07f2e00c7e078/imagery.jpg",
+      "native_resolution_m": 10.0
+     },
+     "collar_imagery": [
+      "data/surroundings/features_6e5e0a47b65cab97/imagery.jpg",
+      "data/surroundings/1228eeb07f2e00c7e078/collar.jpg"
+     ],
+     "worldcover": [
+      "data/rasters/worldcover_316100c4809605bd.png",
+      "data/rasters/worldcover_ab6880659799c9f0.png"
+     ],
+     "context_ground_masks": {
+      "base": "data/surroundings/ground_fa2939c265305829e2b3.png",
+      "natural": "data/surroundings/ground_2fa035c913a836e27594.png",
+      "forest": "data/surroundings/ground_25b4927f007b8137337a.png"
+     },
+     "terrain": {
+      "land_mesh": "data/surroundings/1228eeb07f2e00c7e078/land.bin",
+      "vertices": 111226
+     },
+     "osm_roads": 4,
+     "osm_buildings": 0
+    },
+    "inputs_missing": [],
+    "limitations": [
+     "5% of pixels are extensive near-saturated imagery (kept as surface; hue/luminance clipped)",
+     "3.2% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+     "Display-only context ring at 4.9 m/px (4096 px cap over the full context imagery extent); source imagery 10 m outside the finer collars",
+     "Context OSM fetch has buildings + highways only (no landuse polygons): land use from WorldCover cropland, no crop rows",
+     "Context canopy from placed display-tree density, not CHM rasters",
+     "Inner core area is classified too but is covered by core meshes"
+    ]
+   }
+  },
+  "ecology_longyearbyen": {
+   "status": "ok",
+   "derived_scene": "data/scenes/ecology_longyearbyen_classes_v3.json",
+   "parent_scene": "data/scenes/ecology_longyearbyen.json",
+   "parent_sha256": "6823067ef307da331327f6f4973ee28c597ad910a96e97e542f9dc5bd9f393e2",
+   "imagery_file": "data/rasters/global_5f4f1be5fc5000f8.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_08e25758ad3cdbb7.png",
+     "sha256": "08e25758ad3cdbb77a0a73bdfca79466806f26626a3c5021473ebac7eb469759",
+     "width": 599,
+     "height": 599
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_2976938e911a1192.png",
+     "sha256": "2976938e911a119200a2270132dcf15c5701e52f7861f4023973979f0cfa9c59",
+     "width": 599,
+     "height": 599
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_e7dc068a2dc97ba0.png",
+     "sha256": "e7dc068a2dc97ba02dc785799fd1629e0e5ab7253af122ca082b3cdae6d95953",
+     "width": 599,
+     "height": 599
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_dd533d77c6b4c049.png",
+     "sha256": "dd533d77c6b4c04966250904852f4f85e04529dd3c1cd5e885961ee2200c839e",
+     "width": 599,
+     "height": 599
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_83e9ffded8197b44.png",
+     "sha256": "83e9ffded8197b444ff7ea867247bb45df3bda494bd8c7bc63f20fef1199e04f",
+     "width": 599,
+     "height": 599
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_f7fe398aac4192df.png",
+     "sha256": "f7fe398aac4192dffab3ba5457a423864de6f842ea2b30b42c67b80f87f37443",
+     "width": 300,
+     "height": 300
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_f7fe398aac4192df.png",
+    "sha256": "f7fe398aac4192dffab3ba5457a423864de6f842ea2b30b42c67b80f87f37443",
+    "width": 300,
+    "height": 300
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 0,
+    "polygon_pixel_fraction": 0.0,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.996,
+     1.996
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 599,
+    "height": 599,
+    "spacing_m": [
+     0.99979,
+     0.99951
+    ],
+    "tint_spacing_m": [
+     1.9963,
+     1.9957
+    ]
+   },
+   "biome": {
+    "id": "arctic_tundra",
+    "confidence": 1.0,
+    "scores": {
+     "arctic_tundra": 5.0
+    },
+    "reasons": [
+     "Koppen-Geiger ET -> arctic_tundra (+3)",
+     "|latitude| >= 66 (+2 tundra)"
+    ],
+    "aridity": "semi_arid",
+    "koppen": "ET",
+    "treeline_m": 0,
+    "elevation_m": 9
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 24% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.01909,
+    "dry_grass": 0.28121,
+    "forest_floor": 0.00016,
+    "soil": 0.05207,
+    "sand": 0.01015,
+    "rock": 1e-05,
+    "snow_ice": 0.0,
+    "gravel": 0.23584,
+    "asphalt": 0.07731,
+    "concrete": 0.19846,
+    "paving": 0.0,
+    "mud_wetland": 0.03803,
+    "crop_green": 0.0,
+    "crop_bare": 0.0,
+    "pasture": 0.0,
+    "special": 0.08768
+   },
+   "dominant_classes": [
+    "dry_grass",
+    "gravel",
+    "concrete",
+    "special"
+   ],
+   "land_fraction": 0.87122,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 4332,
+     "observed_median_linear_y": 0.1551,
+     "target_albedo": 0.17,
+     "gain": 1.0963,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 68221,
+     "observed_median_linear_y": 0.2288,
+     "target_albedo": 0.25,
+     "gain": 1.0926,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "forest_floor": {
+     "clean_pixels": 0,
+     "observed_median_linear_y": null,
+     "target_albedo": 0.1,
+     "gain": 0.1,
+     "evidence": "fallback_same_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 1851,
+     "observed_median_linear_y": 0.2448,
+     "target_albedo": 0.2099,
+     "gain": 0.8575,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "sand": {
+     "clean_pixels": 3095,
+     "observed_median_linear_y": 0.3092,
+     "target_albedo": 0.329,
+     "gain": 1.0639,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "rock": {
+     "clean_pixels": 0,
+     "observed_median_linear_y": null,
+     "target_albedo": 0.2,
+     "gain": 1.0439,
+     "evidence": "fallback_same_class_pixels",
+     "hue": "imagery"
+    },
+    "gravel": {
+     "clean_pixels": 65442,
+     "observed_median_linear_y": 0.287,
+     "target_albedo": 0.25,
+     "gain": 0.8711,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "asphalt": {
+     "clean_pixels": 15110,
+     "observed_median_linear_y": 0.3782,
+     "target_albedo": 0.08,
+     "gain": 0.2115,
+     "evidence": "clean_class_pixels",
+     "hue": "30% imagery, 70% neutral (sub-resolution mapped surface)"
+    },
+    "concrete": {
+     "clean_pixels": 30979,
+     "observed_median_linear_y": 0.3542,
+     "target_albedo": 0.3,
+     "gain": 0.847,
+     "evidence": "clean_class_pixels",
+     "hue": "30% imagery, 70% neutral (sub-resolution mapped surface)"
+    },
+    "mud_wetland": {
+     "clean_pixels": 9685,
+     "observed_median_linear_y": 0.1729,
+     "target_albedo": 0.1,
+     "gain": 0.5784,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "special": {
+     "clean_pixels": 26828,
+     "observed_median_linear_y": 0.1579,
+     "target_albedo": 0.1664,
+     "gain": 1.0537,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0,
+     "pasture": 0.0,
+     "special": 0.079
+    },
+    "special_candidates_m2": {
+     "tundra": 28320
+    },
+    "crop_types": {
+     "unknown": "no OSM crop=* or CDL; prior only: none"
+    },
+    "sources": [
+     "ESA WorldCover 100 moss/lichen + 30 grassland in arctic biome"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": "tundra",
+    "special_fallback": "dry_grass",
+    "seasonal_state": {
+     "scene_month": 6,
+     "month_source": "default_june",
+     "hemisphere": "north",
+     "expected_crop_state": "green",
+     "rule": "short-season calendar"
+    },
+    "aux": {
+     "fields": 14,
+     "mean_row_strength": 0.0
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.00219,
+    "vehicle": 0.0,
+    "glint": 9e-05
+   },
+   "clean_pixel_fraction": 0.6257,
+   "timing": {
+    "load_scene_s": 0.03,
+    "inputs_s": 0.09,
+    "osm_rasterize_s": 0.16,
+    "features_biome_s": 0.04,
+    "classify_s": 0.26,
+    "tint_s": 0.39,
+    "aux_s": 0.03,
+    "write_rasters_s": 0.07,
+    "context_s": 29.39,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 0.05,
+    "total_s": 30.52
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/global_5f4f1be5fc5000f8.png",
+     "native_resolution_m": 9.978,
+     "size": [
+      63,
+      63
+     ],
+     "provider": "Copernicus Sentinel-2 L2A TCI via Earth Search/AWS"
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_a945e11a2f2836d8.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/0ab24146c5e1393080b7.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_9ea263d39970d8ff7986.npz"
+     ],
+     "resolution_m": [
+      0.974781497094521,
+      0.9747814970945906
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_2bb2dc8ff26927fe.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      21,
+      21
+     ],
+     "max_slope_deg": 8.7
+    },
+    "osm": {
+     "road_centrelines": 29,
+     "road_mesh_triangles": 4931,
+     "sidewalk_mesh_triangles": 3952,
+     "buildings": 119
+    }
+   },
+   "inputs_missing": [
+    "nir (RGB ExG/VARI fallback)",
+    "prior:natural_surfaces",
+    "prior:forest_floor",
+    "prior:urban_paving"
+   ],
+   "limits": [
+    "Imagery native 10.0 m upsampled to 1.00 m: class edges follow 10 m source pixels, no vehicle/row-scale evidence",
+    "19% of pixels are extensive near-saturated imagery (kept as surface; hue/luminance clipped)",
+    "13.0% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+    "0.1% of pixels flagged as building cast shadow (relative darkness near buildings)",
+    "0.0% of pixels removed from tint evidence as relative cast shadow",
+    "91% of clean pixels on roads defaulted to asphalt (no surface tag) look bright like concrete; tint calibration darkens them to asphalt albedo",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ],
+   "context": {
+    "extent_m": {
+     "west_m": -2012.2217,
+     "east_m": 2012.2217,
+     "south_m": -2011.6569,
+     "north_m": 2011.6569
+    },
+    "weights": [
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights0_9ace0ffaaec30833.png",
+      "sha256": "9ace0ffaaec30833da3c23e70f87699529ae57cbd2e2ab58ca20aa52a57e01c1",
+      "width": 2013,
+      "height": 2012
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights1_e0d97e1ac068c5e3.png",
+      "sha256": "e0d97e1ac068c5e31a995901bfb21b7ace5a9fd3e7d9d60334f6d8aa32223c1c",
+      "width": 2013,
+      "height": 2012
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights2_61a1392ee53826fd.png",
+      "sha256": "61a1392ee53826fd4bb91dd7355bd28f5b2410c72f7171dbe3d1004f2e0e7191",
+      "width": 2013,
+      "height": 2012
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights3_35797e1ec6b418aa.png",
+      "sha256": "35797e1ec6b418aa1a5a9a3b028281759a3cc59780bb9a361a8859949381bf36",
+      "width": 2013,
+      "height": 2012
+     }
+    ],
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/ctx_aux_35797e1ec6b418aa.png",
+     "sha256": "35797e1ec6b418aa1a5a9a3b028281759a3cc59780bb9a361a8859949381bf36",
+     "width": 2013,
+     "height": 2012
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/ctx_tint_e5cc264a6440caf7.png",
+     "sha256": "e5cc264a6440caf7faccb3897bcbcc0a6e346566a28a654f1b677d4e9eb72f89",
+     "width": 504,
+     "height": 504
+    },
+    "grid": {
+     "width": 2013,
+     "height": 2012,
+     "spacing_m": [
+      1.9992,
+      1.9997
+     ],
+     "tint_spacing_m": [
+      7.985,
+      7.9828
+     ]
+    },
+    "class_fractions": {
+     "grass": 0.07825,
+     "dry_grass": 0.57446,
+     "forest_floor": 0.00012,
+     "soil": 0.21583,
+     "sand": 0.00548,
+     "rock": 0.01771,
+     "snow_ice": 0.0,
+     "gravel": 0.05256,
+     "asphalt": 0.0227,
+     "concrete": 0.02668,
+     "paving": 0.0,
+     "mud_wetland": 0.0062,
+     "crop_green": 0.0,
+     "crop_bare": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "inputs_used": {
+     "imagery": {
+      "file": "data/surroundings/a80033ab4e7bbf853edb/imagery.jpg",
+      "native_resolution_m": 9.98
+     },
+     "collar_imagery": [
+      "data/surroundings/features_3611c4ebc6e9661c/imagery.jpg",
+      "data/surroundings/a80033ab4e7bbf853edb/collar.jpg"
+     ],
+     "worldcover": [
+      "data/rasters/worldcover_9eae02cd4085e692.png",
+      "data/rasters/worldcover_a945e11a2f2836d8.png"
+     ],
+     "terrain": {
+      "land_mesh": "data/surroundings/a80033ab4e7bbf853edb/land.bin",
+      "vertices": 3496
+     },
+     "water_mesh": "data/surroundings/a80033ab4e7bbf853edb/water.bin",
+     "osm_roads": 240,
+     "osm_buildings": 405
+    },
+    "inputs_missing": [
+     "context ground masks"
+    ],
+    "limitations": [
+     "20% of pixels are extensive near-saturated imagery (kept as surface; hue/luminance clipped)",
+     "24.8% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+     "Display-only context ring at 2.0 m/px (4096 px cap over the full context imagery extent); source imagery 10 m outside the finer collars",
+     "Context OSM fetch has buildings + highways only (no landuse polygons): land use from WorldCover cropland, no crop rows",
+     "Context canopy from placed display-tree density, not CHM rasters",
+     "Inner core area is classified too but is covered by core meshes"
+    ]
+   }
+  },
+  "pnoa_teide": {
+   "status": "ok",
+   "derived_scene": "data/scenes/pnoa_teide_classes_v3.json",
+   "parent_scene": "data/scenes/pnoa_teide.json",
+   "parent_sha256": "b13e2e373e67c780b41573835959757fd231bad2fca015eb21716fcf12fd72dd",
+   "imagery_file": "data/rasters/pnoa_313941220c557e57.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_f70bcddd57f4d5b7.png",
+     "sha256": "f70bcddd57f4d5b7e81819e7605428e4bde7761f3780cac03b958d55e4798c3b",
+     "width": 2952,
+     "height": 2936
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_a6ba8231ea99fc32.png",
+     "sha256": "a6ba8231ea99fc327cb39182908b6eff45cbcff1ee6473f3f15bf5fc05520f3f",
+     "width": 2952,
+     "height": 2936
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_f70bcddd57f4d5b7.png",
+     "sha256": "f70bcddd57f4d5b7e81819e7605428e4bde7761f3780cac03b958d55e4798c3b",
+     "width": 2952,
+     "height": 2936
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_f70bcddd57f4d5b7.png",
+     "sha256": "f70bcddd57f4d5b7e81819e7605428e4bde7761f3780cac03b958d55e4798c3b",
+     "width": 2952,
+     "height": 2936
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_f70bcddd57f4d5b7.png",
+     "sha256": "f70bcddd57f4d5b7e81819e7605428e4bde7761f3780cac03b958d55e4798c3b",
+     "width": 2952,
+     "height": 2936
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_657685954b198f02.png",
+     "sha256": "657685954b198f028408fae21a721f90f45597d1d507fc5e03f2d4db2f4f965b",
+     "width": 739,
+     "height": 734
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_657685954b198f02.png",
+    "sha256": "657685954b198f028408fae21a721f90f45597d1d507fc5e03f2d4db2f4f965b",
+    "width": 739,
+    "height": 734
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 3,
+    "polygon_pixel_fraction": 0.9997,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.997,
+     2.0
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 2952,
+    "height": 2936,
+    "spacing_m": [
+     0.49998,
+     0.49989
+    ],
+    "tint_spacing_m": [
+     1.9972,
+     1.9995
+    ]
+   },
+   "biome": {
+    "id": "alpine",
+    "confidence": 0.467,
+    "scores": {
+     "arid_desert": 1.0,
+     "temperate": 3.0,
+     "alpine": 3.5
+    },
+    "reasons": [
+     "Koppen-Geiger Dsb -> temperate (+3)",
+     "elevation 3440 m vs treeline ~3589 m -> alpine (+3.5)",
+     "imagery vegetation fraction 0.00 (+1 desert)"
+    ],
+    "aridity": "semi_arid",
+    "koppen": "Dsb",
+    "treeline_m": 3589,
+    "elevation_m": 3440
+   },
+   "volcanic": true,
+   "volcanic_evidence": [
+    "rock+gravel 100%, clean rock median linear Y 0.077, warmth 0.084",
+    "dark exposed rock -> basaltic/volcanic ground"
+   ],
+   "class_fractions": {
+    "grass": 0.0,
+    "dry_grass": 0.0,
+    "forest_floor": 0.0,
+    "soil": 0.0,
+    "sand": 0.0,
+    "rock": 0.93136,
+    "snow_ice": 0.0,
+    "gravel": 0.06864,
+    "asphalt": 0.0,
+    "concrete": 0.0,
+    "paving": 0.0,
+    "mud_wetland": 0.0,
+    "crop_green": 0.0,
+    "crop_bare": 0.0,
+    "pasture": 0.0,
+    "special": 0.0
+   },
+   "dominant_classes": [
+    "rock",
+    "gravel"
+   ],
+   "land_fraction": 0.99973,
+   "tint_calibration": {
+    "rock": {
+     "clean_pixels": 7315795,
+     "observed_median_linear_y": 0.077,
+     "target_albedo": 0.14,
+     "gain": 1.819,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "gravel": {
+     "clean_pixels": 587157,
+     "observed_median_linear_y": 0.296,
+     "target_albedo": 0.25,
+     "gain": 0.8446,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "special_candidates_m2": {},
+    "crop_types": {
+     "unknown": "no OSM crop=* or CDL; prior only: hay meadow/potato"
+    },
+    "sources": [
+     "none: no land-use evidence in scene"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": null,
+    "special_fallback": null,
+    "seasonal_state": {
+     "scene_month": 6,
+     "month_source": "default_june",
+     "hemisphere": "north",
+     "expected_crop_state": "green",
+     "rule": "short-season calendar"
+    },
+    "aux": {
+     "fields": 0,
+     "mean_row_strength": 0.0
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.08619,
+    "vehicle": 0.00136,
+    "glint": 0.00107
+   },
+   "clean_pixel_fraction": 0.9118,
+   "timing": {
+    "load_scene_s": 0.12,
+    "inputs_s": 3.59,
+    "osm_rasterize_s": 0.02,
+    "features_biome_s": 0.82,
+    "classify_s": 6.33,
+    "tint_s": 7.88,
+    "aux_s": 0.6,
+    "write_rasters_s": 0.64,
+    "context_s": 84.17,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 0.17,
+    "total_s": 104.69
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/pnoa_313941220c557e57.png",
+     "native_resolution_m": 0.2,
+     "size": [
+      7527,
+      7488
+     ],
+     "provider": "IGN PNOA annual aerial orthophotos"
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_ef61e9efaacc6402.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/3b67f3ab315ed8e53f34.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_67901d28ab1816df6ed1.npz",
+      "data/ecology/canopy_2a726fccd97b24191a14.npz"
+     ],
+     "resolution_m": [
+      1.051855836144268,
+      1.051855836144268
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_4b9f21eaa45c3336.png",
+     "natural_surfaces": "data/rasters/natural_surfaces_8085fbff6f54859c4532.png",
+     "forest_floor": "data/rasters/forest_floor_86d2a0955255481c.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      51,
+      50
+     ],
+     "max_slope_deg": 36.4
+    },
+    "osm": {
+     "osm_family_polygons": 3,
+     "road_centrelines": 0,
+     "road_mesh_triangles": 0,
+     "sidewalk_mesh_triangles": 0,
+     "buildings": 2
+    }
+   },
+   "inputs_missing": [
+    "nir (RGB ExG/VARI fallback)",
+    "prior:urban_paving"
+   ],
+   "limits": [
+    "0.0% of pixels flagged as building cast shadow (relative darkness near buildings)",
+    "6.8% of pixels removed from tint evidence as relative cast shadow",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ],
+   "context": {
+    "extent_m": {
+     "west_m": -10036.3225,
+     "east_m": 10036.3225,
+     "south_m": -9984.1307,
+     "north_m": 9984.1307
+    },
+    "weights": [
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights0_1f2ff00f14fa7da1.png",
+      "sha256": "1f2ff00f14fa7da1cb092d9f8f9f1393671728d1d3f3daad855c2bfd0fc4f88a",
+      "width": 4096,
+      "height": 4075
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights1_c92d36ee8101e3c9.png",
+      "sha256": "c92d36ee8101e3c92894381faac810aa3e8e88b2549be7af95eb7f756041f688",
+      "width": 4096,
+      "height": 4075
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights2_371bfe1b650ca38e.png",
+      "sha256": "371bfe1b650ca38e589eee98dd692cfb41172b36c1fd794e61ee827da6301d79",
+      "width": 4096,
+      "height": 4075
+     },
+     {
+      "file": "data/rasters/surface_classes_v3/ctx_weights3_800a9a63775d685d.png",
+      "sha256": "800a9a63775d685d62036fc872318479a4d3bf197547d21f164383f8ccaa156e",
+      "width": 4096,
+      "height": 4075
+     }
+    ],
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/ctx_aux_800a9a63775d685d.png",
+     "sha256": "800a9a63775d685d62036fc872318479a4d3bf197547d21f164383f8ccaa156e",
+     "width": 4096,
+     "height": 4075
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/ctx_tint_e34921af1f6050be.png",
+     "sha256": "e34921af1f6050becb367330307b0b980452df99add01bc99c818f7cc248e91c",
+     "width": 2049,
+     "height": 2038
+    },
+    "grid": {
+     "width": 4096,
+     "height": 4075,
+     "spacing_m": [
+      4.9005,
+      4.9002
+     ],
+     "tint_spacing_m": [
+      9.7963,
+      9.798
+     ]
+    },
+    "class_fractions": {
+     "grass": 0.16554,
+     "dry_grass": 0.13435,
+     "forest_floor": 0.00024,
+     "soil": 0.14957,
+     "sand": 0.04587,
+     "rock": 0.50419,
+     "snow_ice": 0.0,
+     "gravel": 5e-05,
+     "asphalt": 0.00013,
+     "concrete": 0.0,
+     "paving": 5e-05,
+     "mud_wetland": 0.0,
+     "crop_green": 0.0,
+     "crop_bare": 0.0,
+     "pasture": 0.0,
+     "special": 0.0
+    },
+    "inputs_used": {
+     "imagery": {
+      "file": "data/surroundings/655bc6eb56a889ea3f87/imagery.jpg",
+      "native_resolution_m": 10.0
+     },
+     "collar_imagery": [
+      "data/surroundings/aligned_60498d32d69d46f2/imagery.png",
+      "data/surroundings/655bc6eb56a889ea3f87/collar.jpg"
+     ],
+     "worldcover": [
+      "data/rasters/worldcover_69a489c616e38e74.png",
+      "data/rasters/worldcover_ef61e9efaacc6402.png"
+     ],
+     "context_ground_masks": {
+      "base": "data/surroundings/ground_710335137eb5292a2a49.png",
+      "natural": "data/surroundings/ground_603bdc60c1c4c8fd6824.png",
+      "forest": "data/surroundings/ground_040ad5d614def8f60d8b.png"
+     },
+     "terrain": {
+      "land_mesh": "data/surroundings/655bc6eb56a889ea3f87/land.bin",
+      "vertices": 111226
+     },
+     "osm_roads": 100,
+     "osm_buildings": 6
+    },
+    "inputs_missing": [],
+    "limitations": [
+     "0.1% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+     "Display-only context ring at 4.9 m/px (4096 px cap over the full context imagery extent); source imagery 10 m outside the finer collars",
+     "Context OSM fetch has buildings + highways only (no landuse polygons): land use from WorldCover cropland, no crop rows",
+     "Context canopy from placed display-tree density, not CHM rasters",
+     "Inner core area is classified too but is covered by core meshes"
+    ]
+   }
+  },
+  "farm_iowa_rural": {
+   "status": "ok",
+   "derived_scene": "data/scenes/farm_iowa_rural_classes_v3.json",
+   "parent_scene": "data/scenes/farm_iowa_rural.json",
+   "parent_sha256": "671dcb5308cbb52be468af6105772c467b2c99bf4544b9211f6238b8f64995c7",
+   "imagery_file": "data/rasters/farm_iowa_rural_2839b66a859d53eb_imagery.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_28c41e27a557d342.png",
+     "sha256": "28c41e27a557d342c90983d9d7849270ad8f975158ae751fb1050be3d2f81f46",
+     "width": 3012,
+     "height": 3001
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_aeda68161afd60f4.png",
+     "sha256": "aeda68161afd60f44ac8a6af773876bb3beedbd36f5ec5c4696665355a66ae30",
+     "width": 3012,
+     "height": 3001
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_4d42b9a9c8b4651f.png",
+     "sha256": "4d42b9a9c8b4651f5b76a8c146c0a492bbd46b7dba09bbf66aa621a73eb9982c",
+     "width": 3012,
+     "height": 3001
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_26ba70a02629a5ff.png",
+     "sha256": "26ba70a02629a5ffe9a906f2b40b05ab5f9871b278c4bb492d2e239291823050",
+     "width": 3012,
+     "height": 3001
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_746471cd135ccedf.png",
+     "sha256": "746471cd135ccedffc36fafad2b038279c696ee7b50b9c25fb558338911b1e40",
+     "width": 3012,
+     "height": 3001
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_c79c6635e6ed3092.png",
+     "sha256": "c79c6635e6ed30923b13e140b226406016e43500d7984daa9ff10223fe449f31",
+     "width": 754,
+     "height": 751
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_c79c6635e6ed3092.png",
+    "sha256": "c79c6635e6ed30923b13e140b226406016e43500d7984daa9ff10223fe449f31",
+    "width": 754,
+    "height": 751
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 0,
+    "polygon_pixel_fraction": 0.0,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.997,
+     1.997
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 3012,
+    "height": 3001,
+    "spacing_m": [
+     0.49986,
+     0.49984
+    ],
+    "tint_spacing_m": [
+     1.9968,
+     1.9974
+    ]
+   },
+   "biome": {
+    "id": "temperate",
+    "confidence": 1.0,
+    "scores": {
+     "temperate": 3.0
+    },
+    "reasons": [
+     "Koppen-Geiger Dfa -> temperate (+3)"
+    ],
+    "aridity": "humid",
+    "koppen": "Dfa",
+    "treeline_m": 2276,
+    "elevation_m": 313
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 0% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.00349,
+    "dry_grass": 0.01227,
+    "forest_floor": 0.07472,
+    "soil": 0.00945,
+    "sand": 0.00012,
+    "rock": 0.00011,
+    "snow_ice": 0.0,
+    "gravel": 0.00486,
+    "asphalt": 6e-05,
+    "concrete": 0.00862,
+    "paving": 0.0,
+    "mud_wetland": 0.0,
+    "crop_green": 0.7283,
+    "crop_bare": 0.09259,
+    "pasture": 0.06542,
+    "special": 0.0
+   },
+   "dominant_classes": [
+    "crop_green",
+    "crop_bare",
+    "forest_floor",
+    "pasture"
+   ],
+   "land_fraction": 0.99855,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 30996,
+     "observed_median_linear_y": 0.0825,
+     "target_albedo": 0.17,
+     "gain": 2.0605,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 105865,
+     "observed_median_linear_y": 0.1786,
+     "target_albedo": 0.25,
+     "gain": 1.3999,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "forest_floor": {
+     "clean_pixels": 649519,
+     "observed_median_linear_y": 0.1008,
+     "target_albedo": 0.1,
+     "gain": 0.992,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 81641,
+     "observed_median_linear_y": 0.231,
+     "target_albedo": 0.2039,
+     "gain": 0.8827,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "sand": {
+     "clean_pixels": 1040,
+     "observed_median_linear_y": 0.1909,
+     "target_albedo": 0.28,
+     "gain": 1.4664,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "rock": {
+     "clean_pixels": 1025,
+     "observed_median_linear_y": 0.0978,
+     "target_albedo": 0.1502,
+     "gain": 1.5359,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "gravel": {
+     "clean_pixels": 42657,
+     "observed_median_linear_y": 0.5537,
+     "target_albedo": 0.25,
+     "gain": 0.4515,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "asphalt": {
+     "clean_pixels": 501,
+     "observed_median_linear_y": 0.0667,
+     "target_albedo": 0.08,
+     "gain": 1.1995,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "concrete": {
+     "clean_pixels": 75220,
+     "observed_median_linear_y": 0.2247,
+     "target_albedo": 0.3,
+     "gain": 1.3351,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "crop_green": {
+     "clean_pixels": 6507859,
+     "observed_median_linear_y": 0.1187,
+     "target_albedo": 0.18,
+     "gain": 1.516,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "crop_bare": {
+     "clean_pixels": 748654,
+     "observed_median_linear_y": 0.2158,
+     "target_albedo": 0.1915,
+     "gain": 0.8876,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "pasture": {
+     "clean_pixels": 560325,
+     "observed_median_linear_y": 0.1677,
+     "target_albedo": 0.19,
+     "gain": 1.1327,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.827,
+     "pasture": 0.0941,
+     "special": 0.0
+    },
+    "special_candidates_m2": {},
+    "crop_types": {
+     "cdl:corn": 4324673,
+     "cdl:soybeans": 3146735,
+     "cdl:grass_pasture": 850538
+    },
+    "sources": [
+     "USDA NASS Cropland Data Layer (public domain)"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": null,
+    "special_fallback": null,
+    "seasonal_state": {
+     "scene_month": 10,
+     "month_source": "urban_paving_preparation.utc",
+     "hemisphere": "north",
+     "expected_crop_state": "harvested",
+     "rule": "temperate summer-crop calendar"
+    },
+    "aux": {
+     "fields": 283,
+     "mean_row_strength": 0.218
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.00163,
+    "vehicle": 0.02374,
+    "glint": 5e-05
+   },
+   "clean_pixel_fraction": 0.9732,
+   "timing": {
+    "load_scene_s": 0.58,
+    "inputs_s": 4.23,
+    "osm_rasterize_s": 0.11,
+    "features_biome_s": 0.97,
+    "classify_s": 6.92,
+    "tint_s": 8.91,
+    "aux_s": 1.05,
+    "write_rasters_s": 1.13,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 1.03,
+    "total_s": 25.11
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/farm_iowa_rural_2839b66a859d53eb_imagery.png",
+     "native_resolution_m": 0.3,
+     "size": [
+      5022,
+      5004
+     ],
+     "provider": "USDA NAIP via Microsoft Planetary Computer"
+    },
+    "nir": {
+     "file": "data/rasters/vegetation_evidence_f65d9798768d59a8.npz",
+     "size": [
+      5022,
+      5004
+     ]
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_e95a725ecae9e668.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/83a7f2f494c6c6015ef1.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_58e9e758386065867381.npz"
+     ],
+     "resolution_m": [
+      0.8861629428683091,
+      0.886162942868288
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_b7f63fb8ecf2916a.png",
+     "natural_surfaces": "data/rasters/natural_surfaces_2ba6a2124335b2118070.png",
+     "forest_floor": "data/rasters/forest_floor_bfcbe5c33281259f.png"
+    },
+    "usda_cdl": {
+     "file": "data/landuse/cdl_farm_iowa_rural_8be0076906fdc367.png",
+     "sha256": "8be0076906fdc367b73d296daf9fc1a60306a3e3d156b76a89979ff5da959428",
+     "year": 2021,
+     "license": "Public domain (USDA NASS Cropland Data Layer); attribution: USDA National Agricultural Statistics Service",
+     "source_url": "https://landcoverdata.blob.core.windows.net/usda-cdl/tiles/163905/2021_30m_cdls_163905_2182575_90000.tif"
+    },
+    "terrain": {
+     "dem_nodes": [
+      1501,
+      1501
+     ],
+     "max_slope_deg": 53.9
+    },
+    "osm": {
+     "road_centrelines": 1,
+     "road_mesh_triangles": 2087,
+     "sidewalk_mesh_triangles": 1916,
+     "buildings": 0
+    }
+   },
+   "inputs_missing": [
+    "prior:urban_paving"
+   ],
+   "limits": [
+    "0.1% of pixels removed from tint evidence as relative cast shadow",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ]
+  },
+  "farm_paddy_banaue": {
+   "status": "ok",
+   "derived_scene": "data/scenes/farm_paddy_banaue_classes_v3.json",
+   "parent_scene": "data/scenes/farm_paddy_banaue.json",
+   "parent_sha256": "a21db4992247a03f5b5fa2bf6b6a548a8a163206776856c7ed21ceb7f5520187",
+   "imagery_file": "data/rasters/global_48f6456b116c4d4d.png",
+   "rasters": {
+    "weights0": {
+     "file": "data/rasters/surface_classes_v3/weights0_d37e748a0436e8e6.png",
+     "sha256": "d37e748a0436e8e6e924d1c2b377cab032b57409825d9b865f01cd4ae5c1767a",
+     "width": 1476,
+     "height": 1466
+    },
+    "weights1": {
+     "file": "data/rasters/surface_classes_v3/weights1_30fa978deb074f80.png",
+     "sha256": "30fa978deb074f801e6194bde22bc1af2bef29d8252df5932a4285702754a01b",
+     "width": 1476,
+     "height": 1466
+    },
+    "weights2": {
+     "file": "data/rasters/surface_classes_v3/weights2_82db81cef16d766d.png",
+     "sha256": "82db81cef16d766d91621a5c91bdeb1e8379e26735fe4480e150d30157d99074",
+     "width": 1476,
+     "height": 1466
+    },
+    "weights3": {
+     "file": "data/rasters/surface_classes_v3/weights3_c10d90ffdd917742.png",
+     "sha256": "c10d90ffdd917742d79d902fc2b69667d29e8f966d7a85a510fb5c288fd17757",
+     "width": 1476,
+     "height": 1466
+    },
+    "aux": {
+     "file": "data/rasters/surface_classes_v3/aux_2dd873668fa5468d.png",
+     "sha256": "2dd873668fa5468d4fbba298c9543d1e222f0526ef0b6459b1171ddeb3184aac",
+     "width": 1476,
+     "height": 1466
+    },
+    "tint": {
+     "file": "data/rasters/surface_classes_v3/tint_6ee94fdb28f9d290.png",
+     "sha256": "6ee94fdb28f9d2906d79b9622336630e9b2d833493605797be1f7a08b08362a2",
+     "width": 738,
+     "height": 734
+    }
+   },
+   "tint_unsmoothed_preview": {
+    "file": "data/rasters/surface_classes_v3/preview_tint_unsmoothed_422ff5fdcd7634d1.png",
+    "sha256": "422ff5fdcd7634d19788497d8ae0e5ecfc3bf7c880b943533fbcf5220840a265",
+    "width": 738,
+    "height": 734
+   },
+   "segmentation": {
+    "policy": "OSM-first: one category per OSM polygon; imagery/NIR only blends related family variants inside it (weights sigma 4 m inside polygons, 1.2 px elsewhere, never across polygon/road edges)",
+    "osm_polygons": 8,
+    "polygon_pixel_fraction": 0.0797,
+    "families": {
+     "grass": [
+      "grass",
+      "dry_grass",
+      "pasture"
+     ],
+     "dry_grass": [
+      "dry_grass",
+      "grass",
+      "soil"
+     ],
+     "pasture": [
+      "pasture",
+      "grass",
+      "dry_grass"
+     ],
+     "forest_floor": [
+      "forest_floor"
+     ],
+     "soil": [
+      "soil",
+      "crop_bare",
+      "gravel"
+     ],
+     "sand": [
+      "sand",
+      "gravel"
+     ],
+     "rock": [
+      "rock",
+      "gravel"
+     ],
+     "snow_ice": [
+      "snow_ice"
+     ],
+     "gravel": [
+      "gravel",
+      "sand",
+      "soil"
+     ],
+     "asphalt": [
+      "asphalt",
+      "concrete"
+     ],
+     "concrete": [
+      "concrete",
+      "paving"
+     ],
+     "paving": [
+      "paving",
+      "concrete"
+     ],
+     "mud_wetland": [
+      "mud_wetland",
+      "grass"
+     ],
+     "crop_green": [
+      "crop_green",
+      "crop_bare"
+     ],
+     "crop_bare": [
+      "crop_bare",
+      "crop_green"
+     ],
+     "special": [
+      "special"
+     ]
+    }
+   },
+   "tint_model": {
+    "resolution_m": [
+     1.999,
+     1.997
+    ],
+    "unmapped_lowpass_sigma_m": 2.0,
+    "polygon_model": "managed categories (grass, pasture, crops, special, paved, sand/gravel/soil): clean polygon mean x (15 m edge-aware low frequency / mean)^0.5; natural categories (forest, rock, scrub, wetland, snow): edge-aware 2 m low-pass bounded by the polygon",
+    "edges": "OSM polygons and roads (and class regions where unmapped); no colour crosses an edge",
+    "transients": "shadow, vehicle, glint, cloud, building lean + cast-shadow buffer (2 m + 0.6 x height, <= 12 m) + relative-darkness shadows, water: removed and filled from the same segment"
+   },
+   "grid": {
+    "width": 1476,
+    "height": 1466,
+    "spacing_m": [
+     0.99948,
+     0.99973
+    ],
+    "tint_spacing_m": [
+     1.999,
+     1.9967
+    ]
+   },
+   "biome": {
+    "id": "tropical_rainforest",
+    "confidence": 1.0,
+    "scores": {
+     "tropical_rainforest": 4.5
+    },
+    "reasons": [
+     "Koppen-Geiger Am -> tropical_rainforest (+3)",
+     "tropical tree cover 64% (+1.5)"
+    ],
+    "aridity": "humid",
+    "koppen": "Am",
+    "treeline_m": 3900,
+    "elevation_m": 1176
+   },
+   "volcanic": false,
+   "volcanic_evidence": [
+    "exposed rock+gravel 0% (needs >= 25% with clean rock pixels)"
+   ],
+   "class_fractions": {
+    "grass": 0.27589,
+    "dry_grass": 0.01899,
+    "forest_floor": 0.57572,
+    "soil": 0.00838,
+    "sand": 0.00011,
+    "rock": 0.0001,
+    "snow_ice": 0.0,
+    "gravel": 0.0,
+    "asphalt": 0.02014,
+    "concrete": 0.0201,
+    "paving": 0.0,
+    "mud_wetland": 0.0,
+    "crop_green": 0.0005,
+    "crop_bare": 0.0,
+    "pasture": 0.0,
+    "special": 0.08006
+   },
+   "dominant_classes": [
+    "forest_floor",
+    "grass",
+    "special",
+    "asphalt"
+   ],
+   "land_fraction": 0.98923,
+   "tint_calibration": {
+    "grass": {
+     "clean_pixels": 586023,
+     "observed_median_linear_y": 0.0784,
+     "target_albedo": 0.17,
+     "gain": 2.1696,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "dry_grass": {
+     "clean_pixels": 39090,
+     "observed_median_linear_y": 0.1101,
+     "target_albedo": 0.25,
+     "gain": 2.2714,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "forest_floor": {
+     "clean_pixels": 1208600,
+     "observed_median_linear_y": 0.043,
+     "target_albedo": 0.1,
+     "gain": 2.3234,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "soil": {
+     "clean_pixels": 16208,
+     "observed_median_linear_y": 0.1902,
+     "target_albedo": 0.185,
+     "gain": 0.9728,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "sand": {
+     "clean_pixels": 232,
+     "observed_median_linear_y": 0.2877,
+     "target_albedo": 0.3173,
+     "gain": 1.103,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "rock": {
+     "clean_pixels": 207,
+     "observed_median_linear_y": 0.2544,
+     "target_albedo": 0.2202,
+     "gain": 0.8656,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "asphalt": {
+     "clean_pixels": 38026,
+     "observed_median_linear_y": 0.0971,
+     "target_albedo": 0.08,
+     "gain": 0.8237,
+     "evidence": "clean_class_pixels",
+     "hue": "30% imagery, 70% neutral (sub-resolution mapped surface)"
+    },
+    "concrete": {
+     "clean_pixels": 37344,
+     "observed_median_linear_y": 0.1548,
+     "target_albedo": 0.3,
+     "gain": 1.9383,
+     "evidence": "clean_class_pixels",
+     "hue": "30% imagery, 70% neutral (sub-resolution mapped surface)"
+    },
+    "crop_green": {
+     "clean_pixels": 1080,
+     "observed_median_linear_y": 0.0726,
+     "target_albedo": 0.18,
+     "gain": 2.4778,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    },
+    "special": {
+     "clean_pixels": 171036,
+     "observed_median_linear_y": 0.0803,
+     "target_albedo": 0.1109,
+     "gain": 1.3813,
+     "evidence": "clean_class_pixels",
+     "hue": "imagery"
+    }
+   },
+   "landuse": {
+    "pixel_fractions": {
+     "crop": 0.0005,
+     "pasture": 0.0,
+     "special": 0.0795
+    },
+    "special_candidates_m2": {
+     "paddy": 171800
+    },
+    "crop_types": {
+     "rice": 6
+    },
+    "sources": [
+     "OSM landuse/crop/leisure tags (ODbL)"
+    ],
+    "row_sources": "explicit cropland only (OSM farmland/crop, CDL); WorldCover-only cropland, prairie and pasture get no rows",
+    "special_use": "paddy",
+    "special_fallback": "crop_green",
+    "seasonal_state": {
+     "scene_month": 10,
+     "month_source": "urban_paving_preparation.utc",
+     "hemisphere": "north",
+     "expected_crop_state": "green",
+     "rule": "tropical: multiple/seasonal cycles; imagery state preferred"
+    },
+    "aux": {
+     "fields": 51,
+     "mean_row_strength": 0.448
+    }
+   },
+   "transient_fractions": {
+    "shadow": 0.00014,
+    "vehicle": 0.0,
+    "glint": 1e-05
+   },
+   "clean_pixel_fraction": 0.9695,
+   "timing": {
+    "load_scene_s": 0.1,
+    "inputs_s": 0.82,
+    "osm_rasterize_s": 0.43,
+    "features_biome_s": 0.21,
+    "classify_s": 2.05,
+    "tint_s": 2.71,
+    "aux_s": 0.22,
+    "write_rasters_s": 0.31,
+    "material_binding": "bound via tools/bind_surface_classes_v3.bind_spec",
+    "write_scene_s": 0.14,
+    "total_s": 7.07
+   },
+   "inputs_used": {
+    "imagery": {
+     "file": "data/rasters/global_48f6456b116c4d4d.png",
+     "native_resolution_m": 9.965,
+     "size": [
+      151,
+      150
+     ],
+     "provider": "Copernicus Sentinel-2 L2A TCI via Earth Search/AWS"
+    },
+    "worldcover": {
+     "file": "data/rasters/worldcover_ba7b9a809c238585.png"
+    },
+    "koppen_geiger": {
+     "file": "data/ecology/d7db48ec8aa800ee3d41.json",
+     "sampling": "native_cell"
+    },
+    "canopy_height": {
+     "tiles": [
+      "data/ecology/canopy_f2654df43b0006f8af8f.npz"
+     ],
+     "resolution_m": [
+      1.1426285335277,
+      1.1426285335276525
+     ]
+    },
+    "priors": {
+     "ground_mask": "data/rasters/surface_mask_7c53eac11e826b88.png",
+     "natural_surfaces": "data/rasters/natural_surfaces_63568312f8b5aa1a9992.png",
+     "forest_floor": "data/rasters/forest_floor_923f4a5c3e64eb21.png",
+     "urban_paving": "data/urban_paving/fc49c3cc8dfa4e2fbd5f5402d128400b/core/urban_paving_b9c59525d303e4aebb23.png"
+    },
+    "terrain": {
+     "dem_nodes": [
+      51,
+      50
+     ],
+     "max_slope_deg": 46.8
+    },
+    "osm": {
+     "osm_family_polygons": 8,
+     "osm_landuse_polygons": 8,
+     "osm_water_polygons": 5,
+     "road_centrelines": 4,
+     "road_mesh_triangles": 16607,
+     "sidewalk_mesh_triangles": 12761,
+     "buildings": 213
+    }
+   },
+   "inputs_missing": [
+    "nir (RGB ExG/VARI fallback)"
+   ],
+   "limits": [
+    "Imagery native 10.0 m upsampled to 1.00 m: class edges follow 10 m source pixels, no vehicle/row-scale evidence",
+    "0.0% of pixels look like cloud/unsupported snow (bright white without WorldCover-snow, SCL-snow prior or fine-imagery elevation support); treated as transient and filled",
+    "0.0% of pixels removed from tint evidence as relative cast shadow",
+    "Rule-based classifier (no learned model): dry_grass vs soil vs sand from RGB alone is ambiguous where NIR is absent",
+    "Ground under tree canopy is inferred forest_floor (imagery sees canopy, not ground)",
+    "Hard argmax labels with ~1-2 px soft edges; genuine sub-pixel mixtures (sparse grass on soil) are not represented",
+    "Tint calibration assumes sRGB-decoded imagery DN is proportional to albedo within a class; targets are plausible priors, not measurements",
+    "Crop state is the imagery-observed state; expected_crop_state for the scene date is recorded for material-side retiming",
+    "Row direction from per-field structure tensor; meaningful only where imagery resolves tillage/row texture (<~1 m)"
+   ]
+  }
+ },
+ "contact_sheet": "reports/screenshots/progress/surface_classes_v3_benchmark.png"
+}

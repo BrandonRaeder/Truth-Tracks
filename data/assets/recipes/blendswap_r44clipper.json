@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_R44Clipper",
+  "title": "Robinson R44 \"Clipper\" (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/legacy_migration_5adb8e4df6c4cef13f79/derived.blend",
+    "sha256": "2a079b9293fc5b1744bc7b047456a47d55279b1507e5166d6be801520ae13f4d"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/extracted/Clipper/clipper.blend",
+    "bytes": 6166032,
+    "archive_entry": "Clipper/clipper.blend",
+    "sha256": "5adb8e4df6c4cef13f798891ea25215bf7a45bfcdd0dfa04ba32c902f25a0a76"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/67809",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "eb643df187f531e9c1fb2f5b691c3cc18037ba51ad57855f7e1fae561ad4be2f"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/extracted/Clipper/Read-Me.txt",
+        "sha256": "76f916684b61fbe455c82eb42fa56425f34908c6c2c00d1d91568cc753fbec15"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_r44clipper.json",
+        "sha256": "2b5fdf41008f094f50b9687468aa41dec0326e785f1c5fe6ab760285ae99409f"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 10.0584,
+      "length": 8.966199999999999,
+      "height": 3.2765999999999997
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44_poh_1_cf172d7bf5.pdf ; section1 p1-3 and p1-4. Canonical main blades across fuselage; independent 353-inch nose-to-tail-rotor envelope and 129-inch height. Family geometry, no engine subtype claim."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "derive",
+        "echappe",
+        "flotteurs",
+        "fuselage",
+        "greenlight",
+        "interieur",
+        "intporteAD",
+        "intporteAG",
+        "intporteBD",
+        "intporteBG",
+        "inttour",
+        "intvitreAD",
+        "intvitreAG",
+        "intvitreBD",
+        "intvitreBG",
+        "intvitres",
+        "lights",
+        "pate",
+        "patins",
+        "planchet",
+        "porteAD",
+        "porteAG",
+        "porteBD",
+        "porteBG",
+        "protection",
+        "redlight",
+        "rotor1",
+        "rotor5",
+        "rotortail",
+        "rotortail1",
+        "seat",
+        "seat.001",
+        "seat.002",
+        "seat.003",
+        "supportlampe",
+        "trous_1",
+        "verrelampe",
+        "vitreAD",
+        "vitreAG",
+        "vitreBD",
+        "vitreBG",
+        "vitres"
+      ]
+    },
+    {
+      "role": "MainRotor",
+      "motion": "rotor",
+      "objects": [
+        "blade1",
+        "blade1.001",
+        "blade2",
+        "blade2.001",
+        "blade3",
+        "blade3.001",
+        "blade4",
+        "blade4.001",
+        "axe",
+        "axe.001",
+        "axe1",
+        "axe1.001",
+        "axe2",
+        "axe2.001",
+        "rotor0",
+        "rotor2",
+        "rotor3",
+        "rotor4",
+        "rotor6",
+        "rotor7",
+        "rotor8",
+        "rotor9",
+        "rotor10"
+      ],
+      "pivot_source": [
+        -2.218,
+        0,
+        1.608
+      ],
+      "axis_flu": [
+        0,
+        0,
+        1
+      ],
+      "pivot_basis": "Source shaft and mirrored hub center; +Z is counterclockwise viewed from above. Constant 102-percent governed RPM prior."
+    },
+    {
+      "role": "TailRotor",
+      "motion": "rotor",
+      "objects": [
+        "blade",
+        "blade.001",
+        "rotortail2"
+      ],
+      "pivot_source": [
+        3.609,
+        -0.36135,
+        0.394974
+      ],
+      "axis_flu": [
+        0,
+        1,
+        0
+      ],
+      "pivot_basis": "Tail shaft axis/source blade center; ratio from manufacturer gearbox. Rotation sign is a visual configuration assumption pending authoritative direction diagram."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_2": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_3": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_7": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/legacy_migration_5adb8e4df6c4cef13f79/Textures/77c54772e71780af0c7e.png",
+        "sha256": "77c54772e71780af0c7ecd352e6910345367976e9815d0b34c46bc800e1f355e"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_14": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/legacy_migration_5adb8e4df6c4cef13f79/Textures/77c54772e71780af0c7e.png",
+        "sha256": "77c54772e71780af0c7ecd352e6910345367976e9815d0b34c46bc800e1f355e"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_17": {
+      "base_color": [
+        0.20000000298023224,
+        1.0,
+        0.20000000298023224
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_18": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_19": {
+      "base_color": [
+        0.547091007232666,
+        0.5656239986419678,
+        0.5959810018539429
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_21": {
+      "base_color": [
+        1.0,
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_22": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "echappe": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed skids and Clipper floats retained. Main/tail rotor assemblies move independently. Canonical blade pose and documented blade dimension repair authored before preparation.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Ho229",
+  "title": "Horten Ho IX (Gotha Go 229) (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_Ho229/cruise.blend",
+    "sha256": "d0e3cd3ae7e690b5f54eda229fa3ebc31971b2fcd19df8c9d369e6ca26202f23"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/extracted/Horten-Ho-IX/ho-ix-complet.blend",
+    "bytes": 5925568,
+    "archive_entry": "Horten-Ho-IX/ho-ix-complet.blend",
+    "sha256": "e04580d1bbdbc7998ad40f86cac68b9fd90502771d18f6c64d79bff05a952e7b"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66425",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "2fd6b51471d26afef00e81f59d01e6915e1ebc13250e955722c7a1b14259986a"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/extracted/Horten-Ho-IX/Read-Me.txt",
+        "sha256": "1d75ea62432696847bf04021e83d86e8ff0ae60455721ddf9f8d489345bf3421"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_ho229.json",
+        "sha256": "6528cecd8478b8204405cc972759acb1ee3f1783efa307779403dca6d2bb57e0"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 16.8,
+      "length": 7.47
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://airandspace.si.edu/collection-objects/horten-ho-229-v3/nasm_A19600324000 ; Museum V3 dimensions provide family span/length reference; source subtype and height not established. Museum V3 never flew; experimental motion is not a historically verified flight envelope."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "antennes",
+        "avantvitres",
+        "boutsmoteurs",
+        "cadre",
+        "cadrecanope",
+        "canope",
+        "fuselage",
+        "guns",
+        "heliceD1",
+        "heliceD2",
+        "heliceG1",
+        "heliceG2",
+        "pito",
+        "sortiesmoteurs",
+        "spoilerDB",
+        "spoilerDH",
+        "spoilerGB",
+        "spoilerGH",
+        "trous",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2",
+        "TT_ClosedGearBay_4",
+        "TT_ClosedGearBay_5",
+        "TT_ClosedGearBay_6"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/legacy_migration_e04580d1bbdbc7998ad4/Textures/6c69116cb5fe47954d1a.png",
+        "sha256": "6c69116cb5fe47954d1ac018f93f5dce69093539f5115df585c69cc777bc8a39"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_1": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/legacy_migration_e04580d1bbdbc7998ad4/Textures/6c69116cb5fe47954d1a.png",
+        "sha256": "6c69116cb5fe47954d1ac018f93f5dce69093539f5115df585c69cc777bc8a39"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_2": {
+      "base_color": [
+        0.547091007232666,
+        0.5656239986419678,
+        0.5959810018539429
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.3,
+        0.45,
+        0.47
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "guns": "TT_Original_DarkMetal",
+    "heliceD1": "TT_Original_DarkMetal",
+    "heliceD2": "TT_Original_DarkMetal",
+    "heliceG1": "TT_Original_DarkMetal",
+    "heliceG2": "TT_Original_DarkMetal",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static retracted tricycle gear; three source gear bay rims closed with original panels. Turbine meshes remain static inside engine ducts, as distant external jet depiction. No historical performance, takeoff/landing or supersonic acceptance.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/adef053730e23762e83b/legacy_migration_e04580d1bbdbc7998ad4/derived.blend",
+      "sha256": "8791a10f42764e204f7dd30dc4b246efa55744a071819791bc9ecf1f875842d3"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.0029484140833476,
+      "bounds_flu_m": [
+        [
+          -3.73919821410373,
+          -8.4,
+          -1.3286844927976025
+        ],
+        [
+          3.73919821410373,
+          8.4,
+          1.3286844927976025
+        ]
+      ],
+      "dimensions_flu_m": [
+        7.47839642820746,
+        16.8,
+        2.657368985595205
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.0011240198403560918
+      },
+      "dimension_basis": "https://airandspace.si.edu/collection-objects/horten-ho-229-v3/nasm_A19600324000 ; Museum V3 dimensions provide family span/length reference; source subtype and height not established. Museum V3 never flew; experimental motion is not a historically verified flight envelope.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/fixed_wing_bays.json",
+      "sha256": "49b19dfcd042b6586ec90b2df612707f6bed290a130967c7de00e2acfc787106"
+    },
+    "removed_objects": [
+      "axeA",
+      "axeAB",
+      "axeD",
+      "axeDB",
+      "axeG",
+      "axeGB",
+      "roueA",
+      "roueD",
+      "roueG",
+      "porteA",
+      "porteAD",
+      "porteAG",
+      "porteD1",
+      "porteD2",
+      "porteD3",
+      "porteG1",
+      "porteG2",
+      "porteG3"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_4",
+        "source_group": 4,
+        "vertices": 21,
+        "triangles": 19,
+        "bounds": [
+          [
+            0.5083339810371399,
+            -1.6010370254516602,
+            0.07614099979400635
+          ],
+          [
+            1.3518520593643188,
+            -0.12180700153112411,
+            0.5462949872016907
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_5",
+        "source_group": 5,
+        "vertices": 21,
+        "triangles": 19,
+        "bounds": [
+          [
+            0.5083339810371399,
+            0.12180700153112411,
+            0.07614099979400635
+          ],
+          [
+            1.3518520593643188,
+            1.6010370254516602,
+            0.5462949872016907
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_6",
+        "source_group": 6,
+        "vertices": 18,
+        "triangles": 16,
+        "bounds": [
+          [
+            -2.8772640228271484,
+            -0.25208601355552673,
+            -0.03650498390197754
+          ],
+          [
+            -0.8772630095481873,
+            0.25277599692344666,
+            0.9278960227966309
+          ]
+        ]
+      }
+    ],
+    "configuration_source": {
+      "file": "data/assets/fixed_wing_cruise_config.json",
+      "sha256": "67517e69cc31df0ec4e13692931a8ebf086f97659e5d3420bcdb0447b44fdbfb"
+    }
+  }
+}

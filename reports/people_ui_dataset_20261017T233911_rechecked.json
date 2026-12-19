@@ -1,0 +1,2097 @@
+{
+  "case": {
+    "name": "dataset",
+    "count": 6,
+    "seed": 73,
+    "low": 1.55,
+    "high": 1.9,
+    "radius": 250,
+    "duration": 12
+  },
+  "command": [
+    "C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor.exe",
+    "TruthTracks.uproject",
+    "/Game/Maps/TruthTracks",
+    "-game",
+    "-windowed",
+    "-ResX=960",
+    "-ResY=600",
+    "-unattended",
+    "-nosplash",
+    "-nosound",
+    "-TTDatasetTest",
+    "-TTView=7",
+    "-TTCount=0",
+    "-TTDuration=12",
+    "-TTImageWidth=1280",
+    "-TTImageHeight=720",
+    "-TTImageFPS=24",
+    "-TTTemporalSamples=8",
+    "-TTExposureS=0.020833333333333332",
+    "-TTScene=data/scenes/demo_konza.json",
+    "-noxgeshadercompile",
+    "-TTUtc=2026-06-21T19:00:00Z",
+    "-TTISO=50.0",
+    "-TTAperture=11.0",
+    "-TTFocalMm=28",
+    "-TTFocusM=18.006614374068896",
+    "-TTTreeRootAudit",
+    "-TTCameraPath=Saved/Diagnostics/scene_people_camera_export_20261017T231908_443094/camera.json",
+    "-TTStaticWater",
+    "-TTAircraftPaint=Source",
+    "-TTCloudPreset=1",
+    "-TTCloudQuality=1",
+    "-abslog=Saved/Logs/people_ui_dataset_20261017T233911.log",
+    "-TTScenePeopleUIAudit",
+    "-TTUiPeopleCount=6",
+    "-TTUiPeopleSeed=73",
+    "-TTUiPeopleMinHeight=1.55",
+    "-TTUiPeopleMaxHeight=1.9",
+    "-TTUiPeopleRadius=250"
+  ],
+  "log": "Saved\\Logs\\people_ui_dataset_20261017T233911.log",
+  "passed": true,
+  "process_id": 31572,
+  "exit_code": 0,
+  "runs": [
+    "Saved\\Runs\\20261017T233945_E26DD868"
+  ],
+  "native_ui_audit": {
+    "file": "Saved\\Diagnostics\\scene_people_ui_8B1411514A7F04E0B0A480BAB04819FC.json",
+    "sha256": "0e1040845be52b6806da68a83b0c16d69fedec2da474c28734465b15ba15d53e"
+  },
+  "audit": {
+    "requested_count": 6,
+    "requested_seed": 73,
+    "requested_min_height_m": 1.55,
+    "requested_max_height_m": 1.9,
+    "requested_radius_m": 250,
+    "requested_duration_s": 12,
+    "actual_terrain_mode": "runtime",
+    "passed": true,
+    "phase": "native_people_loaded",
+    "checks": [
+      {
+        "check": "unattended_actual_panel_zero_other_targets_and_explicit_mode",
+        "passed": true
+      },
+      {
+        "check": "strict_requested_options",
+        "passed": true
+      },
+      {
+        "check": "count_zero_skips_worker_and_disabled_settings",
+        "passed": true
+      },
+      {
+        "check": "inverted_height_range_refuses_without_worker",
+        "passed": true
+      },
+      {
+        "check": "valid_requested_controls_have_nonempty_key",
+        "passed": true
+      },
+      {
+        "check": "mode_seed_duration_scene_changes_invalidate_keys",
+        "passed": true
+      },
+      {
+        "check": "generic_scene_invalidation_clears_clip_and_pending_adoption",
+        "passed": true
+      }
+    ],
+    "requested_demo": false,
+    "scope": "Actual native Slate controls and request-key invalidation before asynchronous scene-people preparation. Native loaded counts and worker adoption are appended; actual Dataset pixels/bones/tracks require the separate native run checker.",
+    "worker_status": {
+      "phase": "complete",
+      "passed": true,
+      "message": "People prepared. Checking normal-human asset and starting the requested mode.",
+      "request": {
+        "request_key": "45c0c01187327c05b7d02dcb8fc114b54c4197ff0e904051b9403af9e588380d",
+        "scene_sha256": "648d99693b53c211c6aef5f21d18741fa6ea919ee950fc722fb4c1d1cd19080a",
+        "count": 6,
+        "seed": 73,
+        "duration_s": 12,
+        "sample_hz": 60,
+        "terrain_mode": "runtime",
+        "surface": "auto",
+        "placement_radius_m": 250,
+        "stature_range_m": [
+          1.55,
+          1.9
+        ]
+      },
+      "clip_file": "Saved/PeopleClips/BA036DB84B6647AEF150F793DB9E1401/clip/human_clip.json",
+      "clip_sha256": "e31c979dd2b73709a477148611c7fbddeac6c3ee44e44d5495e422b5407539ea",
+      "preparation_report": "Saved/PeopleClips/BA036DB84B6647AEF150F793DB9E1401/clip/preparation_report.json",
+      "worker_sha256": "cb99843210e561fd328b601aef6c43428aa9bb83f8c10cda95577a6bc3880ce7"
+    },
+    "actual_count": 6,
+    "actual_min_height_m": 1.5599719974402368,
+    "actual_max_height_m": 1.8532061952008516,
+    "actual_recording": true,
+    "actual_clip_sha256": "e31c979dd2b73709a477148611c7fbddeac6c3ee44e44d5495e422b5407539ea"
+  },
+  "render_resource_warnings": [],
+  "render_material_warnings": [],
+  "image_dataset_audit": {
+    "passed": true,
+    "run": "Saved\\Runs\\20261017T233945_E26DD868",
+    "frames": 288,
+    "samples": 2304,
+    "resolution": [
+      1280,
+      720
+    ],
+    "vessel_wakes": {
+      "applicable": true,
+      "passed": true,
+      "enabled": true,
+      "sources": 0,
+      "materials": 1,
+      "material_kinds": [
+        "runtime"
+      ],
+      "spectral_composition": false,
+      "sample_rows": 2304,
+      "maximum_uniform_rounding_error": 0,
+      "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+    },
+    "clouds": {
+      "applicable": true,
+      "passed": true,
+      "preset": 1,
+      "shutter_samples": 2304,
+      "texture_bindings": 2,
+      "phase_vectors": 3,
+      "maximum_wrapped_float_phase_error": 4.99711383383783e-13,
+      "configured_direct_cloud_trace": true,
+      "renderer_ownership": {
+        "applicable": true,
+        "passed": true,
+        "job_cvars": 4,
+        "outer_cvars": 4,
+        "external_changes_preserved": 0,
+        "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+      },
+      "sky_ambient_occlusion": {
+        "applicable": true,
+        "passed": true,
+        "enabled": true,
+        "skylights": 1,
+        "scope": "Actual registered skylight/CVar settings and per-shutter native checks; GPU shadow/ambient radiometry remains separate."
+      },
+      "scope": "Preserved material/noise bindings, altitude shell, renderer history controls and native per-shutter phase/scalar/texture/light readbacks. Independent geographic wind-phase reconstruction; no claim of measured clouds, calibrated radiometry or identical GPU images."
+    },
+    "storm_effects": {
+      "applicable": false,
+      "enabled": false
+    },
+    "sea_spray": {
+      "applicable": false,
+      "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+    },
+    "fleet_history_reuse": {
+      "applicable": false
+    },
+    "target_pose_validation_applicable": false,
+    "target_pose_samples": 0,
+    "separate_human_rider_audit": {
+      "schema_version": 1,
+      "passed": true,
+      "run": "$TT_WORK_ROOT\\Saved\\Runs\\20261017T233945_E26DD868",
+      "native_log": "Saved\\Logs\\people_ui_dataset_20261017T233911.log",
+      "native_log_sha256": "c24af0d3e0d30e157ab9014c8279e438f88459a84e9043a1d8bfec8b80c7f35a",
+      "bindings": {
+        "manifest.json": "2280cfdce72f8ff9a01fd2ce6d03806146dfd111878eedfb6357864ffa364ae1",
+        "human_motion.json": "e31c979dd2b73709a477148611c7fbddeac6c3ee44e44d5495e422b5407539ea",
+        "human_geometry.json": "69b45062f40b4365ea4711ed89e9f94639553f0ce15434b2bbe1ba92d4a699ba",
+        "human_skeletal_import.json": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd",
+        "human_poses.jsonl": "3d3af0ecbe2577b19693ec8c2e2a6200c4f0f13dd20647c10e45f6ee5a89dd5d",
+        "tracks.csv": "0779bdc59d38a9d1e07754d732cf5d03edc3fc0e698a58d842fbee68f61b917e"
+      },
+      "scene_sha256": "648d99693b53c211c6aef5f21d18741fa6ea919ee950fc722fb4c1d1cd19080a",
+      "prepared_clip_check": {
+        "passed": true,
+        "actors": 6,
+        "frames": 721,
+        "duration_s": 12.0,
+        "sample_hz": 60,
+        "maximum_limb_length_error_m": 2.5590640717609858e-14,
+        "maximum_consecutive_stance_glide_m": 0.0,
+        "current_source_drift": [],
+        "scope": "Exact preserved clip clock, bounded provenance paths/hashes, independent Euclidean limb lengths and consecutive stance stability. No native/GPU/shutter interpolation, obstacle or biomechanical validation."
+      },
+      "current_asset_and_source_drift": [],
+      "current_asset_identity_matches": true,
+      "native_skin_audit": {
+        "native_skin_samples": 13824,
+        "maximum_shutter_clock_rounding_error_s": 4.791669283576994e-10,
+        "maximum_native_bone_head_error_m": 6.55845956401e-14,
+        "maximum_native_reference_error_m": 3.36e-07,
+        "native_ready_actors": 6
+      },
+      "independent_export_audit": {
+        "joint_pose_rows": 2160,
+        "main_track_rows": 2160,
+        "maximum_exported_joint_error_m": 0.0,
+        "maximum_pelvis_track_rounding_error_m": 8.063694421389313e-07,
+        "maximum_velocity_track_rounding_error_mps": 7.498451412806112e-07
+      },
+      "image_file_count": 288,
+      "image_endpoint_sha256": {
+        "000000.png": "945fd265834526130e766fec4a16b6348fc2ce98d1221dd1a4d80b4595b0e42b",
+        "000287.png": "797917124997162f835d139f6a526de0e96eaa2cd43402f71aa10016c2f84b63"
+      },
+      "scope": "Preserved scene/clip/geometry/import proof, declared current package/source identities and complete ordered native bone-head aggregate markers. Joint and main tracks independently evaluated from120Hz input. Aggregate logs do not expose individual actual bone positions; no GPU skin weights/silhouette/shoe-ground/occlusion or natural-motion acceptance is claimed."
+    },
+    "maximum_intrinsics_error_px": 0.00019162181251886068,
+    "maximum_camera_origin_error_m": 7.349499250872954e-10,
+    "maximum_engine_sequence_time_difference_s": 3.1300029235126203e-10,
+    "moving_camera": true,
+    "maximum_camera_extrinsics_error": 5.2951563951353364e-06,
+    "camera_precision": {
+      "origin_error_m": 7.349499250872954e-10,
+      "rotation_max_abs_error": 2.5237521017462683e-08,
+      "rotation_max_abs_limit": 2.5238461651245965e-08,
+      "rotation_unit_float32_ulps": 0.2117076707072556,
+      "native_path_nlerp_branch": 1.0,
+      "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+      "float_pi_model_max_abs_error": 4.007905118896815e-13,
+      "renderer_model_rounding_max_abs_limit": 7.274154514027801e-13,
+      "view_translation_consistency_error_m": 6.155609355573688e-10,
+      "view_translation_consistency_limit_m": 8.300950741999061e-10,
+      "translation_max_abs_error_m": 5.2951563951353364e-06,
+      "translation_max_abs_limit_m": 5.296588721318144e-06,
+      "orthogonality_max_abs_error": 7.993605777301127e-13
+    },
+    "maximum_articulation_position_error_m": 0,
+    "maximum_articulation_orientation_error_rad": 0,
+    "maximum_articulation_attachment_error_m": 0,
+    "maximum_render_pose_vs_30hz_reference_error_m": 0,
+    "maximum_orientation_reference_error_rad": 0,
+    "maximum_fleet_render_pose_error_m": 0,
+    "maximum_fleet_render_orientation_error_rad": 0,
+    "frame_pixel_statistics": [
+      {
+        "mean": 117.08537543402778,
+        "std": 59.693864763512146,
+        "bytes": 1587821
+      },
+      {
+        "mean": 117.22746166087963,
+        "std": 59.585511113033135,
+        "bytes": 1586488
+      },
+      {
+        "mean": 117.22856517650463,
+        "std": 59.585993549200715,
+        "bytes": 1586005
+      },
+      {
+        "mean": 117.5585763888889,
+        "std": 59.384482154148536,
+        "bytes": 1589378
+      },
+      {
+        "mean": 117.55041268807871,
+        "std": 59.39039186288345,
+        "bytes": 1589136
+      },
+      {
+        "mean": 117.53910879629629,
+        "std": 59.4014669605923,
+        "bytes": 1588522
+      },
+      {
+        "mean": 117.539638671875,
+        "std": 59.399090592437204,
+        "bytes": 1588922
+      },
+      {
+        "mean": 117.53381040219908,
+        "std": 59.40505774710234,
+        "bytes": 1589290
+      },
+      {
+        "mean": 117.83453378182871,
+        "std": 59.22593481452701,
+        "bytes": 1590074
+      },
+      {
+        "mean": 117.8260669849537,
+        "std": 59.23201634649783,
+        "bytes": 1590293
+      },
+      {
+        "mean": 117.81434353298611,
+        "std": 59.24477813180099,
+        "bytes": 1589061
+      },
+      {
+        "mean": 117.83157732928241,
+        "std": 59.22987280761056,
+        "bytes": 1589826
+      },
+      {
+        "mean": 117.85054506655092,
+        "std": 59.21608591888953,
+        "bytes": 1590286
+      },
+      {
+        "mean": 117.85172706886574,
+        "std": 59.213299487920025,
+        "bytes": 1591455
+      },
+      {
+        "mean": 118.14576027199074,
+        "std": 59.04169630705606,
+        "bytes": 1591902
+      },
+      {
+        "mean": 118.17982638888888,
+        "std": 59.02025840136453,
+        "bytes": 1592727
+      },
+      {
+        "mean": 118.18543655960649,
+        "std": 59.01900868667798,
+        "bytes": 1593404
+      },
+      {
+        "mean": 118.18192274305555,
+        "std": 59.021144332639885,
+        "bytes": 1592047
+      },
+      {
+        "mean": 118.40810619212964,
+        "std": 58.88286491415936,
+        "bytes": 1593854
+      },
+      {
+        "mean": 118.51471969039352,
+        "std": 58.82370949550052,
+        "bytes": 1595219
+      },
+      {
+        "mean": 118.52520182291667,
+        "std": 58.81737976416346,
+        "bytes": 1595062
+      },
+      {
+        "mean": 118.50571035879629,
+        "std": 58.83431939758844,
+        "bytes": 1594688
+      },
+      {
+        "mean": 118.50484592013889,
+        "std": 58.82993301804027,
+        "bytes": 1595235
+      },
+      {
+        "mean": 118.82449833622685,
+        "std": 58.64304744978591,
+        "bytes": 1596758
+      },
+      {
+        "mean": 118.82218967013888,
+        "std": 58.64387612268321,
+        "bytes": 1597851
+      },
+      {
+        "mean": 118.82521809895833,
+        "std": 58.64569107047603,
+        "bytes": 1596797
+      },
+      {
+        "mean": 118.82419777199074,
+        "std": 58.64719688295637,
+        "bytes": 1597465
+      },
+      {
+        "mean": 118.81816767939814,
+        "std": 58.65283242055701,
+        "bytes": 1597143
+      },
+      {
+        "mean": 118.80697952835648,
+        "std": 58.66108879041772,
+        "bytes": 1596525
+      },
+      {
+        "mean": 118.78691153067129,
+        "std": 58.67741843778072,
+        "bytes": 1596369
+      },
+      {
+        "mean": 118.79037290219907,
+        "std": 58.67812834997699,
+        "bytes": 1595842
+      },
+      {
+        "mean": 118.78291702835648,
+        "std": 58.674666762851636,
+        "bytes": 1597521
+      },
+      {
+        "mean": 118.78495334201389,
+        "std": 58.67169529378944,
+        "bytes": 1597141
+      },
+      {
+        "mean": 118.78284360532408,
+        "std": 58.677303632578706,
+        "bytes": 1597440
+      },
+      {
+        "mean": 119.10791666666667,
+        "std": 58.48706984532082,
+        "bytes": 1599100
+      },
+      {
+        "mean": 119.3063917824074,
+        "std": 58.369857637440106,
+        "bytes": 1599369
+      },
+      {
+        "mean": 119.43735460069445,
+        "std": 58.29358313210106,
+        "bytes": 1600107
+      },
+      {
+        "mean": 119.45014756944444,
+        "std": 58.285264603128425,
+        "bytes": 1600692
+      },
+      {
+        "mean": 119.45934714988427,
+        "std": 58.28086582865888,
+        "bytes": 1600241
+      },
+      {
+        "mean": 119.46385669849538,
+        "std": 58.27729959502962,
+        "bytes": 1600400
+      },
+      {
+        "mean": 119.46559136284722,
+        "std": 58.27708211875414,
+        "bytes": 1600044
+      },
+      {
+        "mean": 119.46725694444444,
+        "std": 58.279872345687075,
+        "bytes": 1600108
+      },
+      {
+        "mean": 119.49625036168982,
+        "std": 58.27495583108563,
+        "bytes": 1600284
+      },
+      {
+        "mean": 119.48655598958334,
+        "std": 58.28244483647047,
+        "bytes": 1599421
+      },
+      {
+        "mean": 119.48555121527778,
+        "std": 58.28436775123207,
+        "bytes": 1599344
+      },
+      {
+        "mean": 119.57164243344907,
+        "std": 58.23597967895178,
+        "bytes": 1599323
+      },
+      {
+        "mean": 119.81633101851853,
+        "std": 58.095644404783854,
+        "bytes": 1602866
+      },
+      {
+        "mean": 119.81954788773149,
+        "std": 58.09475376649008,
+        "bytes": 1602195
+      },
+      {
+        "mean": 119.81930157696759,
+        "std": 58.09860459816658,
+        "bytes": 1601825
+      },
+      {
+        "mean": 119.8257302517361,
+        "std": 58.09877893908637,
+        "bytes": 1602219
+      },
+      {
+        "mean": 119.81318721064815,
+        "std": 58.10913119451028,
+        "bytes": 1601595
+      },
+      {
+        "mean": 119.80046983506945,
+        "std": 58.11781639945062,
+        "bytes": 1600127
+      },
+      {
+        "mean": 119.78592701099537,
+        "std": 58.128145648135984,
+        "bytes": 1600672
+      },
+      {
+        "mean": 119.8081127025463,
+        "std": 58.11852577454153,
+        "bytes": 1600646
+      },
+      {
+        "mean": 119.80922019675926,
+        "std": 58.119496982127814,
+        "bytes": 1601787
+      },
+      {
+        "mean": 119.807412109375,
+        "std": 58.116989218934194,
+        "bytes": 1601636
+      },
+      {
+        "mean": 119.84349609375,
+        "std": 58.09806853944972,
+        "bytes": 1601206
+      },
+      {
+        "mean": 120.46800383391204,
+        "std": 57.73732052365387,
+        "bytes": 1604575
+      },
+      {
+        "mean": 120.45629087094908,
+        "std": 57.74815762566827,
+        "bytes": 1603548
+      },
+      {
+        "mean": 120.46546187789352,
+        "std": 57.74079421951832,
+        "bytes": 1604607
+      },
+      {
+        "mean": 120.47476960358796,
+        "std": 57.73343790587675,
+        "bytes": 1603831
+      },
+      {
+        "mean": 120.46689163773148,
+        "std": 57.746160997935974,
+        "bytes": 1603950
+      },
+      {
+        "mean": 120.49289098668982,
+        "std": 57.733061095134005,
+        "bytes": 1604079
+      },
+      {
+        "mean": 120.47225224247686,
+        "std": 57.744383467795735,
+        "bytes": 1605333
+      },
+      {
+        "mean": 120.47048611111111,
+        "std": 57.74492864082181,
+        "bytes": 1605179
+      },
+      {
+        "mean": 120.48036313657407,
+        "std": 57.738882920773015,
+        "bytes": 1604738
+      },
+      {
+        "mean": 120.50499927662037,
+        "std": 57.719979041099094,
+        "bytes": 1604966
+      },
+      {
+        "mean": 120.50471317997685,
+        "std": 57.72176502263907,
+        "bytes": 1604242
+      },
+      {
+        "mean": 120.50385127314814,
+        "std": 57.72626741672086,
+        "bytes": 1604597
+      },
+      {
+        "mean": 120.48770146122685,
+        "std": 57.73562944939977,
+        "bytes": 1606342
+      },
+      {
+        "mean": 120.49136537905093,
+        "std": 57.734357010427,
+        "bytes": 1604809
+      },
+      {
+        "mean": 120.49168619791666,
+        "std": 57.74191802795748,
+        "bytes": 1605803
+      },
+      {
+        "mean": 120.48654007523149,
+        "std": 57.754198709444566,
+        "bytes": 1605508
+      },
+      {
+        "mean": 120.48735423900463,
+        "std": 57.75723524660142,
+        "bytes": 1606107
+      },
+      {
+        "mean": 120.48571542245371,
+        "std": 57.758023525982324,
+        "bytes": 1605517
+      },
+      {
+        "mean": 120.48973090277778,
+        "std": 57.762538842513756,
+        "bytes": 1604707
+      },
+      {
+        "mean": 120.48955186631945,
+        "std": 57.763775338755956,
+        "bytes": 1605297
+      },
+      {
+        "mean": 120.51705620659722,
+        "std": 57.74391882439297,
+        "bytes": 1605910
+      },
+      {
+        "mean": 120.49982241030092,
+        "std": 57.7532464487803,
+        "bytes": 1605842
+      },
+      {
+        "mean": 120.50654803240741,
+        "std": 57.74566121096509,
+        "bytes": 1605215
+      },
+      {
+        "mean": 120.50897858796296,
+        "std": 57.74170064571213,
+        "bytes": 1605513
+      },
+      {
+        "mean": 120.52504448784723,
+        "std": 57.73047674168506,
+        "bytes": 1606207
+      },
+      {
+        "mean": 120.51949146412036,
+        "std": 57.734714461128654,
+        "bytes": 1604453
+      },
+      {
+        "mean": 120.52634114583333,
+        "std": 57.73237301266051,
+        "bytes": 1606167
+      },
+      {
+        "mean": 120.52694299768518,
+        "std": 57.73756382451281,
+        "bytes": 1607528
+      },
+      {
+        "mean": 120.74739619502314,
+        "std": 57.60477471284473,
+        "bytes": 1607404
+      },
+      {
+        "mean": 120.87020652488425,
+        "std": 57.53791298722286,
+        "bytes": 1608007
+      },
+      {
+        "mean": 120.86257957175926,
+        "std": 57.545221582157104,
+        "bytes": 1608257
+      },
+      {
+        "mean": 120.93381727430555,
+        "std": 57.504980774340204,
+        "bytes": 1608671
+      },
+      {
+        "mean": 121.18942201967593,
+        "std": 57.358630048648486,
+        "bytes": 1609838
+      },
+      {
+        "mean": 121.19900716145834,
+        "std": 57.342887470411256,
+        "bytes": 1609550
+      },
+      {
+        "mean": 121.18873119212962,
+        "std": 57.351587753135796,
+        "bytes": 1609633
+      },
+      {
+        "mean": 121.1788230613426,
+        "std": 57.35688052341713,
+        "bytes": 1608865
+      },
+      {
+        "mean": 121.17620732060185,
+        "std": 57.3564860455156,
+        "bytes": 1608888
+      },
+      {
+        "mean": 121.17105215567129,
+        "std": 57.368981159980784,
+        "bytes": 1609045
+      },
+      {
+        "mean": 121.16566731770833,
+        "std": 57.367200502079115,
+        "bytes": 1609420
+      },
+      {
+        "mean": 121.15086371527778,
+        "std": 57.381896698335446,
+        "bytes": 1610230
+      },
+      {
+        "mean": 121.14785879629629,
+        "std": 57.38922143594599,
+        "bytes": 1609245
+      },
+      {
+        "mean": 121.1433959056713,
+        "std": 57.39490190725583,
+        "bytes": 1609484
+      },
+      {
+        "mean": 121.13397063078703,
+        "std": 57.39951436008864,
+        "bytes": 1609292
+      },
+      {
+        "mean": 121.14996853298611,
+        "std": 57.385151365009605,
+        "bytes": 1609319
+      },
+      {
+        "mean": 121.14370478877315,
+        "std": 57.39144378799715,
+        "bytes": 1609925
+      },
+      {
+        "mean": 121.17817021122686,
+        "std": 57.36327895418159,
+        "bytes": 1609487
+      },
+      {
+        "mean": 121.1682468894676,
+        "std": 57.36646790430609,
+        "bytes": 1609372
+      },
+      {
+        "mean": 121.17315393518518,
+        "std": 57.3652657655726,
+        "bytes": 1608105
+      },
+      {
+        "mean": 121.18971390335648,
+        "std": 57.34119022466156,
+        "bytes": 1609262
+      },
+      {
+        "mean": 121.19057400173611,
+        "std": 57.33889255510848,
+        "bytes": 1609024
+      },
+      {
+        "mean": 121.15408962673611,
+        "std": 57.36811252289546,
+        "bytes": 1608073
+      },
+      {
+        "mean": 121.14964011863425,
+        "std": 57.37561162333214,
+        "bytes": 1608348
+      },
+      {
+        "mean": 121.1607591869213,
+        "std": 57.370879881513716,
+        "bytes": 1609232
+      },
+      {
+        "mean": 121.15246057581018,
+        "std": 57.37812282638841,
+        "bytes": 1608599
+      },
+      {
+        "mean": 121.15318250868056,
+        "std": 57.37338423807505,
+        "bytes": 1608326
+      },
+      {
+        "mean": 121.15837022569444,
+        "std": 57.372435641324394,
+        "bytes": 1607739
+      },
+      {
+        "mean": 121.18209092881945,
+        "std": 57.359188487898656,
+        "bytes": 1608819
+      },
+      {
+        "mean": 121.16343713831019,
+        "std": 57.36832893144867,
+        "bytes": 1607738
+      },
+      {
+        "mean": 121.16145182291666,
+        "std": 57.369536212084405,
+        "bytes": 1608255
+      },
+      {
+        "mean": 121.14237630208333,
+        "std": 57.38313050317078,
+        "bytes": 1608015
+      },
+      {
+        "mean": 121.13500578703703,
+        "std": 57.384246704305255,
+        "bytes": 1608549
+      },
+      {
+        "mean": 121.11732241030093,
+        "std": 57.394458123957115,
+        "bytes": 1608829
+      },
+      {
+        "mean": 121.12445059317129,
+        "std": 57.39247676183969,
+        "bytes": 1608310
+      },
+      {
+        "mean": 121.11561631944444,
+        "std": 57.402968459473165,
+        "bytes": 1607984
+      },
+      {
+        "mean": 121.11802553530093,
+        "std": 57.40356013748095,
+        "bytes": 1607784
+      },
+      {
+        "mean": 121.11221788194445,
+        "std": 57.40505324994006,
+        "bytes": 1607178
+      },
+      {
+        "mean": 121.08411277488426,
+        "std": 57.42650656917585,
+        "bytes": 1607567
+      },
+      {
+        "mean": 121.09788230613425,
+        "std": 57.41658192599054,
+        "bytes": 1607919
+      },
+      {
+        "mean": 121.07474971064815,
+        "std": 57.43206229432221,
+        "bytes": 1607430
+      },
+      {
+        "mean": 121.07330005787037,
+        "std": 57.43441286025891,
+        "bytes": 1608437
+      },
+      {
+        "mean": 121.09285698784723,
+        "std": 57.42382045939911,
+        "bytes": 1608724
+      },
+      {
+        "mean": 121.11214048032407,
+        "std": 57.408176705393394,
+        "bytes": 1609191
+      },
+      {
+        "mean": 121.13787796585648,
+        "std": 57.38683668408434,
+        "bytes": 1608438
+      },
+      {
+        "mean": 121.107412109375,
+        "std": 57.40617096138018,
+        "bytes": 1608381
+      },
+      {
+        "mean": 121.09468207465278,
+        "std": 57.417245090526954,
+        "bytes": 1609231
+      },
+      {
+        "mean": 121.08633933738426,
+        "std": 57.426916980237124,
+        "bytes": 1608792
+      },
+      {
+        "mean": 121.16282769097222,
+        "std": 57.3832681448362,
+        "bytes": 1609323
+      },
+      {
+        "mean": 121.10515480324074,
+        "std": 57.42054118863384,
+        "bytes": 1609204
+      },
+      {
+        "mean": 121.42048972800926,
+        "std": 57.23695889006985,
+        "bytes": 1610189
+      },
+      {
+        "mean": 121.32678674768519,
+        "std": 57.29230456139028,
+        "bytes": 1610281
+      },
+      {
+        "mean": 121.39534722222223,
+        "std": 57.253723197111995,
+        "bytes": 1610629
+      },
+      {
+        "mean": 121.3823708767361,
+        "std": 57.2611404740036,
+        "bytes": 1609319
+      },
+      {
+        "mean": 121.39608326099537,
+        "std": 57.25543315647169,
+        "bytes": 1610209
+      },
+      {
+        "mean": 121.38799696180556,
+        "std": 57.26708029410988,
+        "bytes": 1609936
+      },
+      {
+        "mean": 121.37223090277777,
+        "std": 57.27625806302704,
+        "bytes": 1609483
+      },
+      {
+        "mean": 121.40630642361111,
+        "std": 57.24776423706183,
+        "bytes": 1609756
+      },
+      {
+        "mean": 121.41543836805556,
+        "std": 57.247679255803114,
+        "bytes": 1609839
+      },
+      {
+        "mean": 121.63401294849537,
+        "std": 57.1299912585913,
+        "bytes": 1610574
+      },
+      {
+        "mean": 121.81213216145834,
+        "std": 57.01872207419622,
+        "bytes": 1612331
+      },
+      {
+        "mean": 121.80240559895833,
+        "std": 57.02551432154982,
+        "bytes": 1611601
+      },
+      {
+        "mean": 121.78977213541667,
+        "std": 57.03271517516851,
+        "bytes": 1612111
+      },
+      {
+        "mean": 121.77947591145833,
+        "std": 57.04196782332324,
+        "bytes": 1612061
+      },
+      {
+        "mean": 121.80962275752314,
+        "std": 57.02020714051783,
+        "bytes": 1612760
+      },
+      {
+        "mean": 121.8182273582176,
+        "std": 57.01293494737628,
+        "bytes": 1612653
+      },
+      {
+        "mean": 121.81070674189814,
+        "std": 57.020304504773264,
+        "bytes": 1613215
+      },
+      {
+        "mean": 121.8048849826389,
+        "std": 57.02373599163472,
+        "bytes": 1612935
+      },
+      {
+        "mean": 121.82637984664352,
+        "std": 57.00604285969108,
+        "bytes": 1612656
+      },
+      {
+        "mean": 121.83396846064815,
+        "std": 57.002626772727794,
+        "bytes": 1613499
+      },
+      {
+        "mean": 121.8066066261574,
+        "std": 57.021102958690996,
+        "bytes": 1613108
+      },
+      {
+        "mean": 121.82708731192129,
+        "std": 57.005037776393635,
+        "bytes": 1612839
+      },
+      {
+        "mean": 121.82189416956018,
+        "std": 57.008304386129275,
+        "bytes": 1612909
+      },
+      {
+        "mean": 121.8166919849537,
+        "std": 57.01113596872779,
+        "bytes": 1612792
+      },
+      {
+        "mean": 121.80456090856481,
+        "std": 57.02672447318225,
+        "bytes": 1612280
+      },
+      {
+        "mean": 121.82489366319444,
+        "std": 57.00968279755833,
+        "bytes": 1614006
+      },
+      {
+        "mean": 121.79880859375,
+        "std": 57.03226532732529,
+        "bytes": 1613544
+      },
+      {
+        "mean": 121.8052564380787,
+        "std": 57.031717019295925,
+        "bytes": 1613040
+      },
+      {
+        "mean": 121.82049877025463,
+        "std": 57.02707786373064,
+        "bytes": 1613369
+      },
+      {
+        "mean": 121.83017397280092,
+        "std": 57.015229166993755,
+        "bytes": 1614976
+      },
+      {
+        "mean": 121.8257790798611,
+        "std": 57.01976522559812,
+        "bytes": 1613350
+      },
+      {
+        "mean": 121.83613859953704,
+        "std": 57.01183299464271,
+        "bytes": 1613938
+      },
+      {
+        "mean": 121.88533347800926,
+        "std": 56.97818716553652,
+        "bytes": 1613421
+      },
+      {
+        "mean": 121.89008318865741,
+        "std": 56.97536830505908,
+        "bytes": 1613399
+      },
+      {
+        "mean": 121.89893518518518,
+        "std": 56.967165015693006,
+        "bytes": 1612616
+      },
+      {
+        "mean": 121.88534577546297,
+        "std": 56.98290397259108,
+        "bytes": 1613395
+      },
+      {
+        "mean": 121.89430881076389,
+        "std": 56.979920935139226,
+        "bytes": 1612661
+      },
+      {
+        "mean": 121.89009440104167,
+        "std": 56.982615540031546,
+        "bytes": 1612221
+      },
+      {
+        "mean": 121.88604673032407,
+        "std": 56.99091934612231,
+        "bytes": 1612399
+      },
+      {
+        "mean": 121.89736219618055,
+        "std": 56.98747148738736,
+        "bytes": 1612551
+      },
+      {
+        "mean": 121.89808521412037,
+        "std": 56.985024528330904,
+        "bytes": 1610952
+      },
+      {
+        "mean": 121.91840711805555,
+        "std": 56.96518398672094,
+        "bytes": 1610925
+      },
+      {
+        "mean": 121.92277488425925,
+        "std": 56.972379716880496,
+        "bytes": 1611074
+      },
+      {
+        "mean": 121.91203956886574,
+        "std": 56.98101070941621,
+        "bytes": 1609298
+      },
+      {
+        "mean": 121.88949001736111,
+        "std": 56.9977909937634,
+        "bytes": 1611457
+      },
+      {
+        "mean": 121.89584707754629,
+        "std": 56.99554501275244,
+        "bytes": 1612332
+      },
+      {
+        "mean": 121.90872974537037,
+        "std": 56.98712169769246,
+        "bytes": 1611363
+      },
+      {
+        "mean": 121.94178783275463,
+        "std": 56.96853624442697,
+        "bytes": 1610127
+      },
+      {
+        "mean": 121.93789207175926,
+        "std": 56.97035678983852,
+        "bytes": 1611106
+      },
+      {
+        "mean": 121.9623755787037,
+        "std": 56.95012677914795,
+        "bytes": 1612499
+      },
+      {
+        "mean": 121.94933883101852,
+        "std": 56.96361579378927,
+        "bytes": 1611086
+      },
+      {
+        "mean": 121.94906069155093,
+        "std": 56.96314692935109,
+        "bytes": 1610195
+      },
+      {
+        "mean": 121.95945095486111,
+        "std": 56.96043047137573,
+        "bytes": 1611690
+      },
+      {
+        "mean": 121.92388020833333,
+        "std": 56.978292428460826,
+        "bytes": 1611793
+      },
+      {
+        "mean": 121.94404260706018,
+        "std": 56.96495215424222,
+        "bytes": 1611440
+      },
+      {
+        "mean": 121.98603407118055,
+        "std": 56.93156833930209,
+        "bytes": 1612777
+      },
+      {
+        "mean": 121.94620261863426,
+        "std": 56.96837084537669,
+        "bytes": 1611822
+      },
+      {
+        "mean": 122.00944878472222,
+        "std": 56.92519214213986,
+        "bytes": 1612006
+      },
+      {
+        "mean": 121.99884403935185,
+        "std": 56.937676940464634,
+        "bytes": 1612602
+      },
+      {
+        "mean": 121.9861158130787,
+        "std": 56.94435197325143,
+        "bytes": 1612715
+      },
+      {
+        "mean": 122.0145656105324,
+        "std": 56.92413845192593,
+        "bytes": 1612643
+      },
+      {
+        "mean": 122.15920536747686,
+        "std": 56.84159587515277,
+        "bytes": 1613407
+      },
+      {
+        "mean": 122.35273835358797,
+        "std": 56.746289013082944,
+        "bytes": 1613433
+      },
+      {
+        "mean": 122.37103587962963,
+        "std": 56.73048367480996,
+        "bytes": 1613725
+      },
+      {
+        "mean": 122.36517541956019,
+        "std": 56.73724583766284,
+        "bytes": 1614181
+      },
+      {
+        "mean": 122.3671140769676,
+        "std": 56.740649593589644,
+        "bytes": 1614535
+      },
+      {
+        "mean": 122.3836888744213,
+        "std": 56.72881979091593,
+        "bytes": 1614066
+      },
+      {
+        "mean": 122.37660445601851,
+        "std": 56.73865065083463,
+        "bytes": 1613519
+      },
+      {
+        "mean": 122.38725694444445,
+        "std": 56.7325858055694,
+        "bytes": 1614582
+      },
+      {
+        "mean": 122.37736328125,
+        "std": 56.7408140753779,
+        "bytes": 1614673
+      },
+      {
+        "mean": 122.37845232928241,
+        "std": 56.734811295006054,
+        "bytes": 1613986
+      },
+      {
+        "mean": 122.40479636863427,
+        "std": 56.71242982908834,
+        "bytes": 1614945
+      },
+      {
+        "mean": 122.37451135706019,
+        "std": 56.73646504799325,
+        "bytes": 1613940
+      },
+      {
+        "mean": 122.38800021701388,
+        "std": 56.724654346809785,
+        "bytes": 1614503
+      },
+      {
+        "mean": 122.40984555844908,
+        "std": 56.70737537776316,
+        "bytes": 1614637
+      },
+      {
+        "mean": 122.41297453703703,
+        "std": 56.70422764859679,
+        "bytes": 1614334
+      },
+      {
+        "mean": 122.4388013599537,
+        "std": 56.68707750984561,
+        "bytes": 1614765
+      },
+      {
+        "mean": 122.43498010706018,
+        "std": 56.6927161440589,
+        "bytes": 1615448
+      },
+      {
+        "mean": 122.45286675347222,
+        "std": 56.68088104847708,
+        "bytes": 1615522
+      },
+      {
+        "mean": 122.46037290219907,
+        "std": 56.67910573241246,
+        "bytes": 1615719
+      },
+      {
+        "mean": 122.4538328269676,
+        "std": 56.69035523137916,
+        "bytes": 1616468
+      },
+      {
+        "mean": 122.45122287326389,
+        "std": 56.68855023210652,
+        "bytes": 1615660
+      },
+      {
+        "mean": 122.46471788194444,
+        "std": 56.68648209219968,
+        "bytes": 1614931
+      },
+      {
+        "mean": 122.44652922453703,
+        "std": 56.69490919812651,
+        "bytes": 1616303
+      },
+      {
+        "mean": 122.45610315393519,
+        "std": 56.686889583668915,
+        "bytes": 1615970
+      },
+      {
+        "mean": 122.44982385706018,
+        "std": 56.69230974638573,
+        "bytes": 1616647
+      },
+      {
+        "mean": 122.4691966869213,
+        "std": 56.67361994154413,
+        "bytes": 1615517
+      },
+      {
+        "mean": 122.46677879050925,
+        "std": 56.680041322190895,
+        "bytes": 1615038
+      },
+      {
+        "mean": 122.4730443431713,
+        "std": 56.68197599148088,
+        "bytes": 1615045
+      },
+      {
+        "mean": 122.48331958912037,
+        "std": 56.6779970760341,
+        "bytes": 1615915
+      },
+      {
+        "mean": 122.45955222800926,
+        "std": 56.70141349018078,
+        "bytes": 1614753
+      },
+      {
+        "mean": 122.46082935474537,
+        "std": 56.70297563351744,
+        "bytes": 1614872
+      },
+      {
+        "mean": 122.45738932291667,
+        "std": 56.709890588426134,
+        "bytes": 1615579
+      },
+      {
+        "mean": 122.47307183159722,
+        "std": 56.69869723563897,
+        "bytes": 1615843
+      },
+      {
+        "mean": 122.483642578125,
+        "std": 56.701175244446354,
+        "bytes": 1615852
+      },
+      {
+        "mean": 122.63717556423612,
+        "std": 56.61667368874243,
+        "bytes": 1616269
+      },
+      {
+        "mean": 122.86544343171296,
+        "std": 56.49009269059459,
+        "bytes": 1617382
+      },
+      {
+        "mean": 122.86629918981481,
+        "std": 56.48705950568805,
+        "bytes": 1617200
+      },
+      {
+        "mean": 122.88781105324074,
+        "std": 56.46713896849402,
+        "bytes": 1617419
+      },
+      {
+        "mean": 122.91631691261574,
+        "std": 56.446824656936684,
+        "bytes": 1616923
+      },
+      {
+        "mean": 122.9258058449074,
+        "std": 56.44264972302668,
+        "bytes": 1616827
+      },
+      {
+        "mean": 122.8817845775463,
+        "std": 56.482100273195414,
+        "bytes": 1616878
+      },
+      {
+        "mean": 122.91140227141204,
+        "std": 56.460274350806145,
+        "bytes": 1617071
+      },
+      {
+        "mean": 122.95682906539352,
+        "std": 56.42377422891085,
+        "bytes": 1618177
+      },
+      {
+        "mean": 122.92068070023149,
+        "std": 56.46283234405858,
+        "bytes": 1618121
+      },
+      {
+        "mean": 122.93491572627315,
+        "std": 56.45192500086191,
+        "bytes": 1616686
+      },
+      {
+        "mean": 122.93105287905092,
+        "std": 56.454553058517696,
+        "bytes": 1615587
+      },
+      {
+        "mean": 122.91857819733796,
+        "std": 56.46590961661793,
+        "bytes": 1617222
+      },
+      {
+        "mean": 122.90033022280093,
+        "std": 56.479567595156574,
+        "bytes": 1615651
+      },
+      {
+        "mean": 122.9031980613426,
+        "std": 56.47932086758487,
+        "bytes": 1615704
+      },
+      {
+        "mean": 122.90637586805556,
+        "std": 56.47765782829173,
+        "bytes": 1616026
+      },
+      {
+        "mean": 122.9130638744213,
+        "std": 56.46997183925415,
+        "bytes": 1615897
+      },
+      {
+        "mean": 122.92161783854166,
+        "std": 56.46765908245524,
+        "bytes": 1615633
+      },
+      {
+        "mean": 122.91849573206018,
+        "std": 56.47176002638257,
+        "bytes": 1614766
+      },
+      {
+        "mean": 122.91878689236111,
+        "std": 56.473084694493814,
+        "bytes": 1616726
+      },
+      {
+        "mean": 123.20547923900463,
+        "std": 56.32617731579985,
+        "bytes": 1617848
+      },
+      {
+        "mean": 123.34430627893518,
+        "std": 56.258394505337876,
+        "bytes": 1619267
+      },
+      {
+        "mean": 123.29902379918981,
+        "std": 56.29620151773978,
+        "bytes": 1619412
+      },
+      {
+        "mean": 123.28584418402778,
+        "std": 56.307787962519775,
+        "bytes": 1618228
+      },
+      {
+        "mean": 123.32213939525462,
+        "std": 56.27569605087415,
+        "bytes": 1618715
+      },
+      {
+        "mean": 123.28934172453704,
+        "std": 56.30344570867473,
+        "bytes": 1619153
+      },
+      {
+        "mean": 123.27971281828704,
+        "std": 56.30701898557026,
+        "bytes": 1617932
+      },
+      {
+        "mean": 123.27646809895833,
+        "std": 56.30887256254275,
+        "bytes": 1618570
+      },
+      {
+        "mean": 123.27535734953703,
+        "std": 56.31154287710847,
+        "bytes": 1619083
+      },
+      {
+        "mean": 123.2902734375,
+        "std": 56.296057319725634,
+        "bytes": 1619366
+      },
+      {
+        "mean": 123.25808955439815,
+        "std": 56.32393125045914,
+        "bytes": 1618888
+      },
+      {
+        "mean": 123.2428052662037,
+        "std": 56.3340995825983,
+        "bytes": 1619106
+      },
+      {
+        "mean": 123.22704969618056,
+        "std": 56.34662679084593,
+        "bytes": 1618723
+      },
+      {
+        "mean": 123.21574254918981,
+        "std": 56.36124747504758,
+        "bytes": 1619545
+      },
+      {
+        "mean": 123.17320638020833,
+        "std": 56.39428265039184,
+        "bytes": 1619257
+      },
+      {
+        "mean": 123.16669921875,
+        "std": 56.39490108461799,
+        "bytes": 1617910
+      },
+      {
+        "mean": 123.53033998842592,
+        "std": 56.192327909728924,
+        "bytes": 1621037
+      },
+      {
+        "mean": 123.51448314525463,
+        "std": 56.2069015705555,
+        "bytes": 1621017
+      },
+      {
+        "mean": 123.51911024305555,
+        "std": 56.199963825508156,
+        "bytes": 1621102
+      },
+      {
+        "mean": 123.52474934895834,
+        "std": 56.1888825649623,
+        "bytes": 1621207
+      },
+      {
+        "mean": 123.50022316261574,
+        "std": 56.208866499221294,
+        "bytes": 1620092
+      },
+      {
+        "mean": 123.50183268229166,
+        "std": 56.21032289790825,
+        "bytes": 1619911
+      },
+      {
+        "mean": 123.4550365306713,
+        "std": 56.23744496062761,
+        "bytes": 1621247
+      },
+      {
+        "mean": 123.45679470486111,
+        "std": 56.23565306025898,
+        "bytes": 1620660
+      },
+      {
+        "mean": 123.45701208043981,
+        "std": 56.234713010046896,
+        "bytes": 1621400
+      },
+      {
+        "mean": 123.49743127893518,
+        "std": 56.2002758417287,
+        "bytes": 1620363
+      },
+      {
+        "mean": 123.47412290219907,
+        "std": 56.22274409303006,
+        "bytes": 1621258
+      },
+      {
+        "mean": 123.46000940393519,
+        "std": 56.22684199349323,
+        "bytes": 1621261
+      },
+      {
+        "mean": 123.42386646412037,
+        "std": 56.25903971970689,
+        "bytes": 1620614
+      },
+      {
+        "mean": 123.4079271556713,
+        "std": 56.26488564502775,
+        "bytes": 1620487
+      },
+      {
+        "mean": 123.4275148292824,
+        "std": 56.251384285514256,
+        "bytes": 1620475
+      },
+      {
+        "mean": 123.40149775752315,
+        "std": 56.26128653485511,
+        "bytes": 1620476
+      },
+      {
+        "mean": 123.36422706886574,
+        "std": 56.291351598493755,
+        "bytes": 1620638
+      },
+      {
+        "mean": 123.32477647569445,
+        "std": 56.31603922252574,
+        "bytes": 1620032
+      },
+      {
+        "mean": 123.32298357928241,
+        "std": 56.31824684313468,
+        "bytes": 1619590
+      },
+      {
+        "mean": 123.34950484664351,
+        "std": 56.294210874935736,
+        "bytes": 1620464
+      },
+      {
+        "mean": 123.69133499710648,
+        "std": 56.11006467073503,
+        "bytes": 1622552
+      },
+      {
+        "mean": 123.67920102719907,
+        "std": 56.1182894454622,
+        "bytes": 1621908
+      }
+    ],
+    "adjacent_frame_mean_absolute_change": [
+      1.5508022280092593,
+      1.5489037181712964,
+      1.6541265190972223,
+      1.6096459056712964,
+      1.6533488859953704,
+      1.6919223813657407,
+      1.72525390625,
+      1.84958984375,
+      1.8237431278935186,
+      1.8529351128472222,
+      1.8579195601851852,
+      1.8551258680555556,
+      1.8599095775462964,
+      1.9211512586805555,
+      1.844027054398148,
+      1.8347464554398147,
+      1.8180595341435186,
+      1.857505787037037,
+      1.8341424334490741,
+      1.7907411024305555,
+      1.7890133101851853,
+      1.8148640046296296,
+      1.9181412760416667,
+      1.8647826244212964,
+      1.9042516637731481,
+      1.902650101273148,
+      1.8916572627314814,
+      1.888349609375,
+      1.8850383391203704,
+      1.8916066261574074,
+      1.8951967592592593,
+      1.87501953125,
+      1.8646422887731482,
+      1.9141304976851852,
+      1.8468641493055555,
+      1.808931568287037,
+      1.7702322048611112,
+      1.7307960792824073,
+      1.7207233796296297,
+      1.7181322337962963,
+      1.7013364438657408,
+      1.702107566550926,
+      1.6847023292824075,
+      1.6646571180555556,
+      1.6859986255787036,
+      1.7549265769675926,
+      1.7103580729166667,
+      1.702488064236111,
+      1.7013852719907407,
+      1.6842581741898148,
+      1.6807505063657406,
+      1.6859787326388889,
+      1.6895113570601852,
+      1.6837702546296296,
+      1.6869498697916667,
+      1.6924482783564814,
+      1.8956593605324075,
+      1.6934129050925926,
+      1.690734230324074,
+      1.693213252314815,
+      1.6698723234953703,
+      1.6492907262731482,
+      1.6148835358796296,
+      1.5823990885416668,
+      1.5981510416666667,
+      1.648394820601852,
+      1.6875379774305554,
+      1.729509910300926,
+      1.7817118778935186,
+      1.8316333912037037,
+      1.8629032841435185,
+      1.8995428240740742,
+      1.9417827690972222,
+      1.9715910734953703,
+      1.9854246238425926,
+      1.9798057725694445,
+      1.9706199363425927,
+      1.9667180266203703,
+      1.9730501302083334,
+      1.9585033275462962,
+      1.955945095486111,
+      1.9406065538194444,
+      1.9124558738425925,
+      1.9106532118055555,
+      1.9262800202546295,
+      1.9046238425925925,
+      1.9073433883101851,
+      1.9467455150462962,
+      2.015462962962963,
+      1.987786820023148,
+      1.9833286313657408,
+      1.9851019965277779,
+      1.9770493344907407,
+      1.9689601417824074,
+      1.9655852141203705,
+      1.9666749855324075,
+      1.9192787905092592,
+      1.885322265625,
+      1.8481810619212964,
+      1.814117115162037,
+      1.7832848668981482,
+      1.7883232060185186,
+      1.7893764467592592,
+      1.780429325810185,
+      1.7703721788194444,
+      1.7478197337962964,
+      1.738058449074074,
+      1.723912037037037,
+      1.7045985243055555,
+      1.7189105902777777,
+      1.7300238715277778,
+      1.723273654513889,
+      1.7232512297453704,
+      1.73033203125,
+      1.734718967013889,
+      1.7341196469907407,
+      1.7416688368055555,
+      1.7343109809027777,
+      1.7476880787037037,
+      1.7356029369212962,
+      1.7220685040509258,
+      1.7232078269675926,
+      1.7214514612268519,
+      1.710564236111111,
+      1.7099417679398148,
+      1.7050933159722221,
+      1.6770106336805555,
+      1.6484110966435186,
+      1.645429325810185,
+      1.6820789930555555,
+      1.728216869212963,
+      1.7654210069444445,
+      1.810728804976852,
+      1.8624008969907409,
+      1.9839221643518519,
+      1.9504224537037036,
+      1.993994502314815,
+      2.027218967013889,
+      2.0526497395833334,
+      2.0507157841435184,
+      2.0442310474537035,
+      2.0234172453703705,
+      2.0306828703703705,
+      2.0723158998842592,
+      2.034479166666667,
+      2.0008492476851854,
+      1.9843109809027777,
+      1.9688878038194444,
+      1.9517158564814814,
+      1.934871238425926,
+      1.9521227575231481,
+      1.9692129629629629,
+      1.9808148871527778,
+      1.9924309172453705,
+      2.011697771990741,
+      1.9889977575231481,
+      1.967271412037037,
+      1.957587890625,
+      1.9542534722222222,
+      1.9520927372685186,
+      1.928431712962963,
+      1.8875459346064816,
+      1.8499486400462963,
+      1.8134375,
+      1.7914116753472222,
+      1.8033709490740741,
+      1.8098054108796295,
+      1.7859049479166667,
+      1.7764040798611112,
+      1.7689677372685184,
+      1.753232421875,
+      1.7378074363425926,
+      1.7315520109953704,
+      1.7388950376157408,
+      1.742113353587963,
+      1.740334201388889,
+      1.7408948206018517,
+      1.753957248263889,
+      1.7588834635416666,
+      1.7419126157407407,
+      1.7454152199074073,
+      1.756552734375,
+      1.758664279513889,
+      1.7869140625,
+      1.7831727430555555,
+      1.7752332899305556,
+      1.7769896556712963,
+      1.7796875,
+      1.761562861689815,
+      1.7716319444444444,
+      1.7429839409722223,
+      1.7149432146990742,
+      1.7014105902777779,
+      1.7194267216435186,
+      1.7646332465277779,
+      1.8451019965277777,
+      1.917039207175926,
+      1.9271748408564815,
+      1.9758206741898148,
+      1.9993901909722223,
+      2.036304253472222,
+      2.0851949508101852,
+      2.1028739872685187,
+      2.0994307002314816,
+      2.0915845630787038,
+      2.0815147569444443,
+      2.069053096064815,
+      2.0821549479166666,
+      2.075749421296296,
+      2.058853804976852,
+      2.040986689814815,
+      2.019742115162037,
+      1.998570240162037,
+      1.9780400028935186,
+      1.9627235243055556,
+      1.9721086516203703,
+      1.9913675491898148,
+      2.002107928240741,
+      2.011697048611111,
+      2.0115057146990742,
+      1.9973611111111111,
+      1.980320095486111,
+      1.9660290075231481,
+      1.9478888165509258,
+      1.9317375578703704,
+      1.8888697193287036,
+      1.8430414496527778,
+      1.7986657262731482,
+      1.8094936342592594,
+      1.8422583912037036,
+      1.8768218315972223,
+      1.8360677083333334,
+      1.83591796875,
+      1.820964626736111,
+      1.8083749276620371,
+      1.7833752893518517,
+      1.7727868200231482,
+      1.7571433738425926,
+      1.7510868778935185,
+      1.7673744936342592,
+      1.7733015046296297,
+      1.7697251157407408,
+      1.7832841435185185,
+      1.7932801649305556,
+      1.8010163483796295,
+      1.8035319010416666,
+      1.818517795138889,
+      1.844126880787037,
+      1.8629734519675927,
+      1.9202759693287037,
+      1.869830367476852,
+      1.8423773871527778,
+      1.8351045283564815,
+      1.832863498263889,
+      1.846097728587963,
+      1.835107060185185,
+      1.8110029658564815,
+      1.8057562934027778,
+      1.8386125578703705,
+      1.8883412905092594,
+      1.9486313657407408,
+      1.983929759837963,
+      2.0037521701388887,
+      2.0497446469907405,
+      2.0826848234953705,
+      2.209679542824074,
+      2.166954933449074,
+      2.1905624276620372,
+      2.1729206452546297,
+      2.160285011574074,
+      2.1529094328703704,
+      2.1432798032407407,
+      2.14805591724537,
+      2.120779441550926,
+      2.0874757667824073,
+      2.0632801649305557,
+      2.055363498263889,
+      2.0327083333333333,
+      2.0308423755787035,
+      2.0246911168981483,
+      2.034801070601852,
+      2.031547309027778,
+      2.0368731915509257,
+      2.035485749421296,
+      2.0307682291666667,
+      2.093208188657407,
+      1.9721086516203703
+    ],
+    "tracks": {
+      "run": "Saved\\Runs\\20261017T233945_E26DD868",
+      "rows": 2160,
+      "targets": 6,
+      "frames": 360,
+      "samples_per_target": 360,
+      "noise_sigma_measured_m": 0.9958925849753552,
+      "max_displacement_per_frame_m": 0.07605138862637131,
+      "sha256": "0779bdc59d38a9d1e07754d732cf5d03edc3fc0e698a58d842fbee68f61b917e",
+      "errors": [],
+      "passed": true
+    },
+    "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+  },
+  "human_native_audit": {
+    "schema_version": 1,
+    "passed": true,
+    "run": "$TT_WORK_ROOT\\Saved\\Runs\\20261017T233945_E26DD868",
+    "native_log": "Saved\\Logs\\people_ui_dataset_20261017T233911.log",
+    "native_log_sha256": "c24af0d3e0d30e157ab9014c8279e438f88459a84e9043a1d8bfec8b80c7f35a",
+    "bindings": {
+      "manifest.json": "2280cfdce72f8ff9a01fd2ce6d03806146dfd111878eedfb6357864ffa364ae1",
+      "human_motion.json": "e31c979dd2b73709a477148611c7fbddeac6c3ee44e44d5495e422b5407539ea",
+      "human_geometry.json": "69b45062f40b4365ea4711ed89e9f94639553f0ce15434b2bbe1ba92d4a699ba",
+      "human_skeletal_import.json": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd",
+      "human_poses.jsonl": "3d3af0ecbe2577b19693ec8c2e2a6200c4f0f13dd20647c10e45f6ee5a89dd5d",
+      "tracks.csv": "0779bdc59d38a9d1e07754d732cf5d03edc3fc0e698a58d842fbee68f61b917e"
+    },
+    "scene_sha256": "648d99693b53c211c6aef5f21d18741fa6ea919ee950fc722fb4c1d1cd19080a",
+    "prepared_clip_check": {
+      "passed": true,
+      "actors": 6,
+      "frames": 721,
+      "duration_s": 12.0,
+      "sample_hz": 60,
+      "maximum_limb_length_error_m": 2.5590640717609858e-14,
+      "maximum_consecutive_stance_glide_m": 0.0,
+      "current_source_drift": [],
+      "scope": "Exact preserved clip clock, bounded provenance paths/hashes, independent Euclidean limb lengths and consecutive stance stability. No native/GPU/shutter interpolation, obstacle or biomechanical validation."
+    },
+    "current_asset_and_source_drift": [],
+    "current_asset_identity_matches": true,
+    "native_skin_audit": {
+      "native_skin_samples": 13824,
+      "maximum_shutter_clock_rounding_error_s": 4.791669283576994e-10,
+      "maximum_native_bone_head_error_m": 6.55845956401e-14,
+      "maximum_native_reference_error_m": 3.36e-07,
+      "native_ready_actors": 6
+    },
+    "independent_export_audit": {
+      "joint_pose_rows": 2160,
+      "main_track_rows": 2160,
+      "maximum_exported_joint_error_m": 0.0,
+      "maximum_pelvis_track_rounding_error_m": 8.063694421389313e-07,
+      "maximum_velocity_track_rounding_error_mps": 7.498451412806112e-07
+    },
+    "image_file_count": 288,
+    "image_endpoint_sha256": {
+      "000000.png": "945fd265834526130e766fec4a16b6348fc2ce98d1221dd1a4d80b4595b0e42b",
+      "000287.png": "797917124997162f835d139f6a526de0e96eaa2cd43402f71aa10016c2f84b63"
+    },
+    "scope": "Preserved scene/clip/geometry/import proof, declared current package/source identities and complete ordered native bone-head aggregate markers. Joint and main tracks independently evaluated from120Hz input. Aggregate logs do not expose individual actual bone positions; no GPU skin weights/silhouette/shoe-ground/occlusion or natural-motion acceptance is claimed."
+  },
+  "stable_sampling_audit": {
+    "passed": true,
+    "output_samples": 2304,
+    "non_output_view_calls": 0,
+    "scope": "Actual final view-family shader and output indices for exported samples"
+  },
+  "storage_maintenance": {
+    "passed": true,
+    "root": "$TT_WORK_ROOT\\Saved\\Runs",
+    "cache": "$TT_WORK_ROOT\\Saved\\RunSnapshots",
+    "files": [
+      {
+        "file": "$TT_WORK_ROOT\\Saved\\Runs\\20261017T233945_E26DD868\\scene.json",
+        "sha256": "648d99693b53c211c6aef5f21d18741fa6ea919ee950fc722fb4c1d1cd19080a",
+        "bytes": 23816555,
+        "shared": true,
+        "already_shared": false
+      }
+    ],
+    "logical_snapshot_bytes": 23816555,
+    "duplicate_bytes_relinked": 23816555,
+    "scope": "Only byte-identical immutable scene/catalog/profile snapshots share read-only storage. All frames,tracks,manifests and recordings retained."
+  },
+  "prior_harness_report": {
+    "file": "reports\\people_ui_dataset_20261017T233911.json",
+    "sha256": "88424c46d80044ebe56a56529ba93cb55dd919171cb989c4c13a4a7068daded9"
+  },
+  "harness_correction": "Harness expected native_loaded; actual documented producer phase is native_people_loaded. Existing native output revalidated in place; no repeated rendering or relaxed checks."
+}

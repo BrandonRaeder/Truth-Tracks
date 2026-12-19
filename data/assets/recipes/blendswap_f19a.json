@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_F19a",
+  "title": "Folcke Wulf F 19 Ente (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/recovered/BlendSwap_F19a/recovered.blend",
+    "sha256": "dad5ad9594a93160a1172c2dc311d7c722e1ab45a2558db410449a245501c924"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/extracted/Focke-Wulf-F19-Ente/f19-complet.blend",
+    "bytes": 12138540,
+    "archive_entry": "Focke-Wulf-F19-Ente/f19-complet.blend",
+    "sha256": "562abc3d86bb12b458336b49e2c5f28c115d52c6117b74eb90286d3c09d16ade"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66409",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "d53af1f84168360706b3a4502df0ef652d676b1b51d5866ecdf1dd1a4d357ab2"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/extracted/Focke-Wulf-F19-Ente/Read-Me.txt",
+        "sha256": "dd998b70ace979d5cdced8a3265b89bb98e47a15979607cc5b668063891ac8b9"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_f19a.json",
+        "sha256": "469310556949e2b44d7631335c45b9555dbd890a79b3c32d62a9056bff6b84cd"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 14.0,
+      "length": 10.53
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://adl-luftfahrthistorik.de/dok/focke-wulf-f-19-ente-entenflugzeug.pdf ; archival research p17, F19a main14m/canard5.2m/length10.53m, areas29.5+6.2m2, mass1650kg, total162kW, cruise128km/h. Footnote explicitly corrects erroneous early10m span using DVL measurements. NACA AC132 drawing inspected for arrangement, not its erroneous10m span."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "barreau",
+        "barreauporte",
+        "cabine",
+        "cable",
+        "axes",
+        "contour",
+        "derives",
+        "Front Gear",
+        "Front Wheel",
+        "Fuselage",
+        "Glass",
+        "Glass Door",
+        "Int Glass",
+        "Int Glass Door",
+        "interieur",
+        "intporte",
+        "inttour",
+        "Left Aileron",
+        "Left Elevator",
+        "Left Engine",
+        "Left Gear",
+        "Left Wheel",
+        "moteurs",
+        "porte",
+        "renforts",
+        "rideau",
+        "rideauporte",
+        "Right Aileron",
+        "Right Elevator",
+        "Right Engine",
+        "Right Gear",
+        "Right Wheel ",
+        "Rudder",
+        "seat",
+        "Stabilizer Horizontal",
+        "tourcabine",
+        "trous",
+        "Wing"
+      ]
+    },
+    {
+      "role": "LeftPropeller",
+      "motion": "rotor",
+      "objects": [
+        "Left Prop",
+        "Left Spinner"
+      ],
+      "pivot_source": [
+        0.3691415786743164,
+        -2.0374483141038207,
+        -0.43201106786727905
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Translated source spinner radial center and blade axial midpoint. Radius1.225m from archival p15. 1700RPM uncoupled visual assumption."
+    },
+    {
+      "role": "RightPropeller",
+      "motion": "rotor",
+      "objects": [
+        "Right Prop",
+        "Right Spinner"
+      ],
+      "pivot_source": [
+        0.3691415786743164,
+        2.0374499867478804,
+        -0.43201106786727905
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Translated source spinner radial center and blade axial midpoint. Radius1.225m from archival p15. 1700RPM uncoupled visual assumption."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_1": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/legacy_migration_562abc3d86bb12b45833/Textures/85f1ddf362d692344f82.png",
+        "sha256": "85f1ddf362d692344f821d030bdf2b9951262a0477770b6f28d3e0fc2d23cb7b"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_2": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/legacy_migration_562abc3d86bb12b45833/Textures/85f1ddf362d692344f82.png",
+        "sha256": "85f1ddf362d692344f821d030bdf2b9951262a0477770b6f28d3e0fc2d23cb7b"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_3": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_4": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_7": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed landing gear retained. Two exposed propellers. Corrected14m main span and5.2m foreplane; no canard-specific stall/engine-out model.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Main span corrected to 14m and canard span to 5.2m; F19a D-1960 configuration.",
+    "Archival ADL study p17 explains the erroneous 10m early press figure, cites later DVL measurements; p15 gives 2.45m propellers.",
+    "Wing, body and connected gear supports widened; engines, hubs and wheels translated rigidly, with no circular-section distortion.",
+    "Propeller radial extent corrected to 1.225m around translated hubs, preserving axial blade thickness.",
+    "Longitudinal dimensions and body/wing vertical coordinates unchanged. No independently verified height claim."
+  ],
+  "geometry_repair": {
+    "report": {
+      "file": "reports/f19_geometry_repair.json",
+      "sha256": "0c5ed5e09716c96e5fe6fb3ff2bb75d2719b1946b78429537b17a50a759262cf"
+    },
+    "changes": [
+      "Main span corrected to 14m and canard span to 5.2m; F19a D-1960 configuration.",
+      "Archival ADL study p17 explains the erroneous 10m early press figure, cites later DVL measurements; p15 gives 2.45m propellers.",
+      "Wing, body and connected gear supports widened; engines, hubs and wheels translated rigidly, with no circular-section distortion.",
+      "Propeller radial extent corrected to 1.225m around translated hubs, preserving axial blade thickness.",
+      "Longitudinal dimensions and body/wing vertical coordinates unchanged. No independently verified height claim."
+    ]
+  }
+}

@@ -1,0 +1,747 @@
+{
+ "schema_version": 1,
+ "generator": "tools/author_infrastructure_v1.py",
+ "meshes": {
+  "barrier_jersey": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_barrier_jersey.SM_INF_barrier_jersey",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "9018749d1a81d079ec14c400ee9291b43d0b918a9e0c920521cc6aec409a7850",
+   "bounds_cm": [
+    [
+     -2.6226834961562417e-06,
+     -30.000036239624023,
+     0.0
+    ],
+    [
+     400.0,
+     30.000001907348633,
+     81.0
+    ]
+   ]
+  },
+  "beam": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_beam.SM_INF_beam",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "cf47644a65b295f9227d6eab411e58fbebfcec8604e315e6b66456d8b6698c59",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.00000762939453,
+     -50.0
+    ],
+    [
+     100.00000762939453,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "boulder": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_boulder.SM_INF_boulder",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "3bfc49a185f9318c5b6350e8ff3848c09c16d567696e5d3b4bce18791e357d3a",
+   "bounds_cm": [
+    [
+     -80.5,
+     -46.439945220947266,
+     -42.5185432434082
+    ],
+    [
+     77.05463409423828,
+     58.03865051269531,
+     52.499996185302734
+    ]
+   ]
+  },
+  "box": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_box.SM_INF_box",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "fae4ba8316cfd5dea43e0ec920cb81e851f5b60fd5c0ba5ef34bf3797c21c125",
+   "bounds_cm": [
+    [
+     -50.000003814697266,
+     -50.000003814697266,
+     -50.0
+    ],
+    [
+     50.000003814697266,
+     50.000003814697266,
+     50.0
+    ]
+   ]
+  },
+  "car_boxcar": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_boxcar.SM_INF_car_boxcar",
+   "slots": [
+    "under",
+    "main",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "47e606a136d0e554a0904edf8b08158b816e575ad28e8bac64562d94972fd704",
+   "bounds_cm": [
+    [
+     -870.0,
+     -159.50001525878906,
+     0.0
+    ],
+    [
+     870.0,
+     159.50001525878906,
+     460.0
+    ]
+   ]
+  },
+  "car_coach": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_coach.SM_INF_car_coach",
+   "slots": [
+    "under",
+    "main",
+    "window",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "5c2fab7e60724029cd7608f0ce36f9e466aa71b0a85abb91b1b56ab852f77817",
+   "bounds_cm": [
+    [
+     -1295.0,
+     -159.00010681152344,
+     0.0
+    ],
+    [
+     1295.0,
+     159.00010681152344,
+     410.0
+    ]
+   ]
+  },
+  "car_emu": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_emu.SM_INF_car_emu",
+   "slots": [
+    "under",
+    "main",
+    "window",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "2fe56723f900386a22e035a9adbb15c951cd9f1fb547c0ba04301d338cd0f372",
+   "bounds_cm": [
+    [
+     -1295.0,
+     -159.00010681152344,
+     0.0
+    ],
+    [
+     1297.2000732421875,
+     159.00010681152344,
+     410.0
+    ]
+   ]
+  },
+  "car_flat_container": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_flat_container.SM_INF_car_flat_container",
+   "slots": [
+    "under",
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "781eecbc319ddf7697398af1fc9c9d493be8e2c707792f8e49c7547b53540436",
+   "bounds_cm": [
+    [
+     -910.0000610351562,
+     -145.00009155273438,
+     0.0
+    ],
+    [
+     910.0000610351562,
+     145.00009155273438,
+     406.0
+    ]
+   ]
+  },
+  "car_hopper": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_hopper.SM_INF_car_hopper",
+   "slots": [
+    "under",
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "0cc009cd6fc94b7bf2ad781731ec9ae1477a53f1933397e7fc05befc380f2063",
+   "bounds_cm": [
+    [
+     -760.0,
+     -155.00006103515625,
+     0.0
+    ],
+    [
+     760.0,
+     155.00006103515625,
+     419.9999694824219
+    ]
+   ]
+  },
+  "car_loco_diesel": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_loco_diesel.SM_INF_car_loco_diesel",
+   "slots": [
+    "under",
+    "main",
+    "window",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "da350d3afb3480f0372595f66782033c6f18f8d42a25d7152d973b7929acdf60",
+   "bounds_cm": [
+    [
+     -1102.2000732421875,
+     -159.00009155273438,
+     0.0
+    ],
+    [
+     1102.2000732421875,
+     159.00009155273438,
+     460.0
+    ]
+   ]
+  },
+  "car_loco_electric": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_loco_electric.SM_INF_car_loco_electric",
+   "slots": [
+    "under",
+    "main",
+    "window",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "4e302d5e54acb71ad02a126df88ff4290ff2e581697049e512e7f75c1ea5d6ad",
+   "bounds_cm": [
+    [
+     -977.2000122070312,
+     -154.0000762939453,
+     0.0
+    ],
+    [
+     977.2000122070312,
+     154.0000762939453,
+     430.0000305175781
+    ]
+   ]
+  },
+  "car_lrv": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_lrv.SM_INF_car_lrv",
+   "slots": [
+    "under",
+    "main",
+    "window",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "d58303a204e0f65f1c3538771aaeb9cc789f975bb603200a709d12a4a8412dc2",
+   "bounds_cm": [
+    [
+     -675.0,
+     -136.50006103515625,
+     0.0
+    ],
+    [
+     677.2000122070312,
+     136.50006103515625,
+     350.0
+    ]
+   ]
+  },
+  "car_metro": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_metro.SM_INF_car_metro",
+   "slots": [
+    "under",
+    "main",
+    "window",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "6a33a10212659f0f36112bbbbd5f3cb09035b85263429495a9898323e44c40c1",
+   "bounds_cm": [
+    [
+     -950.0,
+     -149.0000762939453,
+     0.0
+    ],
+    [
+     952.2000122070312,
+     149.0000762939453,
+     370.0
+    ]
+   ]
+  },
+  "car_tank": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_tank.SM_INF_car_tank",
+   "slots": [
+    "under",
+    "main",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "99b406d4edb769fde6360a84cdf8c43ed6f02b0df6e0ab5fdfd206e7dc9dc163",
+   "bounds_cm": [
+    [
+     -870.0,
+     -145.0000762939453,
+     0.0
+    ],
+    [
+     870.0,
+     145.0000762939453,
+     440.0
+    ]
+   ]
+  },
+  "car_tram": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_car_tram.SM_INF_car_tram",
+   "slots": [
+    "under",
+    "main",
+    "window",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "3c1df486dc060b46ac9e65d7e1209e2a3c69d02cbf5b9269d652fc6fa594ec05",
+   "bounds_cm": [
+    [
+     -450.0,
+     -124.00003814697266,
+     -7.500000476837158
+    ],
+    [
+     452.1999816894531,
+     124.00003814697266,
+     340.0
+    ]
+   ]
+  },
+  "cyl_x": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_cyl_x.SM_INF_cyl_x",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "bbc63f11c30cee16076f0236403c8d983faf0c261b1dbc62cd0630781b6db1d0",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.00000762939453,
+     -50.0
+    ],
+    [
+     100.00000762939453,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "cyl_z": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_cyl_z.SM_INF_cyl_z",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "eb4a12f5b73ae3509eca1160a3b56784e363b0734861a404ea1a2a56cdb5e27b",
+   "bounds_cm": [
+    [
+     -50.0,
+     -50.0,
+     0.0
+    ],
+    [
+     50.0,
+     50.0,
+     100.0
+    ]
+   ]
+  },
+  "dish": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_dish.SM_INF_dish",
+   "slots": [
+    "main",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "280446edd8a3b6f7ca211bf6b2d5c53c118b7c11ce3c3d78aeab8a850a62ab37",
+   "bounds_cm": [
+    [
+     -50.0,
+     -49.999996185302734,
+     -50.0
+    ],
+    [
+     0.0,
+     50.000003814697266,
+     50.0
+    ]
+   ]
+  },
+  "frustum_z": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_frustum_z.SM_INF_frustum_z",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "813820ba4d2ee71253f081d0936bf9a2512bebb8b2bc9c81dca0dfa7dcfe8ae7",
+   "bounds_cm": [
+    [
+     -50.0,
+     -50.0,
+     0.0
+    ],
+    [
+     50.0,
+     50.0,
+     100.0
+    ]
+   ]
+  },
+  "gate_boom": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_gate_boom.SM_INF_gate_boom",
+   "slots": [
+    "main",
+    "trim"
+   ],
+   "nanite": true,
+   "fbx_sha256": "2c04bd367fd7ffac7ffaed957d4011ffec3813330bea8673b87b6d402ad8727f",
+   "bounds_cm": [
+    [
+     -2.18556948539117e-07,
+     -2.5000088214874268,
+     -4.0
+    ],
+    [
+     100.0,
+     2.5,
+     4.0
+    ]
+   ]
+  },
+  "insulator": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_insulator.SM_INF_insulator",
+   "slots": [
+    "galv",
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "e9038d528474aa57cdf453a1c8ec8e82589a0eb5cedf87050e3b31f20cbe471c",
+   "bounds_cm": [
+    [
+     -12.999999046325684,
+     -12.999999046325684,
+     -100.0
+    ],
+    [
+     12.999999046325684,
+     12.999999046325684,
+     0.0
+    ]
+   ]
+  },
+  "lamp_bridge": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_lamp_bridge.SM_INF_lamp_bridge",
+   "slots": [
+    "main",
+    "lens"
+   ],
+   "nanite": true,
+   "fbx_sha256": "5bc543eb175e4be86fd723f6114bf4f95c1a6c28e87423e80191c0f01954ba43",
+   "bounds_cm": [
+    [
+     -14.000021934509277,
+     -245.0,
+     0.0
+    ],
+    [
+     13.999983787536621,
+     9.0,
+     1018.9337768554688
+    ]
+   ]
+  },
+  "lantern": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_lantern.SM_INF_lantern",
+   "slots": [
+    "main",
+    "galv",
+    "glass",
+    "lens",
+    "trim"
+   ],
+   "nanite": false,
+   "fbx_sha256": "1e148152449414126fd2c3efd74ed4682d647766d341bdc0b21d578e6b51282d",
+   "bounds_cm": [
+    [
+     -260.0,
+     -260.0,
+     0.0
+    ],
+    [
+     260.0,
+     260.0,
+     430.0000305175781
+    ]
+   ]
+  },
+  "rail": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_rail.SM_INF_rail",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "2909b0abf5c7e911a108a7e585f22a53934b7153ea0f1f8f56ee5db3433a3217",
+   "bounds_cm": [
+    [
+     -6.556708740390604e-07,
+     -7.500009059906006,
+     0.0
+    ],
+    [
+     100.0,
+     7.500000476837158,
+     17.200000762939453
+    ]
+   ]
+  },
+  "railing_panel": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_railing_panel.SM_INF_railing_panel",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "76d4150e4adf2ea6f211e61b65a1852eb38cdefdda8849d0eadd7c9b1047cd07",
+   "bounds_cm": [
+    [
+     -3.000000238418579,
+     -3.0000176429748535,
+     0.0
+    ],
+    [
+     203.0,
+     3.000000238418579,
+     110.5
+    ]
+   ]
+  },
+  "sleeper_concrete": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_sleeper_concrete.SM_INF_sleeper_concrete",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "ae24d53fce9399e5d7c88dd8d9bde7017485e45ee9e4721c51c7ecb3debfbbb5",
+   "bounds_cm": [
+    [
+     -14.000011444091797,
+     -130.0,
+     0.0
+    ],
+    [
+     14.000011444091797,
+     130.0,
+     22.0
+    ]
+   ]
+  },
+  "sleeper_timber": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_sleeper_timber.SM_INF_sleeper_timber",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "6f9edfd5d257f7aa91ffa01d1e2e7c7c8cc8851842099d67957bc7b26860b8ea",
+   "bounds_cm": [
+    [
+     -12.500011444091797,
+     -130.0,
+     0.0
+    ],
+    [
+     12.500011444091797,
+     130.0,
+     15.000000953674316
+    ]
+   ]
+  },
+  "sphere": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_sphere.SM_INF_sphere",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "19fe790b09067464fc5b914e0b1f64ad8343f72a041ef75d439f9c81d832dcef",
+   "bounds_cm": [
+    [
+     -50.0,
+     -50.0,
+     -50.0
+    ],
+    [
+     50.0,
+     50.0,
+     50.0
+    ]
+   ]
+  },
+  "wire_x": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_wire_x.SM_INF_wire_x",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "c41a6d3856a492dd75d01512bf723c28853d32425d38fc97499f6c6d2f1b58f4",
+   "bounds_cm": [
+    [
+     -4.371138857095502e-06,
+     -50.00000762939453,
+     -43.30126953125
+    ],
+    [
+     100.00000762939453,
+     50.0,
+     43.30126953125
+    ]
+   ]
+  },
+  "wt_blade": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_wt_blade.SM_INF_wt_blade",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "d7484c105dea6e18b437ee719e9c72dd7c1b5dfd00ae4a3c7b4da665ef84138f",
+   "bounds_cm": [
+    [
+     -1.840454339981079,
+     -3.9520459175109863,
+     0.0
+    ],
+    [
+     1.6570981740951538,
+     3.9520459175109863,
+     100.0
+    ]
+   ]
+  },
+  "wt_hub": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_wt_hub.SM_INF_wt_hub",
+   "slots": [
+    "main"
+   ],
+   "nanite": true,
+   "fbx_sha256": "fcb001153848c6d948d5cf6e10ae53414d622e9547da382326a24812e84942cc",
+   "bounds_cm": [
+    [
+     -80.0,
+     -100.0,
+     -100.0
+    ],
+    [
+     220.0,
+     100.0,
+     100.0
+    ]
+   ]
+  },
+  "wt_nacelle": {
+   "mesh": "/Game/InfrastructureV1/SM_INF_wt_nacelle.SM_INF_wt_nacelle",
+   "slots": [
+    "main",
+    "galv"
+   ],
+   "nanite": true,
+   "fbx_sha256": "b8bf6eb76d8bce310678bc9707113c727785f774c5fa2e1db0c242037fbc6331",
+   "bounds_cm": [
+    [
+     -750.0,
+     -190.00003051757812,
+     -50.0
+    ],
+    [
+     400.0,
+     190.00006103515625,
+     437.5
+    ]
+   ]
+  }
+ },
+ "materials": {
+  "MI_INF_Paint": "/Game/InfrastructureV1/MI_INF_Paint.MI_INF_Paint",
+  "MI_INF_VC_Paint": "/Game/InfrastructureV1/MI_INF_VC_Paint.MI_INF_VC_Paint",
+  "MI_INF_Concrete": "/Game/InfrastructureV1/MI_INF_Concrete.MI_INF_Concrete",
+  "MI_INF_VC_Concrete": "/Game/InfrastructureV1/MI_INF_VC_Concrete.MI_INF_VC_Concrete",
+  "MI_INF_Galv": "/Game/InfrastructureV1/MI_INF_Galv.MI_INF_Galv",
+  "MI_INF_VC_Galv": "/Game/InfrastructureV1/MI_INF_VC_Galv.MI_INF_VC_Galv",
+  "MI_INF_Weathering": "/Game/InfrastructureV1/MI_INF_Weathering.MI_INF_Weathering",
+  "MI_INF_VC_Weathering": "/Game/InfrastructureV1/MI_INF_VC_Weathering.MI_INF_VC_Weathering",
+  "MI_INF_Timber": "/Game/InfrastructureV1/MI_INF_Timber.MI_INF_Timber",
+  "MI_INF_VC_Timber": "/Game/InfrastructureV1/MI_INF_VC_Timber.MI_INF_VC_Timber",
+  "MI_INF_Cable": "/Game/InfrastructureV1/MI_INF_Cable.MI_INF_Cable",
+  "MI_INF_VC_Cable": "/Game/InfrastructureV1/MI_INF_VC_Cable.MI_INF_VC_Cable",
+  "MI_INF_Steel": "/Game/InfrastructureV1/MI_INF_Steel.MI_INF_Steel",
+  "MI_INF_VC_Steel": "/Game/InfrastructureV1/MI_INF_VC_Steel.MI_INF_VC_Steel",
+  "MI_INF_Ceramic": "/Game/InfrastructureV1/MI_INF_Ceramic.MI_INF_Ceramic",
+  "MI_INF_VC_Ceramic": "/Game/InfrastructureV1/MI_INF_VC_Ceramic.MI_INF_VC_Ceramic",
+  "MI_INF_Lens": "/Game/InfrastructureV1/MI_INF_Lens.MI_INF_Lens",
+  "MI_INF_VC_Lens": "/Game/InfrastructureV1/MI_INF_VC_Lens.MI_INF_VC_Lens",
+  "MI_INF_Glass": "/Game/InfrastructureV1/MI_INF_Glass.MI_INF_Glass",
+  "MI_INF_VC_Glass": "/Game/InfrastructureV1/MI_INF_VC_Glass.MI_INF_VC_Glass",
+  "MI_INF_Rubber": "/Game/InfrastructureV1/MI_INF_Rubber.MI_INF_Rubber",
+  "MI_INF_VC_Rubber": "/Game/InfrastructureV1/MI_INF_VC_Rubber.MI_INF_VC_Rubber",
+  "MI_INF_Ballast": "/Game/InfrastructureV1/MI_INF_Ballast.MI_INF_Ballast",
+  "MI_INF_VC_Ballast": "/Game/InfrastructureV1/MI_INF_VC_Ballast.MI_INF_VC_Ballast",
+  "MI_INF_Rock": "/Game/InfrastructureV1/MI_INF_Rock.MI_INF_Rock",
+  "MI_INF_VC_Rock": "/Game/InfrastructureV1/MI_INF_VC_Rock.MI_INF_VC_Rock",
+  "MI_INF_Asphalt": "/Game/InfrastructureV1/MI_INF_Asphalt.MI_INF_Asphalt",
+  "MI_INF_VC_Asphalt": "/Game/InfrastructureV1/MI_INF_VC_Asphalt.MI_INF_VC_Asphalt",
+  "MI_INF_PaintWhite": "/Game/InfrastructureV1/MI_INF_PaintWhite.MI_INF_PaintWhite",
+  "MI_INF_VC_PaintWhite": "/Game/InfrastructureV1/MI_INF_VC_PaintWhite.MI_INF_VC_PaintWhite",
+  "MI_INF_PaintYellow": "/Game/InfrastructureV1/MI_INF_PaintYellow.MI_INF_PaintYellow",
+  "MI_INF_VC_PaintYellow": "/Game/InfrastructureV1/MI_INF_VC_PaintYellow.MI_INF_VC_PaintYellow",
+  "MI_INF_Sidewalk": "/Game/InfrastructureV1/MI_INF_Sidewalk.MI_INF_Sidewalk",
+  "MI_INF_VC_Sidewalk": "/Game/InfrastructureV1/MI_INF_VC_Sidewalk.MI_INF_VC_Sidewalk",
+  "MI_INF_Earth": "/Game/InfrastructureV1/MI_INF_Earth.MI_INF_Earth",
+  "MI_INF_VC_Earth": "/Game/InfrastructureV1/MI_INF_VC_Earth.MI_INF_VC_Earth",
+  "MI_INF_Masonry": "/Game/InfrastructureV1/MI_INF_Masonry.MI_INF_Masonry",
+  "MI_INF_VC_Masonry": "/Game/InfrastructureV1/MI_INF_VC_Masonry.MI_INF_VC_Masonry",
+  "MI_INF_Stay": "/Game/InfrastructureV1/MI_INF_Stay.MI_INF_Stay",
+  "MI_INF_VC_Stay": "/Game/InfrastructureV1/MI_INF_VC_Stay.MI_INF_VC_Stay",
+  "MI_INF_Water": "/Game/InfrastructureV1/MI_INF_Water.MI_INF_Water",
+  "MI_INF_VC_Water": "/Game/InfrastructureV1/MI_INF_VC_Water.MI_INF_VC_Water",
+  "MI_INF_Slot_Galv": "/Game/InfrastructureV1/MI_INF_Slot_Galv.MI_INF_Slot_Galv",
+  "MI_INF_Slot_Ceramic": "/Game/InfrastructureV1/MI_INF_Slot_Ceramic.MI_INF_Slot_Ceramic",
+  "MI_INF_Slot_Trim": "/Game/InfrastructureV1/MI_INF_Slot_Trim.MI_INF_Slot_Trim",
+  "MI_INF_Slot_Lens": "/Game/InfrastructureV1/MI_INF_Slot_Lens.MI_INF_Slot_Lens",
+  "MI_INF_Slot_Window": "/Game/InfrastructureV1/MI_INF_Slot_Window.MI_INF_Slot_Window",
+  "MI_INF_Slot_Under": "/Game/InfrastructureV1/MI_INF_Slot_Under.MI_INF_Slot_Under"
+ },
+ "detail_scans": {
+  "paint": "concrete_floor_01",
+  "concrete": "concrete_floor_01",
+  "galv": "concrete_floor_01",
+  "weathering": "dark_rock",
+  "timber": "dark_rock",
+  "steel": "concrete_floor_01",
+  "ballast": "gravel_stones",
+  "rock": "rock_face_03",
+  "asphalt": "asphalt_02",
+  "sidewalk": "concrete_floor_03",
+  "earth": "dry_ground_01",
+  "masonry": "cracked_concrete"
+ },
+ "license": "Original procedural geometry and materials (MIT): tools/infrastructure_kit_v1.py, tools/infrastructure_kit_v1_blender.py. Detail textures: CC0 scans already in the project (Poly Haven / ambientCG, data/assets/surfaces_v3/ATTRIBUTION.md)."
+}

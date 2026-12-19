@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_MirageIIING",
+  "title": "Dassault Mirage III NG (distant approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/914d8b78074475cfb9ba/review.blend",
+    "sha256": "e4ea00a9ac3e661884b0a6e87350f4841c5965edb9cc7c622b869e62eb676777"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/914d8b78074475cfb9ba/source.blend",
+    "bytes": 6856204,
+    "sha256": "914d8b78074475cfb9baa1d9bf798718820839a39c1659d67f622a26b76d7c9c",
+    "archive_entry": "Dassault Mirage III NG.blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/26707",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_mirageiiing.json",
+        "sha256": "e524a556338feaf9cb0f21e82eb471550eea65a1d2b893c8a926adcb08c49b28"
+      }
+    ],
+    "notice": "Corresponding uploader-declared CC BY4 plain selected exterior. Account declaration does not independently warrant upstream ownership. No GPL code/FDM, source scripts, bitmaps or detailed instruments imported.",
+    "third_party_rights_pending": false,
+    "conflicting_terms": false
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 8.22
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Dassault MirageIII-family8.22m span used only as an approximate appearance anchor. NG foreplanes retained; no exact NG dimensions or performance assertion."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "air",
+        "antennes",
+        "axeA",
+        "axeD",
+        "axeG",
+        "barre.001",
+        "canardD",
+        "canardG",
+        "canope",
+        "Cylinder.002",
+        "devantailes",
+        "direction",
+        "elevonD",
+        "elevonG",
+        "entrees",
+        "fuselage",
+        "perche",
+        "porteA1",
+        "porteA2",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "queue",
+        "roueA",
+        "roueD",
+        "roueG",
+        "spoilerDB",
+        "spoilerDH",
+        "spoilerGB",
+        "spoilerGH",
+        "tmp0",
+        "trous",
+        "trousailes",
+        "tuyere01",
+        "tuyere01.001",
+        "tuyere01.002",
+        "tuyere01.003",
+        "tuyere01.004",
+        "tuyere01.005",
+        "tuyere01.006",
+        "tuyere01.007",
+        "tuyere01.008",
+        "tuyere01.009",
+        "tuyere01.010",
+        "tuyere01.011",
+        "tuyere01.012",
+        "tuyere01.013",
+        "tuyere01.014",
+        "tuyere01.015",
+        "tuyere02",
+        "tuyere02.001",
+        "tuyere02.002",
+        "tuyere02.003",
+        "tuyere02.004",
+        "tuyere02.005",
+        "tuyere02.006",
+        "tuyere02.007",
+        "tuyere02.008",
+        "tuyere02.009",
+        "tuyere02.010",
+        "tuyere02.011",
+        "tuyere02.012",
+        "tuyere02.013",
+        "tuyere02.014",
+        "tuyere02.015",
+        "verriere"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.35,
+        0.39,
+        0.42
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed source landing gear/controls and selected exterior. Important rotors animate; small moving parts remain static.",
+  "changes": [
+    "Uniform size normalization and explicit exterior selection; source indexed shape preserved unless a separately recorded rigid pose is applied.",
+    "Original unbranded scalar finish; publisher images/scripts and detailed instrument/font layers omitted. Explicit Unreal sidedness/winding preparation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_or_class_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "calibrated_dimensions": false,
+    "approximate_scale_basis": "Dassault MirageIII-family8.22m span used only as an approximate appearance anchor. NG foreplanes retained; no exact NG dimensions or performance assertion.",
+    "default_scene_allowed": false,
+    "limitations": [
+      "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+      "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+      "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+      "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+      "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+    ]
+  },
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    },
+    "original_unbranded": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.35,
+            0.39,
+            0.42
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    }
+  }
+}

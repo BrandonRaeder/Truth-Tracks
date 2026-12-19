@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "asset": "Robinson R44 \"Raven\"",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/d8672fde22e438a57baa/source.zip",
+    "sha256": "d8672fde22e438a57baa4c88e923ddfc272bdeff06dac1921485b8015ed77932",
+    "bytes": 1993388
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/d8672fde22e438a57baa/extracted/Raven/raven.blend",
+    "bytes": 5999964,
+    "archive_entry": "Raven/raven.blend",
+    "sha256": "75af4eb65a9f46b7fe15ff3c5e47d86a3922bf76b5ad4cc1d297aa60721dc6b0"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/67808",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/d8672fde22e438a57baa/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "be44d5ee6dcc3531bbc532eecce6decd9cf43a6f64079b7c060b865f25fc12c1"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d8672fde22e438a57baa/extracted/Raven/Read-Me.txt",
+      "sha256": "755a5b44a613f7065c0889336270b8865995f617b39b2bddec92d39490670e34"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Archive separately grants author geometry under CC0; Read-Me identifies Emmanuel BARANGER. Selected cabin shell/seats have no separately credited contributor. Raven paint credits BACON Guillaume and is omitted. All source images replaced with original scalar materials."
+  ],
+  "selected_objects": [
+    "axe",
+    "axe.001",
+    "axe1",
+    "axe1.001",
+    "axe2",
+    "axe2.001",
+    "blade",
+    "blade.001",
+    "blade1",
+    "blade1.001",
+    "blade2",
+    "blade2.001",
+    "blade3",
+    "blade3.001",
+    "blade4",
+    "blade4.001",
+    "derive",
+    "echappe",
+    "fuselage",
+    "greenlight",
+    "interieur",
+    "intporteAD",
+    "intporteAG",
+    "intporteBD",
+    "intporteBG",
+    "inttour",
+    "intvitreAD",
+    "intvitreAG",
+    "intvitreBD",
+    "intvitreBG",
+    "intvitres",
+    "lights",
+    "pate",
+    "patins",
+    "planchet",
+    "porteAD",
+    "porteAG",
+    "porteBD",
+    "porteBG",
+    "protection",
+    "redlight",
+    "rotor0",
+    "rotor1",
+    "rotor10",
+    "rotor2",
+    "rotor3",
+    "rotor4",
+    "rotor5",
+    "rotor6",
+    "rotor7",
+    "rotor8",
+    "rotor9",
+    "rotortail",
+    "rotortail1",
+    "rotortail2",
+    "seat",
+    "seat.001",
+    "seat.002",
+    "seat.003",
+    "supportlampe",
+    "trous_1",
+    "verrelampe",
+    "vitreAD",
+    "vitreAG",
+    "vitreBD",
+    "vitreBG",
+    "vitres"
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/d8672fde22e438a57baa/legacy_migration_75af4eb65a9f46b7fe15/Textures/19fad1be06c729918701.png",
+      "sha256": "19fad1be06c729918701b2723507464279d50e8766f8dc5706e69923b03562a2",
+      "reason": "Original scalar PBR replaces this source image; review: BACON Guillaume 2011 visible on Raven paint; omitted."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d8672fde22e438a57baa/legacy_migration_75af4eb65a9f46b7fe15/Textures/27fc5b9a06e4af8987c0.png",
+      "sha256": "27fc5b9a06e4af8987c0bc9418621676589185683b7f49de3797d31bcbc656d3",
+      "reason": "Original scalar PBR replaces this source image; review: BACON Guillaume 2011 visible on Raven paint; omitted."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d8672fde22e438a57baa/legacy_migration_75af4eb65a9f46b7fe15/Textures/29a5d2769c95a930aec2.png",
+      "sha256": "29a5d2769c95a930aec2e07d79e0c657328e4ac5bd3ddc250b00246b085c8cb4",
+      "reason": "Original scalar PBR replaces this source image; review: BACON Guillaume 2011 visible on Raven paint; omitted."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d8672fde22e438a57baa/legacy_migration_75af4eb65a9f46b7fe15/Textures/16cc642794748ef988fc.png",
+      "sha256": "16cc642794748ef988fce4ab6bab33e69bf3e1120f80538d2644f8667f39c814",
+      "reason": "Original scalar PBR replaces this source image; review: BACON Guillaume 2011 visible on Raven paint; omitted."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d8672fde22e438a57baa/legacy_migration_75af4eb65a9f46b7fe15/Textures/b967e63d9cd42115577b.png",
+      "sha256": "b967e63d9cd42115577b3863b9a6b3026ec021318958281ac7c7677225187315",
+      "reason": "Original scalar PBR replaces this source image; review: BACON Guillaume 2011 visible on Raven paint; omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

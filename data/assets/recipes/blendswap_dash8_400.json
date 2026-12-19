@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Dash8_400",
+  "title": "Dash 8-400 (unbranded, experimental cruise)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/modern_fixed_wing/Dash8_400/flight.blend",
+    "sha256": "948b2ca0e2a92e3399539279e6fb74e206002b12efecd882d11ccb253990db6d"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/f9776f6a88f4a62de428/source.blend",
+    "sha256": "f9776f6a88f4a62de428061bc5a0202b3fb1b6941df654040ccea4f64371765f",
+    "bytes": 154387260,
+    "archive_entry": "Dash-8 q400 with cockpit.blend"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://blendswap.com/blend/24464",
+    "author": "TonyWony",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/dash8_page.html",
+        "sha256": "f7ec33243855977b6aebfdfe88e48f9d17477d540b5bb8318c1bfde61dc521d5"
+      },
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/license_mapping.html",
+        "sha256": "01eae688fec5b89738bb719285583175cc4d64b2c8eec22b07e60f76579daeea"
+      },
+      {
+        "file": "Saved/AssetReview/modern_fixed_wing/Dash8_400/ORIGINAL_PAINT_NOTICE.txt",
+        "sha256": "9dd1926295b8592d68cb1c977a9af535f02916c3edee6973d0c9522d3e98c9a0"
+      },
+      {
+        "file": "reports/dash8_400_modern_flight_authoring.json",
+        "sha256": "5377493025055e969b3b0869d39ae176c2782e2d304dc5762a0e10316015603b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_dash8_400_source_binding.json",
+        "sha256": "d2bc81ff1a2da050aa423cce64a8d3a56425f83da18b31a25f6519ad14035208"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_dash8_400.json",
+        "sha256": "ad9d11b9e3f26ce4301c72f31ec031147d3141368af7f9a39ca01f9595154f01"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific current creator mesh grant/file binding. Original unbranded CC0 paint; canonical ambientCG CC0 normal for F22. Source images,brand graphics,shaders and scripts omitted. Title/non-copyright-rights limitations retained in review."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 28.42,
+      "length": 32.83
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://dehavillandfield.com/wp-content/uploads/2022/08/Dash8_Spec_Sheet_web.pdf : manufacturer external span28.42m,length32.83m. https://www.easa.europa.eu/en/downloads/7257/en : EASA.IM.A.191 issue16 p30, R408 six-blade4.11m diameter,1020RPM maximum continuous. Manufacturer2025 specification lists3947shp maximum cruise power perengine. Gear-up height and exact source subtype unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "wings.002",
+        "wings.001",
+        "wings",
+        "tailplane",
+        "spinner",
+        "rudder trim tab",
+        "rudder",
+        "fuselarge.002",
+        "fuselarge.001",
+        "fuselarge",
+        "engien pods",
+        "elevtor trim tabs",
+        "elevtor",
+        "Cylinder.018",
+        "Cylinder.017",
+        "Cylinder.016",
+        "Cube.056",
+        "Cube.055",
+        "Cube.054",
+        "Cube.053",
+        "Cube.052",
+        "Cube.051",
+        "Cube.050",
+        "Cube.037",
+        "Cube.021",
+        "Cube",
+        "cockpit scape hacth"
+      ]
+    },
+    {
+      "role": "PropellerLeft",
+      "motion": "rotor",
+      "objects": [
+        "PropellerLeft"
+      ],
+      "pivot_source": [
+        -3.1296747260623508,
+        1.5888927314016554,
+        1.4355383374624782
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Six balanced source blade islands; centroid shaft centre. Direction/RPM900 are explicit visual cruise assumptions, below EASA1020maximum."
+    },
+    {
+      "role": "PropellerRight",
+      "motion": "rotor",
+      "objects": [
+        "PropellerRight"
+      ],
+      "pivot_source": [
+        3.1296747310294046,
+        1.5888927314016554,
+        1.4355383374624782
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Six balanced source blade islands; centroid shaft centre. Direction/RPM900 are explicit visual cruise assumptions, below EASA1020maximum."
+    }
+  ],
+  "materials": {
+    "Leather blue": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Unassigned": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Windshield": {
+      "base_color": [
+        0.025,
+        0.036,
+        0.045
+      ],
+      "roughness": 0.12,
+      "metallic": 0.0,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black leather": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black.001": {
+      "base_color": [
+        0.16,
+        0.2,
+        0.24
+      ],
+      "roughness": 0.6,
+      "metallic": 0.05,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black.002": {
+      "base_color": [
+        0.16,
+        0.2,
+        0.24
+      ],
+      "roughness": 0.6,
+      "metallic": 0.05,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "doors": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "floor": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "fuselarge": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/Dash8_400/original_paint.png",
+        "sha256": "fadeeabac0765c98f20d1ccdc6ea55d2dda15ec9d6c79e462f507a873c517461"
+      },
+      "base_color_encoding": "srgb",
+      "roughness_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/Dash8_400/original_roughness.png",
+        "sha256": "00a208b7bc9494ae256b65ea95d0510391215d6918491eedadac80ca8a922848"
+      },
+      "roughness_channel": "r",
+      "uv_layer": "automap"
+    },
+    "fuselarge blavk": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "props": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "red glow": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "changes": [
+    "Explicit reviewed exterior/cruise selection; source originals unchanged.",
+    "Small recorded source-forward proportion fit before uniform span/SI normalization; no ground-height or manufacturer CAD claim.",
+    "Original unbranded geometric window/door/coating atlases replace all publisher images; canonical CC0 Metal040 normal only for F22.",
+    "Dash8 source gear/interior objects omitted, source underside engine covers retained; six-blade props split and repaired radially to4.11m."
+  ],
+  "configuration": "Static airborne exterior with original coating; no gear/control animation,ground contact or named-manufacturer dynamics. Important Dash8 propellers separately driven. Long-body777 is an explicit family/reference-envelope approximation."
+}

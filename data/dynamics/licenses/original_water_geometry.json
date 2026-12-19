@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "Plugins/TruthOcean/LICENSE",
+  "grant": "The original TruthTracks implementation in the listed files is licensed under the referenced MIT license. Unreal Engine, external dependencies, downloaded assets and geographic data retain their own terms.",
+  "files": [
+    "Source/TruthTracks/AdaptiveLakeMesh.h",
+    "Source/TruthTracks/TruthCoastalDetail.cpp",
+    "Source/TruthTracks/TruthLakeMeshComponent.h",
+    "tools/check_coastal_mesh_sampling.py",
+    "tools/run_coastal_detail_batch.py",
+    "tools/publish_coastal_detail_checkpoint.py",
+    "tests/lake_mesh.cpp"
+  ],
+  "dependencies": "The standalone mesh core uses the C++ standard library. Runtime component integration depends on proprietary Unreal Engine. Python diagnostics use their separately licensed dependencies.",
+  "release_audit": "Scoped original-code grant; not a blanket asset or project release audit."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "tools/STORM_RENDER_LICENSE",
+  "license_text_sha256": "0714717b28a8e3af289051e1ab48c1a3688bcbd23e52539cde9b427bd0d0f2b8",
+  "grant": "Only the original listed tooling and scoped integration changes are granted under MIT. No asset artwork, geographic data or Unreal Engine is relicensed.",
+  "files": {
+    "tmp/render_storm_final_batch.py": "1cae63b6cdde0fea3ea406c47ef5ee206f17326c0ef19acdeeb621d8a2d6baf7",
+    "tests/test_storm_final_batch.py": "e44d35b12377511fcfbb255a1955abb9d2851a1ae738b0ddbefc86440beab051",
+    "tmp/combine_storm_final_media.py": "b93986c32b5a13ceb65e1ef0dc48c51a0df3688cc6de84386e27693d63331db3",
+    "tests/test_combine_storm_final_media.py": "e31792da6c81b6ee90023a31b274ff0cb70165162ea6657dfb522333ba4f6e52",
+    "tmp/rebind_storm_credits_template.py": "372fb38ed69514476d5ae487c960c281c8046340340f042ea55f221feed05732",
+    "tmp/review_water_micro_ablation.py": "d8eab060c4db3003db964202dcd493d9c199d92feef14cc49c95c4cb74bb3f0c",
+    "tests/test_cached_fleet_publish.py": "c41ac45043a27b6c6577724d1a40aec9f4e776a95029edc795efed9e2a89e577"
+  },
+  "original_integration_contributions_only": [
+    {
+      "file": "tools/run_thunderstorm_demo.py",
+      "scope": "Optional bounded water-reflection and optical-microdetail passthrough plus explicit render-setting metadata",
+      "sha256": "5e7f6c6c8108a1835f9f674476d7da100a27360776fb1ab3a18d4db52f762c0f"
+    },
+    {
+      "file": "tests/test_thunderstorm_demo.py",
+      "scope": "Actual export-parser interception test for reflection/microdetail passthrough and invalid bounds",
+      "sha256": "e919c6323ae61ce73bf6747552f983b69b99b51429a94132102b6e9e7d30deb1"
+    },
+    {
+      "file": "tools/compose_cached_fleet.py",
+      "scope": "Original bounded Windows sharing/access retry and resolved same-parent/no-overwrite checks for final publication only",
+      "sha256": "ffb65de4a790c6047d3a2069b56e3894d5b6ae7bbcc17a725938a922963ec576"
+    }
+  ]
+}

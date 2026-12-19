@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "models": [
+    "BlendSwap_CaudronG3",
+    "BlendSwap_FokkerTV",
+    "BlendSwap_Draco",
+    "BlendSwap_Saratoga",
+    "BlendSwap_Do26",
+    "BlendSwap_MirageIIING",
+    "BlendSwap_F11Tiger",
+    "BlendSwap_MewGull",
+    "BlendSwap_P1101",
+    "BlendSwap_T50",
+    "BlendSwap_X19",
+    "BlendSwap_Adversary_fuselage",
+    "BlendSwap_Adversary_TU14_Bison",
+    "BlendSwap_Adversary_yak_50",
+    "BlendSwap_Adversary_j7g",
+    "BlendSwap_Pe8",
+    "BlendSwap_Campini",
+    "BlendSwap_Hornet"
+  ],
+  "reviewed_views": [
+    "prepared exterior",
+    "prepared underside"
+  ],
+  "evidence": [
+    "Saved/Diagnostics/distance_aircraft/exterior_contact.png",
+    "Saved/Diagnostics/distance_aircraft/underside_contact.png"
+  ],
+  "observations": [
+    "All36 actual prepared views inspected together after final three-profile revision. Recognizable complete main airframes, attached fixed gear/floats and independent external rotors are adequate for distant-view use.",
+    "PA32 doors are closed; Do26 rear engine/pusher assemblies are horizontal; X19 all four nacelle/propeller assemblies are in a fixed approximate forward-cruise configuration.",
+    "Hornet is an autogyro, with separate main rotor and powered pusher; main rotor initial lateral phase keeps the generic visual width sensible. Forward flight only.",
+    "All90 bounded level,turn,climb,descent and speed-change cases pass. Exact variants, source heights, small seams, tiny controls and fine surface details are outside this acceptance pass.",
+    "MirageIIING retains its visibly raised static source canopy. This small source configuration detail is not further repaired in the distant-use wrap-up. Generic collection labels retain conflicting/unknown identity rather than asserting exact named aircraft."
+  ],
+  "limitations": [
+    "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+    "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+    "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+    "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+    "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+  ]
+}

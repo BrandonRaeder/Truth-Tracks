@@ -1,0 +1,119 @@
+{
+ "generator": "tools/understory_calibration_v1.py",
+ "materials": {
+  "pine_sapling_small_twig": {
+   "ue_materials": null,
+   "source": "pine_sapling_small/textures/pine_sapling_small_twig_diff_2k.png",
+   "pixels": 315874,
+   "mean_linear": [
+    0.0684,
+    0.078,
+    0.0321
+   ],
+   "target_linear": [
+    0.0489,
+    0.0698,
+    0.0195
+   ],
+   "desaturation": 0.0,
+   "factor": [
+    0.7146,
+    0.8953,
+    0.6096
+   ],
+   "sss": 0.08
+  },
+  "pine_tree_01_twig": {
+   "ue_materials": [
+    "/Game/Vegetation/Pines/Materials/M_OpenPineNeedles"
+   ],
+   "source": "pine_tree_01/textures/pine_tree_01_twig_diff_2k.png",
+   "pixels": 168775,
+   "mean_linear": [
+    0.1076,
+    0.1238,
+    0.0514
+   ],
+   "target_linear": [
+    0.0633,
+    0.0905,
+    0.0253
+   ],
+   "desaturation": 0.0,
+   "factor": [
+    0.5885,
+    0.731,
+    0.4932
+   ],
+   "sss": 0.5
+  },
+  "fir_sapling_medium_twigs": {
+   "ue_materials": [
+    "/Game/Vegetation/Materials/M_fir_sapling_medium_twigs"
+   ],
+   "source": "fir_sapling_medium/textures/fir_sapling_medium_twigs_diff_2k.png",
+   "pixels": 294895,
+   "mean_linear": [
+    0.0867,
+    0.1241,
+    0.0318
+   ],
+   "target_linear": [
+    0.0633,
+    0.0905,
+    0.0253
+   ],
+   "desaturation": 0.0,
+   "factor": [
+    0.7302,
+    0.7288,
+    0.7974
+   ],
+   "sss": 0.5
+  },
+  "moss_01": {
+   "ue_materials": null,
+   "source": "moss_01/textures/moss_01_diff_2k.jpg",
+   "pixels": 289862,
+   "mean_linear": [
+    0.0974,
+    0.098,
+    0.0164
+   ],
+   "target_linear": [
+    0.09,
+    0.107,
+    0.044
+   ],
+   "desaturation": 0.65,
+   "factor": [
+    0.9589,
+    1.1375,
+    0.6718
+   ],
+   "sss": 0.25
+  },
+  "lichen_01": {
+   "ue_materials": null,
+   "source": "moss_01/textures/moss_01_diff_2k.jpg",
+   "pixels": 289862,
+   "mean_linear": [
+    0.0974,
+    0.098,
+    0.0164
+   ],
+   "target_linear": [
+    0.3,
+    0.31,
+    0.24
+   ],
+   "desaturation": 0.85,
+   "factor": [
+    3.2337,
+    3.3384,
+    2.977
+   ],
+   "sss": 0.15
+  }
+ }
+}

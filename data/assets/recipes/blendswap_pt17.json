@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_PT17",
+  "title": "Boeing-Stearman Model PT 17 (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/legacy_migration_7fc85a99c52f36520444/derived.blend",
+    "sha256": "9bb1bc5ad10a7cc2ffbe557fb72c45d3cff9ced0e30b60d0c075636069f60c52"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/extracted/Stearman/stearman.blend",
+    "archive_entry": "Stearman/stearman.blend",
+    "bytes": 11640040,
+    "sha256": "7fc85a99c52f365204445fb4537a48414331274f71c3633ad0271862cb89ac58"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69750",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/extracted/Stearman/Read-Me.txt",
+        "sha256": "3a462848c0eb4170fa80415eb8116a5033243ca3f929d86e943cc094a7572068"
+      },
+      {
+        "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/extracted/69750 - LICENSE.html",
+        "sha256": "ef6e57f03132f349a436d3433fbb53f607d56c1f3bbd67a9ef2085a8b7ef7051"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_pt17.json",
+        "sha256": "ad7e57926732d53068cdc07536cac89cf05e990a16094f533e6fa18f6d0b177c"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.8044,
+      "length": 7.5438
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://museumofaviation.org/portfolio/pt-17-kaydet/ ; museum span32ft2in, length24ft9in. Original-source length is about4percent shorter at accepted span. Height not independently accepted; no exact serial-number claim."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes2",
+        "ailesB",
+        "ailesH",
+        "air",
+        "arbres",
+        "articuleDB",
+        "articuleDH",
+        "articuleGB",
+        "articuleGH",
+        "axeA",
+        "axeD",
+        "axeG",
+        "barres",
+        "base",
+        "blocpiston",
+        "cablages",
+        "cables",
+        "derive",
+        "direction",
+        "divers",
+        "echappe",
+        "fuselage",
+        "grille",
+        "interieur",
+        "intvitres",
+        "jambes",
+        "mancheA",
+        "mancheB",
+        "manetteA1",
+        "manetteA2",
+        "manetteB1",
+        "manetteB2",
+        "manetteB3",
+        "manetteB4",
+        "marches",
+        "montants",
+        "pieds",
+        "planchet",
+        "profondeur",
+        "rebord",
+        "roueA",
+        "roueD",
+        "roueG",
+        "sieges",
+        "structure",
+        "tourvitres",
+        "trous",
+        "vitres"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -3.5546735525131226,
+        0.0,
+        0.1230000052601099
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Source spinner radial centre and blade axial midpoint; constant visual RPM assumption, not engine-coupled."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/legacy_migration_7fc85a99c52f36520444/Textures/c56b7486a3951c285e15.png",
+        "sha256": "c56b7486a3951c285e15361a208c6eac2142ce31ace54518b1d8735502638ef1"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_12": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_13": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_16": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Silver": {
+      "base_color": [
+        0.5,
+        0.52,
+        0.55
+      ],
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "air": "TT_Original_DarkMetal",
+    "base": "TT_Original_Silver",
+    "blocpiston": "TT_Original_Silver",
+    "echappe": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed source landing gear retained, independent propeller. No gear animation or ground operations.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_D3A",
+  "title": "Aichi D3A Val (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/17c27611f7ab85b7b79c/review.blend",
+    "sha256": "31123f3cdcd497a63466f79e3b77dbc6da1cddb56ff88c65df1fc0d35eb651fa"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/17c27611f7ab85b7b79c/source.blend",
+    "bytes": 26389748,
+    "archive_entry": "Aichi D3A Val.blend",
+    "sha256": "17c27611f7ab85b7b79cf2c6819d36c458f0cc4cf65855b875f600bc59c81034"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/27457",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/remaining_propeller_geometry_inspection.json",
+        "sha256": "5861019f5869eca1d610c1ea25b0b05165e05933aeb36bc1176adb6d745abf91"
+      },
+      {
+        "file": "reports/heritage_propeller_primary_references.json",
+        "sha256": "6e35f751f52a6b46dc6fe496becd8f57530576217bbd8709a7edd0343cc674bf"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_d3a.json",
+        "sha256": "ed3b8b90fedd055e2391c07599e36dcda222dedff06858a3e469ff54ede8e2c7"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader declaration. Plain mesh only; original creator identity, exact variant and noncopyright rights unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 14.5288,
+      "length": 10.1854,
+      "height": 3.8608
+    },
+    "dimension_reference_objects": [
+      "accroche",
+      "aileronD",
+      "aileronD1",
+      "aileronG",
+      "aileronG1",
+      "ailes",
+      "ailes2",
+      "ailesD",
+      "ailesG",
+      "ailette01",
+      "ailette02",
+      "ailette03",
+      "ailette04",
+      "ailette05",
+      "ailette06",
+      "ailette07",
+      "ailette08",
+      "ailette09",
+      "ailette10",
+      "ailette11",
+      "ailette12",
+      "ailette13",
+      "ailette14",
+      "ailette15",
+      "ailette16",
+      "air",
+      "antenne",
+      "axeA",
+      "bol",
+      "cables",
+      "cacheD",
+      "cacheG",
+      "canopyA",
+      "canopyB",
+      "crosse",
+      "direction",
+      "echappements",
+      "fuselage",
+      "grilleair",
+      "guns.002",
+      "helice",
+      "pitot",
+      "profondeur",
+      "roueA",
+      "roueD",
+      "roueG",
+      "sousailes",
+      "supportvisee",
+      "trains",
+      "troucacheD",
+      "troucacheG",
+      "trous",
+      "trousD",
+      "trousG",
+      "visee",
+      "vitrecanopyA",
+      "vitrecanopyB",
+      "vitres",
+      "voletD1",
+      "voletD2",
+      "voletG1",
+      "voletG2"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://planesoffame.org/aircraft/plane-D3A2 ; Source exact D3A subvariant and manufacturer reference attitude remain unverified. Full level source envelope agrees within5percent; do not infer measured handling or ground operation."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 14.5288,
+    "basis": "Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "accroche",
+        "aileronD",
+        "aileronD1",
+        "aileronG",
+        "aileronG1",
+        "ailes",
+        "ailes2",
+        "ailesD",
+        "ailesG",
+        "ailette01",
+        "ailette02",
+        "ailette03",
+        "ailette04",
+        "ailette05",
+        "ailette06",
+        "ailette07",
+        "ailette08",
+        "ailette09",
+        "ailette10",
+        "ailette11",
+        "ailette12",
+        "ailette13",
+        "ailette14",
+        "ailette15",
+        "ailette16",
+        "air",
+        "antenne",
+        "axeA",
+        "cables",
+        "cacheD",
+        "cacheG",
+        "canopyA",
+        "canopyB",
+        "crosse",
+        "direction",
+        "echappements",
+        "fuselage",
+        "grilleair",
+        "guns.002",
+        "pitot",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "sousailes",
+        "supportvisee",
+        "trains",
+        "troucacheD",
+        "troucacheG",
+        "trous",
+        "trousD",
+        "trousG",
+        "visee",
+        "vitrecanopyA",
+        "vitrecanopyB",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -4.703404903411865,
+        -1.3425904950942407e-07,
+        -0.06795604796082651
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.7,
+        0.73,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Reviewed level exterior with fixed source landing gear and explicit external propellers; small controls static.",
+  "changes": [
+    "Publisher bitmaps, scripts and detailed instrument/font meshes omitted. Original scalar finishes retained; uniform SI scaling and explicit sidedness/winding conversion.",
+    "Spinner frame and geometric cross sections define separate visual propeller assemblies. RPM and handedness are uncoupled unmeasured priors.",
+    "Tyre-contact pitch is a separate diagnostic ground datum; level flight geometry is preserved without stretching, welding or ground-pose deformation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_fixed_gear_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "primary_dimensions": [
+      "width",
+      "length",
+      "height"
+    ],
+    "height_reference_pose_verified": false,
+    "fixed_gear_down": true,
+    "height_diagnostics": {
+      "level_flight_envelope_m": 3.884393404021858,
+      "published_height_m": 3.8608,
+      "manufacturer_pose_verified": false,
+      "accepted_as_manufacturer_height": false,
+      "tyre_contact_diagnostic": {
+        "passed": true,
+        "groups": [
+          [
+            "roueD",
+            "roueG"
+          ],
+          [
+            "roueA"
+          ]
+        ],
+        "angle_source_y_deg": 11.5794526543842,
+        "dimensions": [
+          9.974774036940527,
+          14.333789825439453,
+          3.0457453096307554
+        ],
+        "tyre_contact_spread_source_units": 0.0,
+        "basis": "Actual face-referenced tyre meshes support a common horizontal plane after a proper rigid pitch rotation. Diagnostic ground datum only; no gear deflection, tyre loading or manufacturer ground attitude calibration."
+      },
+      "tyre_contact_height_m": 3.0871824544285618,
+      "level_relative_error": 0.006111014303216367,
+      "tyre_contact_relative_error": -0.2003775242362822
+    },
+    "limitations": "Source exact D3A subvariant and manufacturer reference attitude remain unverified. Full level source envelope agrees within5percent; do not infer measured handling or ground operation."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "passed": true,
+      "candidate": {
+        "file": "Saved/Diagnostics/urban_canopy_v2/alki/scene.json",
+        "sha256": "cbe85aa8b3ad9269d087d244674c8fe12698b96c178920b66674d2f22fb50ce2"
+      },
+      "source_scene": {
+        "file": "tmp/urban_ground_continuity_v3/candidates_v1/scenes/ecology_alki.json",
+        "sha256": "bc338792f6a0731df61b2c5374be3252dfbbef18bb4cdea398a306cf2d7a105d"
+      },
+      "original_trees": 2511,
+      "additions": 231,
+      "maximum_reconstructed_root_error_m": 0.0,
+      "profiles": {
+        "file": "data/assets/vegetation/urban_tree_profiles_v1.json",
+        "sha256": "c338b091e55893af69eca143e269f5e615f3675e30eaebcd36b5ed328a284103"
+      },
+      "source_proposals_independent_of_order": true,
+      "corruption_checks": [
+        {
+          "case": "actual_added_height_changed",
+          "rejected": true
+        },
+        {
+          "case": "original_tree_position_changed",
+          "rejected": true
+        }
+      ],
+      "scope": "CPU reconstruction with padded source envelopes and selected rendered LOD0 terrain; no actual compiled XYZ/GPU/native visual acceptance."
+    },
+    {
+      "passed": true,
+      "candidate": {
+        "file": "Saved/Diagnostics/urban_canopy_v2/denver/scene.json",
+        "sha256": "4dedf009582ef7449222c3b44b58dff7fd1bb38f02b378357849560f7c0e691d"
+      },
+      "source_scene": {
+        "file": "tmp/urban_ground_continuity_v3/candidates_v1/scenes/ecology_denver.json",
+        "sha256": "d94e707f1e24b077ad39622669ccfea42f209c958609de30100320dcef3e2e2d"
+      },
+      "original_trees": 11,
+      "additions": 256,
+      "maximum_reconstructed_root_error_m": 0.0,
+      "profiles": {
+        "file": "data/assets/vegetation/urban_tree_profiles_v1.json",
+        "sha256": "c338b091e55893af69eca143e269f5e615f3675e30eaebcd36b5ed328a284103"
+      },
+      "source_proposals_independent_of_order": true,
+      "corruption_checks": [
+        {
+          "case": "actual_added_height_changed",
+          "rejected": true
+        },
+        {
+          "case": "original_tree_position_changed",
+          "rejected": true
+        }
+      ],
+      "scope": "CPU reconstruction with padded source envelopes and selected rendered LOD0 terrain; no actual compiled XYZ/GPU/native visual acceptance."
+    }
+  ],
+  "checker": {
+    "file": "tmp/urban_canopy_context_fix_v2/check_staged_candidates.py",
+    "sha256": "99bd966c36ab6644ce63f7592764cf65da279780b322d83ec1b2d2a6a0d03895"
+  }
+}

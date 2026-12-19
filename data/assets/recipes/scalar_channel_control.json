@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "Pipeline_Scalar_Channels",
+  "title": "Packed linear roughness/metalness control",
+  "asset_class": "scenery",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/scalar_channel_control/source.blend",
+    "sha256": "22314676eba9400934e47fbafb9cfd16564c360658607c7a1d0f260bf068c7bc"
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "urn:truthtracks:generated:scalar-channel-control",
+    "author": "TruthTracks procedural generator",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/scalar_channel_control/NOTICE.txt",
+        "sha256": "bfac63e9be242cd8ee42666ad87f3efcd88f67db7faf0b712a136f0a8270a717"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Original packed-data fixture; not a vehicle or runtime fleet choice."
+  },
+  "geometry": {
+    "forward_axis": "+X",
+    "up_axis": "+Z",
+    "scale_anchor": "length",
+    "target_dimensions_m": {
+      "length": 8,
+      "width": 2,
+      "height": 2
+    },
+    "origin": "bounds_center",
+    "dimension_basis": "Exact original procedural cube positions/dimensions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "PackedGB",
+        "PackedRA",
+        "Scalar"
+      ]
+    }
+  ],
+  "materials": {
+    "PackedGB": {
+      "base_color": [
+        0.3,
+        0.4,
+        0.5
+      ],
+      "roughness": 0.6,
+      "metallic": 0.2,
+      "roughness_texture": {
+        "file": "Saved/AssetReview/scalar_channel_control/packed.png",
+        "sha256": "8729d1bfcdc00645034fe0150869c66e3be8c833847a1af3dc8b14b54223e558"
+      },
+      "roughness_channel": "g",
+      "metallic_texture": {
+        "file": "Saved/AssetReview/scalar_channel_control/packed.png",
+        "sha256": "8729d1bfcdc00645034fe0150869c66e3be8c833847a1af3dc8b14b54223e558"
+      },
+      "metallic_channel": "b",
+      "uv_layer": "UVMap"
+    },
+    "PackedRA": {
+      "base_color": [
+        0.3,
+        0.4,
+        0.5
+      ],
+      "roughness": 0.6,
+      "metallic": 0.2,
+      "roughness_texture": {
+        "file": "Saved/AssetReview/scalar_channel_control/packed.png",
+        "sha256": "8729d1bfcdc00645034fe0150869c66e3be8c833847a1af3dc8b14b54223e558"
+      },
+      "roughness_channel": "r",
+      "metallic_texture": {
+        "file": "Saved/AssetReview/scalar_channel_control/packed.png",
+        "sha256": "8729d1bfcdc00645034fe0150869c66e3be8c833847a1af3dc8b14b54223e558"
+      },
+      "metallic_channel": "a",
+      "uv_layer": "UVMap"
+    },
+    "Scalar": {
+      "base_color": [
+        0.3,
+        0.4,
+        0.5
+      ],
+      "roughness": 0.6,
+      "metallic": 0.2
+    }
+  },
+  "changes": [
+    "Distinct analytic RGBA values exercise two packed channel pairings and a scalar fallback."
+  ]
+}

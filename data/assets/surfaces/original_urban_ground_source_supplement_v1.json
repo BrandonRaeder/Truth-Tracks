@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "kind": "truthtracks_original_urban_ground_source_identity_supplement_v1",
+  "publication_state": "docs_staged_for_root_promotion",
+  "implementation_edits": false,
+  "scope": "Current identities for two already MIT-granted whole original tools and their existing tests. No additional licensing scope, engine/asset/data grants or shared-code relicensing.",
+  "files": [
+    {
+      "file": "tools/urban_paving.py",
+      "sha256": "e071468e1966f6b91c6d28bcec1d9a304cc04a0601a8b0f23804b28baacc094a",
+      "bytes": 33279,
+      "grant": {
+        "file": "tools/URBAN_PAVING_LICENSE",
+        "sha256": "cf60e2859cc38e5f0f03e74cc2ee3f4e29f04db35ff8f49db5bab919927c76c4",
+        "bytes": 1607
+      },
+      "change": "Reviewed v3 unknown-residual and source-supported paving continuity policy."
+    },
+    {
+      "file": "tools/tests/test_urban_paving.py",
+      "sha256": "6ce8e0057b625af391e282f545e4aa35ce5a5f74e912d22d2f8498a4d5194dee",
+      "bytes": 14817,
+      "grant": {
+        "file": "tools/URBAN_PAVING_LICENSE",
+        "sha256": "cf60e2859cc38e5f0f03e74cc2ee3f4e29f04db35ff8f49db5bab919927c76c4",
+        "bytes": 1607
+      }
+    },
+    {
+      "file": "tools/urban_ground_replay.py",
+      "sha256": "390b1adcb2b073f4be11a2eda774d21500569a8906488bfc86449a1e14a55064",
+      "bytes": 10280,
+      "grant": {
+        "file": "tools/URBAN_GROUND_NATIVE_LICENSE",
+        "sha256": "075bd077637f639d3f2cc277d4aad9db4d4f448bbeb93bc6de81efe16d4379e1",
+        "bytes": 1790
+      },
+      "change": "Per-validation-call verified resource cache keyed by directory/path/SHA/budget; every actual component remains checked."
+    },
+    {
+      "file": "tools/tests/test_urban_ground_material.py",
+      "sha256": "0fa890310f63bd66dad74bce2e14302cea14bac8813be8585146e8f3be58c438",
+      "bytes": 8649,
+      "grant": {
+        "file": "tools/URBAN_GROUND_NATIVE_LICENSE",
+        "sha256": "075bd077637f639d3f2cc277d4aad9db4d4f448bbeb93bc6de81efe16d4379e1",
+        "bytes": 1790
+      }
+    }
+  ],
+  "source_promotion": {
+    "file": "reports/urban_ground_continuity_source_promotion_v3.json",
+    "sha256": "0c596a56dc2f26bb4f99ab413cd3122ac53515f62288cbee7e5d01283f3df392",
+    "bytes": 1460
+  },
+  "actual_replay": {
+    "file": "reports/urban_paving_native_replay_cached_v1.json",
+    "sha256": "f3e35c748b3d68ae15b36fbb3ed732ca32e15bbe6a9aad163f795bc92a324cdf",
+    "bytes": 644,
+    "passed": true,
+    "actual_bindings": 326,
+    "native_material_bindings": 324,
+    "context_bindings": 2,
+    "strict_current_assets": true
+  },
+  "milestone": {
+    "file": "reports/urban_ground_continuity_milestone_v3.json",
+    "sha256": "554fcda117c5beff63ed52be43ee015bdbe843b4fe4c2ef934d314ec184e6349",
+    "bytes": 3376
+  },
+  "tests": "Root reported the existing nine material/composition/corruption tests pass; not rerun for this documentation-only supplement.",
+  "exclusions": "Referenced OSM/geographic records, imagery, scans, asset packages, Unreal Engine and dependencies retain their separate terms. No shader/native change is part of the cache optimization."
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_AntoinetteIV",
+  "title": "Early Antoinette family (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/antoinette/flight.blend",
+    "sha256": "12d54a6cc5e703d48b849606e3c3c35e6803333edc12aaaf19fff5cd090e8188"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/ea1f938b17838e9ea30b/extracted/Antoinette/antoinette.blend",
+    "bytes": 7762988,
+    "archive_entry": "Antoinette/antoinette.blend",
+    "sha256": "c663ea2041a7b06bcb0ac574af6b1ee542d8d08527c535065db3ba65f408261a"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "http://www.blendswap.com/blends/view/66706",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/ea1f938b17838e9ea30b/extracted/Antoinette/Read-Me.txt",
+        "sha256": "a3a12eb28489602262a746fceec82a022254085ed37ff6b820f48590a68d1d0c"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/ea1f938b17838e9ea30b/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "5ddf6def5ce7cc301eaaee061bd07d883887bdc4f9f5c3a902c560666bac46a0"
+      },
+      {
+        "file": "reports/antoinette_primary_reference.json",
+        "sha256": "12c9102170566a02e2f7e9bc1cd7a89e70beccbb17d3bb0948564068d7241aa0"
+      },
+      {
+        "file": "reports/antoinette_authoring.json",
+        "sha256": "4460317340960366f95bb4734f57355194afd195066781ec46df73a5e6ef7524"
+      },
+      {
+        "file": "reports/historical_planform_measurements.json",
+        "sha256": "5f653e876f28e0855aeeb2d483e499697a3268d1986878d4c97daf4634624b60"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_antoinetteiv.json",
+        "sha256": "94263be737d43c622865a530b1b0e87f4db42c58ce170c23c05d0243fec408cf"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Select the independently supplied asset-specific CC0 declaration for Antoinette IV by Helijah. Packaged GPL Read-Me is preserved as provenance and not imported; its Aero Commander500 heading is a copied/mismatched title. The named CC0 notice and creator AntoinetteIV/VII page identify the chosen source family. All publisher bitmaps/scripts and detailed instrument layers omitted. No GPL code or FDM imported."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 12.8,
+      "length": 11.5
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Contemporary Progress1Sep1909p379 reprint of The Times reports early Latham Antoinette length11.50m and span12.80m. Browser OCR actually read; scanned images unavailable,so facsimile and exact Roman-numeral variant are unverified. Uniform source scale anchors12.80m span and full length differs by less than1percent. Creator labels the model IV/VII; retained ailerons and source configuration make this a family inspection approximation. Height,CG and manufacturer CAD remain uncalibrated."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "attaches",
+        "attachesvolants",
+        "axes",
+        "bidons",
+        "blocmoteur",
+        "bouchons",
+        "bougies",
+        "cables",
+        "Cylinder",
+        "direction",
+        "disque",
+        "echappes",
+        "entrees",
+        "fuselage",
+        "intaileronD",
+        "intaileronG",
+        "intailes",
+        "intdirection",
+        "interior",
+        "intprofondeur",
+        "inttail",
+        "pistons",
+        "portesbidons",
+        "profondeur",
+        "radiateurs",
+        "renforts",
+        "roueD",
+        "roueG",
+        "siege",
+        "structure",
+        "tail",
+        "tenseurs",
+        "tuyaux",
+        "volantD",
+        "volantG"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice1",
+        "helice2"
+      ],
+      "pivot_source": [
+        -5.406823754310608,
+        -5.122274160385132e-08,
+        0.30944594740867615
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "materials": {
+    "Antoinette_Finish_0": {
+      "base_color": [
+        0.66,
+        0.52,
+        0.31
+      ],
+      "metallic": 0.0,
+      "roughness": 0.82,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Antoinette_Finish_1": {
+      "base_color": [
+        0.28,
+        0.12,
+        0.045
+      ],
+      "metallic": 0.0,
+      "roughness": 0.58,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Antoinette_Finish_2": {
+      "base_color": [
+        0.14,
+        0.15,
+        0.16
+      ],
+      "metallic": 0.6,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Antoinette_Finish_3": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Antoinette_Finish_4": {
+      "base_color": [
+        0.38,
+        0.4,
+        0.42
+      ],
+      "metallic": 0.72,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed source gear and ailerons,one two-blade paddle/inner-structure propeller assembly. Bounded low-speed inspection only; no exact historical flight reconstruction.",
+  "changes": [
+    "Own unmarked cloth/wood/metal scalar finishes; all publisher images/scripts omitted.",
+    "Single propeller assembly combines the two source pieces; no fake alternative blur disk.",
+    "Uniform12.80m span normalization with independent full11.50m length check; height remains uncalibrated."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_approximation",
+    "exact_variant_verified": false,
+    "primary_facsimile_verified": false,
+    "manufacturer_CAD_verified": false,
+    "full_visual_dimensions_m": [
+      11.52971702216637,
+      12.8,
+      3.291401452463728
+    ],
+    "reference_length_error_fraction": 0.002584088884032054,
+    "full_height_calibrated": false,
+    "fixed_gear_down": true,
+    "default_scene_allowed": false,
+    "geometric_projected_wing_area_m2": 30.949335261333864,
+    "published_sustaining_surface_m2": 50,
+    "area_discrepancy_resolved": false
+  }
+}

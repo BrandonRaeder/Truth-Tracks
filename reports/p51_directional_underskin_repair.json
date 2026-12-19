@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "source": {
+    "file": "Saved/AssetReview/held_repairs/P51/flight.blend",
+    "sha256": "4c42d3a5fbc407e7cec0569deaeea587b54fd01680ddfa679f1dca095b72c983"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/held_repairs/P51/oriented_flight.blend",
+    "sha256": "4523d9655458a68efd7489af52b36245e220435c94c412f35005852f8b51265d"
+  },
+  "directional_samples": 20000,
+  "candidate_samples": 67,
+  "reversed_faces": [
+    {
+      "source_face": 1961,
+      "lower_sample": [
+        -0.469696968793869,
+        -1.158080816268921,
+        0.16071319580078125
+      ],
+      "upper_sample": [
+        -0.469696968793869,
+        -1.158080816268921,
+        0.43730640411376953
+      ],
+      "normal_before": [
+        -0.23421677947044373,
+        0.04002798721194267,
+        0.9713600277900696
+      ]
+    },
+    {
+      "source_face": 865,
+      "lower_sample": [
+        0.3799999952316284,
+        -1.158080816268921,
+        0.1823406219482422
+      ],
+      "upper_sample": [
+        0.3799999952316284,
+        -1.158080816268921,
+        0.4860506057739258
+      ],
+      "normal_before": [
+        0.23421688377857208,
+        0.04002797603607178,
+        0.9713600277900696
+      ]
+    },
+    {
+      "source_face": 1242,
+      "lower_sample": [
+        0.5369697213172913,
+        -1.6964646577835083,
+        0.2552652359008789
+      ],
+      "upper_sample": [
+        0.5369697213172913,
+        -1.6964646577835083,
+        0.3397178649902344
+      ],
+      "normal_before": [
+        -0.22539956867694855,
+        0.5126479268074036,
+        0.8284848928451538
+      ]
+    }
+  ],
+  "corner_binding_unchanged": true,
+  "corner_binding_sha256": "727055289e41fb6070a70ebdca1b5e86e49c9a09413058df682b678eb1071fe0",
+  "scope": "Bounded directional exterior repair of the known P51 wing-root region only. No whole-aircraft centroid heuristic,vertex movement,output welding or closure of radiator/cockpit/source cavities."
+}

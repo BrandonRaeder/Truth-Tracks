@@ -1,0 +1,74 @@
+{
+  "observed_utc": "2026-10-16T20:10:44.955073+00:00",
+  "type": "agent_transcription_of_primary_web_fields_not_downloaded_HTML",
+  "sources": [
+    {
+      "id": "Typhoon",
+      "url": "https://www.eurofighter.com/",
+      "publisher": "Eurofighter consortium",
+      "fields": {
+        "length_m": 15.96,
+        "span_m": 10.95
+      },
+      "scope": "Family dimensions,not exact source variant or handling. Primary maker preferred for this family reference.",
+      "secondary_primary": [
+        {
+          "url": "https://www.bundeswehr.de/en/organization/german-air-force/eurofighter",
+          "fields": {
+            "length_m": 15.96,
+            "span_m": 10.95,
+            "wing_area_m2": 50
+          }
+        },
+        {
+          "url": "https://www.raf.mod.uk/aircraft/current-aircraft/typhoon-fgr41/",
+          "fields": {
+            "length_m": 15.96,
+            "span_m": 11.09
+          },
+          "scope": "Current RAF FGR4 page differs slightly in span; source not identified as FGR4. Retain the difference rather than treating all configurations as identical."
+        }
+      ]
+    },
+    {
+      "id": "Su34",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/lineup/su-34/",
+      "publisher": "United Aircraft Corporation",
+      "fields": {
+        "length_m": 23.4,
+        "span_m": 15.2,
+        "height_m": 6.09
+      },
+      "scope": "Published Su34E export-family reference envelope,not identification of the source serial or measured CAD.",
+      "secondary_primary": [
+        {
+          "url": "https://elements.rostec.ru/media/news/su-34-boevoy-selezen-v-zone-svo/",
+          "fields": {
+            "length_m": 23.4,
+            "span_m": 15.2
+          }
+        },
+        {
+          "url": "https://www.dvidshub.net/image/9081747/sukhoi-su-34-front-orthographic-view",
+          "fields": {
+            "span_alternatives_m": [
+              14.7,
+              15.2
+            ]
+          },
+          "scope": "US Navy published alternative spans; do not silently mix alternatives with UAC envelope."
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "T50",
+      "reason": "Current UAC Su57 page found but no numeric dimensional fields verified for this source prototype. Secondary sources disagree between19.7/20.1m length and14.0/14.1m span. No runtime promotion from these secondary figures.",
+      "urls": [
+        "https://www.uacrussia.ru/en/aircraft/lineup/military/su-57/",
+        "https://roe.ru/pdfs/pdf_6929.pdf"
+      ]
+    }
+  ]
+}

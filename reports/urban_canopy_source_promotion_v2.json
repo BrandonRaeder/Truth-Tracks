@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "file": "tools/prepare_urban_canopy.py",
+      "sha256": "dfccfa7041384b0a81bfaeca68784852785c43a468235de62245e79463ab7d76",
+      "source": "tmp/urban_canopy_context_fix_v2/prepare_urban_canopy.py"
+    },
+    {
+      "file": "data/assets/vegetation/urban_tree_profiles_v1.json",
+      "sha256": "c338b091e55893af69eca143e269f5e615f3675e30eaebcd36b5ed328a284103",
+      "source": "tmp/urban_canopy_context_fix_v2/tree_profiles.json"
+    },
+    {
+      "file": "tools/tests/test_urban_canopy.py",
+      "sha256": "6425a0c72d3e89c935e6cd8cc98f32d8f2b1bc2eb80a5df4799f7b8bbaca0587",
+      "source": "tmp/urban_canopy_context_fix_v2/test_urban_canopy.py"
+    }
+  ],
+  "cases": [
+    {
+      "scene": {
+        "file": "Saved/Diagnostics/urban_canopy_v2/alki/scene.json",
+        "sha256": "cbe85aa8b3ad9269d087d244674c8fe12698b96c178920b66674d2f22fb50ce2"
+      },
+      "source_scene": {
+        "file": "tmp/urban_ground_continuity_v3/candidates_v1/scenes/ecology_alki.json",
+        "sha256": "bc338792f6a0731df61b2c5374be3252dfbbef18bb4cdea398a306cf2d7a105d"
+      },
+      "profiles": {
+        "file": "data/assets/vegetation/urban_tree_profiles_v1.json",
+        "sha256": "c338b091e55893af69eca143e269f5e615f3675e30eaebcd36b5ed328a284103"
+      },
+      "producer": {
+        "file": "tools/prepare_urban_canopy.py",
+        "sha256": "dfccfa7041384b0a81bfaeca68784852785c43a468235de62245e79463ab7d76"
+      },
+      "existing_rows_preserved": 2511,
+      "context_neighbor_count": 6339,
+      "additions": 231,
+      "support_counts": {
+        "mapped_stem_and_independent_NIR": 6,
+        "joint_predicted_canopy_and_NIR": 225
+      }
+    },
+    {
+      "scene": {
+        "file": "Saved/Diagnostics/urban_canopy_v2/denver/scene.json",
+        "sha256": "4dedf009582ef7449222c3b44b58dff7fd1bb38f02b378357849560f7c0e691d"
+      },
+      "source_scene": {
+        "file": "tmp/urban_ground_continuity_v3/candidates_v1/scenes/ecology_denver.json",
+        "sha256": "d94e707f1e24b077ad39622669ccfea42f209c958609de30100320dcef3e2e2d"
+      },
+      "profiles": {
+        "file": "data/assets/vegetation/urban_tree_profiles_v1.json",
+        "sha256": "c338b091e55893af69eca143e269f5e615f3675e30eaebcd36b5ed328a284103"
+      },
+      "producer": {
+        "file": "tools/prepare_urban_canopy.py",
+        "sha256": "dfccfa7041384b0a81bfaeca68784852785c43a468235de62245e79463ab7d76"
+      },
+      "existing_rows_preserved": 11,
+      "context_neighbor_count": 32,
+      "additions": 256,
+      "support_counts": {
+        "mapped_stem_and_independent_NIR": 251,
+        "joint_predicted_canopy_and_NIR": 5
+      }
+    }
+  ],
+  "scope": "Reviewed opt-in offline preparation on v3 paving parents. Source scenes and original tree rows preserved; GPU admission pending. No online default activation."
+}

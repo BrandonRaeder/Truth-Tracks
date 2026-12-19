@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "algorithm": "original_periodic_gradient_cellular_v1",
+  "seed": 64013,
+  "textures": {
+    "CloudShapeNoise128": {
+      "raw_file": "Saved/Diagnostics/cloud_noise/shape128.bgra",
+      "dimensions": [
+        128,
+        128,
+        128
+      ],
+      "bytes": 8388608,
+      "sha256": "1366ee7c93d6badfe78a355ceaa81e7fa5fc15d71667e84c1704934c6ee05b60",
+      "gpu_bytes_with_mips": 9586980,
+      "rgba_channel_mean": [
+        0.5180559102226706,
+        0.5576733308679918,
+        0.5576697891833735,
+        0.5575988937826718
+      ]
+    },
+    "CloudErosionNoise32": {
+      "raw_file": "Saved/Diagnostics/cloud_noise/erosion32.bgra",
+      "dimensions": [
+        32,
+        32,
+        32
+      ],
+      "bytes": 131072,
+      "sha256": "205d6e33078f715bbdf98ac8891509121f87926f1e233d7127e26e1106d64bae",
+      "gpu_bytes_with_mips": 149796,
+      "rgba_channel_mean": [
+        0.5527549594056372,
+        0.5583821614583333,
+        0.5584455901501225,
+        0.5583821614583333
+      ]
+    }
+  },
+  "total_gpu_bytes_with_mips": 9736776,
+  "source_license": "MIT",
+  "source_imagery": false,
+  "scope": "Deterministic original noise cache generation; not rendered cloud or meteorological validation."
+}

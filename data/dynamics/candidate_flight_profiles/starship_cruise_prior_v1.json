@@ -1,0 +1,40 @@
+{
+  "id": "starship_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 14.014596756252306,
+  "wing_span_m": 16.57858,
+  "wing_area_m2": 26.1,
+  "mass_kg": 5500,
+  "inertia_kg_m2": [
+    30233.424629803994,
+    32407.472169659017,
+    59508.85195948985
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.037783830909978014,
+  "nominal_speed_mps": 110,
+  "accepted_speed_range_mps": [
+    75,
+    145
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Beechcraft StarShip One-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://pimaair.org/museum-aircraft/beechcraft-starship/ ; owner museum2000A span54ft4.7in,length46ft1in. Source is a Starship-family approximation, not an identified serial or proof-of-concept scale model. Height/propeller diameter and local sections remain unverified.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 1790000,
+  "propulsive_efficiency": 0.8
+}

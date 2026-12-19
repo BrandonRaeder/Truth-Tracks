@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "model": "shared_roof_surface_v1",
+  "roles": {
+    "membrane": {
+      "source_role": "asphalt",
+      "dimensions_m": [
+        3.000000238418579,
+        3.0
+      ],
+      "mean_linear_luminance": 0.10497199823339247,
+      "textures": {
+        "color": "/Game/Materials/Surfaces/T_asphalt_color.T_asphalt_color",
+        "normal": "/Game/Materials/Surfaces/T_asphalt_normal.T_asphalt_normal",
+        "roughness": "/Game/Materials/Surfaces/T_asphalt_roughness.T_asphalt_roughness"
+      }
+    },
+    "shingle": {
+      "source_role": "asphalt",
+      "dimensions_m": [
+        3.000000238418579,
+        3.0
+      ],
+      "mean_linear_luminance": 0.10497199823339247,
+      "textures": {
+        "color": "/Game/Materials/Surfaces/T_asphalt_color.T_asphalt_color",
+        "normal": "/Game/Materials/Surfaces/T_asphalt_normal.T_asphalt_normal",
+        "roughness": "/Game/Materials/Surfaces/T_asphalt_roughness.T_asphalt_roughness"
+      }
+    },
+    "slate": {
+      "source_role": "slate",
+      "dimensions_m": [
+        3.0,
+        3.0
+      ],
+      "mean_linear_luminance": 0.2548142024356532,
+      "textures": {
+        "color": "/Game/Buildings/Materials/T_slate_color.T_slate_color",
+        "normal": "/Game/Buildings/Materials/T_slate_normal.T_slate_normal",
+        "roughness": "/Game/Buildings/Materials/T_slate_roughness.T_slate_roughness"
+      }
+    },
+    "metal": {
+      "source_role": "metal",
+      "dimensions_m": [
+        3.0,
+        3.0
+      ],
+      "mean_linear_luminance": 0.16377167013171423,
+      "textures": {
+        "color": "/Game/Buildings/Materials/T_metal_color.T_metal_color",
+        "normal": "/Game/Buildings/Materials/T_metal_normal.T_metal_normal",
+        "roughness": "/Game/Buildings/Materials/T_metal_roughness.T_metal_roughness"
+      }
+    },
+    "grass": {
+      "source_role": "grass",
+      "dimensions_m": [
+        2.509999990463257,
+        2.509999990463257
+      ],
+      "mean_linear_luminance": 0.12148284123172663,
+      "textures": {
+        "color": "/Game/Materials/Surfaces/T_grass_color.T_grass_color",
+        "normal": "/Game/Materials/Surfaces/T_grass_normal.T_grass_normal",
+        "roughness": "/Game/Materials/Surfaces/T_grass_roughness.T_grass_roughness"
+      }
+    }
+  },
+  "textures": [
+    {
+      "path": "/Game/Materials/Surfaces/T_asphalt_color.T_asphalt_color",
+      "file": "Content/Materials/Surfaces/T_asphalt_color.uasset",
+      "sha256": "31bdb78b6a2e0fa98aefb41e833695eadf6b3aafac19959a1c7daee481417cc7",
+      "source": {
+        "path": "data/assets/surfaces/asphalt_02/color_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_diff_4k.png",
+        "sha256": "4ae49860c0323b7dc123b3e4e63d1d63b4bcd812ea70720f578e18f996556860",
+        "md5": "3e5c919c5cbe490c1fafb1214e6914b5",
+        "bytes": 37864817,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_asphalt_normal.T_asphalt_normal",
+      "file": "Content/Materials/Surfaces/T_asphalt_normal.uasset",
+      "sha256": "9a5ad2b32bf84887586648d4a5f7e599bb442993d20adeee1facff8fc715fc47",
+      "source": {
+        "path": "data/assets/surfaces/asphalt_02/normal_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_nor_dx_4k.png",
+        "sha256": "822f49078461e352b7fc329e0b1087c3415b6f328d107209e040b0e1b9a0a502",
+        "md5": "72c9e1afad03b697a8784988fbca489f",
+        "bytes": 34046778,
+        "resolution": "4k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_asphalt_roughness.T_asphalt_roughness",
+      "file": "Content/Materials/Surfaces/T_asphalt_roughness.uasset",
+      "sha256": "a0d38f4cb45a546fbb7b95a42945740f3ec39056943dcef0cd8eedcfb8678aa8",
+      "source": {
+        "path": "data/assets/surfaces/asphalt_02/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_02/asphalt_02_rough_2k.png",
+        "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+        "md5": "abe845088afbcbfd05b8f103488df6b6",
+        "bytes": 2987659,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_slate_color.T_slate_color",
+      "file": "Content/Buildings/Materials/T_slate_color.uasset",
+      "sha256": "1db26da4236ea040990c401e0c3ca4c1512169f5248fb500983a35b8defe92db",
+      "source": {
+        "path": "data/assets/buildings/roof_slates_02/color_4k.jpg",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/roof_slates_02/roof_slates_02_diff_4k.jpg",
+        "sha256": "34fb590275ce0e6f66cf4472577d222265957a7d56c315254df11da339555edc",
+        "md5": "9c24999354d88b0aba7ad8db9213c48c",
+        "bytes": 6013502,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_slate_normal.T_slate_normal",
+      "file": "Content/Buildings/Materials/T_slate_normal.uasset",
+      "sha256": "a8f2066164eea981e5cb561d7904cfcc6cc400d0bbfbc212aa6d2a54bafc9d2e",
+      "source": {
+        "path": "data/assets/buildings/roof_slates_02/normal_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/roof_slates_02/roof_slates_02_nor_dx_2k.png",
+        "sha256": "2267bb3dfabeb23c4223c2e8484407c1fbe846dd0585cd93c5ba68d796139502",
+        "md5": "c01fb6b21f212ea5b65bd4c569565815",
+        "bytes": 23806898,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_slate_roughness.T_slate_roughness",
+      "file": "Content/Buildings/Materials/T_slate_roughness.uasset",
+      "sha256": "34d673d19c6ddec43b6e401eaceb7d48371b8304de3ac0a7caf5c9ae76b01e7f",
+      "source": {
+        "path": "data/assets/buildings/roof_slates_02/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/roof_slates_02/roof_slates_02_rough_2k.png",
+        "sha256": "42c10ee19706419435a930f8a5525bb786b6bc8ae32a088c06d7c56cd606eee0",
+        "md5": "35898a535ffd197016f4602d6ccd679c",
+        "bytes": 8221453,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_metal_color.T_metal_color",
+      "file": "Content/Buildings/Materials/T_metal_color.uasset",
+      "sha256": "54d9bee551e828d26bea73d8a33fa5e33ada50225277adcb7e94585eb57c7dfa",
+      "source": {
+        "path": "data/assets/buildings/factory_wall/color_4k.jpg",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/factory_wall/factory_wall_diff_4k.jpg",
+        "sha256": "134c28bfe07ff836f7f1756b56037f72762afcc2374c96636acdb7806cabefd3",
+        "md5": "d73641ac4a0499ec2b75e52782f2ea85",
+        "bytes": 4123366,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_metal_normal.T_metal_normal",
+      "file": "Content/Buildings/Materials/T_metal_normal.uasset",
+      "sha256": "ead0746878e35f339a10af2f274ac9295fcd269baf1974f4ce7fec94a24c3f98",
+      "source": {
+        "path": "data/assets/buildings/factory_wall/normal_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/factory_wall/factory_wall_nor_dx_2k.png",
+        "sha256": "dcf5fc6ae13bd4e0ee131099e5730ee37dae0d3cebc2e0ad273429258d4246a8",
+        "md5": "fc9e29f41e6521c77466c58b5c853279",
+        "bytes": 2455960,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_metal_roughness.T_metal_roughness",
+      "file": "Content/Buildings/Materials/T_metal_roughness.uasset",
+      "sha256": "830ce564ee7cd33ba1f59e77a6079c8dcd3c91c98d0d77f58e0146e8728fdcaa",
+      "source": {
+        "path": "data/assets/buildings/factory_wall/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/factory_wall/factory_wall_rough_2k.png",
+        "sha256": "f94cb398b0f4eee7f28e8a7a4e663b84a32f099631b925411158d85dd33a1537",
+        "md5": "69a7002a44d869d4371eae909e3ee579",
+        "bytes": 1400805,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_grass_color.T_grass_color",
+      "file": "Content/Materials/Surfaces/T_grass_color.uasset",
+      "sha256": "2fa25b6dcd40ab42df5167f35d41948731467ab10346ed3a24925a93cdea6bb5",
+      "source": {
+        "path": "data/assets/surfaces/grass_ground/color_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_diff_4k.png",
+        "sha256": "baa1141d9b9d0f72a5a6ab73b5f59164e18c4f6cc362c7febdc05c1f20bb67e3",
+        "md5": "e1f6319a67008511c6fff35367682a88",
+        "bytes": 92110422,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_grass_normal.T_grass_normal",
+      "file": "Content/Materials/Surfaces/T_grass_normal.uasset",
+      "sha256": "36cd2b8036e178055c36bb5aab2c5830d77b01c1cd2335218e33afd59579b39b",
+      "source": {
+        "path": "data/assets/surfaces/grass_ground/normal_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_nor_dx_4k.png",
+        "sha256": "2fcfdd6e355203742d848a5d699ae14bbc914aac6306252eccd07a3145fd840f",
+        "md5": "d80bfe1c133285e18412b18d3a98cdb9",
+        "bytes": 98025463,
+        "resolution": "4k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_grass_roughness.T_grass_roughness",
+      "file": "Content/Materials/Surfaces/T_grass_roughness.uasset",
+      "sha256": "757d1c40edd1d0aa924a9ded3d99c01ce26c8812c897ff4b7ab8e1714a0b92ac",
+      "source": {
+        "path": "data/assets/surfaces/grass_ground/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/grass_ground/grass_ground_rough_2k.png",
+        "sha256": "4bb2ecca7bca7aa8a84a8b4fc604abad633e7d1b73c0bf62c3279a2f28554da2",
+        "md5": "b425a0540738155d38f34ebe8006d974",
+        "bytes": 6773940,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    }
+  ],
+  "source_licenses": [
+    {
+      "file": "data/assets/surfaces/provenance.json",
+      "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a"
+    },
+    {
+      "file": "data/assets/buildings/provenance.json",
+      "sha256": "dd53cfb2f24930a7b99a462160a4613bac3c6ba28d4af6acfc4bf4d69ac18b03"
+    }
+  ],
+  "statistics_source": {
+    "file": "data/assets/buildings/roof_texture_stats.json",
+    "sha256": "97366c1f0bd78a2f2782ad8c556b09be7262488d5cec0726045451eb3f8364dd"
+  },
+  "scope": "Existing unchanged12PBR texture packages and CC0 source receipts. Albedo detail normalization is artistic scan-luminance normalization, not measured material reflectance. No imports/downloads."
+}

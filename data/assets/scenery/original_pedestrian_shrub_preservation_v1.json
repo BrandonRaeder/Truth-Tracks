@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "stage_only": true,
+  "scope": "Original shrub-preservation helper and narrow finalizer hooks; existing asset/UE/data licenses unchanged.",
+  "license_file": {
+    "file": "tools/PEDESTRIAN_SHRUB_PRESERVATION_LICENSE",
+    "snapshot": "tmp/pedestrian_shrubs_v1/snapshots/tools/PEDESTRIAN_SHRUB_PRESERVATION_LICENSE",
+    "sha256": "73545c6efe0810c750e5a66bfbf12b9754085f106d51fa51f8bf3dc35b82da2c"
+  },
+  "files": [
+    {
+      "file": "tools/pedestrian_shrub_preservation.py",
+      "snapshot": "tmp/pedestrian_shrubs_v1/snapshots/tools/pedestrian_shrub_preservation.py",
+      "sha256": "fb8bc7e482c081b8dba587a16daeae81c7bca4487e54771a9987038dc2420994",
+      "base_sha256": null
+    },
+    {
+      "file": "tools/PEDESTRIAN_SHRUB_PRESERVATION_LICENSE",
+      "snapshot": "tmp/pedestrian_shrubs_v1/snapshots/tools/PEDESTRIAN_SHRUB_PRESERVATION_LICENSE",
+      "sha256": "73545c6efe0810c750e5a66bfbf12b9754085f106d51fa51f8bf3dc35b82da2c",
+      "base_sha256": null
+    },
+    {
+      "file": "tools/prepare_pedestrian_scene.py",
+      "snapshot": "tmp/pedestrian_shrubs_v1/snapshots/tools/prepare_pedestrian_scene.py",
+      "sha256": "4f8acfac55e5dd07c4d903e05c5ee056ef95463c3b188544f960024b0a63e6c1",
+      "base_sha256": "280cc6f877c13fe410af3e7e25c7acbdb9834acb88ea141dcf80f34eef27ac1e"
+    }
+  ],
+  "historical_grants": [
+    "Source/TruthTracks/PEDESTRIAN_SURFACE_LICENSE",
+    "Source/TruthTracks/NATIVE_FOOTWAY_LICENSE"
+  ],
+  "unchanged_reference": "tools/generate_shrubs.py",
+  "asset_rights": "Existing eight-shape shrub catalog/native CC0 asset identity preserved; no asset copies or new rights claim."
+}

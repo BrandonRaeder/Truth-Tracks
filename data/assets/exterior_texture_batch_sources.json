@@ -1,0 +1,492 @@
+{
+  "models": [
+    {
+      "id": "BlendSwap_Commander500",
+      "recipe": "data/assets/recipes/blendswap_commander500_flight.json",
+      "source": {
+        "file": "Saved/AssetReview/cruise/BlendSwap_Commander500/cruise.blend",
+        "sha256": "e2e886ae3952ca5357dd6194bfde1e2abcf87cabf994ac2b6f915be82f77a7ff"
+      },
+      "bindings": [
+        {
+          "material": "TT_Legacy_0",
+          "source_uv_layer": "UVMap"
+        },
+        {
+          "material": "TT_Legacy_1",
+          "source_uv_layer": "UVMap"
+        }
+      ],
+      "image": {
+        "name": "4dff9076b09f3d303052.png.002",
+        "type": "IMAGE",
+        "size": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "source": "FILE",
+        "filepath": "//..\\..\\blendswap\\9c7471579291297c81ce\\legacy_migration_d911186b9a7894e2f866\\Textures\\4dff9076b09f3d303052.png",
+        "packed": false,
+        "users": 1,
+        "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/legacy_migration_d911186b9a7894e2f866/Textures/4dff9076b09f3d303052.png",
+        "sha256": "4dff9076b09f3d303052121329e94e09c964e61a2c283789b24295a0849e614a",
+        "bytes": 601772
+      },
+      "correspondence": {
+        "id": "BlendSwap_Commander500",
+        "image": {
+          "name": "4dff9076b09f3d303052.png.002",
+          "type": "IMAGE",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "//..\\..\\blendswap\\9c7471579291297c81ce\\legacy_migration_d911186b9a7894e2f866\\Textures\\4dff9076b09f3d303052.png",
+          "packed": false,
+          "users": 1,
+          "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/legacy_migration_d911186b9a7894e2f866/Textures/4dff9076b09f3d303052.png",
+          "sha256": "4dff9076b09f3d303052121329e94e09c964e61a2c283789b24295a0849e614a",
+          "bytes": 601772
+        },
+        "materials": [
+          "TT_Legacy_0",
+          "TT_Legacy_1",
+          "TT_Legacy_31"
+        ],
+        "archive": {
+          "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/source.zip",
+          "sha256": "9c7471579291297c81ce6a291798a0ecb4cc1d02fa7d5286e25d3f9b7188f826",
+          "bytes": 3168337
+        },
+        "archive_pixel_matches": [
+          {
+            "archive_entry": "Aero-Commander/textures/texture.png",
+            "sha256": "4dff9076b09f3d303052121329e94e09c964e61a2c283789b24295a0849e614a",
+            "bytes": 601772
+          }
+        ],
+        "decoded_rgba_sha256": "1e0b10bcae055c5c48b413d24c0bf162e6f9425d216c0f41728d980e5c2583b4"
+      },
+      "registration": {
+        "id": "BlendSwap_Commander500",
+        "display_name": "Aero Commander 500 (cruise, experimental)",
+        "manifest": "Saved/AssetReview/prepared/BlendSwap_Commander500/manifest.json",
+        "flight_profile": "data/dynamics/candidate_flight_profiles/commander500_cruise_prior_v1.json",
+        "flight_validation": "reports/commander500_cruise_prior_v1_validation.json",
+        "rotors": {
+          "RotorLeft": {
+            "spin_rpm": 2300,
+            "phase_rad": 0
+          },
+          "RotorRight": {
+            "spin_rpm": 2300,
+            "phase_rad": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_I16",
+      "recipe": "data/assets/recipes/blendswap_i16_flight.json",
+      "source": {
+        "file": "Saved/AssetReview/cruise/BlendSwap_I16/cruise.blend",
+        "sha256": "b8cfb7d31b4a8b473ca0ce1a00d5a0c6809db75fd8eee3c4a6a4eba20266256a"
+      },
+      "bindings": [
+        {
+          "material": "TT_Legacy_1",
+          "source_uv_layer": "UVMap"
+        }
+      ],
+      "image": {
+        "name": "b852697daa9a6458bafe.png",
+        "type": "IMAGE",
+        "size": [
+          2048,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "source": "FILE",
+        "filepath": "//..\\..\\blendswap\\2bb508be2c61acd82d47\\legacy_migration_e9bf7041b651f7e5470c\\Textures\\b852697daa9a6458bafe.png",
+        "packed": false,
+        "users": 1,
+        "file": "Saved/AssetReview/blendswap/2bb508be2c61acd82d47/legacy_migration_e9bf7041b651f7e5470c/Textures/b852697daa9a6458bafe.png",
+        "sha256": "b852697daa9a6458bafefe08d7a018cf3315d22a286647b0f385e896316e986e",
+        "bytes": 2210570
+      },
+      "correspondence": {
+        "id": "BlendSwap_I16",
+        "image": {
+          "name": "b852697daa9a6458bafe.png",
+          "type": "IMAGE",
+          "size": [
+            2048,
+            2048
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "//..\\..\\blendswap\\2bb508be2c61acd82d47\\legacy_migration_e9bf7041b651f7e5470c\\Textures\\b852697daa9a6458bafe.png",
+          "packed": false,
+          "users": 1,
+          "file": "Saved/AssetReview/blendswap/2bb508be2c61acd82d47/legacy_migration_e9bf7041b651f7e5470c/Textures/b852697daa9a6458bafe.png",
+          "sha256": "b852697daa9a6458bafefe08d7a018cf3315d22a286647b0f385e896316e986e",
+          "bytes": 2210570
+        },
+        "materials": [
+          "TT_Legacy_1"
+        ],
+        "archive": {
+          "file": "Saved/AssetReview/blendswap/2bb508be2c61acd82d47/source.zip",
+          "sha256": "2bb508be2c61acd82d47a662c2e5160040b45682845158fe0d0aa969ca48036c",
+          "bytes": 6296393
+        },
+        "archive_pixel_matches": [
+          {
+            "archive_entry": "Polikarpov-I16/textures/texture.png",
+            "sha256": "b852697daa9a6458bafefe08d7a018cf3315d22a286647b0f385e896316e986e",
+            "bytes": 2210570
+          }
+        ],
+        "decoded_rgba_sha256": "df706c551840e3c0867e01689d4c2decaa55add01f6a3b002e712d2789e99682"
+      },
+      "registration": {
+        "id": "BlendSwap_I16",
+        "display_name": "Polikarpov I-16 (cruise, experimental)",
+        "manifest": "Saved/AssetReview/prepared/BlendSwap_I16/manifest.json",
+        "flight_profile": "data/dynamics/candidate_flight_profiles/i16_cruise_prior_v1.json",
+        "flight_validation": "reports/i16_cruise_prior_v1_validation.json",
+        "rotors": {
+          "Propeller": {
+            "spin_rpm": 2100,
+            "phase_rad": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_F13",
+      "recipe": "data/assets/recipes/blendswap_f13.json",
+      "source": {
+        "file": "Saved/AssetReview/downloads/3dc36b55db3340858190/legacy_migration_4339e5b048bf01f27bc5/derived.blend",
+        "sha256": "2c104a5c61e2ad4383aa02b79b6c278075668ac69b2457d888b5a593aa6fc09f"
+      },
+      "bindings": [
+        {
+          "material": "TT_Legacy_0",
+          "source_uv_layer": "UVMap"
+        }
+      ],
+      "image": {
+        "name": "578777046e2f38010ea4.png",
+        "type": "IMAGE",
+        "size": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "source": "FILE",
+        "filepath": "//Textures\\578777046e2f38010ea4.png",
+        "packed": false,
+        "users": 1,
+        "file": "Saved/AssetReview/downloads/3dc36b55db3340858190/legacy_migration_4339e5b048bf01f27bc5/Textures/578777046e2f38010ea4.png",
+        "sha256": "578777046e2f38010ea45e72aa6a5dc94c6d816e7e7d7660f6929ed219103908",
+        "bytes": 515905
+      },
+      "correspondence": {
+        "id": "BlendSwap_F13",
+        "image": {
+          "name": "578777046e2f38010ea4.png",
+          "type": "IMAGE",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "//Textures\\578777046e2f38010ea4.png",
+          "packed": false,
+          "users": 1,
+          "file": "Saved/AssetReview/downloads/3dc36b55db3340858190/legacy_migration_4339e5b048bf01f27bc5/Textures/578777046e2f38010ea4.png",
+          "sha256": "578777046e2f38010ea45e72aa6a5dc94c6d816e7e7d7660f6929ed219103908",
+          "bytes": 515905
+        },
+        "materials": [
+          "TT_Legacy_0"
+        ],
+        "archive": {
+          "file": "Saved/AssetReview/downloads/3dc36b55db3340858190/source.zip",
+          "sha256": "3dc36b55db3340858190ad5dc07a5c3e6b84cf81ec1b3f378cbfa6b1ce2d3abf",
+          "bytes": 4459482
+        },
+        "archive_pixel_matches": [
+          {
+            "archive_entry": "Junkers-F13/textures/texture.png",
+            "sha256": "578777046e2f38010ea45e72aa6a5dc94c6d816e7e7d7660f6929ed219103908",
+            "bytes": 515905
+          }
+        ],
+        "decoded_rgba_sha256": "6a6732963862fae797c140b465ead8432efbd525a86f3c47e01370709055e476"
+      },
+      "registration": {
+        "id": "BlendSwap_F13",
+        "display_name": "Junkers F13 (experimental cruise)",
+        "manifest": "Saved/AssetReview/prepared/BlendSwap_F13/manifest.json",
+        "flight_profile": "data/dynamics/candidate_flight_profiles/f13_cruise_prior_v1.json",
+        "flight_validation": "reports/f13_cruise_prior_v1_validation.json",
+        "rotors": {
+          "Propeller": {
+            "spin_rpm": 1500,
+            "phase_rad": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Staggerwing",
+      "recipe": "data/assets/recipes/blendswap_staggerwing_flight.json",
+      "source": {
+        "file": "Saved/AssetReview/cruise/BlendSwap_Staggerwing/cruise.blend",
+        "sha256": "aeb4622285edc54fbd995b5d12c925c27ad427ca83f6f926a2ae7c6783ecc8fa"
+      },
+      "bindings": [
+        {
+          "material": "TT_Legacy_0",
+          "source_uv_layer": "texture.png"
+        },
+        {
+          "material": "TT_Legacy_2",
+          "source_uv_layer": "texture.png"
+        },
+        {
+          "material": "TT_Legacy_7",
+          "source_uv_layer": "UVMap"
+        }
+      ],
+      "image": {
+        "name": "98215466679258f96d03.png",
+        "type": "IMAGE",
+        "size": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "source": "FILE",
+        "filepath": "//..\\..\\blendswap\\d746c0c84bdb8a4b2051\\legacy_migration_1cd56c8d099da1bc3295\\Textures\\98215466679258f96d03.png",
+        "packed": false,
+        "users": 3,
+        "file": "Saved/AssetReview/blendswap/d746c0c84bdb8a4b2051/legacy_migration_1cd56c8d099da1bc3295/Textures/98215466679258f96d03.png",
+        "sha256": "98215466679258f96d033b2db24e2c5812a0905af2acab44b132057c6484b09e",
+        "bytes": 749343
+      },
+      "correspondence": {
+        "id": "BlendSwap_Staggerwing",
+        "image": {
+          "name": "98215466679258f96d03.png",
+          "type": "IMAGE",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "//..\\..\\blendswap\\d746c0c84bdb8a4b2051\\legacy_migration_1cd56c8d099da1bc3295\\Textures\\98215466679258f96d03.png",
+          "packed": false,
+          "users": 3,
+          "file": "Saved/AssetReview/blendswap/d746c0c84bdb8a4b2051/legacy_migration_1cd56c8d099da1bc3295/Textures/98215466679258f96d03.png",
+          "sha256": "98215466679258f96d033b2db24e2c5812a0905af2acab44b132057c6484b09e",
+          "bytes": 749343
+        },
+        "materials": [
+          "TT_Legacy_0",
+          "TT_Legacy_2",
+          "TT_Legacy_7"
+        ],
+        "archive": {
+          "file": "Saved/AssetReview/blendswap/d746c0c84bdb8a4b2051/source.zip",
+          "sha256": "d746c0c84bdb8a4b2051af0f89e35c2253d589ad6c82f6662d9fb2df7128368b",
+          "bytes": 7304667
+        },
+        "archive_pixel_matches": [
+          {
+            "archive_entry": "Beechcraft-Staggerwing/textures/texture.png",
+            "sha256": "98215466679258f96d033b2db24e2c5812a0905af2acab44b132057c6484b09e",
+            "bytes": 749343
+          }
+        ],
+        "decoded_rgba_sha256": "820b357aaa53f2a73f5e53bbb335b106f02cad2d2ba465ba95efe8f1a5c29c1f"
+      },
+      "registration": {
+        "id": "BlendSwap_Staggerwing",
+        "display_name": "Beechcraft Model 17 Staggerwing (experimental cruise)",
+        "manifest": "Saved/AssetReview/prepared/BlendSwap_Staggerwing/manifest.json",
+        "flight_profile": "data/dynamics/candidate_flight_profiles/staggerwing_cruise_prior_v1.json",
+        "flight_validation": "reports/staggerwing_cruise_prior_v1_validation.json",
+        "rotors": {
+          "Propeller": {
+            "spin_rpm": 1900,
+            "phase_rad": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Starship",
+      "recipe": "data/assets/recipes/blendswap_starship_flight.json",
+      "source": {
+        "file": "Saved/AssetReview/cruise/BlendSwap_Starship/cruise.blend",
+        "sha256": "d7864bbd9571a051d2278013aa3515aadd0f5a3c38314530d138055018fb6886"
+      },
+      "bindings": [
+        {
+          "material": "TT_Legacy_1",
+          "source_uv_layer": "UVMap"
+        }
+      ],
+      "image": {
+        "name": "4f954c6f5862875c51e1.png",
+        "type": "IMAGE",
+        "size": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "source": "FILE",
+        "filepath": "//..\\..\\blendswap\\aa0a91897da8fc44f4bf\\legacy_migration_0a75cfa80d1c340332aa\\Textures\\4f954c6f5862875c51e1.png",
+        "packed": false,
+        "users": 1,
+        "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/legacy_migration_0a75cfa80d1c340332aa/Textures/4f954c6f5862875c51e1.png",
+        "sha256": "4f954c6f5862875c51e13722e6f6236598dcbd298c641843cbdc824bd3e7bcb7",
+        "bytes": 427987
+      },
+      "correspondence": {
+        "id": "BlendSwap_Starship",
+        "image": {
+          "name": "4f954c6f5862875c51e1.png",
+          "type": "IMAGE",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "//..\\..\\blendswap\\aa0a91897da8fc44f4bf\\legacy_migration_0a75cfa80d1c340332aa\\Textures\\4f954c6f5862875c51e1.png",
+          "packed": false,
+          "users": 1,
+          "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/legacy_migration_0a75cfa80d1c340332aa/Textures/4f954c6f5862875c51e1.png",
+          "sha256": "4f954c6f5862875c51e13722e6f6236598dcbd298c641843cbdc824bd3e7bcb7",
+          "bytes": 427987
+        },
+        "materials": [
+          "TT_Legacy_1"
+        ],
+        "archive": {
+          "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/source.zip",
+          "sha256": "aa0a91897da8fc44f4bff7dabf0710d068541b35c1cca8f09025171817f571de",
+          "bytes": 1977412
+        },
+        "archive_pixel_matches": [
+          {
+            "archive_entry": "Starship/textures/texture.png",
+            "sha256": "4f954c6f5862875c51e13722e6f6236598dcbd298c641843cbdc824bd3e7bcb7",
+            "bytes": 427987
+          }
+        ],
+        "decoded_rgba_sha256": "2f8b0497d16c0e053ed9c6b4bb605af6002a285920c315dbd06a91ff9e0f79bf"
+      },
+      "registration": {
+        "id": "BlendSwap_Starship",
+        "display_name": "Beechcraft StarShip One (experimental cruise)",
+        "manifest": "Saved/AssetReview/prepared/BlendSwap_Starship/manifest.json",
+        "flight_profile": "data/dynamics/candidate_flight_profiles/starship_cruise_prior_v1.json",
+        "flight_validation": "reports/starship_cruise_prior_v1_validation.json",
+        "rotors": {
+          "PropellerD": {
+            "spin_rpm": 1700,
+            "phase_rad": 0
+          },
+          "PropellerG": {
+            "spin_rpm": 1700,
+            "phase_rad": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "BlendSwap_Astir",
+      "recipe": "data/assets/recipes/blendswap_astir_flight.json",
+      "source": {
+        "file": "Saved/AssetReview/cruise/BlendSwap_Astir/cruise.blend",
+        "sha256": "124109a2a3b37419a8e1eb52f68ad4ceff591b38a3f111cd0fd7afdb058cdbb4"
+      },
+      "bindings": [
+        {
+          "material": "TT_Legacy_0",
+          "source_uv_layer": "UVMap"
+        }
+      ],
+      "image": {
+        "name": "36547776dc6b39ae6e75.png",
+        "type": "IMAGE",
+        "size": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "source": "FILE",
+        "filepath": "//..\\..\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\36547776dc6b39ae6e75.png",
+        "packed": false,
+        "users": 1,
+        "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/36547776dc6b39ae6e75.png",
+        "sha256": "36547776dc6b39ae6e75c55a6c2b5ebda4338f844de6a5cf2868f45a557f5828",
+        "bytes": 321643
+      },
+      "correspondence": {
+        "id": "BlendSwap_Astir",
+        "image": {
+          "name": "36547776dc6b39ae6e75.png",
+          "type": "IMAGE",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "//..\\..\\downloads\\d7cc554296a68b466c8a\\legacy_migration_bec53dcbc96668cfd0aa\\Textures\\36547776dc6b39ae6e75.png",
+          "packed": false,
+          "users": 1,
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/36547776dc6b39ae6e75.png",
+          "sha256": "36547776dc6b39ae6e75c55a6c2b5ebda4338f844de6a5cf2868f45a557f5828",
+          "bytes": 321643
+        },
+        "materials": [
+          "TT_Legacy_0"
+        ],
+        "archive": {
+          "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/source.zip",
+          "sha256": "d7cc554296a68b466c8a8a3a5af53e6aa824e2474882c732453562c453f46e0b",
+          "bytes": 1788794
+        },
+        "archive_pixel_matches": [
+          {
+            "archive_entry": "Grob-Astir/textures/texture.png",
+            "sha256": "36547776dc6b39ae6e75c55a6c2b5ebda4338f844de6a5cf2868f45a557f5828",
+            "bytes": 321643
+          }
+        ],
+        "decoded_rgba_sha256": "dd02248c141f1a35359ecb45dc7a741310ad61233a0b6109ae185ac884803afb"
+      },
+      "registration": {
+        "id": "BlendSwap_Astir",
+        "display_name": "Grob Astir (experimental unpowered glide)",
+        "manifest": "Saved/AssetReview/prepared/BlendSwap_Astir/manifest.json",
+        "flight_profile": "data/dynamics/candidate_flight_profiles/blendswap_astir_unpowered_prior_v1.json",
+        "flight_validation": "reports/blendswap_astir_unpowered_prior_v1_validation.json",
+        "rotors": {}
+      }
+    }
+  ],
+  "scope": "Explicit exterior diffuse atlases only. Separate artist-credit liveries remain held. No motion or dimension changes."
+}

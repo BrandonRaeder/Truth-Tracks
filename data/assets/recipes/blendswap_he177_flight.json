@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_He177",
+  "title": "Heinkel He 177 Greif (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_He177/cruise.blend",
+    "sha256": "a22fb65ffff7a33425be8a388c991a0725ac2dbbc5889c1ceabdd6424d8f2431"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/extracted/Heinkel-He-177/he177.blend",
+    "bytes": 6795956,
+    "archive_entry": "Heinkel-He-177/he177.blend",
+    "sha256": "af6c701bbddce7d4f6a96f43c0510548bfd95be1bc222b02a57e6141fd27a761"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/68939",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "cf164e8dc3c15a18d80a10ad95ee667635dc6bd0a901d201909eedf4eb4bdb7c"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/extracted/Heinkel-He-177/Read-Me.txt",
+        "sha256": "cf5fd1f1a010dbf89ddc5f2448fb30819e2c9aaa55a3da88c75b6a66a65116ea"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_he177.json",
+        "sha256": "9278bc5c27e01b575f1cdb1000815ced6f327e9066ec2e08aebb49a693f5d19b"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 31.44,
+      "length": 21.95
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.aef.se/Flygvapnet/Tidskrifter/Flyg/Flyg_1945-12.pdf ; Flyg12/1945 p28, contemporary He177 photos/silhouette and A5 table actually inspected. Span31.44m, length21.95m, area99.96m2. Printed3.51m height conflicts with other records and is not accepted. Model is an A-series visual approximation; exact variant and local sections unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronD2",
+        "aileronG",
+        "aileronG2",
+        "ailes",
+        "ailes2",
+        "air",
+        "air2",
+        "antenne",
+        "baie",
+        "cables",
+        "caches",
+        "derive",
+        "direction",
+        "echappes",
+        "fuselage",
+        "guns",
+        "guns.001",
+        "guns.002",
+        "guns.003",
+        "guns.004",
+        "interieur",
+        "inttour",
+        "inttourvitresrear",
+        "intvitres",
+        "moteurs",
+        "planchet",
+        "porteair2D",
+        "porteair2G",
+        "profondeur",
+        "tourelleC",
+        "tourvitresrear",
+        "trourelleA",
+        "trourelleB",
+        "trous",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2",
+        "TT_ClosedGearBay_12",
+        "TT_ClosedGearBay_13",
+        "TT_ClosedGearBay_14",
+        "TT_ClosedGearBay_15",
+        "TT_ClosedGearBay_16"
+      ]
+    },
+    {
+      "role": "PropellerG",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -5.902913331985474,
+        -3.608617067337036,
+        -0.49548599123954773
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Source spinner radial centre and blade axial midpoint. Four engines couple into two propellers. Opposed1100RPM assignments are visual assumptions, not engine/gearbox calibration."
+    },
+    {
+      "role": "PropellerD",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -5.902913331985474,
+        3.608617067337036,
+        -0.49548599123954773
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Source spinner radial centre and blade axial midpoint. Four engines couple into two propellers. Opposed1100RPM assignments are visual assumptions, not engine/gearbox calibration."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/legacy_migration_af6c701bbddce7d4f6a9/Textures/a494e3538b2b962595b4.png",
+        "sha256": "a494e3538b2b962595b4e20298c532b86f6faf0199b63a98c7d4af2752eb2dca"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_11": {
+      "base_color": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_12": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.61,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "air": "TT_Original_DarkMetal",
+    "echappes": "TT_Original_DarkMetal",
+    "guns": "TT_Original_DarkMetal",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "He177 A-series approximation in static gear-up flight: four main-wheel bays and tail-wheel bay capped at reviewed rims. Cooling doors porteair2D/G, radiator/exhaust openings and closed bomb-bay geometry retained. No animated retraction, weapons, ground operations or exact-variant claim.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/legacy_migration_af6c701bbddce7d4f6a9/derived.blend",
+      "sha256": "6e8e0b855fcbe2c812c3aba218c88973e4cf35acf53742fd411f319a0cac8429"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.009668934289254,
+      "bounds_flu_m": [
+        [
+          -11.35524264778575,
+          -15.719999999999999,
+          -3.3548497402448962
+        ],
+        [
+          11.35524264778575,
+          15.719999999999999,
+          3.3548497402448962
+        ]
+      ],
+      "dimensions_flu_m": [
+        22.7104852955715,
+        31.439999999999998,
+        6.7096994804897925
+      ],
+      "relative_reference_errors": {
+        "width": 1.129997989440363e-16,
+        "length": 0.034646254923530864
+      },
+      "dimension_basis": "https://www.aef.se/Flygvapnet/Tidskrifter/Flyg/Flyg_1945-12.pdf ; Flyg12/1945 p28, contemporary He177 photos/silhouette and A5 table actually inspected. Span31.44m, length21.95m, area99.96m2. Printed3.51m height conflicts with other records and is not accepted. Model is an A-series visual approximation; exact variant and local sections unverified.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/he177_vg33_bays.json",
+      "sha256": "df1b6d6eb61ccf59ab520d62a4b7b31d219594b6e5ec9d601c290bdd7af783e3"
+    },
+    "removed_objects": [
+      "axeA",
+      "axeDEB",
+      "axeDEH",
+      "axeDIB",
+      "axeDIH",
+      "axeGEB",
+      "axeGEH",
+      "axeGIB",
+      "axeGIH",
+      "roueA",
+      "roueDE",
+      "roueDI",
+      "roueGE",
+      "roueGI",
+      "porteAD",
+      "porteAG",
+      "porteDE1",
+      "porteDE2",
+      "porteDI1",
+      "porteDI2",
+      "porteGE1",
+      "porteGE2",
+      "porteGI1",
+      "porteGI2"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_12",
+        "source_group": 12,
+        "vertices": 6,
+        "triangles": 4,
+        "bounds": [
+          [
+            7.019266128540039,
+            -0.10576599836349487,
+            -1.2833020687103271
+          ],
+          [
+            8.16236400604248,
+            0.10577700287103653,
+            -0.6052759885787964
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_13",
+        "source_group": 13,
+        "vertices": 24,
+        "triangles": 22,
+        "bounds": [
+          [
+            -3.70045804977417,
+            -6.098410129547119,
+            -0.9383599758148193
+          ],
+          [
+            -2.164391040802002,
+            -3.6631269454956055,
+            -0.3384850025177002
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_14",
+        "source_group": 14,
+        "vertices": 24,
+        "triangles": 22,
+        "bounds": [
+          [
+            -3.7004570960998535,
+            -3.5541059970855713,
+            -0.9408249855041504
+          ],
+          [
+            -2.164391040802002,
+            -1.1188230514526367,
+            -0.3384850025177002
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_15",
+        "source_group": 15,
+        "vertices": 24,
+        "triangles": 22,
+        "bounds": [
+          [
+            -3.70045804977417,
+            3.663127899169922,
+            -0.9383599758148193
+          ],
+          [
+            -2.164391040802002,
+            6.0984110832214355,
+            -0.3384850025177002
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_16",
+        "source_group": 16,
+        "vertices": 24,
+        "triangles": 22,
+        "bounds": [
+          [
+            -3.70045804977417,
+            1.1188240051269531,
+            -0.9408249855041504
+          ],
+          [
+            -2.164391040802002,
+            3.5541069507598877,
+            -0.3384850025177002
+          ]
+        ]
+      }
+    ],
+    "configuration_source": {
+      "file": "data/assets/he177_cruise_configuration.json",
+      "sha256": "66b01ad1565a76c3cec2baca5d445d0636081a90bd84044762e6e6f87574ba1b"
+    }
+  }
+}

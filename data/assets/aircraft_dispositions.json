@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "scope": "Explicit dispositions of reviewed downloaded aircraft. Excluded is not integrated, and does not grant permissions for any optional pack.",
+  "sources": [
+    {
+      "title": "Carreidas 160",
+      "source_sha256": "b1f92c61995e112b74c689e862f7ac1c88cc99a49fd35ecd8435fc664322b2a3",
+      "decision": "excluded",
+      "reason": "Fictional Tintin aircraft is outside realistic-world traffic. Its Read-Me refers to Moulinsart SA consent without the terms or scope; the archive CC0 notice does not resolve that separate permission record.",
+      "evidence": [
+        "Saved/AssetReview/blendswap/f84260273f47b103c764/extracted/Carreidas/Read-Me.txt",
+        "Saved/AssetReview/blendswap/f84260273f47b103c764/extracted/BLENDSWAP_LICENSE.txt",
+        "https://www.tintin.com/en/albums/flight-714-to-sydney",
+        "reports/remaining_aircraft_followup.json#carreidas160"
+      ],
+      "reconsideration": "A separately requested fictional-content pack would need the actual referenced permission terms reviewed for the intended redistribution and training use. It must remain distinguishable from real-world traffic.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    },
+    {
+      "title": "Antonov An 12",
+      "source_sha256": "2b53b2a8b7e479b4fecd3ba04f64078beb1df24989c298282c6c81d5c0aefd81",
+      "decision": "excluded",
+      "reason": "User explicitly instructed to ignore SA-licensed assets because those downloads were accidental.",
+      "evidence": [
+        "Saved/AssetReview/downloads/797027f9fb2eb81f7130/extracted/71563 - LICENSE.html",
+        "data/assets/download_batch_policy.json"
+      ],
+      "reconsideration": "Only reconsider following an explicit user change to the exclusion policy and an independent rights review.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    },
+    {
+      "title": "Cessna 421 Golden Eagle",
+      "source_sha256": "5591a9231c1f31fad72a1587cdf3982b4009278eb8fdea1f5789658a332b1bc0",
+      "decision": "excluded",
+      "reason": "User explicitly instructed to ignore SA-licensed assets because those downloads were accidental.",
+      "evidence": [
+        "Saved/AssetReview/downloads/6863396c8d3cb657be0a/extracted/82050 - LICENSE.html",
+        "data/assets/download_batch_policy.json"
+      ],
+      "reconsideration": "Only reconsider following an explicit user change to the exclusion policy and an independent rights review.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    },
+    {
+      "title": "Ilyushin IL-2 Sturmovik",
+      "source_sha256": "02d6c8b31e8eff7de3d102db5cb814a529130b6c6ad66252fc840eee60df0059",
+      "decision": "excluded",
+      "reason": "User explicitly instructed to ignore SA-licensed assets because those downloads were accidental.",
+      "evidence": [
+        "Saved/AssetReview/downloads/320dfd2f093dcb14b1f2/extracted/73813 - LICENSE.html",
+        "data/assets/download_batch_policy.json"
+      ],
+      "reconsideration": "Only reconsider following an explicit user change to the exclusion policy and an independent rights review.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    },
+    {
+      "title": "Nord 1405 Gerfaut II",
+      "source_sha256": "643969a1f33cff1e99f89ef9fa4be4c9160de2d1e3845aebe99446193edf6878",
+      "decision": "excluded",
+      "reason": "User explicitly instructed to ignore SA-licensed assets because those downloads were accidental.",
+      "evidence": [
+        "Saved/AssetReview/downloads/eb6ceef7d32a948a20d3/extracted/73666 - Nord 1405 Gerfaut II - License.html",
+        "data/assets/download_batch_policy.json"
+      ],
+      "reconsideration": "Only reconsider following an explicit user change to the exclusion policy and an independent rights review.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    },
+    {
+      "title": "Sikorsky UH-60 Black Hawk",
+      "source_sha256": "6953402bb8b41c7a5f1249cd647fa9f803fedde82dcc0d5ab03b98927421374f",
+      "decision": "excluded",
+      "reason": "User explicitly instructed to ignore SA-licensed assets because those downloads were accidental.",
+      "evidence": [
+        "Saved/AssetReview/downloads/f428675a0ace990751a3/extracted/85495 - LICENSE.html",
+        "data/assets/download_batch_policy.json"
+      ],
+      "reconsideration": "Only reconsider following an explicit user change to the exclusion policy and an independent rights review.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    },
+    {
+      "title": "Henschel HS P 75",
+      "source_sha256": "6814b1f09170e1bc536acc3a987abfeb0de255c70c7b8744a2b80abedccf9783",
+      "decision": "excluded",
+      "reason": "User explicitly approved excluding the named never-built Henschel Hs P.75 concept from the realistic fleet. No original source file is deleted or admitted to runtime.",
+      "evidence": [
+        "reports/realistic_fleet_exclusions.json",
+        "user_authorization:2026-10-17/exclude-fiction-and-never-built-concepts"
+      ],
+      "reconsideration": "Only reconsider if the user explicitly requests a separately identified fictional/concept collection; rights and technical reviews would still be required.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    },
+    {
+      "title": "Blohm und Voss BV 170",
+      "source_sha256": "bf51520ff7a706d917e853c7c3cf83215aa2396a14108b3e764784cd4562e962",
+      "decision": "excluded",
+      "reason": "User explicitly approved excluding the named never-built Blohm & Voss P.170 concept from the realistic fleet. No original source file is deleted or admitted to runtime.",
+      "evidence": [
+        "reports/realistic_fleet_exclusions.json",
+        "user_authorization:2026-10-17/exclude-fiction-and-never-built-concepts"
+      ],
+      "reconsideration": "Only reconsider if the user explicitly requests a separately identified fictional/concept collection; rights and technical reviews would still be required.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    },
+    {
+      "title": "Mig-31 Firefox",
+      "source_sha256": "b09587751c7d0c5de4d34eb19e1433ab7723aa8e5cae61b9a96e4f237eb86105",
+      "decision": "excluded",
+      "reason": "User explicitly approved excluding the named fictional Firefox movie aircraft from the realistic fleet. It is distinct from the real MiG-31 Foxhound. No original source file is deleted or admitted to runtime.",
+      "evidence": [
+        "reports/realistic_fleet_exclusions.json",
+        "user_authorization:2026-10-17/exclude-fiction-and-never-built-concepts"
+      ],
+      "reconsideration": "Only reconsider if the user explicitly requests a separately identified fictional/concept collection; rights and technical reviews would still be required.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    },
+    {
+      "title": "Messerschmitt Libelle",
+      "source_sha256": "20009e8feeec171e6c7364a50bec2cdb4bb3920214ba9ed1c82cb196da65b300",
+      "decision": "excluded",
+      "classification": "built_aircraft_identity_unverified",
+      "reason": "No established real built-aircraft identity in the reviewed source. Excluded from the realistic fleet under the user instruction to omit fictional and never-built concepts; this is a conservative eligibility decision, not a claim that a particular historical proposal classification has been proven.",
+      "evidence": [
+        "reports/historical_metric_followup.json",
+        "reports/historical_review_authoring.json",
+        "reports/distance_aircraft_scope.json"
+      ],
+      "reconsideration": "Reconsider only with a credible real built-aircraft identification and a user request to include that category; original source and CC0/GPL notice evidence remain preserved.",
+      "original_download_preserved": true,
+      "runtime_admitted": false,
+      "redistribution_approved": false
+    }
+  ]
+}

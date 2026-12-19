@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "asset": "lockheed p-38 lightning",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/source.zip",
+    "sha256": "54cc2e7b6747dd8059ff8be19d6d96c0a34269a1d0a9183493ef3997e78cf892",
+    "bytes": 4580555
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/extracted/Lockheed-P38/p38.blend",
+    "bytes": 7338076,
+    "archive_entry": "Lockheed-P38/p38.blend",
+    "sha256": "ecc05148b03c4d6bdc0d974853410a97d45a7f5e1b58d92a8a32d321c2a59702"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66741",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "d105759c8239cda592b7c476e8f2f0f79ccadb4830293b8c33644ee74de31b7d"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/extracted/Lockheed-P38/Read-Me.txt",
+      "sha256": "bf40288e564d9ca97260aa12a30da2f1f2eaef7c89ad6f83cad6c382caaeda9c"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected main exterior image visibly identifies BARANGER Emmanuel 2010, consistent with Helijah / Emmanuel BARANGER archive grant and Read-Me. Other source images and detailed instruments excluded."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "air",
+    "axeAB",
+    "axeAH",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "bolD",
+    "bolG",
+    "bouchons",
+    "canope",
+    "directionD",
+    "directionG",
+    "fenetreD",
+    "fenetreG",
+    "fuselage",
+    "guns",
+    "heliceD",
+    "heliceG",
+    "moteurs",
+    "porteA",
+    "porteairDD",
+    "porteairDG",
+    "porteairGD",
+    "porteairGG",
+    "porteDE",
+    "porteDI",
+    "porteGE",
+    "porteGI",
+    "prises",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "trous",
+    "turbos",
+    "vitrecanope",
+    "vitrefenD",
+    "vitrefenG",
+    "vitres",
+    "voletD1",
+    "voletD2",
+    "voletG1",
+    "voletG2"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/legacy_migration_ecc05148b03c4d6bdc0d/Textures/6e3d9f9f184bebc04478.png",
+      "sha256": "6e3d9f9f184bebc0447870a398fc212148f4d9f81969b6818ced146cfdd89c34"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

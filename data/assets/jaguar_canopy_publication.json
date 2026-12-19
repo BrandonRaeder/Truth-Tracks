@@ -1,0 +1,26 @@
+{
+  "prefix": "jaguar_canopy",
+  "baseline": "Saved/Diagnostics/jaguar_canopy_existing_fleet",
+  "visual_review": "reports/jaguar_canopy_runtime_visual_review.json",
+  "expected_new_models": 1,
+  "expected_runtime_models": 123,
+  "expected_unresolved_sources": 17,
+  "additional_evidence": [
+    "tools/fit_jaguar_canopy_restoration.py",
+    "tools/author_jaguar_canopy_restoration_blender.py",
+    "tools/inspect_held_configuration_batch_blender.py",
+    "tools/create_configured_propeller_batch.py",
+    "tools/render_asset_review_blender.py",
+    "data/assets/jaguar_canopy_configuration.json",
+    "data/assets/jaguar_canopy_batch.json",
+    "reports/jaguar_canopy_restoration_fit.json",
+    "reports/jaguar_canopy_restoration_authoring.json",
+    "reports/jaguar_canopy_restoration_geometry.json",
+    "reports/jaguar_canopy_primary_references.json",
+    "reports/jaguar_canopy_preparation_visual_review.json",
+    "reports/blendswap_pending_metadata_bound.json",
+    "reports/blendswap_duplicate_filename_correspondence.json",
+    "reports/versionless_legacy_source_notices.json",
+    "Saved/Diagnostics/jaguar_canopy/native_first_last_contact.png"
+  ]
+}

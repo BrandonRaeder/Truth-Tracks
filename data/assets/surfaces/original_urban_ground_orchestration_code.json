@@ -1,0 +1,355 @@
+{
+  "version": "truthtracks_urban_ground_orchestration_original_code_v2",
+  "status": "live_after_actual_render_checks",
+  "license": "MIT",
+  "grant_file": "tools/URBAN_GROUND_ORCHESTRATION_LICENSE",
+  "staged_grant_sha256": "99f282973d5dbb1d7c6dc4bff8ae35f4a6ebdaeadbf8a38b9a65003df2b16e7b",
+  "scope": "Only the explicitly listed new original files and additive patch hunks. Hashes identify reviewed bytes, not a broad relicense.",
+  "code": [
+    {
+      "file": "tools/prepare_urban_ground.py",
+      "scope": "whole_new_original_file",
+      "grant_file": "tools/URBAN_GROUND_ORCHESTRATION_LICENSE",
+      "reviewed_sha256": "db4fd519b62f938232cc3845064c07e3b9fb3d921395b5788c47f979e7eae5ba",
+      "live_sha256_at_review": "db4fd519b62f938232cc3845064c07e3b9fb3d921395b5788c47f979e7eae5ba",
+      "reviewed_snapshot": "tmp/urban_ground_orchestration_v1/snapshots/tools/prepare_urban_ground.py",
+      "reviewed_snapshot_is_live": true,
+      "base_sha256": "101cd627bd6d8f2ba6bc5f77fa459458de663b9e82ab3ce4b56bcd554f9ac143",
+      "live_sha256_at_activation": "db4fd519b62f938232cc3845064c07e3b9fb3d921395b5788c47f979e7eae5ba"
+    },
+    {
+      "file": "tools/prepare_location.py",
+      "scope": "only online urban orchestration and final completion-status patch hunks",
+      "grant_file": "tools/URBAN_GROUND_ORCHESTRATION_LICENSE",
+      "reviewed_sha256": "91d535e12551f7248277bbb1bb4c8707ee54c60a029aae9e41bb3059871a1916",
+      "live_sha256_at_review": "b6edbd0411f781ab48dfd9ab7032ee3b2d481541dcb93baca4913bd18a249fb8",
+      "reviewed_snapshot": "tmp/urban_ground_orchestration_v2/snapshots/tools/prepare_location.py",
+      "reviewed_snapshot_is_live": true,
+      "base_sha256": "b6edbd0411f781ab48dfd9ab7032ee3b2d481541dcb93baca4913bd18a249fb8",
+      "intermediate_reviewed_sha256": "9ec1756ca776bedeff8605ccb9602fe21136c1dd6da2eaef9e45653f8e798360",
+      "completion_status_messages": {
+        "source_unavailable": "Mapped paving unavailable; source imagery retained.",
+        "ready_with_core_or_context_child": "Mapped paving prepared.",
+        "ready_without_child": "Mapped paving checked; no supported coverage.",
+        "legacy_opt_out_or_no_metadata": "No new wording; previous completion message retained."
+      },
+      "live_sha256_at_activation": "91d535e12551f7248277bbb1bb4c8707ee54c60a029aae9e41bb3059871a1916"
+    },
+    {
+      "file": "tools/urban_paving.py",
+      "scope": "only_origin_receipt_addition; rest under existing producer grant",
+      "grant_file": "tools/URBAN_GROUND_ORCHESTRATION_LICENSE",
+      "reviewed_sha256": "18c5c5d5d3d59949ccc51f56df9660b81b3db7b3fe856da78018f29a0809361d",
+      "live_sha256_at_review": "18c5c5d5d3d59949ccc51f56df9660b81b3db7b3fe856da78018f29a0809361d",
+      "reviewed_snapshot": "tmp/urban_ground_orchestration_v1/snapshots/tools/urban_paving.py",
+      "reviewed_snapshot_is_live": true,
+      "base_sha256": "03d87e8eaa6950673f4bfe15b0594b799e21354d62e8bd1bafaffefc686b7543",
+      "live_sha256_at_activation": "18c5c5d5d3d59949ccc51f56df9660b81b3db7b3fe856da78018f29a0809361d"
+    },
+    {
+      "file": "tmp/urban_ground_orchestration_v1/test_orchestration.py",
+      "scope": "whole_new_original_script",
+      "grant_file": "tools/URBAN_GROUND_ORCHESTRATION_LICENSE",
+      "sha256": "962db5dfb416ff60de1385127428c126ddf59b4f7fe5e47781a7de27c4d70e1b"
+    },
+    {
+      "file": "tmp/urban_ground_orchestration_v1/migrate_source_packs_v1.py",
+      "scope": "whole_new_original_script",
+      "grant_file": "tools/URBAN_GROUND_ORCHESTRATION_LICENSE",
+      "sha256": "464111c03b6bdbda749c7da69578484980c7d877ed8855d9e702b733e24371d6"
+    }
+  ],
+  "patch": {
+    "file": "tmp/urban_ground_orchestration_v1/orchestration.patch",
+    "sha256": "c883d7b47cda688d8712b4907db7d7300f2e25fd25edd10426f82c9056f2fc9a"
+  },
+  "related_existing_grants_and_receipts": [
+    {
+      "file": "tools/URBAN_PAVING_LICENSE",
+      "sha256": "cf60e2859cc38e5f0f03e74cc2ee3f4e29f04db35ff8f49db5bab919927c76c4"
+    },
+    {
+      "file": "tools/URBAN_GROUND_NATIVE_LICENSE",
+      "sha256": "075bd077637f639d3f2cc277d4aad9db4d4f448bbeb93bc6de81efe16d4379e1"
+    },
+    {
+      "file": "tmp/urban_ground_native_v1/original_code_inventory.json",
+      "sha256": "fbd13782a5bdf7eb646247eb1b82fab46c8ee0f76fbe817a777e47ba54bf7923"
+    },
+    {
+      "file": "data/assets/surfaces/provenance.json",
+      "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a"
+    },
+    {
+      "file": "data/assets/surfaces/urban_materials_v1.json",
+      "sha256": "b1b0191c2adba25c51b4016efd74984bf3e57060a142cece2972ac7482a9ecb5"
+    },
+    {
+      "file": "reports/urban_paving_origin_bound_v2.json",
+      "sha256": "bdfb90755978a63ab918b7a5f76aa141aa9c1b795a7ae209ace11a77ff6de36e"
+    },
+    {
+      "file": "reports/urban_paving_origin_bound_source_check_v2.json",
+      "sha256": "37b459b40edb8883379d8fd2f98956206407e8f4bd139d6d12f29ce6701bfbc4"
+    },
+    {
+      "file": "reports/urban_paving_source_contract_20261018_utf8.json",
+      "sha256": "01d58c90a413c3f3f77ca0b667295251e66157b4916723f393745a1385705a97"
+    },
+    {
+      "file": "tmp/urban_ground_orchestration_v1/source_pack_migration_v1.json",
+      "sha256": "00422c0f912209e95917911d61cce76a303c89e674e9deb7e06e7c2ba5a3b417"
+    },
+    {
+      "file": "tmp/urban_ground_orchestration_v2/stage_manifest_v2.json",
+      "sha256": "cd8179302ab7b75ccfab14c22153bf39baecc13edad9fe178a6999b7a6f93b17"
+    }
+  ],
+  "geographic_sources": [
+    {
+      "location": "alki",
+      "license": "ODbL-1.0",
+      "attribution": "OpenStreetMap contributors",
+      "attribution_url": "https://www.openstreetmap.org/copyright",
+      "source": {
+        "provider": "OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "attribution_url": "https://www.openstreetmap.org/copyright",
+        "file": "Saved/Diagnostics/urban_paving_context_v1/alki/source/fc52b29c6b81fc1106af15564b8dc6a80d9f600bd740d9660f3a915e60073315.json",
+        "sha256": "fc52b29c6b81fc1106af15564b8dc6a80d9f600bd740d9660f3a915e60073315",
+        "bytes": 4780954,
+        "request_url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A40%5D%3B%28nwr%5B%22amenity%22%3D%22parking%22%5D%2847.56816006554529%2C-122.42561583683462%2C47.59023993445471%2C-122.39298416316538%29%3Bway%5B%22surface%22%5D%2847.56816006554529%2C-122.42561583683462%2C47.59023993445471%2C-122.39298416316538%29%3Brelation%5B%22surface%22%5D%2847.56816006554529%2C-122.42561583683462%2C47.59023993445471%2C-122.39298416316538%29%3Bway%5B%22highway%22%5D%2847.56816006554529%2C-122.42561583683462%2C47.59023993445471%2C-122.39298416316538%29%3Bway%5B%22building%22%5D%2847.56816006554529%2C-122.42561583683462%2C47.59023993445471%2C-122.39298416316538%29%3Brelation%5B%22building%22%5D%2847.56816006554529%2C-122.42561583683462%2C47.59023993445471%2C-122.39298416316538%29%3Bway%5B%22natural%22~%22%5E%28water%7Cwood%7Cscrub%7Cwetland%29%24%22%5D%2847.56816006554529%2C-122.42561583683462%2C47.59023993445471%2C-122.39298416316538%29%3Brelation%5B%22natural%22~%22%5E%28water%7Cwood%7Cscrub%7Cwetland%29%24%22%5D%2847.56816006554529%2C-122.42561583683462%2C47.59023993445471%2C-122.39298416316538%29%3B%29%3Bout+geom%3B",
+        "query": "[out:json][timeout:40];(nwr[\"amenity\"=\"parking\"](47.56816006554529,-122.42561583683462,47.59023993445471,-122.39298416316538);way[\"surface\"](47.56816006554529,-122.42561583683462,47.59023993445471,-122.39298416316538);relation[\"surface\"](47.56816006554529,-122.42561583683462,47.59023993445471,-122.39298416316538);way[\"highway\"](47.56816006554529,-122.42561583683462,47.59023993445471,-122.39298416316538);way[\"building\"](47.56816006554529,-122.42561583683462,47.59023993445471,-122.39298416316538);relation[\"building\"](47.56816006554529,-122.42561583683462,47.59023993445471,-122.39298416316538);way[\"natural\"~\"^(water|wood|scrub|wetland)$\"](47.56816006554529,-122.42561583683462,47.59023993445471,-122.39298416316538);relation[\"natural\"~\"^(water|wood|scrub|wetland)$\"](47.56816006554529,-122.42561583683462,47.59023993445471,-122.39298416316538););out geom;",
+        "bbox_south_west_north_east": [
+          47.56816006554529,
+          -122.42561583683462,
+          47.59023993445471,
+          -122.39298416316538
+        ],
+        "extent_m": {
+          "west_m": -1227.443445243805,
+          "east_m": 1227.443445243805,
+          "south_m": -1227.443445243805,
+          "north_m": 1227.443445243805
+        },
+        "fetched_utc": "2026-10-18T00:21:25.252743+00:00",
+        "origin": {
+          "latitude": 47.5792,
+          "longitude": -122.4093
+        }
+      },
+      "preparation_report": "Saved/Diagnostics/urban_paving_context_v2/alki/preparation_report.json",
+      "report_sha256": "6ab3c8c64648da6e6008cba8344ee407b67cc7662882f679275974cc9b55d9cd",
+      "masks": [
+        {
+          "scope": "core",
+          "sha256": "b0dc71fdb792b1ceae7de55b5dc04236aa9a7a50cb94be9bbc53fdc4219f8269",
+          "counts": {
+            "mapped_candidate_pixels": 3745,
+            "output_pixels": 167,
+            "concrete_pixels": 9,
+            "asphalt_pixels": 158
+          },
+          "byte_identical_to_v1": true
+        },
+        {
+          "scope": "context",
+          "sha256": "578b6f091fb29bca2152e1270f94cd860521f484c6e4f96227fea8fa447da29e",
+          "counts": {
+            "mapped_candidate_pixels": 1696,
+            "output_pixels": 186,
+            "concrete_pixels": 0,
+            "asphalt_pixels": 186
+          },
+          "byte_identical_to_v1": true
+        }
+      ],
+      "mask_license_scope": "Source-derived geographic coverage; the MIT code grant does not relicense this payload."
+    },
+    {
+      "location": "denver",
+      "license": "ODbL-1.0",
+      "attribution": "OpenStreetMap contributors",
+      "attribution_url": "https://www.openstreetmap.org/copyright",
+      "source": {
+        "provider": "OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "attribution_url": "https://www.openstreetmap.org/copyright",
+        "file": "Saved/Diagnostics/urban_paving_context_v1/denver/source/7c2b51e70cfa7f79ebb7664825721413bf632d64d1062494e044d3201ae1dde3.json",
+        "sha256": "7c2b51e70cfa7f79ebb7664825721413bf632d64d1062494e044d3201ae1dde3",
+        "bytes": 5803922,
+        "request_url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A40%5D%3B%28nwr%5B%22amenity%22%3D%22parking%22%5D%2839.73959340940891%2C-105.0066677684074%2C39.757606590591095%2C-104.98333223159261%29%3Bway%5B%22surface%22%5D%2839.73959340940891%2C-105.0066677684074%2C39.757606590591095%2C-104.98333223159261%29%3Brelation%5B%22surface%22%5D%2839.73959340940891%2C-105.0066677684074%2C39.757606590591095%2C-104.98333223159261%29%3Bway%5B%22highway%22%5D%2839.73959340940891%2C-105.0066677684074%2C39.757606590591095%2C-104.98333223159261%29%3Bway%5B%22building%22%5D%2839.73959340940891%2C-105.0066677684074%2C39.757606590591095%2C-104.98333223159261%29%3Brelation%5B%22building%22%5D%2839.73959340940891%2C-105.0066677684074%2C39.757606590591095%2C-104.98333223159261%29%3Bway%5B%22natural%22~%22%5E%28water%7Cwood%7Cscrub%7Cwetland%29%24%22%5D%2839.73959340940891%2C-105.0066677684074%2C39.757606590591095%2C-104.98333223159261%29%3Brelation%5B%22natural%22~%22%5E%28water%7Cwood%7Cscrub%7Cwetland%29%24%22%5D%2839.73959340940891%2C-105.0066677684074%2C39.757606590591095%2C-104.98333223159261%29%3B%29%3Bout+geom%3B",
+        "query": "[out:json][timeout:40];(nwr[\"amenity\"=\"parking\"](39.73959340940891,-105.0066677684074,39.757606590591095,-104.98333223159261);way[\"surface\"](39.73959340940891,-105.0066677684074,39.757606590591095,-104.98333223159261);relation[\"surface\"](39.73959340940891,-105.0066677684074,39.757606590591095,-104.98333223159261);way[\"highway\"](39.73959340940891,-105.0066677684074,39.757606590591095,-104.98333223159261);way[\"building\"](39.73959340940891,-105.0066677684074,39.757606590591095,-104.98333223159261);relation[\"building\"](39.73959340940891,-105.0066677684074,39.757606590591095,-104.98333223159261);way[\"natural\"~\"^(water|wood|scrub|wetland)$\"](39.73959340940891,-105.0066677684074,39.757606590591095,-104.98333223159261);relation[\"natural\"~\"^(water|wood|scrub|wetland)$\"](39.73959340940891,-105.0066677684074,39.757606590591095,-104.98333223159261););out geom;",
+        "bbox_south_west_north_east": [
+          39.73959340940891,
+          -105.0066677684074,
+          39.757606590591095,
+          -104.98333223159261
+        ],
+        "extent_m": {
+          "west_m": -1000.0,
+          "east_m": 1000.0,
+          "south_m": -1000.0,
+          "north_m": 1000.0
+        },
+        "fetched_utc": "2026-10-18T00:22:50.945466+00:00",
+        "origin": {
+          "latitude": 39.7486,
+          "longitude": -104.995
+        }
+      },
+      "preparation_report": "Saved/Diagnostics/urban_paving_context_v2/denver/preparation_report.json",
+      "report_sha256": "e66a9559921eb4bd7481641b4a0fb7a268650b51092f37c2ba181cec6c17a02e",
+      "masks": [
+        {
+          "scope": "core",
+          "sha256": "14056f658cd8726a04155f99b6182885663f74d752be3325c8be2e32cac3457c",
+          "counts": {
+            "mapped_candidate_pixels": 44497,
+            "output_pixels": 8527,
+            "concrete_pixels": 1989,
+            "asphalt_pixels": 6538
+          },
+          "byte_identical_to_v1": true
+        },
+        {
+          "scope": "context",
+          "sha256": "d99a1da43d5eb0b84b3b3e8d1229998e59cb83b5887df7cad78f8e6bffdbe99d",
+          "counts": {
+            "mapped_candidate_pixels": 43015,
+            "output_pixels": 8182,
+            "concrete_pixels": 1713,
+            "asphalt_pixels": 6469
+          },
+          "byte_identical_to_v1": true
+        }
+      ],
+      "mask_license_scope": "Source-derived geographic coverage; the MIT code grant does not relicense this payload."
+    }
+  ],
+  "reused_texture_receipts": {
+    "asphalt": {
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "asset": "asphalt_02",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "dimensions_m": [
+        3.000000238418579,
+        3.0
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/asphalt_02/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_diff_4k.png",
+          "sha256": "4ae49860c0323b7dc123b3e4e63d1d63b4bcd812ea70720f578e18f996556860",
+          "md5": "3e5c919c5cbe490c1fafb1214e6914b5",
+          "bytes": 37864817,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/asphalt_02/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_nor_dx_4k.png",
+          "sha256": "822f49078461e352b7fc329e0b1087c3415b6f328d107209e040b0e1b9a0a502",
+          "md5": "72c9e1afad03b697a8784988fbca489f",
+          "bytes": 34046778,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/asphalt_02/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_02/asphalt_02_rough_2k.png",
+          "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+          "md5": "abe845088afbcbfd05b8f103488df6b6",
+          "bytes": 2987659,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    },
+    "concrete": {
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "asset": "concrete_floor_01",
+      "source": "https://polyhaven.com/a/concrete_floor_01",
+      "dimensions_m": [
+        2.0,
+        2.0
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/concrete_floor_01/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_diff_4k.png",
+          "sha256": "1adcfd039cf1fd50ffc42ad4efb2b27824f65075885e00f7ae23bd7fcc71d8de",
+          "md5": "a285b53b442a93d30eadee020fbf9622",
+          "bytes": 34393129,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/concrete_floor_01/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_nor_dx_4k.png",
+          "sha256": "cdcef8ea23b7be377fef9bd68866f5c30af05ab09412f5a1b95e28ae1d5e4849",
+          "md5": "dc0d87c0a6f28accb513173e1c40330e",
+          "bytes": 25136467,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/concrete_floor_01/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_floor_01/concrete_floor_01_rough_2k.png",
+          "sha256": "d35f79fe2c67256e6a91b4cf5fb427940aabfd9d93eaa3f256d0071dbaf668f2",
+          "md5": "0d7e48820aaa1e67e2cb5aa624c68207",
+          "bytes": 7738879,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    }
+  },
+  "achieved_validation": {
+    "strict_offline_two_locations": true,
+    "four_independent_core_context_source_checks": true,
+    "all_four_masks_byte_identical_to_v1": true,
+    "native_render_or_online_default_claim": false
+  },
+  "outside_grant": [
+    "Unreal Engine and its implementations",
+    "Imported third-party Python libraries and unrelated existing project helpers",
+    "OSM raw records/source-derived geographic masks",
+    "NAIP/elevation/climate/canopy evidence",
+    "Poly Haven diffuse/normal/roughness textures, retaining their CC0 receipts"
+  ],
+  "no_new_assets_or_network_requests": true,
+  "previous_inventory": {
+    "file": "tmp/urban_ground_docs_v1/snapshots/data/assets/surfaces/original_urban_ground_orchestration_code.json",
+    "sha256": "4317e4d99ffb8ed3cb891489430de2d5ef79b3e36404040799153e86b0e81fb1",
+    "preserved_unchanged": true
+  },
+  "completion_status_patch": {
+    "file": "tmp/urban_ground_orchestration_v2/completion_status.patch",
+    "sha256": "cd8a2fc0d368f3fbe35fa1c693008e64ae5af9ecc668af37422705ad8536277d"
+  },
+  "activation_dry_batch": {
+    "file": "reports/urban_paving_pair_batch_20261018T004310.json",
+    "sha256": "ffe9dbbb9c4841972641fb12c08d98320275de9dc05dac551e1321a45af4b3a3"
+  },
+  "activation_wet_audit": {
+    "file": "reports/urban_paving_real_lake_wet_compatibility_v2_independent.json",
+    "sha256": "c52232173b3e5191293f4c611ea5c2e64e6568cf65e6bd49cc54096ff8ae191b"
+  }
+}

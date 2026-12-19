@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Noratlas",
+  "title": "Nord 2501 - \"Noratlas\" (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/e0d189a4cad439be9a81/legacy_migration_bfe2364f16e89ca99541/derived.blend",
+    "sha256": "c43e632c8b3bae7db86991a5de9b5b85af308358d35af22bc25045be525f9074"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/e0d189a4cad439be9a81/extracted/Nord-2501/Nord2501.blend",
+    "bytes": 48481764,
+    "archive_entry": "Nord-2501/Nord2501.blend",
+    "sha256": "bfe2364f16e89ca99541f5cea64d97ab831bee13777c906d816201da30b9ab5c"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/68527",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/e0d189a4cad439be9a81/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "e7b0ae219018c7daaa4a4b6f31c92e1856131752b5af35aace43b96af942a293"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/e0d189a4cad439be9a81/extracted/Nord-2501/Read-Me.txt",
+        "sha256": "3c9231985a039bb14de046469b8a0eb9ea962968cd72a83974a90b45e5e05fa3"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_noratlas.json",
+        "sha256": "0a11fc79e47fa204502c945fb90599fa3ad1ba25370ee7ee304f0087bdd2aabf"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 32.48,
+      "length": 21.95,
+      "height": 6
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://aatlse.org/fr/appareils/n2501-noratlas-alu/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile",
+        "aile2",
+        "aileronD",
+        "aileronG",
+        "air",
+        "air2",
+        "antenne",
+        "axeA1",
+        "axeA2",
+        "axeA3",
+        "axeD1",
+        "axeD2",
+        "axeG1",
+        "axeG2",
+        "cables",
+        "cacheD",
+        "cacheG",
+        "cockpit",
+        "derive",
+        "directionD",
+        "directionG",
+        "fuselage",
+        "interieur",
+        "intporteD",
+        "intporteG",
+        "inttour",
+        "inttourD",
+        "inttourG",
+        "intvitres",
+        "planchet",
+        "porteAD",
+        "porteAG",
+        "porteD",
+        "porteD1",
+        "porteD2",
+        "porteD3",
+        "porteG",
+        "porteG1",
+        "porteG2",
+        "porteG3",
+        "profondeur",
+        "queues",
+        "roueA",
+        "roueD",
+        "roueG",
+        "tourvitre",
+        "trous",
+        "vitreporteD",
+        "vitreporteD.001",
+        "vitreporteG",
+        "vitreporteG.001",
+        "vitres",
+        "voletDe",
+        "voletDi",
+        "voletGe",
+        "voletGi"
+      ]
+    },
+    {
+      "role": "RotorLeft",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -6.1314170360565186,
+        -3.57182240486145,
+        0.33322952687740326
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "RotorRight",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -6.130717992782593,
+        3.5720006227493286,
+        0.33322952687740326
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_2": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_3": {
+      "base_color": [
+        0.24,
+        0.27,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_11": {
+      "base_color": [
+        0.24,
+        0.27,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Silver": {
+      "base_color": [
+        0.5,
+        0.52,
+        0.55
+      ],
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "air": "TT_Original_DarkMetal",
+    "bolD": "TT_Original_Silver",
+    "bolG": "TT_Original_Silver",
+    "heliceD": "TT_Original_DarkMetal",
+    "heliceG": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Source pose for scale validation before static cruise authoring; original flight configuration and retraction mechanics not yet accepted.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

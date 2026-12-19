@@ -1,0 +1,161 @@
+{
+  "prefix": "configuration_propeller",
+  "inspection": "reports/configuration_propeller_geometry_inspection.json",
+  "references": "reports/configuration_propeller_primary_references.json",
+  "models": [
+    {
+      "id": "Pioneer200",
+      "rpm": 2200,
+      "paint": [
+        0.035,
+        0.14,
+        0.46
+      ],
+      "prior": {
+        "mass": 450,
+        "area": 10.5,
+        "power": 53600,
+        "speed": 43,
+        "envelope": [
+          33,
+          52
+        ],
+        "zero_lift_drag_coefficient": 0.035
+      },
+      "configuration": "Reviewed fixed source gear/skids/floats; proper-rigid closed canopy/cowl or unfolded wing configuration where required. Small controls static.",
+      "changes": [
+        "Inverse50degree source opening plus source-coordinate origin restoration; full body rim covered within0.3mm. Four extra frame fitting vertices retain their inward5.5mm edge offsets. No welding or stretching."
+      ]
+    },
+    {
+      "id": "TBD",
+      "rpm": 1800,
+      "paint": [
+        0.16,
+        0.25,
+        0.32
+      ],
+      "prior": {
+        "mass": 4000,
+        "area": 39.20508288,
+        "power": 670000,
+        "speed": 60,
+        "envelope": [
+          49,
+          72
+        ],
+        "zero_lift_drag_coefficient": 0.045
+      },
+      "configuration": "Reviewed fixed source gear/skids/floats; proper-rigid closed canopy/cowl or unfolded wing configuration where required. Small controls static.",
+      "changes": [
+        "Inverse148degree archived fold around source shared root geometry,then seam translation fit;25 matching root points per side. Whole aircraft14degree display pitch removed rigidly. Object origins were not treated as hinges.",
+        "Inverse148degree archived fold around source shared root geometry,then seam translation fit;25 matching root points per side. Whole aircraft14degree display pitch removed rigidly. Object origins were not treated as hinges."
+      ]
+    },
+    {
+      "id": "S11",
+      "rpm": 2000,
+      "paint": [
+        0.65,
+        0.4,
+        0.02
+      ],
+      "prior": {
+        "mass": 1000,
+        "area": 18.5,
+        "power": 139740,
+        "speed": 45,
+        "envelope": [
+          35,
+          55
+        ],
+        "zero_lift_drag_coefficient": 0.045
+      },
+      "configuration": "Reviewed fixed source gear/skids/floats; proper-rigid closed canopy/cowl or unfolded wing configuration where required. Small controls static.",
+      "changes": [
+        "One proper rotation/translation fitted to the mirrored closed port panel as a target. Actual starboard geometry is only rotated/translated, never reflected; inner skin follows identically."
+      ]
+    },
+    {
+      "id": "VegaFloats",
+      "rpm": 1500,
+      "paint": [
+        0.5,
+        0.035,
+        0.025
+      ],
+      "dimension_reference_objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "bol",
+        "capot",
+        "derive",
+        "direction",
+        "echappes",
+        "fuselage",
+        "helice",
+        "inttourbouchetrous",
+        "intvitrestrous",
+        "pitot",
+        "porte",
+        "profondeur",
+        "trous",
+        "vitrebouche",
+        "vitreporte",
+        "vitres",
+        "ajout"
+      ],
+      "prior": {
+        "mass": 2300,
+        "area": 25.0,
+        "power": 350000,
+        "speed": 60,
+        "envelope": [
+          48,
+          72
+        ],
+        "zero_lift_drag_coefficient": 0.055
+      },
+      "configuration": "Reviewed fixed source gear/skids/floats; proper-rigid closed canopy/cowl or unfolded wing configuration where required. Small controls static.",
+      "changes": [
+        "Explicit archived floats,struts,water rudders and ventral fin restored in their source pose. No marine operation or exact float make/model acceptance."
+      ]
+    },
+    {
+      "id": "Me209",
+      "rpm": 1900,
+      "paint": [
+        0.4,
+        0.48,
+        0.55
+      ],
+      "paint_metallic": 0.5,
+      "prior": {
+        "mass": 2200,
+        "area": 10.55,
+        "power": 850000,
+        "speed": 80,
+        "envelope": [
+          65,
+          95
+        ],
+        "zero_lift_drag_coefficient": 0.032
+      },
+      "configuration": "Reviewed fixed source gear/skids/floats; proper-rigid closed canopy/cowl or unfolded wing configuration where required. Small controls static.",
+      "changes": [
+        "Both source frame/body and glass/frame boundaries already coincide within0.21mm. Earlier open-canopy visual hold was incorrect; no canopy transform applied."
+      ]
+    }
+  ],
+  "additional_evidence": [
+    "reports/aircraft_configuration_repairs.json",
+    "reports/aircraft_configuration_boundary_inspection.json",
+    "reports/configuration_propeller_authoring.json"
+  ],
+  "limitations": [
+    "Unmeasured bounded free-flight and constantRPM priors; no takeoff,landing,water contact,stall/spin,engine failure or manufacturer handling acceptance.",
+    "Original unbranded scalar paints only; finish-selection UI,liveries,weathering,pilots and detailed cockpit materials remain incomplete.",
+    "Exact variants and manufacturer ground-reference heights remain unverified. Vega float envelopes are separate from landplane references; Me209 primary width cell is malformed,so only length anchors scale."
+  ]
+}

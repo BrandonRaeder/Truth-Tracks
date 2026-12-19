@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "asset": "Boeing-Stearman Model PT 17",
+  "archive": {
+    "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/source.zip",
+    "sha256": "80749aa526a3d112fa7515a2ef1422e0e9bcebcb67a2ee593aa047314cae6938",
+    "bytes": 5599077
+  },
+  "source": {
+    "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/extracted/Stearman/stearman.blend",
+    "archive_entry": "Stearman/stearman.blend",
+    "bytes": 11640040,
+    "sha256": "7fc85a99c52f365204445fb4537a48414331274f71c3633ad0271862cb89ac58"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69750",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/extracted/Stearman/Read-Me.txt",
+      "sha256": "3a462848c0eb4170fa80415eb8116a5033243ca3f929d86e943cc094a7572068"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/extracted/69750 - LICENSE.html",
+      "sha256": "ef6e57f03132f349a436d3433fbb53f607d56c1f3bbd67a9ef2085a8b7ef7051"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Boeing PT17 Stearman: Emmanuel BARANGER2009 visible on reviewed atlas. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes2",
+    "ailesB",
+    "ailesH",
+    "air",
+    "arbres",
+    "articuleDB",
+    "articuleDH",
+    "articuleGB",
+    "articuleGH",
+    "axeA",
+    "axeD",
+    "axeG",
+    "barres",
+    "base",
+    "blocpiston",
+    "bol",
+    "cablages",
+    "cables",
+    "derive",
+    "direction",
+    "divers",
+    "echappe",
+    "fuselage",
+    "grille",
+    "helice",
+    "interieur",
+    "intvitres",
+    "jambes",
+    "mancheA",
+    "mancheB",
+    "manetteA1",
+    "manetteA2",
+    "manetteB1",
+    "manetteB2",
+    "manetteB3",
+    "manetteB4",
+    "marches",
+    "montants",
+    "pieds",
+    "planchet",
+    "profondeur",
+    "rebord",
+    "roueA",
+    "roueD",
+    "roueG",
+    "sieges",
+    "structure",
+    "tourvitres",
+    "trous",
+    "vitres"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/legacy_migration_7fc85a99c52f36520444/Textures/c56b7486a3951c285e15.png",
+      "sha256": "c56b7486a3951c285e15361a208c6eac2142ce31ace54518b1d8735502638ef1"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/legacy_migration_7fc85a99c52f36520444/Textures/9a34c4f7e7f8333ce169.png",
+      "sha256": "9a34c4f7e7f8333ce169edbb57b6f6bbee9595dcddc90b63f4a8c6767223933a",
+      "reason": "Original scalar PBR replaces this source image; review: Boeing PT17 Stearman: Emmanuel BARANGER2009 visible on reviewed atlas."
+    },
+    {
+      "file": "Saved/AssetReview/downloads/80749aa526a3d112fa75/legacy_migration_7fc85a99c52f36520444/Textures/9a34c4f7e7f8333ce169.png",
+      "sha256": "9a34c4f7e7f8333ce169edbb57b6f6bbee9595dcddc90b63f4a8c6767223933a",
+      "reason": "Original scalar PBR replaces this source image; review: Boeing PT17 Stearman: Emmanuel BARANGER2009 visible on reviewed atlas."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

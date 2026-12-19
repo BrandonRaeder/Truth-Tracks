@@ -1,0 +1,331 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "BlendSwap_AirCrane",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "passed": true,
+          "diameter_m": 21.945599532375137,
+          "expected_diameter_m": 21.9456,
+          "diameter_error_m": 4.6762486149987126e-07,
+          "pivot_error_m": 1.8762680876383659e-07,
+          "pivot_flu_m": [
+            2.438349723815918,
+            -0.011762087233364582,
+            0.0849096029996872
+          ],
+          "axis_flu": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_AirCrane/BlendSwap_AirCrane_MainRotor.fbx",
+            "sha256": "7facaf0fea22c41f200aacee35a75a846ff1b176719eee5cbf94354d72f6e458"
+          }
+        },
+        {
+          "role": "TailRotor",
+          "passed": true,
+          "diameter_m": 4.876801104855077,
+          "expected_diameter_m": 4.876800781584732,
+          "diameter_error_m": 3.23270344715354e-07,
+          "pivot_error_m": 6.256925181475578e-07,
+          "pivot_flu_m": [
+            -10.891401290893555,
+            1.8504972558730515e-06,
+            1.364759922027588
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_AirCrane/BlendSwap_AirCrane_TailRotor.fbx",
+            "sha256": "75e55cf85f8a7e927a351c3bdca3ad61d9d8ddca48615a71350ce93bc212d66b"
+          }
+        }
+      ],
+      "full_swept_dimensions_m": [
+        26.74095133332458,
+        21.945599532375137,
+        7.596900031721361
+      ],
+      "expected_full_swept_dimensions_m": [
+        26.74095070861167,
+        21.9456,
+        7.5969000331688274
+      ],
+      "full_dimension_errors_m": [
+        6.247129107350702e-07,
+        4.6762486149987126e-07,
+        1.4474661469421335e-09
+      ]
+    },
+    {
+      "id": "BlendSwap_Griffon",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "passed": true,
+          "diameter_m": 14.000000311104852,
+          "expected_diameter_m": 14.0,
+          "diameter_error_m": 3.1110485210206207e-07,
+          "pivot_error_m": 5.497110322511009e-09,
+          "pivot_flu_m": [
+            1.458137035369873,
+            -1.125587800743233e-07,
+            1.5668394565582275
+          ],
+          "axis_flu": [
+            -2.940699241686502e-09,
+            -2.8654765021939287e-09,
+            1.0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_Griffon/BlendSwap_Griffon_MainRotor.fbx",
+            "sha256": "3e5e95892f375208d183bd6f4013b13fa9e8d05c97f4e6758401660062dc6a71"
+          }
+        },
+        {
+          "role": "TailRotor",
+          "passed": true,
+          "diameter_m": 2.5643398794323056,
+          "expected_diameter_m": 2.564339769666775,
+          "diameter_error_m": 1.0976553044272919e-07,
+          "pivot_error_m": 6.320179799706283e-08,
+          "pivot_flu_m": [
+            -7.177638053894043,
+            -0.15692424774169922,
+            1.6941810846328735
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_Griffon/BlendSwap_Griffon_TailRotor.fbx",
+            "sha256": "26b7b96619643bc62f91540c09cc7e8a8f42c713a92f7b847a4d2734b9b87435"
+          }
+        }
+      ],
+      "full_swept_dimensions_m": [
+        16.917945184401905,
+        14.000000311104852,
+        4.841639520366482
+      ],
+      "expected_full_swept_dimensions_m": [
+        16.917944797000306,
+        14.0,
+        4.8416393219998
+      ],
+      "full_dimension_errors_m": [
+        3.874015988003521e-07,
+        3.1110485210206207e-07,
+        1.9836668219141984e-07
+      ]
+    },
+    {
+      "id": "BlendSwap_CH37",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "passed": true,
+          "diameter_m": 21.94560143715903,
+          "expected_diameter_m": 21.9456,
+          "diameter_error_m": 1.4371590317807659e-06,
+          "pivot_error_m": 4.664110634405902e-08,
+          "pivot_flu_m": [
+            3.3677818775177,
+            -0.05229652673006058,
+            1.8114433288574219
+          ],
+          "axis_flu": [
+            0.05233594528505357,
+            -1.357612027418929e-09,
+            0.9986295353288525
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_CH37/BlendSwap_CH37_MainRotor.fbx",
+            "sha256": "d54a79f23ed42976dff308e6164b77a7fa0a1ca8c09507dfbd76041fed19cb35"
+          }
+        },
+        {
+          "role": "TailRotor",
+          "passed": true,
+          "diameter_m": 4.649489908384961,
+          "expected_diameter_m": 4.649488609921945,
+          "diameter_error_m": 1.2984630162193866e-06,
+          "pivot_error_m": 7.105809471628596e-07,
+          "pivot_flu_m": [
+            -10.137679100036621,
+            1.0023882389068604,
+            1.4105398654937744
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_CH37/BlendSwap_CH37_TailRotor.fbx",
+            "sha256": "ab4c2a795cc9250ab9f0e9f0e3828b5192609775e716ffbd42b81d2974e2d99c"
+          }
+        }
+      ],
+      "full_swept_dimensions_m": [
+        26.765412617901596,
+        21.94560143715903,
+        7.456576838576636
+      ],
+      "expected_full_swept_dimensions_m": [
+        26.76541194969021,
+        21.9456,
+        7.4565760841145075
+      ],
+      "full_dimension_errors_m": [
+        6.682113848910376e-07,
+        1.4371590317807659e-06,
+        7.544621283273045e-07
+      ]
+    },
+    {
+      "id": "BlendSwap_Alouette",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "passed": true,
+          "diameter_m": 10.200000731552091,
+          "expected_diameter_m": 10.199999999999998,
+          "diameter_error_m": 7.315520935691211e-07,
+          "pivot_error_m": 1.1882292051365758e-07,
+          "pivot_flu_m": [
+            1.3018743991851807,
+            1.18831467628479,
+            0.3420928716659546
+          ],
+          "axis_flu": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_Alouette/BlendSwap_Alouette_MainRotor.fbx",
+            "sha256": "595268e79bb8d69a9a989ee42df14384fe9377bbf437dd744d574d4216b327a8"
+          }
+        },
+        {
+          "role": "TailRotor",
+          "passed": true,
+          "diameter_m": 1.7273070469719434,
+          "expected_diameter_m": 1.727306587446315,
+          "diameter_error_m": 4.595256284378735e-07,
+          "pivot_error_m": 4.891855055034566e-08,
+          "pivot_flu_m": [
+            -4.806049823760986,
+            0.9621994495391846,
+            0.33909153938293457
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_Alouette/BlendSwap_Alouette_TailRotor.fbx",
+            "sha256": "18b2c68f2e540a33ed093dea6b099d5fcecb039f6d6d9e71ce119f21c33ff087"
+          }
+        }
+      ],
+      "full_swept_dimensions_m": [
+        12.120728715461714,
+        10.200000731552091,
+        2.4448812007904053
+      ],
+      "expected_full_swept_dimensions_m": [
+        12.120728648309532,
+        10.199999999999998,
+        2.444881400610862
+      ],
+      "full_dimension_errors_m": [
+        6.71521824813226e-08,
+        7.315520935691211e-07,
+        1.998204566255879e-07
+      ]
+    },
+    {
+      "id": "BlendSwap_AlouetteFloats",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "passed": true,
+          "diameter_m": 10.200000731552091,
+          "expected_diameter_m": 10.199999999999998,
+          "diameter_error_m": 7.315520935691211e-07,
+          "pivot_error_m": 1.1909923571830368e-07,
+          "pivot_flu_m": [
+            1.3018743991851807,
+            1.18831467628479,
+            0.6241641044616699
+          ],
+          "axis_flu": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_AlouetteFloats/BlendSwap_AlouetteFloats_MainRotor.fbx",
+            "sha256": "57c91c22bf3c0b051f2b1f0b55b5e1068f7bd70c62900527aa1efe2015e8c274"
+          }
+        },
+        {
+          "role": "TailRotor",
+          "passed": true,
+          "diameter_m": 1.7273069519135948,
+          "expected_diameter_m": 1.727306587446315,
+          "diameter_error_m": 3.644672799119064e-07,
+          "pivot_error_m": 4.5330842444125215e-08,
+          "pivot_flu_m": [
+            -4.806049823760986,
+            0.9621994495391846,
+            0.6211627721786499
+          ],
+          "axis_flu": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_AlouetteFloats/BlendSwap_AlouetteFloats_TailRotor.fbx",
+            "sha256": "e33cb6335b1438eeae15617b77b2cd6b83181afceb4a936f0e24cef977bd9489"
+          }
+        }
+      ],
+      "full_swept_dimensions_m": [
+        12.120728715461714,
+        10.200000731552091,
+        3.0090237855911255
+      ],
+      "expected_full_swept_dimensions_m": [
+        12.120728648309532,
+        10.199999999999998,
+        3.009023908784457
+      ],
+      "full_dimension_errors_m": [
+        6.71521824813226e-08,
+        7.315520935691211e-07,
+        1.2319333153598677e-07
+      ]
+    }
+  ],
+  "scope": "Actual FBX readback: ten arbitrary-axis shafts, metric diameters, pivots and complete full-turn envelopes. No mechanical calibration or source height/ground-pose acceptance."
+}

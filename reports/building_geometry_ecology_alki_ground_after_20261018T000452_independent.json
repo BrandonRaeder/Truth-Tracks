@@ -1,0 +1,167 @@
+{
+  "passed": true,
+  "case": {
+    "name": "ecology_alki_ground_after",
+    "scene": "ecology_alki",
+    "directory": "Saved\\Diagnostics\\building_diversity_geometry_v5_final",
+    "kind": "after",
+    "view": {
+      "view": "ground",
+      "camera": "Saved\\Diagnostics\\building_geometry_pair_views_20261018T000452\\ecology_alki_ground.json",
+      "camera_sha256": "4d4aec046d0112296545f51ac73188da8ff9fa2f41911a0c63899b4b096980cf",
+      "focal_length_mm": 28.0,
+      "focus_distance_m": 50.0,
+      "original_camera": "Saved\\Diagnostics\\wabi_bicycle_rider_alki_staged_v1\\camera_runtime.json",
+      "original_sha256": "aef97d40aa73aaaf61d6c304cfaec584f918569cf7b6fca193c9ad7dff3007de",
+      "change": "Duration only; same street comparison camera as the reviewed bicycle fixture."
+    }
+  },
+  "render_report": "reports\\building_geometry_ecology_alki_ground_after_20261018T000452.json",
+  "exit_code": 0,
+  "runs": [
+    "Saved\\Runs\\20261018T000650_D4238C73"
+  ],
+  "image_dataset_audit": {
+    "passed": true,
+    "run": "Saved\\Runs\\20261018T000650_D4238C73",
+    "frames": 6,
+    "samples": 48,
+    "resolution": [
+      1280,
+      720
+    ],
+    "vessel_wakes": {
+      "applicable": true,
+      "passed": true,
+      "enabled": true,
+      "sources": 0,
+      "materials": 2,
+      "material_kinds": [
+        "runtime"
+      ],
+      "spectral_composition": false,
+      "sample_rows": 96,
+      "maximum_uniform_rounding_error": 0,
+      "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+    },
+    "clouds": {
+      "applicable": true,
+      "passed": true,
+      "preset": 1,
+      "shutter_samples": 48,
+      "texture_bindings": 2,
+      "phase_vectors": 3,
+      "maximum_wrapped_float_phase_error": 4.897193761621565e-13,
+      "configured_direct_cloud_trace": true,
+      "renderer_ownership": {
+        "applicable": true,
+        "passed": true,
+        "job_cvars": 4,
+        "outer_cvars": 4,
+        "external_changes_preserved": 0,
+        "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+      },
+      "sky_ambient_occlusion": {
+        "applicable": true,
+        "passed": true,
+        "enabled": true,
+        "skylights": 1,
+        "scope": "Actual registered skylight/CVar settings and per-shutter native checks; GPU shadow/ambient radiometry remains separate."
+      },
+      "scope": "Preserved material/noise bindings, altitude shell, renderer history controls and native per-shutter phase/scalar/texture/light readbacks. Independent geographic wind-phase reconstruction; no claim of measured clouds, calibrated radiometry or identical GPU images."
+    },
+    "storm_effects": {
+      "applicable": false,
+      "enabled": false
+    },
+    "sea_spray": {
+      "applicable": false,
+      "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+    },
+    "fleet_history_reuse": {
+      "applicable": false
+    },
+    "target_pose_validation_applicable": false,
+    "target_pose_samples": 0,
+    "separate_human_rider_audit": null,
+    "maximum_intrinsics_error_px": 0.00019162181251886068,
+    "maximum_camera_origin_error_m": 1.3776175678932994e-10,
+    "maximum_engine_sequence_time_difference_s": 1.666645200001926e-05,
+    "moving_camera": true,
+    "maximum_camera_extrinsics_error": 7.943741190397091e-07,
+    "camera_precision": {
+      "origin_error_m": 1.3776175678932994e-10,
+      "rotation_max_abs_error": 5.047399975754985e-08,
+      "rotation_max_abs_limit": 5.047429323351299e-08,
+      "rotation_unit_float32_ulps": 0.4234065981581807,
+      "native_path_nlerp_branch": 1.0,
+      "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+      "float_pi_model_max_abs_error": 4.89608353859694e-13,
+      "renderer_model_rounding_max_abs_limit": 7.28239299587313e-13,
+      "view_translation_consistency_error_m": 1.3715450997153766e-10,
+      "view_translation_consistency_limit_m": 7.500051837449218e-10,
+      "translation_max_abs_error_m": 7.943741190397091e-07,
+      "translation_max_abs_limit_m": 7.952050842694337e-07,
+      "orthogonality_max_abs_error": 1.2829737272568309e-12
+    },
+    "maximum_articulation_position_error_m": 0,
+    "maximum_articulation_orientation_error_rad": 0,
+    "maximum_articulation_attachment_error_m": 0,
+    "maximum_render_pose_vs_30hz_reference_error_m": 0,
+    "maximum_orientation_reference_error_rad": 0,
+    "maximum_fleet_render_pose_error_m": 0,
+    "maximum_fleet_render_orientation_error_rad": 0,
+    "frame_pixel_statistics": [
+      {
+        "mean": 82.19607928240741,
+        "std": 49.075457453488674,
+        "bytes": 1251641
+      },
+      {
+        "mean": 82.41223307291666,
+        "std": 49.06332381891587,
+        "bytes": 1238805
+      },
+      {
+        "mean": 82.52609375,
+        "std": 49.04519066673459,
+        "bytes": 1236458
+      },
+      {
+        "mean": 82.5750806568287,
+        "std": 49.03730323050672,
+        "bytes": 1236859
+      },
+      {
+        "mean": 82.59232421875,
+        "std": 49.03393806036164,
+        "bytes": 1236861
+      },
+      {
+        "mean": 82.60146882233796,
+        "std": 49.03366369874488,
+        "bytes": 1237498
+      }
+    ],
+    "adjacent_frame_mean_absolute_change": [
+      0.2556040219907407,
+      0.1293388310185185,
+      0.06040111400462963,
+      0.030527705439814815,
+      0.020176142939814814
+    ],
+    "tracks": {
+      "run": "Saved\\Runs\\20261018T000650_D4238C73",
+      "rows": 0,
+      "targets": 0,
+      "frames": 8,
+      "samples_per_target": null,
+      "noise_sigma_measured_m": null,
+      "max_displacement_per_frame_m": null,
+      "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+      "errors": [],
+      "passed": true
+    },
+    "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Jaguar",
+  "title": "SEPECAT Jaguar (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/held_configuration_batch/Jaguar/closed_canopy.blend",
+    "sha256": "fbe4d810524f4a5df9d438426848e6296339949ae5772e509fa06d0e742b04c9"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/afa4e6c9a90ee2874087/source.blend",
+    "bytes": 15836712,
+    "sha256": "afa4e6c9a90ee287408786c0a557ec27e45a33423388f53ceb8c53fb907976d8",
+    "archive_entry": "SEPECAT Jaguar (1).blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/24465",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/jaguar_canopy_restoration_geometry.json",
+        "sha256": "14b0dc06eda8489b812ff3e21b83052d474536e64f9c0018234c15c00025be46"
+      },
+      {
+        "file": "reports/jaguar_canopy_primary_references.json",
+        "sha256": "13794ec8d8c9f847fc5f45b8a1e15fd657c0c5f4c1854238053899a4da437f8c"
+      },
+      {
+        "file": "tools/fit_jaguar_canopy_restoration.py",
+        "sha256": "2498835ec4cadf449f845aa8514078632d60fe495a02c2510a1e99563073fe60"
+      },
+      {
+        "file": "tools/author_jaguar_canopy_restoration_blender.py",
+        "sha256": "e09761f85b0143a03396d5dc4c6505e41b5c2195bd4973f6d94a863df548ec36"
+      },
+      {
+        "file": "reports/jaguar_canopy_restoration_fit.json",
+        "sha256": "d5ead0aa6dd4d5c69344f886ba274062b4b7c112212cc323f8dc4d4841ffc3e5"
+      },
+      {
+        "file": "reports/jaguar_canopy_restoration_authoring.json",
+        "sha256": "2f72f8e6930b73315ec9c9e486c9a4b07e2de73d7ce076447bb2dad997d6353d"
+      },
+      {
+        "file": "reports/held_configuration_batch_inspection.json",
+        "sha256": "3a8843c2b6f77d5a821716f10cef2e2a5d0eb351bdcd84b51cfff38668c8dbc5"
+      },
+      {
+        "file": "reports/jaguar_canopy_source_visual_review.json",
+        "sha256": "9d3c2ee4243fb926d501ad95f11e9cfbb55aa0e575a1af5a00c40b5462049ef4"
+      },
+      {
+        "file": "Saved/References/held_configuration_batch/raf_age_of_uncertainty.pdf",
+        "sha256": "8b3486c488a2f512b0a1bec6d8009c9bc433151e2e2f068873b089a256521bb1"
+      },
+      {
+        "file": "Saved/References/held_configuration_batch/jaguar_reference_panel.png",
+        "sha256": "3212fde8a4d4ff7f93e15b1c59460a9520594fd6c7efbc0a2f22e0ff65de7ed8"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_jaguar.json",
+        "sha256": "1e3929e6ee0f85e43fb13d412e5f0118d710e8dc5db2438eba3615fc35b3ef6e"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader declaration. Plain mesh only; original creator identity, exact variant and noncopyright rights unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 8.68,
+      "length": 16.8
+    },
+    "dimension_reference_objects": [
+      "aileronD",
+      "aileronG",
+      "ailes",
+      "ailes2",
+      "air",
+      "axeAB",
+      "axeAH",
+      "axeDB",
+      "axeDH",
+      "axeGB",
+      "axeGH",
+      "derive",
+      "dessus",
+      "direction",
+      "freinD",
+      "freinG",
+      "fuel",
+      "fuselage",
+      "guns",
+      "heliceD",
+      "heliceG",
+      "interfreins",
+      "lampe",
+      "lampesporteA",
+      "porteA",
+      "porteAD",
+      "porteAG",
+      "porteDB",
+      "porteDH",
+      "porteGB",
+      "porteGH",
+      "postcomb",
+      "profondeurD",
+      "profondeurG",
+      "roueA",
+      "roueD",
+      "roueG",
+      "slatD",
+      "slatG",
+      "sorties",
+      "tourverriere",
+      "trous",
+      "verriere",
+      "vitres",
+      "voletD",
+      "voletD0",
+      "voletG",
+      "voletG0"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://rafmuseum.org/documents/LargePrintGuides/The%20RAF%20in%20an%20Age%20of%20Uncertainty.pdf ; Museum GR1 family dimensional reference. Source exact French/UK variant, serial, CG, loaded ground attitude and performance unverified. Published thrust is a reference value, not an identified installed-engine model; the custom fixed canopy repair is not manufacturer CAD. No published height used."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 8.68,
+    "basis": "Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "air",
+        "axeAB",
+        "axeAH",
+        "axeDB",
+        "axeDH",
+        "axeGB",
+        "axeGH",
+        "derive",
+        "dessus",
+        "direction",
+        "freinD",
+        "freinG",
+        "fuel",
+        "fuselage",
+        "guns",
+        "heliceD",
+        "heliceG",
+        "interfreins",
+        "lampe",
+        "lampesporteA",
+        "porteA",
+        "porteAD",
+        "porteAG",
+        "porteDB",
+        "porteDH",
+        "porteGB",
+        "porteGH",
+        "postcomb",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "slatD",
+        "slatG",
+        "sorties",
+        "tourverriere",
+        "trous",
+        "verriere",
+        "vitres",
+        "voletD",
+        "voletD0",
+        "voletG",
+        "voletG0"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.2,
+        0.23,
+        0.25
+      ],
+      "metallic": 0.08,
+      "roughness": 0.4,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Custom fixed closed canopy/frame restoration; source landing gear remains down. Small controls and internal fans remain static. Exact named variant and manufacturer handling unverified.",
+  "changes": [
+    "Publisher bitmaps,scripts and detailed instrument/font meshes omitted. Original unbranded scalar paint replaces neutral exterior finishes; palette is TruthTracks CC0 content,underlying mesh remains attributed CC BY4.0.",
+    "Spinner frame and geometric cross sections define separate visual propeller assemblies. RPM and handedness are uncoupled unmeasured priors.",
+    "Tyre-contact pitch is a separate diagnostic ground datum; level flight geometry is preserved without stretching, welding or ground-pose deformation.",
+    "Original raised canopy replaced by a measured bounded frame/glass adaptation to the cockpit contour. Thirty glass edge vertices inserted with linear source UV interpolation;46 other meshes are exact.",
+    "Independent unbranded dark-gray scalar finish replaces neutral review paint. No source bitmap, insignia or instrument image is admitted.",
+    "Museum GR1 span/length anchor only. All aerodynamic, mass, inertia, engine density-lapse and control parameters remain unmeasured bounded-cruise priors.",
+    "The museum static-thrust rating has no dry/afterburner qualifier. Maximum45000N for this generic cruise profile is a separate unmeasured dry-thrust assumption, not a calibrated inference from that rating."
+  ],
+  "quality": {
+    "use_scope": "distant_view_fixed_gear_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "primary_dimensions": [
+      "width",
+      "length"
+    ],
+    "height_reference_pose_verified": false,
+    "fixed_gear_down": true,
+    "height_diagnostics": {
+      "level_flight_envelope_m": 5.207849931026013,
+      "published_height_m": null,
+      "manufacturer_pose_verified": false,
+      "accepted_as_manufacturer_height": false,
+      "tyre_contact_diagnostic": {
+        "passed": true,
+        "groups": [
+          [
+            "roueD",
+            "roueG"
+          ],
+          [
+            "roueA"
+          ]
+        ],
+        "angle_source_y_deg": 1.4779987117343873,
+        "dimensions": [
+          16.93695155090565,
+          8.635390281677246,
+          4.888206061108361
+        ],
+        "tyre_contact_spread_source_units": 0.0,
+        "basis": "Actual face-referenced tyre meshes support a common horizontal plane after a proper rigid pitch rotation. Diagnostic ground datum only; no gear deflection, tyre loading or manufacturer ground attitude calibration."
+      },
+      "tyre_contact_height_m": 4.9134581329171265
+    },
+    "limitations": "Museum GR1 family dimensional reference. Source exact French/UK variant, serial, CG, loaded ground attitude and performance unverified. Published thrust is a reference value, not an identified installed-engine model; the custom fixed canopy repair is not manufacturer CAD. No published height used.",
+    "appearance_selection_ui_available": false
+  },
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    },
+    "original_unbranded": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.2,
+            0.23,
+            0.25
+          ],
+          "metallic": 0.08,
+          "roughness": 0.4,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    }
+  }
+}

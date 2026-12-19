@@ -1,0 +1,62 @@
+{
+  "id": "blendswap_ka50_powered_prior_v1",
+  "integration": "rotorcraft_powered_v1",
+  "mass_kg": 9000,
+  "inertia_kg_m2": [
+    15000.0,
+    65000.0,
+    70000.0
+  ],
+  "rotor_radius_m": 7.25,
+  "main_rpm": 350.0,
+  "maximum_continuous_power_w": 2789700.0,
+  "induced_power_factor": 1.25,
+  "profile_power_w": 350000.0,
+  "transmission_efficiency": 0.94,
+  "density_lapse_exponent": 1,
+  "maximum_thrust_weight_ratio": 1.8,
+  "tail_arm_m": 0.0,
+  "reaction_torque_sign": 0,
+  "drag_area_body_m2": [
+    4.0,
+    12.0,
+    20.0
+  ],
+  "maximum_speed_mps": 45.0,
+  "maximum_climb_mps": 3,
+  "maximum_descent_mps": 1.5,
+  "maximum_tilt_deg": 25,
+  "collective_slew_per_s": 0.25,
+  "attitude_slew_deg_s": 10,
+  "reference": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44_poh_1_cf172d7bf5.pdf",
+  "reference_scope": "Manufacturer R44 POH section 1 supplies 33-foot main rotor diameter, 400 RPM at 100 percent and 205 BHP maximum continuous rating at 102 percent. This is an R44 I power reference, not R44 II certification or identification of either downloaded asset.",
+  "assumptions": "Unmeasured Ka-50 free-flight prior. 9000 kg selected light configuration, inertia, drag, overlap losses, split limit and control response are assumptions. Constant 350 RPM is a visual/dynamics prior. Continuous engine power assumed 85 percent of published 2x1641 kW rating; no manufacturer continuous-rating claim. Coaxial disk powers include a constant overlap factor and differential collective power cost; no wake interaction, swirl or rotor flapping model. Shaft tilt follows the selected source mesh 5-degree axis. Deployed landing gear retained for hover and moderate-speed maneuvering; no contact or clean-cruise acceptance.",
+  "excluded_operations": [
+    "ground contact",
+    "takeoff/landing acceptance",
+    "autorotation",
+    "engine failure",
+    "vortex ring state",
+    "steep descent",
+    "ground effect",
+    "blade stall",
+    "manufacturer handling calibration"
+  ],
+  "runtime_admitted": false,
+  "maximum_coaxial_thrust_split": 0.2,
+  "shaft_forward_tilt_deg": 5.0,
+  "references": [
+    "https://contentzone.eurocontrol.int/aircraftperformance/details.aspx?ICAO=KA50",
+    "https://server.3rd-wing.net/public/Deus_Olympus/Bureau_319th/Brochureka-50.pdf",
+    "https://cdn.arstechnica.net/wp-content/uploads/2017/05/vacrmanual.pdf"
+  ],
+  "calibration": "Unmeasured Ka-50 free-flight prior. 9000 kg selected light configuration, inertia, drag, overlap losses, split limit and control response are assumptions. Constant 350 RPM is a visual/dynamics prior. Continuous engine power assumed 85 percent of published 2x1641 kW rating; no manufacturer continuous-rating claim. Coaxial disk powers include a constant overlap factor and differential collective power cost; no wake interaction, swirl or rotor flapping model. Shaft tilt follows the selected source mesh 5-degree axis. Deployed landing gear retained for hover and moderate-speed maneuvering; no contact or clean-cruise acceptance.",
+  "reference_length_m": 15.462232112884521,
+  "wing_span_m": 12.914690971374512,
+  "minimum_clearance_m": 300.0,
+  "nominal_speed_mps": 20.0,
+  "accepted_speed_range_mps": [
+    0,
+    45
+  ]
+}

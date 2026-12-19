@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2026-10-17T22:39:36.424298+00:00",
+  "passed": true,
+  "component_review_complete": true,
+  "recommended_runtime_eligibility": true,
+  "title": "Mike_Freeman human basemesh",
+  "creator": "P\u00e9ter J\u00f3zsa Jr. (PixelPete)",
+  "license_id": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_url": "https://www.blendswap.com/blends/view/88341",
+  "source_archive_sha256": "78ef9d6871e9bb110eb90edd1650a7cef4d2680d4d2ac55e53d2a62976f6fb3e",
+  "source_blend": {
+    "file": "Saved/AssetStaging/humans_20261017/78ef9d6871e9bb110eb9/source/Mike_Freeman.blend",
+    "sha256": "beb38616c9a02bcc5762ec222bbcbf6a364e0d03e28d0e0e5f449ae72860df19",
+    "bytes": 24810668,
+    "archive_entry": "Mike_Freeman.blend"
+  },
+  "evidence": [
+    {
+      "role": "creator-supplied explicit CC0 dedication",
+      "file": "Saved/AssetStaging/humans_20261017/78ef9d6871e9bb110eb9/source/Mike_Freeman_License.txt",
+      "sha256": "3eec5209b91667553523127d17deb4960f332a0545de569cdb67d368a35822e9",
+      "bytes": 6541,
+      "archive_entry": "Mike_Freeman_License.txt"
+    },
+    {
+      "role": "publisher asset-specific CC0 receipt",
+      "file": "Saved/AssetStaging/humans_20261017/78ef9d6871e9bb110eb9/source/88341 - LICENSE.html",
+      "sha256": "0a433636911ec1f2474cb6aae8e50223c8af8f015e7c808868853159cfd6d600",
+      "bytes": 2783,
+      "archive_entry": "88341 - LICENSE.html"
+    }
+  ],
+  "retained_components": [
+    {
+      "source_object": "Mike_Freeman",
+      "role": "body",
+      "source_triangles": 19304,
+      "grant": "Creator and publisher CC0 notices"
+    },
+    {
+      "source_object": "hair",
+      "role": "hair",
+      "source_triangles": 24652,
+      "grant": "Same packaged asset-level publisher CC0 declaration; no separate component exception found in supplied notices or embedded texts",
+      "modification": "Decimated to bounded original hair silhouette and rigidly weighted to head"
+    }
+  ],
+  "original_additions": {
+    "components": [
+      "minimal19-bone armature and rest mapping",
+      "shirt/trousers/shoes surface clothing shells derived from CC0 body",
+      "scalar Skin/Shirt/Trousers/Hair/Shoes wardrobe palette"
+    ],
+    "license_id": "CC0-1.0",
+    "license_file": "data/assets/humans/ORIGINAL_HUMAN_DERIVATIVES_LICENSE",
+    "license_sha256": "9ad8eef8c1863ef25caeefc09d304ecd206136f4b1f91ff9860bd325e072b223"
+  },
+  "excluded_source_content": [
+    "Separate source eyebrows and eye objects",
+    "Unused source materials and all external image paths/textures",
+    "Source scene lights/cameras/backgrounds",
+    "Any executable source scripts or drivers; none from Mike were needed"
+  ],
+  "conflict_review": {
+    "supplied_notice_conflicts": [],
+    "embedded_text_conflicts": [],
+    "third_party_image_textures_retained": false,
+    "source_code_embedded_in_fbx": false,
+    "scene_extras_retained": false
+  },
+  "attribution": {
+    "required_by_recorded_license": false,
+    "preserved_voluntarily": "Mike_Freeman human basemesh by P\u00e9ter J\u00f3zsa Jr. (PixelPete), CC0, Blend Swap88341. SI normalization, original rig/weights, fitted clothing shells, hair simplification and scalar wardrobe preparation by TruthTracks contributors."
+  },
+  "derived_package": {
+    "file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/TruthHuman_Mike_Freeman.fbx",
+    "sha256": "e971952101a27754adfdccf1ffbb695a3a4b9e046d494053aab802be2a91a4ad"
+  },
+  "frozen_preparation_report": {
+    "file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/preparation_report.json",
+    "sha256": "f99e1bbf6b684cb28c6060868fc8ad24916ad2509b26a110e6cff7e4dbc518d1",
+    "modified_by_this_review": false
+  },
+  "validation": {
+    "file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/fbx_roundtrip_check.json",
+    "sha256": "153e2dd70f6c3f64a2520056a21f8bd17c98263d5b24e3d8329faea2489c84d6"
+  },
+  "scope": "Observed asset-specific supplied CC0 grants and retained-component review. This is not a warranty of title/personality rights or legal advice; Blender/Unreal and unrelated assets are not relicensed. No live account/download/API action was required.",
+  "current_online_metadata": {
+    "attempted": true,
+    "public_web_pages_unavailable": true,
+    "protected_metadata_credential_unavailable_in_sandbox": true,
+    "account_changes": 0,
+    "downloads": 0,
+    "credit_spending": 0,
+    "limitation": "Review relies on exact creator/publisher notices packaged with the user-supplied archive; no invented current uploader identity."
+  },
+  "inherited_component_review": {
+    "file": "data/assets/source_catalogs/humans_20261017/mike_freeman_component_rights.json",
+    "sha256": "52dfba5731869cf95fdec8de4122987bebaeb2256cc58324bec7f4369d4900d7",
+    "reason": "Only armature OBJECT naming changed for Unreal Blender-root handling; retained source meshes/weights/bone matrices/materials and original additions match exact invariant SHA in prep."
+  }
+}

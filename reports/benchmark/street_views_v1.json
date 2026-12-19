@@ -1,0 +1,75 @@
+{
+ "version": "street_v1",
+ "tool": "tools/street_views_v1.py",
+ "cases": [
+  {
+   "scene": "ecology_denver_classes_v3_lanes_v1",
+   "latitude": 39.7486,
+   "longitude": -104.995,
+   "utc": "2026-06-21T17:30:00Z",
+   "views": {
+    "near": {
+     "camera": [
+      -92.766,
+      -241.224,
+      2.584
+     ],
+     "look_at": [
+      -67.664,
+      -257.652,
+      2.084
+     ],
+     "focus_m": 20.0,
+     "score": 65.0,
+     "items_in_view": 31
+    }
+   }
+  },
+  {
+   "scene": "newloc_siena_classes_v3_lanes_v1",
+   "latitude": 43.3186,
+   "longitude": 11.3316,
+   "utc": "2026-06-21T09:45:00Z",
+   "views": {
+    "near": {
+     "camera": [
+      81.63,
+      -172.465,
+      -4.602
+     ],
+     "look_at": [
+      93.883,
+      -199.849,
+      -5.102
+     ],
+     "focus_m": 20.0,
+     "score": 49.5,
+     "items_in_view": 34
+    }
+   }
+  },
+  {
+   "scene": "newloc_osaka_classes_v3",
+   "latitude": 34.6687,
+   "longitude": 135.5013,
+   "utc": "2026-06-21T02:30:00Z",
+   "views": {
+    "near": {
+     "camera": [
+      99.415,
+      428.441,
+      0.933
+     ],
+     "look_at": [
+      105.381,
+      399.04,
+      0.433
+     ],
+     "focus_m": 20.0,
+     "score": 146.5,
+     "items_in_view": 60
+    }
+   }
+  }
+ ]
+}

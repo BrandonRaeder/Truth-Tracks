@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Ka50",
+  "title": "Kamov Ka 50 \"Black Shark\" (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_Ka50/rotors.blend",
+    "sha256": "c6ec01a3e4c7179273b8960cf7905c08c0282d215a05eb280e1de10cfd3cf993"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/extracted/Ka-50/ka50.blend",
+    "bytes": 13213528,
+    "archive_entry": "Ka-50/ka50.blend",
+    "sha256": "da53095c5c4a0c13e63d78b1e445299cc5f236a9d005cdaad3751df3504ca3a0"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/67677",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "f2272c99b76f6d9b058117ffb6b29e123596fb6b91b57983f662eea8f6e38d6b"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/extracted/Ka-50/Read-Me.txt",
+        "sha256": "eb3954934d97207eb0a9d7b160673b2eb8c2c58705b76702fda79d26a12936f7"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_ka50.json",
+        "sha256": "452943f19f7c1d41aef2a9e0a720302fd000411ba640e1ef25ba72586d2b5259"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 12.914690971374512,
+      "length": 16.0,
+      "height": 4.93
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "EUROCONTROL KA50: 14.5 m swept rotor diameter, 16 m overall length, 4.93 m height. Width target is replaced by the canonical blade-envelope width only after independent swept-diameter repair; static three-blade width is not rotor diameter. Swept diameter independently checked about inclined shaft; original source units treated as meters and blade span repaired. Overall length/height checked against EUROCONTROL within 5 percent. Top dome absent from standard Ka-50 manufacturer brochure removed."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "ailes",
+        "ailes2",
+        "ailettes",
+        "antenne",
+        "attachemoteurs",
+        "attaches",
+        "axeAB",
+        "axeAH",
+        "axeD1",
+        "axeD2",
+        "axeD3",
+        "axeD4",
+        "axeG1",
+        "axeG2",
+        "axeG3",
+        "axeG4",
+        "bossages",
+        "boutsailes",
+        "derive",
+        "direction",
+        "echappes",
+        "entreemoteurs",
+        "fuselage",
+        "fuselage.003",
+        "interieur",
+        "intvitres",
+        "lampeD",
+        "lampeG",
+        "lampetoit",
+        "mitrailleurse",
+        "partrotorB3",
+        "partrotorB4",
+        "partrotorH1",
+        "porteAD",
+        "porteAG",
+        "porteD",
+        "porteG",
+        "portemissiles",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "supports",
+        "trimdir",
+        "trous",
+        "vertical",
+        "vitreavant",
+        "vitres",
+        "TT_Ka50Stationary"
+      ]
+    },
+    {
+      "role": "UpperRotor",
+      "motion": "rotor",
+      "objects": [
+        "attache.003",
+        "attache.004",
+        "attache.005",
+        "attache2.003",
+        "attache2.004",
+        "attache2.005",
+        "attache3.003",
+        "attache3.004",
+        "attache3.005",
+        "attache4.003",
+        "attache4.004",
+        "attache4.005",
+        "blade1.003",
+        "blade1.004",
+        "blade1.005",
+        "blade2.003",
+        "blade2.004",
+        "blade2.005",
+        "blade3.003",
+        "blade3.004",
+        "blade3.005",
+        "blade4.003",
+        "blade4.004",
+        "blade4.005",
+        "partrotorH2"
+      ],
+      "pivot_source": [
+        -0.026254526029666103,
+        -5.066394805908203e-07,
+        3.1933331874926183
+      ],
+      "axis_flu": [
+        0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "pivot_basis": "Authoring computes shaft-center line and upper blade plane; clockwise viewed from above, constant RPM prior."
+    },
+    {
+      "role": "LowerRotor",
+      "motion": "rotor",
+      "objects": [
+        "TT_Ka50Lower"
+      ],
+      "pivot_source": [
+        0.10709375420663222,
+        -5.066394805908203e-07,
+        1.6691553699084516
+      ],
+      "axis_flu": [
+        0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "pivot_basis": "Authoring splits the joined lower blades from stationary hardware; opposite upper rotation, constant RPM prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_2": {
+      "base_color": [
+        0.18,
+        0.22,
+        0.08
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/legacy_migration_da53095c5c4a0c13e63d/Textures/e0945f6ad5d54d45c91d.png",
+        "sha256": "e0945f6ad5d54d45c91d26d544180077cc553eee9cf61c56cde82836c8f2355a"
+      },
+      "uv_layer": "UVTex",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_12": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_22": {
+      "base_color": [
+        0.18,
+        0.22,
+        0.08
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_23": {
+      "base_color": [
+        0.08830100297927856,
+        0.8926830291748047,
+        0.2766459882259369
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_24": {
+      "base_color": [
+        0.9577239751815796,
+        0.06358899921178818,
+        0.06358899921178818
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_28": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Silver": {
+      "base_color": [
+        0.5,
+        0.52,
+        0.55
+      ],
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_RotorBlade": {
+      "base_color": [
+        0.055,
+        0.06,
+        0.065
+      ],
+      "metallic": 0.1,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_RotorHardware": {
+      "base_color": [
+        0.35,
+        0.37,
+        0.39
+      ],
+      "metallic": 0.6,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "attache.003": "TT_Original_Silver",
+    "attache.004": "TT_Original_Silver",
+    "attache.005": "TT_Original_Silver",
+    "attache2.003": "TT_Original_Silver",
+    "attache2.004": "TT_Original_Silver",
+    "attache2.005": "TT_Original_Silver",
+    "attache3.003": "TT_Original_Silver",
+    "attache3.004": "TT_Original_Silver",
+    "attache3.005": "TT_Original_Silver",
+    "attache4.003": "TT_Original_Silver",
+    "attache4.004": "TT_Original_Silver",
+    "attache4.005": "TT_Original_Silver",
+    "blade1.003": "TT_RotorBlade",
+    "blade1.004": "TT_RotorBlade",
+    "blade1.005": "TT_RotorBlade",
+    "blade2.003": "TT_RotorBlade",
+    "blade2.004": "TT_RotorBlade",
+    "blade2.005": "TT_RotorBlade",
+    "blade3.003": "TT_RotorBlade",
+    "blade3.004": "TT_RotorBlade",
+    "blade3.005": "TT_RotorBlade",
+    "blade4.003": "TT_RotorBlade",
+    "blade4.004": "TT_RotorBlade",
+    "blade4.005": "TT_RotorBlade",
+    "echappes": "TT_Original_DarkMetal",
+    "partrotorB3": "TT_Original_Silver",
+    "partrotorB4": "TT_Original_Silver",
+    "partrotorH1": "TT_Original_Silver",
+    "partrotorH2": "TT_Original_Silver",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal",
+    "TT_Ka50Stationary": "TT_Original_Silver"
+  },
+  "configuration": "Unarmed exterior with deployed gear; independently rotating upper and lower assemblies. No weapons behavior, ground contact or gear animation. Standard mast without unmatched source top dome.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Source composite rotor separated with UV/topology preserved; unmatched top dome excluded. Blade radial span repaired to 14.5 m swept diameter; entire fuselage not stretched."
+  ],
+  "rotor_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/legacy_migration_da53095c5c4a0c13e63d/derived.blend",
+      "sha256": "9954fb4b1dcca1d4742556fcdefcd8dae627695eceff3a14c20c8a5e3958bd9b"
+    },
+    "diagnosis": {
+      "file": "reports/final_aircraft_geometry_diagnosis.json",
+      "sha256": "9c6b9d5b7265b535db8b511a12f3cb9f21dabc68789399609eeb487ad9126e1a"
+    },
+    "shaft_axis_source": [
+      -0.08715574274765817,
+      0.0,
+      0.9961946980917455
+    ],
+    "shaft_center_source": [
+      0.2512031509380405,
+      -5.066394805908203e-07,
+      0.021977427949070125
+    ],
+    "upper": {
+      "source_radius_m": 6.2222923625734445,
+      "target_radius_m": 7.25,
+      "root_radius_m": 0.7,
+      "radial_stretch": 1.1861016349644395,
+      "plane_coordinate": 3.1834698233371634
+    },
+    "lower": {
+      "source_radius_m": 6.222291779427308,
+      "target_radius_m": 7.25,
+      "root_radius_m": 0.7,
+      "radial_stretch": 1.1861017602150807,
+      "plane_coordinate": 1.6534698941026515
+    },
+    "removed_top_dome_component": 13,
+    "removed_faces": 320,
+    "stationary_groups": [
+      0,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      27,
+      28,
+      29
+    ],
+    "lower_groups": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      24,
+      25,
+      26
+    ],
+    "scale_validation": {
+      "uniform_scale": 1.0,
+      "bounds_flu_m": [
+        [
+          -7.731116056442261,
+          -6.457345485687256,
+          -2.528320610523224
+        ],
+        [
+          7.731116056442261,
+          6.457345485687256,
+          2.528320610523224
+        ]
+      ],
+      "dimensions_flu_m": [
+        15.462232112884521,
+        12.914690971374512,
+        5.056641221046448
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.03361049294471741,
+        "height": 0.02568787445161218
+      },
+      "dimension_basis": "EUROCONTROL KA50: 14.5 m swept rotor diameter, 16 m overall length, 4.93 m height. Width target is replaced by the canonical blade-envelope width only after independent swept-diameter repair; static three-blade width is not rotor diameter. Swept diameter independently checked about inclined shaft; original source units treated as meters and blade span repaired. Overall length/height checked against EUROCONTROL within 5 percent. Top dome absent from standard Ka-50 manufacturer brochure removed.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "limitations": "Static gear, source blade section/chord and twist retained; radial span repair only. No measured coning, flapping, pitch link articulation or radar-equipped variant claim."
+  }
+}

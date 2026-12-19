@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_MB5",
+  "title": "Martin baker MB5 (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/legacy_migration_942dbc6910cec5f76cd2/derived.blend",
+    "sha256": "11d3c13a05a1963a754cafe673c4f2e8d2794c30b8c1b84637ed0378a38a40b3"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/extracted/Martin-Baker-MB5/mb5-complet.blend",
+    "bytes": 3140420,
+    "archive_entry": "Martin-Baker-MB5/mb5-complet.blend",
+    "sha256": "942dbc6910cec5f76cd28a2123a82e2b1b0209ca84c5644c1b05892193b64825"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66405",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "9b698a933c9ce4e9864b61baed8ced42b6b53c508b3fc61be6b9757acbfa899f"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/extracted/Martin-Baker-MB5/Read-Me.txt",
+        "sha256": "a6a377a9df7fa62959aeb640bfb1183c70332e047dc9ab938bca41141097560c"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_mb5.json",
+        "sha256": "5b8824a19ca138b06c30fcfa794bb5d097281cd3ea268bbbe56535283d0fcb3a"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 10.66,
+      "length": 11.45
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://modellvanner.se/old/1947/flyg_1947-2.pdf ; Flyg 2/1947 printed page 26, Agatons spalt by Bjorn Karlstrom. Contemporary table: span 10.66 m, length 11.45 m, area 24.3 m2, flight mass 5225 kg. Locally saved and visually read page. No height specified; vertical shape and exact prototype configuration remain provisional."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "axeA",
+        "axeD",
+        "axeG",
+        "canopy",
+        "direction",
+        "echappes",
+        "fuselage",
+        "guns",
+        "intake",
+        "noze",
+        "porteA",
+        "porteAD",
+        "porteAG",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "trous",
+        "verriere",
+        "vitres",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "Propeller1",
+      "motion": "rotor",
+      "objects": [
+        "helice1",
+        "bol1"
+      ],
+      "pivot_source": [
+        -4.854981899261475,
+        -9.98377799987793e-07,
+        0.06926700472831726
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial centre and blade axial midpoint. Opposed rotations reproduce coaxial operation; exact RPM and handedness assignment are visual assumptions."
+    },
+    {
+      "role": "Propeller2",
+      "motion": "rotor",
+      "objects": [
+        "helice2",
+        "bol2"
+      ],
+      "pivot_source": [
+        -5.140838146209717,
+        -9.98377799987793e-07,
+        0.06926800310611725
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial centre and blade axial midpoint. Opposed rotations reproduce coaxial operation; exact RPM and handedness assignment are visual assumptions."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.24,
+        0.28,
+        0.18
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/legacy_migration_942dbc6910cec5f76cd2/Textures/4e5beea6e5d58416729d.png",
+        "sha256": "4e5beea6e5d58416729dccce7a46fd4d255f039c3146e06e7827a1dbcd2ef00e"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_13": {
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "echappes": "TT_Original_DarkMetal",
+    "guns": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static airborne gear-up MB5 with two coaxial three-blade propeller assemblies. No animated gear, ground operations or measured retraction mechanism.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

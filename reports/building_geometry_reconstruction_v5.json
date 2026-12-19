@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "passed": true,
+      "source": {
+        "file": "data/scenes/ecology_alki.json",
+        "sha256": "1634a07e8d1be77d50c2f48e5cb0bb49a67068e241143beea3022e8f8259a38c"
+      },
+      "candidate": {
+        "file": "Saved/Diagnostics/building_diversity_geometry_v5_final/ecology_alki.json",
+        "sha256": "bda107bbd84419b6ee19c2ce78d868dfb583cb0e136ad1c7be0f1a3a2f7a6fd8"
+      },
+      "source_context": {
+        "file": "data/context_features/6306dac3047eb25e02e5.json",
+        "sha256": "6306dac3047eb25e02e5087e73a69ccc3452fa650215cae01ae53abcc622c772"
+      },
+      "candidate_context": {
+        "file": "Saved/Diagnostics/building_diversity_geometry_v5_final/ecology_alki/context_features.json",
+        "sha256": "b826addaa8ee4229c3a8a964c1c153f0a072be40eea45741f890d786314e1add"
+      },
+      "seed": 42,
+      "mapped_core_support_sha256": "8082d6f357922dbd6cd07c9e84a7ba5ecc8303e14e77500fb3f57bb2b8840e83",
+      "mapped_support_count": 1,
+      "core_buildings": 980,
+      "changed_inferred_core_heights": 979,
+      "core_roof_forms": {
+        "flat": 356,
+        "gabled": 624
+      },
+      "context_buildings": 7345,
+      "changed_inferred_context_heights": 7089,
+      "preserved_context_courtyards": 4,
+      "preserved_context_minheight_parts": 0,
+      "maximum_projected_area_error_m2": 1.5371973659250582e-11,
+      "scope": "Independent source invariants, height inference identity, mapped support reconstruction and projected roof/courtyard coverage. No native rendering, appearance, performance or survey-accuracy claim."
+    },
+    {
+      "passed": true,
+      "source": {
+        "file": "data/scenes/ecology_denver.json",
+        "sha256": "69bd9d69a607d8fb464b9aa42b66846ce25bec44d360b7b17f26c110d6ca6be4"
+      },
+      "candidate": {
+        "file": "Saved/Diagnostics/building_diversity_geometry_v5_final/ecology_denver.json",
+        "sha256": "0a3a86aa757d2ae1bcd1fd63bf2c9f4e6df54b6e8af0d183647bffecf8e9b9e7"
+      },
+      "source_context": {
+        "file": "data/context_features/a503928af5df5bb7db96.json",
+        "sha256": "a503928af5df5bb7db96961eb92eae5e5f20c299f9a3f14b302983ba8f741618"
+      },
+      "candidate_context": {
+        "file": "Saved/Diagnostics/building_diversity_geometry_v5_final/ecology_denver/context_features.json",
+        "sha256": "f44bc384f7d1bc4f7fa4fb9d2cb3a3438ca8adb96b6729202bf7a655fcbbca8e"
+      },
+      "seed": 42,
+      "mapped_core_support_sha256": "72e03fd4ec380aa06616c9a625d10704627826b5cca5d7e2f579b165b8d5dcf8",
+      "mapped_support_count": 293,
+      "core_buildings": 314,
+      "changed_inferred_core_heights": 21,
+      "core_roof_forms": {
+        "flat": 307,
+        "pyramidal": 7
+      },
+      "context_buildings": 2912,
+      "changed_inferred_context_heights": 312,
+      "preserved_context_courtyards": 8,
+      "preserved_context_minheight_parts": 1630,
+      "maximum_projected_area_error_m2": 1.2756407041791817e-11,
+      "scope": "Independent source invariants, height inference identity, mapped support reconstruction and projected roof/courtyard coverage. No native rendering, appearance, performance or survey-accuracy claim."
+    }
+  ],
+  "checker_sha256": "27643e5606f3023faf153c3b8f3923ce168bcb34dd8244021aba2a06c59378a7"
+}

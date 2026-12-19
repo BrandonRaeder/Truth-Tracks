@@ -1,0 +1,1087 @@
+{
+  "schema": "truthtracks_boat_rights_review_v1",
+  "reviewed_utc": "2026-10-17T18:55:06.694634+00:00",
+  "status": "read_only_review_complete_not_asset_admission",
+  "policy": "Current core policy: clean CC0/public-domain or versioned CC-BY with attribution; ignore SA/NC/GPL assets. Preserve all original downloads. No optional restricted expansion was created.",
+  "scope": {
+    "archives_notices_examined": 19,
+    "loose_blend_files_examined": 4,
+    "new_asset_imports": 0,
+    "new_asset_downloads": 0,
+    "download_credits_used": 0,
+    "successful_metadata_api_requests": 0,
+    "metadata_api_limitation": "Saved Windows-protected metadata credential could not unlock; operation stopped before HTTP request. No secret printed and no replacement key created.",
+    "executables_launched": [
+      "Python for read-only ZIP notices and hashes"
+    ],
+    "ue_or_blender_launched": false,
+    "project_source_or_assets_modified": false
+  },
+  "important_distinction": "Legacy IDs embedded in downloaded notices differ from current /blend/ page IDs. Canonical matches here use exact title/description/creator evidence, not numeric ID equality.",
+  "results": [
+    {
+      "local_file": "Boat.zip",
+      "legacy_asset_id": "92752",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/22173",
+        "title": "Boat",
+        "author_display_name": "panko10",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Description matches archive military boat based on images/schematics. Current page title is Boat; archive title is Military boat."
+        ],
+        "verification": "Public primary asset page read through web tool on 2026-10-17; not a signed rights certification."
+      },
+      "archive_declared_license": "CC-BY-3.0",
+      "decision": "hold_conflicting_noncommercial_notice",
+      "blockers": [
+        "Retained archive notice explicitly adds noncommercial-only Fan Art condition. Current BY badge does not establish that contradiction was corrected for this acquired file."
+      ],
+      "minimum_resolution": "Independent unambiguous grant covering the acquired file and components; otherwise skip.",
+      "inventory_id": "Ship_0ad9894de253ae66",
+      "acquired_container_sha256": "0ad9894de253ae66ae4271e4f88cf9aa96d0ddaffc4d2078fa21e6d51fc3bac9",
+      "archived_notice_evidence": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/0ad9894de253ae66ae42/92752 - LICENSE.html.txt",
+          "sha256": "1446d873788791d293fc98cbddecff7ac5a48da02c80b0efce4af402c286cf48",
+          "archive_entry": "92752 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "local_file": "Hercules steam tug boat.zip",
+      "legacy_asset_id": "93469",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/22604",
+        "title": "Hercules steam tug boat",
+        "author_display_name": "Felis",
+        "badge_license_unversioned": "CC0",
+        "fan_art_label": true,
+        "facts_paraphrased": [
+          "Uploader describes converting and modifying a free online SketchUp model. No upstream creator, source URL, or original license identified."
+        ],
+        "verification": "Public primary asset page read through web tool on 2026-10-17; not a signed rights certification."
+      },
+      "archive_declared_license": "CC0-1.0",
+      "decision": "hold_conflicting_noncommercial_notice_and_upstream_chain",
+      "blockers": [
+        "Archive contains explicit Fan Art noncommercial-only sentence despite CC0 heading.",
+        "Free availability is the uploader stated reason for public-domain upload; permission to dedicate the upstream model was not evidenced."
+      ],
+      "minimum_resolution": "Compatible upstream grant plus unambiguous author permission for acquired model and included materials; otherwise skip.",
+      "inventory_id": "Ship_6abe78bfc786bae9",
+      "acquired_container_sha256": "6abe78bfc786bae96be8e5f8d395f38b87992692ea76d8254bd58287652f49e4",
+      "archived_notice_evidence": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/6abe78bfc786bae96be8/93469 - LICENSE.html.txt",
+          "sha256": "ceb53a09fb960ed3347456b6b8c3b900bb7ca05d7cbbb725b469f1a72262b96c",
+          "archive_entry": "93469 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "local_file": "Sailing Boat.zip",
+      "legacy_asset_id": "74263",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/12776",
+        "title": "Sailing Boat",
+        "author_display_name": "Felis",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Current description expressly limits use to noncommercial projects and requests credit to Felis Leopard.",
+          "Description says Hackam blueprints used as reference and excluded."
+        ],
+        "verification": "Public primary asset page read through web tool on 2026-10-17; not a signed rights certification."
+      },
+      "archive_declared_license": "CC-BY-NC-3.0",
+      "decision": "exclude_noncommercial",
+      "blockers": [
+        "Acquired archive is BY-NC3. Current BY badge conflicts with both archive and current description."
+      ],
+      "minimum_resolution": "Skip under current user policy; do not automatically add optional NC pack.",
+      "inventory_id": "Ship_c1a00f49dcdf2503",
+      "acquired_container_sha256": "c1a00f49dcdf25032980e5214c00b9486b81b90887ec91b8977a65b5356b020b",
+      "archived_notice_evidence": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/c1a00f49dcdf25032980/74263 - Sailing Boat - License.html.txt",
+          "sha256": "52b7ac3aca6c88b09ec44ad3d8cac243a3f94b34fcd54dff18c7728f6d7ca1b4",
+          "archive_entry": "74263 - Sailing Boat - License.html",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "local_file": "Fast attack missile boat.zip",
+      "duplicate_local_file": "Fast attack missile boat (1).zip",
+      "legacy_asset_id": "92857",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/22241",
+        "title": "Fast attack missile boat",
+        "author_display_name": "panko10",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Uploader describes a Roussen-class model based on schematics.",
+          "A creator comment links TurboSquid as a camouflage example; that comment is not evidence the geometry came from TurboSquid."
+        ],
+        "verification": "Public primary asset page read through web tool on 2026-10-17; not a signed rights certification."
+      },
+      "archive_declared_license": "CC-BY-3.0",
+      "decision": "candidate_for_batched_component_inspection",
+      "blockers": [],
+      "requirements": [
+        "Keep acquired BY3 notice, title, creator, source URL and modification credit.",
+        "Check packed image/component sources during normal conversion inspection."
+      ],
+      "inventory_id": "Ship_579d97c2e37e3dc2",
+      "acquired_container_sha256": "579d97c2e37e3dc2a2cb4893085919f3b681c2a0def4eea29aab144e46b8d715",
+      "archived_notice_evidence": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/579d97c2e37e3dc2a2cb/92857 - LICENSE.html.txt",
+          "sha256": "29bab2c952139c2e0ef0dcaa7cbbbc3d58b09cdd9b59906459c84f693ccca57b",
+          "archive_entry": "92857 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ]
+    },
+    {
+      "local_file": "Tramp Steamship.blend",
+      "local_bytes": 54371333,
+      "local_sha256": "aab6b50fc05f824b5b060481dbbe2994d05c6dabbd54acbe5ff2a5ec80ac3b0e",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/31080",
+        "title": "Tramp Steamship",
+        "author_display_name": "MajorNightmare",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Uploader describes own hull modeling and Substance Painter UDIM texture workflow; no external geometry source stated."
+        ],
+        "verification": "Public primary asset page read through web tool on 2026-10-17; not a signed rights certification."
+      },
+      "page_display_file_size": "51.9 MB",
+      "correspondence": "Filename/title and approximate binary-MB page size match. Exact acquired-file hash/version mapping to this source was not established.",
+      "archive_notice_available": false,
+      "decision": "provisional_page_match_for_batched_component_inspection",
+      "requirements": [
+        "Preserve attribution and source URL if BY. Resolve exact version/license via retained download record or embedded notice before redistribution.",
+        "No additional restriction observed on inspected primary page; component rights still require ordinary batch inspection."
+      ],
+      "inventory_id": "Ship_aab6b50fc05f824b",
+      "acquired_container_sha256": "aab6b50fc05f824b5b060481dbbe2994d05c6dabbd54acbe5ff2a5ec80ac3b0e",
+      "archived_notice_evidence": []
+    },
+    {
+      "local_file": "cruise ship.blend",
+      "local_bytes": 12385572,
+      "local_sha256": "5f1a589299781aee6ea14232df54963c114a130dfb199a61012d3cca83021f04",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/23316",
+        "title": "cruise ship",
+        "author_display_name": "GeorgL",
+        "badge_license_unversioned": "CC0",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Uploader describes this as their avatar ship; no external geometry source stated."
+        ],
+        "verification": "Public primary asset page read through web tool on 2026-10-17; not a signed rights certification."
+      },
+      "page_display_file_size": "11.8 MB",
+      "correspondence": "Filename/title and approximate binary-MB page size match. Exact acquired-file hash/version mapping to this source was not established.",
+      "archive_notice_available": false,
+      "decision": "provisional_page_match_for_batched_component_inspection",
+      "requirements": [
+        "Preserve attribution and source URL if BY. Resolve exact version/license via retained download record or embedded notice before redistribution.",
+        "No additional restriction observed on inspected primary page; component rights still require ordinary batch inspection."
+      ],
+      "inventory_id": "Ship_5f1a589299781aee",
+      "acquired_container_sha256": "5f1a589299781aee6ea14232df54963c114a130dfb199a61012d3cca83021f04",
+      "archived_notice_evidence": []
+    },
+    {
+      "local_file": "Calypso.blend",
+      "local_bytes": 7062876,
+      "local_sha256": "103a03dcc00cb2ccbcbb9231bf9948b6fd108346d95e38a7f7a731af602a6e55",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/28480",
+        "title": "Calypso",
+        "author_display_name": "panko10",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": true,
+        "facts_paraphrased": [
+          "Uploader says geometry is based on web blueprints/photos; page carries Fan Art label."
+        ],
+        "verification": "Public primary asset page read through web tool on 2026-10-17; not a signed rights certification."
+      },
+      "page_display_file_size": "6.74 MB",
+      "correspondence": "Filename/title and approximate binary-MB page size match. Exact acquired-file hash/version mapping to this source was not established.",
+      "archive_notice_available": false,
+      "decision": "hold_missing_versioned_acquisition_notice_and_fanart_review",
+      "requirements": [
+        "Preserve attribution and source URL if BY. Resolve exact version/license via retained download record or embedded notice before redistribution.",
+        "Fan Art marker alone is not proof of a noncommercial grant; no blanket NC restriction inferred from that label."
+      ],
+      "inventory_id": "Ship_103a03dcc00cb2cc",
+      "acquired_container_sha256": "103a03dcc00cb2ccbcbb9231bf9948b6fd108346d95e38a7f7a731af602a6e55",
+      "archived_notice_evidence": []
+    },
+    {
+      "local_file": "Canot Tout Temps SNS079.blend",
+      "local_bytes": 93565356,
+      "local_sha256": "eeef339b5bc402b6a3dee80c0871f29444171f7d3a81dd03d710d8776d567cd9",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/24592",
+        "title": "Canot Tout Temps SNS079",
+        "author_display_name": "loran17",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": true,
+        "facts_paraphrased": [
+          "Uploader describes free interpretation from own 2009 photos and web photos; page carries Fan Art label and lists approximate length18m/width4m."
+        ],
+        "verification": "Public primary asset page read through web tool on 2026-10-17; not a signed rights certification."
+      },
+      "page_display_file_size": "89.2 MB",
+      "correspondence": "Filename/title and approximate binary-MB page size match. Exact acquired-file hash/version mapping to this source was not established.",
+      "archive_notice_available": false,
+      "decision": "hold_missing_versioned_acquisition_notice_and_fanart_review",
+      "requirements": [
+        "Preserve attribution and source URL if BY. Resolve exact version/license via retained download record or embedded notice before redistribution.",
+        "Fan Art marker alone is not proof of a noncommercial grant; no blanket NC restriction inferred from that label."
+      ],
+      "inventory_id": "Ship_eeef339b5bc402b6",
+      "acquired_container_sha256": "eeef339b5bc402b6a3dee80c0871f29444171f7d3a81dd03d710d8776d567cd9",
+      "archived_notice_evidence": []
+    },
+    {
+      "local_file": "Kursk K-141 submarine.zip",
+      "legacy_asset_id": "93418",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/22574",
+        "title": "Kursk K-141 submarine",
+        "author_display_name": "panko10",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Primary title, size, Blender generation and description agree with downloaded legacy notice. No new restrictive condition observed."
+        ],
+        "verification": "Primary asset page read2026-10-17 except RowBoat catalog-only as explicitly noted."
+      },
+      "archive_declared_license": "CC-BY-3.0",
+      "decision": "candidate_for_batched_component_inspection",
+      "inventory_id": "Ship_4f5488f729b0d764",
+      "acquired_container_sha256": "4f5488f729b0d764da51c336eb86924b585c378f7682104155a893c986c0de10",
+      "archived_notice_evidence": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/4f5488f729b0d764da51/93418 - LICENSE.html.txt",
+          "sha256": "b4649639b679bca0b727a61d2cd7574128e14ce39c6a75f169c029bf0c9c9998",
+          "archive_entry": "93418 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "requirements": [
+        "Keep acquired versioned license notice and use supplied uploader credit/source link; check component sources during normal batch conversion."
+      ]
+    },
+    {
+      "local_file": "Row Boat.zip",
+      "legacy_asset_id": "84723",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/17687",
+        "title": "Row Boat",
+        "author_display_name": "RallyBlock",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Primary catalog https://blendswap.com/3d/row identifies Row Boat by RallyBlock, Cycles2.7x, and links to this asset URL.",
+          "Direct asset page did not load through web tool. Exact description/creator match to legacy84723 remains provisional; do not treat this as full asset-page verification."
+        ],
+        "verification": "Primary asset page read2026-10-17 except RowBoat catalog-only as explicitly noted."
+      },
+      "archive_declared_license": "CC-BY-3.0",
+      "decision": "provisional_catalog_attribution_match",
+      "inventory_id": "Ship_6ac0d3bd1e2e2d6e",
+      "acquired_container_sha256": "6ac0d3bd1e2e2d6ee15b6a82701c04c4f86d4c1d170397cf601427046b09902a",
+      "archived_notice_evidence": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/6ac0d3bd1e2e2d6ee15b/84723 - LICENSE.html.txt",
+          "sha256": "58c3487d99e303af962e44419530ead2fee04c4359c6ea082fcda4cc2d065245",
+          "archive_entry": "84723 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "requirements": [
+        "Keep acquired versioned license notice and use supplied uploader credit/source link; check component sources during normal batch conversion."
+      ]
+    },
+    {
+      "local_file": "Tartane.zip",
+      "legacy_asset_id": "78226",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/14709",
+        "title": "Tartane",
+        "author_display_name": "fan3d",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Primary page title, legacy description of lateen-sail Mediterranean boat, and Blender generation agree. No new restrictive condition observed."
+        ],
+        "verification": "Primary asset page read2026-10-17 except RowBoat catalog-only as explicitly noted."
+      },
+      "archive_declared_license": "CC-BY-3.0",
+      "decision": "candidate_for_batched_component_inspection",
+      "inventory_id": "Ship_1f4873df69cf6cb1",
+      "acquired_container_sha256": "1f4873df69cf6cb126279582c4efaa7d64de7dd70838881bdd3a30d46e81c956",
+      "archived_notice_evidence": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/1f4873df69cf6cb12627/78226 - Tartane.html.txt",
+          "sha256": "fbbaab41c80e8adfaf7d7187faf6e33c55b23d86b3b6530e70d06a7df6c4a09c",
+          "archive_entry": "78226 - Tartane.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "requirements": [
+        "Keep acquired versioned license notice and use supplied uploader credit/source link; check component sources during normal batch conversion."
+      ]
+    },
+    {
+      "local_file": "USS Nimitz Supercarrier (1).zip",
+      "legacy_asset_id": "87795",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/19424",
+        "title": "USS Nimitz Supercarrier",
+        "author_display_name": "karlabs",
+        "badge_license_unversioned": "CC-BY",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Primary page description matches archived notice: game use, roughly70k vertices and500+hour creation claim.",
+          "Game-use wording alone does not establish a ripped game asset or negate the uploader CC-BY declaration. No named external mesh/image creator, transfer record, or upstream grant is supplied.",
+          "Treat as uploader grant observed and component/source-chain inspection pending; do not claim third-party IL2 ownership cleared or that infringement is established."
+        ],
+        "verification": "Primary asset page read2026-10-17 except RowBoat catalog-only as explicitly noted."
+      },
+      "archive_declared_license": "CC-BY-3.0",
+      "decision": "candidate_uploader_grant_component_source_review_pending",
+      "inventory_id": "Ship_d7ce2b9f57fdb6ed",
+      "acquired_container_sha256": "d7ce2b9f57fdb6ed151d6392a66c22c5d52d0a71f0a370060450713c3fe85c3f",
+      "archived_notice_evidence": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/d7ce2b9f57fdb6ed151d/87795 - LICENSE.html.txt",
+          "sha256": "b867dd60fcb059e66d21ee6fddc907bad0a827859d0966835dd0ae6ef703eebf",
+          "archive_entry": "87795 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "requirements": [
+        "Keep acquired versioned license notice and use supplied uploader credit/source link; check component sources during normal batch conversion."
+      ]
+    },
+    {
+      "local_file": "Motoryacht.zip",
+      "legacy_asset_id": "91846",
+      "primary_page": {
+        "url": "https://blendswap.com/blend/21605",
+        "title": "Motoryacht",
+        "author_display_name": "fxman4u",
+        "badge_license_unversioned": "CC0",
+        "fan_art_label": false,
+        "facts_paraphrased": [
+          "Primary page agrees with legacy notice: semi-realistic yacht and self-made PrincipledBSDF materials; ocean/HDRI excluded."
+        ],
+        "verification": "Primary asset page read2026-10-17 except RowBoat catalog-only as explicitly noted."
+      },
+      "archive_declared_license": "CC0-1.0",
+      "decision": "candidate_for_batched_component_inspection",
+      "inventory_id": "Ship_d4a8a1dac37acacb",
+      "acquired_container_sha256": "d4a8a1dac37acacbf4ed1e06f87b95c4360a4a3f46d923fc8baf58c0b97be6b2",
+      "archived_notice_evidence": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/d4a8a1dac37acacbf4ed/91846 - LICENSE.html.txt",
+          "sha256": "47d5789f4a56a2262a51d70adc907a9c9b82d994578caddafdf1d36e7b0b149e",
+          "archive_entry": "91846 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "requirements": [
+        "Keep acquired versioned license notice and use supplied uploader credit/source link; check component sources during normal batch conversion."
+      ]
+    }
+  ],
+  "archive_inventory": [
+    {
+      "file": "<HOME>/Downloads/Row Boat.zip",
+      "bytes": 99659,
+      "sha256": "6ac0d3bd1e2e2d6ee15b6a82701c04c4f86d4c1d170397cf601427046b09902a",
+      "notices": [
+        {
+          "member": "84723 - LICENSE.html",
+          "bytes": 2714,
+          "sha256": "58c3487d99e303af962e44419530ead2fee04c4359c6ea082fcda4cc2d065245",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "legacy_asset_ids": [
+            "84723"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "BoatRender.blend",
+          "uncompressed_bytes": 624852,
+          "crc32": "20af6506"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Fast attack missile boat (1).zip",
+      "bytes": 3622503,
+      "sha256": "579d97c2e37e3dc2a2cb4893085919f3b681c2a0def4eea29aab144e46b8d715",
+      "notices": [
+        {
+          "member": "92857 - LICENSE.html",
+          "bytes": 2780,
+          "sha256": "29bab2c952139c2e0ef0dcaa7cbbbc3d58b09cdd9b59906459c84f693ccca57b",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "legacy_asset_ids": [
+            "92857"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "military ship.blend",
+          "uncompressed_bytes": 4106892,
+          "crc32": "12af3fde"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Boat (1).zip",
+      "bytes": 314436,
+      "sha256": "7a1490ace9ee23dcf9d0e119d1fcc80bf10c0ba56343cfe6e7a71dec1246157b",
+      "notices": [
+        {
+          "member": "BLENDSWAP_LICENSE.txt",
+          "bytes": 3186,
+          "sha256": "11efa76b706c2ce6991a74ec2ca05779ef453ed0074dc729eece620841ae7465",
+          "license_urls": [],
+          "legacy_asset_ids": [
+            "69887"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "boat.blend",
+          "uncompressed_bytes": 1334284,
+          "crc32": "ed6a6d67"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Yacht.zip",
+      "bytes": 1123454,
+      "sha256": "800c07c978d54a271e8f5f71c7a4e6146e390eb3deea765bccfeb8efc1a697c8",
+      "notices": [
+        {
+          "member": "26723 - Yacht - License.html",
+          "bytes": 5656,
+          "sha256": "b5cc18aebb29c5ca56643a4fa71d24dba0b2b97dc2aaa3cdd8a42640d61d598e",
+          "license_urls": [
+            "http://creativecommons.org/licenses/by/3.0"
+          ],
+          "legacy_asset_ids": [
+            "26723"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "Yacht.blend",
+          "uncompressed_bytes": 2039096,
+          "crc32": "39bd18f4"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Sundew.zip",
+      "bytes": 16017475,
+      "sha256": "6c4d97ce91b072d197e53b431ce22a1f9704ff898858c15fb868c6e5f5bc05cf",
+      "notices": [
+        {
+          "member": "BLENDSWAP_LICENSE.txt",
+          "bytes": 3160,
+          "sha256": "12ef38c65af6abdc6651580d97c09bf2427c36cffc5a3bb841c13075bf96c824",
+          "license_urls": [],
+          "legacy_asset_ids": [
+            "41362"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "Sundew.blend",
+          "uncompressed_bytes": 42116732,
+          "crc32": "4448a789"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Boat.zip",
+      "bytes": 3201279,
+      "sha256": "0ad9894de253ae66ae4271e4f88cf9aa96d0ddaffc4d2078fa21e6d51fc3bac9",
+      "notices": [
+        {
+          "member": "92752 - LICENSE.html",
+          "bytes": 2853,
+          "sha256": "1446d873788791d293fc98cbddecff7ac5a48da02c80b0efce4af402c286cf48",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "legacy_asset_ids": [
+            "92752"
+          ],
+          "fanart_noncommercial_sentence_present": true,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "military_boat.blend",
+          "uncompressed_bytes": 8454592,
+          "crc32": "e2ff8e3d"
+        }
+      ],
+      "decision": "hold_noncommercial_or_conflicting_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Swiftboat.zip",
+      "bytes": 2246444,
+      "sha256": "faf56e2e83ed9491ef80a800143683e7863da672146bd8352172284ff7d8f2c5",
+      "notices": [
+        {
+          "member": "BLENDSWAP_LICENSE.txt",
+          "bytes": 3163,
+          "sha256": "6147f1fe6f0b6e697b5315b5b99da17f6b49c8b19aee6cb13caa9e0cbd5daa74",
+          "license_urls": [],
+          "legacy_asset_ids": [
+            "5034"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "ryanhaldy_swiftboat_model.blend",
+          "uncompressed_bytes": 3900532,
+          "crc32": "0679e4ce"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/DMK Bismarck.zip",
+      "bytes": 42192880,
+      "sha256": "85158da9166c48b9c5a5fccd0a5c83e6182ea589ea580ad032eec2b15c35a61a",
+      "notices": [
+        {
+          "member": "BLENDSWAP_LICENSE.txt",
+          "bytes": 3166,
+          "sha256": "d44757fd16e344eedf393fc067b60eea09502f516bb132bf77cabe71a709919b",
+          "license_urls": [],
+          "legacy_asset_ids": [
+            "58047"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "DMK Bismark - Textured.blend",
+          "uncompressed_bytes": 120940272,
+          "crc32": "eccf228c"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Fast attack missile boat.zip",
+      "bytes": 3622503,
+      "sha256": "579d97c2e37e3dc2a2cb4893085919f3b681c2a0def4eea29aab144e46b8d715",
+      "notices": [
+        {
+          "member": "92857 - LICENSE.html",
+          "bytes": 2780,
+          "sha256": "29bab2c952139c2e0ef0dcaa7cbbbc3d58b09cdd9b59906459c84f693ccca57b",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "legacy_asset_ids": [
+            "92857"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "military ship.blend",
+          "uncompressed_bytes": 4106892,
+          "crc32": "12af3fde"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Kursk K-141 submarine.zip",
+      "bytes": 3044472,
+      "sha256": "4f5488f729b0d764da51c336eb86924b585c378f7682104155a893c986c0de10",
+      "notices": [
+        {
+          "member": "93418 - LICENSE.html",
+          "bytes": 3279,
+          "sha256": "b4649639b679bca0b727a61d2cd7574128e14ce39c6a75f169c029bf0c9c9998",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "legacy_asset_ids": [
+            "93418"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "kursk_BSW.blend",
+          "uncompressed_bytes": 9671804,
+          "crc32": "1d8b5195"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/cargo-ship.zip",
+      "bytes": 832532,
+      "sha256": "5e772c4426af87bebeed020ac8434d734647f89e563121b7f476b15d29cf2dfc",
+      "notices": [
+        {
+          "member": "BLENDSWAP_LICENSE.txt",
+          "bytes": 3187,
+          "sha256": "70c535f741aa3d1acc6f7626835617fce2fed7e2627eefaaad3ad2e24b23c460",
+          "license_urls": [],
+          "legacy_asset_ids": [
+            "52577"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "cargo-ship2.blend",
+          "uncompressed_bytes": 2743324,
+          "crc32": "afea2fc3"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/69 Chris Craft Boat.zip",
+      "bytes": 1337565,
+      "sha256": "fbeff972ea301650ced21bbcfc4b0b5c8e96c651ef2c0ae4a6d9ff125489030c",
+      "notices": [
+        {
+          "member": "BLENDSWAP_LICENSE.txt",
+          "bytes": 3176,
+          "sha256": "5a904ae9902d8c22a1f1d8d6fe1b419f15863ece037a3cf4a1155c622a17ace9",
+          "license_urls": [],
+          "legacy_asset_ids": [
+            "54825"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "ChrisCraft.blend",
+          "uncompressed_bytes": 2562060,
+          "crc32": "32f1df9b"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Hercules steam tug boat.zip",
+      "bytes": 806618,
+      "sha256": "6abe78bfc786bae96be8e5f8d395f38b87992692ea76d8254bd58287652f49e4",
+      "notices": [
+        {
+          "member": "93469 - LICENSE.html",
+          "bytes": 3189,
+          "sha256": "ceb53a09fb960ed3347456b6b8c3b900bb7ca05d7cbbb725b469f1a72262b96c",
+          "license_urls": [
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ],
+          "legacy_asset_ids": [
+            "93469"
+          ],
+          "fanart_noncommercial_sentence_present": true,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "Hercules.blend",
+          "uncompressed_bytes": 4561636,
+          "crc32": "be00dcf2"
+        }
+      ],
+      "decision": "hold_noncommercial_or_conflicting_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/USS Nimitz Supercarrier (1).zip",
+      "bytes": 29021241,
+      "sha256": "d7ce2b9f57fdb6ed151d6392a66c22c5d52d0a71f0a370060450713c3fe85c3f",
+      "notices": [
+        {
+          "member": "87795 - LICENSE.html",
+          "bytes": 2843,
+          "sha256": "b867dd60fcb059e66d21ee6fddc907bad0a827859d0966835dd0ae6ef703eebf",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "legacy_asset_ids": [
+            "87795"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "OS_24796.blend",
+          "uncompressed_bytes": 190712956,
+          "crc32": "4cfff36c"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Battleship Yamato.zip",
+      "bytes": 7724444,
+      "sha256": "e8eb821731dc292ea7e727977c98f2e2bc8f4cb02f7a2a9a6ba2490e21bbbf57",
+      "notices": [
+        {
+          "member": "BLENDSWAP_LICENSE.txt",
+          "bytes": 3181,
+          "sha256": "dbf4fcb1d6ed4e7c0f71996a3c21129c98186a10b5186cfcf282fd78792dd54b",
+          "license_urls": [],
+          "legacy_asset_ids": [
+            "47793"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        },
+        {
+          "member": "README (pretty please).txt",
+          "bytes": 314,
+          "sha256": "a51d63d95f17a76a726b3fdb1c9e58bceb0db39a7bd8bcef085e3e0b644182a5",
+          "license_urls": [],
+          "legacy_asset_ids": [],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "MainScene.blend",
+          "uncompressed_bytes": 11641340,
+          "crc32": "a1044a6a"
+        },
+        {
+          "name": "Yamato_25mmaa.blend",
+          "uncompressed_bytes": 5685508,
+          "crc32": "a318c11f"
+        },
+        {
+          "name": "AA_tower_type2.blend",
+          "uncompressed_bytes": 4012564,
+          "crc32": "5c327264"
+        },
+        {
+          "name": "AA_tower_type3.blend",
+          "uncompressed_bytes": 872280,
+          "crc32": "3a1e5a55"
+        },
+        {
+          "name": "AA_tower_type4.blend",
+          "uncompressed_bytes": 1165696,
+          "crc32": "a9cc4af6"
+        },
+        {
+          "name": "Main_towers.blend",
+          "uncompressed_bytes": 2827180,
+          "crc32": "ad9457b7"
+        },
+        {
+          "name": "25 holder.blend",
+          "uncompressed_bytes": 1054688,
+          "crc32": "52c02d7a"
+        },
+        {
+          "name": "OtherProps.blend",
+          "uncompressed_bytes": 1808764,
+          "crc32": "7e6a5c5b"
+        },
+        {
+          "name": "Secondary_towers.blend",
+          "uncompressed_bytes": 3936152,
+          "crc32": "9ff60c80"
+        },
+        {
+          "name": "miniTower1.blend",
+          "uncompressed_bytes": 797756,
+          "crc32": "8f3fa822"
+        },
+        {
+          "name": "miniTower2.blend",
+          "uncompressed_bytes": 2381372,
+          "crc32": "4703dc6b"
+        },
+        {
+          "name": "miniTower3.blend",
+          "uncompressed_bytes": 707436,
+          "crc32": "1daf7f0f"
+        },
+        {
+          "name": "miniTower4.blend",
+          "uncompressed_bytes": 746204,
+          "crc32": "954081dc"
+        },
+        {
+          "name": "spotlight.blend",
+          "uncompressed_bytes": 779884,
+          "crc32": "a0d39f7b"
+        },
+        {
+          "name": "towerHolder.blend",
+          "uncompressed_bytes": 751508,
+          "crc32": "63c594c6"
+        },
+        {
+          "name": "SuperMaterial.blend",
+          "uncompressed_bytes": 350588,
+          "crc32": "a10db191"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Tartane.zip",
+      "bytes": 2148522,
+      "sha256": "1f4873df69cf6cb126279582c4efaa7d64de7dd70838881bdd3a30d46e81c956",
+      "notices": [
+        {
+          "member": "78226 - Tartane.html",
+          "bytes": 3002,
+          "sha256": "fbbaab41c80e8adfaf7d7187faf6e33c55b23d86b3b6530e70d06a7df6c4a09c",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "legacy_asset_ids": [
+            "78226"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "tartaneV2.blend",
+          "uncompressed_bytes": 5740096,
+          "crc32": "df125d60"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Motoryacht.zip",
+      "bytes": 12170827,
+      "sha256": "d4a8a1dac37acacbf4ed1e06f87b95c4360a4a3f46d923fc8baf58c0b97be6b2",
+      "notices": [
+        {
+          "member": "91846 - LICENSE.html",
+          "bytes": 2835,
+          "sha256": "47d5789f4a56a2262a51d70adc907a9c9b82d994578caddafdf1d36e7b0b149e",
+          "license_urls": [
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ],
+          "legacy_asset_ids": [
+            "91846"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "Motoryacht_Blendswap.blend",
+          "uncompressed_bytes": 12846254,
+          "crc32": "cb3a347b"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Sailing Boat.zip",
+      "bytes": 25556238,
+      "sha256": "c1a00f49dcdf25032980e5214c00b9486b81b90887ec91b8977a65b5356b020b",
+      "notices": [
+        {
+          "member": "74263 - Sailing Boat - License.html",
+          "bytes": 6029,
+          "sha256": "52b7ac3aca6c88b09ec44ad3d8cac243a3f94b34fcd54dff18c7728f6d7ca1b4",
+          "license_urls": [
+            "http://creativecommons.org/licenses/by-nc/3.0"
+          ],
+          "legacy_asset_ids": [
+            "74263"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": true,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "morning_star.blend",
+          "uncompressed_bytes": 37065676,
+          "crc32": "63d57e04"
+        }
+      ],
+      "decision": "hold_noncommercial_or_conflicting_notice"
+    },
+    {
+      "file": "<HOME>/Downloads/Aircraft Carrier USS Nimitz.zip",
+      "bytes": 24772514,
+      "sha256": "e01905cc3deb27e1e77613d482a1e08434b0a53fbd6c783b47bdc9a4b75ffa50",
+      "notices": [
+        {
+          "member": "BLENDSWAP_LICENSE.txt",
+          "bytes": 3181,
+          "sha256": "bf610e15bbdd73bce19021a6025eac1de379e86201f47817bde21b2ba783a8b4",
+          "license_urls": [],
+          "legacy_asset_ids": [
+            "45855"
+          ],
+          "fanart_noncommercial_sentence_present": false,
+          "noncommercial_present": false,
+          "text_evidence_file": "tmp/boat_archive_notices_readonly.json"
+        }
+      ],
+      "model_members": [
+        {
+          "name": "Carrier2.blend",
+          "uncompressed_bytes": 35050564,
+          "crc32": "bf995aba"
+        }
+      ],
+      "decision": "candidate_for_batched_component_inspection_no_new_conflict_in_notice"
+    }
+  ],
+  "byte_identical_duplicate_archives": [
+    [
+      "Fast attack missile boat (1).zip",
+      "Fast attack missile boat.zip"
+    ]
+  ],
+  "legal_source_evidence": [
+    {
+      "url": "https://creativecommons.org/licenses/by/3.0/legalcode.en",
+      "sections": [
+        "3",
+        "4(a)",
+        "4(b)",
+        "5"
+      ],
+      "paraphrase": "BY3 grants copying, adaptation and distribution subject to retained license/notices, creator/title/source attribution and adaptation credit. It contains no NC condition, but offers no rights/title/noninfringement warranty. Original code can retain its own license; embedded asset obligations remain."
+    },
+    {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.en",
+      "sections": [
+        "2",
+        "4(a)",
+        "4(c)"
+      ],
+      "paraphrase": "CC0 concerns rights held by the affirmer; trademark/patent rights are not granted, and other-person rights are not cleared. An uploader cannot establish upstream rights merely by saying a source download was free."
+    },
+    {
+      "url": "https://blendswap.com/terms",
+      "sections": [
+        "6",
+        "7",
+        "20",
+        "Downloads and Commercial Use"
+      ],
+      "paraphrase": "Site requires respecting the license attached to each downloaded asset and gives no third-party-rights warranty. NC content remains restricted; paid AI Studio commercial permission does not expand source-asset rights. AI Studio RAIL conditions apply to that service, not evidence of a new license on these manually downloaded CC boat models."
+    }
+  ],
+  "project_decision_not_legal_ruling": "Conflicting notices are held under the clean-core policy rather than assuming a badge overrides an archived restriction or deciding which contradictory grant a court would enforce.",
+  "training_and_outputs_scope": "No separate AI-training prohibition was found in the inspected CC0/BY boat declarations. That observation is not universal clearance: component copyright and version identity must be supported; attribution can persist for redistributed assets/rendered derivatives as applicable; trademarks and personality/privacy rights are separate. This report does not promise that every trained model or output is unrestricted.",
+  "next_step": "Batch inspect/convert eligible candidates only after root UE run is done; retain notices and build per-asset attribution/version records. Skip explicit NC/conflicted assets and leave unresolved loose Fan Art files unadmitted until notice/source identity is established.",
+  "limitations": [
+    "Primary pages are current public declarations and can change; page/source hashes for live HTML were not acquired.",
+    "No model geometry or packed textures were opened/executed. No third parties contacted.",
+    "A clean declaration candidate is not a legal warranty or final component-level release approval."
+  ],
+  "native_inventory": {
+    "file": "reports/ship_download_inventory_20261017.json",
+    "sha256": "b825affee63f8674142e3f618c7504af3ca4e952f14bf7dc9cd20675b0ba716d",
+    "unique_containers": 22,
+    "blend_members": 37,
+    "scope_difference": "This rights pass independently scanned 19 ZIPs including one byte-identical duplicate plus 4 loose blends. Native inventory deduplicates to22 unique containers/37 blend members."
+  }
+}

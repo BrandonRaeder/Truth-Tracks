@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "asset": "Gee Bee R1",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/cce8339b3c42ccf0321d/source.zip",
+    "sha256": "cce8339b3c42ccf0321ded77b3c1506b1dd6d72cac6c5ec0ef09a84d508c0c78",
+    "bytes": 7494778
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/cce8339b3c42ccf0321d/extracted/Gee-Bee/geebee.blend",
+    "bytes": 18658076,
+    "archive_entry": "Gee-Bee/geebee.blend",
+    "sha256": "0f26a3d528549648db031811f3ad24e5e542b5742f79211d4f2fc2289b082564"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69159",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/cce8339b3c42ccf0321d/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "5dcfaf85f609835897fef6ad3eb326490f1662e78944db3ccabd299215352108"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/cce8339b3c42ccf0321d/extracted/Gee-Bee/Read-Me.txt",
+      "sha256": "fecdfcfbff89d2abeb27f8ea21fdcd62bd7d783155d37e512d1fce404c2a72f9"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "The selected exterior image visibly identifies BARANGER Emmanuel, matching Helijah's CC0 archive notice and author Read-Me. No other source images or detailed instrument meshes retained."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "bol",
+    "bougies",
+    "cache",
+    "capot",
+    "derive",
+    "direction",
+    "fuselage",
+    "helice",
+    "interieur",
+    "inttour",
+    "inttourfixe",
+    "intverriere",
+    "intvitres",
+    "lampeR",
+    "lampeV",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "soutiens",
+    "tour",
+    "tourfixe",
+    "trous",
+    "verriere",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/cce8339b3c42ccf0321d/legacy_migration_0f26a3d528549648db03/Textures/9d8508554717f52c15e7.png",
+      "sha256": "9d8508554717f52c15e7bd24557ef28ff042c65d6ab1099c344b6000655eac7f"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/cce8339b3c42ccf0321d/legacy_migration_0f26a3d528549648db03/Textures/7458f45f939eadd20a6f.png",
+      "sha256": "7458f45f939eadd20a6f1ad0ce2941168d805cc7dec90922616d20122af71d7c",
+      "reason": "Original scalar PBR replaces this source image; review: Main exterior image visibly credits BARANGER Emmanuel 2008; other images omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

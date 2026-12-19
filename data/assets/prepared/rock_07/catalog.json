@@ -1,0 +1,61 @@
+{
+  "mesh": "/Game/Nature/Rocks/SM_Rock07",
+  "dimensions_m": [
+    0.1688819122314453,
+    0.32027698516845704,
+    0.14372014999389648
+  ],
+  "bounds_origin_m": [
+    9.5367431640625e-09,
+    0.0,
+    0.07186007499694824
+  ],
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/rock_07",
+  "source_variant": "rock_07_LOD0",
+  "nanite": true,
+  "source_mean_linear_rgb": [
+    0.18781930270028568,
+    0.12240160541124333,
+    0.07459177548154917
+  ],
+  "colour_transfer": "1 - (1 - target_linear_rgb) ** (source_linear_rgb / source_mean_linear_rgb)",
+  "provenance": {
+    "asset": "rock_07",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "source": "https://polyhaven.com/a/rock_07",
+    "resolution": "2k",
+    "fetched_utc": "2026-10-13T04:12:57.391175+00:00",
+    "files": [
+      {
+        "path": "rock_07.blend",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/rock_07/rock_07_2k.blend",
+        "sha256": "b17121c16365009033f69446faf9260ce4007179bfe4d2d878b7ec872e0dfd7b",
+        "md5": "a1758267ebf3354913b4e84ad108dfb0",
+        "bytes": 1061603
+      },
+      {
+        "path": "textures/rock_07_rough_2k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/rock_07/rock_07_rough_2k.exr",
+        "sha256": "4e5c98f5765d0725dbb4b951f90e8b3aa3924b426029061269dd82569f985c7c",
+        "md5": "8744b0ccb2dbbbabc50e4d17541511ce",
+        "bytes": 1365298
+      },
+      {
+        "path": "textures/rock_07_nor_gl_2k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/rock_07/rock_07_nor_gl_2k.exr",
+        "sha256": "01ce1db5fb1783332dce83b74e3f141859b74df24de42a1805ab9808db21d8dd",
+        "md5": "73d3ac3ba861fd3c21a9431542e810cc",
+        "bytes": 5923150
+      },
+      {
+        "path": "textures/rock_07_diff_2k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_07/rock_07_diff_2k.jpg",
+        "sha256": "f83d8439faccbda1c74a37421ef9bada9719eff790db000d87ba34c21bce6f72",
+        "md5": "21dec6e230e78a4a3758a93f1963e6a1",
+        "bytes": 2227207
+      }
+    ]
+  }
+}

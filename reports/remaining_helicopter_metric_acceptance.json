@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "BlendSwap_AirCrane",
+      "passed": true,
+      "checks": {
+        "overall_swept_length": true,
+        "tail_diameter": true,
+        "selected_body_length": true
+      },
+      "uniform_scale": 0.9701935132518235,
+      "main_diameter_m": 21.9456,
+      "tail_diameter_m": 4.876800781584732,
+      "body_dimensions_m": [
+        20.92366886978351,
+        6.470792950496275,
+        5.511717803129403
+      ],
+      "full_swept_dimensions_m": [
+        26.74095070861167,
+        21.9456,
+        7.5969000331688274
+      ],
+      "published_height_m": 7.747,
+      "height_reference_pose_verified": false
+    },
+    {
+      "id": "BlendSwap_Griffon",
+      "passed": true,
+      "checks": {
+        "overall_swept_length": true
+      },
+      "uniform_scale": 0.999999976419733,
+      "main_diameter_m": 14.0,
+      "tail_diameter_m": 2.564339769666775,
+      "body_dimensions_m": [
+        12.927333526957126,
+        2.695065911638834,
+        3.730576904066911
+      ],
+      "full_swept_dimensions_m": [
+        16.917944797000306,
+        14.0,
+        4.8416393219998
+      ],
+      "published_height_m": 4.6,
+      "height_reference_pose_verified": false
+    },
+    {
+      "id": "BlendSwap_CH37",
+      "passed": true,
+      "checks": {
+        "overall_swept_length": true,
+        "tail_diameter": true
+      },
+      "uniform_scale": 1.022556305357533,
+      "main_diameter_m": 21.9456,
+      "tail_diameter_m": 4.649488609921945,
+      "body_dimensions_m": [
+        20.212219266803064,
+        8.353117307927516,
+        5.402310256069501
+      ],
+      "full_swept_dimensions_m": [
+        26.76541194969021,
+        21.9456,
+        7.4565760841145075
+      ],
+      "published_height_m": 6.7056,
+      "height_reference_pose_verified": false
+    },
+    {
+      "id": "BlendSwap_Alouette",
+      "passed": true,
+      "checks": {
+        "selected_body_length": true
+      },
+      "uniform_scale": 1.0005100166227874,
+      "main_diameter_m": 10.2,
+      "tail_diameter_m": 1.727306587446315,
+      "body_dimensions_m": [
+        9.753248016595792,
+        2.5324349484679587,
+        1.9173524241344044
+      ],
+      "full_swept_dimensions_m": [
+        12.120728648309532,
+        10.199999999999998,
+        2.444881400610862
+      ],
+      "published_height_m": 2.75,
+      "height_reference_pose_verified": false
+    },
+    {
+      "id": "BlendSwap_AlouetteFloats",
+      "passed": true,
+      "checks": {
+        "selected_body_length": true
+      },
+      "uniform_scale": 1.0005100166227874,
+      "main_diameter_m": 10.2,
+      "tail_diameter_m": 1.727306587446315,
+      "body_dimensions_m": [
+        9.753248016595792,
+        2.740607052213079,
+        2.481494932308
+      ],
+      "full_swept_dimensions_m": [
+        12.120728648309532,
+        10.199999999999998,
+        3.009023908784457
+      ],
+      "published_height_m": null,
+      "height_reference_pose_verified": false
+    }
+  ],
+  "scope": "Primary main rotor/tail/overall or selected body lengths only; no height pose or manufacturer flight calibration."
+}

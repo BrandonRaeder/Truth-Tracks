@@ -1,0 +1,41 @@
+{
+  "id": "caravan_longbody_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v2",
+  "reference_length_m": 12.611964892116752,
+  "wing_span_m": 15.875,
+  "wing_area_m2": 25.96,
+  "mass_kg": 3300.0,
+  "inertia_kg_m2": [
+    12000.0,
+    18000.0,
+    26000.0
+  ],
+  "propulsion": "power_prior",
+  "power_w": 500000.0,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.040986172213187205,
+  "nominal_speed_mps": 75.0,
+  "accepted_speed_range_mps": [
+    55.0,
+    95.0
+  ],
+  "minimum_clearance_m": 250.0,
+  "calibration": "Unmeasured long-body Caravan-family cruise prior. Scenario mass, inertia, power, aerodynamic derivatives and control response are not aircraft-specific measured values. Source exact engine/variant is unresolved; not a Grand Caravan EX performance claim.",
+  "geometry_reference": "data/assets/recipes/blendswap_caravan_longbody.json",
+  "wing_area_reference": "https://cessna.txtav.com/turboprop/grand-caravan-ex",
+  "induced_drag_inference": "1/(pi*aspect_ratio*0.8), with unmeasured Oswald efficiency .8",
+  "accepted_operations": [
+    "cruise",
+    "bounded coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "stall/spin",
+    "engine failure",
+    "rotorcraft"
+  ]
+}

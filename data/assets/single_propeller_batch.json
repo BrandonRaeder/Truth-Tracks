@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_P40",
+      "title": "Curtiss P-40 Warhawk",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "dimensions": {
+        "width": 11.3792,
+        "length": 9.6774,
+        "height": 3.7592000000000003
+      },
+      "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196309/curtiss-p-40e-warhawk/ ; Uniform span scaling with independent length check. Source subtype remains a family-level description.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -4.203239917755127,
+            -1.7881393432617188e-07,
+            0.24553420394659042
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Explicit spinner bol radial bounds define the shaft Y/Z; blade helice axial midpoint defines X. RPM is an uncoupled visual prior."
+        }
+      ],
+      "paint": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent": [
+        0.05,
+        0.08,
+        0.3
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "BARANGER Emmanuel 2012",
+      "rights_basis": "Selected exterior texture visibly identifies BARANGER Emmanuel 2012, matching the named author and separate archive CC0 grant. All instrument and other source images omitted.",
+      "configuration": "Original pose for reference dimensions before static cruise authoring. No retraction animation or ground-operation acceptance.",
+      "prior": {
+        "mass": 3700,
+        "area": 21.92,
+        "power": 857555,
+        "speed": 105,
+        "envelope": [
+          75,
+          135
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_T6",
+      "title": "North American T6 Texan",
+      "layers": [
+        0
+      ],
+      "dimensions": {
+        "width": 12.8016,
+        "length": 8.9916
+      },
+      "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196107/north-american-t-6d-mosquito/ ; Uniform span scaling with independent length check. Source subtype remains a family-level description. Source level-fuselage gear-down height differs from museum ground height; full ground-pose height is unresolved and not accepted by this span/length check.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -4.081727027893066,
+            0.0,
+            -0.08959899097681046
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2000,
+          "pivot_basis": "Explicit spinner bol radial bounds define the shaft Y/Z; blade helice axial midpoint defines X. RPM is an uncoupled visual prior."
+        }
+      ],
+      "paint": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent": [
+        0.05,
+        0.08,
+        0.3
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "BARANGER Emmanuel 2013",
+      "rights_basis": "Selected exterior texture visibly identifies BARANGER Emmanuel 2013, matching the named author and separate archive CC0 grant. All instrument and other source images omitted.",
+      "configuration": "Original pose for reference dimensions before static cruise authoring. No retraction animation or ground-operation acceptance.",
+      "prior": {
+        "mass": 2400,
+        "area": 23.57,
+        "power": 447420,
+        "speed": 70,
+        "envelope": [
+          52,
+          90
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_H1",
+      "title": "Hughes H1 Racer",
+      "layers": [
+        0,
+        1
+      ],
+      "dimensions": {
+        "width": 9.6774,
+        "length": 8.2296
+      },
+      "reference": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history/pdf/Boeing_Products.pdf ; Uniform span scaling with independent length check. Source subtype remains a family-level description. Long-wing reference from Boeing historical product entry corroborated by Smithsonian replica-builder article; Smithsonian object catalog has conflicting displayed measurements, recorded in reference report.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.7136518955230713,
+            -0.00018899142742156982,
+            -0.05300000309944153
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Explicit spinner bol radial bounds define the shaft Y/Z; blade helice axial midpoint defines X. RPM is an uncoupled visual prior."
+        }
+      ],
+      "paint": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent": [
+        0.05,
+        0.08,
+        0.3
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png",
+        "fuselage.png",
+        "fuselage.png.001"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "BARANGER Emmanuel 2008",
+      "rights_basis": "Selected exterior texture visibly identifies BARANGER Emmanuel 2008, matching the named author and separate archive CC0 grant. All instrument and other source images omitted.",
+      "configuration": "Original pose for reference dimensions before static cruise authoring. No retraction animation or ground-operation acceptance.",
+      "prior": {
+        "mass": 2200,
+        "area": 12.8,
+        "power": 521990,
+        "speed": 100,
+        "envelope": [
+          75,
+          135
+        ]
+      }
+    }
+  ],
+  "held": []
+}

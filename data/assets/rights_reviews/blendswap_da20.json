@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "asset": "Diamond Da 20 Katana",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/source.zip",
+    "sha256": "affb2c58ec2f7f8a1827ad16bd6de793999108d1786edf658bc43793f2630d1c",
+    "bytes": 6647798
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/extracted/Katana/katana.blend",
+    "bytes": 12193068,
+    "archive_entry": "Katana/katana.blend",
+    "sha256": "a9861e22cbad50648f367e626d79f6c40bb62b02ce8083c13d01fbf14c6ed1c7"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/67238",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "55242477e790956edf520e2b55bfbe6acaf72222eb452a4e5b0a6abc3ee6b1c1"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/extracted/Katana/Read-Me.txt",
+      "sha256": "c9dcfe95c07bce2ce4fb42e9088b9bdfafa9fe04ac27fce53f987bb086905904"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent archiveCC0 grant selected for named-author geometry. Source paint credits ARRAIAL without additional permission record, so omitted; detailed instrument layer excluded."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "attaches",
+    "axeA",
+    "axeAB",
+    "axeD",
+    "axeG",
+    "base.003",
+    "base.004",
+    "bol",
+    "cacheA",
+    "cacheD",
+    "cacheG",
+    "derive",
+    "direction",
+    "echappe",
+    "fuselage",
+    "helice",
+    "intcacheA",
+    "intcacheD",
+    "intcacheG",
+    "interior",
+    "inttour",
+    "inttourvitres",
+    "intvitres",
+    "LHpedal",
+    "LHpedal.001",
+    "marchepied",
+    "profondeur",
+    "RHpedal",
+    "RHpedal.001",
+    "roueA",
+    "roueD",
+    "roueG",
+    "seat",
+    "seat.001",
+    "tail",
+    "tourlampe",
+    "tourvitres",
+    "trous",
+    "vitrelampe",
+    "vitres",
+    "voletD",
+    "voletG",
+    "yoke",
+    "yoke.001"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/legacy_migration_a9861e22cbad50648f36/Textures/12c9a176682da2700814.png",
+      "sha256": "12c9a176682da2700814bce3bec04e3199c83cc9177630ec7e1848e966d9c522",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior image visibly credits Emmanuel BARANGER2009 and RESKIN BY ARRAIAL; omit all source images."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/legacy_migration_a9861e22cbad50648f36/Textures/94da757894dff321e279.png",
+      "sha256": "94da757894dff321e2798209ba392b78e1ae250417086d5857f82bc2e59dae52",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior image visibly credits Emmanuel BARANGER2009 and RESKIN BY ARRAIAL; omit all source images."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/legacy_migration_a9861e22cbad50648f36/Textures/d6a83d5d45541ac58e43.png",
+      "sha256": "d6a83d5d45541ac58e43cebba2bf25c994d0801051c9ac66198d205e6cd4b931",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior image visibly credits Emmanuel BARANGER2009 and RESKIN BY ARRAIAL; omit all source images."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/legacy_migration_a9861e22cbad50648f36/Textures/c86d5913ecbb1bf72cac.png",
+      "sha256": "c86d5913ecbb1bf72cac11e640f1e39ac6ef492a1f8568434c82c6c0ac3cfb74",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior image visibly credits Emmanuel BARANGER2009 and RESKIN BY ARRAIAL; omit all source images."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/affb2c58ec2f7f8a1827/legacy_migration_a9861e22cbad50648f36/Textures/a22ca92d2178895548d9.png",
+      "sha256": "a22ca92d2178895548d9ed0a967ab25300812be522fa596a7496410d94722a56",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior image visibly credits Emmanuel BARANGER2009 and RESKIN BY ARRAIAL; omit all source images."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

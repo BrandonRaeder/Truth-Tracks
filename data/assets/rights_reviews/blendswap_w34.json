@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "asset": "Junkers W34",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/source.zip",
+    "sha256": "746c3af1d32539271917f8911a2a3fa62dcecd4f97fecdb90ac8ef814265c9bf",
+    "bytes": 8248016
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/extracted/Junkers-W34/w34.blend",
+    "bytes": 21841420,
+    "archive_entry": "Junkers-W34/w34.blend",
+    "sha256": "49f4b440de09f9deac7021560fce8a3d4c0a20acd5111c6b1ebdcf10580574ca"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/68261",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "7a85bb47875b4034823ec6ffeed6ed94e5254e4bc9df98c41bd4225eaaef8556"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/extracted/Junkers-W34/Read-Me.txt",
+      "sha256": "163aa7cb2a0be84343cef2926094cb51115036083cbcbb878a73ec713b94e867"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent named-author archive CC0/CC-BY grant for exterior/basic cabin meshes. All detailed instrument layers excluded. No downloaded flight-model code reused."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "antenne",
+    "antennetail",
+    "attachepot",
+    "axeA",
+    "axeDB",
+    "axeDH",
+    "axeDI",
+    "axeGB",
+    "axeGH",
+    "axeGI",
+    "bloc.001",
+    "bol",
+    "cables",
+    "direction",
+    "helice",
+    "interieur",
+    "intporte",
+    "inttour",
+    "inttourporte",
+    "inttourvitre",
+    "inttourvitreporte",
+    "intvitreporte",
+    "intvitres",
+    "planchet",
+    "poignees",
+    "porte",
+    "pot",
+    "prises",
+    "profondeur",
+    "radioDirection",
+    "roueA",
+    "roueG",
+    "roueD",
+    "seat1",
+    "seat1.001",
+    "seat2",
+    "seat2.001",
+    "structure",
+    "supportyoke",
+    "supportyoke.001",
+    "tourvitre",
+    "tourvitre.002",
+    "tourvitreporte",
+    "trous",
+    "vitreporte",
+    "vitres",
+    "fuselage",
+    "yoke",
+    "yoke.001"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/76aff252f7d54cdf8555.png",
+      "sha256": "76aff252f7d54cdf8555e113cec727087d9dcc8f53cec3d43727a3689415e4a6"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/76aff252f7d54cdf8555.png",
+      "sha256": "76aff252f7d54cdf8555e113cec727087d9dcc8f53cec3d43727a3689415e4a6",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected source atlas: Junkers W34:2013 BARANGER Emmanuel."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/a7687568f440c0f1240f.png",
+      "sha256": "a7687568f440c0f1240ff2198a4d4167f9157048f0e4d67bd6a262b8c963f9eb",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected source atlas: Junkers W34:2013 BARANGER Emmanuel."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/d1d94b699aa7b8e301ed.png",
+      "sha256": "d1d94b699aa7b8e301eddc056db0342fa2a8fd6552efc98026851c9bc8d9b865",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected source atlas: Junkers W34:2013 BARANGER Emmanuel."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/1302f909aac72293925e.png",
+      "sha256": "1302f909aac72293925e337790b99c626e040f4c8f6507822a16c76286618ca7",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected source atlas: Junkers W34:2013 BARANGER Emmanuel."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/1302f909aac72293925e.png",
+      "sha256": "1302f909aac72293925e337790b99c626e040f4c8f6507822a16c76286618ca7",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected source atlas: Junkers W34:2013 BARANGER Emmanuel."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

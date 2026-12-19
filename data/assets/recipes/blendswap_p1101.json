@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_P1101",
+  "title": "Me P.1101 (unflown prototype approximation)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/historical_review/P1101/review.blend",
+    "sha256": "0c08bbaa56df30fc507899909d87649555ecc2a7ee91e6cb2332bda0dfbc7536"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/ae7dc00751660d53fb77/extracted/Messerschmitt-P1101/p1101.blend",
+    "archive_entry": "Messerschmitt-P1101/p1101.blend",
+    "bytes": 4685912,
+    "sha256": "1c3fbbae6d0ad6f11906fad39db5a250c166b7c877abf4ebb0b5d0fd4b21feb3"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "http://www.blendswap.com/blends/view/67104",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/ae7dc00751660d53fb77/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "7f9a93ddcf4acfeb76928195e78079011d1469c35a00068fd795b6e54a657639"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/ae7dc00751660d53fb77/extracted/Messerschmitt-P1101/Read-Me.txt",
+        "sha256": "2b993555e5a10e7a7726711df667a217622d9c3e52418c13cb02bd1d600b0ac0"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_p1101.json",
+        "sha256": "f521ccbfe6878dcc9dd795e4f32c75adf1414a1b3587750216345ae81158881b"
+      }
+    ],
+    "notice": "Select the independently supplied, asset-specific CC0 declaration in this exact archive. The same named creator supplied a separate GPL Read-Me, preserved as provenance. CC0 is the selected alternative grant for exterior geometry; no blanket relicensing, GPL code, FDM, source scripts, publisher bitmap or detailed instrument selection. No independent upstream title warranty.",
+    "third_party_rights_pending": false,
+    "conflicting_terms": false
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.0
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Rounded9m SI-like source span. P1101 was an incomplete, unflown real prototype: this is a hypothetical inspection flight, not historical or measured performance. Exact sweep/variant dimensions unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes2",
+        "ailesD",
+        "ailesG",
+        "axeA",
+        "axeD",
+        "axeG",
+        "direction",
+        "fuselage",
+        "guns",
+        "helice1",
+        "helice2",
+        "intermoteur",
+        "porteA1",
+        "porteA2",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "tourcockpit",
+        "tourverriere",
+        "trous",
+        "trousailesD",
+        "trousailesG",
+        "verriere",
+        "vitres",
+        "voletD",
+        "voletG"
+      ]
+    }
+  ],
+  "materials": {
+    "Historical_P1101_aileronD_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_aileronG_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_ailes2_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_ailesD_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_ailesG_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_axeA_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_axeD_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_axeG_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_direction_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_fuselage_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_guns_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_helice1_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_helice2_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_intermoteur_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_porteA1_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_porteA2_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_porteD1_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_porteD2_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_porteG1_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_porteG2_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_profondeurD_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_profondeurG_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_roueA_0": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_roueD_0": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_roueG_0": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_tourcockpit_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_tourverriere_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_trous_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_trousailesD_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_trousailesG_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_verriere_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_P1101_vitres_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_P1101_voletD_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_P1101_voletG_0": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.35
+      ],
+      "metallic": 0.12,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed source landing gear/controls and selected exterior. Important rotors animate; small moving parts remain static.",
+  "changes": [
+    "Uniform size normalization and explicit exterior selection; source indexed shape preserved unless a separately recorded rigid pose is applied.",
+    "Original unbranded scalar finish; publisher images/scripts and detailed instrument/font layers omitted. Explicit Unreal sidedness/winding preparation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_or_class_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "calibrated_dimensions": false,
+    "approximate_scale_basis": "Rounded9m SI-like source span. P1101 was an incomplete, unflown real prototype: this is a hypothetical inspection flight, not historical or measured performance. Exact sweep/variant dimensions unverified.",
+    "default_scene_allowed": false,
+    "limitations": [
+      "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+      "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+      "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+      "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+      "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+    ]
+  }
+}

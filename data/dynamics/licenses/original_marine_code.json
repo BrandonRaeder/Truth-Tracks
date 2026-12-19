@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "Plugins/TruthOcean/LICENSE",
+  "grant": "The original TruthTracks source files listed below are licensed under the referenced MIT license. This grant does not relicense third-party source, assets, geographic data or Unreal Engine.",
+  "files": [
+    "Plugins/TruthOcean/Source/TruthOcean/Public/TruthOceanSpectrum.h",
+    "Plugins/TruthOcean/Source/TruthOcean/Public/TruthOceanFluid.h",
+    "tools/ocean_surface.cpp",
+    "tools/ocean_surface.py",
+    "tools/ocean_fluid.cpp",
+    "tools/ocean_fluid.py",
+    "tools/hull_pressure.py",
+    "tools/rigid_marine.py",
+    "tools/spectral_hull_load.py",
+    "tools/spectral_vessel.py",
+    "tools/moving_airy.py",
+    "tools/full_spectral_bem.py",
+    "tools/spectral_force_operator.py"
+  ],
+  "dependencies": "Capytaine 3.0.0 is an external Apache-2.0 calculation/reference dependency; NumPy, SciPy, compiler runtimes and other dependencies retain their own terms. Unreal is not linked by this standalone CPU component.",
+  "release_audit": "This scoped original-code grant is not a blanket project or asset release audit. See data/assets/release_policy.json."
+}

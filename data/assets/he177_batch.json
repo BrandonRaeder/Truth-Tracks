@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_He177",
+      "title": "Heinkel He 177 Greif",
+      "layers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "dimensions": {
+        "width": 31.44,
+        "length": 21.95
+      },
+      "reference": "https://www.aef.se/Flygvapnet/Tidskrifter/Flyg/Flyg_1945-12.pdf ; Flyg12/1945 p28, contemporary He177 photos/silhouette and A5 table actually inspected. Span31.44m, length21.95m, area99.96m2. Printed3.51m height conflicts with other records and is not accepted. Model is an A-series visual approximation; exact variant and local sections unverified.",
+      "rotors": [
+        {
+          "role": "PropellerG",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot": [
+            -5.902913331985474,
+            -3.608617067337036,
+            -0.49548599123954773
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Source spinner radial centre and blade axial midpoint. Four engines couple into two propellers. Opposed1100RPM assignments are visual assumptions, not engine/gearbox calibration."
+        },
+        {
+          "role": "PropellerD",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot": [
+            -5.902913331985474,
+            3.608617067337036,
+            -0.49548599123954773
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": -1100,
+          "pivot_basis": "Source spinner radial centre and blade axial midpoint. Four engines couple into two propellers. Opposed1100RPM assignments are visual assumptions, not engine/gearbox calibration."
+        }
+      ],
+      "paint": [
+        1,
+        1,
+        1
+      ],
+      "accent": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "heliceD",
+        "heliceG",
+        "bolD",
+        "bolG"
+      ],
+      "texture_credit": "Exterior atlas actually inspected, HeinkelHe177:Emmanuel BARANGER2013. Other source images omitted.",
+      "rights_basis": "Independent named-author archive grant for exterior/basic interior meshes and explicitly reviewed author texture. Instrument layers excluded; no downloaded flight-model code or performance tables reused.",
+      "display_name": "Heinkel He177 A-series approximation (experimental motion)",
+      "configuration": "Static gear-up A-series visual approximation with two four-blade propellers. No gear animation, bombs or weapon operation.",
+      "prior": {
+        "mass": 27000,
+        "area": 99.96,
+        "power": 3324500,
+        "speed": 100,
+        "envelope": [
+          80,
+          125
+        ],
+        "controller": "coordinated_energy_v4"
+      }
+    }
+  ],
+  "held": [],
+  "reference_receipt": {
+    "file": "Saved/Diagnostics/he177_reference/flyg_1945_12.pdf",
+    "sha256": "2430fe608e1cf6e950469ceb72cbc5a318902b81fb958e4c287615e839b779cd"
+  },
+  "limitations": [
+    "No independently accepted height, exact production-variant or manufacturer flight-performance claim.",
+    "27000kg cruise mass and3324500W power are bounded scenario assumptions; area follows contemporary report."
+  ]
+}

@@ -1,0 +1,47 @@
+The MIT grant below covers the original code files identified in
+data/assets/humans/original_human_code_and_geometry.json, including
+tools/prepare_scene_people_job.py, Source/TruthTracks/TruthScenePeople.cpp
+and Source/TruthTracks/TruthHumanSkeletal.cpp. In shared files, it covers
+only newly original human clip/pose structures, loading/update/export,
+skeletal pose/reference validation, seeded people CLI and Slate controls,
+asynchronous scene-bound preparation/cache/adoption, lifecycle safeguards,
+and independent human audit dispatch/counting contributions explicitly
+scoped by that inventory. Shared files include TruthSimulation.cpp/.h,
+TruthHumans.cpp, HumanPoseData.h, TruthDataset.cpp, TruthUI.cpp,
+tools/run_dataset_export.py and tools/validate_image_dataset.py.
+Unrelated code, separate rider contributions and engine implementations
+remain outside this added scope. Earlier original-human grants are
+preserved verbatim in the hash-bound inventory_history records; this
+clarification does not revoke those grants.
+Generated original primitive geometry is separately
+dedicated under CC0 in data/assets/humans/ORIGINAL_HUMAN_GEOMETRY_LICENSE.
+The original five parameterized material graph templates authored solely by
+import_normal_human_unreal.py under /Game/Humans/Shared/MikeFreemanV3/Materials
+or the corresponding MikeFreemanV4/MikeFreemanV5 folders are also covered by this MIT grant;
+Unreal Engine's own code, compiler and runtime are excluded. Original new rig,
+garment/palette additions have their separate CC0 dedication in
+data/assets/humans/ORIGINAL_HUMAN_DERIVATIVES_LICENSE.
+No referenced geographic data, third-party human/animation assets, Blender,
+MPFB/MakeHuman code or Unreal Engine is relicensed by this grant.
+
+MIT License
+
+Copyright (c) 2026 TruthTracks contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

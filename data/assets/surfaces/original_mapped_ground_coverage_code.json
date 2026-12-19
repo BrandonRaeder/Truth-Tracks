@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "license": "MIT",
+  "grant": {
+    "file": "tmp/mapped_ground_coverage_v1/snapshots/tools/MAPPED_GROUND_LICENSE",
+    "sha256": "dd221ab46d56653551a111d82e9ec45b4b554405e6cf466b215dd697d5b83304",
+    "bytes": 1643
+  },
+  "implementation_manifest": {
+    "file": "tmp/mapped_ground_coverage_v1/manifest.json",
+    "sha256": "b27712010818b1109f291dd50411a48510038e2103db0c133b4f619b917b1638",
+    "bytes": 2729
+  },
+  "full_new_original_modules": [
+    "tools/mapped_ground_surfaces.py",
+    "tools/prepare_mapped_ground_surfaces.py"
+  ],
+  "shared_original_scope": "Only exact added lines in the four shared targets named by integration.patch, excluding all unrelated source.",
+  "stage_original_helpers": [
+    {
+      "file": "tmp/mapped_ground_coverage_v1/stage_hooks.py",
+      "sha256": "5dbda328300360373f9bcd482d6b9c3fac3d8c7a788d64925c08aac4d7cb79ea",
+      "bytes": 5825
+    },
+    {
+      "file": "tmp/mapped_ground_coverage_v1/check_stage.py",
+      "sha256": "0e5f5e67e36df2f86dc4339a5a2b2f00c6c6cb30491d18ed4a48360d6b96a620",
+      "bytes": 6267
+    }
+  ],
+  "source_and_asset_terms": {
+    "map_sources": "Retained OSM source receipts preserve ODbL-1.0 and https://www.openstreetmap.org/copyright; no new downloads.",
+    "existing_surface_assets": {
+      "file": "data/assets/surfaces/provenance.json",
+      "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a",
+      "bytes": 14613
+    },
+    "reuse_scope": "Existing grass, soil, sand, gravel and concrete roles/packages only. Concrete finish for mapped paving_stones/bricks is an explicitly labelled appearance proxy. No texture generation/download/import/uasset mutation."
+  },
+  "acceptance": {
+    "cpu_diagnostic": {
+      "file": "tmp/mapped_ground_coverage_v1/cpu_diagnostic_v1/batch.json",
+      "sha256": "c8075fe7e026313aea23c652a53043637c3d2c6733c591fd9021ac6f7399954c",
+      "bytes": 152800
+    },
+    "full_current_parent_preparation": "pending root after fresh roof/context parent is selected",
+    "native_actual_render": "pending",
+    "no_photorealism_or_measured_composition_claim": true
+  }
+}

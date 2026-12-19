@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "promotion": {
+    "file": "reports/shared_roof_graph_source_promotion_v1.json",
+    "sha256": "73216ac808dbd7bf178c439d75e3dbee672760bce2b8499e58794c3850e20abb"
+  },
+  "steps": [
+    {
+      "step": "author",
+      "exit_code": 0,
+      "log": {
+        "file": "Saved/Diagnostics/shared_roof_graphs_root_v1/author.log",
+        "sha256": "6b1c9324c4e87368b7379f650a02e7717bf03b3457bc236acff68f32ca89bcd1"
+      }
+    },
+    {
+      "step": "cold_audit",
+      "exit_code": 0,
+      "log": {
+        "file": "Saved/Diagnostics/shared_roof_graphs_root_v1/cold_audit.log",
+        "sha256": "ff0bb1e30fcabe1f01f0145cefe7992af4505ff38d8863fe7527b365c3e5e88e"
+      }
+    }
+  ],
+  "catalog": {
+    "file": "data/assets/buildings/roof_surface_materials_v1.json",
+    "sha256": "555316e8c01cfeda896ff030436501b53eaba8171f0698afed989444f6edd0c8"
+  },
+  "scope": "Fresh six-role saved graph audit only; native source/renderer and actual appearance pending."
+}

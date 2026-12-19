@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_mig15",
+  "key": "mig15",
+  "source": {
+    "file": "Saved/AssetReview/modern_source_review/988636c943f8b2e2852d/frozen.blend",
+    "sha256": "2c5a532174a02116d171765eddf16a71e8a8309595f0d9dc6e27c2c69e216cca"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/988636c943f8b2e2852d/source.blend",
+    "sha256": "988636c943f8b2e2852d07ee80c601d21fa34275019c2538849d3feaa8b0a7f7",
+    "bytes": 4388244,
+    "archive_entry": "lo-poly Adversary aircraft.blend"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/adversary_metric/mig15/flight.blend",
+    "sha256": "9ffd2cf351283e2e2fb0ac13e6e9b0088246228eb3a9a068c658e25daf5c34fb"
+  },
+  "objects": [
+    "mig15"
+  ],
+  "reference_objects": [
+    "mig15"
+  ],
+  "target_span_m": 10.0838,
+  "target_length_m": 10.1092,
+  "forward_fit": 1.0112962882962917,
+  "uniform_scale_m_per_source_unit": 0.09975593066420638,
+  "checks": [
+    {
+      "object": "mig15",
+      "vertices": 701,
+      "faces": 712,
+      "corner_binding_sha256": "4507e37ec4e73f6915553c1fbb41428585e674071b26313f0816530dc9a05d52",
+      "sharp_edges_unchanged": true,
+      "maximum_affine_position_error_source_units": 8.167810960912902e-06
+    }
+  ],
+  "changes": [
+    "Retained explicit source member geometry,UV corner binding,material assignment and sharp-edge flags.",
+    "Recorded small source-forward proportion fit before uniform span/SI normalization; exact source serial/variant not identified.",
+    "Yak23 span reference uses the main airframe mesh,with separately retained external wingtip tanks. No ground-height or measured CG claim."
+  ]
+}

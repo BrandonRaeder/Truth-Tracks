@@ -1,0 +1,25 @@
+{
+  "authors": [
+    "Mike Pan",
+    "Morgan McGuire"
+  ],
+  "license": "CC0-1.0",
+  "license_evidence_url": "https://casual-effects.com/g3d/data10/research/model/bmw/info.js",
+  "source_url": "https://casual-effects.com/g3d/data10/research/model/bmw/bmw.zip",
+  "source_sha256": "644d48ad8381c4e1e96be34a9900574b4df08d348e35a3394870e23c3baeffa6",
+  "source_bytes": 6935956,
+  "retrieved_utc": "2026-10-12T00:42:34.087221+00:00",
+  "files": {
+    "bmw.mtl": "952dc413974191c5e5e80e22a094f25845cb424e545dfcadc1b986d501d13b08",
+    "bmw.obj": "3804f593e0c172610de92b395f0f79d3a0a3c877b4b5ed9480c3d1cf1736f2c3"
+  },
+  "status": "Imported and rendered in native traffic in UE 5.8.3. Quasi-static circular wheel support is independently verified on Alki, Denver and rural benchmarks; suburban road twist exceeds the explicit travel limit. Not force-based tyre or suspension dynamics.",
+  "license_evidence_sha256": "17b0d7fcc5a587a3dd03f259f6fdcb37f4eb01033efdd05dcfd28f4559891b64",
+  "inspection_report": "reports/open_car_inspection.json",
+  "integration_remaining": [
+    "Improve inferred road grading for excessive twist; add suspension force/damping and tyre width/deformation models",
+    "Calibrate headlights, taillights, brake lights and turn signals",
+    "Revalidate connected traffic clearance using 1.9262 m width and 2.68036 m wheelbase",
+    "Add a driver and a geographically appropriate diverse vehicle fleet"
+  ]
+}

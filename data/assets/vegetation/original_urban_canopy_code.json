@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "publication_state": "implementation_merged_docs_staged_for_root_promotion",
+  "license_text": {
+    "file": "tools/URBAN_CANOPY_LICENSE",
+    "sha256": "4fed385ade153b7f76b31f1d58eff557b4162dc65efd10ab1beccdd1e8fe6431",
+    "bytes": 2678
+  },
+  "grant_scope": "This MIT grant covers only these original urban-canopy additions:\n- tools/prepare_urban_canopy.py (promoted bounded optional wrapper, including\n  the reviewed context-neighbor envelope correction);\n- tmp/urban_canopy_integration_v1/inspect_tree_bounds_blender.py (CPU source-FBX inspection);\n- tmp/urban_canopy_context_fix_v2/check_staged_candidates.py and\n  tools/tests/test_urban_canopy.py;\n- Source/TruthTracks/TruthUrbanCanopyGuard.h;\n- only the guard include and ValidateTruthUrbanCanopy call in LoadScene within\n  Source/TruthTracks/TruthSimulation.cpp, plus the guard include and bounded\n  rejection/status/log block in BuildVegetation within TruthVegetation.cpp.\nThe exact shared-file additions are identified by urban_canopy_guard_v1.patch\nand data/assets/vegetation/original_urban_canopy_code.json. The separate earlier\nurban_canopy_review_v1 analysis/policy code retains its existing scoped LICENSE.\nThe later wind proposal, tree-row expansion and unrelated vegetation generation\nor native implementations are outside this inventory and grant.",
+  "original_files": [
+    {
+      "file": "tools/prepare_urban_canopy.py",
+      "sha256": "dfccfa7041384b0a81bfaeca68784852785c43a468235de62245e79463ab7d76",
+      "bytes": 27479
+    },
+    {
+      "file": "tmp/urban_canopy_integration_v1/inspect_tree_bounds_blender.py",
+      "sha256": "b25d6cd13d0375847fd2d2b9896d7a04423d6873aaad7267259378539aa3702b",
+      "bytes": 2653
+    },
+    {
+      "file": "tmp/urban_canopy_context_fix_v2/check_staged_candidates.py",
+      "sha256": "99bd966c36ab6644ce63f7592764cf65da279780b322d83ec1b2d2a6a0d03895",
+      "bytes": 4120
+    },
+    {
+      "file": "tools/tests/test_urban_canopy.py",
+      "sha256": "6425a0c72d3e89c935e6cd8cc98f32d8f2b1bc2eb80a5df4799f7b8bbaca0587",
+      "bytes": 4879
+    },
+    {
+      "file": "Source/TruthTracks/TruthUrbanCanopyGuard.h",
+      "sha256": "96ceb00fd047cf096d5ef57f93f1fa88a08d8c6562270b763efa16ad0ea35a44",
+      "bytes": 2741
+    }
+  ],
+  "original_integration_contributions_only": [
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "base_sha256": "b5737fb0ca9e1f4694c924b67bc6927dcd37810f7cf5cad81d71dffcc5aed22b",
+      "reviewed_snapshot": "tmp/urban_canopy_integration_v1/snapshots/Source/TruthTracks/TruthSimulation.cpp",
+      "reviewed_snapshot_sha256": "e1605d363c847a6a05a453fa993c13f2e6ddb119c6969836c113e28ff4b4c006",
+      "delta_file": "data/assets/vegetation/license_deltas/urban_canopy_guard_v1.patch",
+      "delta_sha256": "f671ae9e1c05332eb18ed95da329f7a4b120ee1822133ea5cc79bb35fcf77dac",
+      "grant_scope": "Only TruthUrbanCanopyGuard include and LoadScene validation conjunction.",
+      "merged_current_sha256": "ccb4dc319723b2e5b072d73f07dd7f69b6d2888aa0063d1a740adcaa1e6e699b"
+    },
+    {
+      "file": "Source/TruthTracks/TruthVegetation.cpp",
+      "base_sha256": "ca7932b013222729b35d512a456f1b0a29782a38b1a632c13c50717a467454eb",
+      "reviewed_snapshot": "tmp/urban_canopy_integration_v1/snapshots/Source/TruthTracks/TruthVegetation.cpp",
+      "reviewed_snapshot_sha256": "920b1db51b55e87236553f8721ed5c1c67d5a4563f3fc95ff73faf13fbe4e80b",
+      "delta_file": "data/assets/vegetation/license_deltas/urban_canopy_guard_v1.patch",
+      "delta_sha256": "f671ae9e1c05332eb18ed95da329f7a4b120ee1822133ea5cc79bb35fcf77dac",
+      "grant_scope": "Only TruthUrbanCanopyGuard include and BuildVegetation initial guard/status/log rejection block.",
+      "merged_current_sha256": "920b1db51b55e87236553f8721ed5c1c67d5a4563f3fc95ff73faf13fbe4e80b"
+    }
+  ],
+  "previous_scoped_stage_license": {
+    "file": "tmp/urban_canopy_integration_v1/LICENSE",
+    "sha256": "991e0970a012d5f1250a7a6ccf3aabe2e8eee98f6acd370f53c430f46d8d9744",
+    "bytes": 1589
+  },
+  "unlicensed_reference_records": [
+    {
+      "file": "data/assets/vegetation/urban_tree_profiles_v1.json",
+      "sha256": "c338b091e55893af69eca143e269f5e615f3675e30eaebcd36b5ed328a284103",
+      "bytes": 27041,
+      "scope": "Hash-bound source/asset-derived profile evidence; not relicensed by the original-code grant."
+    },
+    {
+      "file": "tmp/urban_canopy_integration_v1/source_envelopes.json",
+      "sha256": "551a2eea3d8f1c91ad93c07cbebdb68c70d46d2fda5f1e4e48b4fdda5de31eb6",
+      "bytes": 24877,
+      "scope": "Hash-bound source-FBX inspection evidence; no geometry/texture grant is changed."
+    }
+  ],
+  "excluded_future_stage": "tmp/urban_canopy_wind_review_v1",
+  "identity_notes": [
+    "Inventory binds promoted static source wrapper, tests and native guard; the context-neighbor envelope correction is included.",
+    "Profile and source-envelope identities are references only; original third-party source notices and terms remain separate.",
+    "Future wind/tree-row stages are excluded. No GPU/runtime/online-default acceptance is asserted by this grant."
+  ],
+  "exclusions": "Whole-file hashes identify reviewed versions; they do not broaden this grant\nfor shared snapshots or unchanged diff context. Prior project code keeps its\nexisting terms. Geographic/source records, tree or other downloaded geometry,\ntextures, marks, candidate scenes, derived asset/profile data, original notices,\nUnreal Engine, Blender and other third-party implementations/dependencies keep\ntheir separate licenses. This grant neither replaces asset-level grants nor\nclaims rights in the referenced applications or engine implementations.",
+  "reviewed_source_integration_report": {
+    "file": "reports/focus_canopy_source_integration_v1.json",
+    "sha256": "8bce780e9a17f41d9f03dc59c5d81eec3978ca32cf6602782692da4e5fe6b3dc",
+    "bytes": 1058,
+    "passed": true,
+    "scope": "Exact reviewed merged source identity only; the grants remain limited to named original additions."
+  },
+  "build_or_runtime_acceptance_claimed": false,
+  "promoted_source_report": {
+    "file": "reports/urban_canopy_source_promotion_v2.json",
+    "sha256": "a6d7f9fc6cbe6230bc6ccd98143f2f9471c78fb53b479740795566482d3cabcb",
+    "bytes": 2919
+  },
+  "cpu_reconstruction_report": {
+    "file": "reports/urban_canopy_promoted_reconstruction_v2.json",
+    "sha256": "91e1fb11fcac4e623f68538b6da1002f2a053e61154cb1c28c0f4a9de245b3c4",
+    "bytes": 2592
+  }
+}

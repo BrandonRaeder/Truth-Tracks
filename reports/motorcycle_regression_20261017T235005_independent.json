@@ -1,0 +1,450 @@
+{
+  "passed": true,
+  "name": "motorcycle_regression",
+  "render_report": "reports\\motorcycle_regression_20261017T235005.json",
+  "exit_code": 0,
+  "runs": [
+    "Saved\\Runs\\20261017T235129_DD34F510"
+  ],
+  "image_dataset_audit": {
+    "passed": true,
+    "run": "Saved\\Runs\\20261017T235129_DD34F510",
+    "frames": 48,
+    "samples": 384,
+    "resolution": [
+      1280,
+      720
+    ],
+    "vessel_wakes": {
+      "applicable": true,
+      "passed": true,
+      "enabled": true,
+      "sources": 0,
+      "materials": 2,
+      "material_kinds": [
+        "runtime"
+      ],
+      "spectral_composition": false,
+      "sample_rows": 768,
+      "maximum_uniform_rounding_error": 0,
+      "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+    },
+    "clouds": {
+      "applicable": true,
+      "passed": true,
+      "preset": 1,
+      "shutter_samples": 384,
+      "texture_bindings": 2,
+      "phase_vectors": 3,
+      "maximum_wrapped_float_phase_error": 4.994893387788579e-13,
+      "configured_direct_cloud_trace": true,
+      "renderer_ownership": {
+        "applicable": true,
+        "passed": true,
+        "job_cvars": 4,
+        "outer_cvars": 4,
+        "external_changes_preserved": 0,
+        "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+      },
+      "sky_ambient_occlusion": {
+        "applicable": true,
+        "passed": true,
+        "enabled": true,
+        "skylights": 1,
+        "scope": "Actual registered skylight/CVar settings and per-shutter native checks; GPU shadow/ambient radiometry remains separate."
+      },
+      "scope": "Preserved material/noise bindings, altitude shell, renderer history controls and native per-shutter phase/scalar/texture/light readbacks. Independent geographic wind-phase reconstruction; no claim of measured clouds, calibrated radiometry or identical GPU images."
+    },
+    "storm_effects": {
+      "applicable": false,
+      "enabled": false
+    },
+    "sea_spray": {
+      "applicable": false,
+      "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+    },
+    "fleet_history_reuse": {
+      "applicable": false
+    },
+    "target_pose_validation_applicable": false,
+    "target_pose_samples": 0,
+    "separate_human_rider_audit": {
+      "schema_version": 1,
+      "passed": true,
+      "run": "$TT_WORK_ROOT\\Saved\\Runs\\20261017T235129_DD34F510",
+      "actors": 1,
+      "rgb_frames": 48,
+      "temporal_samples_per_frame": 8,
+      "actual_rider_shutter_rows": 384,
+      "packages_verified": 60,
+      "current_native_source_drift": [],
+      "max_clock_error_s": 0.0,
+      "max_supported_root_error_m": 8.884223316973178e-16,
+      "max_supported_root_angle_error_rad": 1.110284013376665e-15,
+      "max_absolute_joint_error_m": 1.2560739669470201e-15,
+      "max_peg_target_error_m": 9.550499576785472e-16,
+      "max_actual_bone_head_error_m": 2.0389279027557552e-11,
+      "max_track_position_rounding_error_m": 7.841646655039228e-07,
+      "max_track_velocity_rounding_error_mps": 7.533239059668583e-07,
+      "max_exported_joint_error_m": 1.1322097734007351e-15,
+      "max_exported_bike_pose_error_m": 4.965189522502828e-16,
+      "tracks": {
+        "run": "$TT_WORK_ROOT\\Saved\\Runs\\20261017T235129_DD34F510",
+        "rows": 120,
+        "targets": 2,
+        "frames": 60,
+        "samples_per_target": 60,
+        "noise_sigma_measured_m": 0.9535573715389826,
+        "max_displacement_per_frame_m": 0.06685219820619204,
+        "sha256": "69ecde16c57410693a43b491bfcbb58de81e915348dd4e6b23a1182c268f8cdc",
+        "errors": [],
+        "passed": true
+      },
+      "bindings": {
+        "manifest.json": "13bd02f7bcc26602abd6d9f720808e9309b85d740c54f9f0c5fd6e2e524e3ebb",
+        "scene.json": "1634a07e8d1be77d50c2f48e5cb0bb49a67068e241143beea3022e8f8259a38c",
+        "human_motion.json": "a0d4778fde4dfa2ed23f8bd65a3078001f7858ffe270358cf2ac78f539866a08",
+        "human_geometry.json": "69b45062f40b4365ea4711ed89e9f94639553f0ce15434b2bbe1ba92d4a699ba",
+        "human_skeletal_import.json": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd",
+        "rider_render_samples.jsonl": "def46287b9a430abec547e4706306353b634fee57b4ee6e0379069972572557a",
+        "rider_vehicle_poses.jsonl": "6b55505d0eafe7c5777719c3a6ec62e03523fb274d7aceb05b207f944a9f4d35",
+        "human_poses.jsonl": "93db30b293bec86ce2deae4c9fdbeaaab6e3f97ba05be5b8adb380d5732441a9",
+        "tracks.csv": "69ecde16c57410693a43b491bfcbb58de81e915348dd4e6b23a1182c268f8cdc",
+        "image_samples.csv": "f202403cb3e8c38a4ef4a51b8ce797568f3e63fdf0e46ffc1892ead7d067e364",
+        "image_frames.csv": "98394c7e52b44fa05c02e9169d41c2fbd92875acf1b8f6b758f07a00dfdf1abf"
+      },
+      "scope": "Exact saved scene/catalog/profile/Body/package identities; complete ordered shutter coverage; independent road-plane support and local-to-world pose composition; actual submitted bike transforms and normal-skin hand/pelvis bone-head readbacks; absolute joint/bike/main tracks. Static wheels, GPU skin/seat/shoe contact, traffic avoidance and two-wheel dynamics remain unverified. Image/art inspection is separate."
+    },
+    "maximum_intrinsics_error_px": 0.00019162181251886068,
+    "maximum_camera_origin_error_m": 6.717778469316368e-10,
+    "maximum_engine_sequence_time_difference_s": 0,
+    "moving_camera": true,
+    "maximum_camera_extrinsics_error": 8.867470725204551e-07,
+    "camera_precision": {
+      "origin_error_m": 6.717778469316368e-10,
+      "rotation_max_abs_error": 4.636254757883762e-08,
+      "rotation_max_abs_limit": 4.63636602573031e-08,
+      "rotation_unit_float32_ulps": 0.3889172375202179,
+      "native_path_nlerp_branch": 1.0,
+      "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+      "float_pi_model_max_abs_error": 4.765077221691172e-13,
+      "renderer_model_rounding_max_abs_limit": 7.283192543534995e-13,
+      "view_translation_consistency_error_m": 6.304836652759604e-10,
+      "view_translation_consistency_limit_m": 7.766354605558277e-10,
+      "translation_max_abs_error_m": 8.867470725204551e-07,
+      "translation_max_abs_limit_m": 8.891974851584343e-07,
+      "orthogonality_max_abs_error": 9.467981954003335e-13
+    },
+    "maximum_articulation_position_error_m": 0,
+    "maximum_articulation_orientation_error_rad": 0,
+    "maximum_articulation_attachment_error_m": 0,
+    "maximum_render_pose_vs_30hz_reference_error_m": 0,
+    "maximum_orientation_reference_error_rad": 0,
+    "maximum_fleet_render_pose_error_m": 0,
+    "maximum_fleet_render_orientation_error_rad": 0,
+    "frame_pixel_statistics": [
+      {
+        "mean": 145.58755425347223,
+        "std": 67.61765925785924,
+        "bytes": 1276247
+      },
+      {
+        "mean": 145.96996274594906,
+        "std": 67.40546890509724,
+        "bytes": 1254008
+      },
+      {
+        "mean": 146.16227466724538,
+        "std": 67.30671861277342,
+        "bytes": 1250000
+      },
+      {
+        "mean": 146.2429546440972,
+        "std": 67.26851336515934,
+        "bytes": 1248400
+      },
+      {
+        "mean": 146.27735279224538,
+        "std": 67.2574477246228,
+        "bytes": 1248980
+      },
+      {
+        "mean": 146.2967892795139,
+        "std": 67.2487439180615,
+        "bytes": 1249167
+      },
+      {
+        "mean": 146.3103443287037,
+        "std": 67.24073186296448,
+        "bytes": 1248989
+      },
+      {
+        "mean": 146.3202325665509,
+        "std": 67.23665213781187,
+        "bytes": 1248875
+      },
+      {
+        "mean": 146.33242947048612,
+        "std": 67.22901416293553,
+        "bytes": 1249053
+      },
+      {
+        "mean": 146.34124529803242,
+        "std": 67.2272680987742,
+        "bytes": 1248887
+      },
+      {
+        "mean": 146.34978515625,
+        "std": 67.22284088742762,
+        "bytes": 1249067
+      },
+      {
+        "mean": 146.36350079571758,
+        "std": 67.2112357894635,
+        "bytes": 1249034
+      },
+      {
+        "mean": 146.36831814236112,
+        "std": 67.21156775551789,
+        "bytes": 1248367
+      },
+      {
+        "mean": 146.37501772280092,
+        "std": 67.2088270905853,
+        "bytes": 1248482
+      },
+      {
+        "mean": 146.37968822337962,
+        "std": 67.20739104174294,
+        "bytes": 1248338
+      },
+      {
+        "mean": 146.38757269965276,
+        "std": 67.20437479519137,
+        "bytes": 1247761
+      },
+      {
+        "mean": 146.39727864583332,
+        "std": 67.19606937363737,
+        "bytes": 1248152
+      },
+      {
+        "mean": 146.4005465133102,
+        "std": 67.1919264136604,
+        "bytes": 1247857
+      },
+      {
+        "mean": 146.40537290219908,
+        "std": 67.18519814959141,
+        "bytes": 1248092
+      },
+      {
+        "mean": 146.40586263020833,
+        "std": 67.18353903799277,
+        "bytes": 1247442
+      },
+      {
+        "mean": 146.40565321180554,
+        "std": 67.18326628467666,
+        "bytes": 1247297
+      },
+      {
+        "mean": 146.40336046006945,
+        "std": 67.1828913389704,
+        "bytes": 1246925
+      },
+      {
+        "mean": 146.40322265625,
+        "std": 67.18347872140782,
+        "bytes": 1247339
+      },
+      {
+        "mean": 146.4033232060185,
+        "std": 67.18181963247135,
+        "bytes": 1247099
+      },
+      {
+        "mean": 146.40002567997686,
+        "std": 67.18453921178188,
+        "bytes": 1247200
+      },
+      {
+        "mean": 146.4023799189815,
+        "std": 67.18179757869146,
+        "bytes": 1246828
+      },
+      {
+        "mean": 146.40136863425926,
+        "std": 67.18039897234918,
+        "bytes": 1247241
+      },
+      {
+        "mean": 146.39846788194444,
+        "std": 67.18152503662272,
+        "bytes": 1246541
+      },
+      {
+        "mean": 146.39830982349537,
+        "std": 67.17788005393496,
+        "bytes": 1246575
+      },
+      {
+        "mean": 146.39738715277778,
+        "std": 67.17831832268332,
+        "bytes": 1246707
+      },
+      {
+        "mean": 146.40227466724536,
+        "std": 67.17282598018659,
+        "bytes": 1246522
+      },
+      {
+        "mean": 146.4057960792824,
+        "std": 67.169038506137,
+        "bytes": 1246980
+      },
+      {
+        "mean": 146.40957175925925,
+        "std": 67.16882666188906,
+        "bytes": 1246648
+      },
+      {
+        "mean": 146.41619900173612,
+        "std": 67.16611841598242,
+        "bytes": 1246981
+      },
+      {
+        "mean": 146.4208011429398,
+        "std": 67.16557651010343,
+        "bytes": 1246669
+      },
+      {
+        "mean": 146.42472945601853,
+        "std": 67.16461274042234,
+        "bytes": 1245745
+      },
+      {
+        "mean": 146.43473379629629,
+        "std": 67.16299360574531,
+        "bytes": 1245645
+      },
+      {
+        "mean": 146.44299696180556,
+        "std": 67.16224571725978,
+        "bytes": 1246333
+      },
+      {
+        "mean": 146.45341688368055,
+        "std": 67.15895999785582,
+        "bytes": 1246301
+      },
+      {
+        "mean": 146.46027379918982,
+        "std": 67.15855337001074,
+        "bytes": 1246140
+      },
+      {
+        "mean": 146.46370912905093,
+        "std": 67.15746231725839,
+        "bytes": 1245652
+      },
+      {
+        "mean": 146.46874819155093,
+        "std": 67.15678398248093,
+        "bytes": 1246020
+      },
+      {
+        "mean": 146.47532624421297,
+        "std": 67.15572185823545,
+        "bytes": 1246172
+      },
+      {
+        "mean": 146.47804108796296,
+        "std": 67.15849836178678,
+        "bytes": 1245831
+      },
+      {
+        "mean": 146.48168330439816,
+        "std": 67.15890875402212,
+        "bytes": 1245657
+      },
+      {
+        "mean": 146.48831235532407,
+        "std": 67.15592502658822,
+        "bytes": 1245386
+      },
+      {
+        "mean": 146.49404477719906,
+        "std": 67.15415306158229,
+        "bytes": 1245827
+      },
+      {
+        "mean": 146.49851671006945,
+        "std": 67.15182533162665,
+        "bytes": 1245649
+      }
+    ],
+    "adjacent_frame_mean_absolute_change": [
+      0.9052557146990741,
+      0.6591818576388889,
+      0.5257725694444444,
+      0.4744878472222222,
+      0.44913266782407407,
+      0.4362720630787037,
+      0.4255718315972222,
+      0.42209997106481484,
+      0.41845920138888887,
+      0.41397605613425925,
+      0.41072374131944445,
+      0.4020706741898148,
+      0.39794017650462965,
+      0.3930132378472222,
+      0.3896357783564815,
+      0.3866648582175926,
+      0.3824641927083333,
+      0.3807450810185185,
+      0.37587167245370373,
+      0.3740310329861111,
+      0.36802336516203704,
+      0.3685941116898148,
+      0.3623046875,
+      0.35762116608796296,
+      0.35384584780092593,
+      0.3521310763888889,
+      0.3492881944444444,
+      0.345302734375,
+      0.3446039496527778,
+      0.3423781105324074,
+      0.3385575810185185,
+      0.33535047743055557,
+      0.3298650896990741,
+      0.32722294560185183,
+      0.3258054832175926,
+      0.3225810185185185,
+      0.31838975694444444,
+      0.31337275752314814,
+      0.3085619212962963,
+      0.30717954282407406,
+      0.30310908564814815,
+      0.29873589409722223,
+      0.29722728587962965,
+      0.2946166087962963,
+      0.29154441550925925,
+      0.2895692274305556,
+      0.2850434027777778
+    ],
+    "tracks": {
+      "run": "Saved\\Runs\\20261017T235129_DD34F510",
+      "rows": 120,
+      "targets": 2,
+      "frames": 60,
+      "samples_per_target": 60,
+      "noise_sigma_measured_m": 0.9535573715389826,
+      "max_displacement_per_frame_m": 0.06685219820619204,
+      "sha256": "69ecde16c57410693a43b491bfcbb58de81e915348dd4e6b23a1182c268f8cdc",
+      "errors": [],
+      "passed": true
+    },
+    "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+  }
+}

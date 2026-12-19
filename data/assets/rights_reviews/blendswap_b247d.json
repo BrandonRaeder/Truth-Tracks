@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "asset": "Boeing 247 D",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/source.zip",
+    "sha256": "dd5f0806c27c0cdf39cb84c895143903c4b13dfb1717af27e2b01f918892ede6",
+    "bytes": 10834194
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/extracted/Boeing-247D/b247D.blend",
+    "archive_entry": "Boeing-247D/b247D.blend",
+    "bytes": 32939528,
+    "sha256": "91ffd73ba0270a87f853a220dca5a192280577d17ea26f3845e6dc83ff5fc670"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69994",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "fb878b9c4228d2fa15e6eb3df5abc99a334057214b38c1c402a02587e61b8add"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/extracted/Boeing-247D/Read-Me.txt",
+      "sha256": "c426faa99eeed56cc5ed6743927e2af0f72ae870202c9d15403f476cbf1321fc"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author meshes. Reviewed exterior atlas reads Boeing247/247D:2011 Emmanuel BARANGER. Other engine/cabin/instrument images omitted. No downloaded flight model or detailed instruments retained."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "axeA",
+    "axeD",
+    "axeG",
+    "cargo",
+    "centre",
+    "centre.001",
+    "cloison",
+    "cockpitD",
+    "creux",
+    "direction",
+    "fuselage",
+    "heliceD",
+    "heliceG",
+    "intcargo",
+    "intcockpitD",
+    "interior",
+    "intporte",
+    "inttour",
+    "inttourcockpitD",
+    "intverriereD",
+    "intvitres",
+    "moteursD",
+    "planchet",
+    "porte",
+    "portecabine",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "trousD",
+    "verriereD",
+    "vitres"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/legacy_migration_91ffd73ba0270a87f853/Textures/5cef98630b6ec19a314d.png",
+      "sha256": "5cef98630b6ec19a314dfa29b4587bd90c990f226c0e083e88a2690a3cfd8e96"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/legacy_migration_91ffd73ba0270a87f853/Textures/0e8ed0e9c6fd9ed62c34.png",
+      "sha256": "0e8ed0e9c6fd9ed62c34015ee37e8d69f85785511ff47b7134bde51ed48a826c",
+      "reason": "Original scalar PBR replaces this source image; review: Reviewed exterior atlas reads Boeing247/247D:2011 Emmanuel BARANGER. Other engine/cabin/instrument images omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

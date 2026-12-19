@@ -1,0 +1,34 @@
+{
+  "license": "MIT for original scoped additions only",
+  "license_receipt": {
+    "file": "Plugins/TruthAtmosphere/CLOUD_SAMPLING_LICENSE",
+    "sha256": "1e46149d007d76f3ffff607512e26b43db48a49114b782f9a9a315b247b5c211"
+  },
+  "stage": {
+    "file": "tmp/cumulus_sampling_v1/readiness.json",
+    "sha256": "4da8641fe85f66aa7fbc29ea240fafba7821ef2039a7eb638ba574d34e3a0018"
+  },
+  "integration_patch": {
+    "file": "tmp/cumulus_sampling_v1/integration.patch",
+    "sha256": "deb8e591208ca812475db198a672d080a0db1f1b44af3f780dc4db5e49119f36"
+  },
+  "files": [
+    {
+      "file": "Source/TruthTracks/TruthClouds.cpp",
+      "sha256": "6292092916874bbb03e60d4f1120108f883c8545e07f599e4e2ead2a3af426b4"
+    },
+    {
+      "file": "tools/run_dataset_export.py",
+      "sha256": "7784fa804b26689abd036fd4d1bcce556104195c33f19179e114df4e25bd32b9"
+    },
+    {
+      "file": "tools/cloud_replay.py",
+      "sha256": "6b3fcdd4df6f3f0d780cc0f225353c67bca501ad235732c90bdd24cf314281b1"
+    },
+    {
+      "file": "Plugins/TruthAtmosphere/Shaders/TruthCloudSamplingV1.ush",
+      "sha256": "c098a386852558c2b920b1436d67761b120b54c48f061aacdf2a90ec57249512"
+    }
+  ],
+  "excludes": "Preexisting source, Unreal Engine, third-party assets and geographic source data retain their existing terms."
+}

@@ -1,0 +1,183 @@
+{
+  "schema": "truthtracks_demo_v1",
+  "scope": "Demo specs for tools/run_demo_v1.py (TruthTracks v1.0 demo videos). Locations, camera points and layer choices are demo DATA; every generator they call is location-independent. ENU metres relative to the scene origin.",
+  "quality": {
+    "draft": {
+      "width": 960,
+      "height": 540,
+      "fps": 10,
+      "duration": 4.0,
+      "samples": 2,
+      "timeout": 2400,
+      "compose_args": [
+        "--hold",
+        "2"
+      ]
+    },
+    "final": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 20.0,
+      "samples": 8,
+      "timeout": 3600
+    }
+  },
+  "demos": {
+    "airport_eye": {
+      "title": "TruthTracks v1.0 | San Diego Intl (KSAN) | eye-level traffic camera | vehicles + aircraft",
+      "pov": "ground",
+      "scene": "newloc_sandiego_ksan_classes_v3_lanes_v1",
+      "utc": "2026-07-15T19:00:00Z",
+      "seed": 42,
+      "lane_traffic": true,
+      "crowd": "auto",
+      "camera": {
+        "rig": "static_look",
+        "position_enu": [
+          150,
+          -300
+        ],
+        "agl_m": 9.0,
+        "target_enu": [
+          170,
+          300
+        ],
+        "target_agl_m": 4.0,
+        "camera_model": "cctv_1_2_8in",
+        "focal_mm": 5.5
+      },
+      "airport_ops": {
+        "focus": [
+          230,
+          150
+        ],
+        "focus-radius": 450,
+        "landing-end": "27",
+        "landings": 1,
+        "departures": 1,
+        "taxi": 4,
+        "pushbacks": 1,
+        "parked": 8,
+        "helicopters": 2,
+        "overflights": 1,
+        "landing-at": 0.12,
+        "departure-at": 0.55
+      },
+      "export_args": {
+        "cloud-model": "v3",
+        "cloud-quality": "balanced",
+        "cloud-preset": "clear"
+      },
+      "compose_args": [
+        "--boxes3d"
+      ]
+    },
+    "airport_skysat": {
+      "title": "TruthTracks v1.0 | San Diego Intl (KSAN) | SkySat-class video (pan, 475 km) | ground vehicles + aircraft",
+      "pov": "satellite",
+      "scene": "newloc_sandiego_ksan_r795_classes_v3_lanes_v1",
+      "utc": "2026-07-15T19:00:00Z",
+      "seed": 42,
+      "lane_traffic": true,
+      "camera": {
+        "rig": "satellite_video_v1",
+        "focus_enu": [
+          100,
+          50
+        ],
+        "off_nadir": 15,
+        "look_azimuth": 100,
+        "proxy_focal_mm": 55
+      },
+      "airport_ops": {
+        "focus": [
+          100,
+          50
+        ],
+        "focus-radius": 900,
+        "landing-end": "27",
+        "landings": 1,
+        "departures": 1,
+        "taxi": 6,
+        "pushbacks": 1,
+        "parked": 12,
+        "helicopters": 2,
+        "overflights": 1
+      },
+      "export_args": {
+        "cloud-model": "v3",
+        "cloud-quality": "balanced",
+        "cloud-preset": "clear"
+      }
+    },
+    "urban_drone": {
+      "title": "TruthTracks v1.0 | Denver, CO downtown | drone (tele) | vehicles + pedestrians + birds",
+      "pov": "drone",
+      "scene": "ecology_denver_classes_v3_lanes_v1",
+      "utc": "2026-06-20T18:30:00Z",
+      "seed": 42,
+      "lane_traffic": true,
+      "crowd": "auto",
+      "wildlife": "auto",
+      "camera": {
+        "rig": "static_look",
+        "position_enu": [
+          155.0,
+          95.0
+        ],
+        "agl_m": 200.0,
+        "target_enu": [
+          155.0,
+          127.4
+        ],
+        "target_agl_m": 0.5,
+        "camera_model": "drone_tele_1_2in",
+        "focal_mm": 12.0,
+        "note": "hovering drone above a signalised junction (street canyon between towers)"
+      },
+      "export_args": {
+        "cloud-model": "v3",
+        "cloud-quality": "balanced",
+        "cloud-preset": "clear"
+      }
+    },
+    "rural_drone": {
+      "title": "TruthTracks v1.0 | Konza Prairie, KS | drone | livestock + wildlife",
+      "pov": "drone",
+      "scene": "demo_konza_classes_v3",
+      "utc": "2026-06-20T16:00:00Z",
+      "seed": 42,
+      "lane_traffic": false,
+      "wildlife": "auto",
+      "camera": {
+        "rig": "drone_orbit",
+        "focus_enu": [
+          -27.2,
+          -242.9
+        ],
+        "seed": 5,
+        "camera_model": "drone_4_3in",
+        "overrides": {
+          "agl_m": [
+            40,
+            60
+          ],
+          "radius_m": [
+            60,
+            90
+          ],
+          "speed_mps": [
+            4,
+            6
+          ]
+        }
+      },
+      "export_args": {
+        "cloud-model": "v3",
+        "cloud-quality": "balanced",
+        "cloud-preset": "clear"
+      }
+    }
+  }
+}

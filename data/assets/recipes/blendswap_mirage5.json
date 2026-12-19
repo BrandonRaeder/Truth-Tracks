@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Mirage5",
+  "title": "Dassault Mirage 5 (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/947ee3f882e64d9b910c/review.blend",
+    "sha256": "290f60e263873662aee28fc7034018042d3d5c1662cee29627f54b092aa2975e"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/947ee3f882e64d9b910c/source.blend",
+    "bytes": 6394432,
+    "archive_entry": "Dassault Mirage 5.blend",
+    "sha256": "947ee3f882e64d9b910c67d8b6eaeebbb17242d5974ac57bdc34dd9e7bb5746b"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/26708",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/legacy_jet_geometry_inspection.json",
+        "sha256": "aebc71be36c94050c19f52c7b0ee8cb501d513ed72b9c97d5daadc0102e0656c"
+      },
+      {
+        "file": "reports/legacy_jet_primary_references.json",
+        "sha256": "41b0b40ffe9fa5a6c1032a152dfb494ca16d9b6b9862f97a73dba7ba9b808442"
+      },
+      {
+        "file": "reports/jet_canopy_closure_fit.json",
+        "sha256": "de238d186670f2d830abfef8a3c2cfd2097c48419b9aed87d17758bf60fa4d91"
+      },
+      {
+        "file": "reports/jet_canopy_rim_inspection.json",
+        "sha256": "ba2aed7baf6e9873f413b6140b99e0a0dc535a7daf4e8a6ea540a67052ca72e5"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_mirage5.json",
+        "sha256": "17945ae266f3cad3be6ecca90b969f18f52b010b5dadfc16f32e236abd992b1d"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader-declared CC BY4.0. Selected plain mesh only; publisher bitmaps,scripts,detailed instruments and fonts omitted. Original creator identity and upstream title unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 8.22,
+      "length": 15.56
+    },
+    "dimension_reference_objects": [
+      "aileronD",
+      "aileronG",
+      "ailes",
+      "air",
+      "antennes",
+      "axeA",
+      "axeD",
+      "axeG",
+      "barre.001",
+      "canope",
+      "Cylinder.002",
+      "direction",
+      "elevonD",
+      "elevonG",
+      "entrees",
+      "fuselage",
+      "porteA1",
+      "porteA2",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2",
+      "queue",
+      "roueA",
+      "roueD",
+      "roueG",
+      "spoilerDB",
+      "spoilerDH",
+      "spoilerGB",
+      "spoilerGH",
+      "tmp0",
+      "trous",
+      "trousailes",
+      "tuyere01",
+      "tuyere01.001",
+      "tuyere01.002",
+      "tuyere01.003",
+      "tuyere01.004",
+      "tuyere01.005",
+      "tuyere01.006",
+      "tuyere01.007",
+      "tuyere01.008",
+      "tuyere01.009",
+      "tuyere01.010",
+      "tuyere01.011",
+      "tuyere01.012",
+      "tuyere01.013",
+      "tuyere01.014",
+      "tuyere01.015",
+      "tuyere02",
+      "tuyere02.001",
+      "tuyere02.002",
+      "tuyere02.003",
+      "tuyere02.004",
+      "tuyere02.005",
+      "tuyere02.006",
+      "tuyere02.007",
+      "tuyere02.008",
+      "tuyere02.009",
+      "tuyere02.010",
+      "tuyere02.011",
+      "tuyere02.012",
+      "tuyere02.013",
+      "tuyere02.014",
+      "tuyere02.015",
+      "verriere"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-5/ ; Published maker family length/span; source exact variant/serial unverified."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 8.22,
+    "basis": "Reference subset contains reviewed full main-wing lateral extrema. Span is geometrically bound; area/mass/derivatives remain explicit scenario assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "air",
+        "antennes",
+        "axeA",
+        "axeD",
+        "axeG",
+        "barre.001",
+        "canope",
+        "Cylinder.002",
+        "direction",
+        "elevonD",
+        "elevonG",
+        "entrees",
+        "fuselage",
+        "porteA1",
+        "porteA2",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "queue",
+        "roueA",
+        "roueD",
+        "roueG",
+        "spoilerDB",
+        "spoilerDH",
+        "spoilerGB",
+        "spoilerGH",
+        "tmp0",
+        "trous",
+        "trousailes",
+        "tuyere01",
+        "tuyere01.001",
+        "tuyere01.002",
+        "tuyere01.003",
+        "tuyere01.004",
+        "tuyere01.005",
+        "tuyere01.006",
+        "tuyere01.007",
+        "tuyere01.008",
+        "tuyere01.009",
+        "tuyere01.010",
+        "tuyere01.011",
+        "tuyere01.012",
+        "tuyere01.013",
+        "tuyere01.014",
+        "tuyere01.015",
+        "tuyere02",
+        "tuyere02.001",
+        "tuyere02.002",
+        "tuyere02.003",
+        "tuyere02.004",
+        "tuyere02.005",
+        "tuyere02.006",
+        "tuyere02.007",
+        "tuyere02.008",
+        "tuyere02.009",
+        "tuyere02.010",
+        "tuyere02.011",
+        "tuyere02.012",
+        "tuyere02.013",
+        "tuyere02.014",
+        "tuyere02.015",
+        "verriere"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.7,
+        0.73,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Plain fixed-gear-down inspection exterior with canopy closed where applicable. Internal jet fans remain static; no gear,control-surface,cockpit or combat-system operation.",
+  "changes": [
+    "All source images/scripts and detailed instruments omitted; original scalar PBR finishes retained. Uniform SI normalization; closed-shell winding/source-sheet sidedness handled by shared preparer.",
+    "Explicit rigid canopy closure from matching source cockpit/frame boundaries where present; no mesh stretching or geometry simplification."
+  ],
+  "quality": {
+    "use_scope": "distant_view_inspection_approximation",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "fixed_gear_down": true,
+    "primary_dimensions": [
+      "width",
+      "length"
+    ],
+    "length_height_unverified": false
+  },
+  "source_poses": [
+    {
+      "objects": [
+        "canope",
+        "verriere"
+      ],
+      "pivot_source": [
+        0,
+        0,
+        0
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": -55.0,
+      "translation_source": [
+        -0.4489149461035993,
+        1.272372616624222e-08,
+        1.7630111986661436
+      ],
+      "basis": "Archived opening angle plus centroid translation aligns the explicitly selected canopy outer boundary with its matching fuselage cockpit rim to less than0.00001source units. Fixed rigid closure; manufacturer hinge not identified."
+    }
+  ]
+}

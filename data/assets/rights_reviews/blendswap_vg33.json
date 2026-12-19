@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "asset": "Arsenal VG 33",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/source.zip",
+    "sha256": "d607d371d2f129494738cb8c7bb6e3bd068d60fcfde1f528f5bd7d035818ea60",
+    "bytes": 1790876
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/extracted/Arsenal-VG33/vg33.blend",
+    "bytes": 3093936,
+    "archive_entry": "Arsenal-VG33/vg33.blend",
+    "sha256": "9f76d576b5464eac365717cd9a24d57fcba1153339b9feedc3d337e58b45eb6c"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/67625",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/extracted/Arsenal-VG33/Read-Me.txt",
+      "sha256": "98b194ae945b6e25847a45cbc97b98b407dd78b875fc67790d9ebb379b7ed713"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "66a056344abfa6fb682cea01747cf82ef9b6ce9cfb4cc515420f479ded35d144"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent named-author archive grant for selected exterior/basic interior meshes. No source paint, instrument meshes or downloaded flight-model code retained."
+  ],
+  "selected_objects": [
+    "aile",
+    "aile2",
+    "aileronD",
+    "aileronG",
+    "air",
+    "air2",
+    "armes",
+    "axeDA",
+    "axeDB",
+    "axeGA",
+    "axeGB",
+    "bol",
+    "derive",
+    "direction",
+    "echappement",
+    "fuselage",
+    "helice",
+    "interieur",
+    "inttourverriere",
+    "inttourvitre",
+    "intverriere",
+    "intvitres",
+    "patte",
+    "pito",
+    "porteD",
+    "porteG",
+    "profondeur",
+    "roueD",
+    "roueG",
+    "tour",
+    "tourverriere",
+    "tourvitre",
+    "trous",
+    "verriere",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/legacy_migration_9f76d576b5464eac3657/Textures/5daf3ea1b9342e4e9193.png",
+      "sha256": "5daf3ea1b9342e4e919336f6b39d1b0f8a089522770ac95ef7a5152200d445f8",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior atlas bears Emmanuel BARANGER/HAYVEL2008 credit. Omit all source images because separate contributor permission is not established."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/legacy_migration_9f76d576b5464eac3657/Textures/ae1113b0dbbffe198603.png",
+      "sha256": "ae1113b0dbbffe198603e2dff374de1c1da7aa899a195c09e5cf4ca7293a8f24",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior atlas bears Emmanuel BARANGER/HAYVEL2008 credit. Omit all source images because separate contributor permission is not established."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

@@ -1,0 +1,55 @@
+{
+  "prefix": "jaguar_canopy",
+  "inspection": "reports/jaguar_canopy_restoration_geometry.json",
+  "references": "reports/jaguar_canopy_primary_references.json",
+  "models": [
+    {
+      "id": "Jaguar",
+      "rpm": 0,
+      "paint": [
+        0.2,
+        0.23,
+        0.25
+      ],
+      "paint_metallic": 0.08,
+      "prior": {
+        "mass": 10000,
+        "area": 24.18,
+        "speed": 170,
+        "envelope": [
+          130,
+          220
+        ],
+        "propulsion": "jet_thrust_prior",
+        "thrust": 45000,
+        "zero_lift_drag_coefficient": 0.027
+      },
+      "inspection_views": [
+        "front",
+        "rear",
+        "underside"
+      ],
+      "configuration": "Custom fixed closed canopy/frame restoration; source landing gear remains down. Small controls and internal fans remain static. Exact named variant and manufacturer handling unverified.",
+      "changes": [
+        "Original raised canopy replaced by a measured bounded frame/glass adaptation to the cockpit contour. Thirty glass edge vertices inserted with linear source UV interpolation;46 other meshes are exact.",
+        "Independent unbranded dark-gray scalar finish replaces neutral review paint. No source bitmap, insignia or instrument image is admitted.",
+        "Museum GR1 span/length anchor only. All aerodynamic, mass, inertia, engine density-lapse and control parameters remain unmeasured bounded-cruise priors.",
+        "The museum static-thrust rating has no dry/afterburner qualifier. Maximum45000N for this generic cruise profile is a separate unmeasured dry-thrust assumption, not a calibrated inference from that rating."
+      ]
+    }
+  ],
+  "additional_evidence": [
+    "tools/fit_jaguar_canopy_restoration.py",
+    "tools/author_jaguar_canopy_restoration_blender.py",
+    "reports/jaguar_canopy_restoration_fit.json",
+    "reports/jaguar_canopy_restoration_authoring.json",
+    "reports/held_configuration_batch_inspection.json",
+    "reports/jaguar_canopy_source_visual_review.json",
+    "Saved/References/held_configuration_batch/raf_age_of_uncertainty.pdf",
+    "Saved/References/held_configuration_batch/jaguar_reference_panel.png"
+  ],
+  "limitations": [
+    "No exact-variant, manufacturer canopy, takeoff/landing, supersonic or combat handling acceptance.",
+    "Source gear remains down; restore only bounded subsonic cruise and independently checked sensor replay."
+  ]
+}

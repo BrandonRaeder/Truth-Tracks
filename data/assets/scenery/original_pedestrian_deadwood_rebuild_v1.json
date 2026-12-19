@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "stage_only": true,
+  "scope": "Original recognized-deadwood rebuild helper and narrow finalizer hook only. Existing generator, assets, terrain, masks and native checks unchanged.",
+  "license_file": {
+    "file": "tmp/pedestrian_deadwood_v1/snapshots/tools/PEDESTRIAN_DEADWOOD_REBUILD_LICENSE",
+    "sha256": "ebff0ca160741ac1d05d0374b2512b5329ba5e0c68b18cce25de4532589f5f77",
+    "bytes": 1633
+  },
+  "files": [
+    {
+      "file": "tools/pedestrian_deadwood_rebuild.py",
+      "snapshot": "tmp/pedestrian_deadwood_v1/snapshots/tools/pedestrian_deadwood_rebuild.py",
+      "sha256": "ef419e92fd000683233009747008e7b2f88a7a7351d343b85ef636d0fb756f60",
+      "bytes": 5134,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "tools/prepare_pedestrian_scene.py",
+      "snapshot": "tmp/pedestrian_deadwood_v1/snapshots/tools/prepare_pedestrian_scene.py",
+      "sha256": "25a6047a227ab3c4282ee71e2f6ac371a8abfc10dc1423fbd3360f5b101bc7e5",
+      "bytes": 11783,
+      "new": false,
+      "base_sha256": "4f8acfac55e5dd07c4d903e05c5ee056ef95463c3b188544f960024b0a63e6c1"
+    },
+    {
+      "file": "tools/PEDESTRIAN_DEADWOOD_REBUILD_LICENSE",
+      "snapshot": "tmp/pedestrian_deadwood_v1/snapshots/tools/PEDESTRIAN_DEADWOOD_REBUILD_LICENSE",
+      "sha256": "ebff0ca160741ac1d05d0374b2512b5329ba5e0c68b18cce25de4532589f5f77",
+      "bytes": 1633,
+      "new": true,
+      "base_sha256": null
+    }
+  ],
+  "historical_grants": [
+    "Source/TruthTracks/PEDESTRIAN_SURFACE_LICENSE",
+    "Source/TruthTracks/NATIVE_FOOTWAY_LICENSE",
+    "tools/PEDESTRIAN_SHRUB_PRESERVATION_LICENSE"
+  ],
+  "unchanged_generator": {
+    "file": "tools/prepare_deadwood.py",
+    "sha256": "489fcc2be01959372130c6b75c0219c1e35a59fb58f41bef6a7b5a523b20b849",
+    "bytes": 9035
+  },
+  "unchanged_asset_catalog": {
+    "file": "data/assets/deadwood_catalog.json",
+    "sha256": "2c9e79efa8eac8bf953ed4975288abcbf596cea274cd83ed42d9a0a60fd8c420",
+    "bytes": 4907
+  },
+  "asset_rights": "Existing catalog receipts identify dead_tree_trunk and dead_tree_trunk_02 CC0 log assets; preserve their exact existing source/asset grants, not a new relicensing claim."
+}

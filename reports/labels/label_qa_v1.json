@@ -1,0 +1,922 @@
+{
+  "format": "label_qa_v1",
+  "cases": {
+    "denver_snow_weather": {
+      "run": "Saved\\Runs\\20261019T122730_26DEF0A3",
+      "frames": 6,
+      "instances": 135,
+      "checks": {
+        "coverage": {
+          "passed": true,
+          "max_unlabeled_fraction": 2e-06,
+          "max_unclassified_fraction": 0.0,
+          "stencil_non_integer_pixels": 0,
+          "unclassified_component_kinds": {},
+          "components_per_class": {
+            "terrain": 1312,
+            "building_context": 83,
+            "tree": 20,
+            "grass": 276,
+            "street_light": 4,
+            "road": 751,
+            "road_marking": 350,
+            "sidewalk": 885,
+            "kerb": 462,
+            "signal_pole": 2,
+            "traffic_light": 951,
+            "manhole_grate": 4,
+            "sign_post": 1,
+            "traffic_sign": 3,
+            "street_name_sign": 1,
+            "tactile_paving": 1,
+            "postbox": 1,
+            "bus_shelter": 1,
+            "trash_bin": 1,
+            "fire_hydrant": 1,
+            "parking_meter": 1,
+            "bollard": 1,
+            "bike_rack": 1,
+            "bicycle": 1,
+            "vending_box": 1,
+            "utility_cabinet": 2,
+            "utility_pole": 2,
+            "shop_sign": 2,
+            "overhead_wire": 1,
+            "building": 528,
+            "sky_dome": 1,
+            "car": 1356,
+            "truck": 137,
+            "van": 202,
+            "bus": 44,
+            "precipitation": 1,
+            "snow_cover": 571
+          },
+          "thing_pixels_without_instance_max": 0.0,
+          "thing_pixels_without_instance_by_class": {}
+        },
+        "stability": {
+          "passed": "True",
+          "class_changes": 0,
+          "track_changes": 0,
+          "dynamic_instance_pairs": 5,
+          "warped_mask_agreement_median": 1.0,
+          "warped_mask_agreement_p10": 1.0
+        },
+        "boxes": {
+          "passed": "True",
+          "amodal_contains_modal": 1.0,
+          "checked": 102,
+          "pixels_inside_3d_box_median": 1.0,
+          "pixels_inside_3d_box_p10": 1.0
+        },
+        "classes": {
+          "passed": true,
+          "animal_instances": 0,
+          "animal_instances_with_track": 0,
+          "lane_vehicle_instances": 6,
+          "vehicle_class_matches": 6,
+          "vehicle_class_mismatches": [],
+          "person_instances": 0,
+          "person_instances_with_track": 0,
+          "scene_street_furniture_items": {
+            "tree_grate": 5,
+            "sign_post": 216,
+            "sign": 156,
+            "street_name": 60,
+            "tactile": 642,
+            "postbox": 2,
+            "bus_stop_sign_post": 40,
+            "bus_stop_sign": 40,
+            "shelter": 3,
+            "bin": 38,
+            "hydrant": 138,
+            "parking_meter": 52,
+            "bollard": 3,
+            "bike_rack": 148,
+            "bicycle": 91,
+            "newsbox": 2,
+            "cabinet": 36,
+            "drain_grate": 342,
+            "utility_lid": 392,
+            "utility_pole": 4,
+            "fascia": 1832,
+            "blade_sign": 53
+          },
+          "static_pieces_per_class": {
+            "fire_hydrant": 138,
+            "trash_bin": 38,
+            "bollard": 3,
+            "traffic_sign": 196,
+            "sign_post": 256,
+            "street_name_sign": 60,
+            "shop_sign": 1885,
+            "bike_rack": 148,
+            "bicycle": 91,
+            "parking_meter": 52,
+            "postbox": 2,
+            "utility_cabinet": 36,
+            "bus_shelter": 3,
+            "manhole_grate": 739,
+            "tactile_paving": 642,
+            "street_light": 1816,
+            "traffic_light": 1580,
+            "signal_pole": 178
+          }
+        },
+        "geometry": {
+          "passed": true,
+          "invalid_depth_pixels": 0,
+          "non_unit_normal_fraction_max": 2e-05,
+          "front_facing_fraction_min": 0.99886
+        },
+        "motion": {
+          "passed": true,
+          "static_flow_max_error_px": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "box_displacement_vs_tracks": {
+            "car": {
+              "instances": 20,
+              "median_m": 0.0001,
+              "max_m": 0.0063
+            },
+            "van": {
+              "instances": 5,
+              "median_m": 0.0001,
+              "max_m": 0.0002
+            },
+            "truck": {
+              "instances": 5,
+              "median_m": 0.0016,
+              "max_m": 0.0018
+            }
+          },
+          "instance_flow_vs_box_motion_max_px": {
+            "bicycle": 0.0
+          },
+          "gpu_velocity_static_agreement_x_y": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "gpu_velocity_vs_rigid_instance_median_px": {
+            "bicycle": {
+              "instances": 10,
+              "median": 0.0,
+              "p90": 0.0
+            }
+          },
+          "note": "flow_px is analytic (camera reprojection of depth; rigid box motion for moving instances); the GPU velocity layer (gpu_flow_px: per-vertex VAT/instance/WPO motion) must agree with it on static pixels (<1 px) and per moving instance (median)"
+        },
+        "masks": {
+          "format": "truthtracks_labels_v1_1",
+          "glass": {
+            "passed": true,
+            "pixels": 316182,
+            "owner_pixels": 316182,
+            "pixels_by_kind": {
+              "facade": 316174,
+              "vehicle": 8,
+              "other": 0
+            },
+            "non_owner_pixels": 0,
+            "behind_in_front_pixels": 0,
+            "stray_tolerance_px": 3161.8,
+            "components": 318,
+            "slots": 318,
+            "nanite_fallback_components": 2,
+            "vehicles_checked": 0,
+            "vehicles_with_window_glass": null,
+            "vehicle_glass_fraction_median": null
+          },
+          "surface": {
+            "passed": true,
+            "surface_layer": true,
+            "scenario": {
+              "wet": 0.35,
+              "puddles": 0,
+              "snow": 0.958,
+              "slush": 0.567,
+              "snowfall": 0.9
+            },
+            "expected": {
+              "wet": true,
+              "puddle": false,
+              "snow_cover": true,
+              "slush": true
+            },
+            "present": {
+              "wet": true,
+              "puddle": false,
+              "snow_cover": true,
+              "slush": true
+            },
+            "mean_per_frame": {
+              "wet": [
+                0.09131,
+                0.09131,
+                0.09131,
+                0.09131,
+                0.09131,
+                0.09131
+              ],
+              "puddle": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "snow_cover": [
+                0.37819,
+                0.37819,
+                0.37818,
+                0.37819,
+                0.37819,
+                0.37818
+              ],
+              "slush": [
+                0.10552,
+                0.10551,
+                0.10552,
+                0.10552,
+                0.10552,
+                0.10551
+              ]
+            },
+            "values_in_unit_range": true,
+            "nonzero_on_sky_people_glass": 0,
+            "rgb_contrast_median": {},
+            "note": "rgb_contrast: linear-luminance median of mask > 0.7 minus mask < 0.05 on ground classes (snow brighter, puddles darker), per frame"
+          },
+          "precipitation": {
+            "passed": true,
+            "expected": true,
+            "mean_per_frame": [
+              0.000408,
+              0.000226,
+              0.000305,
+              0.000195,
+              0.000227,
+              0.000204
+            ],
+            "triangles": 192000,
+            "rgb_local_contrast_median": null,
+            "note": "rgb_local_contrast: |luminance - 7 px median| on opacity > 0.5 minus on opacity < 0.01"
+          },
+          "passed": true
+        }
+      },
+      "passed": true,
+      "visualisations": [
+        "reports\\screenshots\\progress\\labels_denver_snow_weather_000000.png",
+        "reports\\screenshots\\progress\\labels_denver_snow_weather_000003.png",
+        "reports\\screenshots\\progress\\labels_denver_snow_weather_000005.png",
+        "reports\\screenshots\\progress\\labels_masks_denver_snow_weather_000000.png",
+        "reports\\screenshots\\progress\\labels_masks_denver_snow_weather_000003.png",
+        "reports\\screenshots\\progress\\labels_masks_denver_snow_weather_000005.png"
+      ],
+      "summary": {
+        "frames": 6,
+        "instances": 135,
+        "format": "truthtracks_labels_v1_1"
+      }
+    },
+    "denver_crowd_traffic": {
+      "run": "Saved\\Runs\\20261019T122952_26DE0AF1",
+      "frames": 10,
+      "instances": 172,
+      "checks": {
+        "coverage": {
+          "passed": true,
+          "max_unlabeled_fraction": 0.0,
+          "max_unclassified_fraction": 0.0,
+          "stencil_non_integer_pixels": 0,
+          "unclassified_component_kinds": {},
+          "components_per_class": {
+            "terrain": 1312,
+            "building_context": 83,
+            "tree": 20,
+            "grass": 1371,
+            "street_light": 4,
+            "road": 751,
+            "road_marking": 350,
+            "sidewalk": 885,
+            "kerb": 462,
+            "signal_pole": 2,
+            "traffic_light": 951,
+            "manhole_grate": 4,
+            "sign_post": 1,
+            "traffic_sign": 3,
+            "street_name_sign": 1,
+            "tactile_paving": 1,
+            "postbox": 1,
+            "bus_shelter": 1,
+            "trash_bin": 1,
+            "fire_hydrant": 1,
+            "parking_meter": 1,
+            "bollard": 1,
+            "bike_rack": 1,
+            "bicycle": 5,
+            "vending_box": 1,
+            "utility_cabinet": 2,
+            "utility_pole": 2,
+            "shop_sign": 2,
+            "overhead_wire": 1,
+            "building": 528,
+            "sky_dome": 1,
+            "person": 24,
+            "cafe_furniture": 2,
+            "bench": 1,
+            "car": 1303,
+            "truck": 130,
+            "van": 195,
+            "bus": 44
+          },
+          "thing_pixels_without_instance_max": 0.0,
+          "thing_pixels_without_instance_by_class": {}
+        },
+        "stability": {
+          "passed": "True",
+          "class_changes": 0,
+          "track_changes": 0,
+          "dynamic_instance_pairs": 172,
+          "warped_mask_agreement_median": 0.8955,
+          "warped_mask_agreement_p10": 0.4487
+        },
+        "boxes": {
+          "passed": "True",
+          "amodal_contains_modal": 1.0,
+          "checked": 368,
+          "pixels_inside_3d_box_median": 1.0,
+          "pixels_inside_3d_box_p10": 1.0
+        },
+        "classes": {
+          "passed": true,
+          "animal_instances": 0,
+          "animal_instances_with_track": 0,
+          "lane_vehicle_instances": 12,
+          "vehicle_class_matches": 12,
+          "vehicle_class_mismatches": [],
+          "person_instances": 46,
+          "person_instances_with_track": 46,
+          "scene_street_furniture_items": {
+            "tree_grate": 5,
+            "sign_post": 216,
+            "sign": 156,
+            "street_name": 60,
+            "tactile": 642,
+            "postbox": 2,
+            "bus_stop_sign_post": 40,
+            "bus_stop_sign": 40,
+            "shelter": 3,
+            "bin": 38,
+            "hydrant": 138,
+            "parking_meter": 52,
+            "bollard": 3,
+            "bike_rack": 148,
+            "bicycle": 91,
+            "newsbox": 2,
+            "cabinet": 36,
+            "drain_grate": 342,
+            "utility_lid": 392,
+            "utility_pole": 4,
+            "fascia": 1832,
+            "blade_sign": 53
+          },
+          "static_pieces_per_class": {
+            "fire_hydrant": 138,
+            "trash_bin": 38,
+            "bollard": 3,
+            "traffic_sign": 196,
+            "sign_post": 256,
+            "street_name_sign": 60,
+            "shop_sign": 1885,
+            "bike_rack": 148,
+            "bicycle": 91,
+            "parking_meter": 52,
+            "postbox": 2,
+            "utility_cabinet": 36,
+            "bus_shelter": 3,
+            "manhole_grate": 739,
+            "tactile_paving": 642,
+            "street_light": 1816,
+            "traffic_light": 1580,
+            "signal_pole": 178
+          }
+        },
+        "geometry": {
+          "passed": true,
+          "invalid_depth_pixels": 0,
+          "non_unit_normal_fraction_max": 0.00015,
+          "front_facing_fraction_min": 0.99206
+        },
+        "motion": {
+          "passed": true,
+          "static_flow_max_error_px": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "box_displacement_vs_tracks": {
+            "person": {
+              "instances": 311,
+              "median_m": 0.0001,
+              "max_m": 0.2399
+            },
+            "car": {
+              "instances": 51,
+              "median_m": 0.0001,
+              "max_m": 0.002
+            },
+            "van": {
+              "instances": 6,
+              "median_m": 0.0,
+              "max_m": 0.0
+            },
+            "truck": {
+              "instances": 3,
+              "median_m": 0.0,
+              "max_m": 0.0
+            },
+            "bus": {
+              "instances": 2,
+              "median_m": 0.0034,
+              "max_m": 0.0051
+            }
+          },
+          "instance_flow_vs_box_motion_max_px": {
+            "person": 13.1889,
+            "car": 0.742,
+            "van": 0.0,
+            "truck": 0.0,
+            "bus": 1.0777
+          },
+          "gpu_velocity_static_agreement_x_y": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "gpu_velocity_vs_rigid_instance_median_px": {
+            "person": {
+              "instances": 181,
+              "median": 0.0,
+              "p90": 0.0
+            },
+            "car": {
+              "instances": 48,
+              "median": 0.003,
+              "p90": 0.003
+            },
+            "van": {
+              "instances": 6,
+              "median": 0.0,
+              "p90": 0.0
+            },
+            "truck": {
+              "instances": 1,
+              "median": 0.0,
+              "p90": 0.0
+            },
+            "bus": {
+              "instances": 2,
+              "median": 0.004,
+              "p90": 0.004
+            }
+          },
+          "note": "flow_px is analytic (camera reprojection of depth; rigid box motion for moving instances); the GPU velocity layer (gpu_flow_px: per-vertex VAT/instance/WPO motion) must agree with it on static pixels (<1 px) and per moving instance (median)"
+        },
+        "masks": {
+          "format": "truthtracks_labels_v1_1",
+          "glass": {
+            "passed": true,
+            "pixels": 66156,
+            "owner_pixels": 66156,
+            "pixels_by_kind": {
+              "facade": 52399,
+              "vehicle": 13757,
+              "other": 0
+            },
+            "non_owner_pixels": 0,
+            "behind_in_front_pixels": 0,
+            "stray_tolerance_px": 661.6,
+            "components": 318,
+            "slots": 318,
+            "nanite_fallback_components": 2,
+            "vehicles_checked": 41,
+            "vehicles_with_window_glass": 0.6829268292682927,
+            "vehicle_glass_fraction_median": 0.086
+          },
+          "surface": {
+            "passed": true,
+            "surface_layer": false,
+            "scenario": {
+              "wet": null,
+              "puddles": null,
+              "snow": null,
+              "slush": null,
+              "snowfall": null
+            },
+            "expected": {
+              "wet": false,
+              "puddle": false,
+              "snow_cover": false,
+              "slush": false
+            },
+            "present": {
+              "wet": false,
+              "puddle": false,
+              "snow_cover": false,
+              "slush": false
+            },
+            "mean_per_frame": {
+              "wet": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "puddle": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "snow_cover": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "slush": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "values_in_unit_range": true,
+            "nonzero_on_sky_people_glass": 0,
+            "rgb_contrast_median": {},
+            "note": "rgb_contrast: linear-luminance median of mask > 0.7 minus mask < 0.05 on ground classes (snow brighter, puddles darker), per frame"
+          },
+          "precipitation": {
+            "passed": true,
+            "expected": false,
+            "mean_per_frame": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "triangles": 0,
+            "rgb_local_contrast_median": null,
+            "note": "rgb_local_contrast: |luminance - 7 px median| on opacity > 0.5 minus on opacity < 0.01"
+          },
+          "passed": true
+        }
+      },
+      "passed": true,
+      "visualisations": [
+        "reports\\screenshots\\progress\\labels_denver_crowd_traffic_000000.png",
+        "reports\\screenshots\\progress\\labels_denver_crowd_traffic_000005.png",
+        "reports\\screenshots\\progress\\labels_denver_crowd_traffic_000009.png",
+        "reports\\screenshots\\progress\\labels_masks_denver_crowd_traffic_000000.png",
+        "reports\\screenshots\\progress\\labels_masks_denver_crowd_traffic_000005.png",
+        "reports\\screenshots\\progress\\labels_masks_denver_crowd_traffic_000009.png"
+      ],
+      "summary": {
+        "frames": 10,
+        "instances": 172,
+        "format": "truthtracks_labels_v1_1"
+      }
+    },
+    "yellowknife_snow": {
+      "export": {
+        "passed": true,
+        "labels_passed": true,
+        "runs": [
+          "Saved\\Runs\\20261020T110114_CD4A5B2F"
+        ],
+        "log": "Saved\\Logs\\dataset_newloc_yellowknife_classes_v3_20261020T110048_350076.log",
+        "render_integrity_passed": true,
+        "render_resource_warnings": [],
+        "render_material_warnings": []
+      },
+      "run": "Saved\\Runs\\20261020T110114_CD4A5B2F",
+      "frames": 3,
+      "instances": 376,
+      "checks": {
+        "coverage": {
+          "passed": true,
+          "max_unlabeled_fraction": 1e-05,
+          "max_unclassified_fraction": 0.0,
+          "stencil_non_integer_pixels": 0,
+          "unclassified_component_kinds": {
+            "ProceduralMeshComponent  /Game/Maps/TruthTracks.TruthTracks:PersistentLevel.TruthSimulation_0.MID_M_TruthSurface_4|/Game/Materials/M_TruthSurface.M_TruthSurface|": 192
+          },
+          "components_per_class": {
+            "terrain": 2556,
+            "building_context": 176,
+            "tree": 40,
+            "shrub": 8,
+            "deadwood": 1,
+            "rock": 5,
+            "crop": 3,
+            "grass": 894,
+            "street_light": 5,
+            "utility_pole": 3,
+            "overhead_wire": 1,
+            "road": 243,
+            "sidewalk": 241,
+            "unclassified": 192,
+            "kerb": 211,
+            "path": 24,
+            "fence_wall": 7,
+            "bench": 1,
+            "traffic_sign": 1,
+            "sign_post": 1,
+            "street_furniture_other": 1,
+            "guard_rail": 2,
+            "building": 534,
+            "greenhouse": 1,
+            "road_marking": 1,
+            "car": 71,
+            "industrial_equipment": 3,
+            "shipping_container": 1,
+            "storage_tank": 2,
+            "sky_dome": 1,
+            "precipitation": 1,
+            "snow_cover": 734
+          },
+          "thing_pixels_without_instance_max": 0.0,
+          "thing_pixels_without_instance_by_class": {}
+        },
+        "stability": {
+          "passed": true,
+          "class_changes": 0,
+          "track_changes": 0,
+          "dynamic_instance_pairs": 0,
+          "warped_mask_agreement_median": null,
+          "warped_mask_agreement_p10": null
+        },
+        "boxes": {
+          "passed": "True",
+          "amodal_contains_modal": 1.0,
+          "checked": 159,
+          "pixels_inside_3d_box_median": 1.0,
+          "pixels_inside_3d_box_p10": 1.0
+        },
+        "classes": {
+          "passed": true,
+          "animal_instances": 0,
+          "animal_instances_with_track": 0,
+          "lane_vehicle_instances": 0,
+          "vehicle_class_matches": 0,
+          "vehicle_class_mismatches": [],
+          "person_instances": 0,
+          "person_instances_with_track": 0,
+          "scene_street_furniture_items": {},
+          "static_pieces_per_class": {
+            "fire_hydrant": 0,
+            "trash_bin": 0,
+            "bollard": 0,
+            "traffic_sign": 3,
+            "sign_post": 6,
+            "street_name_sign": 0,
+            "shop_sign": 0,
+            "bike_rack": 0,
+            "bicycle": 0,
+            "parking_meter": 0,
+            "postbox": 0,
+            "utility_cabinet": 0,
+            "bus_shelter": 0,
+            "manhole_grate": 0,
+            "tactile_paving": 0,
+            "street_light": 763,
+            "traffic_light": 0,
+            "signal_pole": 0
+          }
+        },
+        "geometry": {
+          "passed": true,
+          "invalid_depth_pixels": 0,
+          "non_unit_normal_fraction_max": 0.0,
+          "front_facing_fraction_min": 0.99508
+        },
+        "motion": {
+          "passed": true,
+          "static_flow_max_error_px": [
+            0.0,
+            0.0
+          ],
+          "box_displacement_vs_tracks": {},
+          "instance_flow_vs_box_motion_max_px": {},
+          "gpu_velocity_static_agreement_x_y": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "gpu_velocity_vs_rigid_instance_median_px": {},
+          "note": "flow_px is analytic (camera reprojection of depth; rigid box motion for moving instances); the GPU velocity layer (gpu_flow_px: per-vertex VAT/instance/WPO motion) must agree with it on static pixels (<1 px) and per moving instance (median)"
+        },
+        "masks": {
+          "format": "truthtracks_labels_v1_1",
+          "glass": {
+            "passed": true,
+            "pixels": 20,
+            "owner_pixels": 0,
+            "pixels_by_kind": {
+              "facade": 0,
+              "vehicle": 0,
+              "other": 20
+            },
+            "non_owner_pixels": 20,
+            "behind_in_front_pixels": 0,
+            "stray_tolerance_px": 192,
+            "components": 48,
+            "slots": 48,
+            "nanite_fallback_components": 2,
+            "vehicles_checked": 0,
+            "vehicles_with_window_glass": null,
+            "vehicle_glass_fraction_median": null
+          },
+          "surface": {
+            "passed": true,
+            "surface_layer": true,
+            "scenario": {
+              "wet": 0.35,
+              "puddles": 0,
+              "snow": 0.988,
+              "slush": 0.379,
+              "snowfall": 0.9
+            },
+            "expected": {
+              "wet": true,
+              "puddle": false,
+              "snow_cover": true,
+              "slush": false
+            },
+            "present": {
+              "wet": true,
+              "puddle": false,
+              "snow_cover": true,
+              "slush": false
+            },
+            "carriageway_pixels_max": 0,
+            "mean_per_frame": {
+              "wet": [
+                0.02934,
+                0.02934,
+                0.02934
+              ],
+              "puddle": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "snow_cover": [
+                0.52645,
+                0.52644,
+                0.52646
+              ],
+              "slush": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "values_in_unit_range": true,
+            "nonzero_on_sky_people_glass": 0,
+            "rgb_contrast_median": {},
+            "note": "rgb_contrast: linear-luminance median of mask > 0.7 minus mask < 0.05 on ground classes (snow brighter, puddles darker; slush > 0.2 darker than slush-free snow cover > 0.7), per frame; slush is expected only with a visible carriageway"
+          },
+          "precipitation": {
+            "passed": true,
+            "expected": true,
+            "mean_per_frame": [
+              0.000183,
+              0.000236,
+              0.000251
+            ],
+            "triangles": 96000,
+            "rgb_local_contrast_median": null,
+            "note": "rgb_local_contrast: |luminance - 7 px median| on opacity > 0.5 minus on opacity < 0.01"
+          },
+          "passed": true
+        }
+      },
+      "passed": true,
+      "visualisations": [
+        "reports\\screenshots\\progress\\labels_masks_yellowknife_snow_000000.png",
+        "reports\\screenshots\\progress\\labels_masks_yellowknife_snow_000001.png",
+        "reports\\screenshots\\progress\\labels_masks_yellowknife_snow_000002.png",
+        "reports\\screenshots\\progress\\labels_yellowknife_snow_000000.png",
+        "reports\\screenshots\\progress\\labels_yellowknife_snow_000001.png",
+        "reports\\screenshots\\progress\\labels_yellowknife_snow_000002.png"
+      ],
+      "summary": {
+        "frames": 3,
+        "instances": 376,
+        "format": "truthtracks_labels_v1_1"
+      }
+    }
+  },
+  "passed": true
+}

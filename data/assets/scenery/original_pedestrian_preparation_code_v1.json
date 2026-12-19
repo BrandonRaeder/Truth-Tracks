@@ -1,0 +1,46 @@
+{
+  "license": "MIT for original scoped code additions only; existing source/data/engine terms retained.",
+  "stage": {
+    "file": "tmp/pedestrian_surfaces_online_v1/readiness.json",
+    "sha256": "211448133e24bbacf1c13f152a1897905312787a49ef9ee1b3c1005e2d215ab2"
+  },
+  "patch": {
+    "file": "tmp/pedestrian_surfaces_online_v1/integration.patch",
+    "sha256": "1e71fee2cf236788d33bb47996a53206c211d4af960014dd14a13f1cfd03d307",
+    "bytes": 11520
+  },
+  "license_receipt": {
+    "file": "Source/TruthTracks/PEDESTRIAN_PREPARATION_LICENSE",
+    "sha256": "bfd2599748320b96e0bd199c1e4ee58d03e23eac135ddf9f4138ba371ef53e79"
+  },
+  "files": [
+    {
+      "file": "Source/TruthTracks/TruthPedestrianPreparation.h",
+      "sha256": "3162c23dd2e0719d2b5612479ffbe2ff99a7f3703e6864145ecfc35e3952e702"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "sha256": "e5ce68ca642e236a54ebce5082c8fa3a60e1abcc524d34cfd2d28ba21518b02b"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "sha256": "a98730cc1fd9d6a051b49ce8bff2cf119c388833dd5fb05d404565b9aa99b0c5"
+    },
+    {
+      "file": "Source/TruthTracks/TruthUI.cpp",
+      "sha256": "5947a67163638d72bd48845114fcaa270cd1995ab9cb92363809cc34816a710b"
+    },
+    {
+      "file": "tools/prepare_location.py",
+      "sha256": "4476a548172d0d9e3e3f1f73d15c2532958808676020ad50344af02ff336cef3"
+    },
+    {
+      "file": "tools/prepare_pedestrian_optional.py",
+      "sha256": "25a132c3a7060543fa3c423d341207dfc21430fc7ffc33f63803c398bcdeff23"
+    },
+    {
+      "file": "Source/TruthTracks/PEDESTRIAN_PREPARATION_LICENSE",
+      "sha256": "bfd2599748320b96e0bd199c1e4ee58d03e23eac135ddf9f4138ba371ef53e79"
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "passed": true,
+  "name": "bicycle",
+  "render_report": "reports\\bicycle_20261017T235005.json",
+  "exit_code": 0,
+  "runs": [
+    "Saved\\Runs\\20261017T235023_3BBC474B"
+  ],
+  "image_dataset_audit": {
+    "passed": true,
+    "run": "Saved\\Runs\\20261017T235023_3BBC474B",
+    "frames": 96,
+    "samples": 768,
+    "resolution": [
+      1280,
+      720
+    ],
+    "vessel_wakes": {
+      "applicable": true,
+      "passed": true,
+      "enabled": true,
+      "sources": 0,
+      "materials": 2,
+      "material_kinds": [
+        "runtime"
+      ],
+      "spectral_composition": false,
+      "sample_rows": 1536,
+      "maximum_uniform_rounding_error": 0,
+      "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+    },
+    "clouds": {
+      "applicable": true,
+      "passed": true,
+      "preset": 1,
+      "shutter_samples": 768,
+      "texture_bindings": 2,
+      "phase_vectors": 3,
+      "maximum_wrapped_float_phase_error": 4.994893387788579e-13,
+      "configured_direct_cloud_trace": true,
+      "renderer_ownership": {
+        "applicable": true,
+        "passed": true,
+        "job_cvars": 4,
+        "outer_cvars": 4,
+        "external_changes_preserved": 0,
+        "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+      },
+      "sky_ambient_occlusion": {
+        "applicable": true,
+        "passed": true,
+        "enabled": true,
+        "skylights": 1,
+        "scope": "Actual registered skylight/CVar settings and per-shutter native checks; GPU shadow/ambient radiometry remains separate."
+      },
+      "scope": "Preserved material/noise bindings, altitude shell, renderer history controls and native per-shutter phase/scalar/texture/light readbacks. Independent geographic wind-phase reconstruction; no claim of measured clouds, calibrated radiometry or identical GPU images."
+    },
+    "storm_effects": {
+      "applicable": false,
+      "enabled": false
+    },
+    "sea_spray": {
+      "applicable": false,
+      "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+    },
+    "fleet_history_reuse": {
+      "applicable": false
+    },
+    "target_pose_validation_applicable": false,
+    "target_pose_samples": 0,
+    "separate_human_rider_audit": {
+      "schema_version": 1,
+      "passed": true,
+      "run": "$TT_WORK_ROOT\\Saved\\Runs\\20261017T235023_3BBC474B",
+      "source_clip": {
+        "passed": true,
+        "source_frames": 481,
+        "maximum_local_pose_error_m": 3.3450938666784586e-16
+      },
+      "rgb_frames": 96,
+      "actual_rider_shutter_rows": 768,
+      "actual_part_shutter_rows": 4608,
+      "packages_verified": 59,
+      "current_native_source_drift": [],
+      "max_root_error_m": 1.9868029630580076e-15,
+      "max_root_angle_error_rad": 1.8875346409874153e-15,
+      "max_joint_error_m": 3.978256139440565e-15,
+      "max_part_error_m": 3.794299872214038e-15,
+      "max_part_angle_error_rad": 8.817343103316071e-14,
+      "max_bone_contact_error_m": 1.117737657610668e-10,
+      "scope": "Ordered complete actual root/part transforms, independent supported-road and distance-driven rider IK, actual foot bone-head/rig-offset contact surrogate, absolute pose/main track positions and exact package/source hashes. No GPU skin/contact, tyre/balance dynamics or image/art certification."
+    },
+    "maximum_intrinsics_error_px": 0.00019162181251886068,
+    "maximum_camera_origin_error_m": 1.3776175678932994e-10,
+    "maximum_engine_sequence_time_difference_s": 0,
+    "moving_camera": true,
+    "maximum_camera_extrinsics_error": 7.943741190397091e-07,
+    "camera_precision": {
+      "origin_error_m": 1.3776175678932994e-10,
+      "rotation_max_abs_error": 5.047399975754985e-08,
+      "rotation_max_abs_limit": 5.047429323351299e-08,
+      "rotation_unit_float32_ulps": 0.4234065981581807,
+      "native_path_nlerp_branch": 1.0,
+      "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+      "float_pi_model_max_abs_error": 4.89608353859694e-13,
+      "renderer_model_rounding_max_abs_limit": 7.28239299587313e-13,
+      "view_translation_consistency_error_m": 1.3715450997153766e-10,
+      "view_translation_consistency_limit_m": 7.500051837449218e-10,
+      "translation_max_abs_error_m": 7.943741190397091e-07,
+      "translation_max_abs_limit_m": 7.952050842694337e-07,
+      "orthogonality_max_abs_error": 1.2829737272568309e-12
+    },
+    "maximum_articulation_position_error_m": 0,
+    "maximum_articulation_orientation_error_rad": 0,
+    "maximum_articulation_attachment_error_m": 0,
+    "maximum_render_pose_vs_30hz_reference_error_m": 0,
+    "maximum_orientation_reference_error_rad": 0,
+    "maximum_fleet_render_pose_error_m": 0,
+    "maximum_fleet_render_orientation_error_rad": 0,
+    "frame_pixel_statistics": [
+      {
+        "mean": 162.64311414930555,
+        "std": 55.35412629996847,
+        "bytes": 1375529
+      },
+      {
+        "mean": 162.94733687789352,
+        "std": 55.160081708696175,
+        "bytes": 1356662
+      },
+      {
+        "mean": 163.12219907407408,
+        "std": 55.05401123473605,
+        "bytes": 1352631
+      },
+      {
+        "mean": 163.20722692418983,
+        "std": 55.000427351950144,
+        "bytes": 1351565
+      },
+      {
+        "mean": 163.2545797164352,
+        "std": 54.96814813502156,
+        "bytes": 1352047
+      },
+      {
+        "mean": 163.29022316261575,
+        "std": 54.94954453000183,
+        "bytes": 1352060
+      },
+      {
+        "mean": 163.319658203125,
+        "std": 54.93407512590115,
+        "bytes": 1352534
+      },
+      {
+        "mean": 163.3507277199074,
+        "std": 54.91961528310505,
+        "bytes": 1351972
+      },
+      {
+        "mean": 163.37748408564815,
+        "std": 54.902832287399136,
+        "bytes": 1352156
+      },
+      {
+        "mean": 163.40286241319444,
+        "std": 54.88987054555676,
+        "bytes": 1352185
+      },
+      {
+        "mean": 163.42367983217594,
+        "std": 54.87812102800313,
+        "bytes": 1351701
+      },
+      {
+        "mean": 163.44184280960647,
+        "std": 54.869098634192135,
+        "bytes": 1351409
+      },
+      {
+        "mean": 163.45541775173612,
+        "std": 54.85914352379082,
+        "bytes": 1350817
+      },
+      {
+        "mean": 163.46724537037036,
+        "std": 54.854093990425135,
+        "bytes": 1349897
+      },
+      {
+        "mean": 163.47671440972223,
+        "std": 54.8440075798323,
+        "bytes": 1350534
+      },
+      {
+        "mean": 163.48822374131944,
+        "std": 54.833876302616595,
+        "bytes": 1349904
+      },
+      {
+        "mean": 163.49190755208335,
+        "std": 54.830501706992685,
+        "bytes": 1348854
+      },
+      {
+        "mean": 163.49112702546296,
+        "std": 54.82869525462667,
+        "bytes": 1349491
+      },
+      {
+        "mean": 163.49442455150464,
+        "std": 54.81906823680857,
+        "bytes": 1348290
+      },
+      {
+        "mean": 163.49589192708333,
+        "std": 54.81287107959517,
+        "bytes": 1348589
+      },
+      {
+        "mean": 163.50015046296295,
+        "std": 54.806143927109794,
+        "bytes": 1347764
+      },
+      {
+        "mean": 163.5056640625,
+        "std": 54.80486351325574,
+        "bytes": 1347379
+      },
+      {
+        "mean": 163.513857421875,
+        "std": 54.80366213577969,
+        "bytes": 1347747
+      },
+      {
+        "mean": 163.5149710648148,
+        "std": 54.80959060149143,
+        "bytes": 1346724
+      },
+      {
+        "mean": 163.5216720920139,
+        "std": 54.803420651984766,
+        "bytes": 1347773
+      },
+      {
+        "mean": 163.53274739583333,
+        "std": 54.790895085435125,
+        "bytes": 1346927
+      },
+      {
+        "mean": 163.53981409143518,
+        "std": 54.788921064712945,
+        "bytes": 1347702
+      },
+      {
+        "mean": 163.54732096354167,
+        "std": 54.787991040555355,
+        "bytes": 1347030
+      },
+      {
+        "mean": 163.5536111111111,
+        "std": 54.78526175052286,
+        "bytes": 1347610
+      },
+      {
+        "mean": 163.5562814670139,
+        "std": 54.78648549056642,
+        "bytes": 1347079
+      },
+      {
+        "mean": 163.56689453125,
+        "std": 54.78044292474652,
+        "bytes": 1347190
+      },
+      {
+        "mean": 163.57124059606483,
+        "std": 54.78076761062183,
+        "bytes": 1346217
+      },
+      {
+        "mean": 163.57428891782408,
+        "std": 54.78311184767217,
+        "bytes": 1346350
+      },
+      {
+        "mean": 163.5812724247685,
+        "std": 54.78188796322159,
+        "bytes": 1346486
+      },
+      {
+        "mean": 163.58617693865742,
+        "std": 54.7784313971856,
+        "bytes": 1345730
+      },
+      {
+        "mean": 163.59093822337962,
+        "std": 54.777362695653295,
+        "bytes": 1345479
+      },
+      {
+        "mean": 163.59480432581017,
+        "std": 54.7791584409174,
+        "bytes": 1345237
+      },
+      {
+        "mean": 163.59802879050926,
+        "std": 54.77739114588928,
+        "bytes": 1344775
+      },
+      {
+        "mean": 163.60274739583335,
+        "std": 54.77657941418681,
+        "bytes": 1345600
+      },
+      {
+        "mean": 163.61222077546296,
+        "std": 54.773132471649035,
+        "bytes": 1345140
+      },
+      {
+        "mean": 163.62118019386574,
+        "std": 54.770390863947185,
+        "bytes": 1344610
+      },
+      {
+        "mean": 163.63156032986112,
+        "std": 54.76468800219706,
+        "bytes": 1345636
+      },
+      {
+        "mean": 163.64256763599536,
+        "std": 54.76279995148057,
+        "bytes": 1345095
+      },
+      {
+        "mean": 163.66053059895833,
+        "std": 54.75508622875775,
+        "bytes": 1345655
+      },
+      {
+        "mean": 163.66790617766205,
+        "std": 54.75450958558238,
+        "bytes": 1344706
+      },
+      {
+        "mean": 163.67938006365742,
+        "std": 54.75151044358598,
+        "bytes": 1344706
+      },
+      {
+        "mean": 163.69156901041666,
+        "std": 54.749604939071354,
+        "bytes": 1344223
+      },
+      {
+        "mean": 163.70772352430555,
+        "std": 54.74279361909958,
+        "bytes": 1343826
+      },
+      {
+        "mean": 163.72272135416668,
+        "std": 54.73773021444547,
+        "bytes": 1343233
+      },
+      {
+        "mean": 163.73376808449075,
+        "std": 54.735151873379195,
+        "bytes": 1343766
+      },
+      {
+        "mean": 163.74600622106482,
+        "std": 54.7295739966704,
+        "bytes": 1343640
+      },
+      {
+        "mean": 163.75732096354167,
+        "std": 54.724598247941245,
+        "bytes": 1342839
+      },
+      {
+        "mean": 163.76821940104168,
+        "std": 54.72161854926731,
+        "bytes": 1343390
+      },
+      {
+        "mean": 163.77722041377314,
+        "std": 54.717386555497285,
+        "bytes": 1343116
+      },
+      {
+        "mean": 163.78533166956018,
+        "std": 54.713567471587666,
+        "bytes": 1342617
+      },
+      {
+        "mean": 163.79426179108796,
+        "std": 54.71070742356107,
+        "bytes": 1342533
+      },
+      {
+        "mean": 163.80214735243055,
+        "std": 54.708700074175795,
+        "bytes": 1341356
+      },
+      {
+        "mean": 163.80410807291668,
+        "std": 54.708597922838095,
+        "bytes": 1341322
+      },
+      {
+        "mean": 163.81028862847222,
+        "std": 54.70698046468207,
+        "bytes": 1342000
+      },
+      {
+        "mean": 163.81785517939815,
+        "std": 54.7074483556392,
+        "bytes": 1341788
+      },
+      {
+        "mean": 163.82639756944445,
+        "std": 54.70262747454238,
+        "bytes": 1341247
+      },
+      {
+        "mean": 163.82885923032407,
+        "std": 54.70458234304086,
+        "bytes": 1340928
+      },
+      {
+        "mean": 163.82954282407408,
+        "std": 54.70706137896227,
+        "bytes": 1341493
+      },
+      {
+        "mean": 163.83048249421296,
+        "std": 54.710902427210264,
+        "bytes": 1341258
+      },
+      {
+        "mean": 163.82804361979166,
+        "std": 54.71664426669715,
+        "bytes": 1341564
+      },
+      {
+        "mean": 163.82374095775464,
+        "std": 54.7209168084057,
+        "bytes": 1341028
+      },
+      {
+        "mean": 163.82385814525463,
+        "std": 54.72003462929414,
+        "bytes": 1340808
+      },
+      {
+        "mean": 163.82539894386574,
+        "std": 54.72450842551174,
+        "bytes": 1340656
+      },
+      {
+        "mean": 163.82628508391204,
+        "std": 54.728211460122445,
+        "bytes": 1340353
+      },
+      {
+        "mean": 163.82901765046296,
+        "std": 54.72956718402522,
+        "bytes": 1339969
+      },
+      {
+        "mean": 163.83135344328704,
+        "std": 54.73131906671166,
+        "bytes": 1339167
+      },
+      {
+        "mean": 163.83499602141202,
+        "std": 54.73085066090332,
+        "bytes": 1339067
+      },
+      {
+        "mean": 163.83051106770833,
+        "std": 54.736524712286936,
+        "bytes": 1339428
+      },
+      {
+        "mean": 163.8260593894676,
+        "std": 54.74663927013307,
+        "bytes": 1339881
+      },
+      {
+        "mean": 163.82672092013888,
+        "std": 54.74694819466197,
+        "bytes": 1339653
+      },
+      {
+        "mean": 163.82576714409723,
+        "std": 54.74609565118847,
+        "bytes": 1339197
+      },
+      {
+        "mean": 163.82466616030092,
+        "std": 54.743594094138956,
+        "bytes": 1339889
+      },
+      {
+        "mean": 163.8235373263889,
+        "std": 54.741707336306234,
+        "bytes": 1339048
+      },
+      {
+        "mean": 163.8273708767361,
+        "std": 54.73564514228729,
+        "bytes": 1339540
+      },
+      {
+        "mean": 163.83059208622686,
+        "std": 54.73034823345843,
+        "bytes": 1340433
+      },
+      {
+        "mean": 163.83290436921297,
+        "std": 54.72606277995046,
+        "bytes": 1340236
+      },
+      {
+        "mean": 163.83586082175927,
+        "std": 54.721750311934414,
+        "bytes": 1339235
+      },
+      {
+        "mean": 163.83747902199073,
+        "std": 54.72330887537476,
+        "bytes": 1339551
+      },
+      {
+        "mean": 163.83695167824075,
+        "std": 54.725635805259586,
+        "bytes": 1338321
+      },
+      {
+        "mean": 163.8376638454861,
+        "std": 54.721507145166996,
+        "bytes": 1338297
+      },
+      {
+        "mean": 163.83970630787036,
+        "std": 54.717865435618116,
+        "bytes": 1338464
+      },
+      {
+        "mean": 163.84124204282406,
+        "std": 54.71610290932174,
+        "bytes": 1338669
+      },
+      {
+        "mean": 163.8402293113426,
+        "std": 54.717573040354985,
+        "bytes": 1338710
+      },
+      {
+        "mean": 163.8408767361111,
+        "std": 54.71717327466754,
+        "bytes": 1337573
+      },
+      {
+        "mean": 163.841474609375,
+        "std": 54.714468504987614,
+        "bytes": 1338285
+      },
+      {
+        "mean": 163.84437065972222,
+        "std": 54.71049974417422,
+        "bytes": 1338284
+      },
+      {
+        "mean": 163.8441652199074,
+        "std": 54.710586470489645,
+        "bytes": 1337870
+      },
+      {
+        "mean": 163.84154586226853,
+        "std": 54.71302186275698,
+        "bytes": 1338640
+      },
+      {
+        "mean": 163.84111689814816,
+        "std": 54.712886613664985,
+        "bytes": 1338121
+      },
+      {
+        "mean": 163.84110640914352,
+        "std": 54.71107540654836,
+        "bytes": 1338373
+      },
+      {
+        "mean": 163.84061957465278,
+        "std": 54.711682408711454,
+        "bytes": 1338783
+      }
+    ],
+    "adjacent_frame_mean_absolute_change": [
+      1.0416438802083334,
+      0.8506759982638888,
+      0.7298889612268519,
+      0.6619896556712963,
+      0.6221017795138889,
+      0.5987717013888889,
+      0.5774996383101851,
+      0.559790943287037,
+      0.5408485243055555,
+      0.5208716724537037,
+      0.505277416087963,
+      0.4846961805555556,
+      0.4688082320601852,
+      0.4556394675925926,
+      0.44097041377314816,
+      0.42417715567129627,
+      0.4076323784722222,
+      0.3964109519675926,
+      0.38848560474537036,
+      0.37847583912037036,
+      0.3665581597222222,
+      0.35457429108796296,
+      0.34693467881944445,
+      0.3447804542824074,
+      0.3398390480324074,
+      0.3347243923611111,
+      0.3306123408564815,
+      0.32637116608796296,
+      0.32416124131944446,
+      0.31821867766203704,
+      0.3134953703703704,
+      0.3076171875,
+      0.3000629340277778,
+      0.29209563078703704,
+      0.2856134259259259,
+      0.27999312789351855,
+      0.27457356770833335,
+      0.2676092303240741,
+      0.2573640046296296,
+      0.24950701678240741,
+      0.24657515914351852,
+      0.2434255642361111,
+      0.23547236689814816,
+      0.22912037037037036,
+      0.22486508969907407,
+      0.21589192708333332,
+      0.21082175925925925,
+      0.20428168402777777,
+      0.20004846643518517,
+      0.19151548032407406,
+      0.18690646701388888,
+      0.18264684606481482,
+      0.1788621238425926,
+      0.17197844328703704,
+      0.1679152199074074,
+      0.16437065972222223,
+      0.1605081741898148,
+      0.15911530671296295,
+      0.1563621238425926,
+      0.1594480613425926,
+      0.1601656539351852,
+      0.1607978877314815,
+      0.16200376157407406,
+      0.15798285590277777,
+      0.1539597800925926,
+      0.15162543402777778,
+      0.1515111400462963,
+      0.14876374421296296,
+      0.14448097511574073,
+      0.1392751736111111,
+      0.13705765335648148,
+      0.1348683449074074,
+      0.1328515625,
+      0.12683557581018517,
+      0.12233543113425926,
+      0.12106987847222223,
+      0.12333369502314814,
+      0.12118959780092593,
+      0.12039858217592593,
+      0.12061161747685185,
+      0.11955584490740741,
+      0.11582320601851852,
+      0.11335648148148147,
+      0.11212637442129629,
+      0.10747504340277778,
+      0.10471498842592593,
+      0.10428674768518519,
+      0.10485821759259259,
+      0.10363245081018518,
+      0.10353841145833333,
+      0.10136646412037037,
+      0.10038049768518519,
+      0.10059968171296296,
+      0.10069986979166666,
+      0.10057725694444444
+    ],
+    "tracks": {
+      "run": "Saved\\Runs\\20261017T235023_3BBC474B",
+      "rows": 240,
+      "targets": 2,
+      "frames": 120,
+      "samples_per_target": 120,
+      "noise_sigma_measured_m": 0.9959773199193689,
+      "max_displacement_per_frame_m": 0.13391568152012667,
+      "sha256": "13a4ee0575819476ab397a4275d8f0ef21ef37a9a22f944446d319f4e3395f79",
+      "errors": [],
+      "passed": true
+    },
+    "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+  }
+}

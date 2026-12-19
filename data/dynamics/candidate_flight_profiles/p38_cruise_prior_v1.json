@@ -1,0 +1,40 @@
+{
+  "id": "p38_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 11.562335550793083,
+  "wing_span_m": 15.8496,
+  "wing_area_m2": 30.4,
+  "mass_kg": 7900,
+  "inertia_kg_m2": [
+    39691.15158528,
+    31683.962003224657,
+    67806.35790907942
+  ],
+  "propulsion": "power_prior",
+  "power_w": 2200000,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.04815009089724291,
+  "nominal_speed_mps": 120,
+  "accepted_speed_range_mps": [
+    85,
+    160
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured lockheed p-38 lightning-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196280/lockheed-p-38l-lightning/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions. Reference is museum P-38L painted as J; source subtype not independently established.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

@@ -1,0 +1,740 @@
+--- a/Source/TruthTracks/TruthContextFeatures.cpp
++++ b/Source/TruthTracks/TruthContextFeatures.cpp
+@@ -1,4 +1,5 @@
+ #include "TruthSimulation.h"
++#include "TruthUrbanTreeSway.h"
+ #include "TruthTreePalette.h"
+ #include "Misc/CommandLine.h"
+ #include "Misc/Parse.h"
+@@ -105,6 +106,8 @@
+     auto Components=TruthPartitionMesh(this,RootComponent,V,Triangles,N,UV,Tangents,false,25000,&Colors);
+     for(auto* Component:Components){Component->SetMaterial(0,Material);Component->SetCollisionEnabled(ECollisionEnabled::NoCollision);SceneComponents.Add(Component);}
+     ContextVegetationProvenance=MakeShared<FJsonObject>();TArray<TSharedPtr<FJsonValue>> Assets;
++    const bool UrbanSway=UrbanTreeSwayState&&UrbanTreeSwayState->Enabled();
++    auto SwayIndex=[&](int32 Index){return Palette.IsSwayIndex(Index)||UrbanSway;};
+     for(int32 I=0;I<TreeTransforms.Num();++I) {
+         auto Row=MakeShared<FJsonObject>();Row->SetStringField(TEXT("mesh"),TreeAssets[I]->GetPathName());Row->SetNumberField(TEXT("native_height_m"),TreeAssets[I]->GetBounds().BoxExtent.Z*.02);
+         FTruthTreePalette::AppendCompiledProof(TreeAssets[I],Row);
+@@ -114,15 +117,17 @@
+         if(TreeTransforms[I].IsEmpty())continue;
+         auto* Group=NewObject<UHierarchicalInstancedStaticMeshComponent>(this);Group->SetStaticMesh(TreeAssets[I]);Group->SetMobility(EComponentMobility::Static);Group->SetupAttachment(RootComponent);Group->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+         Group->InstancingRandomSeed=4242+I;
+-        if(Palette.IsSwayIndex(I))Group->NumCustomDataFloats=3;
++        if(SwayIndex(I))Group->NumCustomDataFloats=3;
++        if(UrbanSway&&!Palette.IsSwayIndex(I)){FString Error;if(!UrbanTreeSwayState->Bind(Group,TEXT("context"),Error)){UE_LOG(LogTemp,Error,TEXT("TRUTHTRACKS_URBAN_SWAY_REJECTED reason=%s"),*Error);return false;}}
+         Group->bAutoRebuildTreeOnInstanceChanges=false;Group->RegisterComponent();SceneComponents.Add(Group);
+-        if(Palette.IsSwayIndex(I))PrepareSwayTreeGroup(Group);
++        if(SwayIndex(I))PrepareSwayTreeGroup(Group);
+         Group->AddInstances(TreeTransforms[I],false,true,false);
+-        if(Palette.IsSwayIndex(I))for(int32 J=0;J<TreeTransforms[I].Num();++J) {
++        if(SwayIndex(I))for(int32 J=0;J<TreeTransforms[I].Num();++J) {
+             const auto& Transform=TreeTransforms[I][J];
+             Group->SetCustomDataValue(J,0,TreeSeeds[I][J],false);
+             Group->SetCustomDataValue(J,1,Palette.NativeHeight(I)*Transform.GetScale3D().Z,false);
+             Group->SetCustomDataValue(J,2,Transform.GetLocation().Z+Palette.NativeMinimumZ(I)*Transform.GetScale3D().Z,false);
++            if(UrbanSway&&!Palette.IsSwayIndex(I)&&!UrbanTreeSwayState->Expect(Group,J,TreeSeeds[I][J],float(Palette.NativeHeight(I)*Transform.GetScale3D().Z),float(Transform.GetLocation().Z+Palette.NativeMinimumZ(I)*Transform.GetScale3D().Z)))return false;
+         }
+         Group->bAutoRebuildTreeOnInstanceChanges=true;Group->BuildTreeIfOutdated(false,true);
+     }
+--- a/Source/TruthTracks/TruthDataset.cpp
++++ b/Source/TruthTracks/TruthDataset.cpp
+@@ -1,4 +1,5 @@
+ #include "TruthSimulation.h"
++#include "TruthUrbanTreeSway.h"
+ #include "MoviePipelineGameOverrideSetting.h"
+ #include "TruthAtmosphereGameOverrides.h"
+ #include "TruthDatasetRenderPass.h"
+@@ -135,6 +136,7 @@
+     RecordCloudSample(State.OutputState.OutputFrameNumber,State.TemporalSampleIndex,DatasetTimeS);
+     RecordStormSample(State.OutputState.OutputFrameNumber,State.TemporalSampleIndex,DatasetTimeS);
+     RecordHumanRenderSample(State.OutputState.OutputFrameNumber,State.TemporalSampleIndex,DatasetTimeS);
++    if(UrbanTreeSwayState&&!UrbanTreeSwayState->Sample(State.OutputState.OutputFrameNumber,State.TemporalSampleIndex,DatasetTimeS,ShrubTimeS,ShrubPreviousTimeS,bShrubWindEnabled?1.:0.))bDatasetWriteError=true;
+     if(ForestGrassProvenance.IsValid()){UE_LOG(LogTemp,Display,TEXT("TRUTHTRACKS_FOREST_GRASS_SAMPLE frame=%d sample=%d current=%.9f previous=%.9f"),State.OutputState.OutputFrameNumber,State.TemporalSampleIndex,ForestGrassTimeS,ForestGrassPreviousTimeS);ForestGrassLastSubmittedS=ForestGrassTimeS;}
+     if(!InlandWaterMaterials.IsEmpty()||!WetlandWaterMaterials.IsEmpty()){UE_LOG(LogTemp,Display,TEXT("TRUTHTRACKS_LAKE_SAMPLE frame=%d sample=%d current=%.9f previous=%.9f"),State.OutputState.OutputFrameNumber,State.TemporalSampleIndex,LakeTimeS,LakePreviousTimeS);LakeLastSubmittedS=LakeTimeS;}
+     if(bNativeWindActive){UE_LOG(LogTemp,Display,TEXT("TRUTHTRACKS_WIND_SAMPLE frame=%d sample=%d current=%.9f previous=%.9f"),State.OutputState.OutputFrameNumber,State.TemporalSampleIndex,TreeWindTimeS,TreeWindPreviousTimeS);TreeWindLastSubmittedTimeS=TreeWindTimeS;}
+@@ -246,6 +248,7 @@
+     if(StormSampleFile){StormSampleFile->Flush();bDatasetWriteError|=StormSampleFile->IsError();StormSampleFile.Reset();}
+     if(HumanRenderSampleFile){HumanRenderSampleFile->Flush();bDatasetWriteError|=HumanRenderSampleFile->IsError();HumanRenderSampleFile.Reset();}
+     CloseRiderFiles();
++    if(UrbanTreeSwayState&&!UrbanTreeSwayState->Close())bDatasetWriteError=true;
+     if(!ConfigureAtmosphereDataset(false))bDatasetWriteError=true;
+     const bool Success=Passed&&!bDatasetWriteError&&!bDatasetCancelled;bDatasetRendering=false;bDatasetRenderPending=false;
+     OverviewCamera->SetActorTransform(ActiveCameraStart);
+--- a/Source/TruthTracks/TruthSimulation.cpp
++++ b/Source/TruthTracks/TruthSimulation.cpp
+@@ -1,4 +1,5 @@
+ #include "TruthSimulation.h"
++#include "TruthUrbanTreeSway.h"
+ #include "TruthUrbanCanopyGuard.h"
+ #include "TruthSceneValidation.h"
+ #include "TruthTerrainData.h"
+@@ -388,6 +389,8 @@
+     WetlandWaterMaterials.Empty();WetlandWaterProvenance.Reset();
+     bNativeWindActive=false;NativeWindTreeCount=0;NativeWindTexture=nullptr;NativeWindProvenance.Reset();
+     ContextWaterMeshes.Empty();ContextWaterMaterial=nullptr;ContextSeabedMaterial=nullptr;ContextImageryTexture=nullptr;bSurroundingsValid=true;
++    UrbanTreeSwayState=MakeShared<FTruthUrbanTreeSway>();FString UrbanSwayError;
++    if(!UrbanTreeSwayState->Initialize(LoadedScene,UrbanSwayError)){bSurroundingsValid=false;SetStatus(UrbanSwayError);UE_LOG(LogTemp,Error,TEXT("TRUTHTRACKS_URBAN_SWAY_REJECTED reason=%s"),*UrbanSwayError);return;}
+     ContactRoad.clear();
+     StreetLights.Empty();StreetLightLumens.Empty();StreetLensMaterial=nullptr;NightRoomMaterials.Empty();
+     NightSkyMesh=nullptr;NightSkyMaterial=nullptr;
+@@ -738,6 +741,7 @@
+     Manifest->SetStringField(TEXT("status"),TEXT("recording"));
+     Manifest->SetObjectField(TEXT("origin"),LoadedScene->GetObjectField(TEXT("origin")));
+     if(LoadedScene->HasTypedField<EJson::Object>(TEXT("source"))) Manifest->SetObjectField(TEXT("source"),LoadedScene->GetObjectField(TEXT("source")));
++    if(UrbanTreeSwayState&&!UrbanTreeSwayState->BeginRun(RunDirectory,Manifest,bExportRgb,FixedShrubTimeS)){TrackFile.Reset();SetStatus(TEXT("Cannot preserve urban tree sway proof."));return;}
+     FString Json; FJsonSerializer::Serialize(Manifest,TJsonWriterFactory<>::Create(&Json));
+     if(!SaveManifestAtomically(Json,RunDirectory) || !FFileHelper::SaveStringToFile(LoadedSceneText,*(RunDirectory/TEXT("scene.json")),FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM)) {TrackFile.Reset();SetStatus(TEXT("Cannot save run provenance. Recording was not started."));return;}
+     if(Detailed) {
+--- a/Source/TruthTracks/TruthSimulation.h
++++ b/Source/TruthTracks/TruthSimulation.h
+@@ -18,6 +18,7 @@
+ #include "TruthUrbanPaving.h"
+ #include "TruthSimulation.generated.h"
+ 
++struct FTruthUrbanTreeSway;
+ class UStaticMeshComponent;
+ class UMaterialInterface;
+ class UMaterialInstanceDynamic;
+@@ -290,6 +291,7 @@
+     TSharedPtr<FJsonObject> WaterLevelManifest() const;
+     double ReadWaterLevelM() const;
+     bool TideCoverage(double Duration) const;
++    TSharedPtr<FTruthUrbanTreeSway> UrbanTreeSwayState;
+     void BuildVegetation();
+     void PrepareSwayTreeGroup(class UHierarchicalInstancedStaticMeshComponent* Group);
+     bool BuildShrubs();
+--- a/Source/TruthTracks/TruthUrbanCanopyGuard.h
++++ b/Source/TruthTracks/TruthUrbanCanopyGuard.h
+@@ -20,6 +20,21 @@
+        !Count(TEXT("maximum_additions"),Maximum,512)||!Count(TEXT("existing_rows_preserved"),Original,100000)||!Count(TEXT("additions"),Added,512)||Added>Maximum||
+        !Scene->TryGetObjectField(TEXT("vegetation"),Vegetation)||!(*Vegetation)->TryGetArrayField(TEXT("instances"),Trees)||Trees->Num()!=Original+Added)
+         return Reject(TEXT("Urban canopy metadata or bounded tree counts do not match the scene. Reprepare the optional urban trees."));
++    if(D->HasField(TEXT("same_mesh_sway"))) {
++        const TSharedPtr<FJsonObject>* Mode=nullptr,*Catalog=nullptr;double ModeVersion=0,Strength=0;bool Pending=true,Extra=false;FString Model,File,Hash;
++        if(!D->TryGetObjectField(TEXT("same_mesh_sway"),Mode)||!(*Mode)->TryGetNumberField(TEXT("schema_version"),ModeVersion)||ModeVersion!=1||
++           !(*Mode)->TryGetStringField(TEXT("model"),Model)||Model!=TEXT("height_squared_two_sine_v1")||!(*Mode)->TryGetNumberField(TEXT("strength_maximum"),Strength)||Strength!=1||
++           !(*Mode)->TryGetBoolField(TEXT("extra_radial_clearance"),Extra)||!Extra||!(*Mode)->TryGetBoolField(TEXT("material_authoring_and_native_integration_pending"),Pending)||Pending||
++           !(*Mode)->TryGetObjectField(TEXT("material_catalog"),Catalog)||!(*Catalog)->TryGetStringField(TEXT("file"),File)||File!=TEXT("data/assets/urban_canopy_sway_v1.json")||
++           !(*Catalog)->TryGetStringField(TEXT("sha256"),Hash)||Hash.Len()!=64)return Reject(TEXT("Urban tree sway is not fully prepared. Bind audited same-mesh materials and freshly expanded clearance."));
++        for(int32 I=int32(Original);I<Trees->Num();++I) {
++            const auto Tree=(*Trees)[I]->AsObject();const TSharedPtr<FJsonObject>* Evidence=nullptr,*Clearance=nullptr;double Height=0,Padding=0,SourcePadding=0;
++            if(!Tree||!Tree->TryGetNumberField(TEXT("height_m"),Height)||!Tree->TryGetObjectField(TEXT("urban_canopy"),Evidence)||!(*Evidence)->TryGetObjectField(TEXT("clearance"),Clearance)||
++               !(*Clearance)->TryGetNumberField(TEXT("wind_padding_m"),Padding)||!FMath::IsFinite(Padding)||FMath::Abs(Padding-FMath::Min(.12,.008*Height))>1e-8||
++               !(*Clearance)->TryGetNumberField(TEXT("source_padding_m"),SourcePadding)||!FMath::IsFinite(SourcePadding)||SourcePadding<.25)
++                return Reject(TEXT("Urban tree sway crown clearance is missing its separate bounded motion allowance. Reprepare the optional trees."));
++        }
++    }
+     const TCHAR* Command=FCommandLine::Get();
+     if(FParse::Param(Command,TEXT("TTNativeWind")))
+         return Reject(TEXT("These optional urban trees were cleared for the static tree palette. Disable native tree wind or reprepare with matching wind-asset bounds."));
+--- /dev/null
++++ b/Source/TruthTracks/TruthUrbanTreeSway.cpp
+@@ -0,0 +1,199 @@
++// Original MIT. No engine shader/code copies or source asset mutation.
++#include "TruthUrbanTreeSway.h"
++#include "Components/HierarchicalInstancedStaticMeshComponent.h"
++#include "Engine/StaticMesh.h"
++#include "Materials/Material.h"
++#include "Materials/MaterialInstanceDynamic.h"
++#include "Misc/FileHelper.h"
++#include "Misc/Paths.h"
++#include "HAL/FileManager.h"
++#include "Serialization/JsonSerializer.h"
++THIRD_PARTY_INCLUDES_START
++#include <openssl/sha.h>
++THIRD_PARTY_INCLUDES_END
++
++namespace {
++bool Sha(const FString& Value) {
++    if(Value.Len()!=64)return false;
++    for(const TCHAR C:Value)if(!((C>='0'&&C<='9')||(C>='a'&&C<='f')))return false;
++    return true;
++}
++FString Digest(const TArray<uint8>& Bytes) {
++    uint8 Hash[SHA256_DIGEST_LENGTH];SHA256(Bytes.GetData(),Bytes.Num(),Hash);
++    return BytesToHex(Hash,SHA256_DIGEST_LENGTH).ToLower();
++}
++bool Read(const FString& Relative,const FString& Expected,const FString& Prefix,int64 Maximum,TArray<uint8>& Bytes) {
++    if(!Sha(Expected)||!Relative.StartsWith(Prefix)||Relative.Contains(TEXT(".."))||Relative.Contains(TEXT("\\"))||Relative.Contains(TEXT(":")))return false;
++    FString Root=FPaths::ConvertRelativePathToFull(FPaths::ProjectDir());FPaths::MakeStandardFilename(Root);if(!Root.EndsWith(TEXT("/")))Root+=TEXT("/");
++    FString Full=FPaths::ConvertRelativePathToFull(Root/Relative);FPaths::CollapseRelativeDirectories(Full);FPaths::MakeStandardFilename(Full);
++    const int64 Size=IFileManager::Get().FileSize(*Full);
++    return Full.StartsWith(Root)&&Size>0&&Size<=Maximum&&FFileHelper::LoadFileToArray(Bytes,*Full)&&Digest(Bytes)==Expected;
++}
++bool Ref(const TSharedPtr<FJsonObject>& Row,const FString& Prefix,int64 Maximum,const TCHAR* FileKey=TEXT("file"),const TCHAR* ShaKey=TEXT("sha256")) {
++    FString File,Hash;TArray<uint8> Bytes;
++    return Row&&Row->TryGetStringField(FileKey,File)&&Row->TryGetStringField(ShaKey,Hash)&&Read(File,Hash,Prefix,Maximum,Bytes);
++}
++bool Package(const FString& Object,const FString& File,const FString& Prefix) {
++    FString Left,Right;return Object.StartsWith(TEXT("/Game/"))&&Object.Split(TEXT("."),&Left,&Right)&&
++        !Right.IsEmpty()&&Left.EndsWith(TEXT("/")+Right)&&File==TEXT("Content/")+Left.RightChop(6)+TEXT(".uasset")&&File.StartsWith(Prefix);
++}
++bool Json(const TArray<uint8>& Bytes,TSharedPtr<FJsonObject>& Result) {
++    FString Text;FFileHelper::BufferToString(Text,Bytes.GetData(),Bytes.Num());return FJsonSerializer::Deserialize(TJsonReaderFactory<>::Create(Text),Result)&&Result.IsValid();
++}
++bool Save(const TSharedRef<FJsonObject>& Data,const FString& File) {
++    FString Text;FJsonSerializer::Serialize(Data,TJsonWriterFactory<>::Create(&Text));return FFileHelper::SaveStringToFile(Text,*File,FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM);
++}
++TArray<TSharedPtr<FJsonValue>> Numbers(const FVector3f& V) {
++    return {MakeShared<FJsonValueNumber>(V.X),MakeShared<FJsonValueNumber>(V.Y),MakeShared<FJsonValueNumber>(V.Z)};
++}
++}
++
++bool FTruthUrbanTreeSway::Initialize(const TSharedPtr<FJsonObject>& Scene,FString& Error) {
++    bEnabled=false;Catalog.Reset();Groups.Empty();MeshRows.Empty();MaterialRows.Empty();Samples.Reset();
++    const TSharedPtr<FJsonObject>* Canopy=nullptr,*Mode=nullptr,*Spec=nullptr;
++    if(!Scene||!Scene->TryGetObjectField(TEXT("urban_canopy_generation"),Canopy)||!(*Canopy)->HasField(TEXT("same_mesh_sway")))return true;
++    auto Fail=[&](){Error=TEXT("Bounded urban tree sway assets/recipe do not match. Reauthor audited clone materials and reprepare the optional trees.");return false;};
++    if(!(*Canopy)->TryGetObjectField(TEXT("same_mesh_sway"),Mode))return Fail();
++    double Version=0,Strength=0;FString Model;bool Pending=true,Extra=false;
++    if(!(*Mode)->TryGetNumberField(TEXT("schema_version"),Version)||Version!=1||!(*Mode)->TryGetStringField(TEXT("model"),Model)||Model!=TEXT("height_squared_two_sine_v1")||
++       !(*Mode)->TryGetNumberField(TEXT("strength_maximum"),Strength)||Strength!=1||!(*Mode)->TryGetBoolField(TEXT("extra_radial_clearance"),Extra)||!Extra||
++       !(*Mode)->TryGetBoolField(TEXT("material_authoring_and_native_integration_pending"),Pending)||Pending||!(*Mode)->TryGetObjectField(TEXT("material_catalog"),Spec))return Fail();
++    FString File;if(!(*Spec)->TryGetStringField(TEXT("file"),File)||File!=TEXT("data/assets/urban_canopy_sway_v1.json")||!(*Spec)->TryGetStringField(TEXT("sha256"),CatalogSha)||
++       !Read(File,CatalogSha,TEXT("data/assets/"),4*1024*1024,CatalogBytes)||!Json(CatalogBytes,Catalog))return Fail();
++    bool Passed=false;
++    if(!Catalog->TryGetNumberField(TEXT("schema_version"),Version)||Version!=1||!Catalog->TryGetBoolField(TEXT("passed"),Passed)||!Passed||
++       !Catalog->TryGetStringField(TEXT("model"),Model)||Model!=TEXT("height_squared_two_sine_v1"))return Fail();
++    const TArray<TSharedPtr<FJsonValue>> *Meshes=nullptr,*Materials=nullptr,*Textures=nullptr;
++    if(!Catalog->TryGetArrayField(TEXT("meshes"),Meshes)||Meshes->Num()!=8||!Catalog->TryGetArrayField(TEXT("materials"),Materials)||Materials->Num()<1||Materials->Num()>32||
++       !Catalog->TryGetArrayField(TEXT("textures"),Textures)||Textures->Num()>96)return Fail();
++    int64 TotalBytes=0;
++    auto Budget=[&](const TSharedPtr<FJsonObject>& Row,const TCHAR* Key=TEXT("file")) {
++        FString File;if(!Row||!Row->TryGetStringField(Key,File))return false;
++        const int64 Size=IFileManager::Get().FileSize(*(FPaths::ProjectDir()/File));
++        if(Size<=0||Size>256ll*1024*1024)return false;TotalBytes+=Size;return TotalBytes<=2ll*1024*1024*1024;
++    };
++    for(const auto& Value:*Meshes) {
++        const auto Row=Value->AsObject();FString Path,PackageFile;
++        if(!Row||!Row->TryGetStringField(TEXT("path"),Path)||!Row->TryGetStringField(TEXT("file"),PackageFile)||MeshRows.Contains(Path)||
++           !Package(Path,PackageFile,TEXT("Content/Vegetation/Meshes/"))||!Budget(Row)||!Ref(Row,TEXT("Content/Vegetation/Meshes/"),256ll*1024*1024))return Fail();
++        MeshRows.Add(Path,Row);
++    }
++    for(const auto& Value:*Materials) {
++        const auto Row=Value->AsObject();FString Source,SourceFile,Path,PackageFile;
++        if(!Row||!Row->TryGetStringField(TEXT("source_path"),Source)||!Row->TryGetStringField(TEXT("source_file"),SourceFile)||!Row->TryGetStringField(TEXT("path"),Path)||
++           !Row->TryGetStringField(TEXT("file"),PackageFile)||MaterialRows.Contains(Source)||!Package(Source,SourceFile,TEXT("Content/Vegetation/Materials/"))||
++           !Package(Path,PackageFile,TEXT("Content/Vegetation/UrbanSwayV1/Materials/"))||!Budget(Row)||!Budget(Row,TEXT("source_file"))||!Ref(Row,TEXT("Content/Vegetation/UrbanSwayV1/Materials/"),8*1024*1024)||
++           !Ref(Row,TEXT("Content/Vegetation/Materials/"),8*1024*1024,TEXT("source_file"),TEXT("source_sha256")))return Fail();
++        MaterialRows.Add(Source,Row);
++    }
++    for(const auto& Value:*Textures) {
++        const auto Row=Value->AsObject();FString Path,PackageFile;
++        if(!Row||!Row->TryGetStringField(TEXT("path"),Path)||!Row->TryGetStringField(TEXT("file"),PackageFile)||
++           !Package(Path,PackageFile,TEXT("Content/Vegetation/Textures/"))||!Budget(Row)||!Ref(Row,TEXT("Content/Vegetation/Textures/"),128ll*1024*1024))return Fail();
++    }
++    for(const TCHAR* Key:{TEXT("source_sha256"),TEXT("audit_source_sha256")}) {
++        const TSharedPtr<FJsonObject>* Sources=nullptr;
++        if(!Catalog->TryGetObjectField(Key,Sources)||(*Sources)->Values.Num()<1||(*Sources)->Values.Num()>16)return Fail();
++        for(const auto& Pair:(*Sources)->Values) {
++            FString Hash;TArray<uint8> Bytes;
++            if(!Pair.Value->TryGetString(Hash)||!Read(Pair.Key,Hash,TEXT("tmp/urban_canopy_sway_v1/"),2*1024*1024,Bytes))return Fail();
++        }
++    }
++    bEnabled=true;return true;
++}
++
++bool FTruthUrbanTreeSway::Bind(UHierarchicalInstancedStaticMeshComponent* Group,const FString& Role,FString& Error) {
++    if(!bEnabled)return true;
++    auto Fail=[&](){Error=TEXT("Urban tree sway component mesh/material slots differ from the audited source assets.");return false;};
++    if(!Group||!Group->GetStaticMesh())return Fail();
++    const FString Path=Group->GetStaticMesh()->GetPathName();const auto* Mesh=MeshRows.Find(Path);if(!Mesh)return Fail();
++    const TArray<TSharedPtr<FJsonValue>>* Slots=nullptr;if(!(*Mesh)->TryGetArrayField(TEXT("slots"),Slots)||Slots->Num()!=Group->GetNumMaterials())return Fail();
++    FGroup Entry;Entry.Component=Group;Entry.Role=Role;Entry.Mesh=Path;
++    for(int32 Index=0;Index<Slots->Num();++Index) {
++        const auto Row=(*Slots)[Index]->AsObject();double Slot=-1;FString Source;
++        if(!Row||!Row->TryGetNumberField(TEXT("slot"),Slot)||Slot!=Index||!Row->TryGetStringField(TEXT("source_material"),Source)||
++           !Group->GetMaterial(Index)||Group->GetMaterial(Index)->GetPathName()!=Source)return Fail();
++        const auto* Material=MaterialRows.Find(Source);if(!Material)return Fail();
++        auto* Clone=LoadObject<UMaterialInterface>(nullptr,*(*Material)->GetStringField(TEXT("path")));
++        if(!Clone||!Clone->GetMaterial()||Clone->GetMaxWorldPositionOffsetDisplacement()!=20.f||
++           Clone->GetMaterial()->GetBlendMode()!=Group->GetMaterial(Index)->GetBlendMode()||Clone->IsTwoSided()!=Group->GetMaterial(Index)->IsTwoSided())return Fail();
++        Entry.CloneMaterials.Add(Clone);
++    }
++    Group->NumCustomDataFloats=3;
++    for(int32 Index=0;Index<Entry.CloneMaterials.Num();++Index)Group->SetMaterial(Index,Entry.CloneMaterials[Index]);
++    Groups.Add(MoveTemp(Entry));return true;
++}
++
++bool FTruthUrbanTreeSway::Expect(UHierarchicalInstancedStaticMeshComponent* Group,int32 Index,float Seed,float HeightCm,float AnchorCm) {
++    for(auto& Entry:Groups)if(Entry.Component.Get()==Group) {
++        if(Index!=Entry.Expected.Num()||!FMath::IsFinite(Seed)||Seed<0||Seed>1||!FMath::IsFinite(HeightCm)||HeightCm<20||HeightCm>10000||!FMath::IsFinite(AnchorCm))return false;
++        Entry.Expected.Add(FVector3f(Seed,HeightCm,AnchorCm));return true;
++    }
++    return false;
++}
++
++bool FTruthUrbanTreeSway::BeginRun(const FString& Directory,const TSharedPtr<FJsonObject>& Manifest,bool WriteSamples,double FixedClockS) {
++    if(!bEnabled)return true;if(!Close()||!Manifest||Directory.IsEmpty())return false;
++    FixedClock=FixedClockS;LastSubmitted=FixedClock>=0?FixedClock:0.;Rows=0;
++    if(!FFileHelper::SaveArrayToFile(CatalogBytes,*(Directory/TEXT("urban_tree_sway_materials.json"))))return false;
++    auto Proof=MakeShared<FJsonObject>();Proof->SetNumberField(TEXT("schema_version"),1);Proof->SetStringField(TEXT("model"),TEXT("height_squared_two_sine_v1"));
++    Proof->SetStringField(TEXT("material_catalog_file"),TEXT("urban_tree_sway_materials.json"));Proof->SetStringField(TEXT("material_catalog_sha256"),CatalogSha);
++    Proof->SetStringField(TEXT("sample_file"),WriteSamples?TEXT("urban_tree_sway_samples.csv"):TEXT(""));Proof->SetNumberField(TEXT("fixed_clock_s"),FixedClock);
++    Proof->SetStringField(TEXT("scope"),TEXT("Same static mesh packages; cloned source optics plus bounded optical WPO. CPU per-shutter material/uniform/customdata readback at first/middle/last instances, not deformed GPU vertices, biomechanical wind or collision calibration."));
++    TArray<TSharedPtr<FJsonValue>> Bindings;
++    for(int32 I=0;I<Groups.Num();++I) {
++        const auto& Entry=Groups[I];const auto* Group=Entry.Component.Get();if(!Group||Group->GetInstanceCount()!=Entry.Expected.Num())return false;
++        if(Entry.Expected.IsEmpty())continue;
++        auto Row=MakeShared<FJsonObject>();Row->SetNumberField(TEXT("group"),I);Row->SetStringField(TEXT("role"),Entry.Role);Row->SetStringField(TEXT("mesh"),Entry.Mesh);
++        Row->SetNumberField(TEXT("instances"),Entry.Expected.Num());Row->SetNumberField(TEXT("maximum_material_displacement_cm"),20);Row->SetNumberField(TEXT("disable_distance_m"),180);
++        TArray<TSharedPtr<FJsonValue>> Materials;for(auto* Material:Entry.CloneMaterials)Materials.Add(MakeShared<FJsonValueString>(Material->GetPathName()));Row->SetArrayField(TEXT("materials"),Materials);
++        TSet<int32> Indices={0,Entry.Expected.Num()/2,Entry.Expected.Num()-1};TArray<int32> Ordered=Indices.Array();Ordered.Sort();TArray<TSharedPtr<FJsonValue>> SamplesProof;
++        for(int32 Index:Ordered){auto S=MakeShared<FJsonObject>();S->SetNumberField(TEXT("index"),Index);S->SetArrayField(TEXT("expected_custom_data"),Numbers(Entry.Expected[Index]));SamplesProof.Add(MakeShared<FJsonValueObject>(S));}
++        Row->SetArrayField(TEXT("sampled_instances"),SamplesProof);Bindings.Add(MakeShared<FJsonValueObject>(Row));
++    }
++    Proof->SetArrayField(TEXT("bindings"),Bindings);auto Sources=MakeShared<FJsonObject>();
++    for(const TCHAR* File:{TEXT("Source/TruthTracks/TruthUrbanTreeSway.h"),TEXT("Source/TruthTracks/TruthUrbanTreeSway.cpp"),TEXT("Source/TruthTracks/TruthVegetation.cpp"),TEXT("Source/TruthTracks/TruthContextFeatures.cpp"),TEXT("Source/TruthTracks/TruthDataset.cpp"),TEXT("Source/TruthTracks/TruthSimulation.cpp"),TEXT("Source/TruthTracks/TruthSimulation.h"),TEXT("Source/TruthTracks/TruthUrbanCanopyGuard.h")}) {
++        TArray<uint8> Bytes;if(!FFileHelper::LoadFileToArray(Bytes,*(FPaths::ProjectDir()/File))||Bytes.Num()>2*1024*1024)return false;Sources->SetStringField(File,Digest(Bytes));
++    }
++    Proof->SetObjectField(TEXT("native_source_sha256"),Sources);Manifest->SetObjectField(TEXT("urban_tree_sway_runtime"),Proof);
++    if(!Save(Proof,Directory/TEXT("urban_tree_sway_runtime.json")))return false;
++    if(WriteSamples) {
++        Samples.Reset(IFileManager::Get().CreateFileWriter(*(Directory/TEXT("urban_tree_sway_samples.csv"))));if(!Samples)return false;
++        const FString Header=TEXT("frame,temporal_sample,time_s,group,instances,checked_instances,materials,current_s,previous_s,strength,clock_error,previous_clock_error,material_error,custom_data_error,identity_errors,passed\n");
++        FTCHARToUTF8 Bytes(*Header);Samples->Serialize((void*)Bytes.Get(),Bytes.Length());return !Samples->IsError();
++    }
++    return true;
++}
++
++bool FTruthUrbanTreeSway::Sample(int32 Frame,int32 TemporalSample,double TimeS,double CurrentS,double PreviousS,double Strength) {
++    if(!bEnabled)return true;if(!Samples)return false;
++    bool Passed=true;const double Expected=FixedClock>=0?FixedClock:TimeS;
++    for(int32 I=0;I<Groups.Num();++I) {
++        const auto& Entry=Groups[I];if(Entry.Expected.IsEmpty())continue;
++        const auto* Group=Entry.Component.Get();int32 Errors=0,Checked=0;double MaterialError=0,CustomError=0;
++        const double ClockError=FMath::Abs(CurrentS-Expected),PreviousError=FMath::Abs(PreviousS-LastSubmitted);
++        if(!Group||!Group->GetStaticMesh()||Group->GetStaticMesh()->GetPathName()!=Entry.Mesh||Group->GetInstanceCount()!=Entry.Expected.Num()||Group->NumCustomDataFloats!=3||Group->PerInstanceSMCustomData.Num()!=Entry.Expected.Num()*3)++Errors;
++        else {
++            TSet<int32> Indices={0,Entry.Expected.Num()/2,Entry.Expected.Num()-1};
++            for(int32 Index:Indices){for(int32 J=0;J<3;++J){const double X=Group->PerInstanceSMCustomData[Index*3+J];if(!FMath::IsFinite(X))++Errors;else CustomError=FMath::Max(CustomError,FMath::Abs(X-Entry.Expected[Index][J]));}++Checked;}
++            if(Group->GetNumMaterials()!=Entry.CloneMaterials.Num())++Errors;
++            for(int32 Slot=0;Slot<Entry.CloneMaterials.Num();++Slot) {
++                const auto* Material=Group->GetMaterial(Slot);float C=0,P=0,S=0;
++                if(!Material||Material->GetMaterial()!=Entry.CloneMaterials[Slot]->GetMaterial()||!Material->GetScalarParameterValue(FMaterialParameterInfo(TEXT("ShrubTime")),C)||
++                   !Material->GetScalarParameterValue(FMaterialParameterInfo(TEXT("ShrubPreviousTime")),P)||!Material->GetScalarParameterValue(FMaterialParameterInfo(TEXT("ShrubWindStrength")),S)||
++                   !FMath::IsFinite(C)||!FMath::IsFinite(P)||!FMath::IsFinite(S))++Errors;
++                // SetScalarParameterValue stores floats. Compare the exact
++                // submitted float conversion instead of widening time tolerance.
++                else MaterialError=FMath::Max(MaterialError,FMath::Max3(FMath::Abs(double(C)-double(float(CurrentS))),FMath::Abs(double(P)-double(float(PreviousS))),FMath::Abs(double(S)-double(float(Strength)))));
++            }
++        }
++        const bool Valid=Errors==0&&ClockError<1e-7&&PreviousError<1e-7&&MaterialError==0&&CustomError==0&&Strength>=0&&Strength<=1;Passed&=Valid;
++        const FString Line=FString::Printf(TEXT("%d,%d,%.12f,%d,%d,%d,%d,%.12f,%.12f,%.9f,%.12g,%.12g,%.12g,%.12g,%d,%d\n"),Frame,TemporalSample,TimeS,I,Entry.Expected.Num(),Checked,Entry.CloneMaterials.Num(),CurrentS,PreviousS,Strength,ClockError,PreviousError,MaterialError,CustomError,Errors,Valid?1:0);
++        FTCHARToUTF8 Bytes(*Line);Samples->Serialize((void*)Bytes.Get(),Bytes.Length());++Rows;
++    }
++    LastSubmitted=CurrentS;return Passed&&!Samples->IsError();
++}
++
++bool FTruthUrbanTreeSway::Close() {
++    if(!Samples)return true;Samples->Flush();const bool Passed=!Samples->IsError();Samples.Reset();return Passed;
++}
+--- /dev/null
++++ b/Source/TruthTracks/TruthUrbanTreeSway.h
+@@ -0,0 +1,32 @@
++#pragma once
++// Original MIT. Optional same-static-mesh material sway and bounded readback.
++#include "CoreMinimal.h"
++#include "Dom/JsonObject.h"
++class UHierarchicalInstancedStaticMeshComponent;
++class UMaterialInterface;
++
++struct FTruthUrbanTreeSway {
++    bool Initialize(const TSharedPtr<FJsonObject>& Scene,FString& Error);
++    bool Enabled() const {return bEnabled;}
++    bool Bind(UHierarchicalInstancedStaticMeshComponent* Group,const FString& Role,FString& Error);
++    bool Expect(UHierarchicalInstancedStaticMeshComponent* Group,int32 Index,float Seed,float HeightCm,float AnchorCm);
++    bool BeginRun(const FString& Directory,const TSharedPtr<FJsonObject>& Manifest,bool WriteSamples,double FixedClockS);
++    bool Sample(int32 Frame,int32 TemporalSample,double TimeS,double CurrentS,double PreviousS,double Strength);
++    bool Close();
++private:
++    struct FGroup {
++        TWeakObjectPtr<UHierarchicalInstancedStaticMeshComponent> Component;
++        FString Role,Mesh;
++        TArray<UMaterialInterface*> CloneMaterials;
++        TArray<FVector3f> Expected;
++    };
++    bool bEnabled=false;
++    TSharedPtr<FJsonObject> Catalog;
++    TArray<uint8> CatalogBytes;
++    FString CatalogSha;
++    TMap<FString,TSharedPtr<FJsonObject>> MeshRows,MaterialRows;
++    TArray<FGroup> Groups;
++    TUniquePtr<FArchive> Samples;
++    double FixedClock=-1,LastSubmitted=0;
++    int64 Rows=0;
++};
+--- a/Source/TruthTracks/TruthVegetation.cpp
++++ b/Source/TruthTracks/TruthVegetation.cpp
+@@ -1,4 +1,5 @@
+ #include "TruthSimulation.h"
++#include "TruthUrbanTreeSway.h"
+ #include "TruthUrbanCanopyGuard.h"
+ #include "TruthTreePalette.h"
+ #include "Misc/FileHelper.h"
+@@ -31,6 +32,8 @@
+     FTruthTreePalette Palette;
+     if(!Palette.Initialize(*Instances,bLegacy,bLegacyWarm)){bSurroundingsValid=false;return;}
+     TArray<UHierarchicalInstancedStaticMeshComponent*> Groups;
++    const bool UrbanSway=UrbanTreeSwayState&&UrbanTreeSwayState->Enabled();
++    auto SwayIndex=[&](int32 Index){return Palette.IsSwayIndex(Index)||UrbanSway;};
+     for(int32 MeshIndex=0;MeshIndex<Palette.Meshes.Num();++MeshIndex) {
+         auto* Mesh=Palette.Meshes[MeshIndex];
+         auto* Group=NewObject<UHierarchicalInstancedStaticMeshComponent>(this);
+@@ -38,9 +41,10 @@
+         Group->SetupAttachment(RootComponent);Group->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+         Group->InstanceStartCullDistance=350000;Group->InstanceEndCullDistance=500000;
+         Group->bAutoRebuildTreeOnInstanceChanges=false;
+-        if(Palette.IsSwayIndex(MeshIndex))Group->NumCustomDataFloats=3;
++        if(SwayIndex(MeshIndex))Group->NumCustomDataFloats=3;
++        if(UrbanSway&&!Palette.IsSwayIndex(MeshIndex)){FString Error;if(!UrbanTreeSwayState->Bind(Group,TEXT("core"),Error)){bSurroundingsValid=false;SetStatus(Error);return;}}
+         Group->RegisterComponent();SceneComponents.Add(Group);Groups.Add(Group);
+-        if(Palette.IsSwayIndex(MeshIndex))PrepareSwayTreeGroup(Group);
++        if(SwayIndex(MeshIndex))PrepareSwayTreeGroup(Group);
+     }
+     int32 Count=0;
+     int32 WetlandCount=0,OpenPineCount=0;
+@@ -56,12 +60,13 @@
+         RecordTreeRoot(O->GetStringField(TEXT("id")),Location,Scale,MeshMinimumZ,Group->GetStaticMesh()->GetPathName());
+         FTransform Transform(FRotator(0,O->GetNumberField(TEXT("yaw_deg")),0),Location,FVector(Scale*Width,Scale*Width,Scale));
+         const int32 Instance=Group->AddInstance(Transform,true);++Count;
+-        if(Palette.IsSwayIndex(Index)) {
++        if(SwayIndex(Index)) {
+             if(Palette.IsWetlandIndex(Index))++WetlandCount;
+             if(Index==Palette.OpenPineIndex)++OpenPineCount;
+             Group->SetCustomDataValue(Instance,0,float(FCrc::StrCrc32(*O->GetStringField(TEXT("id"))))/4294967295.f,false);
+             Group->SetCustomDataValue(Instance,1,Height,false);
+             Group->SetCustomDataValue(Instance,2,Location.Z+MeshMinimumZ*Scale,false);
++            if(UrbanSway&&!Palette.IsSwayIndex(Index)&&!UrbanTreeSwayState->Expect(Group,Instance,float(FCrc::StrCrc32(*O->GetStringField(TEXT("id"))))/4294967295.f,float(Height),float(Location.Z+MeshMinimumZ*Scale))){bSurroundingsValid=false;SetStatus(TEXT("Urban tree sway instance data are invalid."));return;}
+         }
+     }
+     VegetationProvenance=MakeShared<FJsonObject>();TArray<TSharedPtr<FJsonValue>> Assets;
+--- /dev/null
++++ b/tools/prepare_urban_canopy_sway.py
+@@ -0,0 +1,291 @@
++"""Original MIT opt-in bounded urban tree additions with same-mesh material sway.
++
++Preserve every existing tree row. Mapped stems need independent vegetation
++support; unmapped additions need both tall predicted canopy and NIR support.
++Clearance uses padded source-geometry slabs, not an asserted compiled mesh test.
++"""
++import argparse
++from collections import Counter
++import copy
++import datetime
++import hashlib
++import json
++import math
++import os
++from pathlib import Path
++import random
++import re
++import sys
++import urllib.parse
++import urllib.request
++import xml.etree.ElementTree as ET
++
++import numpy as np
++from PIL import Image
++from pyproj import Transformer
++from scipy.spatial import cKDTree
++import shapely
++from shapely.geometry import LineString, Point, Polygon
++from shapely.ops import unary_union
++
++ROOT=next(p for p in Path(__file__).resolve().parents if (p/'TruthTracks.uproject').exists())
++sys.path.insert(0,str(ROOT/'tools'))
++from ecology import ClimateSampler,CanopySampler,ForestTypeSampler,forest_conifer_fraction,profile,CODES
++from grade_roads import render_terrain
++from prepare_scene import local_point
++from refine_terrain_surface import terrain_heights
++from rendered_terrain_height import RenderedHeight
++from urban_tree_sway import MODEL,tip_bound_m,expand_radially
++
++
++def need(ok,text):
++    if not ok:raise ValueError(text)
++
++
++def path(value):
++    # Preserve the approved project Saved/Runs junction alias for read receipts.
++    p=Path(os.path.abspath(value if Path(value).is_absolute() else ROOT/value))
++    need(p.is_relative_to(ROOT),'Path leaves project');return p
++
++
++def receipt(value,expected=None,limit=256*1024**2):
++    p=path(value);need(0<p.stat().st_size<=limit,'Input byte budget exceeded')
++    h=hashlib.sha256()
++    with p.open('rb') as source:
++        for block in iter(lambda:source.read(1024**2),b''):h.update(block)
++    digest=h.hexdigest();need(expected is None or expected==digest,'Input hash changed: '+str(p))
++    return dict(file=p.relative_to(ROOT).as_posix(),sha256=digest)
++
++
++def read_json(value,expected=None):
++    r=receipt(value,expected,256*1024**2);return json.loads(path(value).read_bytes()),r
++
++
++def rng_for(identifier,seed):
++    return random.Random(int.from_bytes(hashlib.sha256(f'urban-canopy-v1:{seed}:{identifier}'.encode()).digest()[:8],'big'))
++
++
++def local_sample(array,extent,xy):
++    h,w=array.shape;u=(xy[:,0]-extent['west_m'])/(extent['east_m']-extent['west_m']);v=(extent['north_m']-xy[:,1])/(extent['north_m']-extent['south_m'])
++    good=(u>=0)&(u<1)&(v>=0)&(v<1);out=np.full(len(xy),np.nan)
++    out[good]=array[(v[good]*h).astype(int),(u[good]*w).astype(int)];return out
++
++
++def parse_mapped(raw):
++    if raw.lstrip().startswith(b'<'):
++        root=ET.fromstring(raw);nodes={int(e.attrib['id']):e for e in root.findall('node')};elements=[]
++        for e in root:
++            tags={v.attrib['k']:v.attrib['v'] for v in e.findall('tag')}
++            if e.tag=='node' and tags.get('natural')=='tree':elements.append(dict(type='node',id=int(e.attrib['id']),tags=tags,lat=float(e.attrib['lat']),lon=float(e.attrib['lon'])))
++            elif e.tag=='way' and tags.get('natural')=='tree_row':elements.append(dict(type='way',id=int(e.attrib['id']),tags=tags,nodes=[int(v.attrib['ref']) for v in e.findall('nd')]))
++        return elements
++    return [e for e in json.loads(raw)['elements'] if e.get('tags',{}).get('natural') in ('tree','tree_row')]
++
++
++def mapped_source(scene,folder,acquire=False,raw_file=None,raw_sha256=None):
++    original=scene['source'];candidate=raw_file or original.get('raw_file')
++    if raw_file:need(raw_sha256 is not None and path(raw_file).is_file(),'Explicit raw source needs existing file and SHA256')
++    if candidate and path(candidate).is_file():
++        ref=receipt(candidate,raw_sha256 if raw_file else original['raw_sha256'],16*1024**2)
++        return parse_mapped(path(candidate).read_bytes()),dict(**ref,provider='OpenStreetMap contributors',license='ODbL-1.0',attribution_url='https://www.openstreetmap.org/copyright',coverage='Retained original bounded extract; may not cover the full imagery crop.'),None
++    if not acquire:return [],None,'Original raw missing; optional acquisition disabled.'
++    lat,lon=scene['origin']['latitude'],scene['origin']['longitude'];t=scene['terrain'];radius=max(abs(t[k]) for k in ('west_m','east_m','south_m','north_m'))
++    need(-85<=lat<=85 and -180<=lon<=180 and 1<=radius<=2000,'Mapped tree query exceeds bounded core')
++    dy=radius/110000;dx=dy/math.cos(math.radians(lat));bbox=f'{lat-dy},{lon-dx},{lat+dy},{lon+dx}'
++    query=f'[out:json][timeout:30];(node["natural"="tree"]({bbox});way["natural"="tree_row"]({bbox}););out meta geom;'
++    url='https://overpass-api.de/api/interpreter?'+urllib.parse.urlencode(dict(data=query))
++    try:
++        request=urllib.request.Request(url,headers={'User-Agent':'TruthTracks/0.1 bounded mapped tree acquisition'})
++        with urllib.request.urlopen(request,timeout=40) as response:raw=response.read(16*1024**2+1)
++        need(0<len(raw)<=16*1024**2,'Mapped tree response exceeds16MiB');rows=parse_mapped(raw)
++        source=folder/'source';source.mkdir();p=source/(hashlib.sha256(raw).hexdigest()+'.json');p.write_bytes(raw)
++        return rows,dict(**receipt(p),provider='OpenStreetMap contributors',license='ODbL-1.0',attribution_url='https://www.openstreetmap.org/copyright',request_url=url,query=query,origin=scene['origin'],bbox_south_west_north_east=[lat-dy,lon-dx,lat+dy,lon+dx],fetched_utc=datetime.datetime.now(datetime.timezone.utc).isoformat()),None
++    except (OSError,ValueError,RuntimeError) as error:return [],None,str(error)
++
++
++class Profiles:
++    def __init__(self,file):
++        self.spec,self.binding=read_json(file);need(self.spec['schema_version']==1 and self.spec['passed'] and self.spec['palette_mode']=='static_default','Unsupported crown profile')
++        self.by_name={a['name']:a for a in self.spec['assets']};need(len(self.by_name)==len(self.spec['assets'])>=6,'Incomplete crown profiles')
++        self.dependencies=[]
++        for file_key,sha_key in [('native_selector_file','native_selector_sha256'),('runtime_geometry_file','runtime_geometry_sha256'),('context_renderer_file','context_renderer_sha256'),('native_height_proof_file','native_height_proof_sha256'),('warm_height_proof_file','warm_height_proof_sha256')]:
++            self.dependencies.append(receipt(self.spec[file_key],self.spec[sha_key]))
++        for a in self.by_name.values():
++            self.dependencies.extend([receipt(a['package_file'],a['package_sha256']),receipt(a['fbx_file'],a['fbx_sha256']),receipt(a['prepared_manifest_file'],a['prepared_manifest_sha256'])])
++            need(len(a['slabs'])==16 and .1<a['native_height_m']<=100 and abs(a['native_min_z_m'])<2,'Invalid native calibration')
++            need(all(math.isfinite(v) and v>=0 for v in [s['radius_m'] for s in a['slabs']]),'Invalid source radius')
++        need(self.spec.get('same_mesh_sway',{}).get('model')==MODEL,'Matching sway envelope profile required')
++        self.padding=float(self.spec['envelope_padding_m']);need(.25<=self.padding<=1,'Insufficient/invalid envelope padding')
++
++    def select(self,tree):
++        height=tree['height_m'];name=('SM_FirA','SM_FirB')[tree['variant']] if tree['kind']=='conifer' else 'SM_BroadleafA'
++        if tree['kind']=='conifer' and height<math.sqrt(self.by_name['SM_FirB']['native_height_m']*self.by_name['SM_FirYoungA']['native_height_m']):
++            name=min(('SM_FirYoungA','SM_FirYoungB','SM_FirYoungC'),key=lambda n:abs(math.log(height/self.by_name[n]['native_height_m'])))
++        if tree['kind']=='broadleaf' and tree.get('ecology_profile')=='low_latitude_temperate':
++            name=min(('SM_BroadleafA','SM_WarmBroadleafA'),key=lambda n:abs(math.log(height/self.by_name[n]['native_height_m'])))
++        need(name in self.by_name,'No selected source envelope');return self.by_name[name]
++
++    def envelope(self,tree,ground,*,context=False):
++        if tree.get('visual_form') in ('warm_needleleaf_wetland','open_evergreen_needleleaf') or (context and tree.get('ecology_profile')=='low_latitude_temperate'):
++            # Existing special forms are retained; block additions conservatively
++            # around them rather than inventing missing source-geometry proof.
++            # Context warm meshes use a separate compiled package; do not claim
++            # the core source slabs prove that package's exact crown shape.
++            return np.array(expand_radially([[ground-.3,ground+tree['height_m']+.3,tree['height_m']+self.padding]],tree['height_m'])),None
++        a=self.select(tree)
++        def slabs(profile):
++            scale=tree['height_m']/profile['native_height_m'];bottom=ground-.05-profile['native_min_z_m']*scale
++            return np.array([[bottom+s['z_min_m']*scale-self.padding,bottom+s['z_max_m']*scale+self.padding,s['radius_m']*scale*tree['width_scale']+self.padding] for s in profile['slabs']])
++        rows=slabs(a)
++        if context and tree['kind']=='conifer':
++            # TTLegacyContextTreeShapes is independent of the guarded core
++            # flag. Cover its mature A/B shape too, without enabling an override.
++            legacy=self.by_name[('SM_FirA','SM_FirB')[tree['variant']]]
++            if legacy['name']!=a['name']:rows=np.concatenate([rows,slabs(legacy)])
++        return np.asarray(expand_radially(rows,tree['height_m'])),a['name']
++
++
++def envelope_overlap(first,second,distance):
++    return bool(np.any((first[:,None,0]<=second[None,:,1])&(first[:,None,1]>=second[None,:,0])&(distance<first[:,None,2]+second[None,:,2])))
++
++
++def context_neighbors(scene):
++    """Match the actual native context selector/ground contract, read-only."""
++    spec=scene.get('surroundings',{}).get('features')
++    if not spec:return [],[]
++    data,ref=read_json(spec['file'],spec['sha256']);origin=scene['origin'];land=scene['surroundings']['meshes']['land']
++    need(spec['schema_version']==data['schema_version']==1 and data['display_only'] is True,'Invalid context feature schema')
++    need(abs(data['latitude']-origin['latitude'])<=1e-8 and abs(data['longitude']-origin['longitude'])<=1e-8 and abs(data['origin_altitude_m']-origin['altitude_m'])<=1e-5,'Context origin differs')
++    need(data['source']['land_mesh_sha256']==land['sha256'],'Context support mesh differs')
++    dependencies=[ref,receipt(land['file'],land['sha256'])];trees=data['trees'];need(isinstance(trees,list) and len(trees)<=120000,'Invalid context tree count')
++    for tree in trees:
++        need(len(tree['position'])==3 and all(math.isfinite(v) and abs(v)<=50000 for v in tree['position']),'Invalid context tree position')
++        need(tree['kind'] in ('conifer','broadleaf') and tree['variant'] in (0,1) and 1<=tree['height_m']<=100 and .2<=tree['width_scale']<=3,'Invalid context tree dimensions')
++    return trees,dependencies
++
++
++class Clearance:
++    def __init__(self,scene,profiles,terrain_mode):
++        self.scene=scene;self.profiles=profiles;self.terrain=render_terrain(scene);self.height=RenderedHeight(self.terrain,native=terrain_mode=='native')
++        self.bounds=self.terrain;self.buildings=unary_union([Polygon(np.asarray(b['footprint'])[:,:2],[np.asarray(h)[:,:2] for h in b.get('footprint_holes',[])]) for b in scene['buildings']])
++        water=[Polygon(np.asarray(p)[:,:2]) for p in scene.get('coast',{}).get('water_polygons',[])]
++        water.extend(Polygon(r['exterior'],r['holes']) for b in scene.get('inland_water',{}).get('bodies',[]) for r in b.get('regions',[]));self.water=unary_union(water)
++        triangles=[]
++        for name in ('asphalt','sidewalk','curbs'):
++            m=scene.get('road_surfaces',{}).get(name,{})
++            if m.get('vertices'):triangles.extend(np.asarray(m['vertices'],float)[np.asarray(m['triangles'],int).reshape(-1,3)])
++        self.road_tri=np.asarray(triangles).reshape(-1,3,3);self.road_polys=shapely.polygons(self.road_tri[:,:,:2]) if len(self.road_tri) else np.empty(0,dtype=object)
++        self.road_tree=shapely.STRtree(self.road_polys);self.road_zmin=self.road_tri[:,:,2].min(axis=1) if len(self.road_tri) else np.array([]);self.road_zmax=self.road_tri[:,:,2].max(axis=1) if len(self.road_tri) else np.array([])
++        self.fallback_roads=unary_union([LineString(np.asarray(r['points'])[:,:2]).buffer(r.get('width_m',7.4)/2+2) for r in scene['roads']]) if not len(self.road_tri) else None
++        self.wires=[];self.poles=[];poles={p['id']:p for p in scene.get('utilities',{}).get('poles',[])}
++        for p in poles.values():self.poles.append(Point(p['position'][:2]).buffer(.14))
++        for span in scene.get('utilities',{}).get('spans',[]):
++            need(span['a'] in poles and span['b'] in poles,'Known power span has missing endpoint')
++            pa,pb=poles[span['a']],poles[span['b']];xy=np.asarray([pa['position'][:2],pb['position'][:2]],float);z=terrain_heights(self.terrain,xy)+np.array([pa['height_m'],pb['height_m']])-.15
++            aa=np.r_[xy[0],z[0]];bb=np.r_[xy[1],z[1]];delta=bb-aa;length=np.linalg.norm(delta);need(length>0,'Degenerate known power span');direction=delta[:2]/np.linalg.norm(delta[:2]);right=np.r_[-direction[1],direction[0],0.];steps=max(8,min(64,math.ceil(length/2)));cables=int(span['cables'])
++            for cable in range(cables):
++                q=np.linspace(0,1,steps+1);points=aa+q[:,None]*delta+right*(0 if cables==1 else (cable/(cables-1)-.5)*1.6);points[:,2]-=4*span['sag_m']*q*(1-q)
++                for a,b in zip(points[:-1],points[1:]):self.wires.append((LineString([a[:2],b[:2]]),min(a[2],b[2])-1,max(a[2],b[2])+1))
++        self.poles=unary_union(self.poles);core=scene['vegetation']['instances'];context,self.context_dependencies=context_neighbors(scene);self.context_neighbor_count=len(context)
++        self.old=core+context;self.old_xy=np.asarray([t['position'][:2] for t in self.old]).reshape(-1,2)
++        old_heights=self.height.height(self.old_xy[:len(core)]) if core else []
++        self.old_env=[profiles.envelope(t,float(h))[0] for t,h in zip(core,old_heights)]
++        # Native context rendering uses the prepared P[2] support directly,
++        # unlike core roots, which reconstruct the rendered core terrain.
++        self.old_env.extend(profiles.envelope(t,float(t['position'][2]),context=True)[0] for t in context)
++        self.old_tree=cKDTree(self.old_xy) if len(self.old) else None
++        self.old_radius=max([x[:,2].max() for x in self.old_env],default=0);self.accepted=[]
++
++    def check(self,tree):
++        xy=np.asarray(tree['position'][:2],float);t=self.bounds
++        if not (t['west_m']<=xy[0]<=t['east_m'] and t['south_m']<=xy[1]<=t['north_m']):return 'outside_rendered_core',None
++        ground=float(self.height.height(xy[None,:])[0])
++        if not math.isfinite(ground):return 'nonfinite_rendered_ground',None
++        env,name=self.profiles.envelope(tree,ground);radius=float(env[:,2].max());point=Point(xy)
++        if not self.buildings.is_empty and self.buildings.distance(point)<=radius:return 'building_envelope',None
++        if not self.water.is_empty and self.water.distance(point)<=radius:return 'water_envelope',None
++        if self.fallback_roads is not None and self.fallback_roads.distance(point)<=radius:return 'fallback_road_envelope',None
++        ids=self.road_tree.query(point.buffer(radius))
++        if len(ids):
++            distances=shapely.distance(self.road_polys[ids],point)
++            if np.any((env[:,None,0]<=self.road_zmax[ids][None,:]+.1)&(env[:,None,1]>=self.road_zmin[ids][None,:]-.1)&(env[:,None,2]>=distances[None,:])):return 'road_surface_envelope',None
++        if not self.poles.is_empty and self.poles.distance(point)<=radius:return 'pole_envelope',None
++        for line,low,high in self.wires:
++            if np.any((env[:,0]<=high)&(env[:,1]>=low)&(env[:,2]>=line.distance(point))):return 'known_wire_envelope',None
++        if self.old_tree:
++            for i in self.old_tree.query_ball_point(xy,radius+self.old_radius):
++                if envelope_overlap(env,self.old_env[i],float(np.linalg.norm(self.old_xy[i]-xy))):return 'existing_tree_envelope',None
++        for other,other_env in self.accepted:
++            if envelope_overlap(env,other_env,float(np.linalg.norm(np.asarray(other['position'][:2])-xy))):return 'new_tree_envelope',None
++        return None,dict(ground_m=ground,selected_profile=name,slabs_m=env.tolist(),maximum_radius_m=radius,source_padding_m=self.profiles.padding,wind_padding_m=tip_bound_m(tree['height_m']),sway_model=MODEL)
++
++
++def proposals(scene,mapped,seed):
++    lat,lon=scene['origin']['latitude'],scene['origin']['longitude'];canopy=CanopySampler(scene['canopy_evidence']) if scene.get('canopy_evidence') else None
++    climate=ClimateSampler(scene['ecology']) if scene.get('ecology') else None;forest=ForestTypeSampler(scene['forest_type']) if scene.get('forest_type') else None
++    ve=scene.get('vegetation_evidence');need(ve and ve.get('status')=='ready','Urban additions need independent vegetation evidence')
++    r=receipt(ve['file'],ve['sha256'])
++    with np.load(path(r['file']),allow_pickle=False) as d:
++        red=d['red'].astype(float);nir=d['nir'].astype(float);ratio=np.divide(nir-red,nir+red,out=np.full_like(red,np.nan),where=d['valid']&(nir+red>0))
++    raster=scene['landcover_raster'];receipt(raster['file'],raster['source']['sha256']);classes=np.asarray(Image.open(path(raster['file'])))
++    candidates=[];held=Counter();rows=[m for m in mapped if m['type']=='node' and m.get('tags',{}).get('natural')=='tree'];held['retained_tree_rows_not_interpolated']=sum(m['type']=='way' for m in mapped)
++    for m in rows:
++        tags=m['tags']
++        if tags.get('denotation')=='dead' or any(k.startswith(('disused:','removed:','demolished:')) for k in tags):held['mapped_dead_or_lifecycle']+=1;continue
++        if tags.get('location') in ('roof','rooftop','underground','indoor') or tags.get('indoor','no')!='no':held['mapped_non_ground']+=1;continue
++        east,north,_=local_point(m['lat'],m['lon'],lat,lon);candidates.append(dict(id='osm_tree_node_'+str(m['id']),xy=(east,north),lon=m['lon'],lat=m['lat'],tags=tags,mapped=True,source_id=m['id']))
++    zone=min(60,math.floor((lon+180)/6)+1);epsg=(32600 if lat>=0 else 32700)+zone;forward=Transformer.from_crs(4326,epsg,always_xy=True);back=Transformer.from_crs(epsg,4326,always_xy=True);center=forward.transform(lon,lat);radius=scene['radius_m']*1.3;spacing=float(scene['vegetation'].get('candidate_spacing_m',8));need(5<=spacing<=30,'Invalid shared tree spacing')
++    for gx in range(math.floor((center[0]-radius)/spacing),math.ceil((center[0]+radius)/spacing)):
++        for gy in range(math.floor((center[1]-radius)/spacing),math.ceil((center[1]+radius)/spacing)):
++            cell=f'{epsg}:{gx}:{gy}:{seed}';rand=random.Random(int.from_bytes(hashlib.sha256(cell.encode()).digest()[:8],'big'));x=(gx+.5+rand.uniform(-.28,.28))*spacing;y=(gy+.5+rand.uniform(-.28,.28))*spacing;longitude,latitude=back.transform(x,y);east,north,_=local_point(latitude,longitude,lat,lon)
++            candidates.append(dict(id='urban_chm_'+hashlib.sha256(cell.encode()).hexdigest()[:16],xy=(east,north),lon=longitude,lat=latitude,tags={},mapped=False))
++    xy=np.asarray([c['xy'] for c in candidates]);green=local_sample(ratio,ve['extent_m'],xy);codes=local_sample(classes,raster,xy);out=[]
++    for c,ndvi,cover in zip(candidates,green,codes):
++        if not math.isfinite(ndvi) or ndvi<.2:held['NIR_missing_or_below_point2']+=1;continue
++        h=canopy.at(c['lon'],c['lat']) if canopy else None
++        if not c['mapped'] and (not math.isfinite(cover) or cover not in (30,50,60) or h is None or not math.isfinite(h) or h<3):held['unmapped_lacks_joint_support']+=1;continue
++        code,evidence=climate.at(c['lon'],c['lat']) if climate else (0,'legacy_unconditioned');model=profile(code,c['lat'])
++        if not model['trees']:model={**profile(27,c['lat']),'id':'mapped_or_canopy_supported_polar_override'}
++        rand=rng_for(c['id'],seed);leaf=c['tags'].get('leaf_type');fraction=forest_conifer_fraction(forest.at(c['lon'],c['lat']),model['conifer_fraction']) if forest else model['conifer_fraction'];kind='broadleaf' if leaf=='broadleaved' else 'conifer' if leaf=='needleleaved' else 'conifer' if rand.random()<fraction else 'broadleaf'
++        tagged=c['tags'].get('height','');match=re.fullmatch(r'\s*([0-9]+(?:\.[0-9]+)?)\s*(m|ft)?\s*',tagged);mapped_height=float(match.group(1))*(.3048 if match and match.group(2)=='ft' else 1) if match else None
++        if mapped_height is not None and .2<=mapped_height<=100:height=mapped_height;source='OSM height tag; not independently field verified'
++        elif h is not None and h>=3:height=min(100,h);source='CHMv2 predicted canopy top; observation date unresolved'
++        else:height=rand.uniform(*model[kind+'_height_m']);source='Seeded biome functional height prior for positively mapped stem; not measured'
++        tree=dict(id=c['id'],position=[*c['xy'],0.],kind=kind,variant=rand.randrange(2) if kind=='conifer' else 0,height_m=round(height,2),yaw_deg=round(rand.uniform(0,360),2),width_scale=round(rand.uniform(.8,1.15),3),climate_class=CODES[code],ecology_profile=model['id'],climate_evidence=evidence,height_source=source,source_canopy_height_m=h,
++                  urban_canopy=dict(schema_version=1,support='mapped_stem_and_independent_NIR' if c['mapped'] else 'joint_predicted_canopy_and_NIR',source_id=c.get('source_id'),tags=c['tags'],worldcover_class=int(cover) if math.isfinite(cover) else None,nir_dn_ratio=float(ndvi),canopy_zero_or_low_disagreement=bool(c['mapped'] and h is not None and h<3),type_source='mapped leaf_type' if leaf in ('broadleaved','needleleaved') else 'functional biome/forest prior; not measured species'))
++        out.append((0 if c['mapped'] else 1,tree))
++    return [t for _,t in sorted(out,key=lambda x:(x[0],hashlib.sha256(x[1]['id'].encode()).digest()))],dict(held)
++
++
++def prepare(scene_file,output_dir,profiles_file,*,seed=42,max_additions=512,terrain_mode='runtime',acquire_missing=False,raw_file=None,raw_sha256=None):
++    need(isinstance(seed,int) and 0<=seed<2**32 and isinstance(max_additions,int) and 0<=max_additions<=512,'Invalid seed/addition cap');need(terrain_mode in ('runtime','native'),'Explicit supported terrain mode required')
++    scene,source=read_json(scene_file);original_rows=copy.deepcopy(scene['vegetation']['instances']);folder=path(output_dir);need(not folder.exists(),'Fresh output folder required');need(folder.resolve().is_relative_to(ROOT),'Output resolves outside project');folder.mkdir(parents=True)
++    profiles=Profiles(profiles_file);catalog_ref=receipt('data/assets/urban_canopy_sway_v1.json')
++    need(profiles.spec['native_binder_recipe']['material_catalog']==catalog_ref,'Audited material binding differs from reviewed profile fork')
++    catalog,_=read_json(catalog_ref['file'],catalog_ref['sha256']);need(catalog['passed'] is True,'Saved material graph audit required')
++    mapped,mapped_ref,acquisition_error=mapped_source(scene,folder,acquire_missing,raw_file,raw_sha256)
++    options,held=proposals(scene,mapped,seed);clearance=Clearance(scene,profiles,terrain_mode);additions=[];ids={t['id'] for t in scene['vegetation']['instances']};need(len(ids)==len(scene['vegetation']['instances']),'Existing tree IDs not unique')
++    for tree in options:
++        if len(additions)>=max_additions:held['addition_budget']=held.get('addition_budget',0)+1;continue
++        if tree['id'] in ids:held['existing_id']=held.get('existing_id',0)+1;continue
++        reason,binding=clearance.check(tree)
++        if reason:held[reason]=held.get(reason,0)+1;continue
++        tree['position'][2]=binding['ground_m'];tree['urban_canopy'].update(clearance=binding,mapped_source=mapped_ref if tree['urban_canopy']['support']=='mapped_stem_and_independent_NIR' else None)
++        env=np.asarray(binding['slabs_m']);clearance.accepted.append((tree,env));additions.append(tree);ids.add(tree['id'])
++    need(len(ids)<=100000,'Native core tree budget exceeded')
++    scene['vegetation']['instances'].extend(additions)
++    need(scene['vegetation']['instances'][:len(original_rows)]==original_rows,'Existing tree rows changed')
++    dependencies=[receipt(ve['file'],ve['sha256']) for ve in [scene['vegetation_evidence'],scene.get('ecology'),scene.get('forest_type')] if ve]
++    raster=scene['landcover_raster'];dependencies.append(receipt(raster['file'],raster['source']['sha256']))
++    dependencies.extend(receipt(tile['file'],tile['sha256']) for tile in scene.get('canopy_evidence',{}).get('tiles',[]));dependencies.extend(clearance.context_dependencies)
++    tool_sources=[receipt('tools/urban_tree_sway.py')]+[receipt('tools/'+name) for name in ('ecology.py','grade_roads.py','prepare_scene.py','rendered_terrain_height.py','refine_terrain_surface.py','landscape_height_encoding.py')]
++    meta=dict(schema_version=1,enabled=True,seed=seed,maximum_additions=max_additions,terrain_mode=terrain_mode,palette_mode='static_default',source_scene=source,profiles=profiles.binding,profile_dependencies=profiles.dependencies,input_evidence=dependencies,tool_sources=tool_sources,mapped_source=mapped_ref,acquisition_error=acquisition_error,existing_rows_preserved=len(original_rows),context_neighbor_count=clearance.context_neighbor_count,context_envelope_scope="Hashed context prepared-Z roots; shared default source slabs plus legacy mature-conifer union; separate warm/special context assets use conservative full-height cylinder, not exact compiled bounds.",additions=len(additions),support_counts=dict(Counter(t['urban_canopy']['support'] for t in additions)),held_counts=held,producer=receipt(__file__),limitations=['Opt-in core additions only; existing rows retained. Context unchanged.','Padded16-slab source-FBX envelopes with native height/pivot receipts, not an exact current compiled Nanite XYZ/GPU collision test. Same default static mesh geometry with proposed bounded material sway; no PVE/native-wind asset substitution. Bound audited clone materials; runtime GPU deformation and visual acceptance remain separate.','Building/water projections are conservatively infinite vertically. Roads use actual3D submitted triangles; missing meshes use full projected road exclusion. Known power cables use supplied static sag geometry plus1m vertical margin; not regulatory clearance or complete utility inventory.','Crowns must not overlap existing core, context or new padded envelopes. Context prepared-Z support and feature/landmesh SHA are bound; context mature legacy conifer shapes are also covered. Special existing forms lacking exact source profiles use a deliberately large full-height cylinder.','Mapped/NAIP/model observations can disagree or be stale. Species, crown dimensions, missing heights and seasonal state remain explicit visual priors.','Finite root heights reconstruct selected rendered LOD0 terrain mode; actual native root/mesh admission remains pending.'])
++    meta['same_mesh_sway']=dict(schema_version=1,model=MODEL,strength_maximum=1.,tip_bound_m='min(0.12,0.008*height_m)',extra_radial_clearance=True,material_authoring_and_native_integration_pending=False,material_catalog=catalog_ref)
++    scene['urban_canopy_generation']=meta;target=folder/'scene.json';target.write_text(json.dumps(scene,separators=(',',':'))+'\n',encoding='utf-8')
++    report=dict(passed=True,scene=receipt(target),**meta);(folder/'preparation.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');need(receipt(scene_file)==source,'Original scene changed during preparation');return report
++
++
++if __name__=='__main__':
++    p=argparse.ArgumentParser(description=__doc__);p.add_argument('scene');p.add_argument('--output-dir',required=True);p.add_argument('--profiles',default='data/assets/vegetation/urban_tree_profiles_sway_v1.json');p.add_argument('--seed',type=int,default=42);p.add_argument('--max-additions',type=int,default=512);p.add_argument('--terrain-mode',choices=('runtime','native'),default='runtime');p.add_argument('--acquire-missing',action='store_true');p.add_argument('--raw-file');p.add_argument('--raw-sha256');a=p.parse_args()
++    r=prepare(a.scene,a.output_dir,a.profiles,seed=a.seed,max_additions=a.max_additions,terrain_mode=a.terrain_mode,acquire_missing=a.acquire_missing,raw_file=a.raw_file,raw_sha256=a.raw_sha256)
++    print(json.dumps({k:r[k] for k in ('passed','scene','existing_rows_preserved','additions','support_counts','held_counts','acquisition_error')}))
+--- /dev/null
++++ b/tools/urban_tree_sway.py
+@@ -0,0 +1,32 @@
++"""Original MIT. Shared bounded optical tree sway, metres and explicit seconds.
++
++Artistic small breeze only, not branch mechanics or a wind-speed calibration.
++Current and previous clocks are supplied by the existing native shrub clock.
++"""
++import math
++
++MODEL='height_squared_two_sine_v1'
++INPUTS=['World','Seed','Height','Anchor','Clock','Strength']
++# cm in the material; .7+.3=1 and the rounded direction length is below1.
++CODE='float w=saturate((World.z-Anchor)/max(1.,Height)); float phase=Seed*6.28318530718; float sway=.7*sin(Clock*1.2+phase)+.3*sin(Clock*2.9+phase*1.71); float a=min(12.,max(0.,Height)*.008)*w*w*sway*saturate(Strength); return float3(a*.9284766,a*.3713906,0);'
++DIRECTION=(.9284766,.3713906)
++
++
++def tip_bound_m(height_m):
++    if not math.isfinite(height_m) or not 0<height_m<=100:raise ValueError('Invalid tree height')
++    return min(.12,.008*height_m)
++
++
++def offset_m(z_m,anchor_m,height_m,seed,clock_s,strength=1.):
++    bound=tip_bound_m(height_m)
++    if not all(math.isfinite(x) for x in (z_m,anchor_m,seed,clock_s,strength)):raise ValueError('Nonfinite sway input')
++    weight=min(1.,max(0.,(z_m-anchor_m)/max(.01,height_m)))
++    phase=seed*2*math.pi;sway=.7*math.sin(clock_s*1.2+phase)+.3*math.sin(clock_s*2.9+phase*1.71)
++    a=bound*weight*weight*sway*min(1.,max(0.,strength))
++    return (a*DIRECTION[0],a*DIRECTION[1],0.)
++
++
++def expand_radially(slabs,height_m):
++    """Return new slabs: original source padding remains, separate wind added."""
++    extra=tip_bound_m(height_m)
++    return [[low,high,radius+extra] for low,high,radius in slabs]

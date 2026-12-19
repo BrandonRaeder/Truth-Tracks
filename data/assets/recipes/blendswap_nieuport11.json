@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Nieuport11",
+  "title": "Nieuport 11 \"B\u00e9b\u00e9\" (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/legacy_migration_79fee26e1c9fa8f8c7ea/derived.blend",
+    "sha256": "eb6b39558e96f225dc7b655da70eb08732cc13b2311fff1cb1775ffe95420594"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/extracted/Nieuport-11/nieuport11.blend",
+    "bytes": 7471228,
+    "archive_entry": "Nieuport-11/nieuport11.blend",
+    "sha256": "79fee26e1c9fa8f8c7ea9564024acd5ae9448eb7ddc7a0fd6fa423bccbb429b7"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69485",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "4e5b14a5161968ca2462688b9ea44a579734f3b1dfa0bb94e41ee766e23e6ada"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/extracted/Nieuport-11/Read-Me.txt",
+        "sha256": "48b0896d794aca824e7bd4104d65ece979a359cfc517f398d828b3ba7ffef019"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_nieuport11.json",
+        "sha256": "f9aefed9385dde814dbecf6e423c59a909be594668697b71e1791c94144eb7c2"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 7.5,
+      "length": 5.8
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.museeairespace.fr/aller-plus-haut/collections/nieuport-xi/ ; original museum aircraft span and length. Height is not independently established by this source."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes2",
+        "ailesB",
+        "ailesH",
+        "axe",
+        "baguette",
+        "cables",
+        "caches",
+        "capot",
+        "direction",
+        "fuselage",
+        "gun",
+        "interieur",
+        "intvitres",
+        "montants",
+        "moteur",
+        "pieds",
+        "profondeur",
+        "roueD",
+        "roueG",
+        "structure",
+        "structure.001",
+        "tourvitres",
+        "trous",
+        "vitres"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice"
+      ],
+      "pivot_source": [
+        -2.850836992263794,
+        0,
+        0.0869864821434021
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Symmetric two-blade bounds midpoint; original source object origin is zero and is not used."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.4,
+        0.32,
+        0.19
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/legacy_migration_79fee26e1c9fa8f8c7ea/Textures/97c9b15f1f2aa1731597.png",
+        "sha256": "97c9b15f1f2aa173159740e1907a7965c85b306ed7fef1b6ab07df7c935f1ea9"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_3": {
+      "base_color": [
+        0.065,
+        0.075,
+        0.085
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_4": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "moteur": "TT_Original_DarkMetal",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed landing gear, separate wooden propeller. Rotary engine geometry remains static inside its cowl; no cockpit instruments or pilot. Bounded cruise only.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

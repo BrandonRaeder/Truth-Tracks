@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://truthtracks.local/schemas/building_archetype_v1.schema.json",
+  "title": "TruthTracks inferred building profile v1",
+  "description": "A preview profile, not native scene acceptance or a measured architectural reconstruction. Status mapped means recorded tag, not independent survey.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "generator", "building_id", "palette_id", "palette_sha256", "input_sha256", "footprint_metrics", "environment", "attributes", "render_support", "limitations"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "generator": {"const": "building_archetypes_v1"},
+    "building_id": {"type": "string", "minLength": 1, "maxLength": 512},
+    "palette_id": {"const": "truthtracks_building_archetypes_v1"},
+    "palette_sha256": {"$ref": "#/$defs/sha256"},
+    "input_sha256": {"$ref": "#/$defs/sha256"},
+    "footprint_metrics": {
+      "type": "object", "additionalProperties": false,
+      "required": ["outer_area_m2", "net_area_m2", "perimeter_m", "compactness", "vertices"],
+      "properties": {
+        "outer_area_m2": {"type": "number", "minimum": 0.5},
+        "net_area_m2": {"type": "number", "minimum": 0.5},
+        "perimeter_m": {"type": "number", "exclusiveMinimum": 0},
+        "compactness": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+        "vertices": {"type": "integer", "minimum": 3, "maximum": 20000}
+      }
+    },
+    "environment": {
+      "type": "object",
+      "required": ["status", "construction_prior", "regional_architecture"],
+      "properties": {
+        "status": {"enum": ["unavailable", "prepared_climate"]},
+        "construction_prior": {"enum": ["neutral", "cold_shedding", "wet_shedding"]},
+        "regional_architecture": {"const": "unavailable"},
+        "source_sha256": {"$ref": "#/$defs/sha256"},
+        "source_file": {"type": "string"},
+        "koppen": {"type": "string"},
+        "lookup": {"enum": ["native_cell", "nearest_land_cell_within_2km", "unresolved"]},
+        "scope": {"type": "string"},
+        "climate_period": {"type": ["string", "null"]},
+        "classification_resolution": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false,
+      "allOf": [{"if": {"properties": {"status": {"const": "prepared_climate"}}}, "then": {"required": ["koppen", "lookup", "source_sha256", "scope"]}}]
+    },
+    "attributes": {
+      "type": "object", "additionalProperties": false,
+      "required": ["use", "family", "height_m", "wall_material", "roof_material", "wall_color_linear", "roof_color_linear", "roof_shape", "floors", "floor_height_m", "bay_width_m", "window_width_m", "window_height_m", "window_sill_m", "rhythm", "trim", "entry"],
+      "properties": {
+        "use": {"allOf": [{"$ref": "#/$defs/attribute"}, {"properties": {"value": {"enum": ["residential", "commercial", "industrial", "garage", "parking", "canopy", "unknown"]}}}]},
+        "family": {"allOf": [{"$ref": "#/$defs/attribute"}, {"properties": {"value": {"enum": ["dwelling_lowrise", "residential_multistorey", "commercial_lowrise", "commercial_tall", "industrial_large", "ancillary", "parking", "canopy", "generic_lowrise"]}}}]},
+        "height_m": {"$ref": "#/$defs/positive"},
+        "wall_material": {"allOf": [{"$ref": "#/$defs/attribute"}, {"properties": {"value": {"enum": ["brick", "plaster", "concrete", "timber", "metal", "glass"]}}}]},
+        "roof_material": {"allOf": [{"$ref": "#/$defs/attribute"}, {"properties": {"value": {"enum": ["slate", "metal", "membrane", "shingle", "glass", "grass"]}}}]},
+        "wall_color_linear": {"$ref": "#/$defs/rgb"},
+        "roof_color_linear": {"$ref": "#/$defs/rgb"},
+        "roof_shape": {"$ref": "#/$defs/attribute"},
+        "floors": {"allOf": [{"$ref": "#/$defs/attribute"}, {"properties": {"value": {"type": "integer", "minimum": 1, "maximum": 100}}}]},
+        "floor_height_m": {"$ref": "#/$defs/positive"},
+        "bay_width_m": {"$ref": "#/$defs/positive"},
+        "window_width_m": {"$ref": "#/$defs/positive"},
+        "window_height_m": {"$ref": "#/$defs/positive"},
+        "window_sill_m": {"$ref": "#/$defs/positive"},
+        "rhythm": {"allOf": [{"$ref": "#/$defs/attribute"}, {"properties": {"value": {"enum": ["regular", "paired", "alternating_width", "wide_ground_storey", "sparse_service", "none"]}}}]},
+        "trim": {"allOf": [{"$ref": "#/$defs/attribute"}, {"properties": {"value": {"enum": ["light", "dark", "wall_related"]}}}]},
+        "entry": {"$ref": "#/$defs/attribute"}
+      }
+    },
+    "render_support": {
+      "type": "object", "additionalProperties": false,
+      "required": ["roof_geometry", "current_roof_fallback", "facade_detail", "context_detail", "rhythm_trim_entry"],
+      "properties": {
+        "roof_geometry": {"enum": ["available", "not_implemented"]},
+        "current_roof_fallback": {"enum": ["flat", "gabled"]},
+        "facade_detail": {"const": "existing_core_kit"},
+        "context_detail": {"const": "existing_shared_facade_shader"},
+        "rhythm_trim_entry": {"const": "staged_hooks_not_active"}
+      }
+    },
+    "limitations": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "attribute": {
+      "type": "object", "additionalProperties": false,
+      "required": ["value", "status", "source"],
+      "properties": {
+        "value": {}, "status": {"enum": ["mapped", "derived", "inferred", "unsupported"]},
+        "source": {"type": "string", "minLength": 1}, "raw": {}, "note": {"type": "string"}
+      }
+    },
+    "positive": {"allOf": [{"$ref": "#/$defs/attribute"}, {"properties": {"value": {"type": "number", "exclusiveMinimum": 0}}}]},
+    "rgb": {"allOf": [{"$ref": "#/$defs/attribute"}, {"properties": {"value": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number", "minimum": 0, "maximum": 1}}}}]}
+  }
+}

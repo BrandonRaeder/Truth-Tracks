@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_T50",
+  "title": "T-50 PAK FA \"Golden Eagle\" Russian Jet Fighter Aircraft (distant approximation)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/cycles_pbr/T50/pbr.blend",
+    "sha256": "4265a736e1eaae0b9ef2498c5ac8f81cda63142166cde65dcfc3c634b5ebd21d"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/95ecb8ebddde46119c20/extracted/T-50 Jet Fighter.blend",
+    "archive_entry": "T-50 Jet Fighter.blend",
+    "sha256": "de4c0b2ff4ab39a4f3c25e2aecab7613e67bc4e4a85d8326697679c7dd4c59b9",
+    "bytes": 1386324
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "http://www.blendswap.com/blends/view/79368",
+    "author": "Blend Swap asset79368 uploader (name absent from supplied license)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/95ecb8ebddde46119c20/extracted/79368 - LICENSE.html",
+        "sha256": "b2714eeb2611973d41a43f6b5feb71188f02443b01c91d6aa2fe0db40b353be5"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_t50.json",
+        "sha256": "41de367881ab6e3f82e39fce87b1ddd0066c188a8cb818fcf8b474c71e4ae2e4"
+      }
+    ],
+    "notice": "Specific packaged CC0 grant for asset79368. Plain selected exterior/scalar finishes only; cockpit photographs, source bitmaps and scripts omitted. Uploader name absent from supplied notice; source link retained.",
+    "third_party_rights_pending": false,
+    "conflicting_terms": false
+  },
+  "geometry": {
+    "forward_axis": "+X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 14.0
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Rounded14m T50/Su57-family appearance span prior. Original model source span7.0855 units and length9.9351 units are uniformly doubled. No exact prototype, height or manufacturer performance acceptance."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Bodywork",
+        "Bodywork.001",
+        "Bodywork.002",
+        "Bodywork.003",
+        "Bodywork.004",
+        "Bodywork.005",
+        "Bodywork.006",
+        "Cockpit glare cover",
+        "Cone",
+        "Cone.002",
+        "Cone.003",
+        "Cone.004",
+        "Cone.005",
+        "Cube",
+        "Cube.001",
+        "Cube.002"
+      ]
+    }
+  ],
+  "materials": {
+    "Cockpit": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.045,
+        0.055,
+        0.065
+      ]
+    },
+    "cockpit plastic": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.023650916293263435,
+        0.023650916293263435,
+        0.023650916293263435
+      ]
+    },
+    "exhaust pipes": {
+      "metallic": 0.8,
+      "roughness": 0.6,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.021979251876473427,
+        0.018508628010749817,
+        0.0
+      ]
+    },
+    "Glass": {
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "specular": 0.5,
+      "opacity": 0.16,
+      "alpha_mode": "blend",
+      "base_color": [
+        0.5015318393707275,
+        0.5925797820091248,
+        0.5584713220596313
+      ]
+    },
+    "gold": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.06372083723545074,
+        0.06177525594830513,
+        0.04672861471772194
+      ]
+    },
+    "Material.001": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.03,
+        0.035,
+        0.04
+      ]
+    },
+    "Material.002": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.03,
+        0.035,
+        0.04
+      ]
+    },
+    "Material.003": {
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "specular": 0.5,
+      "opacity": 0.16,
+      "alpha_mode": "blend",
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    "Metal Slats": {
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "configuration": "Fixed source landing gear/controls and selected exterior. Important rotors animate; small moving parts remain static.",
+  "changes": [
+    "Uniform size normalization and explicit exterior selection; source indexed shape preserved unless a separately recorded rigid pose is applied.",
+    "Original unbranded scalar finish; publisher images/scripts and detailed instrument/font layers omitted. Explicit Unreal sidedness/winding preparation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_or_class_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "calibrated_dimensions": false,
+    "approximate_scale_basis": "Rounded14m T50/Su57-family appearance span prior. Original model source span7.0855 units and length9.9351 units are uniformly doubled. No exact prototype, height or manufacturer performance acceptance.",
+    "default_scene_allowed": false,
+    "limitations": [
+      "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+      "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+      "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+      "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+      "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+    ]
+  }
+}

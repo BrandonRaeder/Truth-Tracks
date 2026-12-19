@@ -1,0 +1,43 @@
+{
+  "id": "b777_longbody_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 73.86000185008075,
+  "wing_span_m": 64.8,
+  "wing_area_m2": 437.0,
+  "mass_kg": 250000.0,
+  "inertia_kg_m2": [
+    20995200.0,
+    40914749.049704485,
+    58814451.59721926
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.04140869706597119,
+  "nominal_speed_mps": 230.0,
+  "accepted_speed_range_mps": [
+    180.0,
+    260.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured United Airlines Boeing 777-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.boeing.com/commercial/777/design-highlights :777-300ER reference span64.8m,length73.9m; Boeing airport-planning drawing indexed at https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/777-200LR-300ER-F_Rev_G.pdf lists length73.86m. Source exactvariant not supplied. Long-fuselage source fitted to this reference envelope,not relabeled as a certified300ER; no short200-series dimensions substituted. Gear-up height unverified.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "zero_lift_drag_coefficient": 0.021,
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 700000.0,
+  "density_lapse_exponent": 0.8
+}

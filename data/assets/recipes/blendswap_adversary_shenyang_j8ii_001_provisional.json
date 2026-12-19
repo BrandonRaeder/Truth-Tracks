@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Adversary_shenyang_j8II_001",
+  "title": "PROVISIONAL SI REVIEW: source shenyang_j8II.001",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "runtime_admission_allowed": false,
+  "source": {
+    "file": "Saved/AssetReview/modern_source_review/988636c943f8b2e2852d/frozen.blend",
+    "sha256": "2c5a532174a02116d171765eddf16a71e8a8309595f0d9dc6e27c2c69e216cca"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/988636c943f8b2e2852d/source.blend",
+    "sha256": "988636c943f8b2e2852d07ee80c601d21fa34275019c2538849d3feaa8b0a7f7",
+    "bytes": 4388244,
+    "archive_entry": "lo-poly Adversary aircraft.blend"
+  },
+  "source_collection": {
+    "id": "AdversaryAircraftPack",
+    "member_key": "shenyang_j8II_001"
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Ishmael",
+    "source_url": "https://blendswap.com/blend/31098",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/adversary_page.html",
+        "sha256": "badee27a29afcc8a037d62ec559ae0570300b2a6040345055e760186678c3a9b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+        "sha256": "4775aaabf2559dbe51fd349b73396c96b88b0e79103ee24c74ec77f6045c90a0"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current specific uploader CC0 mesh/scalar-finish declaration with title/version/rounded-size binding. Source member identity and manufacturer dimensions remain pending. No bitmap or source script retained."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.350390625000001,
+      "length": 20.317394256591797
+    },
+    "origin": "bounds_center",
+    "dimension_tolerance_fraction": 0.01,
+    "dimension_basis": "Provisional0.1metre/source-unit technical stage only. Source labels and manufacturer dimensions are not accepted. Explicit member-scale/variant review remains before runtime admission."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "shenyang_j8II.001"
+      ]
+    }
+  ],
+  "materials": {
+    "black.012": {
+      "base_color": [
+        0.010021704249083996,
+        0.010021704249083996,
+        0.010021704249083996
+      ],
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "dark_gray.012": {
+      "base_color": [
+        0.12370995432138443,
+        0.12370995432138443,
+        0.12370995432138443
+      ],
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "glass.012": {
+      "base_color": [
+        0.009594961069524288,
+        0.031043054535984993,
+        0.11493532359600067
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "red.005": {
+      "base_color": [
+        0.1328635960817337,
+        0.008603535592556,
+        0.0033961976878345013
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "tan.011": {
+      "base_color": [
+        0.2667609453201294,
+        0.21789506077766418,
+        0.13040921092033386
+      ],
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "changes": [
+    "Explicit source-member selection and provisional uniform SI conversion; original indexed geometry,UVs,sharp edges and scalar finish retained.",
+    "Shader graphs replaced by explicit scalar PBR definitions; source camera/lights/scripts excluded."
+  ],
+  "configuration": "Staged source aircraft silhouette only. No runtime registration,physics,exact manufacturer scale or close-up realism acceptance."
+}

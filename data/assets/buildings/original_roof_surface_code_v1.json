@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "stage_only": true,
+  "scope": "Original shared core/context roof material/colour producer, new graph namespace/native binding and operational/source-profile transition only; building geometry and existing canonical sources/materials unchanged.",
+  "license_file": {
+    "file": "tmp/shared_roof_surface_v1/snapshots/Source/TruthTracks/BUILDING_ROOF_SURFACE_LICENSE",
+    "sha256": "ee0da4a6056e424d652f7689b89b0dd94684a1c5438157c988fba29fa692f068",
+    "bytes": 1729
+  },
+  "files": [
+    {
+      "file": "data/assets/buildings/roof_surface_texture_inputs_v1.json",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/data/assets/buildings/roof_surface_texture_inputs_v1.json",
+      "sha256": "e7a56bfccd6e77ac8e7146e3d319325bfd95e172bba2030e30f311339412e8da",
+      "bytes": 11841,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "Source/TruthTracks/BUILDING_ROOF_SURFACE_LICENSE",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/Source/TruthTracks/BUILDING_ROOF_SURFACE_LICENSE",
+      "sha256": "ee0da4a6056e424d652f7689b89b0dd94684a1c5438157c988fba29fa692f068",
+      "bytes": 1729,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "Source/TruthTracks/TruthContextFeatures.cpp",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/Source/TruthTracks/TruthContextFeatures.cpp",
+      "sha256": "39003373c7fe3b4eaa77fdccc4f97be4489cec0eea1cbe6599eee7bf478d97fc",
+      "bytes": 20272,
+      "new": false,
+      "base_sha256": "819db599bf08c2eb873b03a582d6cb2a77ce883af2d3e6f2e8aad6882d1e25b2"
+    },
+    {
+      "file": "Source/TruthTracks/TruthRoofSurface.cpp",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/Source/TruthTracks/TruthRoofSurface.cpp",
+      "sha256": "a980c24ce00daaf60312f6647f7aa751c03cbdb2f1d892d679aeca6be54b99fc",
+      "bytes": 13669,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "Source/TruthTracks/TruthRoofSurface.h",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/Source/TruthTracks/TruthRoofSurface.h",
+      "sha256": "bd6ab505a7254ecae96c03f501337369af3dba0de755640edbaed2d2c7325957",
+      "bytes": 1446,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/Source/TruthTracks/TruthSimulation.cpp",
+      "sha256": "b1272c4f20790f8c0ff2cbccc12ba430f3800bdace7d8ce1435b7c21e13082e9",
+      "bytes": 122109,
+      "new": false,
+      "base_sha256": "f140a5f98f713eed7a3f18bf88707dd7485b836a4a753d361dabd87f95360c2f"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/Source/TruthTracks/TruthSimulation.h",
+      "sha256": "2e9db11ce2cbb10a3fd075b86d22ef58a734699040e06e6f18e49316ae522d3f",
+      "bytes": 33032,
+      "new": false,
+      "base_sha256": "550f36e94a5813b433df9a4e4833c09b78f8e8f674cf5dcee31d2c9c4afb32d2"
+    },
+    {
+      "file": "tools/audit_roof_surface_materials.py",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/tools/audit_roof_surface_materials.py",
+      "sha256": "7e092604317883fb94c92715c8a0669420400b02fb8a86144a9a120588d3f32a",
+      "bytes": 1445,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "tools/author_roof_surface_materials.py",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/tools/author_roof_surface_materials.py",
+      "sha256": "9f9c8e2225a77a67272aab23e32c439b040d7d6b49fd593b4ed469929577bf4c",
+      "bytes": 3713,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "tools/roof_surface_appearance.py",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/tools/roof_surface_appearance.py",
+      "sha256": "38dee838085f689f3bc213660cb06f61fbbdda38d7ea713a44f177ac06c6a07d",
+      "bytes": 8067,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "tools/roof_surface_materials.py",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/tools/roof_surface_materials.py",
+      "sha256": "6e7eff65e4cce983c2ec48989a055f88da953ec7ad114523edede19df6d20ce4",
+      "bytes": 4265,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "tools/roof_surface_replay.py",
+      "snapshot": "tmp/shared_roof_surface_v1/snapshots/tools/roof_surface_replay.py",
+      "sha256": "ec14d1a71c81cad4c51a3ff10e62c927f4d1e2286a79a431474e55a947dddbcb",
+      "bytes": 7062,
+      "new": true,
+      "base_sha256": null
+    }
+  ],
+  "historical_grants": [
+    "Source/TruthTracks/BUILDING_WALL_LICENSE",
+    "Source/TruthTracks/BUILDING_WALL_COMPILE_FIX_LICENSE"
+  ],
+  "reused_source_receipts": [
+    {
+      "file": "data/assets/buildings/provenance.json",
+      "sha256": "dd53cfb2f24930a7b99a462160a4613bac3c6ba28d4af6acfc4bf4d69ac18b03",
+      "bytes": 9321
+    },
+    {
+      "file": "data/assets/surfaces/provenance.json",
+      "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a",
+      "bytes": 14613
+    },
+    {
+      "file": "data/assets/buildings/roof_texture_stats.json",
+      "sha256": "97366c1f0bd78a2f2782ad8c556b09be7262488d5cec0726045451eb3f8364dd",
+      "bytes": 2362
+    }
+  ],
+  "third_party_scope": "Unreal proprietary dependency; OSM retained source/tag obligations and imagery licenses unchanged. Existing12texture packages/CC0 PolyHaven receipts retained, no new downloads or asset copies."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "d3a_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 10.29209638977016,
+  "wing_span_m": 14.5288,
+  "wing_area_m2": 34.9,
+  "mass_kg": 3300,
+  "inertia_kg_m2": [
+    13931.67794304,
+    10486.797561535675,
+    23197.55172934689
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.0657848784289865,
+  "nominal_speed_mps": 62,
+  "accepted_speed_range_mps": [
+    53,
+    75
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Aichi D3A Val-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://planesoffame.org/aircraft/plane-D3A2 ; Source exact D3A subvariant and manufacturer reference attitude remain unverified. Full level source envelope agrees within5percent; do not infer measured handling or ground operation.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "power_prior",
+  "power_w": 969410,
+  "propulsive_efficiency": 0.8
+}

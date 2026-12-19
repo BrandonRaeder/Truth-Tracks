@@ -1,0 +1,89 @@
+// Original TruthTracks implementation, MIT.
+// Coastal water optics V2 for the default (two-swell-mode) coastal materials M_RuntimeWater_VesselWakes /
+// M_NativeWater_VesselWakes (tools/author_runtime_water.py). Pixel-only optical slopes; the vertex displacement
+// (two swell modes coupled to the default ship seakeeping) is unchanged and not computed here.
+//
+// V1 summed the two globally coherent swell slopes with eight single-direction ripple trains: a few crossed
+// plane waves form a regular diagonal lattice at mid distance. V2 is a wind-driven, non-repeating sum:
+//  - 8 bands (0.09-40 m, ratio ~0.42), 4 components each: per-component wavelength jitter (incommensurate) and
+//    stratified directional spread around the downwind direction (wider for short waves), hashed phases;
+//  - saturation-range slope spectrum (equal slope variance per log band) with a Pierson-Moskowitz low-frequency
+//    cut at the wind's peak wavelength; total mean square slope from Cox & Munk (1954) for the wind speed, of
+//    which half is resolved here and half is micro roughness;
+//  - macro variation: wave-group envelopes on the long bands and advected wind gust patches ("cat's paws") on
+//    the short bands, plus a slow domain warp that bends short crests: no global period at any scale;
+//  - every component is filtered by its projected pixel footprint (anisotropic, from ddx/ddy of world position)
+//    so unresolved slope moves into roughness instead of aliasing (moire/shimmer); roughness is capped so screen
+//    reflections persist at distance.
+// Dispersion sqrt(g k + (tension/rho) k^3) on the explicit SimulationTime clock: deterministic, no history.
+// Appearance prior; not a measured spectrum, breaking model or calibrated optics.
+#ifndef TRUTH_COASTAL_WAVES_V2
+#define TRUTH_COASTAL_WAVES_V2
+
+float TCW2Hash(int2 c,uint salt) {
+    uint h=uint(c.x)*0x8da6b343u^uint(c.y)*0xd8163841u^salt*0xcb1ab31fu;
+    h^=h>>13;h*=0x5bd1e995u;h^=h>>15;return float(h&0x00ffffffu)*(1.0/16777216.0);
+}
+// Smooth value noise in [0,1].
+float TCW2Value(float2 p,uint salt) {
+    float2 i=floor(p),f=p-i;float2 u=f*f*(3-2*f);int2 c=int2(i);
+    float a=TCW2Hash(c,salt),b=TCW2Hash(c+int2(1,0),salt),d=TCW2Hash(c+int2(0,1),salt),e=TCW2Hash(c+int2(1,1),salt);
+    return lerp(lerp(a,b,u.x),lerp(d,e,u.x),u.y);
+}
+
+// UV: world XY (m, UE frame: X east, Y south). Wind: U10 (m/s) and meteorological FROM direction (deg true).
+void TCW2CoastalOptics(float2 UV,float Clock,float WindU10,float WindFromDeg,float MacroSlopes,inout float2 slope,inout float unresolved) {
+    const float g=9.80665,TwoPi=6.28318530718;
+    float U=clamp(WindU10,0.5,25.0);
+    float from=WindFromDeg*0.0174532925199433;
+    float2 wd=float2(-sin(from),cos(from));          // downwind, UE frame
+    float2 dX=ddx(UV),dY=ddy(UV);
+    // Default swell modes (identical phases to the displacement), kept for geometric consistency but modulated by
+    // a group envelope so their crests do not print a lattice.
+    float env=.55+.9*TCW2Value(UV/97.0+float2(.31,.77),11u);
+    {
+        float k1=TwoPi/24.0,k2=TwoPi/9.0;float2 d1=float2(0.8,0.6),d2=float2(-0.28,0.96);
+        float p1=k1*dot(UV,d1)-sqrt(g*k1)*Clock,p2=k2*dot(UV,d2)-sqrt(g*k2)*Clock+1.3;
+        float2 s1=0.12*k1*d1*MacroSlopes,s2=0.035*k2*d2*MacroSlopes;
+        float2 f1=k1*float2(dot(d1,dX),dot(d1,dY)),f2=k2*float2(dot(d2,dX),dot(d2,dY));
+        float a1=exp(-.18*dot(f1,f1)),a2=exp(-.18*dot(f2,f2));
+        slope+=env*(s1*cos(p1)*a1+s2*cos(p2)*a2);
+        unresolved+=.5*(dot(s1,s1)*(1-a1*a1)+dot(s2,s2)*(1-a2*a2));
+    }
+    float mss=.003+.00512*U;                          // Cox & Munk clean-surface mean square slope
+    float bandVar=.5*mss/8.0;                         // resolved half, equal per band
+    float lambdaPeak=max(.85*U*U,4.0);                // ~2 pi U^2 / (0.77 g): PM peak wavelength
+    // Gusts: wind patches advected downwind (cat's paws); short waves follow the local wind.
+    float2 gq=(UV-wd*(.45*U*Clock))/140.0;
+    float gust=.35+1.3*smoothstep(.2,.8,.6*TCW2Value(gq,21u)+.4*TCW2Value(gq*2.7+float2(.4,.1),22u));
+    float group=.6+.8*TCW2Value((UV-wd*(1.6*Clock))/43.0,23u);
+    float2 warp=3.0*float2(TCW2Value(UV/29.0,31u),TCW2Value(UV/29.0+float2(.5,.5),32u))-1.5;
+    [unroll]for(int b=0;b<8;b++) {
+        float lambdaBand=40.0*pow(.42,float(b));
+        float pm=exp(-1.25*(lambdaBand/lambdaPeak)*(lambdaBand/lambdaPeak));
+        float spread=.45+.09*float(b);
+        float bandMod=b<3?group:lerp(1.0,gust,saturate((float(b)-2.0)/3.0));
+        [unroll]for(int j=0;j<4;j++) {
+            uint id=uint(b*4+j);
+            float r0=TCW2Hash(int2(id,7),41u),r1=TCW2Hash(int2(id,9),42u),r2=TCW2Hash(int2(id,13),43u);
+            float lambda=lambdaBand*(.8+.4*r0);
+            float k=TwoPi/lambda;
+            // Stratified directional spread (four jittered quarters of +-1.6 spread about downwind).
+            float ang=1.6*spread*((float(j)+r1)*.5-1.0)+atan2(wd.y,wd.x);
+            float2 dir=float2(cos(ang),sin(ang));
+            float2 q=UV+(b>=3?warp:float2(0,0));
+            float omega=sqrt(g*k+7.4e-5*k*k*k);
+            float phase=k*dot(q,dir)-omega*Clock+TwoPi*r2;
+            float2 f=k*float2(dot(dir,dX),dot(dir,dY));
+            float atten=exp(-.18*dot(f,f));
+            float A=sqrt(bandVar*pm/2.0)*bandMod;       // 4 components x A^2/2 = band variance
+            slope+=A*cos(phase)*dir*atten;
+            unresolved+=.5*A*A*(1-atten*atten);
+        }
+    }
+    // Micro (capillary) slope below the shortest band: roughness only, wind/gust dependent.
+    unresolved+=.1*.5*mss*gust;
+    // Keep reflections at grazing distances (screen traces fade out above ~0.3 roughness).
+    unresolved=min(unresolved,pow(.24,4.0)-pow(.08,4.0));
+}
+#endif

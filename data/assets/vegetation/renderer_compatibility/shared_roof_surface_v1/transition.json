@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "model": "reviewed_roof_only_context_transition_v1",
+  "file": "Source/TruthTracks/TruthContextFeatures.cpp",
+  "old_source": {
+    "file": "data/assets/vegetation/renderer_compatibility/shared_roof_surface_v1/context_before.cpp",
+    "sha256": "819db599bf08c2eb873b03a582d6cb2a77ce883af2d3e6f2e8aad6882d1e25b2",
+    "bytes": 18210
+  },
+  "new_source": {
+    "file": "data/assets/vegetation/renderer_compatibility/shared_roof_surface_v1/context_after.cpp",
+    "sha256": "39003373c7fe3b4eaa77fdccc4f97be4489cec0eea1cbe6599eee7bf478d97fc",
+    "bytes": 20272
+  },
+  "roof_header": {
+    "file": "data/assets/vegetation/renderer_compatibility/shared_roof_surface_v1/roof_header.h",
+    "sha256": "bd6ab505a7254ecae96c03f501337369af3dba0de755640edbaed2d2c7325957",
+    "bytes": 1446
+  },
+  "wall_header": {
+    "file": "data/assets/vegetation/renderer_compatibility/shared_roof_surface_v1/wall_header.h",
+    "sha256": "63be6be8c94e05082cf353d918a3f146618241f50dab1e1b2a6595384abc1db7",
+    "bytes": 1275
+  },
+  "installed_roof_header_file": "Source/TruthTracks/TruthRoofSurface.h",
+  "installed_wall_header_file": "Source/TruthTracks/TruthWallAppearance.h",
+  "old_sha256": "819db599bf08c2eb873b03a582d6cb2a77ce883af2d3e6f2e8aad6882d1e25b2",
+  "new_sha256": "39003373c7fe3b4eaa77fdccc4f97be4489cec0eea1cbe6599eee7bf478d97fc",
+  "tree_palette_transform_block_sha256": "cfbc52297f3dd2aed385acfad833eb3d4ec79d3f8ab78ec100305138ccb0eab1",
+  "tree_renderer_suffix_sha256": "c2fc3b9f7deccd1abcc18161f5986aa8ad1e393a31adbb765eec316c4b0ce49d",
+  "allowed_extra_include": "#include \"TruthRoofSurface.h\"",
+  "scope": "Exact reviewed roof-only native source pair. Original profile/scene/dependency hashes remain historical; current source is separately identified. Unchanged tree palette/transform preprocessing, renderer suffix, pre-function namespace and all previous includes; new self-contained roof header has same prior wall include list and no macro definitions. No arbitrary drift acceptance or new tree/GPU evidence."
+}

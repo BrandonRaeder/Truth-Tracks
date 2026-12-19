@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Starship",
+  "title": "Beechcraft StarShip One (original finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/exterior_texture_batch/BlendSwap_Starship/source.blend",
+    "sha256": "661110034d86272c8ccc8de3d0236145ac7024d6459da60b19dd4b7ca584bbf8"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/extracted/Starship/starship.blend",
+    "archive_entry": "Starship/starship.blend",
+    "bytes": 4654040,
+    "sha256": "0a75cfa80d1c340332aa0656fd74b3a0f78fdb971462edee703d11c85954a18a"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "source_url": "http://www.blendswap.com/blends/view/70264",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "89a196f1d7e9a13f6e87782ee9c9dcb682d44ce63e088bc84d1f7ec0cf901a38"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/extracted/Starship/Read-Me.txt",
+        "sha256": "6465de5800617e7b88390aeaaa0d3616ddedcdfcfb5d2fa0aaee945e76b85e46"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_starship.json",
+        "sha256": "d8995d897d23bd0d3bbe5d7f82dd28922bd2e3af65047df6cf025ecf1c4967f1"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_starship_exterior_texture.json",
+        "sha256": "e73373a6bf5d1465f143c2f7496ee0db31ae02a6b7d402ef5420984e340aa191"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC-BY-3.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review. Selected exact archive exterior atlas is also covered by its specific texture review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 16.57858,
+      "length": 14.046199999999999
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://pimaair.org/museum-aircraft/beechcraft-starship/ ; owner museum2000A span54ft4.7in,length46ft1in. Source is a Starship-family approximation, not an identified serial or proof-of-concept scale model. Height/propeller diameter and local sections remain unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "air",
+        "canardD",
+        "canardG",
+        "derives",
+        "directionD",
+        "directionG",
+        "fuselage",
+        "interieur",
+        "intporte",
+        "inttour",
+        "intvitres",
+        "moteurs",
+        "planchet",
+        "porte",
+        "profondeurD",
+        "profondeurG",
+        "separation",
+        "trous_1",
+        "trouscanardD",
+        "trouscanardG",
+        "vitres",
+        "voletDE",
+        "voletDI",
+        "voletGE",
+        "voletGI",
+        "TT_ClosedGearBay_6",
+        "TT_ClosedGearBay_7",
+        "TT_Starship_NoseBayCover"
+      ]
+    },
+    {
+      "role": "PropellerD",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        5.570713996887207,
+        1.558469533920288,
+        0.17660099267959595
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner radial centre and blade axial midpoint; visual RPM is an uncoupled scenario prior. Pusher geometry retained for Starship."
+    },
+    {
+      "role": "PropellerG",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        5.570713996887207,
+        -1.558469533920288,
+        0.17660099267959595
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner radial centre and blade axial midpoint; visual RPM is an uncoupled scenario prior. Pusher geometry retained for Starship."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/legacy_migration_0a75cfa80d1c340332aa/Textures/4f954c6f5862875c51e1.png",
+        "sha256": "4f954c6f5862875c51e13722e6f6236598dcbd298c641843cbdc824bd3e7bcb7"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "TTExteriorUV"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_7": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_11": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.025,
+        0.065,
+        0.16
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "air": "TT_Original_DarkMetal",
+    "canardD": "TT_Original_Accent",
+    "canardG": "TT_Original_Accent",
+    "derives": "TT_Original_Accent",
+    "heliceD": "TT_Original_DarkMetal",
+    "heliceG": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static cruise: source deployed gear/door parts removed. Original replacement covers follow the two main bay loops and an explicitly authored lower nose-box outline. No measured gear linkage, retraction animation or ground operation.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged.",
+    "Restore reviewed exterior diffuse atlas using an exact UV-only source copy. Geometry, scale, profile, rotors and all other material specifications are retained."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/legacy_migration_0a75cfa80d1c340332aa/derived.blend",
+      "sha256": "cb9c44279d629b2ef270e033f88c70e24cc4b90885992c4c87d8608d7750b547"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 0.9934600140401889,
+      "bounds_flu_m": [
+        [
+          -7.007298378126153,
+          -8.28929,
+          -1.8051988301028838
+        ],
+        [
+          7.007298378126153,
+          8.28929,
+          1.805198830102884
+        ]
+      ],
+      "dimensions_flu_m": [
+        14.014596756252306,
+        16.57858,
+        3.610397660205768
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.0022499497193328266
+      },
+      "dimension_basis": "https://pimaair.org/museum-aircraft/beechcraft-starship/ ; owner museum2000A span54ft4.7in,length46ft1in. Source is a Starship-family approximation, not an identified serial or proof-of-concept scale model. Height/propeller diameter and local sections remain unverified.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/legacy_remaining_openings.json",
+      "sha256": "468520f8b6e0ef3ef240ae2f2e49167415825a7f85e5fa4a76cd665dd8bba96a"
+    },
+    "removed_objects": [
+      "axeA",
+      "axeB",
+      "roueA",
+      "roueD",
+      "roueG",
+      "trainD1",
+      "trainD2",
+      "trainG1",
+      "trainG2",
+      "porteAD1",
+      "porteAD2",
+      "porteAG1",
+      "porteAG2",
+      "porteD1",
+      "porteD2",
+      "porteD3",
+      "porteG1",
+      "porteG2",
+      "porteG3"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_6",
+        "source_group": 6,
+        "source_loop": 0,
+        "vertices": 10,
+        "triangles": 8,
+        "bounds": [
+          [
+            1.3712139129638672,
+            1.064844012260437,
+            -0.7362539768218994
+          ],
+          [
+            2.30865478515625,
+            2.606929063796997,
+            -0.14075100421905518
+          ]
+        ],
+        "outward_normal_source": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_7",
+        "source_group": 7,
+        "source_loop": 0,
+        "vertices": 10,
+        "triangles": 8,
+        "bounds": [
+          [
+            1.3712139129638672,
+            -2.6071250438690186,
+            -0.7362539768218994
+          ],
+          [
+            2.30865478515625,
+            -1.0650399923324585,
+            -0.14075100421905518
+          ]
+        ],
+        "outward_normal_source": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "name": "TT_Starship_NoseBayCover",
+        "vertices": 7,
+        "triangles": 5,
+        "outward_normal_source": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "basis": "Convex outline in sourceXY of the actual lower nose gear-box rim vertices with sourceZ below -0.65. Nonplanar source surface heights retained; explicitly authored static cover, no CAD or retraction-linkage acceptance.",
+        "vertices_source": [
+          [
+            -6.387887001037598,
+            0.175027996301651,
+            -0.6938760280609131
+          ],
+          [
+            -6.387887001037598,
+            -0.1750280112028122,
+            -0.6938740015029907
+          ],
+          [
+            -5.404574394226074,
+            -0.29237499833106995,
+            -0.7594199180603027
+          ],
+          [
+            -4.819826126098633,
+            -0.29237499833106995,
+            -0.7838430404663086
+          ],
+          [
+            -4.819826126098633,
+            -0.28101399540901184,
+            -0.7885029315948486
+          ],
+          [
+            -4.819827079772949,
+            0.29237401485443115,
+            -0.6524059772491455
+          ],
+          [
+            -5.404574394226074,
+            0.29237401485443115,
+            -0.7594209909439087
+          ]
+        ],
+        "scope": "Explicit authored static replacement panel, not a measured door mechanism."
+      }
+    ],
+    "configuration_source": {
+      "file": "data/assets/legacy_remaining_cruise_configuration.json",
+      "sha256": "413f2982254085e8f17fd7ee8a99326381bb6d465b6b8af7d12191e9e2ff4712"
+    }
+  }
+}

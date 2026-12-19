@@ -1,0 +1,55 @@
+{
+  "id": "blendswap_r22_powered_prior_v1",
+  "integration": "rotorcraft_powered_v1",
+  "mass_kg": 550,
+  "inertia_kg_m2": [
+    420.0,
+    1200.0,
+    1400.0
+  ],
+  "rotor_radius_m": 3.8354,
+  "main_rpm": 530.4,
+  "maximum_continuous_power_w": 92466.78407620151,
+  "induced_power_factor": 1.15,
+  "profile_power_w": 11000,
+  "transmission_efficiency": 0.86,
+  "density_lapse_exponent": 1,
+  "maximum_thrust_weight_ratio": 1.8,
+  "tail_arm_m": 4.608052015304565,
+  "reaction_torque_sign": 1,
+  "drag_area_body_m2": [
+    0.8,
+    1.7,
+    1.7
+  ],
+  "maximum_speed_mps": 45,
+  "maximum_climb_mps": 3,
+  "maximum_descent_mps": 1.5,
+  "maximum_tilt_deg": 25,
+  "collective_slew_per_s": 0.25,
+  "attitude_slew_deg_s": 10,
+  "reference": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r22_poh_1_f2700c9508.pdf ; Robinson section1 p1-3 later-aircraft drawing and p1-4 rotor data. Span refers to main rotor diameter25ft2in in the authored transverse blade pose; length259in is forebody-to-tail, not maximum swept overall345in. Height107in. Exact source variant unverified.",
+  "reference_scope": "Manufacturer R22 POH:25ft2in main rotor diameter,510RPM at100%,124BHP maximum continuous at104%,main11:47 reduction and tail3:2 increase. Tail/main speed ratio47/11*3/2. Exact downloaded variant unverified.",
+  "assumptions": "550kg scenario mass; unmeasured inertia, drag areas, induced/profile loss, controller and speed envelope.14-percent shaft power reserve for transmission/accessories/tail rotor. Measured mesh hub separation replaces nominal tail arm. Constant RPM; no blade flapping, cyclic disk lag or landing physics. Tail moment arm uses measured selected mesh hub separation; CG remains a geometric reference.",
+  "excluded_operations": [
+    "ground contact",
+    "takeoff/landing acceptance",
+    "autorotation",
+    "engine failure",
+    "vortex ring state",
+    "steep descent",
+    "ground effect",
+    "blade stall",
+    "manufacturer handling calibration"
+  ],
+  "runtime_admitted": false,
+  "calibration": "Unmeasured R22-family powered free-flight prior with manufacturer rotor diameter, governed RPM and continuous engine power. Mass/inertia/losses/drag/control response are scenario assumptions; not flight-training acceptance.",
+  "reference_length_m": 6.705443534282104,
+  "wing_span_m": 7.670799999999998,
+  "minimum_clearance_m": 300.0,
+  "nominal_speed_mps": 20.0,
+  "accepted_speed_range_mps": [
+    0,
+    45
+  ]
+}

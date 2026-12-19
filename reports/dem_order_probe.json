@@ -1,0 +1,168 @@
+{
+  "sources": {
+    "old": {
+      "metadata": {
+        "provider": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+        "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=json&bbox=-105.88348861459956%2C39.66022162162162%2C-105.87471138540043%2C39.66697837837838&bboxSR=4326&imageSR=4326&size=129%2C129&format=tiff&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&pixelType=F32&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicLockRaster%22%2C+%22lockRasterIds%22%3A+%5B62459%5D%2C+%22mosaicOperation%22%3A+%22MT_FIRST%22%7D",
+        "response": {
+          "href": "https://elevation.nationalmap.gov/arcgis/rest/directories/elevation_output/3DEPElevation_ImageServer/_ags_5660163e_2203_4da8_800f_c412298179d1.tif",
+          "width": 129,
+          "height": 129,
+          "extent": {
+            "xmin": -105.88348861459956,
+            "ymin": 39.66022162162162,
+            "xmax": -105.87471138540043,
+            "ymax": 39.66697837837838,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "scale": 0
+        },
+        "fetched_utc": "2026-10-13T00:08:23.515919+00:00",
+        "sha256": "85a6648e34f3c386ce916bd420e1d8436ce1c5b4586beabd34d46ec1a216d9c8",
+        "bytes": 262982,
+        "license": "US government public-domain data; source attribution retained"
+      },
+      "shape": [
+        129,
+        129
+      ],
+      "range_m": [
+        3468.677490234375,
+        3731.96923828125
+      ]
+    },
+    "new": {
+      "metadata": {
+        "provider": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+        "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=json&bbox=-105.88348861459956%2C39.66022162162162%2C-105.87471138540043%2C39.66697837837838&bboxSR=4326&imageSR=4326&size=129%2C129&format=tiff&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&pixelType=F32&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicLockRaster%22%2C+%22lockRasterIds%22%3A+%5B124003%5D%2C+%22mosaicOperation%22%3A+%22MT_FIRST%22%7D",
+        "response": {
+          "href": "https://elevation.nationalmap.gov/arcgis/rest/directories/elevation_output/3DEPElevation_ImageServer/_ags_f091b73a_aa27_4670_b76d_09e068a2c802.tif",
+          "width": 129,
+          "height": 129,
+          "extent": {
+            "xmin": -105.88348861459956,
+            "ymin": 39.66022162162162,
+            "xmax": -105.87471138540043,
+            "ymax": 39.66697837837838,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "scale": 0
+        },
+        "fetched_utc": "2026-10-13T00:08:25.839441+00:00",
+        "sha256": "92704df2255d5bf16a50072c284a2cdc75a8fe9a0b5f625ec5548a92b9d00f2c",
+        "bytes": 262982,
+        "license": "US government public-domain data; source attribution retained"
+      },
+      "shape": [
+        129,
+        129
+      ],
+      "range_m": [
+        3468.592041015625,
+        3731.85009765625
+      ]
+    },
+    "old_new": {
+      "metadata": {
+        "provider": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+        "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=json&bbox=-105.88348861459956%2C39.66022162162162%2C-105.87471138540043%2C39.66697837837838&bboxSR=4326&imageSR=4326&size=129%2C129&format=tiff&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&pixelType=F32&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicLockRaster%22%2C+%22lockRasterIds%22%3A+%5B62459%2C+124003%5D%2C+%22mosaicOperation%22%3A+%22MT_FIRST%22%7D",
+        "response": {
+          "href": "https://elevation.nationalmap.gov/arcgis/rest/directories/elevation_output/3DEPElevation_ImageServer/_ags_7225d43b_bd70_4677_a8c8_b7c5cdb37025.tif",
+          "width": 129,
+          "height": 129,
+          "extent": {
+            "xmin": -105.88348861459956,
+            "ymin": 39.66022162162162,
+            "xmax": -105.87471138540043,
+            "ymax": 39.66697837837838,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "scale": 0
+        },
+        "fetched_utc": "2026-10-13T00:08:27.824201+00:00",
+        "sha256": "85a6648e34f3c386ce916bd420e1d8436ce1c5b4586beabd34d46ec1a216d9c8",
+        "bytes": 262982,
+        "license": "US government public-domain data; source attribution retained"
+      },
+      "shape": [
+        129,
+        129
+      ],
+      "range_m": [
+        3468.677490234375,
+        3731.96923828125
+      ]
+    },
+    "new_old": {
+      "metadata": {
+        "provider": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+        "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=json&bbox=-105.88348861459956%2C39.66022162162162%2C-105.87471138540043%2C39.66697837837838&bboxSR=4326&imageSR=4326&size=129%2C129&format=tiff&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&pixelType=F32&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicLockRaster%22%2C+%22lockRasterIds%22%3A+%5B124003%2C+62459%5D%2C+%22mosaicOperation%22%3A+%22MT_FIRST%22%7D",
+        "response": {
+          "href": "https://elevation.nationalmap.gov/arcgis/rest/directories/elevation_output/3DEPElevation_ImageServer/_ags_3fce0d5d_3e8e_406c_8cac_9cd703ee198c.tif",
+          "width": 129,
+          "height": 129,
+          "extent": {
+            "xmin": -105.88348861459956,
+            "ymin": 39.66022162162162,
+            "xmax": -105.87471138540043,
+            "ymax": 39.66697837837838,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          },
+          "scale": 0
+        },
+        "fetched_utc": "2026-10-13T00:08:28.671955+00:00",
+        "sha256": "92704df2255d5bf16a50072c284a2cdc75a8fe9a0b5f625ec5548a92b9d00f2c",
+        "bytes": 262982,
+        "license": "US government public-domain data; source attribution retained"
+      },
+      "shape": [
+        129,
+        129
+      ],
+      "range_m": [
+        3468.592041015625,
+        3731.85009765625
+      ]
+    }
+  },
+  "comparisons": {
+    "old_new/old": {
+      "equal": true,
+      "max_difference_m": 0.0,
+      "mean_difference_m": 0.0
+    },
+    "old_new/new": {
+      "equal": false,
+      "max_difference_m": 1.425048828125,
+      "mean_difference_m": 0.1125163584947586
+    },
+    "new_old/old": {
+      "equal": false,
+      "max_difference_m": 1.425048828125,
+      "mean_difference_m": 0.1125163584947586
+    },
+    "new_old/new": {
+      "equal": true,
+      "max_difference_m": 0.0,
+      "mean_difference_m": 0.0
+    },
+    "old/new": {
+      "equal": false,
+      "max_difference_m": 1.425048828125,
+      "mean_difference_m": 0.1125163584947586
+    }
+  },
+  "documentation": "https://developers.arcgis.com/rest/services-reference/enterprise/mosaic-rules/"
+}

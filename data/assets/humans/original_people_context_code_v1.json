@@ -1,0 +1,30 @@
+{
+  "license": "MIT for original scoped additions only",
+  "license_receipt": {
+    "file": "tools/PEOPLE_CONTEXT_LICENSE",
+    "sha256": "a20dd9f9f98b696de5f88badfa979a2ec059d3083e254fc81aa603d1695fc6dc"
+  },
+  "stage": {
+    "file": "tmp/people_context_obstacles_v1/manifest.json",
+    "sha256": "551a0c463b20d982f051c3bebf89d857926d9b5993e9d669ae239232d06724d2"
+  },
+  "integration_patch": {
+    "file": "tmp/people_context_obstacles_v1/integration.patch",
+    "sha256": "37ab44a1d8a8b303813db301fef452968c3225e29cfc431c70ead6764fc74601"
+  },
+  "files": [
+    {
+      "file": "Source/TruthTracks/TruthScenePeople.cpp",
+      "sha256": "f8f08c6fa8a3a4013095f40dfed4a4ff44452c7a985362f392e25d872794e4f7"
+    },
+    {
+      "file": "tools/people_context_obstacles.py",
+      "sha256": "9ea519605d7b07f2f5d97d2e9481b0dbbadebf000a3e64ab3f90e2c5f11680ed"
+    },
+    {
+      "file": "tools/prepare_scene_people.py",
+      "sha256": "5435c5e6c9f96f58ab2f3d3e1b5b8f65ce01624b1200c488dd29ca3c09b6bdf2"
+    }
+  ],
+  "excludes": "Preexisting source, Unreal Engine, third-party assets and geographic source data retain their existing terms."
+}

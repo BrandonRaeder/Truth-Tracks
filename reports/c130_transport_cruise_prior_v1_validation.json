@@ -1,0 +1,174 @@
+{
+  "passed": true,
+  "profile_file": "data\\dynamics\\candidate_flight_profiles\\c130_transport_cruise_prior_v1.json",
+  "profile_sha256": "8829059f7e2efdc3b4b49a4de47fa283e18c5545de8ed0621d6d36b8713fb310",
+  "cases": [
+    {
+      "case": "level",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "within_speed_envelope": true,
+        "bounded_angles": true,
+        "final_altitude": true,
+        "final_heading": true,
+        "final_speed": true,
+        "actuator_slew": true,
+        "level_altitude": true,
+        "bank_command_slew": true
+      },
+      "seconds": 120,
+      "samples": 14400,
+      "requested_speed_change_mps": 0,
+      "requested_altitude_change_m": 0,
+      "altitude_range_m": [
+        499.9820150939405,
+        500.0827632253647
+      ],
+      "airspeed_range_mps": [
+        129.99425379891483,
+        130.00067174607534
+      ],
+      "maximum_alpha_rad": 0.011789514421671088,
+      "maximum_beta_rad": 4.6270089129638724e-05,
+      "maximum_bank_deg": 0.08070913610842875,
+      "final_altitude_error_m": 0.008730963006655656,
+      "final_heading_error_deg": 0.06211248727560553,
+      "final_speed_error_mps": 0.005745359730553901,
+      "model_xml_sha256": "ae7d655d163dbe4f21c8ff944bc3e98f68e9f25439450ac55053a381372a01e5"
+    },
+    {
+      "case": "turn",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "within_speed_envelope": true,
+        "bounded_angles": true,
+        "final_altitude": true,
+        "final_heading": true,
+        "final_speed": true,
+        "actuator_slew": true,
+        "bank_command_slew": true
+      },
+      "seconds": 120,
+      "samples": 14400,
+      "requested_speed_change_mps": 0,
+      "requested_altitude_change_m": 0,
+      "altitude_range_m": [
+        499.53463186619285,
+        500.40476855121557
+      ],
+      "airspeed_range_mps": [
+        129.97950125853532,
+        130.03874641490486
+      ],
+      "maximum_alpha_rad": 0.023032151062399683,
+      "maximum_beta_rad": 0.003007772372510366,
+      "maximum_bank_deg": 30.016817477977852,
+      "final_altitude_error_m": 0.00044414256217351067,
+      "final_heading_error_deg": 0.06880072989341034,
+      "final_speed_error_mps": 0.008426142379306611,
+      "model_xml_sha256": "ae7d655d163dbe4f21c8ff944bc3e98f68e9f25439450ac55053a381372a01e5"
+    },
+    {
+      "case": "climb",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "within_speed_envelope": true,
+        "bounded_angles": true,
+        "final_altitude": true,
+        "final_heading": true,
+        "final_speed": true,
+        "actuator_slew": true,
+        "bank_command_slew": true
+      },
+      "seconds": 120,
+      "samples": 14400,
+      "requested_speed_change_mps": 0,
+      "requested_altitude_change_m": 150,
+      "altitude_range_m": [
+        499.9820150939405,
+        655.0098221442104
+      ],
+      "airspeed_range_mps": [
+        129.9453536654805,
+        130.081941395201
+      ],
+      "maximum_alpha_rad": 0.029992747252111037,
+      "maximum_beta_rad": 4.6270089129638724e-05,
+      "maximum_bank_deg": 0.08077945655478895,
+      "final_altitude_error_m": 4.4172120853156684,
+      "final_heading_error_deg": 0.06216769177440171,
+      "final_speed_error_mps": 0.01348976177376926,
+      "model_xml_sha256": "ae7d655d163dbe4f21c8ff944bc3e98f68e9f25439450ac55053a381372a01e5"
+    },
+    {
+      "case": "descent",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "within_speed_envelope": true,
+        "bounded_angles": true,
+        "final_altitude": true,
+        "final_heading": true,
+        "final_speed": true,
+        "actuator_slew": true,
+        "bank_command_slew": true
+      },
+      "seconds": 120,
+      "samples": 14400,
+      "requested_speed_change_mps": 0,
+      "requested_altitude_change_m": -100,
+      "altitude_range_m": [
+        1395.1437588035078,
+        1500.144123120287
+      ],
+      "airspeed_range_mps": [
+        129.88774736384383,
+        130.03516994632335
+      ],
+      "maximum_alpha_rad": 0.019967141789557417,
+      "maximum_beta_rad": 4.8352904929025466e-05,
+      "maximum_bank_deg": 0.08123428261776199,
+      "final_altitude_error_m": 3.1253841530292448,
+      "final_heading_error_deg": 0.06219080923228608,
+      "final_speed_error_mps": 0.0075045118569505576,
+      "model_xml_sha256": "ae7d655d163dbe4f21c8ff944bc3e98f68e9f25439450ac55053a381372a01e5"
+    },
+    {
+      "case": "speed_change",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "within_speed_envelope": true,
+        "bounded_angles": true,
+        "final_altitude": true,
+        "final_heading": true,
+        "final_speed": true,
+        "actuator_slew": true,
+        "bank_command_slew": true
+      },
+      "seconds": 120,
+      "samples": 14400,
+      "requested_speed_change_mps": 7.5,
+      "requested_altitude_change_m": 0,
+      "altitude_range_m": [
+        499.9656379436016,
+        500.1868467386842
+      ],
+      "airspeed_range_mps": [
+        129.99556442682942,
+        137.49080523767864
+      ],
+      "maximum_alpha_rad": 0.011789514421671088,
+      "maximum_beta_rad": 4.6270089129638724e-05,
+      "maximum_bank_deg": 0.08532779575543893,
+      "final_altitude_error_m": 0.024913606277095823,
+      "final_heading_error_deg": 0.0656484153698138,
+      "final_speed_error_mps": 0.009194762321357075,
+      "model_xml_sha256": "ae7d655d163dbe4f21c8ff944bc3e98f68e9f25439450ac55053a381372a01e5"
+    }
+  ],
+  "scope": "Bounded cruise/controller validation of a declared unmeasured prior; not manufacturer flight-model or takeoff/landing validation."
+}

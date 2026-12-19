@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_VG33",
+      "title": "Arsenal VG 33",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 10.8,
+        "length": 8.55,
+        "height": 3.28
+      },
+      "reference": "http://arsenalvg33.free.fr/caracteristiques.htm ; Franck Devillers original-document collector/reconstruction project: span10.80m, length8.55m, height3.28m with Olaer gear. Project lists original descriptive notices and wing/control calculation dossiers on on_recherche.htm. No original dimensioned scan or certified reproduction claim.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.979346990585327,
+            0.0,
+            -0.04347500205039978
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800,
+          "pivot_basis": "Source spinner radial centre and blade axial midpoint;1800RPM is an uncoupled visual assumption."
+        }
+      ],
+      "paint": [
+        0.22,
+        0.29,
+        0.2
+      ],
+      "accent": [
+        0.055,
+        0.065,
+        0.075
+      ],
+      "accent_objects": [
+        "interieur",
+        "inttourverriere",
+        "inttourvitre"
+      ],
+      "silver_objects": [
+        "echappement"
+      ],
+      "interior_materials": [],
+      "retained_images": [],
+      "texture_credit": "Exterior atlas bears Emmanuel BARANGER/HAYVEL2008 credit. Omit all source images because separate contributor permission is not established.",
+      "rights_basis": "Independent named-author archive grant for selected exterior/basic interior meshes. No source paint, instrument meshes or downloaded flight-model code retained.",
+      "display_name": "Arsenal VG33 (experimental motion)",
+      "configuration": "Static gear-up approximation. Fixed tail skid and cooling/gun openings retained; no gear animation or weapon operation.",
+      "prior": {
+        "mass": 2500,
+        "area": 14,
+        "power": 632500,
+        "speed": 95,
+        "envelope": [
+          70,
+          135
+        ],
+        "controller": "coordinated_energy_v4"
+      }
+    }
+  ],
+  "held": [],
+  "reference_receipt": {
+    "file": "Saved/Diagnostics/vg33_reference/receipts.json",
+    "sha256": "43e2e38451bafa9774f0c092dd7e03422619436a76fd3b9f30b417b7f2a1c2a9"
+  },
+  "limitations": [
+    "Archive reports original-aircraft dimensions but no original dimensioned scan has been inspected. Local geometry remains approximate.",
+    "Mass, wing area, power, speed envelope and aerodynamic derivatives are unmeasured bounded scenario assumptions."
+  ]
+}

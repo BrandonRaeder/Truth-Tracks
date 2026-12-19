@@ -1,0 +1,40 @@
+{
+  "id": "da20_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 7.236910019467331,
+  "wing_span_m": 10.84,
+  "wing_area_m2": 11.6,
+  "mass_kg": 730,
+  "inertia_kg_m2": [
+    1715.58176,
+    1146.9657791940795,
+    2719.4201622343753
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.039278922448504276,
+  "nominal_speed_mps": 45,
+  "accepted_speed_range_mps": [
+    35,
+    55
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Diamond Da 20 Katana-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.manualslib.com/manual/4266791/Diamond-Da20-Katana.html?page=15#manual ; Original Diamond DA202 Rev18 Jan18 2012 p1-4 dimensions10.84/7.17/2.11m, wing11.6m2. Three-view p1-3 actually inspected, labels2100mm height versus table2110mm. Local fin/T-tail height corrected; detailed section remains approximate.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 59656,
+  "propulsive_efficiency": 0.8
+}

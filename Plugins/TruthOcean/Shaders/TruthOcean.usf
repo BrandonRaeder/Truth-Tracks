@@ -1,0 +1,87 @@
+// Original TruthTracks compute implementation, MIT. Physical Fourier
+// coefficients are metres per mode; inverse FFT has no 1/N normalization.
+#include "/Engine/Public/Platform.ush"
+#include "/Plugin/TruthOcean/TruthOceanSampling.ush"
+
+struct OceanMode {float4 Coefficient;float4 Wave;};
+StructuredBuffer<float4> InitialModes;
+RWTexture2DArray<float4> OutputA;
+RWTexture2DArray<float4> OutputB;
+Texture2DArray<float4> InputA;
+Texture2DArray<float4> InputB;
+RWTexture2DArray<float4> PackedField;
+uint GridSize;
+uint GridLog2;
+uint ButterflyLength;
+uint Axis;
+float SimulationClock;
+
+float2 complex_mul(float2 a,float2 b){return float2(a.x*b.x-a.y*b.y,a.x*b.y+a.y*b.x);}
+
+[numthreads(8,8,1)]
+void TimeSpectrumCS(uint3 id:SV_DispatchThreadID) {
+    if(id.x>=GridSize||id.y>=GridSize||id.z>=4)return;
+    // Sort both axes before the row and column butterfly passes. Coordinates
+    // in Wave always refer to the original unshifted physical spectrum.
+    uint x=reversebits(id.x)>>(32-GridLog2),y=reversebits(id.y)>>(32-GridLog2);
+    uint index=2*(id.z*GridSize*GridSize+y*GridSize+x);
+    OceanMode mode;mode.Coefficient=InitialModes[index];mode.Wave=InitialModes[index+1];
+    float phase=mode.Wave.z*SimulationClock;
+    float sine,cosine;sincos(phase,sine,cosine);
+    float2 height=complex_mul(mode.Coefficient.xy,float2(cosine,-sine))
+                 +complex_mul(mode.Coefficient.zw,float2(cosine,sine));
+    float2 east=float2(-height.y,height.x)*mode.Wave.x;
+    float2 north=float2(-height.y,height.x)*mode.Wave.y;
+    OutputA[id]=float4(height,east);OutputB[id]=float4(north,0,0);
+}
+
+[numthreads(8,8,1)]
+void ButterflyCS(uint3 id:SV_DispatchThreadID) {
+    if(id.x>=GridSize||id.y>=GridSize||id.z>=4)return;
+    uint coordinate=Axis==0?id.x:id.y,halfLength=ButterflyLength/2;
+    uint start=(coordinate/ButterflyLength)*ButterflyLength,j=coordinate%halfLength;
+    uint3 lower=id,upper=id;
+    if(Axis==0){lower.x=start+j;upper.x=start+j+halfLength;}
+    else{lower.y=start+j;upper.y=start+j+halfLength;}
+    float angle=6.283185307179586*float(j)/float(ButterflyLength);
+    float sine,cosine;sincos(angle,sine,cosine);float2 rotation=float2(cosine,sine);
+    float4 a=InputA.Load(int4(lower,0)),b=InputA.Load(int4(upper,0));
+    float4 c=InputB.Load(int4(lower,0)),d=InputB.Load(int4(upper,0));
+    float sign=(coordinate%ButterflyLength)<halfLength?1.0:-1.0;
+    OutputA[id]=a+sign*float4(complex_mul(b.xy,rotation),complex_mul(b.zw,rotation));
+    OutputB[id]=c+sign*float4(complex_mul(d.xy,rotation),complex_mul(d.zw,rotation));
+}
+
+[numthreads(8,8,1)]
+void PackFieldCS(uint3 id:SV_DispatchThreadID) {
+    if(id.x>=GridSize||id.y>=GridSize||id.z>=4)return;
+    float4 a=InputA.Load(int4(id,0)),b=InputB.Load(int4(id,0));
+    float2 slope=float2(a.z,b.x);
+    // Mipmaps average slopes and their squared magnitude independently.
+    // E[s^2]-|E[s]|^2 retains unresolved normal variance for the water BRDF.
+    PackedField[id]=float4(a.x,slope,dot(slope,slope));
+}
+
+// Diagnostic off-grid lookup, using the same coordinate helper as materials.
+// Version 1 reproduces the old uncentred UV as an explicit negative control.
+StructuredBuffer<float2> QueryPoints;
+uint QueryCount;
+uint SamplingVersion;
+float4 CascadeLengths;
+Texture2D<float4> Field0;
+Texture2D<float4> Field1;
+Texture2D<float4> Field2;
+Texture2D<float4> Field3;
+SamplerState FieldSampler;
+RWTexture2D<float4> QueryOutput;
+[numthreads(64,1,1)]
+void SampleFieldCS(uint3 id:SV_DispatchThreadID) {
+    if(id.x>=QueryCount)return;
+    float2 p=QueryPoints[id.x];
+    float2 offset=SamplingVersion==1?-0.5/float(GridSize):0;
+    float4 a=Field0.SampleLevel(FieldSampler,TruthOceanGridUV(p,CascadeLengths.x,GridSize)+offset,0);
+    float4 b=Field1.SampleLevel(FieldSampler,TruthOceanGridUV(p,CascadeLengths.y,GridSize)+offset,0);
+    float4 c=Field2.SampleLevel(FieldSampler,TruthOceanGridUV(p,CascadeLengths.z,GridSize)+offset,0);
+    float4 d=Field3.SampleLevel(FieldSampler,TruthOceanGridUV(p,CascadeLengths.w,GridSize)+offset,0);
+    QueryOutput[uint2(id.x,0)]=a+b+c+d;
+}

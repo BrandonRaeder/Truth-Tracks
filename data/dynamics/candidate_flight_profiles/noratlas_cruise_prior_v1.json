@@ -1,0 +1,40 @@
+{
+  "id": "noratlas_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 22.478059506424586,
+  "wing_span_m": 32.47999999999999,
+  "wing_area_m2": 101.2,
+  "mass_kg": 19000,
+  "inertia_kg_m2": [
+    400881.15199999977,
+    288000.0007293879,
+    654437.0950929183
+  ],
+  "propulsion": "power_prior",
+  "power_w": 3132000,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.0381688092655821,
+  "nominal_speed_mps": 100,
+  "accepted_speed_range_mps": [
+    75,
+    125
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Nord 2501 - \"Noratlas\"-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://aatlse.org/fr/appareils/n2501-noratlas-alu/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

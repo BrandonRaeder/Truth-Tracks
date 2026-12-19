@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "mesh": "/Game/Vegetation/Pines/SM_OpenPineB.SM_OpenPineB",
+  "geometry_height_m": 14.88125991821289,
+  "geometry_min_z_m": 0.0,
+  "license": "CC0-1.0",
+  "source_url": "https://polyhaven.com/a/pine_tree_01",
+  "source_blend_sha256": "788d5839aa1d256c20e50adc53ae830b35511d8bb2bc7c16d110dcfc0037651e",
+  "source_fbx_sha256": "044eca35d844cd99d4dc68b4f4a0fc77ffc5d7f5dc726ca2f89adbdc84824deb",
+  "source_variant": "pine_tree_01_b_LOD0",
+  "files": [
+    {
+      "file": "Content/Vegetation/Pines/SM_OpenPineB.uasset",
+      "bytes": 149635863,
+      "sha256": "0cbbaba4d3264cc2bee11bb96b4ee9547df731d5784e64603f87f8b22675dc51"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Materials/M_OpenPineBark.uasset",
+      "bytes": 15654,
+      "sha256": "9f873df030c147abb8652834d097aed1632b529de7da29b7258dc17b2de33b66"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Materials/M_OpenPineDeadBranches.uasset",
+      "bytes": 14023,
+      "sha256": "facf0ab7116c8091549cbc16434a9d35d6c23540e40fff5052eb5bcb3588005c"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Materials/M_OpenPineNeedles.uasset",
+      "bytes": 17732,
+      "sha256": "c6fe6d4735b999c51b1782b931f265ff25825d46a71ea024f37d26d92ad761a4"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Materials/M_OpenPineTrunk.uasset",
+      "bytes": 14006,
+      "sha256": "ee942e395afd3a66ab441f8f81732ffa38db0fe7b0e03558f55d02296015905a"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_bark_diff_2k.uasset",
+      "bytes": 22564424,
+      "sha256": "3a344eadba6585a40f0d9e1979ccab074332fffa4442d6e83d7e732ce17323a1"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_bark_nor_gl_2k.uasset",
+      "bytes": 23518770,
+      "sha256": "78a38e96d51346ef59916ba65fdaf6979670ae2214080204a622b0058ff7eb28"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_bark_rough_2k.uasset",
+      "bytes": 11275789,
+      "sha256": "d4801b9472ead014640526e19ddff950259592497fc3641fe66bf3fa79ee09d5"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_trunk_b_diff_2k.uasset",
+      "bytes": 16011948,
+      "sha256": "e6d0f2999a70385af4908636539ae7585b7e8939ebb33f197f2889a033d69a1d"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_trunk_b_nor_gl_2k.uasset",
+      "bytes": 17038610,
+      "sha256": "3574e9a535661f8ddd6ab7fbe4e7f7d7ce4d99b3510632ea6df6a04afafbb619"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_trunk_b_rough_2k.uasset",
+      "bytes": 8579292,
+      "sha256": "bca0df7b8ba672472e6a120843e1a49d4d8f234a5ab3f583175aa5d3d5b1ec9c"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_twig_alpha_2k.uasset",
+      "bytes": 1339505,
+      "sha256": "cffcba353a1d984672515b54a317265a33f8e8a3e761e492d74b77e815271e9f"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_twig_diff_2k.uasset",
+      "bytes": 3128014,
+      "sha256": "843dde05cb13e1618bb72c978d8beb80501d9a231feed57fe8c2ac3a88b31b4b"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_twig_mask_2k.uasset",
+      "bytes": 812301,
+      "sha256": "5d0175fb3f5cb10f20e2181150a519238609c89b006fc3147619adef049587eb"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_twig_nor_gl_2k.uasset",
+      "bytes": 8704151,
+      "sha256": "adb610489b2e0d8f5b59065d444aa194fd3619057bf7ac40ed985cd9e752cc70"
+    },
+    {
+      "file": "Content/Vegetation/Pines/Textures/T_pine_tree_01_twig_rough_2k.uasset",
+      "bytes": 4813511,
+      "sha256": "949d11176657b263a3e5e050ea16e3fd41c00f40b02dab8e99a90da7add55cf5"
+    }
+  ],
+  "compiled_voxels": true,
+  "transmission": "0.4 * source leaf mask * source diffuse; source BSDF approximation",
+  "wind": "Shared explicit current/previous simulation clocks, seeded height-weighted bounded sway; artistic breeze, not calibrated m/s or branch mechanics",
+  "original_vegetation_packages_unchanged": true,
+  "source_sha256": {
+    "author_open_pine_pack.py": "77a1525128d7b4db182aa73383285f358926a109d41f10fa0a596f3ed5353c3d",
+    "import_vegetation.py": "09bb9d8cb83bc92e10387c64395e4bcda13852ea15514aec2e9316aac00db578"
+  }
+}

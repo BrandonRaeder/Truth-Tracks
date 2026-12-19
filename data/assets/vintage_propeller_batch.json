@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_Nieuport11", "title": "Nieuport 11 \"Bébé\"", "layers": [0,1,2,4],
+      "dimensions": {"width": 7.5, "length": 5.8},
+      "reference": "https://www.museeairespace.fr/aller-plus-haut/collections/nieuport-xi/ ; original museum aircraft span and length. Height is not independently established by this source.",
+      "pivot": [-2.850836992263794,0,0.0869864821434021],
+      "pivot_basis": "Symmetric two-blade bounds midpoint; original source object origin is zero and is not used.",
+      "paint": [0.40,0.32,0.19], "accent": [0.45,0.36,0.22], "accent_objects": [],
+      "interior_materials": ["TT_Legacy_3"],
+      "retained_images": ["texture.png"], "retain_textured_objects": ["helice"],
+      "texture_credit": "Main exterior image visibly credits BARANGER Emmanuel 2011; engine/interior images omitted.",
+      "rights_basis": "The selected exterior image visibly identifies BARANGER Emmanuel, matching Helijah's CC0 archive notice and author Read-Me. All other source images omitted; no detailed instrument geometry.",
+      "configuration": "Fixed landing gear, separate wooden propeller. Rotary engine geometry remains static inside its cowl; no cockpit instruments or pilot. Bounded cruise only.",
+      "rpm": 1200, "prior": {"mass":480,"area":13,"power":60000,"speed":38,"envelope":[27,48]}
+    },
+    {
+      "id": "BlendSwap_GeeBeeR1", "title": "Gee Bee R1", "layers": [0,1,4,11],
+      "dimensions": {"width": 7.62},
+      "reference": "https://sandiegoairandspace.org/collection/item/gee-bee-r-1 ; museum's 25 ft span. Length and height are source proportions, not separately verified dimensions.",
+      "pivot": [-2.499522089958191,0,0.11200147867202759],
+      "pivot_basis": "Symmetric two-blade bounds midpoint agrees with spinner Z centre within 1 micrometre; source object origin was zero and is not used.",
+      "paint": [0.76,0.74,0.70], "accent": [0.30,0.035,0.02], "accent_objects": [],
+      "interior_materials": ["TT_Legacy_13","TT_Legacy_2"],
+      "retained_images": ["texture.png"], "retain_textured_objects": ["helice"],
+      "texture_credit": "Main exterior image visibly credits BARANGER Emmanuel 2008; other images omitted.",
+      "rights_basis": "The selected exterior image visibly identifies BARANGER Emmanuel, matching Helijah's CC0 archive notice and author Read-Me. No other source images or detailed instrument meshes retained.",
+      "configuration": "Fixed spatted landing gear, separate propeller. Original red/white source paint retained. No pilot or cockpit instrument simulation. Generic cruise model does not claim the real racer's difficult handling.",
+      "rpm": 2200, "prior": {"mass":1100,"area":7.5,"power":590000,"speed":100,"envelope":[75,130]}
+    }
+  ],
+  "held": []
+}

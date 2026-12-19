@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "asset": "Dassault Falcon 50",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/25244dabf25ce28edc9b/source.zip",
+    "sha256": "25244dabf25ce28edc9b743d8e86482f22cefbc0b5699525bacadda2c421014c",
+    "bytes": 6274530
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/25244dabf25ce28edc9b/extracted/Falcon-50/falcon50.blend",
+    "bytes": 12988940,
+    "archive_entry": "Falcon-50/falcon50.blend",
+    "sha256": "688eb70b8fefa412dfab98ea501f3041840b93a505a2ab2dab6b290f0ed99180"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66835",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/25244dabf25ce28edc9b/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "1ca0320afbd345a5dbfb85c636e012e385740695739688117601ae7e65b4b37e"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/25244dabf25ce28edc9b/extracted/Falcon-50/Read-Me.txt",
+      "sha256": "177d98fc1dc286a1632ccd99a2f7552bcbff94ddd3ebcd5cba6dc63911844f37"
+    }
+  ],
+  "decision": "Select the separately supplied CC0 grant for these named meshes and retained texture files; preserve the GPL author notice as additional provenance.",
+  "basis": [
+    "Archive CC0 notice identifies Helijah; the source Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Explicit exterior/basic interior selection excludes detailed instrument meshes, fonts and source scripts.",
+    "Retained exterior textures for Arado and Mirage visibly credit BARANGER. Original plain materials replace the separately credited Alpha Jet livery and branded Falcon exterior."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "ajout",
+    "antennes",
+    "axeAB",
+    "axeAH",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "cloisons",
+    "contreaxeA",
+    "deflecteurD",
+    "deflecteurG",
+    "direction",
+    "entremoteurs",
+    "freinD1",
+    "freinD2",
+    "freinG1",
+    "freinG2",
+    "fuselage",
+    "fuselage.004",
+    "heliceCB",
+    "heliceD",
+    "heliceG",
+    "interieur",
+    "intporte",
+    "inttour",
+    "intvitres",
+    "moteurs",
+    "planchet",
+    "porte",
+    "porteAA",
+    "porteAB",
+    "porteAD",
+    "porteAG",
+    "porteD1",
+    "porteD2",
+    "porteG1",
+    "porteG2",
+    "portesplacards",
+    "profondeurD",
+    "profondeurG",
+    "roueA",
+    "roueD",
+    "roueG",
+    "sieges",
+    "sieges.001",
+    "sieges.002",
+    "sieges.003",
+    "sieges.004",
+    "sieges.005",
+    "sieges.006",
+    "sieges.007",
+    "sieges.009",
+    "slatD1",
+    "slatD2",
+    "slatG1",
+    "slatG2",
+    "soufles",
+    "tableD1",
+    "tableD2",
+    "tableD3",
+    "tableG1",
+    "tableG2",
+    "trous",
+    "trousgobelets",
+    "vitres",
+    "voletD1",
+    "voletD2",
+    "voletG1",
+    "voletG2"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/25244dabf25ce28edc9b/legacy_migration_688eb70b8fefa412dfab/Textures/c79908d1e635ee89b960.png",
+      "sha256": "c79908d1e635ee89b960e4e3068ac4f17a6c3065af6aba7dbe96a639479f99c4"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/25244dabf25ce28edc9b/legacy_migration_688eb70b8fefa412dfab/Textures/4fed5a157c854066f2b4.png",
+      "sha256": "4fed5a157c854066f2b400b5c90c66d113949c90bf67f100e63025f98c5f5a94"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/25244dabf25ce28edc9b/legacy_migration_688eb70b8fefa412dfab/Textures/46154fdb8018bb6ad76b.png",
+      "sha256": "46154fdb8018bb6ad76bf81b63e7d377716ef7f60a8a9280f29692ad74c92bcc",
+      "reason": "FlightGear-branded exterior replaced with original plain finish"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Asset-specific grant selection, not blanket clearance for unrelated components or trademark/endorsement rights. Static landing-gear-down geometry; flight admission remains separate."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "caravanamphibious_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 13.013320188472743,
+  "wing_span_m": 15.875,
+  "wing_area_m2": 26,
+  "mass_kg": 3600,
+  "inertia_kg_m2": [
+    18145.125,
+    18289.422251392923,
+    34612.81988882328
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.04104932502091169,
+  "nominal_speed_mps": 75,
+  "accepted_speed_range_mps": [
+    55,
+    95
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Cessna 208 Caravan (Amphibious version)-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://cessna.txtav.com/-/media/cessna/files/product-cards/turboprop/grand_caravan_ex_product_card.pdf ; Long-fuselage Caravan family span/length only. Exact engine and float manufacturer not established; landplane height not applied to amphibious floats. Float layer10 explicitly included.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 503355,
+  "propulsive_efficiency": 0.8
+}

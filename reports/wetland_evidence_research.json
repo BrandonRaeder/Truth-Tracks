@@ -1,0 +1,45 @@
+{
+  "status": "research_probe_only",
+  "source": "USFWS National Wetlands Inventory",
+  "service": "https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer",
+  "official_service_listing": "https://www.fws.gov/program/national-wetlands-inventory/web-mapping-services",
+  "classification_documentation": "https://www.fws.gov/program/national-wetlands-inventory/classification-codes",
+  "probe_center_lon_lat": [
+    -81.03,
+    26
+  ],
+  "probe_radius_m": 1000,
+  "features": 38,
+  "download_bytes": 4903813,
+  "geometry_sha256": "a5b2a434923ffeaaf250c3ea896413dc5f3857c884d0d90ce5e865dfcd26566a",
+  "definitions_sha256": "72ac3251c5f7113e05ca6e8233df3ba96cbcab4d9a3da1c05ca3c4bc8b63acf8",
+  "codes": {
+    "PEM1A": 2,
+    "PEM1C": 8,
+    "PFO2/EM5C": 3,
+    "PFO2C": 21,
+    "PSS1/3C": 3,
+    "PEM5A": 1
+  },
+  "invalid_geometry": [
+    {
+      "object_id": 9294550,
+      "reason": "Ring Self-intersection[-80.9420840752216 25.9508970838371]"
+    }
+  ],
+  "findings": [
+    "Mapped forested polygons include needle-leaved deciduous cover; existing generic broadleaf placement does not reproduce this morphology.",
+    "Retrieved regimes are temporarily or seasonally flooded; none establishes current water depth or a flat regional water elevation.",
+    "Intersects queries return full polygons outside the requested scene. Clip locally and enforce download/page/feature budgets.",
+    "Official code table exposes split classes and definitions, avoiding brittle string-prefix decoding.",
+    "Some returned geometries fail GEOS validity checks. Preserve original evidence and audit any repair before use.",
+    "Retained official XML states Use Constraints: None and Access Constraints: None; acknowledge USFWS/NWI.",
+    "Big Cypress benchmark rectangle is covered by two overlapping mapping projects with 1973 and 2010 imagery. Do not assume the catalog update date is the acquisition date or assign the newest year to every polygon."
+  ],
+  "remaining": [
+    "Resolve overlapping mapping-project provenance without silently treating old classifications as current conditions.",
+    "Implement bounded pagination and completeness checks, projected clipping and global fallback.",
+    "Acquire or author swamp tree forms, wet substrate and inundation behavior. No renderer integration from this probe."
+  ],
+  "metadata_probe": "reports/nwi_metadata_probe.json"
+}

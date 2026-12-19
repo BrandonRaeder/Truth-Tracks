@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "asset": "North American T6 Texan",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/dd0d0ab033c72c6b22b3/source.zip",
+    "sha256": "dd0d0ab033c72c6b22b3d2f539af513a8c7e008aeb56640eb2aaebc8773def1a",
+    "bytes": 6894525
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/dd0d0ab033c72c6b22b3/extracted/North-American-T6-Texan/t6.blend",
+    "bytes": 18413608,
+    "archive_entry": "North-American-T6-Texan/t6.blend",
+    "sha256": "2cd74b2f036575da1f602292286adc836f942801ef4b20ae9795992f0333a9ac"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69480",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/dd0d0ab033c72c6b22b3/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "ca5f67d588c2e3a698e3d6d2964159ae607ce04f7d8560730a42dcd158f7cf02"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/dd0d0ab033c72c6b22b3/extracted/North-American-T6-Texan/Read-Me.txt",
+      "sha256": "69ac3362adb179e3bf3071dd99007a76508a0c215b027785ee9cadcc4015e512"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected exterior texture visibly identifies BARANGER Emmanuel 2013, matching the named author and separate archive CC0 grant. All instrument and other source images omitted."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "air1",
+    "air2",
+    "antenne",
+    "axeA",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "bol",
+    "bosses",
+    "cables",
+    "capot",
+    "Cylindre",
+    "direction",
+    "echappe",
+    "fuselage",
+    "helice",
+    "pito",
+    "porteD",
+    "porteG",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "trous",
+    "verriereA",
+    "verriereB",
+    "vitres",
+    "vitreverriereA",
+    "vitreverriereB",
+    "voletD1",
+    "voletD2",
+    "voletG1",
+    "voletG2"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/dd0d0ab033c72c6b22b3/legacy_migration_2cd74b2f036575da1f60/Textures/2ebf47df86485908e053.png",
+      "sha256": "2ebf47df86485908e053bcdb1dc1e372e6d78478c28fab241798b8c2ad401257"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

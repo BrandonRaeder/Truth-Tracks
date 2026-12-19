@@ -1,0 +1,312 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "passed": true,
+      "scope": "core",
+      "source": {
+        "file": "Saved/Diagnostics/urban_paving_compare_bases_v1/ecology_alki.json",
+        "sha256": "ff8ee9ab2503e21a1df258911390ee986bbbc18a73a0905520da21b3df132804"
+      },
+      "candidate": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/scenes/ecology_alki.json",
+        "sha256": "f747cdb7f56047782ad192e0467679080c69241e51a771ac49c2bac113e7e335"
+      },
+      "raw_source": {
+        "file": "Saved/Diagnostics/urban_paving_context_v1/alki/source/fc52b29c6b81fc1106af15564b8dc6a80d9f600bd740d9660f3a915e60073315.json",
+        "sha256": "fc52b29c6b81fc1106af15564b8dc6a80d9f600bd740d9660f3a915e60073315"
+      },
+      "audit": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/alki/core/urban_paving_evidence_fc0fe9be91382ee35acb.json",
+        "sha256": "fc0fe9be91382ee35acb3ab7353ddc22f129347ec620509cc140944199313a02"
+      },
+      "mask": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/alki/core/urban_paving_b0dc71fdb792b1ceae7d.png",
+        "sha256": "b0dc71fdb792b1ceae7de55b5dc04236aa9a7a50cb94be9bbc53fdc4219f8269"
+      },
+      "protected_masks": [
+        {
+          "file": "data/rasters/surface_mask_437bf37336c7d68d.png",
+          "sha256": "65cedb89841c17ee61c653a1c48af5354f85ba4867bb4a66e10162d1c8a93596"
+        }
+      ],
+      "output_pixels": 167,
+      "source_selected": 10,
+      "protected_input_identities": [
+        {
+          "file": "data/rasters/surface_mask_437bf37336c7d68d.png",
+          "sha256": "65cedb89841c17ee61c653a1c48af5354f85ba4867bb4a66e10162d1c8a93596"
+        },
+        {
+          "file": "data/rasters/vegetation_evidence_ef3abcb24dbb0dac.npz",
+          "sha256": "ef3abcb24dbb0dac2546e00241558c9c2acd6fd53a42e2b1a68b2951a41b3066"
+        },
+        {
+          "file": "data/ecology/canopy_699d1cf27727b4a8a19c.npz",
+          "sha256": "699d1cf27727b4a8a19cab6c3aee0ab8a03fb4fed1362845665e0277b16f7b98"
+        }
+      ],
+      "protected_channel_diagnostics": {},
+      "display_support_geometry_verified": false,
+      "preserved_source_holes": 0,
+      "maximum_source_geometry_error_m2": 1.3279674437583485e-11,
+      "actual_grid_corruption_smoke": [],
+      "forest_semantics": "Aligned R coverage only; G/B/A metadata never establishes coverage",
+      "limits": "Source identities/geometry and actual displayed pre-existing mask coverage verified. NIR/canopy/slope algorithms, GPU sampling and photorealism not independently calibrated here."
+    },
+    {
+      "passed": true,
+      "scope": "context",
+      "source": {
+        "file": "Saved/Diagnostics/urban_paving_compare_bases_v1/ecology_alki.json",
+        "sha256": "ff8ee9ab2503e21a1df258911390ee986bbbc18a73a0905520da21b3df132804"
+      },
+      "candidate": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/scenes/ecology_alki.json",
+        "sha256": "f747cdb7f56047782ad192e0467679080c69241e51a771ac49c2bac113e7e335"
+      },
+      "raw_source": {
+        "file": "Saved/Diagnostics/urban_paving_context_v1/alki/source/fc52b29c6b81fc1106af15564b8dc6a80d9f600bd740d9660f3a915e60073315.json",
+        "sha256": "fc52b29c6b81fc1106af15564b8dc6a80d9f600bd740d9660f3a915e60073315"
+      },
+      "audit": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/alki/context/urban_paving_evidence_3322373cd5447fa46c6d.json",
+        "sha256": "3322373cd5447fa46c6d4931851f264d72d90c51024dc1a693dd1a72244aa1da"
+      },
+      "mask": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/alki/context/urban_paving_578b6f091fb29bca2152.png",
+        "sha256": "578b6f091fb29bca2152e1270f94cd860521f484c6e4f96227fea8fa447da29e"
+      },
+      "protected_masks": [
+        {
+          "file": "data/surroundings/ground_8f9a2702429e053e6e81.png",
+          "sha256": "8f9a2702429e053e6e81e8f86cdadafafb7294bb8dbc0103e75bdc27695d3013"
+        },
+        {
+          "file": "data/surroundings/ground_8250025e13d4b1d7dad3.png",
+          "sha256": "8250025e13d4b1d7dad3b7a25b78f7516236e5eb50556ee8d3c4f7213d76eee5"
+        },
+        {
+          "file": "data/surroundings/ground_079c898c093f279e256a.png",
+          "sha256": "079c898c093f279e256ad521b6fd0d0e61663075af459cf4737dce45ceded0fb"
+        },
+        {
+          "file": "Saved/Diagnostics/urban_paving_context_v2/alki/context/display_support_4e6191fc40bf40f8.png",
+          "sha256": "1b091e2f1f0405420e33a0b5117d9a08231889222fcd5a92f990495478a8a7a4"
+        }
+      ],
+      "output_pixels": 186,
+      "source_selected": 10,
+      "protected_input_identities": [
+        {
+          "file": "data/surroundings/ground_8f9a2702429e053e6e81.png",
+          "sha256": "8f9a2702429e053e6e81e8f86cdadafafb7294bb8dbc0103e75bdc27695d3013"
+        },
+        {
+          "file": "data/surroundings/ground_8250025e13d4b1d7dad3.png",
+          "sha256": "8250025e13d4b1d7dad3b7a25b78f7516236e5eb50556ee8d3c4f7213d76eee5"
+        },
+        {
+          "file": "data/surroundings/ground_079c898c093f279e256a.png",
+          "sha256": "079c898c093f279e256ad521b6fd0d0e61663075af459cf4737dce45ceded0fb"
+        },
+        {
+          "file": "Saved/Diagnostics/urban_paving_context_v2/alki/context/display_support_4e6191fc40bf40f8.png",
+          "sha256": "1b091e2f1f0405420e33a0b5117d9a08231889222fcd5a92f990495478a8a7a4"
+        },
+        {
+          "file": "data/rasters/vegetation_evidence_ef3abcb24dbb0dac.npz",
+          "sha256": "ef3abcb24dbb0dac2546e00241558c9c2acd6fd53a42e2b1a68b2951a41b3066"
+        },
+        {
+          "file": "data/ecology/canopy_699d1cf27727b4a8a19c.npz",
+          "sha256": "699d1cf27727b4a8a19cab6c3aee0ab8a03fb4fed1362845665e0277b16f7b98"
+        }
+      ],
+      "protected_channel_diagnostics": {
+        "natural_surfaces": {
+          "source_grid": [
+            1228,
+            1228
+          ],
+          "target_grid": [
+            1228,
+            1228
+          ],
+          "metadata_without_coverage_pixels": 0
+        },
+        "forest_floor": {
+          "source_grid": [
+            512,
+            512
+          ],
+          "target_grid": [
+            1228,
+            1228
+          ],
+          "metadata_without_coverage_pixels": 184784
+        }
+      },
+      "display_support_geometry_verified": true,
+      "preserved_source_holes": 0,
+      "maximum_source_geometry_error_m2": 1.3279674437583485e-11,
+      "actual_grid_corruption_smoke": [],
+      "forest_semantics": "Aligned R coverage only; G/B/A metadata never establishes coverage",
+      "limits": "Source identities/geometry and actual displayed pre-existing mask coverage verified. NIR/canopy/slope algorithms, GPU sampling and photorealism not independently calibrated here."
+    },
+    {
+      "passed": true,
+      "scope": "core",
+      "source": {
+        "file": "Saved/Diagnostics/urban_paving_compare_bases_v1/ecology_denver.json",
+        "sha256": "e61da7cb9942adf1e800a468a96615fc45ab02a3b306c1e56e6d9e8f86d9f678"
+      },
+      "candidate": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/scenes/ecology_denver.json",
+        "sha256": "06d3bbcc39cc63dd6c11e57cefe15bd37f18646dd30f080d9dd83ee00c6163bb"
+      },
+      "raw_source": {
+        "file": "Saved/Diagnostics/urban_paving_context_v1/denver/source/7c2b51e70cfa7f79ebb7664825721413bf632d64d1062494e044d3201ae1dde3.json",
+        "sha256": "7c2b51e70cfa7f79ebb7664825721413bf632d64d1062494e044d3201ae1dde3"
+      },
+      "audit": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/denver/core/urban_paving_evidence_8e42304cbd8d41f71bdb.json",
+        "sha256": "8e42304cbd8d41f71bdbb03b4dbfc5e383510dd54d57a319ce63ae664a1b0e83"
+      },
+      "mask": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/denver/core/urban_paving_14056f658cd8726a0415.png",
+        "sha256": "14056f658cd8726a04155f99b6182885663f74d752be3325c8be2e32cac3457c"
+      },
+      "protected_masks": [
+        {
+          "file": "data/rasters/surface_mask_d2d7a752158188a2.png",
+          "sha256": "cb3fb77cd63958b05ec372bd20f253eeda2f13a87d21ff14ded9d630327ce19a"
+        }
+      ],
+      "output_pixels": 8527,
+      "source_selected": 98,
+      "protected_input_identities": [
+        {
+          "file": "data/rasters/surface_mask_d2d7a752158188a2.png",
+          "sha256": "cb3fb77cd63958b05ec372bd20f253eeda2f13a87d21ff14ded9d630327ce19a"
+        },
+        {
+          "file": "data/rasters/vegetation_evidence_fb28b2da66bc4d03.npz",
+          "sha256": "fb28b2da66bc4d0341c1664c38be9e3ce3751b81d8a3920f08c6c39a5c15ee6e"
+        },
+        {
+          "file": "data/ecology/canopy_a6fe8cecc89f7c459346.npz",
+          "sha256": "a6fe8cecc89f7c459346e8a993f99011a820fc1f5f0dea38465486c2c013ce1f"
+        }
+      ],
+      "protected_channel_diagnostics": {},
+      "display_support_geometry_verified": false,
+      "preserved_source_holes": 37,
+      "maximum_source_geometry_error_m2": 5.902142098463466e-11,
+      "actual_grid_corruption_smoke": [],
+      "forest_semantics": "Aligned R coverage only; G/B/A metadata never establishes coverage",
+      "limits": "Source identities/geometry and actual displayed pre-existing mask coverage verified. NIR/canopy/slope algorithms, GPU sampling and photorealism not independently calibrated here."
+    },
+    {
+      "passed": true,
+      "scope": "context",
+      "source": {
+        "file": "Saved/Diagnostics/urban_paving_compare_bases_v1/ecology_denver.json",
+        "sha256": "e61da7cb9942adf1e800a468a96615fc45ab02a3b306c1e56e6d9e8f86d9f678"
+      },
+      "candidate": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/scenes/ecology_denver.json",
+        "sha256": "06d3bbcc39cc63dd6c11e57cefe15bd37f18646dd30f080d9dd83ee00c6163bb"
+      },
+      "raw_source": {
+        "file": "Saved/Diagnostics/urban_paving_context_v1/denver/source/7c2b51e70cfa7f79ebb7664825721413bf632d64d1062494e044d3201ae1dde3.json",
+        "sha256": "7c2b51e70cfa7f79ebb7664825721413bf632d64d1062494e044d3201ae1dde3"
+      },
+      "audit": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/denver/context/urban_paving_evidence_580e25135b745bb97dc9.json",
+        "sha256": "580e25135b745bb97dc9fe33cca741fa81b6da929c76fec5b2578ada3f5f6c6c"
+      },
+      "mask": {
+        "file": "Saved/Diagnostics/urban_paving_context_v2/denver/context/urban_paving_d99a1da43d5eb0b84b3b.png",
+        "sha256": "d99a1da43d5eb0b84b3b3e8d1229998e59cb83b5887df7cad78f8e6bffdbe99d"
+      },
+      "protected_masks": [
+        {
+          "file": "data/surroundings/ground_3dae30e4acc2a3678ff8.png",
+          "sha256": "3dae30e4acc2a3678ff8e439e112b6c4ff28b0c1b0d100aae3d3aaad953ddd3b"
+        },
+        {
+          "file": "data/surroundings/ground_64e2de52fdbf197ab52c.png",
+          "sha256": "64e2de52fdbf197ab52c81a6f89e436538eb9c265fb397f29be8204fb73f65f3"
+        },
+        {
+          "file": "data/surroundings/ground_c0fbd18c2131e5fbca62.png",
+          "sha256": "c0fbd18c2131e5fbca62a91199160a119aeb121c2c54117b3df7bcad317d6d71"
+        },
+        {
+          "file": "Saved/Diagnostics/urban_paving_context_v2/denver/context/display_support_bfa872a3021d48c8.png",
+          "sha256": "aaee84b47db7b01555c1044ed1af312be83f0549343d3ae6f3525690ab79d835"
+        }
+      ],
+      "output_pixels": 8182,
+      "source_selected": 98,
+      "protected_input_identities": [
+        {
+          "file": "data/surroundings/ground_3dae30e4acc2a3678ff8.png",
+          "sha256": "3dae30e4acc2a3678ff8e439e112b6c4ff28b0c1b0d100aae3d3aaad953ddd3b"
+        },
+        {
+          "file": "data/surroundings/ground_64e2de52fdbf197ab52c.png",
+          "sha256": "64e2de52fdbf197ab52c81a6f89e436538eb9c265fb397f29be8204fb73f65f3"
+        },
+        {
+          "file": "data/surroundings/ground_c0fbd18c2131e5fbca62.png",
+          "sha256": "c0fbd18c2131e5fbca62a91199160a119aeb121c2c54117b3df7bcad317d6d71"
+        },
+        {
+          "file": "Saved/Diagnostics/urban_paving_context_v2/denver/context/display_support_bfa872a3021d48c8.png",
+          "sha256": "aaee84b47db7b01555c1044ed1af312be83f0549343d3ae6f3525690ab79d835"
+        },
+        {
+          "file": "data/rasters/vegetation_evidence_fb28b2da66bc4d03.npz",
+          "sha256": "fb28b2da66bc4d0341c1664c38be9e3ce3751b81d8a3920f08c6c39a5c15ee6e"
+        },
+        {
+          "file": "data/ecology/canopy_a6fe8cecc89f7c459346.npz",
+          "sha256": "a6fe8cecc89f7c459346e8a993f99011a820fc1f5f0dea38465486c2c013ce1f"
+        }
+      ],
+      "protected_channel_diagnostics": {
+        "natural_surfaces": {
+          "source_grid": [
+            1000,
+            1000
+          ],
+          "target_grid": [
+            1000,
+            1000
+          ],
+          "metadata_without_coverage_pixels": 0
+        },
+        "forest_floor": {
+          "source_grid": [
+            512,
+            512
+          ],
+          "target_grid": [
+            1000,
+            1000
+          ],
+          "metadata_without_coverage_pixels": 234484
+        }
+      },
+      "display_support_geometry_verified": true,
+      "preserved_source_holes": 37,
+      "maximum_source_geometry_error_m2": 5.902142098463466e-11,
+      "actual_grid_corruption_smoke": [],
+      "forest_semantics": "Aligned R coverage only; G/B/A metadata never establishes coverage",
+      "limits": "Source identities/geometry and actual displayed pre-existing mask coverage verified. NIR/canopy/slope algorithms, GPU sampling and photorealism not independently calibrated here."
+    }
+  ],
+  "checker_sha256": "e8943fba65f62e84459d10b2d3eafc8532c26d71141e3d313188e975a1c3529f"
+}

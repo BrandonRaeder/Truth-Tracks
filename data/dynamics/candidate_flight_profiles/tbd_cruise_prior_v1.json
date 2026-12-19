@@ -1,0 +1,41 @@
+{
+  "id": "tbd_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 10.677924485092909,
+  "wing_span_m": 15.24,
+  "wing_area_m2": 39.20508288,
+  "mass_kg": 4000,
+  "inertia_kg_m2": [
+    18580.607999999997,
+    13682.168557121598,
+    30649.637729265512
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06716338598477983,
+  "nominal_speed_mps": 60,
+  "accepted_speed_range_mps": [
+    49,
+    72
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Douglas TBD Devastator-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.midway.org/visit/aircraft-gallery/tbd-devastator ; Museum aircraft-family envelope. Proper-rigid source wing-root closure accepted; exact serial,gear loading,engine continuous rating,RPM and flight handling remain uncalibrated.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "power_prior",
+  "power_w": 670000,
+  "propulsive_efficiency": 0.8
+}

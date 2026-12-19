@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Astir",
+  "title": "Grob G 102 Astir (original finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/exterior_texture_batch/BlendSwap_Astir/source.blend",
+    "sha256": "865dd8109f3fb9a17ff62c6eb0849c3c4a30920635f91b1d780dea179f0bde7a"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/astir.blend",
+    "archive_entry": "Grob-Astir/astir.blend",
+    "bytes": 2407032,
+    "sha256": "bec53dcbc96668cfd0aa34b34ff39aefa0649dee2b673685fdc6172d7b423fde"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "source_url": "http://www.blendswap.com/blends/view/71390",
+    "license_url": "http://creativecommons.org/licenses/by/3.0",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/Read-Me.txt",
+        "sha256": "b494ef790d91b24c64c99024dc95a9f7af25645f727f2432ab7d80ae5c0d8750"
+      },
+      {
+        "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/71390 - Grob G 102 Astir - License.html",
+        "sha256": "1146d0e623d211a6583ec97d9eb8c6c23b3a0cdf2f919d4705a36b018f66bf46"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_astir.json",
+        "sha256": "27a2a4c2c877b27d4f5c5acd13f7f60e5d269805bdefcfd2079296c5370bb558"
+      },
+      {
+        "file": "reports/f16_astir_geometry_authoring.json",
+        "sha256": "e02c4cce7fd60c2879350ec63b385e627ebc53e1f3b750db0da1030f472c1ddb"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_astir_exterior_texture.json",
+        "sha256": "6703b42c1c6f9b0b1e1e2eae239791e9a75f12456bdb7efa319d705452f3d1f4"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC-BY-3.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review. Selected exact archive exterior atlas is also covered by its specific texture review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 15.0,
+      "length": 6.47
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://flsc.org/portals/12/PDF/POH/Grob_POH.pdf ; manufacturer AstirCS drawing printedp17 actually inspected:span15m,length6.470m. Source is G102-family approximation with an explicit5.12-percent source-forward proportion correction; exact variant and height/local sections unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes2",
+        "ailesL0",
+        "ailesL1",
+        "ailesL2",
+        "ailesR0",
+        "ailesR1",
+        "ailesR2",
+        "cache",
+        "direction",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "inttourverriere",
+        "intverriere",
+        "profondeur",
+        "roueA",
+        "seat",
+        "sides",
+        "spoilerD",
+        "spoilerG",
+        "tourverriere",
+        "trous",
+        "trousaileronD",
+        "trousaileronG",
+        "trousspoilerD",
+        "trousspoilerG",
+        "vitres",
+        "TT_ClosedGearBay_2"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/Textures/36547776dc6b39ae6e75.png",
+        "sha256": "36547776dc6b39ae6e75c55a6c2b5ebda4338f844de6a5cf2868f45a557f5828"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "TTExteriorUV"
+    },
+    "TT_Legacy_9": {
+      "base_color": [
+        0.88,
+        0.89,
+        0.91
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_13": {
+      "base_color": [
+        0.6125519871711731,
+        0.6665520071983337,
+        0.7558450102806091
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.45,
+        0.035,
+        0.015
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.88,
+        0.89,
+        0.91
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "direction": "TT_Original_Accent",
+    "roueA": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static glide configuration: main wheel and deployed doors omitted; original replacement panel follows the reviewed8-vertex lower main-wheel bay rim. Source tail wheel retained. No animated retraction,ground operation or tow.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged.",
+    {
+      "source_dimensions": [
+        6.732575178146362,
+        14.808978080749512,
+        1.2386360168457031
+      ],
+      "x_correction": 0.9487611663905126,
+      "basis": "Explicit authoring correction along source forward axis before final uniform SI normalization; preserves lateral/vertical source geometry. This is a reviewed approximate shape repair, not CAD reconstruction.",
+      "omissions": [
+        "Detailed instrument layers and publisher scripts excluded."
+      ]
+    },
+    "Restore reviewed exterior diffuse atlas using an exact UV-only source copy. Geometry, scale, profile, rotors and all other material specifications are retained."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/f16_astir_flight/Astir/geometry.blend",
+      "sha256": "81127dbd92c21fdff6060c3e85497f8d93693cd1db3a17b5ea80b8ad9ab3b532"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.0128990615158517,
+      "bounds_flu_m": [
+        [
+          -3.235000013523661,
+          -7.5,
+          -0.6273066295113727
+        ],
+        [
+          3.2350000135236616,
+          7.5,
+          0.6273066295113727
+        ]
+      ],
+      "dimensions_flu_m": [
+        6.470000027047323,
+        15.0,
+        1.2546132590227455
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 4.1804209415785505e-09
+      },
+      "dimension_basis": "https://flsc.org/portals/12/PDF/POH/Grob_POH.pdf ; manufacturer AstirCS drawing printedp17 actually inspected:span15m,length6.470m. Source is G102-family approximation with an explicit5.12-percent source-forward proportion correction; exact variant and height/local sections unverified.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/astir_openings.json",
+      "sha256": "7026219d23b24b2fe65637da573ea40b7a9f1c5ac148b9ecbe94a0b413a98378"
+    },
+    "removed_objects": [
+      "roueC",
+      "porteD",
+      "porteG"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_2",
+        "source_group": 2,
+        "source_loop": 0,
+        "vertices": 8,
+        "triangles": 6,
+        "bounds": [
+          [
+            -1.2916836738586426,
+            -0.05830499529838562,
+            -0.5090770125389099
+          ],
+          [
+            -0.9697453379631042,
+            0.05830500274896622,
+            -0.22802600264549255
+          ]
+        ],
+        "outward_normal_source": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      }
+    ],
+    "configuration_source": {
+      "file": "data/assets/astir_cruise_configuration.json",
+      "sha256": "4d45ef23946f41f738aaabc5d9d4fd3a7fa522e86b47fc0389dd498336beac88"
+    }
+  }
+}

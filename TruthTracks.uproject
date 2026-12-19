@@ -1,0 +1,100 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Simulation",
+  "Description": "Geospatial scene generation and reproducible ground-truth capture",
+  "Modules": [
+    {
+      "Name": "TruthAstronomy",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "TruthTracks",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "TruthTracksEditorTools",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "MovieRenderPipeline",
+      "Enabled": true
+    },
+    {
+      "Name": "ProceduralMeshComponent",
+      "Enabled": true
+    },
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "PCG",
+      "Enabled": true
+    },
+    {
+      "Name": "DynamicWind",
+      "Enabled": true
+    },
+    {
+      "Name": "TruthDynamicWind",
+      "Enabled": true,
+      "Optional": true
+    },
+    {
+      "Name": "TruthOcean",
+      "Enabled": true
+    },
+    {
+      "Name": "TruthAtmosphere",
+      "Enabled": true
+    },
+    {
+      "Name": "TruthFogSolar",
+      "Enabled": true
+    },
+    {
+      "Name": "ProceduralVegetationEditor",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "SunPosition",
+      "Enabled": true
+    },
+    {
+      "Name": "AccumulationDOF",
+      "Enabled": true
+    },
+    {
+      "Name": "Water",
+      "Enabled": true
+    },
+    {
+      "Name": "GeoReferencing",
+      "Enabled": true
+    },
+    {
+      "Name": "CesiumForUnreal",
+      "Enabled": true,
+      "Optional": true
+    }
+  ]
+}

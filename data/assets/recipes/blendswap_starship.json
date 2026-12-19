@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Starship",
+  "title": "Beechcraft StarShip One (original finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/legacy_migration_0a75cfa80d1c340332aa/derived.blend",
+    "sha256": "cb9c44279d629b2ef270e033f88c70e24cc4b90885992c4c87d8608d7750b547"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/extracted/Starship/starship.blend",
+    "archive_entry": "Starship/starship.blend",
+    "bytes": 4654040,
+    "sha256": "0a75cfa80d1c340332aa0656fd74b3a0f78fdb971462edee703d11c85954a18a"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "source_url": "http://www.blendswap.com/blends/view/70264",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "89a196f1d7e9a13f6e87782ee9c9dcb682d44ce63e088bc84d1f7ec0cf901a38"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/aa0a91897da8fc44f4bf/extracted/Starship/Read-Me.txt",
+        "sha256": "6465de5800617e7b88390aeaaa0d3616ddedcdfcfb5d2fa0aaee945e76b85e46"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_starship.json",
+        "sha256": "d8995d897d23bd0d3bbe5d7f82dd28922bd2e3af65047df6cf025ecf1c4967f1"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC-BY-3.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 16.57858,
+      "length": 14.046199999999999
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://pimaair.org/museum-aircraft/beechcraft-starship/ ; owner museum2000A span54ft4.7in,length46ft1in. Source is a Starship-family approximation, not an identified serial or proof-of-concept scale model. Height/propeller diameter and local sections remain unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "air",
+        "axeA",
+        "axeB",
+        "canardD",
+        "canardG",
+        "derives",
+        "directionD",
+        "directionG",
+        "fuselage",
+        "interieur",
+        "intporte",
+        "inttour",
+        "intvitres",
+        "moteurs",
+        "planchet",
+        "porte",
+        "porteAD1",
+        "porteAD2",
+        "porteAG1",
+        "porteAG2",
+        "porteD1",
+        "porteD2",
+        "porteD3",
+        "porteG1",
+        "porteG2",
+        "porteG3",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "separation",
+        "trainD1",
+        "trainD2",
+        "trainG1",
+        "trainG2",
+        "trous_1",
+        "trouscanardD",
+        "trouscanardG",
+        "vitres",
+        "voletDE",
+        "voletDI",
+        "voletGE",
+        "voletGI"
+      ]
+    },
+    {
+      "role": "PropellerD",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        5.570713996887207,
+        1.558469533920288,
+        0.17660099267959595
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner radial centre and blade axial midpoint; visual RPM is an uncoupled scenario prior. Pusher geometry retained for Starship."
+    },
+    {
+      "role": "PropellerG",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        5.570713996887207,
+        -1.558469533920288,
+        0.17660099267959595
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner radial centre and blade axial midpoint; visual RPM is an uncoupled scenario prior. Pusher geometry retained for Starship."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_7": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_11": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.025,
+        0.065,
+        0.16
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "air": "TT_Original_DarkMetal",
+    "canardD": "TT_Original_Accent",
+    "canardG": "TT_Original_Accent",
+    "derives": "TT_Original_Accent",
+    "heliceD": "TT_Original_DarkMetal",
+    "heliceG": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber"
+  },
+  "configuration": "Authored static cruise, with two independent pusher propellers and closed gear bays.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "dataset": "natural_earth_admin0_v1",
+ "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson",
+ "source_version": "Natural Earth 10m admin-0 countries, natural-earth-vector master (VERSION 5.2.0-pre, commit ca96624)",
+ "source_sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+ "source_bytes": 13287234,
+ "licence": "public domain (Natural Earth terms of use, https://www.naturalearthdata.com/about/terms-of-use/)",
+ "derived_by": "tools/build_country_polygons_v1.py",
+ "derived_utc": "2026-10-18T21:47:15Z",
+ "simplification": {
+  "method": "shapely simplify(preserve_topology=True), per feature",
+  "tolerance_deg": 0.005,
+  "coordinate_decimals": 4
+ },
+ "attributes": {
+  "ISO_A2": "ISO_A2_EH, -99 fixed via sovereign state or ADM0_A3 table",
+  "ISO_A3": "ISO_A3_EH",
+  "ADM0_A3": "ADM0_A3",
+  "NAME": "NAME",
+  "CONTINENT": "CONTINENT",
+  "SUBREGION": "SUBREGION",
+  "REGION_UN": "REGION_UN"
+ },
+ "features": 255,
+ "codes_fixed": [
+  "ESB->GB",
+  "SOL->SO",
+  "FRA->FR",
+  "NOR->NO",
+  "KOS->XK",
+  "USG->CU",
+  "CYN->CY",
+  "CNM->CY",
+  "KAS->IN",
+  "WSB->GB",
+  "SPI->AR",
+  "BJN->CO",
+  "SER->CO"
+ ],
+ "dropped_without_code": [
+  "BRT (Bir Tawil)",
+  "PGA (Spratly Is.)",
+  "SCR (Scarborough Reef)"
+ ],
+ "output_sha256": "6ab8eb63dff65c6b271e282916b990d4419032c59b39d2667f9200f1c3f564ae"
+}

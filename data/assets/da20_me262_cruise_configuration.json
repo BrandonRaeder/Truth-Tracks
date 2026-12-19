@@ -1,0 +1,36 @@
+{
+  "models": {
+    "BlendSwap_Me262": {
+      "bays": [
+        10,
+        11,
+        12,
+        19,
+        20
+      ],
+      "doors": [
+        "porteA1",
+        "porteA2",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2"
+      ],
+      "ground_contact_objects": {
+        "front": [
+          "roueA"
+        ],
+        "rear": [
+          "roueD",
+          "roueG"
+        ]
+      },
+      "panel_color": [
+        0.27,
+        0.31,
+        0.25
+      ],
+      "description": "Reconstructed Me262 airframe proportions with static retracted gear and five original bay panels. No gear mechanics, takeoff or landing. Local shape remains approximate."
+    }
+  }
+}

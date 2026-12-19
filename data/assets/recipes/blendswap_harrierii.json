@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_HarrierII",
+  "title": "Harrier II (original static cruise finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/panko_cruise/HarrierII/flight.blend",
+    "sha256": "4f01f93ba992a129f5c24e7b9689e3ecad337dd3811f22debdd2041f1b1b942d"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/202b6e14b5ffa5d8e784/source.blend",
+    "sha256": "202b6e14b5ffa5d8e78454576a52f036c28571223bf12ebb8a297bd844942aea",
+    "bytes": 3803144,
+    "archive_entry": "Harrier II.blend"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/30230",
+    "author": "panko10",
+    "evidence": [
+      {
+        "file": "data/assets/rights_reviews/blendswap_harrierii_source_binding.json",
+        "sha256": "329aff3f878cd960b2da2638315500dfecc6c6ba05757a49d76dd50ddcdf1a75"
+      },
+      {
+        "file": "reports/harrierii_panko_cruise_authoring.json",
+        "sha256": "c691ee4480f8f6ce8bf31e45e0221a98b512323cfa6653e4c697b467477049e2"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_harrierii.json",
+        "sha256": "a4d3e2a3862f5d4ee323ea253d1876839ad9b73a34ca4dd1d4c42f1853875f22"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current individual creator grant/file binding selected; source images/scripts omitted. Fan-art/non-copyright-rights limitations and changes recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.25,
+      "length": 14.12
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.navair.navy.mil/product/AV-8B-Harrier ; USN NAVAIR lists AV8B span9.25m,length14.12m. Source page identifies GR7/GR9/AV8B family approximation; exact mark and gear-up height unverified. Forward cruise only: no hovering,vertical takeoff,nozzle transition,ground/ship contact or short-field acceptance."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Canopy",
+        "Engines",
+        "Fuel.pipe",
+        "Fuselage.1",
+        "Fuselage.2",
+        "Rpads",
+        "Wing.1",
+        "Wing.2",
+        "Wing.3"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Original_Paint": {
+      "base_color": [
+        0.23,
+        0.27,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Window": {
+      "base_color": [
+        0.018,
+        0.03,
+        0.045
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Static cruise exterior; fixed source controls and stores omitted. Important propellers separated; no retracting gear,cockpit,landing or weapons simulation. Harrier has forward flight only.",
+  "changes": [
+    "Explicit cruise gear/store/interior omissions; fixed source airframe and control surfaces retained.",
+    "Original unmarked scalar paint with opaque glossy windows; all source images/shaders/scripts omitted.",
+    "Fixed forward-flight jet exterior; no VTOL/nozzle transition model."
+  ]
+}

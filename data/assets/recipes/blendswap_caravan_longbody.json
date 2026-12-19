@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Caravan_Longbody",
+  "title": "Caravan family, long fuselage (source variant under review)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/legacy_migration_15267ff8a5972f5be7e0/derived.blend",
+    "sha256": "3d8e86bbd280aff74b9527f0d1439c3c30962d85a7e2d6dc2817ac339a962a88"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/extracted/Cessna-208-CaravanW/caravanW.blend",
+    "bytes": 9534508,
+    "archive_entry": "Cessna-208-CaravanW/caravanW.blend",
+    "sha256": "15267ff8a5972f5be7e0fac0b1aee596e100f57048c14d02cc20ff57785c2c39"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "https://blendswap.com/blend/8327",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "cf6522386e09e8e3a8e897e3f970037c0f1befd75882f716df6a7fc4453f0fb2"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/extracted/Cessna-208-CaravanW/Read-Me.txt",
+        "sha256": "00649ffed6c52d19b41e3884ef445e272ec7d61a1efb30c577e0aa4b52ab8510"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_caravan_wheels.json",
+        "sha256": "7272cc9fd30140034f288554935708a66b049394059ba2d72aadd4589e488d36"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0 grant selected; original GPL author notice retained as provenance. See the asset-specific grant review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 15.875,
+      "length": 12.6746,
+      "height": 4.7244
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Uniform scale anchored to 52 ft 1 in span. Extents compared with published Grand Caravan family dimensions; exact engine/variant is not identified or claimed."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronD2",
+        "aileronG",
+        "aileronG2",
+        "ailes",
+        "ailes2",
+        "ailettes",
+        "antennes",
+        "articuleAB",
+        "articuleAH",
+        "axeAB",
+        "axeAH",
+        "axes",
+        "barres",
+        "barres.001",
+        "bol",
+        "bulbe",
+        "direction",
+        "echappe",
+        "fuselage",
+        "interieur",
+        "intporteAD",
+        "intporteAG",
+        "intporteB",
+        "intporteH",
+        "inttour",
+        "inttourporte",
+        "inttourporteAD",
+        "inttourporteAD2",
+        "inttourporteAG",
+        "inttourporteAG2",
+        "inttourporteB",
+        "inttourporteH",
+        "intvitreporte",
+        "intvitreporteAD",
+        "intvitreporteAG",
+        "intvitres",
+        "lampes",
+        "lampetrs",
+        "lampetrsD",
+        "lampetrsG",
+        "pito",
+        "planchet",
+        "porteAD",
+        "porteAG",
+        "porteB",
+        "porteH",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "sieges",
+        "sieges.001",
+        "sieges.002",
+        "sieges.003",
+        "sieges.004",
+        "sieges.005",
+        "sieges.006",
+        "sieges.007",
+        "sieges.008",
+        "sieges.009",
+        "souslampes",
+        "sousnez",
+        "vitres",
+        "vitresAD",
+        "vitresAG",
+        "vitresporte",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice"
+      ],
+      "pivot_source": [
+        -5.911223888397217,
+        0.0004081428050994873,
+        0.4332107901573181
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_3": {
+      "base_color": [
+        0.5,
+        0.6000000238418579,
+        0.699999988079071
+      ],
+      "metallic": 0.0,
+      "roughness": 0.09,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend",
+      "uv_layer": "UVMap",
+      "basis": "Original diffuse color/opacity and UV assignments, with unmeasured PBR roughness prior."
+    },
+    "TT_Legacy_4": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "uv_layer": "UVTex",
+      "basis": "Original diffuse color/opacity and UV assignments, with unmeasured PBR roughness prior.",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/legacy_migration_15267ff8a5972f5be7e0/Textures/05cbbafb1f49ee9df7d6.png",
+        "sha256": "05cbbafb1f49ee9df7d6e1b199fc800e46c48836293f8a601990bdd6f8205de6"
+      },
+      "base_color_encoding": "linear"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "uv_layer": "UVMap",
+      "basis": "Original diffuse color/opacity and UV assignments, with unmeasured PBR roughness prior.",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/legacy_migration_15267ff8a5972f5be7e0/Textures/05cbbafb1f49ee9df7d6.png",
+        "sha256": "05cbbafb1f49ee9df7d6e1b199fc800e46c48836293f8a601990bdd6f8205de6"
+      },
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "uv_layer": "UVMap",
+      "basis": "Original diffuse color/opacity and UV assignments, with unmeasured PBR roughness prior.",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/legacy_migration_15267ff8a5972f5be7e0/Textures/19e89cf072e08e31fa0d.png",
+        "sha256": "19e89cf072e08e31fa0dde824acb10c2b8a3edb64b8675df7ba4c5ed849e5573"
+      },
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_22": {
+      "base_color": [
+        1.0,
+        0.20000000298023224,
+        0.20000000298023224
+      ],
+      "metallic": 0.0,
+      "roughness": 0.09,
+      "opacity": 0.5,
+      "alpha_mode": "blend",
+      "uv_layer": "UVTex",
+      "basis": "Original diffuse color/opacity and UV assignments, with unmeasured PBR roughness prior."
+    },
+    "TT_Legacy_23": {
+      "base_color": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.09,
+      "opacity": 0.5,
+      "alpha_mode": "blend",
+      "uv_layer": "UVTex",
+      "basis": "Original diffuse color/opacity and UV assignments, with unmeasured PBR roughness prior."
+    },
+    "TT_Legacy_27": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "uv_layer": "UVMap",
+      "basis": "Original diffuse color/opacity and UV assignments, with unmeasured PBR roughness prior.",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/legacy_migration_15267ff8a5972f5be7e0/Textures/19e89cf072e08e31fa0d.png",
+        "sha256": "19e89cf072e08e31fa0dde824acb10c2b8a3edb64b8675df7ba4c5ed849e5573"
+      },
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_29": {
+      "base_color": [
+        0.5,
+        0.6000000238418579,
+        0.699999988079071
+      ],
+      "metallic": 0.0,
+      "roughness": 0.09,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend",
+      "uv_layer": "UVTex",
+      "basis": "Original diffuse color/opacity and UV assignments, with unmeasured PBR roughness prior."
+    }
+  },
+  "configuration": "Fixed landing gear retained. Propeller separated at source object origin. No control-surface animation.",
+  "dimension_reference_url": "https://cessna.txtav.com/-/media/cessna/files/product-cards/turboprop/grand_caravan_ex_product_card.pdf",
+  "runtime_admitted": false
+}

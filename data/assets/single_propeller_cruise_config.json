@@ -1,0 +1,26 @@
+{
+  "models": {
+    "BlendSwap_P40": {
+      "bays": [0,1,9],
+      "doors": ["porteAD","porteAG","porteD1","porteD2","porteG1","porteG2"],
+      "panel_color": [0.42,0.48,0.59]
+    },
+    "BlendSwap_H1": {
+      "bays": [0,2,3],
+      "doors": [],
+      "remove_objects": ["roueD","roueG","pate","porte1D","porte1G","porte2D","porte2G","porteAD","porteAG"],
+      "panel_color": [0.35,0.38,0.44]
+    },
+    "BlendSwap_T6": {
+      "bays": [],
+      "doors": [],
+      "remove_objects": [],
+      "panel_color": [0.6,0.45,0.02],
+      "static_rotations": [
+        {"objects": ["roueD","axeDB","axeDH","porteD"], "pivot_source": [-2.22,1.3,-0.67], "axis": "X", "angle_deg": -90},
+        {"objects": ["roueG","axeGB","axeGH","porteG"], "pivot_source": [-2.22,-1.3,-0.67], "axis": "X", "angle_deg": 90}
+      ],
+      "description": "Static main-gear stowage inferred from the source hinge and wheel-well geometry. The main assemblies rotate inward 90 degrees with their wheels retained in the open wells; tailwheel remains exposed. No measured linkage, gear animation or ground-pose height acceptance."
+    }
+  }
+}

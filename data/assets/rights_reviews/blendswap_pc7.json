@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "asset": "Piaggio Pegna Pc 7",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/7238ca7dc075d131bc0a/source.zip",
+    "sha256": "7238ca7dc075d131bc0a6104e5395bd44309f9c8a37049cf01a0f8f6327b4776",
+    "bytes": 2881141
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/7238ca7dc075d131bc0a/extracted/Pc-7.blend",
+    "bytes": 4250824,
+    "archive_entry": "Pc-7.blend",
+    "sha256": "5e37710762873f728009705870caaa2e312937c0fe8ee100b623eec9d029e617"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/70519",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/7238ca7dc075d131bc0a/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "36aa4e0b67512556217aaab41c7776dd0779082a27e34c1fc09a72222cce879b"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/7238ca7dc075d131bc0a/extracted/Read-Me.txt",
+      "sha256": "2f7009278aa6031ca3530d12958bcb22dce2055492ada305707e87309ffa4d42"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC-BY-3.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC-BY-3.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Exterior texture visibly credits Emmanuel BARANGER 2013, matching named author in Read-Me and independent archive grant. Other source images and detailed instrument layers are omitted; GPL notice retained as provenance."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "bol",
+    "bolrear",
+    "bosses",
+    "canopy",
+    "direction",
+    "echappes",
+    "foil",
+    "foil2",
+    "foilrear",
+    "fuselage",
+    "gouvernail",
+    "helice",
+    "helicerear1",
+    "helicerear2",
+    "intcanopy",
+    "interieur",
+    "inttour",
+    "intvitres",
+    "profondeur",
+    "radiateur",
+    "radiateurailes",
+    "structure",
+    "trous",
+    "vitres"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/7238ca7dc075d131bc0a/legacy_migration_5e37710762873f728009/Textures/f342c8fa7c9bb420c4c7.png",
+      "sha256": "f342c8fa7c9bb420c4c749d9bdd9f81d76c090fe4a788122ad48158774912876"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/7238ca7dc075d131bc0a/legacy_migration_5e37710762873f728009/Textures/cd93fdacb93f5943f447.png",
+      "sha256": "cd93fdacb93f5943f44799dd98f92313d06d3784240b1d4b6977787b9328d110",
+      "reason": "Original scalar PBR replaces this source image; review: Emmanuel BARANGER 2013"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

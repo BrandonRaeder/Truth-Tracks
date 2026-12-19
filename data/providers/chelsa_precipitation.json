@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "provider": "CHELSA V2.1 bioclim",
+  "period": "1981-2010",
+  "license": "CC0-1.0",
+  "license_source": "https://www.chelsa-climate.org/datasets/chelsa_bioclim",
+  "doi": "10.16904/envidat.332",
+  "discovered_via": "https://envicloud.wsl.ch/#/?bucket=https%3A%2F%2Fos.unil.cloud.switch.ch%2Fchelsa02%2F&prefix=chelsa%2Fglobal%2Fbioclim%2F",
+  "variables": {
+    "annual_mm": {
+      "code": "bio12",
+      "url": "https://os.unil.cloud.switch.ch/chelsa02/chelsa/global/bioclim/bio12/1981-2010/CHELSA_bio12_1981-2010_V.2.1.tif",
+      "bytes": 349254899,
+      "etag": "\"767eceef94e3bcc39d5ad154a29e2425-33\"",
+      "last_modified": "2025-09-07T10:21:48.813Z",
+      "scale": 1,
+      "offset": 0,
+      "source_units": "kg m-2 year-1",
+      "nodata": 65535
+    },
+    "driest_month_mm": {
+      "code": "bio14",
+      "url": "https://os.unil.cloud.switch.ch/chelsa02/chelsa/global/bioclim/bio14/1981-2010/CHELSA_bio14_1981-2010_V.2.1.tif",
+      "bytes": 241288374,
+      "etag": "\"7f33aecbad154e29cbec2c561e08f7c6-23\"",
+      "last_modified": "2025-09-07T10:22:04.060Z",
+      "scale": 0.1,
+      "offset": 0,
+      "source_units": "kg m-2 month-1",
+      "nodata": 65535
+    }
+  }
+}

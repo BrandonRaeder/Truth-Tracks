@@ -1,0 +1,40 @@
+{
+  "id": "g115_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 7.7994841995317685,
+  "wing_span_m": 10.0,
+  "wing_area_m2": 12.21,
+  "mass_kg": 950,
+  "inertia_kg_m2": [
+    1900.0,
+    1733.7106826942527,
+    3452.02514855954
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.04858204637880106,
+  "nominal_speed_mps": 60,
+  "accepted_speed_range_mps": [
+    40,
+    75
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Grob G 115-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.raf.mod.uk/aircraft/tutor-t1/ ; RAF G115E Tutor span10m, length7.54m, height2.82m. Source Read-Me identifies G115EG; reference is E/EG family-scale comparison, not exact equipment/version equivalence. Source length about3.4percent longer.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 134226,
+  "propulsive_efficiency": 0.8
+}

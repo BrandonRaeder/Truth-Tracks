@@ -1,0 +1,49 @@
+{
+  "classification": "progress",
+  "updated_utc": "2026-10-16T22:20:17.966951+00:00",
+  "runtime_admitted": false,
+  "source_geometry_evidence": "reports/historical_motion_diagnosis.json",
+  "actual_component_views": "reports/historical_propeller_visual_review.json",
+  "models": [
+    {
+      "id": "AntoinetteIV",
+      "primary_url": "https://airandspace.si.edu/collection-objects/model-static-antoinette-iv/nasm_A19790531000",
+      "finding": "Smithsonian record describes a1:16scale miniature. Its unlabelled three-dimensional measurement order is not accepted as full-aircraft span/length proof. Source paddle/inner structure share one axis; original source dimensions about11.474x12.739x3.276source units.",
+      "next_action": "Verify an original dated technical drawing or explicit full-aircraft dimension record for the source variant."
+    },
+    {
+      "id": "Libelle",
+      "finding": "Source Read-Me identifies Messerschmitt Libelle,not the unrelated Grade Libelle or Dornier Libelle. Source has a jet-like inlet and no exposed propeller.",
+      "next_action": "Find a primary design reference for this specific proposal; avoid homonymous museum dimensions."
+    },
+    {
+      "id": "HSP75",
+      "finding": "Two three-bladed source assemblies on a common rear spinner axis. Front spinner collar is not perfectly coaxial in its source geometry.",
+      "next_action": "Verify design dimensions/configuration; then assign explicit visual counter-rotation priors or repair source handedness as needed."
+    },
+    {
+      "id": "MewGull",
+      "primary_transcription_url": "https://aviadejavu.ru/Site/Crafts/Craft26469.htm",
+      "finding": "Period Flight transcriptions distinguish early and later family dimensions. Source titleE3H and the early-like proportions remain unresolved. No relabel solely to pass dimensional limits.",
+      "next_action": "Verify original facsimile and morphology before selecting a family/variant scale."
+    },
+    {
+      "id": "BV170",
+      "finding": "Source wing14.142source units versus full propeller/tank-like envelope18.273. Inspected central source propeller has four visible blades; secondary proposed-design descriptions are not used as verified blade-count authority.",
+      "next_action": "Primary plan/configuration reference required; do not use full propeller width as aerodynamic span or delete a blade to fit an unverified description."
+    },
+    {
+      "id": "Campini",
+      "primary_url": "https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-001789/modello-aereo-caproni-campini-n-1-italia-1940",
+      "finding": "Museum record is a small model,not a full-aircraft dimension certification. Air Force speed-history page supplies documentary context without numeric dimensions in its fetched text. Source helice is an internal fan,kept static.",
+      "next_action": "Verify original full-aircraft drawing/specification,then normalize the source family approximation."
+    },
+    {
+      "id": "P1101",
+      "primary_url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195758/bell-x-5/",
+      "finding": "USAF museum confirms X5 relationship and ground-only P1101 sweep adjustment; X5 dimensions are not transferred to P1101. Source fuselage is longitudinalX despite its widerYenvelope. Internal helice meshes are not exposed propellers.",
+      "next_action": "Retrieve and inspect the identified1973TACfacsimile or another explicit original specification; determine the depicted wing sweep before scale acceptance."
+    }
+  ],
+  "scope": "Unaccepted metric/configuration findings with actual source geometry evidence. These seven are not added to the runtime catalog. No assumed metric equivalence from a miniature,homonymous aircraft,related aircraft or search snippet."
+}

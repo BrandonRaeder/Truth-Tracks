@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "Source/TruthTracks/ATMOSPHERE_LICENSE",
+  "plugin_license_text": "Plugins/TruthAtmosphere/LICENSE",
+  "grant": "The original TruthTracks code and documentation listed below are licensed under the referenced MIT license. No other pre-existing project code or third-party source, assets, geographic data or Unreal Engine is relicensed.",
+  "files": [
+    "Plugins/TruthAtmosphere/TruthAtmosphere.uplugin",
+    "Plugins/TruthAtmosphere/Source/TruthAtmosphere/TruthAtmosphere.Build.cs",
+    "Plugins/TruthAtmosphere/Source/TruthAtmosphere/Public/TruthCloudNoiseLibrary.h",
+    "Plugins/TruthAtmosphere/Source/TruthAtmosphere/Private/TruthCloudNoiseLibrary.cpp",
+    "Plugins/TruthAtmosphere/Source/TruthAtmosphere/Private/TruthAtmosphereModule.cpp",
+    "Plugins/TruthAtmosphere/Shaders/TruthCloudDensity.ush",
+    "Source/TruthTracks/TruthClouds.cpp",
+    "Source/TruthTracks/TruthAtmosphereGameOverrides.h",
+    "Source/TruthTracks/TruthAtmosphereGameOverrides.cpp",
+    "Source/TruthTracks/TruthStormEffects.h",
+    "Source/TruthTracks/TruthStormEffects.cpp",
+    "Source/TruthTracks/TruthStormMath.h",
+    "Source/TruthTracks/TruthFog.cpp",
+    "Source/TruthTracks/TruthCloudSettings.h",
+    "Source/TruthTracks/CloudAppearancePresets.h",
+    "tools/cloud_material.py",
+    "tools/cloud_noise.py",
+    "tools/cloud_reference.py",
+    "tools/cloud_replay.py",
+    "tools/run_cloud_captures.py",
+    "tools/author_cloud_materials.py",
+    "tools/audit_cloud_materials.py",
+    "tools/compile_cloud_shader.py",
+    "tools/validate_cloud_density.py",
+    "tools/build_cloud_settings.cmd",
+    "tools/build_storm_math.cmd",
+    "tools/fog_optics.py",
+    "tests/cloud_settings.cpp",
+    "tests/storm_math.cpp",
+    "tests/test_cloud_density.py",
+    "tests/test_cloud_replay.py",
+    "tests/test_fog_optics.py",
+    "reports/fog_layer_source_contract.json",
+    "Source/TruthTracks/TruthStorm.cpp",
+    "tools/storm_material.py",
+    "tools/author_storm_materials.py",
+    "tools/audit_storm_materials.py",
+    "tools/run_thunderstorm_demo.py",
+    "tools/camera_render_precision.py",
+    "tools/storm_replay.py",
+    "tests/test_storm_material.py",
+    "tests/test_camera_render_precision.py",
+    "tests/test_storm_replay.py",
+    "tools/sea_spray_material.py",
+    "tools/author_sea_spray_material.py",
+    "tools/audit_sea_spray_material.py",
+    "tests/test_sea_spray_material.py",
+    "tools/sea_spray_replay.py",
+    "tests/test_sea_spray_replay.py",
+    "tests/test_thunderstorm_demo.py",
+    "Source/TruthTracks/TruthFogSolarProbe.cpp"
+  ],
+  "original_integration_contributions_only": [
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "scope": "Original cloud/fog settings, component/provenance/sample state and atmosphere UI/probe method declarations added for the procedural-atmosphere feature."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "scope": "Original cloud/fog argument parsing, optical-probe lifecycle hooks, recording provenance/sampling lifecycle and explicit scenario-time integration added for this feature."
+    },
+    {
+      "file": "Source/TruthTracks/TruthDemo.cpp",
+      "scope": "Original procedural cloud/fog environment integration, physical fog presets, and removal of the redundant preset sunlight multiplier for the new environment path."
+    },
+    {
+      "file": "Source/TruthTracks/TruthUI.cpp",
+      "scope": "Original atmosphere controls, pending-field synchronization, live demo apply, preview-history reset and cloud/fog preset controls added for this feature."
+    },
+    {
+      "file": "Source/TruthTracks/TruthAtmosphereUI.cpp",
+      "scope": "Any original atmosphere UI implementation retained in this isolated source file; this grant does not imply that an empty placeholder contains implementation."
+    },
+    {
+      "file": "Source/TruthTracks/TruthDataset.cpp",
+      "scope": "Original explicit-time cloud updates and cloud/fog export sampling/history-lifecycle hooks added for this feature."
+    },
+    {
+      "file": "tools/run_dataset_export.py",
+      "scope": "Original cloud/fog flags, shader/provenance capture and verification integration added for this feature; the existing scoped original-tool grant remains in effect."
+    },
+    {
+      "file": "TruthTracks.uproject",
+      "scope": "Original TruthAtmosphere plugin enablement descriptor entry only."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "scope": "Original rain/lightning settings, pending controls, component/provenance/sample state and storm lifecycle/UI method declarations added for the prescribed storm feature only."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "scope": "Original rain/lightning argument parsing, recorded storm provenance lifecycle and cleanup hooks added for this feature only."
+    },
+    {
+      "file": "Source/TruthTracks/TruthDemo.cpp",
+      "scope": "Original storm refresh hook on environment/cloud rebuild added for this feature only."
+    },
+    {
+      "file": "Source/TruthTracks/TruthDataset.cpp",
+      "scope": "Original prescribed-storm shutter-interval bound, actual per-shutter storm sampling and storm output cleanup hooks added for this feature only."
+    },
+    {
+      "file": "tools/run_dataset_export.py",
+      "scope": "Original prescribed rain/lightning flags, bounded argument validation, storm provenance verification, and camera-render-precision helper integration added for these features only; other existing scoped original-tool grants remain in effect."
+    },
+    {
+      "file": "tools/validate_image_dataset.py",
+      "scope": "Original optical sea-spray provenance/subexposure validation integration and sea_spray result field only. Existing unrelated code retains its prior terms."
+    },
+    {
+      "file": "Source/TruthTracksEditorTools/TruthAuthoringLibrary.h",
+      "scope": "Original IsMaterialPixelDepthOffsetClear read-only hidden material-input audit helper declaration/implementation added for sea-spray acceptance only. Existing unrelated editor authoring code retains its prior terms."
+    },
+    {
+      "file": "Source/TruthTracksEditorTools/TruthAuthoringLibrary.cpp",
+      "scope": "Original IsMaterialPixelDepthOffsetClear read-only hidden material-input audit helper declaration/implementation added for sea-spray acceptance only. Existing unrelated editor authoring code retains its prior terms."
+    }
+  ],
+  "asset_grant": "data/assets/atmosphere/LICENSE",
+  "dependencies": "Unreal Engine and its licensed technology remain external proprietary dependencies. NumPy, SciPy, Pillow, Python, OpenSSL, compiler runtimes and any other third-party dependencies retain their own terms. Calling a dependency API does not relicense that dependency.",
+  "release_audit": "This scoped grant imposes no field-of-use or AI-training restriction on the listed original contributions. It does not independently clear Unreal Engine, third-party assets, rendered outputs or a complete project release. See data/assets/release_policy.json."
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_Ka50",
+      "title": "Kamov Ka 50 \"Black Shark\"",
+      "layers": [
+        0,
+        1,
+        2
+      ],
+      "dimensions": {
+        "width": 11.083997249603271,
+        "length": 16.0,
+        "height": 4.93
+      },
+      "reference": "EUROCONTROL KA50: 14.5 m swept rotor diameter, 16 m overall length, 4.93 m height. Width target is replaced by the canonical blade-envelope width only after independent swept-diameter repair; static three-blade width is not rotor diameter.",
+      "rotors": [
+        {
+          "role": "UpperRotor",
+          "objects": [
+            "attache.003",
+            "attache.004",
+            "attache.005",
+            "attache2.003",
+            "attache2.004",
+            "attache2.005",
+            "attache3.003",
+            "attache3.004",
+            "attache3.005",
+            "attache4.003",
+            "attache4.004",
+            "attache4.005",
+            "blade1.003",
+            "blade1.004",
+            "blade1.005",
+            "blade2.003",
+            "blade2.004",
+            "blade2.005",
+            "blade3.003",
+            "blade3.004",
+            "blade3.005",
+            "blade4.003",
+            "blade4.004",
+            "blade4.005",
+            "partrotorH2"
+          ],
+          "pivot": [
+            0,
+            0,
+            3.18
+          ],
+          "axis_flu": [
+            0.08715574274765817,
+            0.0,
+            0.9961946980917455
+          ],
+          "spin_rpm": -350,
+          "pivot_basis": "Authoring computes shaft-center line and upper blade plane; clockwise viewed from above, constant RPM prior."
+        },
+        {
+          "role": "LowerRotor",
+          "objects": [
+            "blade4"
+          ],
+          "pivot": [
+            0,
+            0,
+            1.65
+          ],
+          "axis_flu": [
+            0.08715574274765817,
+            0.0,
+            0.9961946980917455
+          ],
+          "spin_rpm": 350,
+          "pivot_basis": "Authoring splits the joined lower blades from stationary hardware; opposite upper rotation, constant RPM prior."
+        }
+      ],
+      "paint": [
+        0.18,
+        0.22,
+        0.08
+      ],
+      "accent": [
+        0.1,
+        0.12,
+        0.14
+      ],
+      "accent_objects": [],
+      "silver_objects": [
+        "attache.003",
+        "attache.004",
+        "attache.005",
+        "attache2.003",
+        "attache2.004",
+        "attache2.005",
+        "attache3.003",
+        "attache3.004",
+        "attache3.005",
+        "attache4.003",
+        "attache4.004",
+        "attache4.005",
+        "blade1.003",
+        "blade1.004",
+        "blade1.005",
+        "blade2.003",
+        "blade2.004",
+        "blade2.005",
+        "blade3.003",
+        "blade3.004",
+        "blade3.005",
+        "blade4.003",
+        "blade4.004",
+        "blade4.005",
+        "partrotorH2",
+        "blade4",
+        "partrotorB3",
+        "partrotorB4",
+        "partrotorH1"
+      ],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [],
+      "texture_credit": "Kamov KA 50 : 2009 BARANGER Emmanuel visibly printed on texture.png.",
+      "rights_basis": "Selected meshes and exterior paint identify BARANGER Emmanuel, matching independent archive grant. Instrument layer3 and weapon payload layers4/5 omitted; all other images replaced with original scalar finishes.",
+      "configuration": "Unarmed exterior with deployed gear; independently rotating upper and lower assemblies. No weapons behavior, ground contact or gear animation. Standard mast without unmatched source top dome.",
+      "prior": {
+        "motion_family": "rotorcraft",
+        "mass": 9000,
+        "profile": "data/dynamics/candidate_rotorcraft_profiles/ka50_coaxial_prior_v1.json"
+      }
+    }
+  ],
+  "held": []
+}

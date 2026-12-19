@@ -1,0 +1,95 @@
+{
+  "schema": "truthtracks_track_profiles_v1",
+  "scope": "Class mappings, per-point-of-view class filters, simulated-sensor parameters and the SkySat spaceborne profile used by tools/track_export_v1.py. Values are priors for synthetic data, not measured sensor characterisations. Nothing here is keyed by scene or location.",
+  "classes": {
+    "car":        {"family": "ground_vehicle", "stanag": "CAR",                   "environment": "LAND",    "cot": "a-n-G-E-V-C",   "mot": 3, "kitti": "Car",        "dims_m": [4.4, 1.9, 1.5]},
+    "van":        {"family": "ground_vehicle", "stanag": "WHEELED",               "environment": "LAND",    "cot": "a-n-G-E-V-C",   "mot": 3, "kitti": "Van",        "dims_m": [5.2, 2.0, 2.2]},
+    "truck":      {"family": "ground_vehicle", "stanag": "TRUCK_BOX",             "environment": "LAND",    "cot": "a-n-G-E-V-C",   "mot": 3, "kitti": "Truck",      "dims_m": [8.0, 2.5, 3.2]},
+    "bus":        {"family": "ground_vehicle", "stanag": "WHEELED",               "environment": "LAND",    "cot": "a-n-G-E-V-C",   "mot": 3, "kitti": "Misc",       "dims_m": [12.0, 2.55, 3.2]},
+    "train":      {"family": "ground_vehicle", "stanag": "TRAIN",                 "environment": "LAND",    "cot": "a-n-G-E-V",     "mot": 8, "kitti": "Tram",       "dims_m": [100.0, 3.1, 4.2]},
+    "motorcycle": {"family": "ground_vehicle", "stanag": "MOTORCYCLE",            "environment": "LAND",    "cot": "a-n-G-E-V-C",   "mot": 5, "kitti": "Cyclist",    "dims_m": [2.1, 0.8, 1.5]},
+    "person":     {"family": "person",         "stanag": "DISMOUNT_NONCOMBATANT", "environment": "LAND",    "cot": "a-n-G",         "mot": 1, "kitti": "Pedestrian", "dims_m": [0.6, 0.6, 1.7]},
+    "cyclist":    {"family": "person",         "stanag": "DISMOUNT_NONCOMBATANT", "environment": "LAND",    "cot": "a-n-G",         "mot": 2, "kitti": "Cyclist",    "dims_m": [1.8, 0.6, 1.7]},
+    "aircraft":   {"family": "aircraft",       "stanag": "AIRCRAFT",              "environment": "AIR",     "cot": "a-n-A-C",       "mot": 6, "kitti": "Misc",       "dims_m": [12.0, 12.0, 3.0]},
+    "helicopter": {"family": "aircraft",       "stanag": "HELICOPTER",            "environment": "AIR",     "cot": "a-n-A-C-H",     "mot": 6, "kitti": "Misc",       "dims_m": [12.0, 3.0, 3.5]},
+    "uav":        {"family": "aircraft",       "stanag": "UAV",                   "environment": "AIR",     "cot": "a-n-A-C-F-q",   "mot": 6, "kitti": "Misc",       "dims_m": [1.0, 1.0, 0.4]},
+    "ship":       {"family": "watercraft",     "stanag": "WATERCRAFT",            "environment": "SURFACE", "cot": "a-n-S",         "mot": 6, "kitti": "Misc",       "dims_m": [30.0, 8.0, 8.0]},
+    "animal":     {"family": "animal",         "stanag": "DISMOUNT",              "environment": "LAND",    "cot": "a-n-G",         "mot": 8, "kitti": "DontCare",   "dims_m": [1.5, 0.6, 1.2]},
+    "bird":       {"family": "animal",         "stanag": "DISMOUNT",              "environment": "AIR",     "cot": "a-n-A",         "mot": 8, "kitti": "DontCare",   "dims_m": [0.4, 0.7, 0.2], "note": "AEDP-12 ObjectClassification has no animal value: DISMOUNT + trackEnvironment AIR; species in the classification comment"}
+  },
+  "fallback_class": {"family": "other", "stanag": "WHEELED", "environment": "UNKNOWN", "cot": "a-u-G", "mot": 8, "kitti": "Misc", "dims_m": [2.0, 2.0, 2.0]},
+  "povs": {
+    "ground": {
+      "rigs": ["dashcam", "pedestrian", "cctv"],
+      "report_hz": 10,
+      "families": ["ground_vehicle", "person", "aircraft", "watercraft", "animal", "other"],
+      "sensor": {"p_max": 0.97, "size50_px": 9.0, "size_slope_px": 2.5, "min_visibility": 0.12, "full_visibility": 0.55,
+                 "pixel_sigma_px": 1.5, "bias_mrad": 0.0, "bias_floor_m": 0.0, "latency_s": 0.12, "coast_s": 0.6,
+                 "confirm_hits": 3, "confirm_window": 4, "swap_distance_m": 1.2, "swap_probability": 0.25,
+                 "clutter_per_s": 0.5, "clutter_life_s": 0.4, "alpha": 0.6, "beta": 0.25}
+    },
+    "drone": {
+      "rigs": ["drone_orbit", "drone_flyover", "drone_descent"],
+      "report_hz": 10,
+      "families": ["ground_vehicle", "person", "aircraft", "watercraft", "animal", "other"],
+      "sensor": {"p_max": 0.95, "size50_px": 7.0, "size_slope_px": 2.0, "min_visibility": 0.12, "full_visibility": 0.55,
+                 "pixel_sigma_px": 1.5, "bias_mrad": 1.0, "bias_floor_m": 0.5, "latency_s": 0.2, "coast_s": 0.8,
+                 "confirm_hits": 3, "confirm_window": 4, "swap_distance_m": 1.5, "swap_probability": 0.25,
+                 "clutter_per_s": 1.0, "alpha": 0.55, "beta": 0.2}
+    },
+    "aerial": {
+      "rigs": ["aerial_nadir", "aerial_oblique"],
+      "report_hz": 5,
+      "families": ["ground_vehicle", "person", "aircraft", "watercraft", "animal", "other"],
+      "sensor": {"p_max": 0.93, "size50_px": 5.0, "size_slope_px": 1.5, "min_visibility": 0.15, "full_visibility": 0.6,
+                 "pixel_sigma_px": 1.0, "bias_mrad": 0.5, "bias_floor_m": 2.0, "latency_s": 0.3, "coast_s": 1.0,
+                 "confirm_hits": 3, "confirm_window": 4, "swap_distance_m": 2.5, "swap_probability": 0.2,
+                 "clutter_per_s": 2.0, "alpha": 0.5, "beta": 0.15}
+    },
+    "satellite": {
+      "rigs": ["satellite_video", "skysat_video"],
+      "report_hz": 2,
+      "families": ["ground_vehicle", "aircraft", "watercraft"],
+      "note": "SkySat video mode only. At ~0.7-1 m GSD only ground vehicles, aircraft and watercraft (ships, boats) are exported (boxes and tracks); people, cyclists and animals are never included.",
+      "sensor": {"p_max": 0.9, "size50_px": 3.5, "size_slope_px": 0.8, "min_visibility": 0.2, "full_visibility": 0.6,
+                 "pixel_sigma_px": 0.7, "bias_mrad": 0.0, "bias_floor_m": 10.0, "latency_s": 0.5, "coast_s": 1.5,
+                 "confirm_hits": 4, "confirm_window": 6, "swap_distance_m": 4.0, "swap_probability": 0.15,
+                 "clutter_per_s": 1.0, "alpha": 0.45, "beta": 0.1},
+      "platform": "skysat"
+    }
+  },
+  "platforms": {
+    "skysat": {
+      "name": "SkySat (simulated)",
+      "mode": "video",
+      "orbit": {"altitude_m": 475000.0, "type": "sun-synchronous, circular", "inclination_deg": 97.3,
+                "note": "475 km operational altitude (Planet docs). Inclination is not published by Planet; 97.3 deg is the sun-synchronous inclination for a 475 km circular orbit (J2 nodal precession = 360 deg / year), computed, not a Planet figure."},
+      "video": {"frame_rate_hz": 30.0, "duration_s": {"min": 30, "max": 120, "recommended_max": 60},
+                "frame_px": [2560, 1080], "footprint_km": [2.5, 1.0], "band": "PAN", "bit_depth": 16,
+                "gsd_m_sample": 0.964506, "convergence_deg_sample": 5.93, "azimuth_delta_deg_sample": 94.8},
+      "bands": [
+        {"id": 21, "name": "PAN",   "min_nm": 450, "max_nm": 900},
+        {"id": 22, "name": "BLUE",  "min_nm": 450, "max_nm": 515},
+        {"id": 23, "name": "GREEN", "min_nm": 515, "max_nm": 595},
+        {"id": 24, "name": "RED",   "min_nm": 605, "max_nm": 695},
+        {"id": 25, "name": "NIR",   "min_nm": 740, "max_nm": 900}
+      ],
+      "gsd": {"pan_basic_m_skysat3_13_2018": 0.72, "ms_basic_m": 1.0, "ortho_pixel_m_current": 0.5,
+              "ifov_rad": 1.44e-06,
+              "ifov_note": "Derived: 0.72 m pan GSD at nadir from the pre-2020 ~500 km orbit -> 1.44 urad. GSD at slant range R = ifov * R / cos(local incidence) along the look direction; 475 km nadir -> ~0.68 m. Planet's 0.5 m ortho pixel is a resampled product, not the native sample."},
+      "telescope": {"focal_length_m": 3.6, "detectors": "three overlapping 5.5 MP CMOS detectors per camera, PAN and MS halves"},
+      "view_angle_deg": {"max": 25.0, "standard_quality_max": 20.0},
+      "geolocation": {"basic_scene_rmse_m": 50.0, "ortho_rmse_m": 10.0},
+      "sources": [
+        "Planet, SkySat imagery documentation, https://docs.planet.com/data/imagery/skysat/ (accessed 2026-10-19): 475 km SSO, bands, video 30-120 s at nominal 30 fps, PAN only, ~1 x 2.5 km footprint, 3.6 m focal length, ortho 50 cm",
+        "Planet Labs, SkySat Imagery Product Specification, May 2018 (public PDF, https://www.l3harris.com/sites/default/files/2023-06/Planet%20SkySat%20Specification%20Sheet.pdf): video PAN only 30-120 s, scene ~2560 x 1080 px, basic GSD pan 0.72 m / MS 1.0 m (SkySat-3..13), view angle -25..+25 deg, standard quality < 20 deg off-nadir, video metadata and frame index fields (sample GSD 0.9645 m, sat ECI position + attitude quaternion per frame)",
+        "Wikipedia, SkySat, https://en.wikipedia.org/wiki/SkySat (accessed 2026-10-19): 30 fps video clips up to 90 s, ~500 km SSO, 50 cm resolution"
+      ]
+    }
+  },
+  "security": {"classification": "UNCLASSIFIED", "policy": "NATO", "releasability": "SYNTHETIC DATA - NOT REAL WORLD",
+               "st0102": {"classification_code": 1, "country_coding_method": 1, "classifying_country": "//XX",
+                          "object_country_coding_method": 1, "object_country_codes": "XX",
+                          "comments": "TruthTracks synthetic data; XX = ISO 3166 user-assigned placeholder"}},
+  "sender": {"station": "TRUTHTRACKS-SIM", "nationality": "XX"}
+}

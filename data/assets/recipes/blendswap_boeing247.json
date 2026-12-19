@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Boeing247",
+  "title": "Boeing 247 / 247A (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/legacy_migration_d869aa349ea5bdac21f2/derived.blend",
+    "sha256": "2cf3bb82e1aadf15057d7983920c739c58742fbd8d6b635c28e071d5b5fee73d"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/extracted/Boeing-247/b247.blend",
+    "bytes": 32976972,
+    "archive_entry": "Boeing-247/b247.blend",
+    "sha256": "d869aa349ea5bdac21f2ec1cb267afcbfb94a9744434b9fbb54264636277bf73"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69993",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "01f396a703ffbaa8bd5f32d5faf90ae7d31cf24be27e58b1795ea44c85b16b25"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/extracted/Boeing-247/Read-Me.txt",
+        "sha256": "9bd900e6b82e25d126ce910414daaf2ec4cef6a6ae48e106558137a26b1206e3"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_boeing247.json",
+        "sha256": "d0e9df86ab8cdb5950432e1991d7848d58f1c53a428b70699fa8ca0f2b47706e"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 22.6,
+      "length": 15.7
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://airandspace.si.edu/collection-objects/boeing-247-d/nasm_A19540069000 ; 247-family span and length. Source archive variant is unresolved (247/247A title, 247/247D texture); not relabelled as a verified 247D. Museum disassembly height is not used to validate source deployed-gear height."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "acoudoir",
+        "acoudoir.001",
+        "acoudoir.002",
+        "acoudoir.003",
+        "acoudoir.004",
+        "acoudoir.005",
+        "acoudoir.006",
+        "acoudoir.007",
+        "acoudoir.008",
+        "acoudoir.009",
+        "acoudoir.010",
+        "acoudoir.011",
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "axeA",
+        "axeD",
+        "axeG",
+        "caches",
+        "cargo",
+        "centre",
+        "centre.001",
+        "cloison",
+        "cockpit",
+        "coussin",
+        "coussin.001",
+        "coussin.002",
+        "coussin.003",
+        "coussin.004",
+        "coussin.005",
+        "coussin.006",
+        "coussin.007",
+        "coussin.008",
+        "coussin.009",
+        "coussin.010",
+        "coussin.011",
+        "creux",
+        "direction",
+        "fond.006",
+        "fond.007",
+        "fond.008",
+        "fond.009",
+        "fond.010",
+        "fond.011",
+        "fond.012",
+        "fond.013",
+        "fond.014",
+        "fond.015",
+        "fond.016",
+        "fond.017",
+        "fuselage",
+        "intcargo",
+        "intcockpit",
+        "interior",
+        "intporte",
+        "inttour",
+        "inttourcockpit",
+        "intverriere",
+        "intvitres",
+        "moteurs",
+        "planchet",
+        "porte",
+        "portecabine",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "structure",
+        "structure.001",
+        "structure.002",
+        "structure.003",
+        "structure.004",
+        "structure.005",
+        "structure.006",
+        "structure.007",
+        "structure.008",
+        "structure.009",
+        "structure.010",
+        "structure.011",
+        "trous",
+        "verriere",
+        "vitres"
+      ]
+    },
+    {
+      "role": "RotorLeft",
+      "motion": "rotor",
+      "objects": [
+        "heliceG"
+      ],
+      "pivot_source": [
+        -6.096194982528686,
+        -2.3589999675750732,
+        -0.31299999356269836
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Original centre engine mesh origin defines shaft Y/Z; blade axial bounds midpoint defines X. Three-blade bounds midpoint would incorrectly offset the shaft."
+    },
+    {
+      "role": "RotorRight",
+      "motion": "rotor",
+      "objects": [
+        "heliceD"
+      ],
+      "pivot_source": [
+        -6.096194982528686,
+        2.3589999675750732,
+        -0.31299999356269836
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Original centre.001 engine mesh origin defines opposite shaft Y/Z; same three-blade assembly. RPM and absolute rotation direction are visual priors."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.7,
+        0.71,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_1": {
+      "base_color": [
+        0.7,
+        0.71,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/8ae8929117921ba62145/legacy_migration_d869aa349ea5bdac21f2/Textures/5cef98630b6ec19a314d.png",
+        "sha256": "5cef98630b6ec19a314dfa29b4587bd90c990f226c0e083e88a2690a3cfd8e96"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        0.7,
+        0.71,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        0.7,
+        0.71,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_12": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "heliceD": "TT_Original_DarkMetal",
+    "heliceG": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Source deployed landing gear and fixed cabin preserved; two independent propellers. Bounded low-speed gear-down flyby only, no gear retraction, takeoff, landing or subtype-specific aerodynamic calibration.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

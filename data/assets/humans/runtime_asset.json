@@ -1,0 +1,1132 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "runtime_accepted": false,
+  "mesh_path": "/Game/Humans/Shared/MikeFreemanV5/SK_MikeFreeman.SK_MikeFreeman",
+  "preparation_file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/preparation_report.json",
+  "preparation_sha256": "f99e1bbf6b684cb28c6060868fc8ad24916ad2509b26a110e6cff7e4dbc518d1",
+  "mesh": {
+    "path": "/Game/Humans/Shared/MikeFreemanV5/SK_MikeFreeman.SK_MikeFreeman",
+    "file": "Content/Humans/Shared/MikeFreemanV5/SK_MikeFreeman.uasset",
+    "sha256": "62f5d3300ee3423139c737f168c7721da646eb7cc78b41bc6b68d8383353d77d",
+    "bytes": 3675809
+  },
+  "skeleton": {
+    "path": "/Game/Humans/Shared/MikeFreemanV5/SK_MikeFreeman_Skeleton.SK_MikeFreeman_Skeleton",
+    "file": "Content/Humans/Shared/MikeFreemanV5/SK_MikeFreeman_Skeleton.uasset",
+    "sha256": "1ac11780171edd3a5f45f329bb6ce47759328db08f8e4bf074cff99cc250aa3f",
+    "bytes": 5480
+  },
+  "materials": [
+    {
+      "role": "Skin",
+      "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanSkin.M_HumanSkin",
+      "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanSkin.uasset",
+      "sha256": "46950aada69ba062b9173712b410d8b5f04c9f2ee9ad133dbebc5cef18136c6c",
+      "bytes": 6762,
+      "default_base_color": [
+        0.38,
+        0.2,
+        0.12
+      ],
+      "scalar_readback": {
+        "Roughness": 0.5799999833106995,
+        "Metallic": 0.0,
+        "Specular": 0.3499999940395355
+      },
+      "domain": "surface",
+      "blend": "opaque",
+      "shading": "default_lit",
+      "skeletal_usage": true,
+      "graph_expression_count": 4
+    },
+    {
+      "role": "Shirt",
+      "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShirt.M_HumanShirt",
+      "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanShirt.uasset",
+      "sha256": "6bf8d33542e43729e5e2d726200a3c4c7c1b329a34f8d5371c8381d644b81fff",
+      "bytes": 6767,
+      "default_base_color": [
+        0.06,
+        0.19,
+        0.34
+      ],
+      "scalar_readback": {
+        "Roughness": 0.7599999904632568,
+        "Metallic": 0.0,
+        "Specular": 0.3499999940395355
+      },
+      "domain": "surface",
+      "blend": "opaque",
+      "shading": "default_lit",
+      "skeletal_usage": true,
+      "graph_expression_count": 4
+    },
+    {
+      "role": "Trousers",
+      "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanTrousers.M_HumanTrousers",
+      "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanTrousers.uasset",
+      "sha256": "5dba035ac2ab27af37da7d406e01586de3abfe8fcd0a315935cdd44b0d266cd8",
+      "bytes": 6782,
+      "default_base_color": [
+        0.09,
+        0.11,
+        0.14
+      ],
+      "scalar_readback": {
+        "Roughness": 0.7599999904632568,
+        "Metallic": 0.0,
+        "Specular": 0.3499999940395355
+      },
+      "domain": "surface",
+      "blend": "opaque",
+      "shading": "default_lit",
+      "skeletal_usage": true,
+      "graph_expression_count": 4
+    },
+    {
+      "role": "Hair",
+      "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanHair.M_HumanHair",
+      "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanHair.uasset",
+      "sha256": "aa20a87b5927e171fae7f367bfa7b6791fed2debab90acfc146366dec044ba7c",
+      "bytes": 6762,
+      "default_base_color": [
+        0.045,
+        0.022,
+        0.012
+      ],
+      "scalar_readback": {
+        "Roughness": 0.7599999904632568,
+        "Metallic": 0.0,
+        "Specular": 0.3499999940395355
+      },
+      "domain": "surface",
+      "blend": "opaque",
+      "shading": "default_lit",
+      "skeletal_usage": true,
+      "graph_expression_count": 4
+    },
+    {
+      "role": "Shoes",
+      "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShoes.M_HumanShoes",
+      "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanShoes.uasset",
+      "sha256": "47f0fcb26712f4a80500f4a233db133bf7d9bf5fbb4b8d29c7a8cf9cb4c3dc5f",
+      "bytes": 6767,
+      "default_base_color": [
+        0.025,
+        0.027,
+        0.032
+      ],
+      "scalar_readback": {
+        "Roughness": 0.7599999904632568,
+        "Metallic": 0.0,
+        "Specular": 0.3499999940395355
+      },
+      "domain": "surface",
+      "blend": "opaque",
+      "shading": "default_lit",
+      "skeletal_usage": true,
+      "graph_expression_count": 4
+    }
+  ],
+  "slots": [
+    {
+      "index": 0,
+      "imported_slot": "Skin",
+      "slot": "Skin",
+      "material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanSkin.M_HumanSkin",
+      "expected_material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanSkin.M_HumanSkin"
+    },
+    {
+      "index": 1,
+      "imported_slot": "Shirt",
+      "slot": "Shirt",
+      "material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShirt.M_HumanShirt",
+      "expected_material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShirt.M_HumanShirt"
+    },
+    {
+      "index": 2,
+      "imported_slot": "Trousers",
+      "slot": "Trousers",
+      "material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanTrousers.M_HumanTrousers",
+      "expected_material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanTrousers.M_HumanTrousers"
+    },
+    {
+      "index": 3,
+      "imported_slot": "Hair",
+      "slot": "Hair",
+      "material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanHair.M_HumanHair",
+      "expected_material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanHair.M_HumanHair"
+    },
+    {
+      "index": 4,
+      "imported_slot": "Shoes",
+      "slot": "Shoes",
+      "material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShoes.M_HumanShoes",
+      "expected_material": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShoes.M_HumanShoes"
+    }
+  ],
+  "actual_imported_bounds_cm": {
+    "origin": [
+      1.8072586059570312,
+      0.0,
+      87.28411185741425
+    ],
+    "box_extent": [
+      18.68056869506836,
+      68.07115173339844,
+      88.67015755176544
+    ]
+  },
+  "actual_bone_names": [
+    "root",
+    "pelvis",
+    "spine",
+    "neck",
+    "head",
+    "clavicle_left",
+    "upperarm_left",
+    "forearm_left",
+    "hand_left",
+    "clavicle_right",
+    "upperarm_right",
+    "forearm_right",
+    "hand_right",
+    "thigh_left",
+    "shin_left",
+    "foot_left",
+    "thigh_right",
+    "shin_right",
+    "foot_right"
+  ],
+  "reference_pose_readback": {
+    "available": false,
+    "reason": "Transient unregistered PoseableMesh component has no allocated BoneSpaceTransforms; native GetRefSkeleton verification required."
+  },
+  "expected_rest_mapping": {
+    "name": "Armature",
+    "bones": [
+      {
+        "name": "root",
+        "parent": null,
+        "deform": false,
+        "head_enu_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tail_enu_m": [
+          0.0,
+          0.0,
+          0.15000000596046448
+        ],
+        "length_m": 0.15000000596046448,
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "root"
+      },
+      {
+        "name": "pelvis",
+        "parent": "root",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          0.0,
+          0.925000011920929
+        ],
+        "tail_enu_m": [
+          0.0,
+          0.0,
+          1.0399999618530273
+        ],
+        "length_m": 0.11500000953674316,
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999999403953552,
+            0.0,
+            0.9249999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "pelvis"
+      },
+      {
+        "name": "spine",
+        "parent": "pelvis",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          0.0,
+          0.925000011920929
+        ],
+        "tail_enu_m": [
+          0.0,
+          0.0,
+          1.475000023841858
+        ],
+        "length_m": 0.5500000715255737,
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999999403953552,
+            0.0,
+            0.925000011920929
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "pelvis->neck"
+      },
+      {
+        "name": "neck",
+        "parent": "spine",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          0.0,
+          1.475000023841858
+        ],
+        "tail_enu_m": [
+          0.0,
+          0.0,
+          1.6150000095367432
+        ],
+        "length_m": 0.14000000059604645,
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999999403953552,
+            0.0,
+            1.475000023841858
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "neck->head"
+      },
+      {
+        "name": "head",
+        "parent": "neck",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          0.0,
+          1.6150000095367432
+        ],
+        "tail_enu_m": [
+          0.0,
+          0.0,
+          1.7450000047683716
+        ],
+        "length_m": 0.1300000101327896,
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999999403953552,
+            0.0,
+            1.6150000095367432
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "head+neck_direction"
+      },
+      {
+        "name": "clavicle_left",
+        "parent": "spine",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          0.0,
+          1.4249999523162842
+        ],
+        "tail_enu_m": [
+          0.0,
+          0.1720000058412552,
+          1.4249999523162842
+        ],
+        "length_m": 0.1720000058412552,
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.9999999403953552,
+            1.4249999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "neck_offset->shoulder_left"
+      },
+      {
+        "name": "upperarm_left",
+        "parent": "clavicle_left",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          0.1720000058412552,
+          1.4249999523162842
+        ],
+        "tail_enu_m": [
+          0.012000000104308128,
+          0.4050000011920929,
+          1.2419999837875366
+        ],
+        "length_m": 0.29651641845703125,
+        "matrix_local": [
+          [
+            0.9990828633308411,
+            0.0404699333012104,
+            0.013986344449222088,
+            0.0
+          ],
+          [
+            -0.0404699333012104,
+            0.7857912182807922,
+            0.6171664595603943,
+            0.1720000058412552
+          ],
+          [
+            0.01398633886128664,
+            -0.6171663999557495,
+            0.7867082357406616,
+            1.4249999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "shoulder_left->elbow_left"
+      },
+      {
+        "name": "forearm_left",
+        "parent": "upperarm_left",
+        "deform": true,
+        "head_enu_m": [
+          0.012000000104308128,
+          0.4050000011920929,
+          1.2419999837875366
+        ],
+        "tail_enu_m": [
+          0.017999999225139618,
+          0.6019999980926514,
+          1.062999963760376
+        ],
+        "length_m": 0.26624423265457153,
+        "matrix_local": [
+          [
+            0.9997081756591797,
+            0.022535694763064384,
+            0.00870791357010603,
+            0.012000000104308128
+          ],
+          [
+            -0.022535694763064384,
+            0.739922046661377,
+            0.6723151206970215,
+            0.4050000011920929
+          ],
+          [
+            0.00870791170746088,
+            -0.6723151206970215,
+            0.7402137517929077,
+            1.2419999837875366
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "elbow_left->hand_left"
+      },
+      {
+        "name": "hand_left",
+        "parent": "forearm_left",
+        "deform": true,
+        "head_enu_m": [
+          0.017999999225139618,
+          0.6019999980926514,
+          1.062999963760376
+        ],
+        "tail_enu_m": [
+          0.017999999225139618,
+          0.6600000262260437,
+          1.0099999904632568
+        ],
+        "length_m": 0.07856844365596771,
+        "matrix_local": [
+          [
+            1.0,
+            4.8476067604497075e-09,
+            0.0,
+            0.017999999225139618
+          ],
+          [
+            4.656612873077393e-10,
+            0.7382102608680725,
+            0.6745707392692566,
+            0.6019999980926514
+          ],
+          [
+            4.656612873077393e-10,
+            -0.6745707988739014,
+            0.7382100820541382,
+            1.062999963760376
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "hand_left+forearm_direction"
+      },
+      {
+        "name": "clavicle_right",
+        "parent": "spine",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          0.0,
+          1.4249999523162842
+        ],
+        "tail_enu_m": [
+          0.0,
+          -0.1720000058412552,
+          1.4249999523162842
+        ],
+        "length_m": 0.1720000058412552,
+        "matrix_local": [
+          [
+            -1.0,
+            0.0,
+            8.742277657347586e-08,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            8.74227694680485e-08,
+            0.0,
+            0.9999999403953552,
+            1.4249999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "neck_offset->shoulder_right"
+      },
+      {
+        "name": "upperarm_right",
+        "parent": "clavicle_right",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          -0.1720000058412552,
+          1.4249999523162842
+        ],
+        "tail_enu_m": [
+          0.012000000104308128,
+          -0.4050000011920929,
+          1.2419999837875366
+        ],
+        "length_m": 0.29651641845703125,
+        "matrix_local": [
+          [
+            0.9923540949821472,
+            0.040469951927661896,
+            0.11659970134496689,
+            0.0
+          ],
+          [
+            -0.040469929575920105,
+            -0.7857913374900818,
+            0.6171664595603943,
+            -0.1720000058412552
+          ],
+          [
+            0.1165996864438057,
+            -0.6171665191650391,
+            -0.7781452536582947,
+            1.4249999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "shoulder_right->elbow_right"
+      },
+      {
+        "name": "forearm_right",
+        "parent": "upperarm_right",
+        "deform": true,
+        "head_enu_m": [
+          0.012000000104308128,
+          -0.4050000011920929,
+          1.2419999837875366
+        ],
+        "tail_enu_m": [
+          0.017999999225139618,
+          -0.6019999980926514,
+          1.062999963760376
+        ],
+        "length_m": 0.26624420285224915,
+        "matrix_local": [
+          [
+            0.9980472326278687,
+            0.02253568172454834,
+            0.05825592577457428,
+            0.012000004760921001
+          ],
+          [
+            -0.022535700350999832,
+            -0.7399221658706665,
+            0.6723150610923767,
+            -0.4050000309944153
+          ],
+          [
+            0.058255910873413086,
+            -0.6723151206970215,
+            -0.7379692792892456,
+            1.2419999837875366
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "elbow_right->hand_right"
+      },
+      {
+        "name": "hand_right",
+        "parent": "forearm_right",
+        "deform": true,
+        "head_enu_m": [
+          0.017999999225139618,
+          -0.6019999980926514,
+          1.062999963760376
+        ],
+        "tail_enu_m": [
+          0.017999999225139618,
+          -0.6600000262260437,
+          1.0099999904632568
+        ],
+        "length_m": 0.07856843620538712,
+        "matrix_local": [
+          [
+            0.9999999403953552,
+            6.788468454033136e-09,
+            -1.1175870895385742e-08,
+            0.017999999225139618
+          ],
+          [
+            0.0,
+            -0.7382103204727173,
+            0.6745707988739014,
+            -0.6019999980926514
+          ],
+          [
+            -1.1175870895385742e-08,
+            -0.6745708584785461,
+            -0.738210141658783,
+            1.062999963760376
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "hand_right+forearm_direction"
+      },
+      {
+        "name": "thigh_left",
+        "parent": "pelvis",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          0.08699999749660492,
+          0.9049999713897705
+        ],
+        "tail_enu_m": [
+          0.017999999225139618,
+          0.0949999988079071,
+          0.48500001430511475
+        ],
+        "length_m": 0.4204616844654083,
+        "matrix_local": [
+          [
+            0.9982025027275085,
+            0.04281007871031761,
+            0.04196465015411377,
+            0.0
+          ],
+          [
+            -0.04281115531921387,
+            0.019026707857847214,
+            0.9989022016525269,
+            0.08699999749660492
+          ],
+          [
+            0.04196470230817795,
+            -0.998901903629303,
+            0.020825177431106567,
+            0.9049999713897705
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "hip_left->knee_left"
+      },
+      {
+        "name": "shin_left",
+        "parent": "thigh_left",
+        "deform": true,
+        "head_enu_m": [
+          0.017999999225139618,
+          0.0949999988079071,
+          0.48500001430511475
+        ],
+        "tail_enu_m": [
+          0.00800000037997961,
+          0.09200000017881393,
+          0.07500000298023224
+        ],
+        "length_m": 0.4101329743862152,
+        "matrix_local": [
+          [
+            0.9994021654129028,
+            -0.02438233606517315,
+            -0.02455410733819008,
+            0.01799999736249447
+          ],
+          [
+            0.024381302297115326,
+            -0.007314696907997131,
+            0.9996762871742249,
+            0.0949999988079071
+          ],
+          [
+            -0.024553893133997917,
+            -0.9996758103370667,
+            -0.006715897470712662,
+            0.48499998450279236
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "knee_left->ankle_left"
+      },
+      {
+        "name": "foot_left",
+        "parent": "shin_left",
+        "deform": true,
+        "head_enu_m": [
+          0.00800000037997961,
+          0.09200000017881393,
+          0.07500000298023224
+        ],
+        "tail_enu_m": [
+          0.14000000059604645,
+          0.09200000017881393,
+          0.04500000178813934
+        ],
+        "length_m": 0.1353660374879837,
+        "matrix_local": [
+          [
+            0.04911701753735542,
+            0.9751338958740234,
+            0.21611036360263824,
+            0.007999997586011887
+          ],
+          [
+            -0.9751332402229309,
+            -1.1175870895385742e-08,
+            0.22162090241909027,
+            0.09200000017881393
+          ],
+          [
+            0.21610978245735168,
+            -0.2216213345527649,
+            0.9508840441703796,
+            0.07499995827674866
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "ankle_left+sole_yaw"
+      },
+      {
+        "name": "thigh_right",
+        "parent": "pelvis",
+        "deform": true,
+        "head_enu_m": [
+          0.0,
+          -0.08699999749660492,
+          0.9049999713897705
+        ],
+        "tail_enu_m": [
+          0.017999999225139618,
+          -0.0949999988079071,
+          0.48500001430511475
+        ],
+        "length_m": 0.4204616844654083,
+        "matrix_local": [
+          [
+            0.9981328248977661,
+            0.04281007498502731,
+            0.04359239339828491,
+            0.0
+          ],
+          [
+            -0.042809098958969116,
+            -0.019026705995202065,
+            0.9989022016525269,
+            -0.08699999749660492
+          ],
+          [
+            0.04359257593750954,
+            -0.998901903629303,
+            -0.01715843565762043,
+            0.9049999713897705
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "hip_right->knee_right"
+      },
+      {
+        "name": "shin_right",
+        "parent": "thigh_right",
+        "deform": true,
+        "head_enu_m": [
+          0.017999999225139618,
+          -0.0949999988079071,
+          0.48500001430511475
+        ],
+        "tail_enu_m": [
+          0.00800000037997961,
+          -0.09200000017881393,
+          0.07500000298023224
+        ],
+        "length_m": 0.4101329445838928,
+        "matrix_local": [
+          [
+            0.9994108080863953,
+            -0.024382324889302254,
+            -0.0241975300014019,
+            0.01799999549984932
+          ],
+          [
+            0.02438323199748993,
+            0.007314698770642281,
+            0.999675989151001,
+            -0.0949999988079071
+          ],
+          [
+            -0.02419726736843586,
+            -0.9996759295463562,
+            0.007904954254627228,
+            0.48499998450279236
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "knee_right->ankle_right"
+      },
+      {
+        "name": "foot_right",
+        "parent": "shin_right",
+        "deform": true,
+        "head_enu_m": [
+          0.00800000037997961,
+          -0.09200000017881393,
+          0.07500000298023224
+        ],
+        "tail_enu_m": [
+          0.14000000059604645,
+          -0.09200000017881393,
+          0.04500000178813934
+        ],
+        "length_m": 0.1353660523891449,
+        "matrix_local": [
+          [
+            0.049115341156721115,
+            0.9751335382461548,
+            0.2161107063293457,
+            0.00800000037997961
+          ],
+          [
+            -0.9751327037811279,
+            3.725290298461914e-09,
+            0.22162137925624847,
+            -0.09200000017881393
+          ],
+          [
+            0.21611018478870392,
+            -0.22162126004695892,
+            0.9508839249610901,
+            0.07499995827674866
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mapping": "ankle_right+sole_yaw"
+      }
+    ],
+    "rest_landmarks_enu_m": {
+      "pelvis": [
+        0,
+        0,
+        0.925
+      ],
+      "neck": [
+        0,
+        0,
+        1.475
+      ],
+      "head": [
+        0,
+        0,
+        1.615
+      ],
+      "hip_left": [
+        0,
+        0.087,
+        0.905
+      ],
+      "knee_left": [
+        0.018,
+        0.095,
+        0.485
+      ],
+      "ankle_left": [
+        0.008,
+        0.092,
+        0.075
+      ],
+      "shoulder_left": [
+        0,
+        0.172,
+        1.425
+      ],
+      "elbow_left": [
+        0.012,
+        0.405,
+        1.242
+      ],
+      "hand_left": [
+        0.018,
+        0.602,
+        1.063
+      ],
+      "hip_right": [
+        0,
+        -0.087,
+        0.905
+      ],
+      "knee_right": [
+        0.018,
+        -0.095,
+        0.485
+      ],
+      "ankle_right": [
+        0.008,
+        -0.092,
+        0.075
+      ],
+      "shoulder_right": [
+        0,
+        -0.172,
+        1.425
+      ],
+      "elbow_right": [
+        0.012,
+        -0.405,
+        1.242
+      ],
+      "hand_right": [
+        0.018,
+        -0.602,
+        1.063
+      ]
+    }
+  },
+  "import_settings": {
+    "import_uniform_scale": 1.0,
+    "convert_scene": true,
+    "force_front_x_axis": false,
+    "convert_scene_unit": true,
+    "update_skeleton_reference_pose": false,
+    "use_t0_as_ref_pose": false,
+    "import_morph_targets": false,
+    "import_mesh_lods": false,
+    "import_meshes_in_bone_hierarchy": true
+  },
+  "source_fbx": {
+    "file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/TruthHuman_Mike_Freeman.fbx",
+    "sha256": "e971952101a27754adfdccf1ffbb695a3a4b9e046d494053aab802be2a91a4ad",
+    "axis_forward": "-Y",
+    "axis_up": "Z",
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_UNITS",
+    "add_leaf_bones": false,
+    "bake_anim": false
+  },
+  "source_sha256": {
+    "tools/import_normal_human_unreal.py": "5a449806a5887d075d5e8833cdf7b2d81aa37c1f7d5d5f1aa6bf89caa4222908",
+    "Saved/AssetStaging/humans_20261017/mike_normal_v4/preparation_report.json": "f99e1bbf6b684cb28c6060868fc8ad24916ad2509b26a110e6cff7e4dbc518d1",
+    "data/assets/source_catalogs/humans_20261017/mike_freeman_v4_component_rights.json": "8153eba4cc0060cc798e0bb7903f4abec0ccf08049226b679630dca7e0081d47"
+  },
+  "scope": "Actual saved skeletal mesh, skeleton, five original opaque skeletal materials, imported bounds/slot/bone-name readbacks. Runtime acceptance still requires native units/reference transforms/landmark-pose and rendered-image verification. No source textures/material graphs/scripts imported."
+}

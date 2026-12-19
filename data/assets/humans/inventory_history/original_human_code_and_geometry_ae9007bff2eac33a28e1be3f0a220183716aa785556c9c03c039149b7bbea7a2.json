@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "original_code_license": "MIT",
+  "code_license_file": "tools/HUMAN_MOTION_LICENSE",
+  "code_license_sha256": "f58cf97f7c5d58d4da9138172281a56be5c383940b1e1516b0fbadae6eebb35a",
+  "code_files": {
+    "tools/human_motion.py": "7510a6a86b8ecc7b8ccecfb2c66573ba49eb60c38d7f90d1a2206ffdfacf05d9",
+    "tools/prepare_human_fixture.py": "c061773245885ae647c48a84125ca2c6bfdfac3d7355526b1ea42ea24d3ebd84",
+    "tools/prepare_human_clip.py": "a33adbf7e2cd8849025fa3ea6c56ad89b30a9e04924f5123939ba47f88302923",
+    "tools/render_human_fixture_blender.py": "2a7005156db4f17c2328b5e8590aa278b0fb8ac994fd7780e86bc908da1c62a4",
+    "tools/check_human_clip.py": "4687966a5b71f3a37430c9e7345cc5a8610436e5ffb53cc41e96cea963f23e55",
+    "tests/test_human_motion.py": "f579ec3c8c355d41854e4a535dc446975c2f1a2aff78478f165c2b692b1d9425",
+    "tools/intake_human_downloads.py": "ef1932d97be1dca76f08142e9c0cc3e3c2936df9218a1756c60d77d69f4cd3cb",
+    "tools/inspect_human_sources_blender.py": "08b025f70c309952a74e185006a5bee9dfef0baa45ef92684f38ac7476c1ac00",
+    "tools/check_human_native_run.py": "604091fad25869521242bed5ec79748167505a5ccc9b25dec1a0b051c777bf89",
+    "tools/prepare_normal_human_blender.py": "11cfd80c0deb204514b8ae6b3bc46a6201e0b286dbf326e9af00fbbfe7559fb0",
+    "tools/check_normal_human_fbx_blender.py": "374df4e39e33b560210d28f1b92004c2f93edb9bc564a4c847d29a512edc1a72",
+    "tools/import_normal_human_unreal.py": "5a449806a5887d075d5e8833cdf7b2d81aa37c1f7d5d5f1aa6bf89caa4222908",
+    "tools/prepare_normal_human_v4_blender.py": "6c51d0d23810a72036e12d0229620274d19f3b37e6d53ac7038b59ab5c365555",
+    "tools/prepare_human_population_clip.py": "cfe858dd874f36228bdfb12e5d14666e9d11fcf918761c9759e794243ddcd20a",
+    "tools/prepare_human_camera.py": "63e6822a80e9590c0fd52322f90fb5b3085538aaa11f99151ddc7d2889157738",
+    "tests/test_human_population.py": "e9bbd2fc5cdae9629de33ede890b24f259f5989e18544325d56c454e3814e626",
+    "tests/test_human_camera.py": "1e8b582a6b975a556c23aebcb18a663725a8974bf17d378915a02d0f70ba9c36",
+    "tools/check_normal_human_native_run.py": "1cd44629b587504617ece88d42a7c834279e63100d04bd13b78696e4f46e6016",
+    "tests/test_normal_human_native_check.py": "39bfb774fc463b4e9887e4cce6115961918557ea3b8323827809c773a992ba92"
+  },
+  "original_geometry_license": "CC0-1.0",
+  "geometry_license_file": "data/assets/humans/ORIGINAL_HUMAN_GEOMETRY_LICENSE",
+  "geometry_license_sha256": "d0d9d355154fbab720e2e9f4f4509c392218c6931720d68fe19082b9f2398e22",
+  "geometry": {
+    "data/assets/humans/original_distance_humanoid_v1.json": "69b45062f40b4365ea4711ed89e9f94639553f0ce15434b2bbe1ba92d4a699ba"
+  },
+  "scope": "Original primitive geometry and original explicit-distance human motion only. No third-party assets, tool/engine implementations or scene geographic data are relicensed.",
+  "native_original_code_files": {
+    "Source/TruthTracks/TruthHumans.cpp": "e87292f6663a32631920997af646cf385ca9d188976c3a71b5e908d35ac81abb",
+    "Source/TruthTracks/HumanPoseData.h": "a2522b4a3f4268c9021b4417e1987ab94506e26fd8df55f0aa67af556380ce9c",
+    "Source/TruthTracks/TruthHumanSkeletal.cpp": "e27e65ee038734a36dce63a57e6be8e80f217de74cb2ad335e30fb44c4a28149"
+  },
+  "shared_files_human_additions_only": {
+    "Source/TruthTracks/TruthSimulation.cpp": {
+      "sha256_snapshot": "6d9373ca511022020ddc1467c477f5c2664cb46233601f2d802ff91b83811553",
+      "grant_scope": "Only original human clip loading, pose/mesh update, human track/shutter audit and export/CLI integration additions; unrelated existing code and Unreal APIs excluded"
+    },
+    "Source/TruthTracks/TruthSimulation.h": {
+      "sha256_snapshot": "5a5b619ee8dfb07f5e9d0f3bf4babec56cd25d8bec5cd696dddca33fb8b82069",
+      "grant_scope": "Only original human clip loading, pose/mesh update, human track/shutter audit and export/CLI integration additions; unrelated existing code and Unreal APIs excluded"
+    },
+    "Source/TruthTracks/TruthDataset.cpp": {
+      "sha256_snapshot": "8859957ec9d0a767076717b0065cc2930b95741918994f070029f95938557b4f",
+      "grant_scope": "Only original human clip loading, pose/mesh update, human track/shutter audit and export/CLI integration additions; unrelated existing code and Unreal APIs excluded"
+    },
+    "tools/run_dataset_export.py": {
+      "sha256_snapshot": "73af7a11cdc985ef82ba17da0b33a645750433d11132e475dbe09b7d923b80dc",
+      "grant_scope": "Only original human clip/export integration and seeded --people/--people-seed/--human-height-range/--people-surface/--people-terrain-mode/--people-radius/--people-focus preparation and runtime proof selection additions. Unrelated existing code, ground/rider integrations and Unreal APIs excluded."
+    }
+  },
+  "inventory_refresh_needed": true,
+  "inventory_snapshot_utc": "2026-10-17T23:21:25.617913+00:00",
+  "refresh_reason": "Shared file snapshots refreshed for new source revisions without changing historical native acceptance. Only newly original human CLI addition scope is recorded; other source drift remains explicit.",
+  "original_derivative_additions_license": {
+    "file": "data/assets/humans/ORIGINAL_HUMAN_DERIVATIVES_LICENSE",
+    "sha256": "9ad8eef8c1863ef25caeefc09d304ecd206136f4b1f91ff9860bd325e072b223",
+    "license_id": "CC0-1.0",
+    "scope": "Only new minimal rig, garment shells/pattern, rig mapping and palette; Mike source grant remains separate"
+  },
+  "original_material_graphs": {
+    "V3": {
+      "package_paths": [
+        "/Game/Humans/Shared/MikeFreemanV3/Materials/M_HumanSkin",
+        "/Game/Humans/Shared/MikeFreemanV3/Materials/M_HumanShirt",
+        "/Game/Humans/Shared/MikeFreemanV3/Materials/M_HumanTrousers",
+        "/Game/Humans/Shared/MikeFreemanV3/Materials/M_HumanHair",
+        "/Game/Humans/Shared/MikeFreemanV3/Materials/M_HumanShoes"
+      ],
+      "license_id": "MIT",
+      "package_hash_refresh_needed": false,
+      "status": "failed_import_evidence_not_runtime_admitted",
+      "scope": "Preserved failed attempt; package inventory intentionally not admitted or published as accepted runtime content."
+    },
+    "V4": {
+      "package_paths": [
+        "/Game/Humans/Shared/MikeFreemanV4/Materials/M_HumanSkin",
+        "/Game/Humans/Shared/MikeFreemanV4/Materials/M_HumanShirt",
+        "/Game/Humans/Shared/MikeFreemanV4/Materials/M_HumanTrousers",
+        "/Game/Humans/Shared/MikeFreemanV4/Materials/M_HumanHair",
+        "/Game/Humans/Shared/MikeFreemanV4/Materials/M_HumanShoes"
+      ],
+      "license_id": "MIT",
+      "package_hash_refresh_needed": false,
+      "status": "failed_import_evidence_not_runtime_admitted",
+      "scope": "Preserved failed attempt; package inventory intentionally not admitted or published as accepted runtime content."
+    },
+    "V5": {
+      "package_paths": [
+        "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanSkin",
+        "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShirt",
+        "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanTrousers",
+        "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanHair",
+        "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShoes"
+      ],
+      "license_id": "MIT",
+      "package_hash_refresh_needed": false,
+      "status": "native_functional_and_basic_distance_visibility_accepted",
+      "import_proof": {
+        "file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/unreal_import.json",
+        "sha256": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd"
+      },
+      "packages": [
+        {
+          "role": "Skin",
+          "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanSkin.uasset",
+          "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanSkin.M_HumanSkin",
+          "sha256": "46950aada69ba062b9173712b410d8b5f04c9f2ee9ad133dbebc5cef18136c6c",
+          "bytes": 6762
+        },
+        {
+          "role": "Shirt",
+          "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanShirt.uasset",
+          "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShirt.M_HumanShirt",
+          "sha256": "6bf8d33542e43729e5e2d726200a3c4c7c1b329a34f8d5371c8381d644b81fff",
+          "bytes": 6767
+        },
+        {
+          "role": "Trousers",
+          "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanTrousers.uasset",
+          "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanTrousers.M_HumanTrousers",
+          "sha256": "5dba035ac2ab27af37da7d406e01586de3abfe8fcd0a315935cdd44b0d266cd8",
+          "bytes": 6782
+        },
+        {
+          "role": "Hair",
+          "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanHair.uasset",
+          "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanHair.M_HumanHair",
+          "sha256": "aa20a87b5927e171fae7f367bfa7b6791fed2debab90acfc146366dec044ba7c",
+          "bytes": 6762
+        },
+        {
+          "role": "Shoes",
+          "file": "Content/Humans/Shared/MikeFreemanV5/Materials/M_HumanShoes.uasset",
+          "path": "/Game/Humans/Shared/MikeFreemanV5/Materials/M_HumanShoes.M_HumanShoes",
+          "sha256": "47f0fcb26712f4a80500f4a233db133bf7d9bf5fbb4b8d29c7a8cf9cb4c3dc5f",
+          "bytes": 6767
+        }
+      ],
+      "acceptance_evidence": {
+        "file": "reports/normal_human_population_20261017T225852_independent.json",
+        "sha256": "b5116e081101855f7e59b9fbff2579175a6830ed56dcb5767cfdb20f7bc737bf"
+      },
+      "visual_checkpoint": {
+        "file": "reports/human_normal_mesh_checkpoint.json",
+        "sha256": "fe2272a94c6bc87f8a4854b97165a4ceb5cb1167905f8ea969ef10f54311edb4"
+      }
+    }
+  },
+  "native_source_refresh_needed": true,
+  "native_source_freeze_evidence": "Root reports Editor+Game buildsPASS22:55:37 with current native sources frozen; hashes refreshed now.",
+  "current_inventory_source_drift": [
+    "Source/TruthTracks/TruthHumans.cpp",
+    "Source/TruthTracks/HumanPoseData.h"
+  ],
+  "source_snapshot_history": [
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "sha256": "cb6d8901420aa46f75a08f697c3b860575932ff9170a27b3a96c5b391bd5af44",
+      "scope": "Historical native Alki acceptance snapshot; retained rather than rebound to new wrapper/native integrations."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "sha256": "4f8f8f49237bd3aa466254f4d076453a01e9cec356bf09941bbc566ebb8225ec",
+      "scope": "Historical native Alki acceptance snapshot; retained rather than rebound to new wrapper/native integrations."
+    },
+    {
+      "file": "Source/TruthTracks/TruthDataset.cpp",
+      "sha256": "34d8c4b56130aa43132ca60ceb1dfbb9258376f069ec143dc6c7d5846d397075",
+      "scope": "Historical native Alki acceptance snapshot; retained rather than rebound to new wrapper/native integrations."
+    },
+    {
+      "file": "tools/run_dataset_export.py",
+      "sha256": "6ded1af3697489f163b91600bcac0e1d574a5526ce01ac8403b681ed93197c24",
+      "scope": "Historical native Alki acceptance snapshot; retained rather than rebound to new wrapper/native integrations."
+    }
+  ],
+  "published_runtime_asset": {
+    "file": "data/assets/humans/runtime_asset.json",
+    "sha256": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd",
+    "identical_to_import_proof": {
+      "file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/unreal_import.json",
+      "sha256": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd"
+    },
+    "acceptance_checkpoint": {
+      "file": "reports/human_normal_mesh_checkpoint.json",
+      "sha256": "fe2272a94c6bc87f8a4854b97165a4ceb5cb1167905f8ea969ef10f54311edb4"
+    },
+    "note": "Immutable import-stage proof retains runtime_accepted:false; separate full native audit/checkpoint proves actual usage. This copy is not a new asset grant or mesh revision."
+  },
+  "scene_people_cli": {
+    "source": {
+      "file": "tools/run_dataset_export.py",
+      "sha256": "73af7a11cdc985ef82ba17da0b33a645750433d11132e475dbe09b7d923b80dc"
+    },
+    "original_grant_file": {
+      "file": "tools/HUMAN_MOTION_LICENSE",
+      "sha256": "f58cf97f7c5d58d4da9138172281a56be5c383940b1e1516b0fbadae6eebb35a"
+    },
+    "scoped_flags": [
+      "--people",
+      "--people-seed",
+      "--human-height-range",
+      "--people-surface",
+      "--people-terrain-mode",
+      "--people-radius",
+      "--people-focus"
+    ],
+    "preparation_code_inventory": {
+      "file": "data/assets/humans/original_scene_people_code.json",
+      "sha256": "e677837383426fa410ee9138f6687ff350ebb23c352a8a369c15c151c502598e"
+    },
+    "camera_code_inventory": {
+      "file": "data/assets/humans/original_people_camera_code.json",
+      "sha256": "a413339d375739fb5fc1fd724ca8dc6037aed7b8a69d24bc12342d02d544aff0"
+    },
+    "rural_native_cli_acceptance": "pending_actual_native_run; CPU/runtime-mode Konza clip and cleared camera passed separately",
+    "historical_normal_human_native_acceptance": "Preserved in reports/human_normal_mesh_checkpoint.json; not rebound to new CLI source revision"
+  },
+  "native_source_refresh_note": "New rider integration changed TruthHumans.cpp/HumanPoseData.h after the accepted Alki snapshot. Historical hashes are retained; refresh after root current rural/rider native build acceptance, without expanding scoped human-only grants."
+}

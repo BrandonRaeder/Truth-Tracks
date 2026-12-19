@@ -1,0 +1,5013 @@
+{
+ "schema_version": 1,
+ "model": "crowd_pose_meshes_v1",
+ "license": "CC0-1.0",
+ "source": {
+  "file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/prepared.blend",
+  "sha256": "9fc1b0ecb60ea9a9e673e87d22ae75f47fb5d5621b2be3bdd5c5af16aa21f70b",
+  "license": "CC0-1.0",
+  "title": "Mike_Freeman human basemesh (Blend Swap 88341, PixelPete) via TruthTracks mike_normal_v4 rig"
+ },
+ "bake": {
+  "file": "Saved/AssetStaging/crowd_v1/bake_manifest.json",
+  "sha256": "cb257746a966dff26bc378e063881269393f558304447c75340ee8e2c1c18c6b"
+ },
+ "phases": 24,
+ "strides_m": {
+  "slow": 1.15,
+  "brisk": 1.38
+ },
+ "idle": [
+  "stand",
+  "weight_shift",
+  "phone",
+  "arms_crossed",
+  "talk"
+ ],
+ "outfits": [
+  "a",
+  "b",
+  "c"
+ ],
+ "stature_m": 1.75,
+ "custom_data": [
+  "shirt_r",
+  "shirt_g",
+  "shirt_b",
+  "trousers_r",
+  "trousers_g",
+  "trousers_b",
+  "skin_r",
+  "skin_g",
+  "skin_b",
+  "hair_r",
+  "hair_g",
+  "hair_b",
+  "shoes_r",
+  "shoes_g",
+  "shoes_b"
+ ],
+ "materials": [
+  {
+   "path": "/Game/Humans/CrowdV1/M_CrowdV1.M_CrowdV1",
+   "file": "Content/Humans/CrowdV1/M_CrowdV1.uasset",
+   "sha256": "7a81d34bfa087f68cc8d063ecaa25ebcd1932a18b03c373a201c11c381c1da1d"
+  },
+  {
+   "path": "/Game/Humans/CrowdV1/MI_Crowd_Shirt.MI_Crowd_Shirt",
+   "file": "Content/Humans/CrowdV1/MI_Crowd_Shirt.uasset",
+   "sha256": "23c2e303560e0eed5cecc2923c21e99b6807582cb0df75adebe89c9137649ed3"
+  },
+  {
+   "path": "/Game/Humans/CrowdV1/MI_Crowd_Trousers.MI_Crowd_Trousers",
+   "file": "Content/Humans/CrowdV1/MI_Crowd_Trousers.uasset",
+   "sha256": "731749d8e28e12711ff52a56ac9183f421808264c4c2defa89519a55041e6992"
+  },
+  {
+   "path": "/Game/Humans/CrowdV1/MI_Crowd_Skin.MI_Crowd_Skin",
+   "file": "Content/Humans/CrowdV1/MI_Crowd_Skin.uasset",
+   "sha256": "223048c0dce8e565de5d7092dd883185bf9d6425f7ad5ec0384a8b92fa289464"
+  },
+  {
+   "path": "/Game/Humans/CrowdV1/MI_Crowd_Hair.MI_Crowd_Hair",
+   "file": "Content/Humans/CrowdV1/MI_Crowd_Hair.uasset",
+   "sha256": "4127c20f7ee8de2176248bce48c7a9463b5e92d72b729135da89756f65c55463"
+  },
+  {
+   "path": "/Game/Humans/CrowdV1/MI_Crowd_Shoes.MI_Crowd_Shoes",
+   "file": "Content/Humans/CrowdV1/MI_Crowd_Shoes.uasset",
+   "sha256": "54a8574f083e2c5426af6d70a42d80346468c8d2b718c23f43ff7f7a6b4cc295"
+  }
+ ],
+ "meshes": [
+  {
+   "outfit": "a",
+   "name": "walk_slow_00",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.0,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_00.SM_walk_slow_00",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_00.uasset",
+   "sha256": "ce4b6dfb3ce848ce26a661adfb87aeac61135039c7f99d998e8883110b062034",
+   "bounds_cm": {
+    "min": [
+     -33.430809020996094,
+     -28.538488388061523,
+     -1.6347695589065552
+    ],
+    "max": [
+     49.6236686706543,
+     30.07594871520996,
+     169.5977020263672
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_01",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.041666666666666664,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_01.SM_walk_slow_01",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_01.uasset",
+   "sha256": "1e8889f38f86d640cefd4131627356f4b8b544f36a03ac1c694070095d010ddd",
+   "bounds_cm": {
+    "min": [
+     -36.25030517578125,
+     -28.985857009887695,
+     -1.5090298652648926
+    ],
+    "max": [
+     47.20783233642578,
+     29.646392822265625,
+     170.738525390625
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_02",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.08333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_02.SM_walk_slow_02",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_02.uasset",
+   "sha256": "2815d1c4f39b4343b7f4a235ba7b99483a86517817824a979b3ef5981413b384",
+   "bounds_cm": {
+    "min": [
+     -39.49629592895508,
+     -29.490863800048828,
+     -1.572488784790039
+    ],
+    "max": [
+     45.812313079833984,
+     29.210206985473633,
+     171.22911071777344
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_03",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.125,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_03.SM_walk_slow_03",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_03.uasset",
+   "sha256": "9254b4ad8aeb2552998db51eb02a1e4400ecd4747c0414140005a18d31ffd1c2",
+   "bounds_cm": {
+    "min": [
+     -41.994319915771484,
+     -30.015804290771484,
+     -1.2894041538238525
+    ],
+    "max": [
+     43.4428596496582,
+     28.822731018066406,
+     172.35052490234375
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_04",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.16666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_04.SM_walk_slow_04",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_04.uasset",
+   "sha256": "0b0b4c3de25705bf103621bb5a560204d5ac6fff5ad44e141317d5420a6a45ae",
+   "bounds_cm": {
+    "min": [
+     -40.77967834472656,
+     -30.50070571899414,
+     -1.1981881856918335
+    ],
+    "max": [
+     40.08672332763672,
+     28.4874324798584,
+     173.32269287109375
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_05",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.20833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_05.SM_walk_slow_05",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_05.uasset",
+   "sha256": "20912e2a2a53a6a0cb93536f3ad5919d1a5a4ef6618effd149a44f4bd977ffa0",
+   "bounds_cm": {
+    "min": [
+     -35.8120002746582,
+     -30.897592544555664,
+     -1.240786075592041
+    ],
+    "max": [
+     35.92258834838867,
+     28.200328826904297,
+     174.01429748535156
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_06",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.25,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_06.SM_walk_slow_06",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_06.uasset",
+   "sha256": "6b0bf9beeb5f1ca896c20666f5adb7151551108f98c62e0f67b355508638b7f6",
+   "bounds_cm": {
+    "min": [
+     -26.776601791381836,
+     -31.168176651000977,
+     -1.2806957960128784
+    ],
+    "max": [
+     31.390155792236328,
+     27.96999740600586,
+     174.42564392089844
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_07",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.2916666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_07.SM_walk_slow_07",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_07.uasset",
+   "sha256": "d05b833f68479c231093d7085ac8148eed1c2e56e000a65bb2c0914dca81a87c",
+   "bounds_cm": {
+    "min": [
+     -16.19013786315918,
+     -31.289499282836914,
+     -1.3318380117416382
+    ],
+    "max": [
+     35.927528381347656,
+     27.808473587036133,
+     174.2179718017578
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_08",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.3333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_08.SM_walk_slow_08",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_08.uasset",
+   "sha256": "37c1cb137e0a1c8db26d91833d2725aa77c1a2ca99cb42e0076fa7f11b73eb1a",
+   "bounds_cm": {
+    "min": [
+     -17.688772201538086,
+     -31.256977081298828,
+     -1.3802906274795532
+    ],
+    "max": [
+     40.091793060302734,
+     27.731279373168945,
+     173.650634765625
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_09",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.375,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_09.SM_walk_slow_09",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_09.uasset",
+   "sha256": "bb0ca82049045b2db46c481c22f93df546068a1607965156da87fb70e5ad13d5",
+   "bounds_cm": {
+    "min": [
+     -22.488080978393555,
+     -31.083744049072266,
+     -1.415290117263794
+    ],
+    "max": [
+     43.44817352294922,
+     27.75495147705078,
+     172.87564086914062
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_10",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.4166666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_10.SM_walk_slow_10",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_10.uasset",
+   "sha256": "366de0b4684bf54ddc7ca3db743151ada05ec31b930e7445e0204d01b942c7ff",
+   "bounds_cm": {
+    "min": [
+     -26.82611083984375,
+     -30.810007095336914,
+     -1.1644402742385864
+    ],
+    "max": [
+     45.8177375793457,
+     27.89274787902832,
+     172.10064697265625
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_11",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.4583333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_11.SM_walk_slow_11",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_11.uasset",
+   "sha256": "7003b8c8f60a82c3b8bdee5d8d881324136fdb185c7e8fa11abb27c33c63910a",
+   "bounds_cm": {
+    "min": [
+     -30.34919548034668,
+     -30.474449157714844,
+     -1.4365581274032593
+    ],
+    "max": [
+     48.9987678527832,
+     28.157794952392578,
+     170.0150146484375
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_12",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.5,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_12.SM_walk_slow_12",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_12.uasset",
+   "sha256": "a642ec957f87571bb35268226bacde27f650ac192746993f87a5715fece7f643",
+   "bounds_cm": {
+    "min": [
+     -33.43082046508789,
+     -30.075777053833008,
+     -1.6347689628601074
+    ],
+    "max": [
+     49.623748779296875,
+     28.538671493530273,
+     169.5977020263672
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_13",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.5416666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_13.SM_walk_slow_13",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_13.uasset",
+   "sha256": "465f84f117f53907be5bc854c0c1c886c86e34b7f9d651a917d23f797ffb6c35",
+   "bounds_cm": {
+    "min": [
+     -36.25031280517578,
+     -29.646221160888672,
+     -1.5090267658233643
+    ],
+    "max": [
+     47.21328353881836,
+     28.986034393310547,
+     170.738525390625
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_14",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.5833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_14.SM_walk_slow_14",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_14.uasset",
+   "sha256": "7f0c50edb16caccee59536369ac79ca7039902efaae8480f3765d64d7f79b129",
+   "bounds_cm": {
+    "min": [
+     -39.49630355834961,
+     -29.210012435913086,
+     -1.5724111795425415
+    ],
+    "max": [
+     45.81772994995117,
+     29.49273109436035,
+     171.22911071777344
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_15",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.625,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_15.SM_walk_slow_15",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_15.uasset",
+   "sha256": "11fc5a0f20e5cb9ed4719ed52eb661cd23f927537d4183997733747b31904036",
+   "bounds_cm": {
+    "min": [
+     -41.99433517456055,
+     -28.821002960205078,
+     -1.2894023656845093
+    ],
+    "max": [
+     43.44816589355469,
+     30.01770782470703,
+     172.35052490234375
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_16",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.6666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_16.SM_walk_slow_16",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_16.uasset",
+   "sha256": "38dd01cc850b25e6a0cc5ebec72ce0d9d513c2e86be44dff05fb769c5b4405af",
+   "bounds_cm": {
+    "min": [
+     -40.779685974121094,
+     -28.485679626464844,
+     -1.2914652824401855
+    ],
+    "max": [
+     40.09178924560547,
+     30.502561569213867,
+     173.32269287109375
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_17",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.7083333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_17.SM_walk_slow_17",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_17.uasset",
+   "sha256": "de8bd632c050e0593bc299198e5de1c192ec130ed678ccd28698d2148a2a885f",
+   "bounds_cm": {
+    "min": [
+     -35.81200408935547,
+     -28.19853973388672,
+     -1.3320605754852295
+    ],
+    "max": [
+     35.927528381347656,
+     30.899438858032227,
+     174.01429748535156
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_18",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.75,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_18.SM_walk_slow_18",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_18.uasset",
+   "sha256": "2d9f79938df2eef2c178bc44dd8064f736deb5173096ecd95e9140a98c231ae7",
+   "bounds_cm": {
+    "min": [
+     -26.776607513427734,
+     -27.96817970275879,
+     -1.3702163696289062
+    ],
+    "max": [
+     31.390159606933594,
+     31.170007705688477,
+     174.42564392089844
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_19",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.7916666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_19.SM_walk_slow_19",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_19.uasset",
+   "sha256": "9aa8d6be379827c500fd6ac0c0408bb3e613ad04baa3a683ccad92bfa72229db",
+   "bounds_cm": {
+    "min": [
+     -16.18999671936035,
+     -27.806644439697266,
+     -1.4192538261413574
+    ],
+    "max": [
+     35.9225959777832,
+     31.291290283203125,
+     174.2179718017578
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_20",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.8333333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_20.SM_walk_slow_20",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_20.uasset",
+   "sha256": "eb22ee21820e6e025f74f20f57044e50f628c4da355e64f88ce44bc628bbd686",
+   "bounds_cm": {
+    "min": [
+     -17.68875503540039,
+     -27.72942352294922,
+     -1.4878346920013428
+    ],
+    "max": [
+     40.086734771728516,
+     31.258729934692383,
+     173.650634765625
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_21",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.875,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_21.SM_walk_slow_21",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_21.uasset",
+   "sha256": "bf0895db3004695c8a1fbfc3ebe5d09d9c2b948cc0030dec80d31758089b168c",
+   "bounds_cm": {
+    "min": [
+     -22.488065719604492,
+     -27.75307273864746,
+     -1.52182936668396
+    ],
+    "max": [
+     43.44287109375,
+     31.08547019958496,
+     172.87564086914062
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_22",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.9166666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_22.SM_walk_slow_22",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_22.uasset",
+   "sha256": "6483a033f16102b7ae7df1a0b0b018e4a3d84845f8731a07366e57cdfaa64c9e",
+   "bounds_cm": {
+    "min": [
+     -26.826095581054688,
+     -27.890857696533203,
+     -1.2911081314086914
+    ],
+    "max": [
+     45.81231689453125,
+     30.810213088989258,
+     172.10064697265625
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_slow_23",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.9583333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_slow_23.SM_walk_slow_23",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_slow_23.uasset",
+   "sha256": "35476b477927ad41328a10fc33fde5716d4dfa212aaba5bb77a632459a2bb2bb",
+   "bounds_cm": {
+    "min": [
+     -30.34918785095215,
+     -28.157638549804688,
+     -1.4365581274032593
+    ],
+    "max": [
+     48.99868392944336,
+     30.474624633789062,
+     170.0150146484375
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_00",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.0,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_00.SM_walk_brisk_00",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_00.uasset",
+   "sha256": "b39fbb89eafdd26ae98e2d9b6860003fec6926ffbea030735ebc7d18d5b18033",
+   "bounds_cm": {
+    "min": [
+     -37.71607971191406,
+     -28.358983993530273,
+     -1.8840909004211426
+    ],
+    "max": [
+     56.63725662231445,
+     30.12201499938965,
+     166.34852600097656
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_01",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.041666666666666664,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_01.SM_walk_brisk_01",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_01.uasset",
+   "sha256": "64d2975e8b86fdd61bfbd5cd1c7627671dd488ee038c3ccf52bf48ae0595b9c1",
+   "bounds_cm": {
+    "min": [
+     -41.53641128540039,
+     -28.815975189208984,
+     -1.7421424388885498
+    ],
+    "max": [
+     51.717376708984375,
+     29.695594787597656,
+     168.34605407714844
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_02",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.08333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_02.SM_walk_brisk_02",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_02.uasset",
+   "sha256": "16b081d9875f7437dd9924566b044f50593d79b0f5c6cd781cbd431b45623f4d",
+   "bounds_cm": {
+    "min": [
+     -45.79612350463867,
+     -29.322385787963867,
+     -1.6776998043060303
+    ],
+    "max": [
+     47.90712356567383,
+     29.266653060913086,
+     169.5086212158203
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_03",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.125,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_03.SM_walk_brisk_03",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_03.uasset",
+   "sha256": "8ddf18d2f275949807d7931a90fc6a31e25aeeeddcf587e4972587964f02c8eb",
+   "bounds_cm": {
+    "min": [
+     -48.92569351196289,
+     -29.86794662475586,
+     -1.4718213081359863
+    ],
+    "max": [
+     45.31012725830078,
+     28.855892181396484,
+     171.2327423095703
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_04",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.16666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_04.SM_walk_brisk_04",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_04.uasset",
+   "sha256": "e88db439e583638e419cdf918779da2a548ce77b46090d2228011e2092f22f23",
+   "bounds_cm": {
+    "min": [
+     -47.4266357421875,
+     -30.407249450683594,
+     -1.2206679582595825
+    ],
+    "max": [
+     41.59763717651367,
+     28.52269744873047,
+     172.66876220703125
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_05",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.20833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_05.SM_walk_brisk_05",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_05.uasset",
+   "sha256": "a39a53e6570917672dd24995eb3658779bd0e9ae3110441d0f1a17f9f56377ce",
+   "bounds_cm": {
+    "min": [
+     -41.30214309692383,
+     -30.855873107910156,
+     -1.2214441299438477
+    ],
+    "max": [
+     36.89703369140625,
+     28.225500106811523,
+     173.68980407714844
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_06",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.25,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_06.SM_walk_brisk_06",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_06.uasset",
+   "sha256": "62470aa12d1f3b3bbb8e6cb079f5b0a9e1f7c223ffa59034827ac3f0fdf32ed2",
+   "bounds_cm": {
+    "min": [
+     -30.254804611206055,
+     -31.167539596557617,
+     -1.269752025604248
+    ],
+    "max": [
+     31.79054069519043,
+     27.969369888305664,
+     174.3181610107422
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_07",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.2916666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_07.SM_walk_brisk_07",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_07.uasset",
+   "sha256": "43acff73f483804e56ac3892842655d9801ff71d41759253ac9c3caa646749a3",
+   "bounds_cm": {
+    "min": [
+     -16.205856323242188,
+     -31.314664840698242,
+     -1.3214393854141235
+    ],
+    "max": [
+     36.90203857421875,
+     27.766767501831055,
+     174.38723754882812
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_08",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.3333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_08.SM_walk_brisk_08",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_08.uasset",
+   "sha256": "2232047a2712ad091bd8f6638ede42b6598e7a2d29f50233bbb6cb30f47fd76d",
+   "bounds_cm": {
+    "min": [
+     -18.340003967285156,
+     -31.2922420501709,
+     -1.3797672986984253
+    ],
+    "max": [
+     41.60276412963867,
+     27.637840270996094,
+     173.7357177734375
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_09",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.375,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_09.SM_walk_brisk_09",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_09.uasset",
+   "sha256": "85e2f3be33a194017843b9d8c8774c2ef79ce28b2f86e73403478da4bb9f5acd",
+   "bounds_cm": {
+    "min": [
+     -24.096540451049805,
+     -31.116918563842773,
+     -1.4197211265563965
+    ],
+    "max": [
+     45.31549072265625,
+     27.60709571838379,
+     172.84571838378906
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_10",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.4166666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_10.SM_walk_brisk_10",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_10.uasset",
+   "sha256": "4f435a9e26e3c9437866f9411ebc8de445f23b8411401c6b3319f6fd9575d856",
+   "bounds_cm": {
+    "min": [
+     -29.316238403320312,
+     -30.866479873657227,
+     -1.1888304948806763
+    ],
+    "max": [
+     51.49781799316406,
+     27.722537994384766,
+     170.68283081054688
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_11",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.4583333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_11.SM_walk_brisk_11",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_11.uasset",
+   "sha256": "278eef170281198df135eb1022e5baebe63ba8eea01327aedf7550d727d267ca",
+   "bounds_cm": {
+    "min": [
+     -33.74919128417969,
+     -30.523666381835938,
+     -1.6839970350265503
+    ],
+    "max": [
+     55.867984771728516,
+     27.98793601989746,
+     166.90664672851562
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_12",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.5,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_12.SM_walk_brisk_12",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_12.uasset",
+   "sha256": "bc0405d236d272256a6490f6ee420a7d7aa236b988d61c42f791824c0d6b4664",
+   "bounds_cm": {
+    "min": [
+     -37.716087341308594,
+     -30.121843338012695,
+     -1.8840808868408203
+    ],
+    "max": [
+     56.63733673095703,
+     28.359169006347656,
+     166.34852600097656
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_13",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.5416666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_13.SM_walk_brisk_13",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_13.uasset",
+   "sha256": "c5ef2fb4cd80271e4e4152dbe753f86d0954ff6a5f27b7cbb695fcdc342efca5",
+   "bounds_cm": {
+    "min": [
+     -41.53641128540039,
+     -29.695436477661133,
+     -1.7421461343765259
+    ],
+    "max": [
+     51.71746063232422,
+     28.81614112854004,
+     168.34605407714844
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_14",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.5833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_14.SM_walk_brisk_14",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_14.uasset",
+   "sha256": "f1ac92334035d83bd662ca8eedd62a9bf4490f42fb76e2209631ddf748fdd227",
+   "bounds_cm": {
+    "min": [
+     -45.796138763427734,
+     -29.266483306884766,
+     -1.6776896715164185
+    ],
+    "max": [
+     47.91259765625,
+     29.322559356689453,
+     169.5086212158203
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_15",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.625,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_15.SM_walk_brisk_15",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_15.uasset",
+   "sha256": "596d4239d2768f8e6ca3f8eb67d72f469bf4096263284aa3bf5caeeacee8fdf8",
+   "bounds_cm": {
+    "min": [
+     -48.925697326660156,
+     -28.85419464111328,
+     -1.4718215465545654
+    ],
+    "max": [
+     45.31549072265625,
+     29.869842529296875,
+     171.2327423095703
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_16",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.6666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_16.SM_walk_brisk_16",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_16.uasset",
+   "sha256": "f2fe5e2139aededa1645afb0083d842a3dbf973bdd61d4d567b3983727ead0ed",
+   "bounds_cm": {
+    "min": [
+     -47.42664337158203,
+     -28.520950317382812,
+     -1.2206721305847168
+    ],
+    "max": [
+     41.602760314941406,
+     30.409137725830078,
+     172.66876220703125
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_17",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.7083333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_17.SM_walk_brisk_17",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_17.uasset",
+   "sha256": "81cd092fc60b900cbf216a74f629d6aa4418816957089571e7cc1651ad9d8bb3",
+   "bounds_cm": {
+    "min": [
+     -41.30215072631836,
+     -28.22369956970215,
+     -1.3135151863098145
+    ],
+    "max": [
+     36.902034759521484,
+     30.857738494873047,
+     173.68980407714844
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_18",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.75,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_18.SM_walk_brisk_18",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_18.uasset",
+   "sha256": "48064d2daf78f7c1d47f4748d6eaa410aa8fabb603aa19a1697bd7d2b31954a1",
+   "bounds_cm": {
+    "min": [
+     -30.254812240600586,
+     -27.967544555664062,
+     -1.3597341775894165
+    ],
+    "max": [
+     31.790550231933594,
+     31.16936683654785,
+     174.3181610107422
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_19",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.7916666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_19.SM_walk_brisk_19",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_19.uasset",
+   "sha256": "5566603afba94eb79937eb8f733b27b9d48fca6f8636d2df8c789fe9a488ba18",
+   "bounds_cm": {
+    "min": [
+     -16.20572280883789,
+     -27.764894485473633,
+     -1.409311056137085
+    ],
+    "max": [
+     36.897037506103516,
+     31.31646156311035,
+     174.38723754882812
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_20",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.8333333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_20.SM_walk_brisk_20",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_20.uasset",
+   "sha256": "563850db282dedae33ce211eb059f2b4a8dd59225778a39bbe68597132f81a54",
+   "bounds_cm": {
+    "min": [
+     -18.339982986450195,
+     -27.635982513427734,
+     -1.4873405694961548
+    ],
+    "max": [
+     41.59763717651367,
+     31.293975830078125,
+     173.7357177734375
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_21",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.875,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_21.SM_walk_brisk_21",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_21.uasset",
+   "sha256": "aca4a139b724f27d16b4a06526f2df5ca811b87852da843f82bdc95b11d429e6",
+   "bounds_cm": {
+    "min": [
+     -24.09652328491211,
+     -27.605215072631836,
+     -1.5260775089263916
+    ],
+    "max": [
+     45.31013107299805,
+     31.118616104125977,
+     172.84571838378906
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_22",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.9166666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_22.SM_walk_brisk_22",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_22.uasset",
+   "sha256": "03fd2ae02fa220ba7f5db8d4dff94956923d9d98bc7b13a72c5793effc893a7e",
+   "bounds_cm": {
+    "min": [
+     -29.316221237182617,
+     -27.72239112854004,
+     -1.3145101070404053
+    ],
+    "max": [
+     51.49773025512695,
+     30.86666488647461,
+     170.68283081054688
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "walk_brisk_23",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.9583333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/a/SM_walk_brisk_23.SM_walk_brisk_23",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_walk_brisk_23.uasset",
+   "sha256": "3692c54007d72051710551b62c3473c89978c9eb5f2b6a7416e0d5b5528430fb",
+   "bounds_cm": {
+    "min": [
+     -33.749183654785156,
+     -27.98775291442871,
+     -1.6840003728866577
+    ],
+    "max": [
+     55.867897033691406,
+     30.523820877075195,
+     166.90664672851562
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "idle_stand",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "stand",
+   "mesh": "/Game/Humans/CrowdV1/a/SM_idle_stand.SM_idle_stand",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_idle_stand.uasset",
+   "sha256": "51455ca70f3eb2f0c41457c876c5984df827b49718c4ac824cfd19b46455c3ee",
+   "bounds_cm": {
+    "min": [
+     -16.104158401489258,
+     -29.4499454498291,
+     -1.340677261352539
+    ],
+    "max": [
+     27.883934020996094,
+     29.45163345336914,
+     174.9166259765625
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "idle_weight_shift",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "weight_shift",
+   "mesh": "/Game/Humans/CrowdV1/a/SM_idle_weight_shift.SM_idle_weight_shift",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_idle_weight_shift.uasset",
+   "sha256": "79337164d7de089a84fe928f84329f7ca2ad7ac809e79073ef95c9a05f58621a",
+   "bounds_cm": {
+    "min": [
+     -16.10079574584961,
+     -32.67507553100586,
+     -1.3270162343978882
+    ],
+    "max": [
+     27.88126564025879,
+     30.155744552612305,
+     173.41123962402344
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "idle_phone",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "phone",
+   "mesh": "/Game/Humans/CrowdV1/a/SM_idle_phone.SM_idle_phone",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_idle_phone.uasset",
+   "sha256": "1d3f5220f7bb98c112fddc037ad216a086edf49c03412ca37b43f0082942fae5",
+   "bounds_cm": {
+    "min": [
+     -16.331268310546875,
+     -29.269180297851562,
+     -1.3406765460968018
+    ],
+    "max": [
+     37.15650939941406,
+     29.270750045776367,
+     171.31558227539062
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "idle_arms_crossed",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "arms_crossed",
+   "mesh": "/Game/Humans/CrowdV1/a/SM_idle_arms_crossed.SM_idle_arms_crossed",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_idle_arms_crossed.uasset",
+   "sha256": "c76fe15225a40dec2a58ac92aa687472044065242c310f9742c1ae0042f6c32e",
+   "bounds_cm": {
+    "min": [
+     -16.104158401489258,
+     -30.46211051940918,
+     -1.340677261352539
+    ],
+    "max": [
+     24.795692443847656,
+     30.462303161621094,
+     174.9166259765625
+    ]
+   }
+  },
+  {
+   "outfit": "a",
+   "name": "idle_talk",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "talk",
+   "mesh": "/Game/Humans/CrowdV1/a/SM_idle_talk.SM_idle_talk",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/a/SM_idle_talk.uasset",
+   "sha256": "be21a8cc86cb44a543fd09a2e0dc00b2ad177033eca9b73360a16936ed6802ce",
+   "bounds_cm": {
+    "min": [
+     -16.104158401489258,
+     -32.859371185302734,
+     -1.340677261352539
+    ],
+    "max": [
+     46.189857482910156,
+     29.45163345336914,
+     174.9166259765625
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_00",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.0,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_00.SM_walk_slow_00",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_00.uasset",
+   "sha256": "40fc4dffd316c26271067495f7b23290d29f505a18cb7e98928c276452d7072d",
+   "bounds_cm": {
+    "min": [
+     -33.430809020996094,
+     -28.538488388061523,
+     -1.6347695589065552
+    ],
+    "max": [
+     49.6236686706543,
+     30.07594871520996,
+     169.5977020263672
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_01",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.041666666666666664,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_01.SM_walk_slow_01",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_01.uasset",
+   "sha256": "79525b817e68943f319e9e6450a5e395d0d9f835e8f4fb1e2afa48bbc631f094",
+   "bounds_cm": {
+    "min": [
+     -36.25030517578125,
+     -28.985857009887695,
+     -1.5090298652648926
+    ],
+    "max": [
+     47.20783233642578,
+     29.646392822265625,
+     170.738525390625
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_02",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.08333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_02.SM_walk_slow_02",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_02.uasset",
+   "sha256": "4b13777df5a311bd540bb4f0a9bb125cdbb99ab30de7ad796c3dc13b7c47fc54",
+   "bounds_cm": {
+    "min": [
+     -39.49629592895508,
+     -29.490863800048828,
+     -1.572488784790039
+    ],
+    "max": [
+     45.812313079833984,
+     29.210206985473633,
+     171.22911071777344
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_03",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.125,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_03.SM_walk_slow_03",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_03.uasset",
+   "sha256": "aefc0eb6dd47a46af22c17c3ca4bb74361728a23763923a38a5376997767a0a8",
+   "bounds_cm": {
+    "min": [
+     -41.994319915771484,
+     -30.015804290771484,
+     -1.2894041538238525
+    ],
+    "max": [
+     43.4428596496582,
+     28.822731018066406,
+     172.35052490234375
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_04",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.16666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_04.SM_walk_slow_04",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_04.uasset",
+   "sha256": "75c45ce3a7e8ec52cf38cf05fb9cec99033a4ba56d804054f52fb5711db16fbe",
+   "bounds_cm": {
+    "min": [
+     -40.77967834472656,
+     -30.50070571899414,
+     -1.1981881856918335
+    ],
+    "max": [
+     40.08672332763672,
+     28.4874324798584,
+     173.32269287109375
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_05",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.20833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_05.SM_walk_slow_05",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_05.uasset",
+   "sha256": "4453ca4c4481cfb7e49497c5a13c32ab435ee2e2b510ca715211ddf07dbddc8d",
+   "bounds_cm": {
+    "min": [
+     -35.8120002746582,
+     -30.897592544555664,
+     -1.240786075592041
+    ],
+    "max": [
+     35.92258834838867,
+     28.200328826904297,
+     174.01429748535156
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_06",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.25,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_06.SM_walk_slow_06",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_06.uasset",
+   "sha256": "7e5327ab47fff852fb6312acd730d720a0918d49037cc9c22387a1c1ceaac06d",
+   "bounds_cm": {
+    "min": [
+     -26.776601791381836,
+     -31.168176651000977,
+     -1.2806957960128784
+    ],
+    "max": [
+     31.390155792236328,
+     27.96999740600586,
+     174.42564392089844
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_07",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.2916666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_07.SM_walk_slow_07",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_07.uasset",
+   "sha256": "9a32b89784839fa56418f29cc0f97941658d9725e2de979035e816ad0123384f",
+   "bounds_cm": {
+    "min": [
+     -16.19013786315918,
+     -31.289499282836914,
+     -1.3318380117416382
+    ],
+    "max": [
+     35.927528381347656,
+     27.808473587036133,
+     174.2179718017578
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_08",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.3333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_08.SM_walk_slow_08",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_08.uasset",
+   "sha256": "b1b784e8c012f0c7165e70348944ceeba6046fd46ac694b185be4f03d2792cd1",
+   "bounds_cm": {
+    "min": [
+     -17.688772201538086,
+     -31.256977081298828,
+     -1.3802906274795532
+    ],
+    "max": [
+     40.091793060302734,
+     27.731279373168945,
+     173.650634765625
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_09",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.375,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_09.SM_walk_slow_09",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_09.uasset",
+   "sha256": "d416bd461d948dac63d7080479de83f17b6472cd765d9de6f2b5eb8a64034255",
+   "bounds_cm": {
+    "min": [
+     -22.488080978393555,
+     -31.083744049072266,
+     -1.415290117263794
+    ],
+    "max": [
+     43.44817352294922,
+     27.75495147705078,
+     172.87564086914062
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_10",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.4166666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_10.SM_walk_slow_10",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_10.uasset",
+   "sha256": "2ef08abd4d3d3c0d58378ef04d81695d99e006230a1df3a9da2e24628a03c906",
+   "bounds_cm": {
+    "min": [
+     -26.82611083984375,
+     -30.810007095336914,
+     -1.1644402742385864
+    ],
+    "max": [
+     45.8177375793457,
+     27.89274787902832,
+     172.10064697265625
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_11",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.4583333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_11.SM_walk_slow_11",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_11.uasset",
+   "sha256": "5c46a22c8cfe9908874a2703307ed1644da918098fec0d345f8230563a43711f",
+   "bounds_cm": {
+    "min": [
+     -30.34919548034668,
+     -30.474449157714844,
+     -1.4365581274032593
+    ],
+    "max": [
+     48.9987678527832,
+     28.157794952392578,
+     170.0150146484375
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_12",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.5,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_12.SM_walk_slow_12",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_12.uasset",
+   "sha256": "b602e4d27ee7d8139413040bb90694801be627d7e8b4b4d80e9ce6d3c9f2167e",
+   "bounds_cm": {
+    "min": [
+     -33.43082046508789,
+     -30.075777053833008,
+     -1.6347689628601074
+    ],
+    "max": [
+     49.623748779296875,
+     28.538671493530273,
+     169.5977020263672
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_13",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.5416666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_13.SM_walk_slow_13",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_13.uasset",
+   "sha256": "7d841af2da99c467a6ba6b397acfba177a26732376b34c3f42cf814bc609003f",
+   "bounds_cm": {
+    "min": [
+     -36.25031280517578,
+     -29.646221160888672,
+     -1.5090267658233643
+    ],
+    "max": [
+     47.21328353881836,
+     28.986034393310547,
+     170.738525390625
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_14",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.5833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_14.SM_walk_slow_14",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_14.uasset",
+   "sha256": "25bb2125d58f7276d22b8da9bf8119a0a016ab29e15c765cf0d7955021a2044b",
+   "bounds_cm": {
+    "min": [
+     -39.49630355834961,
+     -29.210012435913086,
+     -1.5724111795425415
+    ],
+    "max": [
+     45.81772994995117,
+     29.49273109436035,
+     171.22911071777344
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_15",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.625,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_15.SM_walk_slow_15",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_15.uasset",
+   "sha256": "a94a9fab9898c7d1c8e48fd0d69ef917b60df35cc6a382bbd99cc85cd60f2f52",
+   "bounds_cm": {
+    "min": [
+     -41.99433517456055,
+     -28.821002960205078,
+     -1.2894023656845093
+    ],
+    "max": [
+     43.44816589355469,
+     30.01770782470703,
+     172.35052490234375
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_16",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.6666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_16.SM_walk_slow_16",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_16.uasset",
+   "sha256": "54a8a1e7a7bd6ca0840c7644dcd78444bdfea17e524ccaef4cefeba4bb3dbd7a",
+   "bounds_cm": {
+    "min": [
+     -40.779685974121094,
+     -28.485679626464844,
+     -1.2914652824401855
+    ],
+    "max": [
+     40.09178924560547,
+     30.502561569213867,
+     173.32269287109375
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_17",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.7083333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_17.SM_walk_slow_17",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_17.uasset",
+   "sha256": "0ef8f3f46fcfca1d1ca91cd1bb929b3d204e838920798868a9b2a1af1c41d1a6",
+   "bounds_cm": {
+    "min": [
+     -35.81200408935547,
+     -28.19853973388672,
+     -1.3320605754852295
+    ],
+    "max": [
+     35.927528381347656,
+     30.899438858032227,
+     174.01429748535156
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_18",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.75,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_18.SM_walk_slow_18",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_18.uasset",
+   "sha256": "24fc1b992d6b30114bf8570b3ab8539378e59e187fb7820eb368eba0e8edd265",
+   "bounds_cm": {
+    "min": [
+     -26.776607513427734,
+     -27.96817970275879,
+     -1.3702163696289062
+    ],
+    "max": [
+     31.390159606933594,
+     31.170007705688477,
+     174.42564392089844
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_19",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.7916666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_19.SM_walk_slow_19",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_19.uasset",
+   "sha256": "d10d2b8c9a7c0bfa5bf43e5f414ddf5525555059575c711e58bb8ede98d16b44",
+   "bounds_cm": {
+    "min": [
+     -16.18999671936035,
+     -27.806644439697266,
+     -1.4192538261413574
+    ],
+    "max": [
+     35.9225959777832,
+     31.291290283203125,
+     174.2179718017578
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_20",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.8333333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_20.SM_walk_slow_20",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_20.uasset",
+   "sha256": "1fd9929690f63155b1d2c4329996bc201600caf84cfacdd0acdce1a00796cae5",
+   "bounds_cm": {
+    "min": [
+     -17.68875503540039,
+     -27.72942352294922,
+     -1.4878346920013428
+    ],
+    "max": [
+     40.086734771728516,
+     31.258729934692383,
+     173.650634765625
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_21",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.875,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_21.SM_walk_slow_21",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_21.uasset",
+   "sha256": "c507bbfc29c8409ec8623f7a7225cdddc904fd595115604a330c6f0fb3172d76",
+   "bounds_cm": {
+    "min": [
+     -22.488065719604492,
+     -27.75307273864746,
+     -1.52182936668396
+    ],
+    "max": [
+     43.44287109375,
+     31.08547019958496,
+     172.87564086914062
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_22",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.9166666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_22.SM_walk_slow_22",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_22.uasset",
+   "sha256": "b86f5c91963e0e67f38afb619ac06c2995fa366e5be4d390ab5993e12b567537",
+   "bounds_cm": {
+    "min": [
+     -26.826095581054688,
+     -27.890857696533203,
+     -1.2911081314086914
+    ],
+    "max": [
+     45.81231689453125,
+     30.810213088989258,
+     172.10064697265625
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_slow_23",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.9583333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_slow_23.SM_walk_slow_23",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_slow_23.uasset",
+   "sha256": "14cb4b50fd46f9a4404c4b127f0be555ba9f61a1969800a1182d2245c33d3fd4",
+   "bounds_cm": {
+    "min": [
+     -30.34918785095215,
+     -28.157638549804688,
+     -1.4365581274032593
+    ],
+    "max": [
+     48.99868392944336,
+     30.474624633789062,
+     170.0150146484375
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_00",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.0,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_00.SM_walk_brisk_00",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_00.uasset",
+   "sha256": "783cec729626931ce6d619da7669e1616853c6b7dab9dd5beda60ee8aab818c3",
+   "bounds_cm": {
+    "min": [
+     -37.71607971191406,
+     -28.358983993530273,
+     -1.8840909004211426
+    ],
+    "max": [
+     56.63725662231445,
+     30.12201499938965,
+     166.34852600097656
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_01",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.041666666666666664,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_01.SM_walk_brisk_01",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_01.uasset",
+   "sha256": "e0cbe034540944f83e2c56079146882cc0941c161b9b5ae06b6715b490538b6c",
+   "bounds_cm": {
+    "min": [
+     -41.53641128540039,
+     -28.815975189208984,
+     -1.7421424388885498
+    ],
+    "max": [
+     51.717376708984375,
+     29.695594787597656,
+     168.34605407714844
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_02",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.08333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_02.SM_walk_brisk_02",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_02.uasset",
+   "sha256": "ceeaffe79f4a53dc1be73b43139f3f076dfd8305e7c0487d958a4c47531b4378",
+   "bounds_cm": {
+    "min": [
+     -45.79612350463867,
+     -29.322385787963867,
+     -1.6776998043060303
+    ],
+    "max": [
+     47.90712356567383,
+     29.266653060913086,
+     169.5086212158203
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_03",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.125,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_03.SM_walk_brisk_03",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_03.uasset",
+   "sha256": "b649fbb2fa0c731c66e9c111985ab7377f7a66290f53a6456cc0aa22b325511e",
+   "bounds_cm": {
+    "min": [
+     -48.92569351196289,
+     -29.86794662475586,
+     -1.4718213081359863
+    ],
+    "max": [
+     45.31012725830078,
+     28.855892181396484,
+     171.2327423095703
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_04",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.16666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_04.SM_walk_brisk_04",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_04.uasset",
+   "sha256": "54a9afab73df7f2d9f53fd8ca5e4448e2ef7f1c9c102362326f6abdc7a01fa6e",
+   "bounds_cm": {
+    "min": [
+     -47.4266357421875,
+     -30.407249450683594,
+     -1.2206679582595825
+    ],
+    "max": [
+     41.59763717651367,
+     28.52269744873047,
+     172.66876220703125
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_05",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.20833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_05.SM_walk_brisk_05",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_05.uasset",
+   "sha256": "b974379c55c92b93e268e86fc9379247a6a778c70453386838aeb599594feb97",
+   "bounds_cm": {
+    "min": [
+     -41.30214309692383,
+     -30.855873107910156,
+     -1.2214441299438477
+    ],
+    "max": [
+     36.89703369140625,
+     28.225500106811523,
+     173.68980407714844
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_06",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.25,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_06.SM_walk_brisk_06",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_06.uasset",
+   "sha256": "cf3a0dbc80d31c1b097de5d2e939f0133dc25d92ba4e31e24a2410ed04a34065",
+   "bounds_cm": {
+    "min": [
+     -30.254804611206055,
+     -31.167539596557617,
+     -1.269752025604248
+    ],
+    "max": [
+     31.79054069519043,
+     27.969369888305664,
+     174.3181610107422
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_07",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.2916666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_07.SM_walk_brisk_07",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_07.uasset",
+   "sha256": "a33c5aa830a5b136a5a791961076d40ce7860bac4ccc8d5fc15900df5e960f51",
+   "bounds_cm": {
+    "min": [
+     -16.205856323242188,
+     -31.314664840698242,
+     -1.3214393854141235
+    ],
+    "max": [
+     36.90203857421875,
+     27.766767501831055,
+     174.38723754882812
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_08",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.3333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_08.SM_walk_brisk_08",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_08.uasset",
+   "sha256": "9d203abf9abae0e15ffb7d7f1dc06fd675842d74f0719b0d87833b34858d32fc",
+   "bounds_cm": {
+    "min": [
+     -18.340003967285156,
+     -31.2922420501709,
+     -1.3797672986984253
+    ],
+    "max": [
+     41.60276412963867,
+     27.637840270996094,
+     173.7357177734375
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_09",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.375,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_09.SM_walk_brisk_09",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_09.uasset",
+   "sha256": "84aeb5b8ad5c09e41ae3cf6f703191b91c25014bbbb5ab472d75f1a31ad60603",
+   "bounds_cm": {
+    "min": [
+     -24.096540451049805,
+     -31.116918563842773,
+     -1.4197211265563965
+    ],
+    "max": [
+     45.31549072265625,
+     27.60709571838379,
+     172.84571838378906
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_10",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.4166666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_10.SM_walk_brisk_10",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_10.uasset",
+   "sha256": "8aa805409cca9e944152bebe806b40b6460d2dd35b42a1f9b4e7d8ff40f400c5",
+   "bounds_cm": {
+    "min": [
+     -29.316238403320312,
+     -30.866479873657227,
+     -1.1888304948806763
+    ],
+    "max": [
+     51.49781799316406,
+     27.722537994384766,
+     170.68283081054688
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_11",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.4583333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_11.SM_walk_brisk_11",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_11.uasset",
+   "sha256": "bd5013e89f71f64c52fbcbc2e43c2f3d6173f09905e83a5d1c7ef6bc6d703495",
+   "bounds_cm": {
+    "min": [
+     -33.74919128417969,
+     -30.523666381835938,
+     -1.6839970350265503
+    ],
+    "max": [
+     55.867984771728516,
+     27.98793601989746,
+     166.90664672851562
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_12",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.5,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_12.SM_walk_brisk_12",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_12.uasset",
+   "sha256": "d13c393005d33e590325ee7d9576adb5826ba24ef12adcea166b1d1dc6f4556c",
+   "bounds_cm": {
+    "min": [
+     -37.716087341308594,
+     -30.121843338012695,
+     -1.8840808868408203
+    ],
+    "max": [
+     56.63733673095703,
+     28.359169006347656,
+     166.34852600097656
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_13",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.5416666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_13.SM_walk_brisk_13",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_13.uasset",
+   "sha256": "31bcfdbd671f9bcefdb591aa5e3a5f2efdd5d279ab15957d119c62c46475ae48",
+   "bounds_cm": {
+    "min": [
+     -41.53641128540039,
+     -29.695436477661133,
+     -1.7421461343765259
+    ],
+    "max": [
+     51.71746063232422,
+     28.81614112854004,
+     168.34605407714844
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_14",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.5833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_14.SM_walk_brisk_14",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_14.uasset",
+   "sha256": "6e393a66fc4442cdbc630e023ea324e218367f8549cc23b2a2231b4470bb1492",
+   "bounds_cm": {
+    "min": [
+     -45.796138763427734,
+     -29.266483306884766,
+     -1.6776896715164185
+    ],
+    "max": [
+     47.91259765625,
+     29.322559356689453,
+     169.5086212158203
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_15",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.625,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_15.SM_walk_brisk_15",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_15.uasset",
+   "sha256": "0349902a01d7d38897d23b46948b72ef3757964d2b5f5446ef30b510fac3657c",
+   "bounds_cm": {
+    "min": [
+     -48.925697326660156,
+     -28.85419464111328,
+     -1.4718215465545654
+    ],
+    "max": [
+     45.31549072265625,
+     29.869842529296875,
+     171.2327423095703
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_16",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.6666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_16.SM_walk_brisk_16",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_16.uasset",
+   "sha256": "97c200b3e62cccdd453623074824d8160bcdda7913d7265af6c42e1654693568",
+   "bounds_cm": {
+    "min": [
+     -47.42664337158203,
+     -28.520950317382812,
+     -1.2206721305847168
+    ],
+    "max": [
+     41.602760314941406,
+     30.409137725830078,
+     172.66876220703125
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_17",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.7083333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_17.SM_walk_brisk_17",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_17.uasset",
+   "sha256": "93d207a642e36e71f616757905530456fca563c9a3b60afe69f4a888929e53fa",
+   "bounds_cm": {
+    "min": [
+     -41.30215072631836,
+     -28.22369956970215,
+     -1.3135151863098145
+    ],
+    "max": [
+     36.902034759521484,
+     30.857738494873047,
+     173.68980407714844
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_18",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.75,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_18.SM_walk_brisk_18",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_18.uasset",
+   "sha256": "4794e2b73a6483def308f2ec4f40dd972123535fb3e08faef60662be6c32759c",
+   "bounds_cm": {
+    "min": [
+     -30.254812240600586,
+     -27.967544555664062,
+     -1.3597341775894165
+    ],
+    "max": [
+     31.790550231933594,
+     31.16936683654785,
+     174.3181610107422
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_19",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.7916666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_19.SM_walk_brisk_19",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_19.uasset",
+   "sha256": "0608772e60629f853a3b93dc6e88d50190b25927f894ae9f4c53234b086e33cd",
+   "bounds_cm": {
+    "min": [
+     -16.20572280883789,
+     -27.764894485473633,
+     -1.409311056137085
+    ],
+    "max": [
+     36.897037506103516,
+     31.31646156311035,
+     174.38723754882812
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_20",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.8333333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_20.SM_walk_brisk_20",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_20.uasset",
+   "sha256": "658ccd08863d4ad0a67c71f28e00bc52aacf096cb5ce3f5070370f1501c60848",
+   "bounds_cm": {
+    "min": [
+     -18.339982986450195,
+     -27.635982513427734,
+     -1.4873405694961548
+    ],
+    "max": [
+     41.59763717651367,
+     31.293975830078125,
+     173.7357177734375
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_21",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.875,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_21.SM_walk_brisk_21",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_21.uasset",
+   "sha256": "541ba52780875fc7a736f8b82e01e4c504d2e88784964b3612ceeb1ce164b242",
+   "bounds_cm": {
+    "min": [
+     -24.09652328491211,
+     -27.605215072631836,
+     -1.5260775089263916
+    ],
+    "max": [
+     45.31013107299805,
+     31.118616104125977,
+     172.84571838378906
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_22",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.9166666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_22.SM_walk_brisk_22",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_22.uasset",
+   "sha256": "83c87efea56f42150775f1f8fc27f88f31452e92af146ac504c56b9822f36872",
+   "bounds_cm": {
+    "min": [
+     -29.316221237182617,
+     -27.72239112854004,
+     -1.3145101070404053
+    ],
+    "max": [
+     51.49773025512695,
+     30.86666488647461,
+     170.68283081054688
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "walk_brisk_23",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.9583333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/b/SM_walk_brisk_23.SM_walk_brisk_23",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_walk_brisk_23.uasset",
+   "sha256": "00e9211dfda11af4e4bfe841f7eefd228aef253e00952d58cc9c486c155c9528",
+   "bounds_cm": {
+    "min": [
+     -33.749183654785156,
+     -27.98775291442871,
+     -1.6840003728866577
+    ],
+    "max": [
+     55.867897033691406,
+     30.523820877075195,
+     166.90664672851562
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "idle_stand",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "stand",
+   "mesh": "/Game/Humans/CrowdV1/b/SM_idle_stand.SM_idle_stand",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_idle_stand.uasset",
+   "sha256": "e57267c6b5447706499766889a08e6821307ee17d55b813cf1b34664e1c0f561",
+   "bounds_cm": {
+    "min": [
+     -16.104158401489258,
+     -29.4499454498291,
+     -1.340677261352539
+    ],
+    "max": [
+     27.883934020996094,
+     29.45163345336914,
+     174.9166259765625
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "idle_weight_shift",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "weight_shift",
+   "mesh": "/Game/Humans/CrowdV1/b/SM_idle_weight_shift.SM_idle_weight_shift",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_idle_weight_shift.uasset",
+   "sha256": "b8c14c4635cb8d01f39abcd435d673fc45f65d7fa5c30bc0913085705d688094",
+   "bounds_cm": {
+    "min": [
+     -16.10079574584961,
+     -32.67507553100586,
+     -1.3270162343978882
+    ],
+    "max": [
+     27.88126564025879,
+     30.155744552612305,
+     173.41123962402344
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "idle_phone",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "phone",
+   "mesh": "/Game/Humans/CrowdV1/b/SM_idle_phone.SM_idle_phone",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_idle_phone.uasset",
+   "sha256": "7313176ccc49213753201bb908357e63767d0fdd3eba3dbc7cee874b9c6c3e49",
+   "bounds_cm": {
+    "min": [
+     -16.331268310546875,
+     -29.269180297851562,
+     -1.3406765460968018
+    ],
+    "max": [
+     37.15650939941406,
+     29.270750045776367,
+     171.31558227539062
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "idle_arms_crossed",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "arms_crossed",
+   "mesh": "/Game/Humans/CrowdV1/b/SM_idle_arms_crossed.SM_idle_arms_crossed",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_idle_arms_crossed.uasset",
+   "sha256": "cd368e505d965128dc5cbd2213517488a20feb2743c373bd9affa2cd3b0e71a4",
+   "bounds_cm": {
+    "min": [
+     -16.104158401489258,
+     -30.46211051940918,
+     -1.340677261352539
+    ],
+    "max": [
+     24.795692443847656,
+     30.462303161621094,
+     174.9166259765625
+    ]
+   }
+  },
+  {
+   "outfit": "b",
+   "name": "idle_talk",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "talk",
+   "mesh": "/Game/Humans/CrowdV1/b/SM_idle_talk.SM_idle_talk",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/b/SM_idle_talk.uasset",
+   "sha256": "c8112d7be59b088e4ccba9313727391deab4654d9c060bab20ff41bce8c2ad04",
+   "bounds_cm": {
+    "min": [
+     -16.104158401489258,
+     -32.859371185302734,
+     -1.340677261352539
+    ],
+    "max": [
+     46.189857482910156,
+     29.45163345336914,
+     174.9166259765625
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_00",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.0,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_00.SM_walk_slow_00",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_00.uasset",
+   "sha256": "c97c98d52a8893a99eaf8ffffbdebe228050f1691da525a83a4fb50029663823",
+   "bounds_cm": {
+    "min": [
+     -33.430809020996094,
+     -28.538488388061523,
+     -1.6347695589065552
+    ],
+    "max": [
+     49.6236686706543,
+     30.07594871520996,
+     169.5977020263672
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_01",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.041666666666666664,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_01.SM_walk_slow_01",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_01.uasset",
+   "sha256": "cc3f906c90c82ea5be3a30b11d24466ce7be116e4de3899be099c0e71a156f79",
+   "bounds_cm": {
+    "min": [
+     -36.25030517578125,
+     -28.985857009887695,
+     -1.5090298652648926
+    ],
+    "max": [
+     47.20783233642578,
+     29.646392822265625,
+     170.738525390625
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_02",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.08333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_02.SM_walk_slow_02",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_02.uasset",
+   "sha256": "6a40d390eb8b738ef403a756f60bb76bb157ab7b76cb7da60bf365679b9c68d0",
+   "bounds_cm": {
+    "min": [
+     -39.49629592895508,
+     -29.490863800048828,
+     -1.572488784790039
+    ],
+    "max": [
+     45.812313079833984,
+     29.210206985473633,
+     171.22911071777344
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_03",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.125,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_03.SM_walk_slow_03",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_03.uasset",
+   "sha256": "09197cc8a72ee6cea2c05712912a0c38f3fea4eaed653ed9e95124df875cf187",
+   "bounds_cm": {
+    "min": [
+     -41.994319915771484,
+     -30.015804290771484,
+     -1.2894041538238525
+    ],
+    "max": [
+     43.4428596496582,
+     28.822731018066406,
+     172.35052490234375
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_04",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.16666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_04.SM_walk_slow_04",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_04.uasset",
+   "sha256": "b35aa5b6a1d6542f09e2e9d985cea1b97c589ff944dc7a19a544b020f812186c",
+   "bounds_cm": {
+    "min": [
+     -40.77967834472656,
+     -30.50070571899414,
+     -1.1981881856918335
+    ],
+    "max": [
+     40.08672332763672,
+     28.4874324798584,
+     173.32269287109375
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_05",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.20833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_05.SM_walk_slow_05",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_05.uasset",
+   "sha256": "e5fd3bf1d4ac9906aeddcd419b9606c19799d2b3f48cd218ff05456de6ee8a3c",
+   "bounds_cm": {
+    "min": [
+     -35.8120002746582,
+     -30.897592544555664,
+     -1.240786075592041
+    ],
+    "max": [
+     35.92258834838867,
+     28.200328826904297,
+     174.01429748535156
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_06",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.25,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_06.SM_walk_slow_06",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_06.uasset",
+   "sha256": "23a4121a6c2fd5f6b3445765f9709be4947418be9491ab4060b97888f9599a9d",
+   "bounds_cm": {
+    "min": [
+     -26.776601791381836,
+     -31.168176651000977,
+     -1.2806957960128784
+    ],
+    "max": [
+     31.390155792236328,
+     27.96999740600586,
+     174.42564392089844
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_07",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.2916666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_07.SM_walk_slow_07",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_07.uasset",
+   "sha256": "f871c68e2d222987cd98e93d55bf0ef6d27c9b44b6ba78c76e0f533755076090",
+   "bounds_cm": {
+    "min": [
+     -16.19013786315918,
+     -31.289499282836914,
+     -1.3318380117416382
+    ],
+    "max": [
+     35.927528381347656,
+     27.808473587036133,
+     174.2179718017578
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_08",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.3333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_08.SM_walk_slow_08",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_08.uasset",
+   "sha256": "7424284718bf7e3a88d2afbbf9f2fd0fd4694c8ef8ffd6d1076d7a441d33596e",
+   "bounds_cm": {
+    "min": [
+     -17.688772201538086,
+     -31.256977081298828,
+     -1.3802906274795532
+    ],
+    "max": [
+     40.091793060302734,
+     27.731279373168945,
+     173.650634765625
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_09",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.375,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_09.SM_walk_slow_09",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_09.uasset",
+   "sha256": "1cda1024f3c9d33ff7a2758958c52990775a39b66f0c5a854631a7dff84ba1b1",
+   "bounds_cm": {
+    "min": [
+     -22.488080978393555,
+     -31.083744049072266,
+     -1.415290117263794
+    ],
+    "max": [
+     43.44817352294922,
+     27.75495147705078,
+     172.87564086914062
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_10",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.4166666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_10.SM_walk_slow_10",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_10.uasset",
+   "sha256": "8a4079982530c129b7c45208fed5d228d076966ae9278cd73fa906d339661c73",
+   "bounds_cm": {
+    "min": [
+     -26.82611083984375,
+     -30.810007095336914,
+     -1.1644402742385864
+    ],
+    "max": [
+     45.8177375793457,
+     27.89274787902832,
+     172.10064697265625
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_11",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.4583333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_11.SM_walk_slow_11",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_11.uasset",
+   "sha256": "de8261b630ec1195a761cb2a43a89fc1b80ab0a11b875a78dddd484559319cad",
+   "bounds_cm": {
+    "min": [
+     -30.34919548034668,
+     -30.474449157714844,
+     -1.4365581274032593
+    ],
+    "max": [
+     48.9987678527832,
+     28.157794952392578,
+     170.0150146484375
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_12",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.5,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_12.SM_walk_slow_12",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_12.uasset",
+   "sha256": "027a66282837b08c2f8ab6ec708beb81a2402a247efe215aa661ea48c9a37ec1",
+   "bounds_cm": {
+    "min": [
+     -33.43082046508789,
+     -30.075777053833008,
+     -1.6347689628601074
+    ],
+    "max": [
+     49.623748779296875,
+     28.538671493530273,
+     169.5977020263672
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_13",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.5416666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_13.SM_walk_slow_13",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_13.uasset",
+   "sha256": "8530d075acb25a21ca76ebe14b2d52be71add87df6396ce882df3f28c505a634",
+   "bounds_cm": {
+    "min": [
+     -36.25031280517578,
+     -29.646221160888672,
+     -1.5090267658233643
+    ],
+    "max": [
+     47.21328353881836,
+     28.986034393310547,
+     170.738525390625
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_14",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.5833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_14.SM_walk_slow_14",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_14.uasset",
+   "sha256": "8ee7efa88e1d82c0a5d0dbc0561fac1899e91c110dda7dcd84ef2bcc14d80925",
+   "bounds_cm": {
+    "min": [
+     -39.49630355834961,
+     -29.210012435913086,
+     -1.5724111795425415
+    ],
+    "max": [
+     45.81772994995117,
+     29.49273109436035,
+     171.22911071777344
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_15",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.625,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_15.SM_walk_slow_15",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_15.uasset",
+   "sha256": "db6ccb30e704d3b571c869a3d7d89337754e2aed3a46354b0478b517b246b77b",
+   "bounds_cm": {
+    "min": [
+     -41.99433517456055,
+     -28.821002960205078,
+     -1.2894023656845093
+    ],
+    "max": [
+     43.44816589355469,
+     30.01770782470703,
+     172.35052490234375
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_16",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.6666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_16.SM_walk_slow_16",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_16.uasset",
+   "sha256": "9cbbd5811d93a7e7f82b65ff6ca6c878483a11ff98dcafc0f751245d01d63623",
+   "bounds_cm": {
+    "min": [
+     -40.779685974121094,
+     -28.485679626464844,
+     -1.2914652824401855
+    ],
+    "max": [
+     40.09178924560547,
+     30.502561569213867,
+     173.32269287109375
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_17",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.7083333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_17.SM_walk_slow_17",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_17.uasset",
+   "sha256": "99ee4bc04e31d5a7cb3b6b5e6efe45920843050027bce7ee182bf2c8bfcad663",
+   "bounds_cm": {
+    "min": [
+     -35.81200408935547,
+     -28.19853973388672,
+     -1.3320605754852295
+    ],
+    "max": [
+     35.927528381347656,
+     30.899438858032227,
+     174.01429748535156
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_18",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.75,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_18.SM_walk_slow_18",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_18.uasset",
+   "sha256": "085e5691f71b97bd6d89c8ed0aa23769a279c1b54888524d82c64ca363882800",
+   "bounds_cm": {
+    "min": [
+     -26.776607513427734,
+     -27.96817970275879,
+     -1.3702163696289062
+    ],
+    "max": [
+     31.390159606933594,
+     31.170007705688477,
+     174.42564392089844
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_19",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.7916666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_19.SM_walk_slow_19",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_19.uasset",
+   "sha256": "5f00d9d5ffc170ade2980e8ada67aa7c2916f9de0cc8ff8754d608b334999b98",
+   "bounds_cm": {
+    "min": [
+     -16.18999671936035,
+     -27.806644439697266,
+     -1.4192538261413574
+    ],
+    "max": [
+     35.9225959777832,
+     31.291290283203125,
+     174.2179718017578
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_20",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.8333333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_20.SM_walk_slow_20",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_20.uasset",
+   "sha256": "2ba8cdb1d604cdfc47d6271d0903b78be23bee6b0d8441d941c021833c1cfd6b",
+   "bounds_cm": {
+    "min": [
+     -17.68875503540039,
+     -27.72942352294922,
+     -1.4878346920013428
+    ],
+    "max": [
+     40.086734771728516,
+     31.258729934692383,
+     173.650634765625
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_21",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.875,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_21.SM_walk_slow_21",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_21.uasset",
+   "sha256": "8e10e8045897dcbd222addba6c6dbfd5429a94f2d854f3faf860c77ec77d12f6",
+   "bounds_cm": {
+    "min": [
+     -22.488065719604492,
+     -27.75307273864746,
+     -1.52182936668396
+    ],
+    "max": [
+     43.44287109375,
+     31.08547019958496,
+     172.87564086914062
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_22",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.9166666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_22.SM_walk_slow_22",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_22.uasset",
+   "sha256": "870288526aa039ebe3c679d00e710f640ba03cb83d3316bbfe887c8098b7d861",
+   "bounds_cm": {
+    "min": [
+     -26.826095581054688,
+     -27.890857696533203,
+     -1.2911081314086914
+    ],
+    "max": [
+     45.81231689453125,
+     30.810213088989258,
+     172.10064697265625
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_slow_23",
+   "kind": "walk",
+   "set": "slow",
+   "stride_m": 1.15,
+   "phase": 0.9583333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_slow_23.SM_walk_slow_23",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_slow_23.uasset",
+   "sha256": "2539f405ff0c35a7bce35dfd59e1e9337dd07145e1f7a6f52c67a30a372098ef",
+   "bounds_cm": {
+    "min": [
+     -30.34918785095215,
+     -28.157638549804688,
+     -1.4365581274032593
+    ],
+    "max": [
+     48.99868392944336,
+     30.474624633789062,
+     170.0150146484375
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_00",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.0,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_00.SM_walk_brisk_00",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_00.uasset",
+   "sha256": "72ccd48ac088e5a8f024695c62150c64474d993a332b536aef12506eeac654bb",
+   "bounds_cm": {
+    "min": [
+     -37.71607971191406,
+     -28.358983993530273,
+     -1.8840909004211426
+    ],
+    "max": [
+     56.63725662231445,
+     30.12201499938965,
+     166.34852600097656
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_01",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.041666666666666664,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_01.SM_walk_brisk_01",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_01.uasset",
+   "sha256": "837a34b248afcd7692ca5e368d5cd83671bff3008765788244b669041427e8f9",
+   "bounds_cm": {
+    "min": [
+     -41.53641128540039,
+     -28.815975189208984,
+     -1.7421424388885498
+    ],
+    "max": [
+     51.717376708984375,
+     29.695594787597656,
+     168.34605407714844
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_02",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.08333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_02.SM_walk_brisk_02",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_02.uasset",
+   "sha256": "d148137033de2db96714fca46d63fda92d3d27facdc2d9881ee9460c9990a8b8",
+   "bounds_cm": {
+    "min": [
+     -45.79612350463867,
+     -29.322385787963867,
+     -1.6776998043060303
+    ],
+    "max": [
+     47.90712356567383,
+     29.266653060913086,
+     169.5086212158203
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_03",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.125,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_03.SM_walk_brisk_03",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_03.uasset",
+   "sha256": "722946b72b1b24af256267702f335b9edd0dc9699e95dcf772ca20741756024e",
+   "bounds_cm": {
+    "min": [
+     -48.92569351196289,
+     -29.86794662475586,
+     -1.4718213081359863
+    ],
+    "max": [
+     45.31012725830078,
+     28.855892181396484,
+     171.2327423095703
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_04",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.16666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_04.SM_walk_brisk_04",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_04.uasset",
+   "sha256": "6633083d22ee560813d49363330c51ad8ecf83ba712b9add029a355ef14f4135",
+   "bounds_cm": {
+    "min": [
+     -47.4266357421875,
+     -30.407249450683594,
+     -1.2206679582595825
+    ],
+    "max": [
+     41.59763717651367,
+     28.52269744873047,
+     172.66876220703125
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_05",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.20833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_05.SM_walk_brisk_05",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_05.uasset",
+   "sha256": "3f23e7e57b085e5e4dcf347fa829ea616630a26890c1553c8238b27d12aa6100",
+   "bounds_cm": {
+    "min": [
+     -41.30214309692383,
+     -30.855873107910156,
+     -1.2214441299438477
+    ],
+    "max": [
+     36.89703369140625,
+     28.225500106811523,
+     173.68980407714844
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_06",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.25,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_06.SM_walk_brisk_06",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_06.uasset",
+   "sha256": "bd971140097f3e7e88ad39c165dd4b8d6bb95335b1cb1ccba8783d45a38ff835",
+   "bounds_cm": {
+    "min": [
+     -30.254804611206055,
+     -31.167539596557617,
+     -1.269752025604248
+    ],
+    "max": [
+     31.79054069519043,
+     27.969369888305664,
+     174.3181610107422
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_07",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.2916666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_07.SM_walk_brisk_07",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_07.uasset",
+   "sha256": "d095522cd7c05239a822e8bd3da5973fc6458649c4d523702f2386e5eef6a2f9",
+   "bounds_cm": {
+    "min": [
+     -16.205856323242188,
+     -31.314664840698242,
+     -1.3214393854141235
+    ],
+    "max": [
+     36.90203857421875,
+     27.766767501831055,
+     174.38723754882812
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_08",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.3333333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_08.SM_walk_brisk_08",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_08.uasset",
+   "sha256": "24d732ee39530f96e6756fbdbc0a9612f105505eadf2527b5c638930eae872d0",
+   "bounds_cm": {
+    "min": [
+     -18.340003967285156,
+     -31.2922420501709,
+     -1.3797672986984253
+    ],
+    "max": [
+     41.60276412963867,
+     27.637840270996094,
+     173.7357177734375
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_09",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.375,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_09.SM_walk_brisk_09",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_09.uasset",
+   "sha256": "88f721de7febe34eef7bdb4ef76057fba986be841b5e1c68ee1c7094c2b12930",
+   "bounds_cm": {
+    "min": [
+     -24.096540451049805,
+     -31.116918563842773,
+     -1.4197211265563965
+    ],
+    "max": [
+     45.31549072265625,
+     27.60709571838379,
+     172.84571838378906
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_10",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.4166666666666667,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_10.SM_walk_brisk_10",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_10.uasset",
+   "sha256": "c5f4564b41a5177635a9d5dcf4c4f7b1e923ecf509e2d55c00a64b26822b0fc7",
+   "bounds_cm": {
+    "min": [
+     -29.316238403320312,
+     -30.866479873657227,
+     -1.1888304948806763
+    ],
+    "max": [
+     51.49781799316406,
+     27.722537994384766,
+     170.68283081054688
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_11",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.4583333333333333,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_11.SM_walk_brisk_11",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_11.uasset",
+   "sha256": "38bffbd2d1ac1ddcae8f3327f4d0901691865d0e3293284e355a56fb9e792122",
+   "bounds_cm": {
+    "min": [
+     -33.74919128417969,
+     -30.523666381835938,
+     -1.6839970350265503
+    ],
+    "max": [
+     55.867984771728516,
+     27.98793601989746,
+     166.90664672851562
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_12",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.5,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_12.SM_walk_brisk_12",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_12.uasset",
+   "sha256": "4ac0a99abb57a4df7139bfec78b5cae9e915a28f906771a31f76942035b12f89",
+   "bounds_cm": {
+    "min": [
+     -37.716087341308594,
+     -30.121843338012695,
+     -1.8840808868408203
+    ],
+    "max": [
+     56.63733673095703,
+     28.359169006347656,
+     166.34852600097656
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_13",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.5416666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_13.SM_walk_brisk_13",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_13.uasset",
+   "sha256": "5d377de8149fff3109f03136ba51ce011a26caaf3389cc1554cf6c66243dd159",
+   "bounds_cm": {
+    "min": [
+     -41.53641128540039,
+     -29.695436477661133,
+     -1.7421461343765259
+    ],
+    "max": [
+     51.71746063232422,
+     28.81614112854004,
+     168.34605407714844
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_14",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.5833333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_14.SM_walk_brisk_14",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_14.uasset",
+   "sha256": "8adbc91712bf1a26726d94972aed7831975b620b54274cbf154198951cfe0aec",
+   "bounds_cm": {
+    "min": [
+     -45.796138763427734,
+     -29.266483306884766,
+     -1.6776896715164185
+    ],
+    "max": [
+     47.91259765625,
+     29.322559356689453,
+     169.5086212158203
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_15",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.625,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_15.SM_walk_brisk_15",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_15.uasset",
+   "sha256": "ccb46c2381ba88271560860cd9ca7560646cb7d0a5f2a31ebba2e9273ee9408c",
+   "bounds_cm": {
+    "min": [
+     -48.925697326660156,
+     -28.85419464111328,
+     -1.4718215465545654
+    ],
+    "max": [
+     45.31549072265625,
+     29.869842529296875,
+     171.2327423095703
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_16",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.6666666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_16.SM_walk_brisk_16",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_16.uasset",
+   "sha256": "8ef1b4665cbe11eb437c7a3992fecc17ec9324a338fcc0fcbf1f9f82c0e01285",
+   "bounds_cm": {
+    "min": [
+     -47.42664337158203,
+     -28.520950317382812,
+     -1.2206721305847168
+    ],
+    "max": [
+     41.602760314941406,
+     30.409137725830078,
+     172.66876220703125
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_17",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.7083333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_17.SM_walk_brisk_17",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_17.uasset",
+   "sha256": "4d9825dcc7586d04868631fb8dc3db32214ecc46c373f50b997142cd36188552",
+   "bounds_cm": {
+    "min": [
+     -41.30215072631836,
+     -28.22369956970215,
+     -1.3135151863098145
+    ],
+    "max": [
+     36.902034759521484,
+     30.857738494873047,
+     173.68980407714844
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_18",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.75,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_18.SM_walk_brisk_18",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_18.uasset",
+   "sha256": "89a1dbdc6cced27a8098555579df926de220ab61bb562328f2185655030f621f",
+   "bounds_cm": {
+    "min": [
+     -30.254812240600586,
+     -27.967544555664062,
+     -1.3597341775894165
+    ],
+    "max": [
+     31.790550231933594,
+     31.16936683654785,
+     174.3181610107422
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_19",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.7916666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_19.SM_walk_brisk_19",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_19.uasset",
+   "sha256": "cc6cdc59d921888abc88ea1b448e1e57dc24ffabea0c92148a76f9193f7dd112",
+   "bounds_cm": {
+    "min": [
+     -16.20572280883789,
+     -27.764894485473633,
+     -1.409311056137085
+    ],
+    "max": [
+     36.897037506103516,
+     31.31646156311035,
+     174.38723754882812
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_20",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.8333333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_20.SM_walk_brisk_20",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_20.uasset",
+   "sha256": "dbf468106ec2961ef5adb5d127891e67b30f3977ffe8c10ac8b9287714a7d3ad",
+   "bounds_cm": {
+    "min": [
+     -18.339982986450195,
+     -27.635982513427734,
+     -1.4873405694961548
+    ],
+    "max": [
+     41.59763717651367,
+     31.293975830078125,
+     173.7357177734375
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_21",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.875,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_21.SM_walk_brisk_21",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_21.uasset",
+   "sha256": "08f1d379c5b22b8219a07fe069b7eda303b46fce5db908d2ae71ed3587249348",
+   "bounds_cm": {
+    "min": [
+     -24.09652328491211,
+     -27.605215072631836,
+     -1.5260775089263916
+    ],
+    "max": [
+     45.31013107299805,
+     31.118616104125977,
+     172.84571838378906
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_22",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.9166666666666666,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_22.SM_walk_brisk_22",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_22.uasset",
+   "sha256": "908715c82f8a8956fd593d938dd9acbc75e3ff8e03bbfc477c45ce1b6c670431",
+   "bounds_cm": {
+    "min": [
+     -29.316221237182617,
+     -27.72239112854004,
+     -1.3145101070404053
+    ],
+    "max": [
+     51.49773025512695,
+     30.86666488647461,
+     170.68283081054688
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "walk_brisk_23",
+   "kind": "walk",
+   "set": "brisk",
+   "stride_m": 1.38,
+   "phase": 0.9583333333333334,
+   "idle": null,
+   "mesh": "/Game/Humans/CrowdV1/c/SM_walk_brisk_23.SM_walk_brisk_23",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_walk_brisk_23.uasset",
+   "sha256": "6bbb17dc30138042e8b1e31d4aaa58ecffa806a63cabaccab11ba219fae88bd2",
+   "bounds_cm": {
+    "min": [
+     -33.749183654785156,
+     -27.98775291442871,
+     -1.6840003728866577
+    ],
+    "max": [
+     55.867897033691406,
+     30.523820877075195,
+     166.90664672851562
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "idle_stand",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "stand",
+   "mesh": "/Game/Humans/CrowdV1/c/SM_idle_stand.SM_idle_stand",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_idle_stand.uasset",
+   "sha256": "7d4d0a7c2a54d17732dc43913f78c88163f23e1bbf916924891ee31ac36a8716",
+   "bounds_cm": {
+    "min": [
+     -16.104158401489258,
+     -29.4499454498291,
+     -1.340677261352539
+    ],
+    "max": [
+     27.883934020996094,
+     29.45163345336914,
+     174.9166259765625
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "idle_weight_shift",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "weight_shift",
+   "mesh": "/Game/Humans/CrowdV1/c/SM_idle_weight_shift.SM_idle_weight_shift",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_idle_weight_shift.uasset",
+   "sha256": "9b026fed7e087ade18a3ab295d1ebe63ab08123c9a253cab684999ee2936e902",
+   "bounds_cm": {
+    "min": [
+     -16.10079574584961,
+     -32.67507553100586,
+     -1.3270162343978882
+    ],
+    "max": [
+     27.88126564025879,
+     30.155744552612305,
+     173.41123962402344
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "idle_phone",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "phone",
+   "mesh": "/Game/Humans/CrowdV1/c/SM_idle_phone.SM_idle_phone",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_idle_phone.uasset",
+   "sha256": "94704bee39405c2b9c3be1332b0cf0afeead121321b582672e27f76f46316661",
+   "bounds_cm": {
+    "min": [
+     -16.331268310546875,
+     -29.269180297851562,
+     -1.3406765460968018
+    ],
+    "max": [
+     37.15650939941406,
+     29.270750045776367,
+     171.31558227539062
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "idle_arms_crossed",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "arms_crossed",
+   "mesh": "/Game/Humans/CrowdV1/c/SM_idle_arms_crossed.SM_idle_arms_crossed",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_idle_arms_crossed.uasset",
+   "sha256": "528af77fd705e196444d80d2cf64bcf5f1baa080c3d4bc8c0394d74d7c187b2f",
+   "bounds_cm": {
+    "min": [
+     -16.104158401489258,
+     -30.46211051940918,
+     -1.340677261352539
+    ],
+    "max": [
+     24.795692443847656,
+     30.462303161621094,
+     174.9166259765625
+    ]
+   }
+  },
+  {
+   "outfit": "c",
+   "name": "idle_talk",
+   "kind": "idle",
+   "set": null,
+   "stride_m": null,
+   "phase": null,
+   "idle": "talk",
+   "mesh": "/Game/Humans/CrowdV1/c/SM_idle_talk.SM_idle_talk",
+   "slots": [
+    "Skin",
+    "Shirt",
+    "Trousers",
+    "Hair",
+    "Shoes"
+   ],
+   "file": "Content/Humans/CrowdV1/c/SM_idle_talk.uasset",
+   "sha256": "51a9817634665ea963b6a5ce19c8176d9a3cf940115077fd82709deb3dfb0799",
+   "bounds_cm": {
+    "min": [
+     -16.104158401489258,
+     -32.859371185302734,
+     -1.340677261352539
+    ],
+    "max": [
+     46.189857482910156,
+     29.45163345336914,
+     174.9166259765625
+    ]
+   }
+  }
+ ]
+}

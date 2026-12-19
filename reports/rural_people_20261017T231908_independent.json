@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "run": "$TT_WORK_ROOT\\Saved\\Runs\\20261017T231941_F928B400",
+  "native_log": "Saved\\Logs\\dataset_demo_konza_20261017T231908_443094.log",
+  "native_log_sha256": "b6887deceb4b4d56db211a8ea6d5e29770a983eda2b94cb2f7e9908e84212ae9",
+  "bindings": {
+    "manifest.json": "84a3b82a365dcbc2cd35c56dcb006321360cf6b5cade646ba2c4f086a8f3b637",
+    "human_motion.json": "03378cf3200c6871d7e3c61679619f7245f935fa92e0943572dcfecb23cd14ee",
+    "human_geometry.json": "69b45062f40b4365ea4711ed89e9f94639553f0ce15434b2bbe1ba92d4a699ba",
+    "human_skeletal_import.json": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd",
+    "human_poses.jsonl": "3d3af0ecbe2577b19693ec8c2e2a6200c4f0f13dd20647c10e45f6ee5a89dd5d",
+    "tracks.csv": "0779bdc59d38a9d1e07754d732cf5d03edc3fc0e698a58d842fbee68f61b917e"
+  },
+  "scene_sha256": "648d99693b53c211c6aef5f21d18741fa6ea919ee950fc722fb4c1d1cd19080a",
+  "prepared_clip_check": {
+    "passed": true,
+    "actors": 6,
+    "frames": 721,
+    "duration_s": 12.0,
+    "sample_hz": 60,
+    "maximum_limb_length_error_m": 2.5590640717609858e-14,
+    "maximum_consecutive_stance_glide_m": 0.0,
+    "current_source_drift": [],
+    "scope": "Exact preserved clip clock, bounded provenance paths/hashes, independent Euclidean limb lengths and consecutive stance stability. No native/GPU/shutter interpolation, obstacle or biomechanical validation."
+  },
+  "current_asset_and_source_drift": [],
+  "current_asset_identity_matches": true,
+  "native_skin_audit": {
+    "native_skin_samples": 13824,
+    "maximum_shutter_clock_rounding_error_s": 3.333342490918767e-10,
+    "maximum_native_bone_head_error_m": 6.55845956401e-14,
+    "maximum_native_reference_error_m": 3.36e-07,
+    "native_ready_actors": 6
+  },
+  "independent_export_audit": {
+    "joint_pose_rows": 2160,
+    "main_track_rows": 2160,
+    "maximum_exported_joint_error_m": 0.0,
+    "maximum_pelvis_track_rounding_error_m": 8.063694421389313e-07,
+    "maximum_velocity_track_rounding_error_mps": 7.498451412806112e-07
+  },
+  "image_file_count": 288,
+  "image_endpoint_sha256": {
+    "000000.png": "009255ff10591f7ea3e9e9c99ead1afcd1ec7eafd3617e86bdb9a027a948a80b",
+    "000287.png": "c1561e4eb7183bb9e740d7f213e4def97585ec8756760377221ad4b181603709"
+  },
+  "scope": "Preserved scene/clip/geometry/import proof, declared current package/source identities and complete ordered native bone-head aggregate markers. Joint and main tracks independently evaluated from120Hz input. Aggregate logs do not expose individual actual bone positions; no GPU skin weights/silhouette/shoe-ground/occlusion or natural-motion acceptance is claimed."
+}

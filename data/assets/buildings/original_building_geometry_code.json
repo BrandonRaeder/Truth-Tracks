@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": {
+    "file": "tools/BUILDING_GEOMETRY_LICENSE",
+    "sha256": "fe6ca7b379f55e88dd6569b76e469c1ea0e2d47678a5bd9f1858d3658ec67d42",
+    "bytes": 1680
+  },
+  "snapshot_utc": "2026-10-18T00:05:48.137753+00:00",
+  "original_files": {
+    "tools/building_roof_forms.py": "6bd140533e3ac69b66d0a2732436fde252febc7e9253cca76bcfa2bc2cbbc1bc",
+    "tools/building_height_priors.py": "72c84ca11c10f4f3138fdf4db5ed6ab27ae31812e5cabfa93029a6d2da10249a"
+  },
+  "original_integration_contributions_only": [
+    {
+      "file": "tools/generate_building_details.py",
+      "sha256_snapshot": "a09a4fc325a696096a96243a9cc42216a3cab2b2c5a364f02aa0bc6e8989786b",
+      "base_sha256": "c0f8320d45b98b9618af809013c16115798664129a7e31efe1404da10eca6e45",
+      "scope": "Only original optional enrich() height/roof integration, signed seed/double-application refusal, preserved input/corpus/source receipts and CLI flag forwarding. Existing legacy detail() and unrelated code retain their earlier grants."
+    },
+    {
+      "file": "tools/generate_facades.py",
+      "sha256_snapshot": "0244a71072bae8c6079f5d9528d3e5c2df37ab00e73edd2d50177c77e2694c8c",
+      "base_sha256": "227dfb454604aef6bcf230aaa74fb24c6499c68e7ec66f9b7d1f11e7ed394916",
+      "scope": "Only guarded valid building_height_prior_v1 storey-count/floor-source selection for explicitly inferred buildings. Legacy mapped-level and unrelated facade/material/window logic retain earlier grants."
+    },
+    {
+      "file": "tools/context_features.py",
+      "sha256_snapshot": "435afb5c1e347e50a19f76f27ef9410734be3b4520f0242809afecd4d4292fd5",
+      "base_sha256": "f50abf24e0892fe07a3aee2200227c12e82f5e36322fe8c8c08c2ead18fa927e",
+      "scope": "Only optional shared building prior/roof adapter, inferred storey rhythm and per-row source receipts; narrow supported-conflict wrapper re-evaluating valid legacy geometry against identical raw source/terrain. Unrelated acquisition, topology, terrain/material/vegetation code is excluded."
+    },
+    {
+      "file": "tools/prepare_context_features.py",
+      "sha256_snapshot": "35daa9fa731945bc87aac99383c03e2e3c69799b316b1085f66a29747e562fe1",
+      "base_sha256": "bab4934a927cb9afb9e60d138453837c43894af61e187580d82eacf823661608",
+      "scope": "Only optional building-diversity/seed CLI, matching core/context support receipt checks, producer receipt additions and bounded descriptive source-labelled geometry metadata. Existing imagery/vegetation/acquisition/publishing code is excluded."
+    },
+    {
+      "file": "tools/prepare_location.py",
+      "sha256_snapshot": "b6edbd0411f781ab48dfd9ab7032ee3b2d481541dcb93baca4913bd18a249fb8",
+      "base_sha256": "e199a27d8e0752f6bafb40f6ebfc8561b06437a057a90482acea7c0c34a7b6b2",
+      "scope": "Only optional building-diversity/seed flags and propagation to the core/context preparation steps. Existing orchestration, downloads, scene data and unrelated options are excluded."
+    }
+  ],
+  "grant_boundary": "Original algorithms and specifically listed additions only. No whole-file relicense of shared producers and no asset/geographic/engine grant. Inferred heights are unmeasured scenario priors, never surveyed dimensions.",
+  "frozen_stage": {
+    "review": {
+      "file": "tmp/building_archetypes/integration_v5_geometry/review.json",
+      "sha256": "6c865a228015f3ec1ea44f6b8ad2efae8de892264e7aaf71c6d492c6bd282f09",
+      "bytes": 3638
+    },
+    "patch": {
+      "file": "tmp/building_archetypes/integration_v5_geometry/integration.patch",
+      "sha256": "83755bc499c6992dc6309c08ca26581a2f58266605d9af3ed1454d5c42038936",
+      "bytes": 33904
+    },
+    "snapshot_scope": "V5 authoritative seven-file geometry-only bundle. Earlier V3/V4 attempts remain preserved diagnostic versions."
+  },
+  "actual_promotion": {
+    "file": "reports/building_geometry_promotion_v5.json",
+    "sha256": "60773d9bfd6f44949fe2386efce2f42b494399404fdca749c59a4970000f5f93",
+    "bytes": 3630
+  },
+  "candidate_batch": {
+    "file": "Saved/Diagnostics/building_diversity_geometry_v5_final/batch_report.json",
+    "sha256": "e27017ddad97f9af6ed1b5ab29f51762ca004839c6eaa4f962b5f6ec103bbfc1",
+    "bytes": 40174
+  },
+  "independent_CPU_reconstruction": {
+    "file": "reports/building_geometry_reconstruction_v5.json",
+    "sha256": "817a35866f4a1eb708b4eb7faacf1a647cd30d29233b128b23dea4a22df6d4e1",
+    "bytes": 3364
+  },
+  "promoted_context_payloads_reference_only": [
+    {
+      "source": "Saved/Diagnostics/building_diversity_geometry_v5_final/ecology_alki/context_features.json",
+      "destination": "data/context_features/building_diversity_b826addaa8ee4229c3a8.json",
+      "sha256": "b826addaa8ee4229c3a8a964c1c153f0a072be40eea45741f890d786314e1add",
+      "bytes": 21239674
+    },
+    {
+      "source": "Saved/Diagnostics/building_diversity_geometry_v5_final/ecology_denver/context_features.json",
+      "destination": "data/context_features/building_diversity_f44bc384f7d1bc4f7fa4.json",
+      "sha256": "f44bc384f7d1bc4f7fa4fb9d2cb3a3438ca8adb96b6729202bf7a655fcbbca8e",
+      "bytes": 7702162
+    }
+  ],
+  "geographic_data_boundary": "The two context payloads retain their original OSM/geographic source receipts and data licenses. Hashes identify exact promotion, not an MIT dedication of mapped geometry or scene data.",
+  "checker_separate_grant": {
+    "license": {
+      "file": "tmp/building_archetypes/geometry_validation_v1/LICENSE",
+      "sha256": "fcb1b718ba8bd79abc7adf312d5c33c1c436c7f00f066e21b338ec0efa33c335",
+      "bytes": 1301
+    },
+    "source": {
+      "file": "tmp/building_archetypes/geometry_validation_v1/check_geometry_candidate.py",
+      "sha256": "27643e5606f3023faf153c3b8f3923ce168bcb34dd8244021aba2a06c59378a7",
+      "bytes": 15903
+    }
+  },
+  "verification": {
+    "live_seven_source_hashes_match_review": true,
+    "two_promoted_payload_hashes_match": true,
+    "independent_cases": 2,
+    "core_and_context_buildings_checked": 11551,
+    "mapped_tags_footprints_heights_preserved": true,
+    "native_acceptance": "prototype_geometry_export_and_sampled_visual_acceptance_passed",
+    "render_scope": "Exact six native exports and generic independent checks passed; root reviewed actual frame0 from all six cases. Prototype geometry/export/sample visibility only; no measured heights, global architecture, FPS or photorealism certification."
+  },
+  "activation": {
+    "new_helper_files_promoted": true,
+    "existing_scene_bytes_unchanged": true,
+    "default_online_geometry_enabled": false,
+    "note": "V5 optional flags are promoted; root may decide default activation only after actual view checks. Any later wrapper source change needs its own snapshot refresh."
+  },
+  "deferred": [
+    "Wall albedo normalization/new material templates and native material admission",
+    "Regional architectural-frequency validation, richer asset kits and imagery matching",
+    "New collision/traffic or survey-accuracy claims"
+  ],
+  "native_render_acceptance": {
+    "passed": true,
+    "recorded_at_utc": "2026-10-18T00:09:11.943317+00:00",
+    "batch": {
+      "file": "reports/building_geometry_pair_batch_20261018T000452.json",
+      "sha256": "65703f4b535f0b08b2c176480c25803b7bce0d947857bcdb3b76e2cac6481235",
+      "bytes": 3425
+    },
+    "comparison_preparation": {
+      "file": "Saved/Diagnostics/building_geometry_pair_views_20261018T000452/comparison_preparation.json",
+      "sha256": "08bab4e23a6e9e9c048e3c8795d35d251ca0c51157736c835f7f6e066476cff9",
+      "bytes": 7305
+    },
+    "cases": [
+      {
+        "name": "ecology_alki_aerial_before",
+        "passed": true,
+        "render_report": {
+          "file": "reports/building_geometry_ecology_alki_aerial_before_20261018T000452.json",
+          "sha256": "bf9c9534c7bc68dd3f42be943313527b31abd1ffa74758b570c4c098413ad0dc",
+          "bytes": 2890
+        },
+        "independent_report": {
+          "file": "reports/building_geometry_ecology_alki_aerial_before_20261018T000452_independent.json",
+          "sha256": "078ee76e9b0a51dc5d7ceacefb9f419c1bba628cd3a5c84bc4b470055c7a88f7",
+          "bytes": 6854
+        },
+        "run": "Saved/Runs/20261018T000514_7FFBF7F5",
+        "preserved_manifest": {
+          "file": "Saved/Runs/20261018T000514_7FFBF7F5/manifest.json",
+          "sha256": "4f3176ce8e471a9a8a0b26dde8e77ae60167e069383a01f5f87f6140244bfb11",
+          "bytes": 99231
+        },
+        "rgb_frames": 6,
+        "shutter_samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "root_sampled_frame0": {
+          "file": "Saved/Runs/20261018T000514_7FFBF7F5/images/rgb/000000.png",
+          "sha256": "7c6d544b9b4399386b8a8bf81ebd7890e9842b879861f90e06826496ef38cc96",
+          "bytes": 1502866
+        }
+      },
+      {
+        "name": "ecology_alki_aerial_after",
+        "passed": true,
+        "render_report": {
+          "file": "reports/building_geometry_ecology_alki_aerial_after_20261018T000452.json",
+          "sha256": "6890ba316914d85398b8aad7c6c5c279742286b12c72bea6d62d7ba0ae62c10a",
+          "bytes": 2926
+        },
+        "independent_report": {
+          "file": "reports/building_geometry_ecology_alki_aerial_after_20261018T000452_independent.json",
+          "sha256": "ed3ebf5105cd893df148f9453c227967e919faedfe416f183567fafabf20eb84",
+          "bytes": 6887
+        },
+        "run": "Saved/Runs/20261018T000545_4A5CE9E1",
+        "preserved_manifest": {
+          "file": "Saved/Runs/20261018T000545_4A5CE9E1/manifest.json",
+          "sha256": "847a94e232d496c6f09c922c0bce2f4e953c74bc5379384faa83e78466e0876a",
+          "bytes": 99250
+        },
+        "rgb_frames": 6,
+        "shutter_samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "root_sampled_frame0": {
+          "file": "Saved/Runs/20261018T000545_4A5CE9E1/images/rgb/000000.png",
+          "sha256": "0c23fb9065970f849e0c82c48ffd8c34c0a51c983eb10cff0661a0080c7e8dd3",
+          "bytes": 1494554
+        }
+      },
+      {
+        "name": "ecology_alki_ground_before",
+        "passed": true,
+        "render_report": {
+          "file": "reports/building_geometry_ecology_alki_ground_before_20261018T000452.json",
+          "sha256": "99c375ccbe9d338e507d544c131f2078fdb29a401a52d215d19c24693c056a6d",
+          "bytes": 2877
+        },
+        "independent_report": {
+          "file": "reports/building_geometry_ecology_alki_ground_before_20261018T000452_independent.json",
+          "sha256": "ce95ec43ed85148475cbb1ccbc2ec04489cec1a0f92f5c5675189b8e686fd1e0",
+          "bytes": 6766
+        },
+        "run": "Saved/Runs/20261018T000617_DC3E0B53",
+        "preserved_manifest": {
+          "file": "Saved/Runs/20261018T000617_DC3E0B53/manifest.json",
+          "sha256": "cb0e27b7feb98eb01138fc4f18603141c8feeb57b6ef5a4432e2ad822039a5c2",
+          "bytes": 99220
+        },
+        "rgb_frames": 6,
+        "shutter_samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "root_sampled_frame0": {
+          "file": "Saved/Runs/20261018T000617_DC3E0B53/images/rgb/000000.png",
+          "sha256": "29d4eba819fa9550d1e86522d86705efc814d4022fc688e96085aa9c231f449e",
+          "bytes": 1247219
+        }
+      },
+      {
+        "name": "ecology_alki_ground_after",
+        "passed": true,
+        "render_report": {
+          "file": "reports/building_geometry_ecology_alki_ground_after_20261018T000452.json",
+          "sha256": "3520af3947c1e3d5ac81bad8a867eb18f7e24c76d00d4d8e79309c337384d6b2",
+          "bytes": 2920
+        },
+        "independent_report": {
+          "file": "reports/building_geometry_ecology_alki_ground_after_20261018T000452_independent.json",
+          "sha256": "8da4cc4c4ef39b6581f6ad5c847545612509bfc2d76d4d608b4d5e552b7704a4",
+          "bytes": 6798
+        },
+        "run": "Saved/Runs/20261018T000650_D4238C73",
+        "preserved_manifest": {
+          "file": "Saved/Runs/20261018T000650_D4238C73/manifest.json",
+          "sha256": "132a0345e6e2429e62630aeef0fdefdcf4395bd8c1b23cdf472707003f860f01",
+          "bytes": 99239
+        },
+        "rgb_frames": 6,
+        "shutter_samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "root_sampled_frame0": {
+          "file": "Saved/Runs/20261018T000650_D4238C73/images/rgb/000000.png",
+          "sha256": "9947d8e909af7b2ec6ad654f42b11c33116949f4d8d5fe642276b72c87121006",
+          "bytes": 1251641
+        }
+      },
+      {
+        "name": "ecology_denver_aerial_before",
+        "passed": true,
+        "render_report": {
+          "file": "reports/building_geometry_ecology_denver_aerial_before_20261018T000452.json",
+          "sha256": "ca51cd51e17e02ac41b8612087f3026243a7a8b1a3ff6322125adaae2db82639",
+          "bytes": 2901
+        },
+        "independent_report": {
+          "file": "reports/building_geometry_ecology_denver_aerial_before_20261018T000452_independent.json",
+          "sha256": "f346c4dbb8709c3a7237a8a2ff2b95e41ffeea7c1f31230dadb012f9185a9a74",
+          "bytes": 6851
+        },
+        "run": "Saved/Runs/20261018T000725_4674184E",
+        "preserved_manifest": {
+          "file": "Saved/Runs/20261018T000725_4674184E/manifest.json",
+          "sha256": "bc6fdd0a44cd63cab95cbb5a9d5498863a5962e098a0be8f78c603bc13b8cec7",
+          "bytes": 80997
+        },
+        "rgb_frames": 6,
+        "shutter_samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "root_sampled_frame0": {
+          "file": "Saved/Runs/20261018T000725_4674184E/images/rgb/000000.png",
+          "sha256": "a9628904ca0077ab2033f0319aa6f172aa53ea60234aec930eb4d93a1cb5899f",
+          "bytes": 1323217
+        }
+      },
+      {
+        "name": "ecology_denver_aerial_after",
+        "passed": true,
+        "render_report": {
+          "file": "reports/building_geometry_ecology_denver_aerial_after_20261018T000452.json",
+          "sha256": "dcf806f53d50d3e2b07628986c29583d028feaf4befde1af6cc8d6c470993b78",
+          "bytes": 2934
+        },
+        "independent_report": {
+          "file": "reports/building_geometry_ecology_denver_aerial_after_20261018T000452_independent.json",
+          "sha256": "292bdcc2b4f603867a8ddeda5b86194e4da0bbfa9edf9d00f4cbe725262fc37c",
+          "bytes": 6896
+        },
+        "run": "Saved/Runs/20261018T000800_F188787B",
+        "preserved_manifest": {
+          "file": "Saved/Runs/20261018T000800_F188787B/manifest.json",
+          "sha256": "82eda697da25006d1ae99014f09fb9c57175334fb4addace2f1279fca673a0c1",
+          "bytes": 81016
+        },
+        "rgb_frames": 6,
+        "shutter_samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "root_sampled_frame0": {
+          "file": "Saved/Runs/20261018T000800_F188787B/images/rgb/000000.png",
+          "sha256": "fa23d323ccb813a790b9ce45876c3aa884c48e8ccdfc42b2c4825899eec3d791",
+          "bytes": 1320281
+        }
+      }
+    ],
+    "unchanged_v5_producer_sha256": {
+      "tools/building_roof_forms.py": "6bd140533e3ac69b66d0a2732436fde252febc7e9253cca76bcfa2bc2cbbc1bc",
+      "tools/building_height_priors.py": "72c84ca11c10f4f3138fdf4db5ed6ab27ae31812e5cabfa93029a6d2da10249a",
+      "tools/generate_building_details.py": "a09a4fc325a696096a96243a9cc42216a3cab2b2c5a364f02aa0bc6e8989786b",
+      "tools/generate_facades.py": "0244a71072bae8c6079f5d9528d3e5c2df37ab00e73edd2d50177c77e2694c8c",
+      "tools/context_features.py": "435afb5c1e347e50a19f76f27ef9410734be3b4520f0242809afecd4d4292fd5",
+      "tools/prepare_context_features.py": "35daa9fa731945bc87aac99383c03e2e3c69799b316b1085f66a29747e562fe1",
+      "tools/prepare_location.py": "b6edbd0411f781ab48dfd9ab7032ee3b2d481541dcb93baca4913bd18a249fb8"
+    },
+    "source_scope": "Same exact seven promoted v5 producers; no source version reassignment or changes made by this metadata update.",
+    "sampled_visual_review": {
+      "reviewer": "root",
+      "frames_reviewed": [
+        0
+      ],
+      "cases_reviewed": 6,
+      "Alki": "Aerial and ground before/after show intended inferred height variation without gross detachments.",
+      "Denver": "Canopy pair shows lowered inferred supports and shallow pyramid roofs without gross missing faces.",
+      "remaining_visible_issues": "Scene remains draft. Flat aerial ground/shadow artifacts remain.",
+      "scope": "Root-reported sampled raw-frame review, not independent encoded playback inspection or broad artistic certification."
+    },
+    "limits": [
+      "Missing heights and construction storeys remain explicit unmeasured generic/type/landuse/neighborhood priors.",
+      "No photorealism, measured building dimensions, global architectural-frequency validation, geographic image match or FPS/performance acceptance.",
+      "Existing materials remain unchanged; wall texture/albedo normalization and richer assets are deferred.",
+      "All earlier CPU, promotion and historical run proofs remain tied to their exact original bytes."
+    ]
+  }
+}

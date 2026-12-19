@@ -1,0 +1,170 @@
+{
+  "version": "truthtracks_ground_albedo_original_code_inventory_v1",
+  "license": "tools/GROUND_ALBEDO_LICENSE",
+  "files": [
+    {
+      "file": "data/assets/surfaces/ground_albedo_scan_contracts_v1.json",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/data/assets/surfaces/ground_albedo_scan_contracts_v1.json",
+      "sha256": "d1dd7ac75fb81ac59f466f13c76ce53b724314f3ee1316f14477ef32d854fcd1",
+      "bytes": 1265,
+      "new": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthGroundAlbedo.cpp",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/Source/TruthTracks/TruthGroundAlbedo.cpp",
+      "sha256": "4e9431b7f81013318c7eb6d511e176779a770760056740f76a23efceb211fd06",
+      "bytes": 18419,
+      "new": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthGroundAlbedo.h",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/Source/TruthTracks/TruthGroundAlbedo.h",
+      "sha256": "ff5ddeb5fb702c9b086193a143d53c6ab83340e8398f807e4f00508cae11331e",
+      "bytes": 1047,
+      "new": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthGroundAlbedoIntegration.cpp",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/Source/TruthTracks/TruthGroundAlbedoIntegration.cpp",
+      "sha256": "c353d5e698f3cda330eacc11bd9f5e7405aa53c870c8b39c1d7c8db12d87d78b",
+      "bytes": 320,
+      "new": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/Source/TruthTracks/TruthSimulation.cpp",
+      "sha256": "8cc4c183519700dc43706e99bca0e732b4ba3cb85efa2af288efe8f4e9ccf2b3",
+      "bytes": 120033,
+      "new": false,
+      "base_sha256": "e5ce68ca642e236a54ebce5082c8fa3a60e1abcc524d34cfd2d28ba21518b02b",
+      "live_base_matches": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/Source/TruthTracks/TruthSimulation.h",
+      "sha256": "2c41dccf2137f5126a44811d1ee0b81791ff6b6f1a72e3a291cf15fb21c6db26",
+      "bytes": 32913,
+      "new": false,
+      "base_sha256": "a98730cc1fd9d6a051b49ce8bff2cf119c388833dd5fb05d404565b9aa99b0c5",
+      "live_base_matches": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthSurroundings.cpp",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/Source/TruthTracks/TruthSurroundings.cpp",
+      "sha256": "f20bcae62babb565833696c46bab1540983cd415f5da94855ac163a0717c0373",
+      "bytes": 17830,
+      "new": false,
+      "base_sha256": "8358ea6509a8bd71b558eac81d82805ca0a1dda44d792e84a828b458b9c605e9",
+      "live_base_matches": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthTerrain.cpp",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/Source/TruthTracks/TruthTerrain.cpp",
+      "sha256": "60c561abe441e3a49ebcb7bb569767ec6b5e30219f3bdd75cb69ad45e93c1b1e",
+      "bytes": 37392,
+      "new": false,
+      "base_sha256": "bbb5ee295cd524cf4e98ed3b61317ebf88ccbacfa2000586a19ebcadc1924b19",
+      "live_base_matches": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthUrbanPaving.cpp",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/Source/TruthTracks/TruthUrbanPaving.cpp",
+      "sha256": "e1ef1cedf4c2fc5f5ee16249d435f9fedf7cabff50fda68752ddde7c78882731",
+      "bytes": 15773,
+      "new": false,
+      "base_sha256": "c2e48453eedaf481ebd922a4c38730e6a840b81e4c59fcd2051e0af50921b30f",
+      "live_base_matches": true
+    },
+    {
+      "file": "tools/audit_ground_albedo.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/audit_ground_albedo.py",
+      "sha256": "33b5c83ee1441b2d100228895f0f8698bfe58d4dd3e8d59bb8a5b03abb2a9047",
+      "bytes": 1336,
+      "new": true
+    },
+    {
+      "file": "tools/author_ground_albedo.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/author_ground_albedo.py",
+      "sha256": "d35e8291203f746e771f7bb81dce1c15adea193ebd99d014b62ab2891f3c7a0a",
+      "bytes": 6725,
+      "new": true
+    },
+    {
+      "file": "tools/compose_ground_albedo_pedestrian.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/compose_ground_albedo_pedestrian.py",
+      "sha256": "892daec5edefef7b5b2cadf1cd0fbe9eaf9ef0f98920aa8d880c81830d8ac6db",
+      "bytes": 4272,
+      "new": true
+    },
+    {
+      "file": "tools/ground_albedo.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/ground_albedo.py",
+      "sha256": "519a5a92dbbb30c75a81c303271f90611ec1e9efc225df8f5df6fe5a3cb6764e",
+      "bytes": 6645,
+      "new": true
+    },
+    {
+      "file": "tools/ground_albedo_graph.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/ground_albedo_graph.py",
+      "sha256": "45662bc1420b034a30621385329b3c19266a5b346bc3b3040ff6742440b62035",
+      "bytes": 1884,
+      "new": true
+    },
+    {
+      "file": "tools/GROUND_ALBEDO_LICENSE",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/GROUND_ALBEDO_LICENSE",
+      "sha256": "a4b3d0d71737ffb1c1ff9f5becffb46e47976618e6d4ae6543a1e283cfd93732",
+      "bytes": 1572,
+      "new": true
+    },
+    {
+      "file": "tools/ground_albedo_material.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/ground_albedo_material.py",
+      "sha256": "78621476d631568b73826161e6c1c744c3478ceca006c0c70a2a95805d47c81e",
+      "bytes": 1519,
+      "new": true
+    },
+    {
+      "file": "tools/ground_albedo_replay.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/ground_albedo_replay.py",
+      "sha256": "331a0ac0d3dc1c41e404baafa1433a925fc9134d6f0e8c1b2b2234c3eddf3d26",
+      "bytes": 8618,
+      "new": true
+    },
+    {
+      "file": "tools/prepare_ground_albedo.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/prepare_ground_albedo.py",
+      "sha256": "736ac6b7eedfdd3aa745968a0488ae79caa80ddb39d18a5ce0b979843045cc9e",
+      "bytes": 5379,
+      "new": true
+    },
+    {
+      "file": "tools/urban_ground_replay.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/urban_ground_replay.py",
+      "sha256": "36e62068e154e6611c53502f1d480c84dd35c1ea57a55b091958940fa2e3eb5c",
+      "bytes": 11275,
+      "new": false,
+      "base_sha256": "390b1adcb2b073f4be11a2eda774d21500569a8906488bfc86449a1e14a55064",
+      "live_base_matches": true
+    },
+    {
+      "file": "tools/validate_image_dataset.py",
+      "snapshot": "tmp/ground_albedo_integration_v1/snapshots/tools/validate_image_dataset.py",
+      "sha256": "2a993017f16e0c2dce3042b05d00fa79902fce779c8ffcad3265d6272e4095c5",
+      "bytes": 18490,
+      "new": false,
+      "base_sha256": "7b8f5022f8c459da7e40e5cd53cecf0428a42de72bb45c544fdfc93feaab62de",
+      "live_base_matches": true
+    }
+  ],
+  "source_material_grants": [
+    "tools/URBAN_PAVING_LICENSE",
+    "tools/URBAN_GROUND_NATIVE_LICENSE",
+    "tools/ASSET_PIPELINE_LICENSE"
+  ],
+  "third_party_data": [
+    "data/assets/surfaces/provenance.json",
+    "data/assets/surfaces/palette_stats.json"
+  ],
+  "scope": "New original macro/binding/adapter additions only. Existing graph/code/data/Epic rights unchanged."
+}

@@ -1,0 +1,370 @@
+{
+  "passed": true,
+  "complete": true,
+  "results": [
+    {
+      "case": "runtime_baseline",
+      "report": "reports/coastal_optical_runtime_baseline_rgb.json",
+      "checks": [
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261015T060935_2FFDFD94",
+          "frames": 4,
+          "samples": 32,
+          "resolution": [
+            1280,
+            720
+          ],
+          "vessel_wakes": {
+            "applicable": true,
+            "passed": true,
+            "enabled": true,
+            "sources": 0,
+            "materials": 2,
+            "sample_rows": 64,
+            "maximum_uniform_rounding_error": 0,
+            "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+          },
+          "target_pose_validation_applicable": true,
+          "target_pose_samples": 32,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 8.096073062860025e-10,
+          "maximum_engine_sequence_time_difference_s": 2.086163000014629e-06,
+          "moving_camera": true,
+          "maximum_camera_extrinsics_error": 9.545733462346107e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 7.459357914920696e-10,
+          "maximum_fleet_render_orientation_error_rad": 1.4566599619210013e-06,
+          "frame_pixel_statistics": [
+            {
+              "mean": 72.7078490306713,
+              "std": 40.577414078525564,
+              "bytes": 1486670
+            },
+            {
+              "mean": 72.50997468171296,
+              "std": 40.62667694597223,
+              "bytes": 1477022
+            },
+            {
+              "mean": 72.30829210069444,
+              "std": 40.677854409639814,
+              "bytes": 1469699
+            },
+            {
+              "mean": 72.1690845630787,
+              "std": 40.75387849935035,
+              "bytes": 1464111
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            18.024826750578704,
+            17.871589988425924,
+            17.733587601273147
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261015T060935_2FFDFD94",
+            "rows": 12,
+            "targets": 1,
+            "frames": 12,
+            "samples_per_target": 12,
+            "noise_sigma_measured_m": 0.8178059895928784,
+            "max_displacement_per_frame_m": 3.999777408916408,
+            "sha256": "241e1d3bbd1e325ea7de113323fd6ca285c67aead2313541e9a5833f127172c0",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        }
+      ],
+      "sample_readbacks": {
+        "passed": true,
+        "sample_readbacks": 64,
+        "materials": [
+          "core_runtime",
+          "context_runtime"
+        ],
+        "macro_slope_scale": 1,
+        "diagnostic_only": false,
+        "scope": "Actual UE material parameters at every exported shutter sample"
+      }
+    },
+    {
+      "case": "runtime_macro_off",
+      "report": "reports/coastal_optical_runtime_macro_off_rgb.json",
+      "checks": [
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261015T061006_062BACBE",
+          "frames": 4,
+          "samples": 32,
+          "resolution": [
+            1280,
+            720
+          ],
+          "vessel_wakes": {
+            "applicable": true,
+            "passed": true,
+            "enabled": true,
+            "sources": 0,
+            "materials": 2,
+            "sample_rows": 64,
+            "maximum_uniform_rounding_error": 0,
+            "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+          },
+          "target_pose_validation_applicable": true,
+          "target_pose_samples": 32,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 8.096073062860025e-10,
+          "maximum_engine_sequence_time_difference_s": 2.086163000014629e-06,
+          "moving_camera": true,
+          "maximum_camera_extrinsics_error": 9.545733462346107e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 7.459357914920696e-10,
+          "maximum_fleet_render_orientation_error_rad": 1.4566599619210013e-06,
+          "frame_pixel_statistics": [
+            {
+              "mean": 72.67457356770834,
+              "std": 40.59829343919251,
+              "bytes": 1426952
+            },
+            {
+              "mean": 72.47758680555556,
+              "std": 40.64881369837326,
+              "bytes": 1417919
+            },
+            {
+              "mean": 72.27431098090278,
+              "std": 40.698994896193796,
+              "bytes": 1410486
+            },
+            {
+              "mean": 72.13405381944445,
+              "std": 40.775441518042655,
+              "bytes": 1403479
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            17.41950122974537,
+            17.26014576099537,
+            17.116424696180555
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261015T061006_062BACBE",
+            "rows": 12,
+            "targets": 1,
+            "frames": 12,
+            "samples_per_target": 12,
+            "noise_sigma_measured_m": 0.8178059895928784,
+            "max_displacement_per_frame_m": 3.999777408916408,
+            "sha256": "241e1d3bbd1e325ea7de113323fd6ca285c67aead2313541e9a5833f127172c0",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        }
+      ],
+      "sample_readbacks": {
+        "passed": true,
+        "sample_readbacks": 64,
+        "materials": [
+          "core_runtime",
+          "context_runtime"
+        ],
+        "macro_slope_scale": 0,
+        "diagnostic_only": true,
+        "scope": "Actual UE material parameters at every exported shutter sample"
+      }
+    },
+    {
+      "case": "native_baseline",
+      "report": "reports/coastal_optical_native_baseline_rgb.json",
+      "checks": [
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261015T061034_3C8FAE53",
+          "frames": 4,
+          "samples": 32,
+          "resolution": [
+            1280,
+            720
+          ],
+          "vessel_wakes": {
+            "applicable": true,
+            "passed": true,
+            "enabled": true,
+            "sources": 0,
+            "materials": 2,
+            "sample_rows": 64,
+            "maximum_uniform_rounding_error": 0,
+            "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+          },
+          "target_pose_validation_applicable": true,
+          "target_pose_samples": 32,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 8.096073062860025e-10,
+          "maximum_engine_sequence_time_difference_s": 2.086163000014629e-06,
+          "moving_camera": true,
+          "maximum_camera_extrinsics_error": 9.545733462346107e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 7.459357914920696e-10,
+          "maximum_fleet_render_orientation_error_rad": 1.4566599619210013e-06,
+          "frame_pixel_statistics": [
+            {
+              "mean": 72.72950303819445,
+              "std": 40.57279281394756,
+              "bytes": 1486084
+            },
+            {
+              "mean": 72.53290400752314,
+              "std": 40.621398320684115,
+              "bytes": 1477307
+            },
+            {
+              "mean": 72.32765082465278,
+              "std": 40.673164138099864,
+              "bytes": 1470162
+            },
+            {
+              "mean": 72.18651475694445,
+              "std": 40.749834850836415,
+              "bytes": 1464316
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            18.014901982060184,
+            17.861844618055557,
+            17.725257161458334
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261015T061034_3C8FAE53",
+            "rows": 12,
+            "targets": 1,
+            "frames": 12,
+            "samples_per_target": 12,
+            "noise_sigma_measured_m": 0.8178059895928784,
+            "max_displacement_per_frame_m": 3.999777408916408,
+            "sha256": "241e1d3bbd1e325ea7de113323fd6ca285c67aead2313541e9a5833f127172c0",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        }
+      ],
+      "sample_readbacks": {
+        "passed": true,
+        "sample_readbacks": 64,
+        "materials": [
+          "context_runtime",
+          "core_native"
+        ],
+        "macro_slope_scale": 1,
+        "diagnostic_only": false,
+        "scope": "Actual UE material parameters at every exported shutter sample"
+      }
+    },
+    {
+      "case": "native_macro_off",
+      "report": "reports/coastal_optical_native_macro_off_rgb.json",
+      "checks": [
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261015T061103_2049BB67",
+          "frames": 4,
+          "samples": 32,
+          "resolution": [
+            1280,
+            720
+          ],
+          "vessel_wakes": {
+            "applicable": true,
+            "passed": true,
+            "enabled": true,
+            "sources": 0,
+            "materials": 2,
+            "sample_rows": 64,
+            "maximum_uniform_rounding_error": 0,
+            "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+          },
+          "target_pose_validation_applicable": true,
+          "target_pose_samples": 32,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 8.096073062860025e-10,
+          "maximum_engine_sequence_time_difference_s": 2.086163000014629e-06,
+          "moving_camera": true,
+          "maximum_camera_extrinsics_error": 9.545733462346107e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 7.459357914920696e-10,
+          "maximum_fleet_render_orientation_error_rad": 1.4566599619210013e-06,
+          "frame_pixel_statistics": [
+            {
+              "mean": 72.69613968460648,
+              "std": 40.593684493712175,
+              "bytes": 1426797
+            },
+            {
+              "mean": 72.49889901620371,
+              "std": 40.64287608237544,
+              "bytes": 1417921
+            },
+            {
+              "mean": 72.293369140625,
+              "std": 40.6947560184753,
+              "bytes": 1410764
+            },
+            {
+              "mean": 72.15142071759259,
+              "std": 40.77167557369805,
+              "bytes": 1403656
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            17.40922706886574,
+            17.250649233217594,
+            17.108094256365742
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261015T061103_2049BB67",
+            "rows": 12,
+            "targets": 1,
+            "frames": 12,
+            "samples_per_target": 12,
+            "noise_sigma_measured_m": 0.8178059895928784,
+            "max_displacement_per_frame_m": 3.999777408916408,
+            "sha256": "241e1d3bbd1e325ea7de113323fd6ca285c67aead2313541e9a5833f127172c0",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        }
+      ],
+      "sample_readbacks": {
+        "passed": true,
+        "sample_readbacks": 64,
+        "materials": [
+          "context_runtime",
+          "core_native"
+        ],
+        "macro_slope_scale": 0,
+        "diagnostic_only": true,
+        "scope": "Actual UE material parameters at every exported shutter sample"
+      }
+    }
+  ]
+}

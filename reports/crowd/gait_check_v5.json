@@ -1,0 +1,4280 @@
+{
+ "tool": "tools/crowd_gait_check_blender.py",
+ "gait": {
+  "file": "tools/crowd_gait.py"
+ },
+ "bodies": {
+  "fa": {
+   "walk_slow": {
+    "stride_m": 1.0397,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.46,
+    "step_width_m": {
+     "mean": 0.1611
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0619,
+     "right_max": -0.0619
+    },
+    "foot_inner_m": {
+     "left_min": 0.0115,
+     "right_max": -0.0115
+    },
+    "hand_inner_m": {
+     "left_min": 0.1247,
+     "right_max": -0.1247
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0778,
+     "right_max": 0.3236
+    },
+    "leg_gap_min_m": 0.005,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.85,
+      3.85
+     ],
+     "pelvis_sway_cm": [
+      -1.99,
+      1.99
+     ],
+     "pelvis_z_cm": [
+      79.13,
+      82.61
+     ],
+     "trunk_lean_deg": [
+      3.9,
+      3.9
+     ],
+     "hip_flex_deg": [
+      -5.84,
+      35.73
+     ],
+     "knee_flex_deg": [
+      8.88,
+      55.87
+     ],
+     "shoulder_flex_deg": [
+      -19.58,
+      9.61
+     ],
+     "shoulder_abd_deg": [
+      8.6,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": -0.0007,
+      "step_width_m": 0.19,
+      "hand_inner_min_m": 0.1603
+     },
+     "w3": {
+      "leg_gap_min_m": -0.0244,
+      "step_width_m": 0.2479,
+      "hand_inner_min_m": 0.2315
+     }
+    }
+   },
+   "walk_brisk": {
+    "stride_m": 1.2477,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.55,
+    "step_width_m": {
+     "mean": 0.1611
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0619,
+     "right_max": -0.0619
+    },
+    "foot_inner_m": {
+     "left_min": 0.0115,
+     "right_max": -0.0115
+    },
+    "hand_inner_m": {
+     "left_min": 0.1213,
+     "right_max": -0.1213
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0944,
+     "right_max": 0.3437
+    },
+    "leg_gap_min_m": 0.0047,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -4.54,
+      4.54
+     ],
+     "pelvis_sway_cm": [
+      -1.99,
+      1.99
+     ],
+     "pelvis_z_cm": [
+      76.8,
+      82.61
+     ],
+     "trunk_lean_deg": [
+      4.36,
+      4.36
+     ],
+     "hip_flex_deg": [
+      -18.48,
+      37.33
+     ],
+     "knee_flex_deg": [
+      8.88,
+      55.95
+     ],
+     "shoulder_flex_deg": [
+      -21.48,
+      11.52
+     ],
+     "shoulder_abd_deg": [
+      8.42,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": -0.0011,
+      "step_width_m": 0.19,
+      "hand_inner_min_m": 0.1568
+     },
+     "w3": {
+      "leg_gap_min_m": -0.023,
+      "step_width_m": 0.2479,
+      "hand_inner_min_m": 0.2279
+     }
+    }
+   },
+   "walk_stroll": {
+    "stride_m": 0.8137,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.36,
+    "step_width_m": {
+     "mean": 0.1611
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0619,
+     "right_max": -0.0619
+    },
+    "foot_inner_m": {
+     "left_min": 0.0115,
+     "right_max": -0.0115
+    },
+    "hand_inner_m": {
+     "left_min": 0.1281,
+     "right_max": -0.1281
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0597,
+     "right_max": 0.3014
+    },
+    "leg_gap_min_m": 0.0053,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.1,
+      3.1
+     ],
+     "pelvis_sway_cm": [
+      -1.99,
+      1.99
+     ],
+     "pelvis_z_cm": [
+      81.07,
+      82.61
+     ],
+     "trunk_lean_deg": [
+      3.4,
+      3.4
+     ],
+     "hip_flex_deg": [
+      -2.0,
+      33.66
+     ],
+     "knee_flex_deg": [
+      8.88,
+      56.54
+     ],
+     "shoulder_flex_deg": [
+      -17.52,
+      7.54
+     ],
+     "shoulder_abd_deg": [
+      8.75,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": -0.0004,
+      "step_width_m": 0.19,
+      "hand_inner_min_m": 0.1638
+     },
+     "w3": {
+      "leg_gap_min_m": -0.0235,
+      "step_width_m": 0.2479,
+      "hand_inner_min_m": 0.2351
+     }
+    }
+   },
+   "walk_fast": {
+    "stride_m": 1.4646,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.64,
+    "step_width_m": {
+     "mean": 0.1611
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0619,
+     "right_max": -0.0619
+    },
+    "foot_inner_m": {
+     "left_min": 0.0115,
+     "right_max": -0.0115
+    },
+    "hand_inner_m": {
+     "left_min": 0.1174,
+     "right_max": -0.1174
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.1115,
+     "right_max": 0.3642
+    },
+    "leg_gap_min_m": 0.0049,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -5.26,
+      5.26
+     ],
+     "pelvis_sway_cm": [
+      -1.99,
+      1.99
+     ],
+     "pelvis_z_cm": [
+      73.75,
+      82.61
+     ],
+     "trunk_lean_deg": [
+      4.84,
+      4.84
+     ],
+     "hip_flex_deg": [
+      -31.2,
+      38.67
+     ],
+     "knee_flex_deg": [
+      8.88,
+      56.1
+     ],
+     "shoulder_flex_deg": [
+      -23.45,
+      13.5
+     ],
+     "shoulder_abd_deg": [
+      8.22,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": -0.0009,
+      "step_width_m": 0.19,
+      "hand_inner_min_m": 0.1529
+     },
+     "w3": {
+      "leg_gap_min_m": -0.0255,
+      "step_width_m": 0.2479,
+      "hand_inner_min_m": 0.2239
+     }
+    }
+   },
+   "jog": {
+    "stride_m": 1.6726,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.73,
+    "step_width_m": {
+     "mean": 0.1424
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0613,
+     "right_max": -0.0613
+    },
+    "foot_inner_m": {
+     "left_min": 0.0111,
+     "right_max": -0.0111
+    },
+    "hand_inner_m": {
+     "left_min": 0.0855,
+     "right_max": -0.0855
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1582,
+     "right_max": 0.4343
+    },
+    "leg_gap_min_m": 0.0026,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -7.0,
+      7.0
+     ],
+     "pelvis_sway_cm": [
+      -1.08,
+      1.08
+     ],
+     "pelvis_z_cm": [
+      78.14,
+      81.54
+     ],
+     "trunk_lean_deg": [
+      6.0,
+      6.0
+     ],
+     "hip_flex_deg": [
+      -26.14,
+      58.18
+     ],
+     "knee_flex_deg": [
+      8.88,
+      99.92
+     ],
+     "shoulder_flex_deg": [
+      -31.66,
+      17.82
+     ],
+     "shoulder_abd_deg": [
+      9.47,
+      15.12
+     ],
+     "elbow_flex_deg": [
+      84.33,
+      92.14
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": -0.0038,
+      "step_width_m": 0.1713,
+      "hand_inner_min_m": 0.1194
+     },
+     "w3": {
+      "leg_gap_min_m": -0.0263,
+      "step_width_m": 0.2292,
+      "hand_inner_min_m": 0.1873
+     }
+    }
+   },
+   "run": {
+    "stride_m": 2.4411,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.25,
+    "step_width_m": {
+     "mean": 0.1372
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0592,
+     "right_max": -0.0592
+    },
+    "foot_inner_m": {
+     "left_min": 0.0101,
+     "right_max": -0.0101
+    },
+    "hand_inner_m": {
+     "left_min": 0.0752,
+     "right_max": -0.0752
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1302,
+     "right_max": 0.4674
+    },
+    "leg_gap_min_m": 0.0005,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -9.0,
+      9.0
+     ],
+     "pelvis_sway_cm": [
+      -0.9,
+      0.9
+     ],
+     "pelvis_z_cm": [
+      75.21,
+      80.62
+     ],
+     "trunk_lean_deg": [
+      9.0,
+      9.0
+     ],
+     "hip_flex_deg": [
+      -37.56,
+      79.14
+     ],
+     "knee_flex_deg": [
+      8.88,
+      123.95
+     ],
+     "shoulder_flex_deg": [
+      -39.9,
+      25.75
+     ],
+     "shoulder_abd_deg": [
+      7.97,
+      15.97
+     ],
+     "elbow_flex_deg": [
+      87.26,
+      95.07
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": -0.0052,
+      "step_width_m": 0.1662,
+      "hand_inner_min_m": 0.109
+     },
+     "w3": {
+      "leg_gap_min_m": -0.0265,
+      "step_width_m": 0.224,
+      "hand_inner_min_m": 0.1766
+     }
+    }
+   },
+   "sprint": {
+    "stride_m": 3.0287,
+    "phases": 16,
+    "cycle_contact_slide_cm": 1.82,
+    "step_width_m": {
+     "mean": 0.1308
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0554,
+     "right_max": -0.0554
+    },
+    "foot_inner_m": {
+     "left_min": 0.0084,
+     "right_max": -0.0084
+    },
+    "hand_inner_m": {
+     "left_min": 0.0669,
+     "right_max": -0.0669
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.0954,
+     "right_max": 0.4984
+    },
+    "leg_gap_min_m": -0.0035,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -11.0,
+      11.0
+     ],
+     "pelvis_sway_cm": [
+      -0.72,
+      0.72
+     ],
+     "pelvis_z_cm": [
+      75.45,
+      83.05
+     ],
+     "trunk_lean_deg": [
+      14.0,
+      14.0
+     ],
+     "hip_flex_deg": [
+      -43.37,
+      105.15
+     ],
+     "knee_flex_deg": [
+      8.88,
+      146.78
+     ],
+     "shoulder_flex_deg": [
+      -52.08,
+      45.2
+     ],
+     "shoulder_abd_deg": [
+      4.44,
+      18.36
+     ],
+     "elbow_flex_deg": [
+      91.17,
+      98.95
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": -0.005,
+      "step_width_m": 0.1598,
+      "hand_inner_min_m": 0.1011
+     },
+     "w3": {
+      "leg_gap_min_m": -0.0187,
+      "step_width_m": 0.2176,
+      "hand_inner_min_m": 0.1695
+     }
+    }
+   },
+   "sneak": {
+    "stride_m": 0.7233,
+    "phases": 24,
+    "cycle_contact_slide_cm": 0.5,
+    "step_width_m": {
+     "mean": 0.1633
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0673,
+     "right_max": -0.0673
+    },
+    "foot_inner_m": {
+     "left_min": 0.0169,
+     "right_max": -0.0169
+    },
+    "hand_inner_m": {
+     "left_min": 0.155,
+     "right_max": -0.155
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.5285,
+     "right_max": 0.598
+    },
+    "leg_gap_min_m": 0.0084,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -1.68,
+      1.68
+     ],
+     "pelvis_sway_cm": [
+      -1.45,
+      1.45
+     ],
+     "pelvis_z_cm": [
+      66.74,
+      67.5
+     ],
+     "trunk_lean_deg": [
+      27.0,
+      27.0
+     ],
+     "hip_flex_deg": [
+      17.78,
+      58.49
+     ],
+     "knee_flex_deg": [
+      66.61,
+      90.78
+     ],
+     "shoulder_flex_deg": [
+      9.58,
+      20.4
+     ],
+     "shoulder_abd_deg": [
+      14.39,
+      14.48
+     ],
+     "elbow_flex_deg": [
+      61.56,
+      71.32
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0027,
+      "step_width_m": 0.1923,
+      "hand_inner_min_m": 0.1899
+     },
+     "w3": {
+      "leg_gap_min_m": -0.0183,
+      "step_width_m": 0.2501,
+      "hand_inner_min_m": 0.2596
+     }
+    }
+   },
+   "crawl": {
+    "stride_m": 0.4973,
+    "phases": 20,
+    "cycle_contact_slide_cm": 1.0,
+    "step_width_m": {
+     "mean": 0.1903
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0951,
+     "right_max": -0.0951
+    },
+    "foot_inner_m": {
+     "left_min": 0.0557,
+     "right_max": -0.0557
+    },
+    "hand_inner_m": {
+     "left_min": 0.059,
+     "right_max": -0.059
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.2786,
+     "right_max": 0.6962
+    },
+    "leg_gap_min_m": 0.0148,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -0.0,
+      -0.0
+     ],
+     "pelvis_sway_cm": [
+      0.0,
+      0.0
+     ],
+     "pelvis_z_cm": [
+      40.02,
+      45.38
+     ],
+     "trunk_lean_deg": [
+      75.05,
+      83.42
+     ],
+     "hip_flex_deg": [
+      -31.56,
+      25.82
+     ],
+     "knee_flex_deg": [
+      54.27,
+      114.37
+     ],
+     "shoulder_flex_deg": [
+      -29.09,
+      19.22
+     ],
+     "shoulder_abd_deg": [
+      3.92,
+      11.08
+     ],
+     "elbow_flex_deg": [
+      19.9,
+      48.53
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0073,
+      "step_width_m": 0.1903,
+      "hand_inner_min_m": 0.059
+     },
+     "w3": {
+      "leg_gap_min_m": -0.0248,
+      "step_width_m": 0.1903,
+      "hand_inner_min_m": 0.059
+     }
+    }
+   },
+   "limp": {
+    "stride_m": 0.8589,
+    "phases": 24,
+    "cycle_contact_slide_cm": 1.62,
+    "step_width_m": {
+     "mean": 0.1712
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0619,
+     "right_max": -0.0511
+    },
+    "foot_inner_m": {
+     "left_min": 0.0115,
+     "right_max": -0.0007
+    },
+    "hand_inner_m": {
+     "left_min": 0.0956,
+     "right_max": -0.1304
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0162,
+     "right_max": 0.2664
+    },
+    "leg_gap_min_m": 0.0051,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.25,
+      3.25
+     ],
+     "pelvis_sway_cm": [
+      -3.07,
+      1.99
+     ],
+     "pelvis_z_cm": [
+      79.95,
+      82.61
+     ],
+     "trunk_lean_deg": [
+      3.5,
+      3.5
+     ],
+     "hip_flex_deg": [
+      -4.99,
+      35.94
+     ],
+     "knee_flex_deg": [
+      8.88,
+      57.74
+     ],
+     "shoulder_flex_deg": [
+      -20.44,
+      10.47
+     ],
+     "shoulder_abd_deg": [
+      8.74,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": -0.0006,
+      "step_width_m": 0.2001,
+      "hand_inner_min_m": 0.1318
+     },
+     "w3": {
+      "leg_gap_min_m": -0.024,
+      "step_width_m": 0.258,
+      "hand_inner_min_m": 0.204
+     }
+    }
+   }
+  },
+  "ma": {
+   "walk_slow": {
+    "stride_m": 1.183,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.41,
+    "step_width_m": {
+     "mean": 0.1792
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0685,
+     "right_max": -0.0685
+    },
+    "foot_inner_m": {
+     "left_min": 0.0139,
+     "right_max": -0.0139
+    },
+    "hand_inner_m": {
+     "left_min": 0.1479,
+     "right_max": -0.1479
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0902,
+     "right_max": 0.3918
+    },
+    "leg_gap_min_m": 0.0081,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.85,
+      3.85
+     ],
+     "pelvis_sway_cm": [
+      -2.26,
+      2.26
+     ],
+     "pelvis_z_cm": [
+      89.1,
+      92.6
+     ],
+     "trunk_lean_deg": [
+      3.9,
+      3.9
+     ],
+     "hip_flex_deg": [
+      -5.67,
+      36.81
+     ],
+     "knee_flex_deg": [
+      8.88,
+      56.92
+     ],
+     "shoulder_flex_deg": [
+      -19.58,
+      9.61
+     ],
+     "shoulder_abd_deg": [
+      8.6,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0129,
+      "step_width_m": 0.2121,
+      "hand_inner_min_m": 0.1892
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0195,
+      "step_width_m": 0.278,
+      "hand_inner_min_m": 0.2718
+     }
+    }
+   },
+   "walk_brisk": {
+    "stride_m": 1.4196,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.49,
+    "step_width_m": {
+     "mean": 0.1792
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0685,
+     "right_max": -0.0685
+    },
+    "foot_inner_m": {
+     "left_min": 0.0139,
+     "right_max": -0.0139
+    },
+    "hand_inner_m": {
+     "left_min": 0.1437,
+     "right_max": -0.1437
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.1104,
+     "right_max": 0.4148
+    },
+    "leg_gap_min_m": 0.007,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -4.54,
+      4.54
+     ],
+     "pelvis_sway_cm": [
+      -2.26,
+      2.26
+     ],
+     "pelvis_z_cm": [
+      86.44,
+      92.6
+     ],
+     "trunk_lean_deg": [
+      4.36,
+      4.36
+     ],
+     "hip_flex_deg": [
+      -19.6,
+      38.44
+     ],
+     "knee_flex_deg": [
+      8.88,
+      57.04
+     ],
+     "shoulder_flex_deg": [
+      -21.48,
+      11.52
+     ],
+     "shoulder_abd_deg": [
+      8.42,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0088,
+      "step_width_m": 0.2121,
+      "hand_inner_min_m": 0.185
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0107,
+      "step_width_m": 0.278,
+      "hand_inner_min_m": 0.2675
+     }
+    }
+   },
+   "walk_stroll": {
+    "stride_m": 0.9258,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.32,
+    "step_width_m": {
+     "mean": 0.1792
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0685,
+     "right_max": -0.0685
+    },
+    "foot_inner_m": {
+     "left_min": 0.0139,
+     "right_max": -0.0139
+    },
+    "hand_inner_m": {
+     "left_min": 0.1521,
+     "right_max": -0.1521
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0682,
+     "right_max": 0.3663
+    },
+    "leg_gap_min_m": 0.009,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.1,
+      3.1
+     ],
+     "pelvis_sway_cm": [
+      -2.26,
+      2.26
+     ],
+     "pelvis_z_cm": [
+      91.06,
+      92.6
+     ],
+     "trunk_lean_deg": [
+      3.4,
+      3.4
+     ],
+     "hip_flex_deg": [
+      -1.95,
+      34.72
+     ],
+     "knee_flex_deg": [
+      8.88,
+      57.51
+     ],
+     "shoulder_flex_deg": [
+      -17.52,
+      7.54
+     ],
+     "shoulder_abd_deg": [
+      8.75,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0151,
+      "step_width_m": 0.2121,
+      "hand_inner_min_m": 0.1935
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0235,
+      "step_width_m": 0.278,
+      "hand_inner_min_m": 0.2762
+     }
+    }
+   },
+   "walk_fast": {
+    "stride_m": 1.6665,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.58,
+    "step_width_m": {
+     "mean": 0.1792
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0685,
+     "right_max": -0.0685
+    },
+    "foot_inner_m": {
+     "left_min": 0.0139,
+     "right_max": -0.0139
+    },
+    "hand_inner_m": {
+     "left_min": 0.139,
+     "right_max": -0.139
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.1312,
+     "right_max": 0.4384
+    },
+    "leg_gap_min_m": 0.0068,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -5.26,
+      5.26
+     ],
+     "pelvis_sway_cm": [
+      -2.26,
+      2.26
+     ],
+     "pelvis_z_cm": [
+      82.96,
+      92.6
+     ],
+     "trunk_lean_deg": [
+      4.84,
+      4.84
+     ],
+     "hip_flex_deg": [
+      -31.42,
+      39.81
+     ],
+     "knee_flex_deg": [
+      8.88,
+      57.19
+     ],
+     "shoulder_flex_deg": [
+      -23.45,
+      13.5
+     ],
+     "shoulder_abd_deg": [
+      8.22,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0087,
+      "step_width_m": 0.2121,
+      "hand_inner_min_m": 0.1803
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0105,
+      "step_width_m": 0.278,
+      "hand_inner_min_m": 0.2627
+     }
+    }
+   },
+   "jog": {
+    "stride_m": 1.903,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.78,
+    "step_width_m": {
+     "mean": 0.1595
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0677,
+     "right_max": -0.0677
+    },
+    "foot_inner_m": {
+     "left_min": 0.0132,
+     "right_max": -0.0132
+    },
+    "hand_inner_m": {
+     "left_min": 0.0984,
+     "right_max": -0.0984
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.2091,
+     "right_max": 0.5214
+    },
+    "leg_gap_min_m": 0.0048,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -7.0,
+      7.0
+     ],
+     "pelvis_sway_cm": [
+      -1.23,
+      1.23
+     ],
+     "pelvis_z_cm": [
+      87.53,
+      91.46
+     ],
+     "trunk_lean_deg": [
+      6.0,
+      6.0
+     ],
+     "hip_flex_deg": [
+      -26.3,
+      58.73
+     ],
+     "knee_flex_deg": [
+      8.88,
+      100.1
+     ],
+     "shoulder_flex_deg": [
+      -31.66,
+      17.82
+     ],
+     "shoulder_abd_deg": [
+      9.47,
+      15.12
+     ],
+     "elbow_flex_deg": [
+      84.33,
+      92.14
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0074,
+      "step_width_m": 0.1924,
+      "hand_inner_min_m": 0.1377
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0098,
+      "step_width_m": 0.2582,
+      "hand_inner_min_m": 0.2164
+     }
+    }
+   },
+   "run": {
+    "stride_m": 2.7774,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.19,
+    "step_width_m": {
+     "mean": 0.1523
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0657,
+     "right_max": -0.0657
+    },
+    "foot_inner_m": {
+     "left_min": 0.0127,
+     "right_max": -0.0127
+    },
+    "hand_inner_m": {
+     "left_min": 0.0868,
+     "right_max": -0.0868
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.174,
+     "right_max": 0.5529
+    },
+    "leg_gap_min_m": 0.0027,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -9.0,
+      9.0
+     ],
+     "pelvis_sway_cm": [
+      -1.02,
+      1.02
+     ],
+     "pelvis_z_cm": [
+      84.15,
+      90.34
+     ],
+     "trunk_lean_deg": [
+      9.0,
+      9.0
+     ],
+     "hip_flex_deg": [
+      -37.79,
+      79.76
+     ],
+     "knee_flex_deg": [
+      8.88,
+      124.17
+     ],
+     "shoulder_flex_deg": [
+      -39.9,
+      25.75
+     ],
+     "shoulder_abd_deg": [
+      7.97,
+      15.97
+     ],
+     "elbow_flex_deg": [
+      87.26,
+      95.07
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0068,
+      "step_width_m": 0.1852,
+      "hand_inner_min_m": 0.126
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0096,
+      "step_width_m": 0.2511,
+      "hand_inner_min_m": 0.2044
+     }
+    }
+   },
+   "sprint": {
+    "stride_m": 3.4461,
+    "phases": 16,
+    "cycle_contact_slide_cm": 1.91,
+    "step_width_m": {
+     "mean": 0.1453
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0613,
+     "right_max": -0.0613
+    },
+    "foot_inner_m": {
+     "left_min": 0.01,
+     "right_max": -0.01
+    },
+    "hand_inner_m": {
+     "left_min": 0.0795,
+     "right_max": -0.0795
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1287,
+     "right_max": 0.5807
+    },
+    "leg_gap_min_m": -0.0026,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -11.0,
+      11.0
+     ],
+     "pelvis_sway_cm": [
+      -0.82,
+      0.82
+     ],
+     "pelvis_z_cm": [
+      84.39,
+      93.11
+     ],
+     "trunk_lean_deg": [
+      14.0,
+      14.0
+     ],
+     "hip_flex_deg": [
+      -43.94,
+      106.39
+     ],
+     "knee_flex_deg": [
+      8.88,
+      147.0
+     ],
+     "shoulder_flex_deg": [
+      -52.08,
+      45.2
+     ],
+     "shoulder_abd_deg": [
+      4.44,
+      18.36
+     ],
+     "elbow_flex_deg": [
+      91.17,
+      98.95
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0071,
+      "step_width_m": 0.1782,
+      "hand_inner_min_m": 0.119
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0151,
+      "step_width_m": 0.2441,
+      "hand_inner_min_m": 0.1981
+     }
+    }
+   },
+   "sneak": {
+    "stride_m": 0.8229,
+    "phases": 24,
+    "cycle_contact_slide_cm": 0.46,
+    "step_width_m": {
+     "mean": 0.1813
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0747,
+     "right_max": -0.0747
+    },
+    "foot_inner_m": {
+     "left_min": 0.0201,
+     "right_max": -0.0201
+    },
+    "hand_inner_m": {
+     "left_min": 0.1827,
+     "right_max": -0.1827
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.6139,
+     "right_max": 0.6936
+    },
+    "leg_gap_min_m": 0.0098,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -1.68,
+      1.68
+     ],
+     "pelvis_sway_cm": [
+      -1.65,
+      1.65
+     ],
+     "pelvis_z_cm": [
+      74.48,
+      75.34
+     ],
+     "trunk_lean_deg": [
+      27.0,
+      27.0
+     ],
+     "hip_flex_deg": [
+      18.02,
+      59.42
+     ],
+     "knee_flex_deg": [
+      67.26,
+      91.26
+     ],
+     "shoulder_flex_deg": [
+      9.58,
+      20.4
+     ],
+     "shoulder_abd_deg": [
+      14.39,
+      14.48
+     ],
+     "elbow_flex_deg": [
+      61.56,
+      71.32
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0109,
+      "step_width_m": 0.2142,
+      "hand_inner_min_m": 0.2232
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0129,
+      "step_width_m": 0.2801,
+      "hand_inner_min_m": 0.3042
+     }
+    }
+   },
+   "crawl": {
+    "stride_m": 0.5658,
+    "phases": 20,
+    "cycle_contact_slide_cm": 1.02,
+    "step_width_m": {
+     "mean": 0.2172
+    },
+    "foot_lateral_m": {
+     "left_min": 0.1086,
+     "right_max": -0.1086
+    },
+    "foot_inner_m": {
+     "left_min": 0.0632,
+     "right_max": -0.0632
+    },
+    "hand_inner_m": {
+     "left_min": 0.0736,
+     "right_max": -0.0736
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.2774,
+     "right_max": 0.7535
+    },
+    "leg_gap_min_m": 0.0142,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -0.0,
+      -0.0
+     ],
+     "pelvis_sway_cm": [
+      0.0,
+      0.0
+     ],
+     "pelvis_z_cm": [
+      45.01,
+      51.15
+     ],
+     "trunk_lean_deg": [
+      70.89,
+      80.24
+     ],
+     "hip_flex_deg": [
+      -31.97,
+      26.15
+     ],
+     "knee_flex_deg": [
+      53.34,
+      114.14
+     ],
+     "shoulder_flex_deg": [
+      -29.51,
+      18.13
+     ],
+     "shoulder_abd_deg": [
+      4.29,
+      11.99
+     ],
+     "elbow_flex_deg": [
+      19.88,
+      47.97
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.013,
+      "step_width_m": 0.2172,
+      "hand_inner_min_m": 0.0736
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0106,
+      "step_width_m": 0.2172,
+      "hand_inner_min_m": 0.0736
+     }
+    }
+   },
+   "limp": {
+    "stride_m": 0.9772,
+    "phases": 24,
+    "cycle_contact_slide_cm": 1.41,
+    "step_width_m": {
+     "mean": 0.1904
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0685,
+     "right_max": -0.0562
+    },
+    "foot_inner_m": {
+     "left_min": 0.0139,
+     "right_max": -0.0016
+    },
+    "hand_inner_m": {
+     "left_min": 0.121,
+     "right_max": -0.1548
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0169,
+     "right_max": 0.3254
+    },
+    "leg_gap_min_m": 0.0084,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.25,
+      3.25
+     ],
+     "pelvis_sway_cm": [
+      -3.49,
+      2.26
+     ],
+     "pelvis_z_cm": [
+      90.04,
+      92.61
+     ],
+     "trunk_lean_deg": [
+      3.5,
+      3.5
+     ],
+     "hip_flex_deg": [
+      -4.59,
+      37.25
+     ],
+     "knee_flex_deg": [
+      8.88,
+      58.96
+     ],
+     "shoulder_flex_deg": [
+      -20.44,
+      10.47
+     ],
+     "shoulder_abd_deg": [
+      8.74,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.014,
+      "step_width_m": 0.2233,
+      "hand_inner_min_m": 0.1628
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0215,
+      "step_width_m": 0.2891,
+      "hand_inner_min_m": 0.2464
+     }
+    }
+   }
+  },
+  "fo": {
+   "walk_slow": {
+    "stride_m": 1.0365,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.45,
+    "step_width_m": {
+     "mean": 0.1633
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0643,
+     "right_max": -0.0643
+    },
+    "foot_inner_m": {
+     "left_min": 0.0122,
+     "right_max": -0.0122
+    },
+    "hand_inner_m": {
+     "left_min": 0.124,
+     "right_max": -0.124
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0757,
+     "right_max": 0.3252
+    },
+    "leg_gap_min_m": 0.0106,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.85,
+      3.85
+     ],
+     "pelvis_sway_cm": [
+      -1.98,
+      1.98
+     ],
+     "pelvis_z_cm": [
+      80.08,
+      83.43
+     ],
+     "trunk_lean_deg": [
+      3.9,
+      3.9
+     ],
+     "hip_flex_deg": [
+      -4.62,
+      35.71
+     ],
+     "knee_flex_deg": [
+      8.88,
+      55.64
+     ],
+     "shoulder_flex_deg": [
+      -19.58,
+      9.61
+     ],
+     "shoulder_abd_deg": [
+      8.6,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0092,
+      "step_width_m": 0.1921,
+      "hand_inner_min_m": 0.159
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0062,
+      "step_width_m": 0.2497,
+      "hand_inner_min_m": 0.2291
+     }
+    }
+   },
+   "walk_brisk": {
+    "stride_m": 1.2438,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.54,
+    "step_width_m": {
+     "mean": 0.1633
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0643,
+     "right_max": -0.0643
+    },
+    "foot_inner_m": {
+     "left_min": 0.0122,
+     "right_max": -0.0122
+    },
+    "hand_inner_m": {
+     "left_min": 0.1206,
+     "right_max": -0.1206
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0922,
+     "right_max": 0.3449
+    },
+    "leg_gap_min_m": 0.0099,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -4.54,
+      4.54
+     ],
+     "pelvis_sway_cm": [
+      -1.98,
+      1.98
+     ],
+     "pelvis_z_cm": [
+      77.79,
+      83.43
+     ],
+     "trunk_lean_deg": [
+      4.36,
+      4.36
+     ],
+     "hip_flex_deg": [
+      -17.73,
+      37.32
+     ],
+     "knee_flex_deg": [
+      8.88,
+      55.74
+     ],
+     "shoulder_flex_deg": [
+      -21.48,
+      11.52
+     ],
+     "shoulder_abd_deg": [
+      8.42,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0078,
+      "step_width_m": 0.1921,
+      "hand_inner_min_m": 0.1555
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0035,
+      "step_width_m": 0.2497,
+      "hand_inner_min_m": 0.2255
+     }
+    }
+   },
+   "walk_stroll": {
+    "stride_m": 0.8112,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.36,
+    "step_width_m": {
+     "mean": 0.1633
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0643,
+     "right_max": -0.0643
+    },
+    "foot_inner_m": {
+     "left_min": 0.0122,
+     "right_max": -0.0122
+    },
+    "hand_inner_m": {
+     "left_min": 0.1275,
+     "right_max": -0.1275
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0576,
+     "right_max": 0.3033
+    },
+    "leg_gap_min_m": 0.0123,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.1,
+      3.1
+     ],
+     "pelvis_sway_cm": [
+      -1.98,
+      1.98
+     ],
+     "pelvis_z_cm": [
+      81.93,
+      83.43
+     ],
+     "trunk_lean_deg": [
+      3.4,
+      3.4
+     ],
+     "hip_flex_deg": [
+      -1.99,
+      33.64
+     ],
+     "knee_flex_deg": [
+      8.88,
+      56.3
+     ],
+     "shoulder_flex_deg": [
+      -17.52,
+      7.54
+     ],
+     "shoulder_abd_deg": [
+      8.75,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.012,
+      "step_width_m": 0.1922,
+      "hand_inner_min_m": 0.1626
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0094,
+      "step_width_m": 0.2497,
+      "hand_inner_min_m": 0.2327
+     }
+    }
+   },
+   "walk_fast": {
+    "stride_m": 1.4601,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.64,
+    "step_width_m": {
+     "mean": 0.1633
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0643,
+     "right_max": -0.0643
+    },
+    "foot_inner_m": {
+     "left_min": 0.0122,
+     "right_max": -0.0122
+    },
+    "hand_inner_m": {
+     "left_min": 0.1167,
+     "right_max": -0.1167
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.1093,
+     "right_max": 0.3652
+    },
+    "leg_gap_min_m": 0.0097,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -5.26,
+      5.26
+     ],
+     "pelvis_sway_cm": [
+      -1.98,
+      1.98
+     ],
+     "pelvis_z_cm": [
+      74.78,
+      83.43
+     ],
+     "trunk_lean_deg": [
+      4.84,
+      4.84
+     ],
+     "hip_flex_deg": [
+      -30.76,
+      38.66
+     ],
+     "knee_flex_deg": [
+      8.88,
+      55.89
+     ],
+     "shoulder_flex_deg": [
+      -23.45,
+      13.5
+     ],
+     "shoulder_abd_deg": [
+      8.22,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0076,
+      "step_width_m": 0.1921,
+      "hand_inner_min_m": 0.1516
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0032,
+      "step_width_m": 0.2497,
+      "hand_inner_min_m": 0.2214
+     }
+    }
+   },
+   "jog": {
+    "stride_m": 1.6675,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.81,
+    "step_width_m": {
+     "mean": 0.1471
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0635,
+     "right_max": -0.0635
+    },
+    "foot_inner_m": {
+     "left_min": 0.0116,
+     "right_max": -0.0116
+    },
+    "hand_inner_m": {
+     "left_min": 0.0839,
+     "right_max": -0.0839
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1662,
+     "right_max": 0.435
+    },
+    "leg_gap_min_m": 0.0082,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -7.0,
+      7.0
+     ],
+     "pelvis_sway_cm": [
+      -1.08,
+      1.08
+     ],
+     "pelvis_z_cm": [
+      78.99,
+      82.42
+     ],
+     "trunk_lean_deg": [
+      6.0,
+      6.0
+     ],
+     "hip_flex_deg": [
+      -25.76,
+      58.25
+     ],
+     "knee_flex_deg": [
+      8.88,
+      99.84
+     ],
+     "shoulder_flex_deg": [
+      -31.66,
+      17.82
+     ],
+     "shoulder_abd_deg": [
+      9.47,
+      15.12
+     ],
+     "elbow_flex_deg": [
+      84.33,
+      92.14
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0064,
+      "step_width_m": 0.1759,
+      "hand_inner_min_m": 0.1173
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0028,
+      "step_width_m": 0.2336,
+      "hand_inner_min_m": 0.1839
+     }
+    }
+   },
+   "run": {
+    "stride_m": 2.4336,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.25,
+    "step_width_m": {
+     "mean": 0.1418
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0617,
+     "right_max": -0.0617
+    },
+    "foot_inner_m": {
+     "left_min": 0.0108,
+     "right_max": -0.0108
+    },
+    "hand_inner_m": {
+     "left_min": 0.0739,
+     "right_max": -0.0739
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1383,
+     "right_max": 0.4657
+    },
+    "leg_gap_min_m": 0.0071,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -9.0,
+      9.0
+     ],
+     "pelvis_sway_cm": [
+      -0.89,
+      0.89
+     ],
+     "pelvis_z_cm": [
+      76.3,
+      81.45
+     ],
+     "trunk_lean_deg": [
+      9.0,
+      9.0
+     ],
+     "hip_flex_deg": [
+      -37.06,
+      79.04
+     ],
+     "knee_flex_deg": [
+      8.88,
+      123.8
+     ],
+     "shoulder_flex_deg": [
+      -39.9,
+      25.75
+     ],
+     "shoulder_abd_deg": [
+      7.97,
+      15.97
+     ],
+     "elbow_flex_deg": [
+      87.26,
+      95.07
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0072,
+      "step_width_m": 0.1706,
+      "hand_inner_min_m": 0.1071
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0047,
+      "step_width_m": 0.2283,
+      "hand_inner_min_m": 0.1735
+     }
+    }
+   },
+   "sprint": {
+    "stride_m": 3.0194,
+    "phases": 16,
+    "cycle_contact_slide_cm": 1.97,
+    "step_width_m": {
+     "mean": 0.1355
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0574,
+     "right_max": -0.0574
+    },
+    "foot_inner_m": {
+     "left_min": 0.0094,
+     "right_max": -0.0094
+    },
+    "hand_inner_m": {
+     "left_min": 0.0666,
+     "right_max": -0.0666
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1033,
+     "right_max": 0.4942
+    },
+    "leg_gap_min_m": 0.0033,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -11.0,
+      11.0
+     ],
+     "pelvis_sway_cm": [
+      -0.72,
+      0.72
+     ],
+     "pelvis_z_cm": [
+      76.6,
+      83.87
+     ],
+     "trunk_lean_deg": [
+      14.0,
+      14.0
+     ],
+     "hip_flex_deg": [
+      -42.1,
+      105.09
+     ],
+     "knee_flex_deg": [
+      8.88,
+      146.74
+     ],
+     "shoulder_flex_deg": [
+      -52.08,
+      45.2
+     ],
+     "shoulder_abd_deg": [
+      4.44,
+      18.36
+     ],
+     "elbow_flex_deg": [
+      91.17,
+      98.95
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0047,
+      "step_width_m": 0.1644,
+      "hand_inner_min_m": 0.1001
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0048,
+      "step_width_m": 0.2221,
+      "hand_inner_min_m": 0.1672
+     }
+    }
+   },
+   "sneak": {
+    "stride_m": 0.7211,
+    "phases": 24,
+    "cycle_contact_slide_cm": 0.5,
+    "step_width_m": {
+     "mean": 0.1683
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0697,
+     "right_max": -0.0697
+    },
+    "foot_inner_m": {
+     "left_min": 0.0176,
+     "right_max": -0.0176
+    },
+    "hand_inner_m": {
+     "left_min": 0.1536,
+     "right_max": -0.1536
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.5257,
+     "right_max": 0.5938
+    },
+    "leg_gap_min_m": 0.012,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -1.68,
+      1.68
+     ],
+     "pelvis_sway_cm": [
+      -1.44,
+      1.44
+     ],
+     "pelvis_z_cm": [
+      67.4,
+      68.16
+     ],
+     "trunk_lean_deg": [
+      27.0,
+      27.0
+     ],
+     "hip_flex_deg": [
+      18.4,
+      58.9
+     ],
+     "knee_flex_deg": [
+      67.34,
+      91.18
+     ],
+     "shoulder_flex_deg": [
+      9.58,
+      20.4
+     ],
+     "shoulder_abd_deg": [
+      14.39,
+      14.48
+     ],
+     "elbow_flex_deg": [
+      61.56,
+      71.32
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0093,
+      "step_width_m": 0.1971,
+      "hand_inner_min_m": 0.1879
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0036,
+      "step_width_m": 0.2548,
+      "hand_inner_min_m": 0.2565
+     }
+    }
+   },
+   "crawl": {
+    "stride_m": 0.4957,
+    "phases": 20,
+    "cycle_contact_slide_cm": 1.0,
+    "step_width_m": {
+     "mean": 0.2036
+    },
+    "foot_lateral_m": {
+     "left_min": 0.1018,
+     "right_max": -0.1018
+    },
+    "foot_inner_m": {
+     "left_min": 0.0607,
+     "right_max": -0.0607
+    },
+    "hand_inner_m": {
+     "left_min": 0.0594,
+     "right_max": -0.0594
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.2638,
+     "right_max": 0.6833
+    },
+    "leg_gap_min_m": 0.0174,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -0.0,
+      -0.0
+     ],
+     "pelvis_sway_cm": [
+      0.0,
+      0.0
+     ],
+     "pelvis_z_cm": [
+      39.82,
+      45.18
+     ],
+     "trunk_lean_deg": [
+      75.35,
+      83.97
+     ],
+     "hip_flex_deg": [
+      -31.62,
+      25.87
+     ],
+     "knee_flex_deg": [
+      54.99,
+      115.2
+     ],
+     "shoulder_flex_deg": [
+      -29.99,
+      19.27
+     ],
+     "shoulder_abd_deg": [
+      4.04,
+      11.57
+     ],
+     "elbow_flex_deg": [
+      19.88,
+      48.74
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.013,
+      "step_width_m": 0.2036,
+      "hand_inner_min_m": 0.0594
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0042,
+      "step_width_m": 0.2036,
+      "hand_inner_min_m": 0.0594
+     }
+    }
+   },
+   "limp": {
+    "stride_m": 0.8563,
+    "phases": 24,
+    "cycle_contact_slide_cm": 1.61,
+    "step_width_m": {
+     "mean": 0.1734
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0643,
+     "right_max": -0.0536
+    },
+    "foot_inner_m": {
+     "left_min": 0.0122,
+     "right_max": -0.0015
+    },
+    "hand_inner_m": {
+     "left_min": 0.0968,
+     "right_max": -0.1298
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0145,
+     "right_max": 0.2688
+    },
+    "leg_gap_min_m": 0.0108,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.25,
+      3.25
+     ],
+     "pelvis_sway_cm": [
+      -3.06,
+      1.98
+     ],
+     "pelvis_z_cm": [
+      80.9,
+      83.44
+     ],
+     "trunk_lean_deg": [
+      3.5,
+      3.5
+     ],
+     "hip_flex_deg": [
+      -4.07,
+      36.45
+     ],
+     "knee_flex_deg": [
+      8.88,
+      58.21
+     ],
+     "shoulder_flex_deg": [
+      -20.44,
+      10.47
+     ],
+     "shoulder_abd_deg": [
+      8.74,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0093,
+      "step_width_m": 0.2022,
+      "hand_inner_min_m": 0.1324
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0063,
+      "step_width_m": 0.2597,
+      "hand_inner_min_m": 0.2032
+     }
+    }
+   }
+  },
+  "mo": {
+   "walk_slow": {
+    "stride_m": 1.1601,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.4,
+    "step_width_m": {
+     "mean": 0.1884
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0736,
+     "right_max": -0.0736
+    },
+    "foot_inner_m": {
+     "left_min": 0.0184,
+     "right_max": -0.0184
+    },
+    "hand_inner_m": {
+     "left_min": 0.1472,
+     "right_max": -0.1472
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0842,
+     "right_max": 0.3566
+    },
+    "leg_gap_min_m": 0.0103,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.85,
+      3.85
+     ],
+     "pelvis_sway_cm": [
+      -2.22,
+      2.22
+     ],
+     "pelvis_z_cm": [
+      89.02,
+      92.59
+     ],
+     "trunk_lean_deg": [
+      3.9,
+      3.9
+     ],
+     "hip_flex_deg": [
+      -5.5,
+      38.21
+     ],
+     "knee_flex_deg": [
+      8.91,
+      57.23
+     ],
+     "shoulder_flex_deg": [
+      -19.58,
+      9.61
+     ],
+     "shoulder_abd_deg": [
+      8.6,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.012,
+      "step_width_m": 0.2205,
+      "hand_inner_min_m": 0.1853
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0091,
+      "step_width_m": 0.285,
+      "hand_inner_min_m": 0.2615
+     }
+    }
+   },
+   "walk_brisk": {
+    "stride_m": 1.3921,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.48,
+    "step_width_m": {
+     "mean": 0.1884
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0736,
+     "right_max": -0.0736
+    },
+    "foot_inner_m": {
+     "left_min": 0.0184,
+     "right_max": -0.0184
+    },
+    "hand_inner_m": {
+     "left_min": 0.1434,
+     "right_max": -0.1434
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.1026,
+     "right_max": 0.3781
+    },
+    "leg_gap_min_m": 0.0097,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -4.54,
+      4.54
+     ],
+     "pelvis_sway_cm": [
+      -2.22,
+      2.22
+     ],
+     "pelvis_z_cm": [
+      86.42,
+      92.59
+     ],
+     "trunk_lean_deg": [
+      4.36,
+      4.36
+     ],
+     "hip_flex_deg": [
+      -18.23,
+      39.76
+     ],
+     "knee_flex_deg": [
+      8.91,
+      57.33
+     ],
+     "shoulder_flex_deg": [
+      -21.48,
+      11.52
+     ],
+     "shoulder_abd_deg": [
+      8.42,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0095,
+      "step_width_m": 0.2205,
+      "hand_inner_min_m": 0.1815
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0081,
+      "step_width_m": 0.285,
+      "hand_inner_min_m": 0.2575
+     }
+    }
+   },
+   "walk_stroll": {
+    "stride_m": 0.9079,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.32,
+    "step_width_m": {
+     "mean": 0.1884
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0736,
+     "right_max": -0.0736
+    },
+    "foot_inner_m": {
+     "left_min": 0.0184,
+     "right_max": -0.0184
+    },
+    "hand_inner_m": {
+     "left_min": 0.1511,
+     "right_max": -0.1511
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0641,
+     "right_max": 0.3327
+    },
+    "leg_gap_min_m": 0.0147,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.1,
+      3.1
+     ],
+     "pelvis_sway_cm": [
+      -2.22,
+      2.22
+     ],
+     "pelvis_z_cm": [
+      91.19,
+      92.59
+     ],
+     "trunk_lean_deg": [
+      3.4,
+      3.4
+     ],
+     "hip_flex_deg": [
+      -1.66,
+      36.2
+     ],
+     "knee_flex_deg": [
+      8.91,
+      57.92
+     ],
+     "shoulder_flex_deg": [
+      -17.52,
+      7.54
+     ],
+     "shoulder_abd_deg": [
+      8.75,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0187,
+      "step_width_m": 0.2205,
+      "hand_inner_min_m": 0.1892
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0169,
+      "step_width_m": 0.285,
+      "hand_inner_min_m": 0.2654
+     }
+    }
+   },
+   "walk_fast": {
+    "stride_m": 1.6342,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.57,
+    "step_width_m": {
+     "mean": 0.1884
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0736,
+     "right_max": -0.0736
+    },
+    "foot_inner_m": {
+     "left_min": 0.0184,
+     "right_max": -0.0184
+    },
+    "hand_inner_m": {
+     "left_min": 0.1392,
+     "right_max": -0.1392
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.1216,
+     "right_max": 0.4002
+    },
+    "leg_gap_min_m": 0.0096,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -5.26,
+      5.26
+     ],
+     "pelvis_sway_cm": [
+      -2.22,
+      2.22
+     ],
+     "pelvis_z_cm": [
+      83.01,
+      92.59
+     ],
+     "trunk_lean_deg": [
+      4.84,
+      4.84
+     ],
+     "hip_flex_deg": [
+      -31.14,
+      41.02
+     ],
+     "knee_flex_deg": [
+      8.91,
+      57.48
+     ],
+     "shoulder_flex_deg": [
+      -23.45,
+      13.5
+     ],
+     "shoulder_abd_deg": [
+      8.22,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0095,
+      "step_width_m": 0.2205,
+      "hand_inner_min_m": 0.1772
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0079,
+      "step_width_m": 0.285,
+      "hand_inner_min_m": 0.2531
+     }
+    }
+   },
+   "jog": {
+    "stride_m": 1.8663,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.74,
+    "step_width_m": {
+     "mean": 0.1671
+    },
+    "foot_lateral_m": {
+     "left_min": 0.072,
+     "right_max": -0.072
+    },
+    "foot_inner_m": {
+     "left_min": 0.0169,
+     "right_max": -0.0169
+    },
+    "hand_inner_m": {
+     "left_min": 0.1029,
+     "right_max": -0.1029
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1821,
+     "right_max": 0.4763
+    },
+    "leg_gap_min_m": 0.0073,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -7.0,
+      7.0
+     ],
+     "pelvis_sway_cm": [
+      -1.21,
+      1.21
+     ],
+     "pelvis_z_cm": [
+      87.64,
+      91.64
+     ],
+     "trunk_lean_deg": [
+      6.0,
+      6.0
+     ],
+     "hip_flex_deg": [
+      -26.0,
+      61.64
+     ],
+     "knee_flex_deg": [
+      8.91,
+      100.67
+     ],
+     "shoulder_flex_deg": [
+      -31.66,
+      17.82
+     ],
+     "shoulder_abd_deg": [
+      9.47,
+      15.12
+     ],
+     "elbow_flex_deg": [
+      84.33,
+      92.14
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0085,
+      "step_width_m": 0.1994,
+      "hand_inner_min_m": 0.1392
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0073,
+      "step_width_m": 0.2639,
+      "hand_inner_min_m": 0.2118
+     }
+    }
+   },
+   "run": {
+    "stride_m": 2.7237,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.19,
+    "step_width_m": {
+     "mean": 0.1604
+    },
+    "foot_lateral_m": {
+     "left_min": 0.07,
+     "right_max": -0.07
+    },
+    "foot_inner_m": {
+     "left_min": 0.0163,
+     "right_max": -0.0163
+    },
+    "hand_inner_m": {
+     "left_min": 0.092,
+     "right_max": -0.092
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1503,
+     "right_max": 0.5086
+    },
+    "leg_gap_min_m": 0.0058,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -9.0,
+      9.0
+     ],
+     "pelvis_sway_cm": [
+      -1.0,
+      1.0
+     ],
+     "pelvis_z_cm": [
+      84.55,
+      90.37
+     ],
+     "trunk_lean_deg": [
+      9.0,
+      9.0
+     ],
+     "hip_flex_deg": [
+      -37.48,
+      83.74
+     ],
+     "knee_flex_deg": [
+      8.91,
+      124.93
+     ],
+     "shoulder_flex_deg": [
+      -39.9,
+      25.75
+     ],
+     "shoulder_abd_deg": [
+      7.97,
+      15.97
+     ],
+     "elbow_flex_deg": [
+      87.26,
+      95.07
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0073,
+      "step_width_m": 0.1927,
+      "hand_inner_min_m": 0.1282
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0072,
+      "step_width_m": 0.2572,
+      "hand_inner_min_m": 0.2005
+     }
+    }
+   },
+   "sprint": {
+    "stride_m": 3.3795,
+    "phases": 16,
+    "cycle_contact_slide_cm": 1.88,
+    "step_width_m": {
+     "mean": 0.1534
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0658,
+     "right_max": -0.0658
+    },
+    "foot_inner_m": {
+     "left_min": 0.0131,
+     "right_max": -0.0131
+    },
+    "hand_inner_m": {
+     "left_min": 0.0844,
+     "right_max": -0.0844
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.11,
+     "right_max": 0.5371
+    },
+    "leg_gap_min_m": 0.0019,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -11.0,
+      11.0
+     ],
+     "pelvis_sway_cm": [
+      -0.81,
+      0.81
+     ],
+     "pelvis_z_cm": [
+      84.79,
+      93.08
+     ],
+     "trunk_lean_deg": [
+      14.0,
+      14.0
+     ],
+     "hip_flex_deg": [
+      -42.7,
+      112.51
+     ],
+     "knee_flex_deg": [
+      8.91,
+      148.36
+     ],
+     "shoulder_flex_deg": [
+      -52.08,
+      45.2
+     ],
+     "shoulder_abd_deg": [
+      4.44,
+      18.36
+     ],
+     "elbow_flex_deg": [
+      91.17,
+      98.95
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0072,
+      "step_width_m": 0.1857,
+      "hand_inner_min_m": 0.1209
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0087,
+      "step_width_m": 0.2502,
+      "hand_inner_min_m": 0.1939
+     }
+    }
+   },
+   "sneak": {
+    "stride_m": 0.807,
+    "phases": 24,
+    "cycle_contact_slide_cm": 0.45,
+    "step_width_m": {
+     "mean": 0.1916
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0796,
+     "right_max": -0.0796
+    },
+    "foot_inner_m": {
+     "left_min": 0.0244,
+     "right_max": -0.0244
+    },
+    "hand_inner_m": {
+     "left_min": 0.1796,
+     "right_max": -0.1796
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.5665,
+     "right_max": 0.6413
+    },
+    "leg_gap_min_m": 0.0115,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -1.68,
+      1.68
+     ],
+     "pelvis_sway_cm": [
+      -1.61,
+      1.61
+     ],
+     "pelvis_z_cm": [
+      74.99,
+      75.83
+     ],
+     "trunk_lean_deg": [
+      27.0,
+      27.0
+     ],
+     "hip_flex_deg": [
+      20.97,
+      61.65
+     ],
+     "knee_flex_deg": [
+      66.94,
+      91.38
+     ],
+     "shoulder_flex_deg": [
+      9.58,
+      20.4
+     ],
+     "shoulder_abd_deg": [
+      14.39,
+      14.48
+     ],
+     "elbow_flex_deg": [
+      61.56,
+      71.32
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0105,
+      "step_width_m": 0.2239,
+      "hand_inner_min_m": 0.2169
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0082,
+      "step_width_m": 0.2885,
+      "hand_inner_min_m": 0.2915
+     }
+    }
+   },
+   "crawl": {
+    "stride_m": 0.5548,
+    "phases": 20,
+    "cycle_contact_slide_cm": 1.0,
+    "step_width_m": {
+     "mean": 0.231
+    },
+    "foot_lateral_m": {
+     "left_min": 0.1155,
+     "right_max": -0.1155
+    },
+    "foot_inner_m": {
+     "left_min": 0.0689,
+     "right_max": -0.0689
+    },
+    "hand_inner_m": {
+     "left_min": 0.077,
+     "right_max": -0.077
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.2651,
+     "right_max": 0.7289
+    },
+    "leg_gap_min_m": 0.0167,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -0.0,
+      -0.0
+     ],
+     "pelvis_sway_cm": [
+      0.0,
+      0.0
+     ],
+     "pelvis_z_cm": [
+      41.51,
+      47.76
+     ],
+     "trunk_lean_deg": [
+      71.31,
+      81.16
+     ],
+     "hip_flex_deg": [
+      -34.23,
+      27.91
+     ],
+     "knee_flex_deg": [
+      51.17,
+      115.84
+     ],
+     "shoulder_flex_deg": [
+      -30.2,
+      19.98
+     ],
+     "shoulder_abd_deg": [
+      4.09,
+      11.88
+     ],
+     "elbow_flex_deg": [
+      19.87,
+      49.25
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0144,
+      "step_width_m": 0.231,
+      "hand_inner_min_m": 0.077
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0096,
+      "step_width_m": 0.231,
+      "hand_inner_min_m": 0.0768
+     }
+    }
+   },
+   "limp": {
+    "stride_m": 0.9584,
+    "phases": 24,
+    "cycle_contact_slide_cm": 1.39,
+    "step_width_m": {
+     "mean": 0.1994
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0736,
+     "right_max": -0.0615
+    },
+    "foot_inner_m": {
+     "left_min": 0.0184,
+     "right_max": -0.0064
+    },
+    "hand_inner_m": {
+     "left_min": 0.12,
+     "right_max": -0.1536
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0171,
+     "right_max": 0.2951
+    },
+    "leg_gap_min_m": 0.0123,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.25,
+      3.25
+     ],
+     "pelvis_sway_cm": [
+      -3.42,
+      2.22
+     ],
+     "pelvis_z_cm": [
+      89.95,
+      92.59
+     ],
+     "trunk_lean_deg": [
+      3.5,
+      3.5
+     ],
+     "hip_flex_deg": [
+      -3.55,
+      38.13
+     ],
+     "knee_flex_deg": [
+      8.91,
+      58.82
+     ],
+     "shoulder_flex_deg": [
+      -20.44,
+      10.47
+     ],
+     "shoulder_abd_deg": [
+      8.74,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    },
+    "morph": {
+     "w1": {
+      "leg_gap_min_m": 0.0153,
+      "step_width_m": 0.2315,
+      "hand_inner_min_m": 0.1585
+     },
+     "w3": {
+      "leg_gap_min_m": 0.0139,
+      "step_width_m": 0.296,
+      "hand_inner_min_m": 0.2355
+     }
+    }
+   }
+  },
+  "fc": {
+   "walk_slow": {
+    "stride_m": 0.8297,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.63,
+    "step_width_m": {
+     "mean": 0.1265
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0477,
+     "right_max": -0.0477
+    },
+    "foot_inner_m": {
+     "left_min": 0.0082,
+     "right_max": -0.0082
+    },
+    "hand_inner_m": {
+     "left_min": 0.0929,
+     "right_max": -0.0929
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.065,
+     "right_max": 0.266
+    },
+    "leg_gap_min_m": 0.0158,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.85,
+      3.85
+     ],
+     "pelvis_sway_cm": [
+      -1.59,
+      1.59
+     ],
+     "pelvis_z_cm": [
+      65.45,
+      68.05
+     ],
+     "trunk_lean_deg": [
+      3.9,
+      3.9
+     ],
+     "hip_flex_deg": [
+      -5.93,
+      35.31
+     ],
+     "knee_flex_deg": [
+      8.88,
+      55.65
+     ],
+     "shoulder_flex_deg": [
+      -19.58,
+      9.61
+     ],
+     "shoulder_abd_deg": [
+      8.6,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   },
+   "walk_brisk": {
+    "stride_m": 0.9956,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.75,
+    "step_width_m": {
+     "mean": 0.1265
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0477,
+     "right_max": -0.0477
+    },
+    "foot_inner_m": {
+     "left_min": 0.0082,
+     "right_max": -0.0082
+    },
+    "hand_inner_m": {
+     "left_min": 0.0901,
+     "right_max": -0.0901
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0789,
+     "right_max": 0.2818
+    },
+    "leg_gap_min_m": 0.0155,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -4.54,
+      4.54
+     ],
+     "pelvis_sway_cm": [
+      -1.59,
+      1.59
+     ],
+     "pelvis_z_cm": [
+      63.59,
+      68.05
+     ],
+     "trunk_lean_deg": [
+      4.36,
+      4.36
+     ],
+     "hip_flex_deg": [
+      -18.13,
+      36.96
+     ],
+     "knee_flex_deg": [
+      8.88,
+      55.78
+     ],
+     "shoulder_flex_deg": [
+      -21.48,
+      11.52
+     ],
+     "shoulder_abd_deg": [
+      8.42,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   },
+   "walk_stroll": {
+    "stride_m": 0.6493,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.49,
+    "step_width_m": {
+     "mean": 0.1265
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0477,
+     "right_max": -0.0477
+    },
+    "foot_inner_m": {
+     "left_min": 0.0082,
+     "right_max": -0.0082
+    },
+    "hand_inner_m": {
+     "left_min": 0.0958,
+     "right_max": -0.0958
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0497,
+     "right_max": 0.2485
+    },
+    "leg_gap_min_m": 0.0174,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.1,
+      3.1
+     ],
+     "pelvis_sway_cm": [
+      -1.59,
+      1.59
+     ],
+     "pelvis_z_cm": [
+      66.88,
+      68.05
+     ],
+     "trunk_lean_deg": [
+      3.4,
+      3.4
+     ],
+     "hip_flex_deg": [
+      -2.11,
+      33.24
+     ],
+     "knee_flex_deg": [
+      8.88,
+      56.12
+     ],
+     "shoulder_flex_deg": [
+      -17.52,
+      7.54
+     ],
+     "shoulder_abd_deg": [
+      8.75,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   },
+   "walk_fast": {
+    "stride_m": 1.1687,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.88,
+    "step_width_m": {
+     "mean": 0.1265
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0477,
+     "right_max": -0.0477
+    },
+    "foot_inner_m": {
+     "left_min": 0.0082,
+     "right_max": -0.0082
+    },
+    "hand_inner_m": {
+     "left_min": 0.0869,
+     "right_max": -0.0869
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0933,
+     "right_max": 0.2981
+    },
+    "leg_gap_min_m": 0.0155,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -5.26,
+      5.26
+     ],
+     "pelvis_sway_cm": [
+      -1.59,
+      1.59
+     ],
+     "pelvis_z_cm": [
+      61.16,
+      68.05
+     ],
+     "trunk_lean_deg": [
+      4.84,
+      4.84
+     ],
+     "hip_flex_deg": [
+      -31.49,
+      38.35
+     ],
+     "knee_flex_deg": [
+      8.88,
+      55.93
+     ],
+     "shoulder_flex_deg": [
+      -23.45,
+      13.5
+     ],
+     "shoulder_abd_deg": [
+      8.22,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   },
+   "jog": {
+    "stride_m": 1.3347,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.58,
+    "step_width_m": {
+     "mean": 0.1108
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0474,
+     "right_max": -0.0474
+    },
+    "foot_inner_m": {
+     "left_min": 0.0081,
+     "right_max": -0.0081
+    },
+    "hand_inner_m": {
+     "left_min": 0.0596,
+     "right_max": -0.0596
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1353,
+     "right_max": 0.3549
+    },
+    "leg_gap_min_m": 0.0134,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -7.0,
+      7.0
+     ],
+     "pelvis_sway_cm": [
+      -0.86,
+      0.86
+     ],
+     "pelvis_z_cm": [
+      64.48,
+      66.92
+     ],
+     "trunk_lean_deg": [
+      6.0,
+      6.0
+     ],
+     "hip_flex_deg": [
+      -26.38,
+      57.01
+     ],
+     "knee_flex_deg": [
+      8.88,
+      99.58
+     ],
+     "shoulder_flex_deg": [
+      -31.66,
+      17.82
+     ],
+     "shoulder_abd_deg": [
+      9.47,
+      15.12
+     ],
+     "elbow_flex_deg": [
+      84.33,
+      92.14
+     ]
+    }
+   },
+   "run": {
+    "stride_m": 1.9479,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.28,
+    "step_width_m": {
+     "mean": 0.1069
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0465,
+     "right_max": -0.0465
+    },
+    "foot_inner_m": {
+     "left_min": 0.0074,
+     "right_max": -0.0074
+    },
+    "hand_inner_m": {
+     "left_min": 0.0514,
+     "right_max": -0.0514
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1102,
+     "right_max": 0.3774
+    },
+    "leg_gap_min_m": 0.0121,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -9.0,
+      9.0
+     ],
+     "pelvis_sway_cm": [
+      -0.71,
+      0.71
+     ],
+     "pelvis_z_cm": [
+      61.73,
+      66.47
+     ],
+     "trunk_lean_deg": [
+      9.0,
+      9.0
+     ],
+     "hip_flex_deg": [
+      -37.86,
+      78.38
+     ],
+     "knee_flex_deg": [
+      8.88,
+      123.69
+     ],
+     "shoulder_flex_deg": [
+      -39.9,
+      25.75
+     ],
+     "shoulder_abd_deg": [
+      7.97,
+      15.97
+     ],
+     "elbow_flex_deg": [
+      87.26,
+      95.07
+     ]
+    }
+   },
+   "sprint": {
+    "stride_m": 2.4168,
+    "phases": 16,
+    "cycle_contact_slide_cm": 1.48,
+    "step_width_m": {
+     "mean": 0.1023
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0439,
+     "right_max": -0.0439
+    },
+    "foot_inner_m": {
+     "left_min": 0.0051,
+     "right_max": -0.0051
+    },
+    "hand_inner_m": {
+     "left_min": 0.0456,
+     "right_max": -0.0456
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.0776,
+     "right_max": 0.3973
+    },
+    "leg_gap_min_m": 0.009,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -11.0,
+      11.0
+     ],
+     "pelvis_sway_cm": [
+      -0.58,
+      0.58
+     ],
+     "pelvis_z_cm": [
+      61.81,
+      68.22
+     ],
+     "trunk_lean_deg": [
+      14.0,
+      14.0
+     ],
+     "hip_flex_deg": [
+      -45.75,
+      103.25
+     ],
+     "knee_flex_deg": [
+      8.88,
+      146.33
+     ],
+     "shoulder_flex_deg": [
+      -52.08,
+      45.2
+     ],
+     "shoulder_abd_deg": [
+      4.44,
+      18.36
+     ],
+     "elbow_flex_deg": [
+      91.17,
+      98.95
+     ]
+    }
+   },
+   "sneak": {
+    "stride_m": 0.5772,
+    "phases": 24,
+    "cycle_contact_slide_cm": 0.7,
+    "step_width_m": {
+     "mean": 0.1266
+    },
+    "foot_lateral_m": {
+     "left_min": 0.052,
+     "right_max": -0.052
+    },
+    "foot_inner_m": {
+     "left_min": 0.0125,
+     "right_max": -0.0125
+    },
+    "hand_inner_m": {
+     "left_min": 0.1176,
+     "right_max": -0.1176
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.416,
+     "right_max": 0.4716
+    },
+    "leg_gap_min_m": 0.0191,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -1.68,
+      1.68
+     ],
+     "pelvis_sway_cm": [
+      -1.15,
+      1.15
+     ],
+     "pelvis_z_cm": [
+      55.25,
+      55.86
+     ],
+     "trunk_lean_deg": [
+      27.0,
+      27.0
+     ],
+     "hip_flex_deg": [
+      16.75,
+      57.9
+     ],
+     "knee_flex_deg": [
+      67.33,
+      90.93
+     ],
+     "shoulder_flex_deg": [
+      9.58,
+      20.4
+     ],
+     "shoulder_abd_deg": [
+      14.39,
+      14.48
+     ],
+     "elbow_flex_deg": [
+      61.56,
+      71.32
+     ]
+    }
+   },
+   "crawl": {
+    "stride_m": 0.3968,
+    "phases": 20,
+    "cycle_contact_slide_cm": 1.07,
+    "step_width_m": {
+     "mean": 0.1587
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0793,
+     "right_max": -0.0793
+    },
+    "foot_inner_m": {
+     "left_min": 0.0428,
+     "right_max": -0.0428
+    },
+    "hand_inner_m": {
+     "left_min": 0.0407,
+     "right_max": -0.0407
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1793,
+     "right_max": 0.5118
+    },
+    "leg_gap_min_m": 0.0242,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -0.0,
+      -0.0
+     ],
+     "pelvis_sway_cm": [
+      0.0,
+      0.0
+     ],
+     "pelvis_z_cm": [
+      32.7,
+      36.93
+     ],
+     "trunk_lean_deg": [
+      72.05,
+      81.59
+     ],
+     "hip_flex_deg": [
+      -30.74,
+      25.18
+     ],
+     "knee_flex_deg": [
+      54.9,
+      113.6
+     ],
+     "shoulder_flex_deg": [
+      -28.98,
+      18.19
+     ],
+     "shoulder_abd_deg": [
+      4.19,
+      11.55
+     ],
+     "elbow_flex_deg": [
+      19.87,
+      47.86
+     ]
+    }
+   },
+   "limp": {
+    "stride_m": 0.6854,
+    "phases": 24,
+    "cycle_contact_slide_cm": 2.16,
+    "step_width_m": {
+     "mean": 0.1343
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0477,
+     "right_max": -0.0391
+    },
+    "foot_inner_m": {
+     "left_min": 0.0082,
+     "right_max": 0.0004
+    },
+    "hand_inner_m": {
+     "left_min": 0.0753,
+     "right_max": -0.0977
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0139,
+     "right_max": 0.2197
+    },
+    "leg_gap_min_m": 0.0158,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.25,
+      3.25
+     ],
+     "pelvis_sway_cm": [
+      -2.45,
+      1.59
+     ],
+     "pelvis_z_cm": [
+      66.11,
+      68.06
+     ],
+     "trunk_lean_deg": [
+      3.5,
+      3.5
+     ],
+     "hip_flex_deg": [
+      -6.15,
+      36.08
+     ],
+     "knee_flex_deg": [
+      8.88,
+      58.05
+     ],
+     "shoulder_flex_deg": [
+      -20.44,
+      10.47
+     ],
+     "shoulder_abd_deg": [
+      8.74,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   }
+  },
+  "mc": {
+   "walk_slow": {
+    "stride_m": 0.9107,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.58,
+    "step_width_m": {
+     "mean": 0.1386
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0529,
+     "right_max": -0.0529
+    },
+    "foot_inner_m": {
+     "left_min": 0.01,
+     "right_max": -0.01
+    },
+    "hand_inner_m": {
+     "left_min": 0.1162,
+     "right_max": -0.1162
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0652,
+     "right_max": 0.2848
+    },
+    "leg_gap_min_m": 0.0095,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.85,
+      3.85
+     ],
+     "pelvis_sway_cm": [
+      -1.74,
+      1.74
+     ],
+     "pelvis_z_cm": [
+      67.68,
+      70.34
+     ],
+     "trunk_lean_deg": [
+      3.9,
+      3.9
+     ],
+     "hip_flex_deg": [
+      -4.09,
+      37.43
+     ],
+     "knee_flex_deg": [
+      8.89,
+      57.03
+     ],
+     "shoulder_flex_deg": [
+      -19.58,
+      9.61
+     ],
+     "shoulder_abd_deg": [
+      8.6,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   },
+   "walk_brisk": {
+    "stride_m": 1.0929,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.7,
+    "step_width_m": {
+     "mean": 0.1386
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0529,
+     "right_max": -0.0529
+    },
+    "foot_inner_m": {
+     "left_min": 0.01,
+     "right_max": -0.01
+    },
+    "hand_inner_m": {
+     "left_min": 0.1132,
+     "right_max": -0.1132
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0798,
+     "right_max": 0.3018
+    },
+    "leg_gap_min_m": 0.0055,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -4.54,
+      4.54
+     ],
+     "pelvis_sway_cm": [
+      -1.74,
+      1.74
+     ],
+     "pelvis_z_cm": [
+      65.63,
+      70.34
+     ],
+     "trunk_lean_deg": [
+      4.36,
+      4.36
+     ],
+     "hip_flex_deg": [
+      -17.34,
+      39.04
+     ],
+     "knee_flex_deg": [
+      8.89,
+      57.16
+     ],
+     "shoulder_flex_deg": [
+      -21.48,
+      11.52
+     ],
+     "shoulder_abd_deg": [
+      8.42,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   },
+   "walk_stroll": {
+    "stride_m": 0.7127,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.45,
+    "step_width_m": {
+     "mean": 0.1386
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0529,
+     "right_max": -0.0529
+    },
+    "foot_inner_m": {
+     "left_min": 0.01,
+     "right_max": -0.01
+    },
+    "hand_inner_m": {
+     "left_min": 0.1193,
+     "right_max": -0.1193
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0493,
+     "right_max": 0.266
+    },
+    "leg_gap_min_m": 0.0115,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.1,
+      3.1
+     ],
+     "pelvis_sway_cm": [
+      -1.74,
+      1.74
+     ],
+     "pelvis_z_cm": [
+      68.78,
+      70.34
+     ],
+     "trunk_lean_deg": [
+      3.4,
+      3.4
+     ],
+     "hip_flex_deg": [
+      -0.32,
+      35.94
+     ],
+     "knee_flex_deg": [
+      8.89,
+      57.59
+     ],
+     "shoulder_flex_deg": [
+      -17.52,
+      7.54
+     ],
+     "shoulder_abd_deg": [
+      8.75,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   },
+   "walk_fast": {
+    "stride_m": 1.2829,
+    "phases": 32,
+    "cycle_contact_slide_cm": 0.82,
+    "step_width_m": {
+     "mean": 0.1386
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0529,
+     "right_max": -0.0529
+    },
+    "foot_inner_m": {
+     "left_min": 0.01,
+     "right_max": -0.01
+    },
+    "hand_inner_m": {
+     "left_min": 0.1098,
+     "right_max": -0.1098
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0948,
+     "right_max": 0.3193
+    },
+    "leg_gap_min_m": 0.0049,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -5.26,
+      5.26
+     ],
+     "pelvis_sway_cm": [
+      -1.74,
+      1.74
+     ],
+     "pelvis_z_cm": [
+      62.95,
+      70.34
+     ],
+     "trunk_lean_deg": [
+      4.84,
+      4.84
+     ],
+     "hip_flex_deg": [
+      -31.4,
+      40.37
+     ],
+     "knee_flex_deg": [
+      8.89,
+      57.3
+     ],
+     "shoulder_flex_deg": [
+      -23.45,
+      13.5
+     ],
+     "shoulder_abd_deg": [
+      8.22,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   },
+   "jog": {
+    "stride_m": 1.4651,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.59,
+    "step_width_m": {
+     "mean": 0.1225
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0522,
+     "right_max": -0.0522
+    },
+    "foot_inner_m": {
+     "left_min": 0.0094,
+     "right_max": -0.0094
+    },
+    "hand_inner_m": {
+     "left_min": 0.0805,
+     "right_max": -0.0805
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1492,
+     "right_max": 0.3796
+    },
+    "leg_gap_min_m": 0.0045,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -7.0,
+      7.0
+     ],
+     "pelvis_sway_cm": [
+      -0.95,
+      0.95
+     ],
+     "pelvis_z_cm": [
+      66.43,
+      69.43
+     ],
+     "trunk_lean_deg": [
+      6.0,
+      6.0
+     ],
+     "hip_flex_deg": [
+      -26.27,
+      59.69
+     ],
+     "knee_flex_deg": [
+      8.89,
+      100.17
+     ],
+     "shoulder_flex_deg": [
+      -31.66,
+      17.82
+     ],
+     "shoulder_abd_deg": [
+      9.47,
+      15.12
+     ],
+     "elbow_flex_deg": [
+      84.33,
+      92.14
+     ]
+    }
+   },
+   "run": {
+    "stride_m": 2.1382,
+    "phases": 16,
+    "cycle_contact_slide_cm": 0.31,
+    "step_width_m": {
+     "mean": 0.1179
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0514,
+     "right_max": -0.0514
+    },
+    "foot_inner_m": {
+     "left_min": 0.0087,
+     "right_max": -0.0087
+    },
+    "hand_inner_m": {
+     "left_min": 0.072,
+     "right_max": -0.072
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.1245,
+     "right_max": 0.4045
+    },
+    "leg_gap_min_m": 0.0023,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -9.0,
+      9.0
+     ],
+     "pelvis_sway_cm": [
+      -0.78,
+      0.78
+     ],
+     "pelvis_z_cm": [
+      63.76,
+      68.6
+     ],
+     "trunk_lean_deg": [
+      9.0,
+      9.0
+     ],
+     "hip_flex_deg": [
+      -37.78,
+      81.07
+     ],
+     "knee_flex_deg": [
+      8.89,
+      124.31
+     ],
+     "shoulder_flex_deg": [
+      -39.9,
+      25.75
+     ],
+     "shoulder_abd_deg": [
+      7.97,
+      15.97
+     ],
+     "elbow_flex_deg": [
+      87.26,
+      95.07
+     ]
+    }
+   },
+   "sprint": {
+    "stride_m": 2.653,
+    "phases": 16,
+    "cycle_contact_slide_cm": 1.54,
+    "step_width_m": {
+     "mean": 0.1128
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0485,
+     "right_max": -0.0485
+    },
+    "foot_inner_m": {
+     "left_min": 0.0061,
+     "right_max": -0.0061
+    },
+    "hand_inner_m": {
+     "left_min": 0.0663,
+     "right_max": -0.0663
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.093,
+     "right_max": 0.4267
+    },
+    "leg_gap_min_m": 0.0014,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -11.0,
+      11.0
+     ],
+     "pelvis_sway_cm": [
+      -0.63,
+      0.63
+     ],
+     "pelvis_z_cm": [
+      63.91,
+      70.73
+     ],
+     "trunk_lean_deg": [
+      14.0,
+      14.0
+     ],
+     "hip_flex_deg": [
+      -44.39,
+      108.82
+     ],
+     "knee_flex_deg": [
+      8.89,
+      147.23
+     ],
+     "shoulder_flex_deg": [
+      -52.08,
+      45.2
+     ],
+     "shoulder_abd_deg": [
+      4.44,
+      18.36
+     ],
+     "elbow_flex_deg": [
+      91.17,
+      98.95
+     ]
+    }
+   },
+   "sneak": {
+    "stride_m": 0.6335,
+    "phases": 24,
+    "cycle_contact_slide_cm": 0.65,
+    "step_width_m": {
+     "mean": 0.1407
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0576,
+     "right_max": -0.0576
+    },
+    "foot_inner_m": {
+     "left_min": 0.0148,
+     "right_max": -0.0148
+    },
+    "hand_inner_m": {
+     "left_min": 0.1415,
+     "right_max": -0.1415
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.4527,
+     "right_max": 0.5114
+    },
+    "leg_gap_min_m": 0.0073,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -1.68,
+      1.68
+     ],
+     "pelvis_sway_cm": [
+      -1.27,
+      1.27
+     ],
+     "pelvis_z_cm": [
+      56.01,
+      56.68
+     ],
+     "trunk_lean_deg": [
+      27.0,
+      27.0
+     ],
+     "hip_flex_deg": [
+      19.72,
+      61.08
+     ],
+     "knee_flex_deg": [
+      68.45,
+      92.25
+     ],
+     "shoulder_flex_deg": [
+      9.58,
+      20.4
+     ],
+     "shoulder_abd_deg": [
+      14.39,
+      14.48
+     ],
+     "elbow_flex_deg": [
+      61.56,
+      71.32
+     ]
+    }
+   },
+   "crawl": {
+    "stride_m": 0.4356,
+    "phases": 20,
+    "cycle_contact_slide_cm": 0.97,
+    "step_width_m": {
+     "mean": 0.175
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0875,
+     "right_max": -0.0875
+    },
+    "foot_inner_m": {
+     "left_min": 0.0483,
+     "right_max": -0.0483
+    },
+    "hand_inner_m": {
+     "left_min": 0.0612,
+     "right_max": -0.0612
+    },
+    "hand_fore_aft_m": {
+     "right_min": 0.2126,
+     "right_max": 0.5794
+    },
+    "leg_gap_min_m": 0.0117,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -0.0,
+      -0.0
+     ],
+     "pelvis_sway_cm": [
+      0.0,
+      0.0
+     ],
+     "pelvis_z_cm": [
+      33.89,
+      38.68
+     ],
+     "trunk_lean_deg": [
+      73.53,
+      82.87
+     ],
+     "hip_flex_deg": [
+      -32.77,
+      26.77
+     ],
+     "knee_flex_deg": [
+      52.5,
+      114.66
+     ],
+     "shoulder_flex_deg": [
+      -30.74,
+      19.46
+     ],
+     "shoulder_abd_deg": [
+      4.17,
+      12.1
+     ],
+     "elbow_flex_deg": [
+      19.88,
+      49.07
+     ]
+    }
+   },
+   "limp": {
+    "stride_m": 0.7523,
+    "phases": 24,
+    "cycle_contact_slide_cm": 1.94,
+    "step_width_m": {
+     "mean": 0.1476
+    },
+    "foot_lateral_m": {
+     "left_min": 0.0529,
+     "right_max": -0.0434
+    },
+    "foot_inner_m": {
+     "left_min": 0.01,
+     "right_max": -0.0006
+    },
+    "hand_inner_m": {
+     "left_min": 0.0945,
+     "right_max": -0.1213
+    },
+    "hand_fore_aft_m": {
+     "right_min": -0.0121,
+     "right_max": 0.2363
+    },
+    "leg_gap_min_m": 0.0103,
+    "kinematics": {
+     "pelvis_yaw_deg": [
+      -3.25,
+      3.25
+     ],
+     "pelvis_sway_cm": [
+      -2.69,
+      1.74
+     ],
+     "pelvis_z_cm": [
+      68.4,
+      70.35
+     ],
+     "trunk_lean_deg": [
+      3.5,
+      3.5
+     ],
+     "hip_flex_deg": [
+      -3.36,
+      38.81
+     ],
+     "knee_flex_deg": [
+      8.89,
+      60.38
+     ],
+     "shoulder_flex_deg": [
+      -20.44,
+      10.47
+     ],
+     "shoulder_abd_deg": [
+      8.74,
+      9.03
+     ],
+     "elbow_flex_deg": [
+      16.52,
+      40.17
+     ]
+    }
+   }
+  }
+ }
+}

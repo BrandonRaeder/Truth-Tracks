@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "model": "original_ground_appearance_v2_code",
+  "status": "Frozen staged original source. No native build/material author/runtime image acceptance.",
+  "grant": "Source/TruthTracks/GROUND_APPEARANCE_LICENSE",
+  "new_original_files": [
+    {
+      "file": "Source/TruthTracks/TruthGroundAppearance.cpp",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/Source/TruthTracks/TruthGroundAppearance.cpp",
+      "sha256": "598c9a0307376bea4cad515aa78abc06c2db7f1515c4cd5fc5821272beb9fd56"
+    },
+    {
+      "file": "Source/TruthTracks/TruthGroundAppearance.h",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/Source/TruthTracks/TruthGroundAppearance.h",
+      "sha256": "28b32542b93d3950dadc9dc2e7413af72b36d602c0ab9ee0368ec3fd6ecbb393"
+    },
+    {
+      "file": "tools/audit_ground_appearance.py",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/tools/audit_ground_appearance.py",
+      "sha256": "5a7c2ec7a415b6b843e8e4d1347db340e4dd78b34115e5a0e8ee76eaa7b99027"
+    },
+    {
+      "file": "tools/author_ground_appearance.py",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/tools/author_ground_appearance.py",
+      "sha256": "f7f3c1d6d5b05c55828e84cacfa5a247f85ccb4bd3696e2dd94f30972134d3d2"
+    },
+    {
+      "file": "tools/compose_ground_appearance_pedestrian.py",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/tools/compose_ground_appearance_pedestrian.py",
+      "sha256": "336e115f2d2760ff49b2626727b7cd13958738477bee60b09bf960d7ebc2d9df"
+    },
+    {
+      "file": "tools/ground_appearance.py",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/tools/ground_appearance.py",
+      "sha256": "506b7186cf2e95859774711659be93f2583505247661a524d7003b4103419396"
+    },
+    {
+      "file": "tools/ground_appearance_graph.py",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/tools/ground_appearance_graph.py",
+      "sha256": "9fa1d112ee04827be4787538c54dcd3da40727e03ef1159451a0a9c1158e58ee"
+    },
+    {
+      "file": "tools/ground_appearance_material.py",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/tools/ground_appearance_material.py",
+      "sha256": "c6de988f17b7b722b8d561ce5b10ca4ece5a82cf08b53e3992b527558c9b86e6"
+    },
+    {
+      "file": "tools/ground_appearance_replay.py",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/tools/ground_appearance_replay.py",
+      "sha256": "2c4e4f279620c94e991d49452b9877a2c6857f208fc7606c04b4930e71208632"
+    },
+    {
+      "file": "tools/prepare_ground_appearance.py",
+      "snapshot": "tmp/ground_appearance_v2/snapshots/tools/prepare_ground_appearance.py",
+      "sha256": "a858f69d548c094c15e40398ff24e593942d2b7e48d0584fe29326cf26b5c2ba"
+    }
+  ],
+  "shared_contribution_scope": {
+    "Source/TruthTracks/TruthSimulation.h": "Facade forward declaration/member type only.",
+    "Source/TruthTracks/TruthSimulation.cpp": "Include/facade construction only; unrelated roof/UI strings must remain from root reviewed merge.",
+    "Source/TruthTracks/TruthGroundAlbedoIntegration.cpp": "Facade include only; existing Save method delegates V1 unchanged.",
+    "Source/TruthTracks/TruthTerrain.cpp": "V2 explicit compatible parent/terrain-mode admission and actual native MID binding after current LOD lease; runtime selector API unchanged.",
+    "Source/TruthTracks/TruthSurroundings.cpp": "Facade include only; existing conditional physical-context binding retained.",
+    "Source/TruthTracks/TruthUrbanPaving.cpp": "Exact separately validated V2 parent branch and saved V2 material proof selection.",
+    "Source/TruthTracksEditorTools/TruthAuthoringLibrary.cpp": "Optional new-map V2 native material selection only; no runtime asset swapping.",
+    "tools/urban_ground_replay.py": "Explicit V2 saved proof/parent dispatch only.",
+    "tools/validate_image_dataset.py": "Explicit version-selected appearance checker only."
+  },
+  "source_assets": {
+    "new_downloads": false,
+    "palette_provenance": {
+      "file": "data/assets/surfaces/provenance.json",
+      "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a",
+      "bytes": 14613
+    },
+    "palette_stats": {
+      "file": "data/assets/surfaces/palette_stats.json",
+      "sha256": "2d9eb9604b631a07f3b6191ed91166be1bcffa9e30d602d0dac4235d3f37d62b",
+      "bytes": 2006
+    },
+    "reused_scans": "CC0 concrete/asphalt neutral appearance anchor; existing concrete detail/PBR and optional inherited V1 grass/soil. Original recorded source rights remain separate."
+  },
+  "cpu_evidence": {
+    "file": "tmp/ground_appearance_v2/cpu_batch_v3.json",
+    "sha256": "742b3ed078e12b0ec2e707a6727d0e8c1e365a29aa13b69de006057166dce6c5",
+    "bytes": 21872
+  },
+  "practical_pair": {
+    "file": "tmp/ground_appearance_v2/fresh_mapped_pair_v2/render_plan.json",
+    "sha256": "d2457ce7af158c12286465523db9dd66b996b39341e5c4bf03b4367521047db7",
+    "bytes": 12058
+  },
+  "runtime_acceptance": {
+    "status": "pending_root_author_audit_build_and_runtime_pair",
+    "native_landscape": "staged_unbuilt_unaccepted; not part of first actual gate",
+    "photorealism_or_calibrated_reflectance": false
+  }
+}

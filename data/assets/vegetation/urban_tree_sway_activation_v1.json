@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "scope": "Original new files plus the narrowly scoped additive native/online hunks only. Third-party assets and unrelated shared source are not relicensed.",
+  "grants": [
+    {
+      "file": "tools/URBAN_TREE_SWAY_LICENSE",
+      "sha256": "29a0dabcddc12ebc9c9602809d50b66b8ce8cc54960f216a348510356e13968d"
+    },
+    {
+      "file": "tools/URBAN_CANOPY_ONLINE_LICENSE",
+      "sha256": "f4b3a61dc176cd7cd2a7a1fb009058bf201fe91c7362f5d310f043dca496fa1d"
+    }
+  ],
+  "native_delta": {
+    "file": "data/assets/vegetation/license_deltas/urban_tree_sway_v1.patch",
+    "sha256": "796dcdaef566a63f1e44bbd94702410a1b75a0173f588d2b0cd66c0cc30d061c"
+  },
+  "runtime_files": [
+    {
+      "file": "Source/TruthTracks/TruthUrbanTreeSway.h",
+      "sha256": "24bb57c1e4487eae32fb77af691cce281ba6bfa162b535c5cecd9b9ed6ff33c2"
+    },
+    {
+      "file": "Source/TruthTracks/TruthUrbanTreeSway.cpp",
+      "sha256": "2d0d81f405c3a151325bfa9bbbc095ead374cff400321c4b0b912d429d689a15"
+    },
+    {
+      "file": "tools/prepare_urban_canopy_sway.py",
+      "sha256": "703b1132d2235019aa4a16bb168d4c2ef286fe969b389060903ba45c2775f4d9"
+    },
+    {
+      "file": "tools/urban_tree_sway.py",
+      "sha256": "85862b3b325e54343b696422b54d9c5bb5be0e2c6a234ba1032b5996de8f9161"
+    },
+    {
+      "file": "tools/prepare_urban_canopy_optional.py",
+      "sha256": "74963b76eff5de53d41df16624fffc65443697f8dd482427405119ea7136afa1"
+    }
+  ],
+  "build": {
+    "file": "reports/urban_ground_build_20261018T012500.json",
+    "sha256": "0111ccc8ff06be37e18a4d5ccf45c40adcddaeb12dcbc9d427d4c842482cc606"
+  },
+  "ui_merge": {
+    "file": "reports/urban_canopy_online_source_promotion_v1.json",
+    "sha256": "ebab34ee658c7ffd7dd2dcb881be5a7f1111a7ddc96be9aec65aac38e9d8f15d"
+  },
+  "milestone": {
+    "file": "reports/urban_tree_sway_milestone_v1.json",
+    "sha256": "2eaf3fd206bbfb8080cae1afe3ea761c7b8ca3c0d22354e48c65ed9b95815bb6"
+  }
+}

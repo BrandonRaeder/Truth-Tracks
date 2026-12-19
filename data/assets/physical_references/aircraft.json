@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "reviewed_date": "2026-10-15",
+  "scope": "Selected numeric manufacturer references with units and conditions. Factual metadata only; no manufacturer media or whole brochures packaged. Not flight-model validation.",
+  "aircraft": {
+    "Falcon50": {
+      "source_url": "https://www.dassault-aviation.com/en/passion/aircraft/civil-dassault-aircraft/falcon-50/",
+      "variant": "Falcon 50, not 50EX",
+      "length_m": 18.52,
+      "wingspan_m": 18.86,
+      "height_m": 6.98,
+      "unladen_mass_kg": 9163,
+      "maximum_takeoff_mass_kg": 17600,
+      "maximum_speed": {
+        "published_value": 870,
+        "published_unit": "km/h",
+        "si_value_mps": 241.66666666666666,
+        "altitude_m_as_published": 9450,
+        "speed_definition": "Not identified in source; do not assume indicated, calibrated or true airspeed",
+        "nominal_cruise": false
+      }
+    },
+    "Caravan208": {
+      "source_url": "https://cessna.txtav.com/en/turboprop/caravan",
+      "variant": "Caravan with PT6A-114A and land gear, not Grand Caravan EX or amphibian",
+      "length_m": 11.4554,
+      "wingspan_m": 15.875,
+      "height_m": 4.5212,
+      "dimension_conversion": "Exact SI conversion of published 37 ft 7 in / 52 ft 1 in / 14 ft 10 in; manufacturer metric values are rounded",
+      "wing_area_m2_as_published": 25.96,
+      "maximum_operating_altitude_m": 7620,
+      "maximum_cruise_speed": {
+        "published_value": 186,
+        "published_unit": "ktas",
+        "si_value_mps": 95.68666666666667,
+        "speed_definition": "true airspeed",
+        "nominal_cruise": false
+      },
+      "maximum_limit_speed": {
+        "published_value": 175,
+        "published_unit": "kias",
+        "si_value_mps": 90.02777777777779,
+        "speed_definition": "indicated airspeed; not a world-frame TAS limit"
+      },
+      "stall_speed": {
+        "published_value": 61,
+        "published_unit": "kcas",
+        "si_value_mps": 31.381111111111114,
+        "speed_definition": "calibrated airspeed; configuration/weight require aircraft operating data"
+      }
+    },
+    "Dash8_400": {
+      "source_url": "https://dehavilland.com/wp-content/uploads/2025/01/DHC_Dash8_SpecSheet_v9_DIGITAL.pdf",
+      "variant": "Dash 8-400 brochure, January 2025; weight/mission variants differ",
+      "length_m": 32.83,
+      "wingspan_m": 28.42,
+      "height_m": 8.34,
+      "maximum_cruise_altitude_m": 7620,
+      "maximum_cruise_speed": {
+        "published_value": 360,
+        "published_unit": "kt",
+        "si_value_mps": 185.20000000000002,
+        "speed_definition": "Cruise speed; TAS not explicitly labeled in the table",
+        "nominal_cruise": false
+      },
+      "source_media_redistributed": false
+    }
+  },
+  "unmeasured_simulation_inputs": [
+    "Operating mass and payload/fuel selection",
+    "CG and inertia",
+    "Lift/drag and control derivatives",
+    "Propulsive and rotor operating envelopes",
+    "Motion/controller validation against aircraft-specific reference behavior"
+  ]
+}

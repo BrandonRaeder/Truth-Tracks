@@ -1,0 +1,40 @@
+{
+  "id": "c460_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 7.158076237448956,
+  "wing_span_m": 6.75,
+  "wing_area_m2": 6.9,
+  "mass_kg": 850,
+  "inertia_kg_m2": [
+    774.5625,
+    1306.5704132388505,
+    1977.0762675769079
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06025619244631429,
+  "nominal_speed_mps": 95,
+  "accepted_speed_range_mps": [
+    65,
+    120
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Caudron C460 \"Rafale\"-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://ntrs.nasa.gov/api/citations/19930094652/downloads/19930094652.pdf ; NACA TM765, figure8 legend, reports span and length for C450/C460. Source is C460 retractable-gear geometry. Report height 1.80 m differs from level-fuselage source gear-down envelope; ground-pose height remains unresolved.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 223710,
+  "propulsive_efficiency": 0.8
+}

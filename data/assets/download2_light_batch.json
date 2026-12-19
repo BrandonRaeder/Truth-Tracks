@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "migration_report": "reports/aircraft_download_batch2_legacy_migration.json",
+  "intake_report": "reports/aircraft_download_batch2_intake.json",
+  "models": [
+    {
+      "id": "BlendSwap_PT17",
+      "title": "Boeing-Stearman Model PT 17",
+      "layers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "dimensions": {
+        "width": 9.8044,
+        "length": 7.5438
+      },
+      "reference": "https://museumofaviation.org/portfolio/pt-17-kaydet/ ; museum span32ft2in, length24ft9in. Original-source length is about4percent shorter at accepted span. Height not independently accepted; no exact serial-number claim.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.5546735525131226,
+            0.0,
+            0.1230000052601099
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1900,
+          "pivot_basis": "Source spinner radial centre and blade axial midpoint; constant visual RPM assumption, not engine-coupled."
+        }
+      ],
+      "paint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "accent": [
+        0.38,
+        0.06,
+        0.045
+      ],
+      "accent_objects": [],
+      "silver_objects": [
+        "base",
+        "blocpiston",
+        "echappe"
+      ],
+      "interior_materials": [],
+      "excluded_objects": {},
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "Boeing PT17 Stearman: Emmanuel BARANGER2009 visible on reviewed atlas.",
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Boeing PT17 Stearman: Emmanuel BARANGER2009 visible on reviewed atlas. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused.",
+      "configuration": "Fixed source landing gear retained, independent propeller. No gear animation or ground operations.",
+      "display_name": "Boeing-Stearman Model PT 17 (experimental cruise)",
+      "prior": {
+        "mass": 1100,
+        "area": 27.7,
+        "speed": 45,
+        "envelope": [
+          32,
+          52
+        ],
+        "controller": "coordinated_energy_v4",
+        "power": 164000
+      }
+    },
+    {
+      "id": "BlendSwap_G115",
+      "title": "Grob G 115",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 10.0,
+        "length": 7.54,
+        "height": 2.82
+      },
+      "reference": "https://www.raf.mod.uk/aircraft/tutor-t1/ ; RAF G115E Tutor span10m, length7.54m, height2.82m. Source Read-Me identifies G115EG; reference is E/EG family-scale comparison, not exact equipment/version equivalence. Source length about3.4percent longer.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.6755915880203247,
+            -0.00028799474239349365,
+            -0.17678950726985931
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Source spinner radial centre and blade axial midpoint; constant visual RPM assumption, not engine-coupled."
+        }
+      ],
+      "paint": [
+        0.75,
+        0.77,
+        0.8
+      ],
+      "accent": [
+        0.12,
+        0.18,
+        0.35
+      ],
+      "accent_objects": [
+        "fuselage"
+      ],
+      "silver_objects": [],
+      "interior_materials": [],
+      "excluded_objects": {},
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "texture_credit": "Reviewed atlas credits Jon STOCKILL and Emmanuel BARANGER2008. All source images omitted because separate contributor permission is unverified.",
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Reviewed atlas credits Jon STOCKILL and Emmanuel BARANGER2008. All source images omitted because separate contributor permission is unverified. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused.",
+      "configuration": "Fixed source landing gear retained, independent propeller. No gear animation or ground operations.",
+      "display_name": "Grob G 115 (experimental cruise)",
+      "prior": {
+        "mass": 950,
+        "area": 12.21,
+        "speed": 60,
+        "envelope": [
+          40,
+          75
+        ],
+        "controller": "coordinated_energy_v4",
+        "power": 134226
+      }
+    },
+    {
+      "id": "BlendSwap_DR400",
+      "title": "Robin DR 400",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 8.72,
+        "length": 7.1,
+        "height": 2.23
+      },
+      "reference": "https://www.lausanne-aeroclub.ch/wp-content/uploads/2019/10/AFM_DR400-140b.pdf ; Avions Pierre Robin DR400/140B AFM June1995, PDFp20/21, printed1.02/1.03: span8.72m, length7.10m, height2.23m. Source is DR400 family approximation; exact engine/variant not established.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.1528279781341553,
+            0.0,
+            0.02928200364112854
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Source spinner radial centre and blade axial midpoint; constant visual RPM assumption, not engine-coupled."
+        }
+      ],
+      "paint": [
+        0.75,
+        0.77,
+        0.8
+      ],
+      "accent": [
+        0.38,
+        0.06,
+        0.045
+      ],
+      "accent_objects": [
+        "fuselage"
+      ],
+      "silver_objects": [],
+      "interior_materials": [],
+      "excluded_objects": {
+        "garmin": "Detailed avionics excluded from the exterior/basic interior grant selection.",
+        "acces_gauge": "Instrument/access mesh omitted from exterior simulation selection."
+      },
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "texture_credit": "Reviewed exterior atlas credits Laurent HAYVEL, Christian THIROT/PATTEN and BARANGER. All source images omitted; original color finish used.",
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Reviewed exterior atlas credits Laurent HAYVEL, Christian THIROT/PATTEN and BARANGER. All source images omitted; original color finish used. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused.",
+      "configuration": "Fixed source landing gear retained, independent propeller. No gear animation or ground operations.",
+      "display_name": "Robin DR 400 (experimental cruise)",
+      "prior": {
+        "mass": 900,
+        "area": 13.6,
+        "speed": 55,
+        "envelope": [
+          38,
+          68
+        ],
+        "controller": "coordinated_energy_v4",
+        "power": 105000
+      }
+    },
+    {
+      "id": "BlendSwap_Skyranger",
+      "title": "Skyranger",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 9.5,
+        "length": 5.3
+      },
+      "reference": "https://www.skyranger.co.uk/wp-content/uploads/2018/10/Skyranger-Operators-manual-issue-4.pdf ; manufacturer AFM PDFp2 three-view actually inspected: span9500mm, length5300mm; drawing dated04Jan2002. PDFp44 text instead says5.9m; discrepancy preserved. Source fits early drawing within5percent, not accepted against5.9m text. Height unverified.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -2.6135729551315308,
+            -0.00031999871134757996,
+            -0.03682750463485718
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Source spinner radial centre and blade axial midpoint; constant visual RPM assumption, not engine-coupled."
+        }
+      ],
+      "paint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "accent": [
+        0.38,
+        0.06,
+        0.045
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "excluded_objects": {},
+      "retained_images": [
+        "texture.png",
+        "texture-t.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "Skyranger:2008 BARANGER Emmanuel visible on reviewed atlas.",
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Skyranger:2008 BARANGER Emmanuel visible on reviewed atlas. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused.",
+      "configuration": "Fixed source landing gear retained, independent propeller. No gear animation or ground operations.",
+      "display_name": "Skyranger (experimental cruise)",
+      "prior": {
+        "mass": 420,
+        "area": 12.8,
+        "speed": 35,
+        "envelope": [
+          25,
+          45
+        ],
+        "controller": "coordinated_energy_v4",
+        "power": 60000
+      }
+    },
+    {
+      "id": "BlendSwap_F13",
+      "title": "Junkers F13",
+      "layers": [
+        0,
+        4
+      ],
+      "dimensions": {
+        "width": 14.82,
+        "length": 9.6
+      },
+      "reference": "https://hugo.junkers.de/blog/flugzeuge/junkers-f-13/ ; Junkers heritage span14.82m, length9.60m. Original historical-family model, not the2016 radial-engine reproduction. Published4.10m height conflicts with source envelope and is unaccepted; exact subtype/engine unverified.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -4.629444360733032,
+            5.4001808166503906e-05,
+            0.0035530030727386475
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1500,
+          "pivot_basis": "Source spinner radial centre and blade axial midpoint; constant visual RPM assumption, not engine-coupled."
+        }
+      ],
+      "paint": [
+        0.75,
+        0.77,
+        0.8
+      ],
+      "accent": [
+        0.38,
+        0.06,
+        0.045
+      ],
+      "accent_objects": [],
+      "silver_objects": [
+        "fuselage",
+        "ailes",
+        "ailes2",
+        "aileronD",
+        "aileronG",
+        "profondeur",
+        "direction",
+        "porteD",
+        "porteG",
+        "tourvitre",
+        "capot",
+        "bosses",
+        "poignees",
+        "radiateur",
+        "bol"
+      ],
+      "interior_materials": [],
+      "excluded_objects": {},
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "texture_credit": "Exterior corrugated atlas inspected; independent image author unconfirmed. All images omitted. Karl Reisman interior/instrument contribution excluded by omitting layers1/10/11.",
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Exterior corrugated atlas inspected; independent image author unconfirmed. All images omitted. Karl Reisman interior/instrument contribution excluded by omitting layers1/10/11. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused.",
+      "configuration": "Fixed source landing gear retained, independent propeller. No gear animation or ground operations.",
+      "display_name": "Junkers F13 (experimental cruise)",
+      "prior": {
+        "mass": 1600,
+        "area": 34.5,
+        "speed": 40,
+        "envelope": [
+          29,
+          47
+        ],
+        "controller": "coordinated_energy_v4",
+        "power": 136000
+      }
+    },
+    {
+      "id": "BlendSwap_F106",
+      "title": "Convair F106 Delta Dart",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 11.684,
+        "length": 21.5646,
+        "height": 6.1976
+      },
+      "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196408/convair-f-106a-delta-dart/ ; USAF museum F106A span38ft4in, length70ft9in, height20ft4in. Original gear-down source envelope validated before static gear-up authoring. No exact serial/configuration claim.",
+      "rotors": [],
+      "paint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "accent": [
+        0.38,
+        0.06,
+        0.045
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "excluded_objects": {},
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [],
+      "texture_credit": "Convair F106 Delta Dart:2009 BARANGER Emmanuel visible on reviewed atlas.",
+      "rights_basis": "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Convair F106 Delta Dart:2009 BARANGER Emmanuel visible on reviewed atlas. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused.",
+      "configuration": "Static gear-up F106 cruise with reviewed bays closed.",
+      "display_name": "Convair F106 Delta Dart (experimental cruise)",
+      "prior": {
+        "mass": 13000,
+        "area": 61.5,
+        "speed": 200,
+        "envelope": [
+          140,
+          250
+        ],
+        "controller": "coordinated_energy_v4",
+        "propulsion": "jet_thrust_prior",
+        "thrust": 55000,
+        "zero_lift_drag_coefficient": 0.018
+      }
+    }
+  ],
+  "held": [],
+  "limitations": [
+    "All flight parameters and visual RPMs are unmeasured bounded scenario assumptions.",
+    "Published dimensions establish overall family scale, not CAD or local-section accuracy.",
+    "Original scalar finishes replace source images with unverified contributor grants."
+  ]
+}

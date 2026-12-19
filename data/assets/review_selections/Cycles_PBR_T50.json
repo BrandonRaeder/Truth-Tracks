@@ -1,0 +1,44 @@
+{
+  "id": "Cycles_PBR_T50",
+  "title": "T-50 PAK FA \"Golden Eagle\" Russian Jet Fighter Aircraft PBR reconstruction",
+  "source": {
+    "file": "Saved/AssetReview/cycles_pbr/T50/pbr.blend",
+    "sha256": "4265a736e1eaae0b9ef2498c5ac8f81cda63142166cde65dcfc3c634b5ebd21d"
+  },
+  "objects": [
+    "Bodywork",
+    "Bodywork.001",
+    "Bodywork.002",
+    "Bodywork.003",
+    "Bodywork.004",
+    "Bodywork.005",
+    "Bodywork.006",
+    "Cockpit glare cover",
+    "Cone",
+    "Cone.002",
+    "Cone.003",
+    "Cone.004",
+    "Cone.005",
+    "Cube",
+    "Cube.001",
+    "Cube.002"
+  ],
+  "preserve_source_shader": true,
+  "geometry": {
+    "forward_axis": "+X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 7.085497856140137
+    },
+    "origin": "bounds_center",
+    "dimension_basis": "Private source-unit review, no independent metric scale or orientation acceptance."
+  },
+  "omissions": [
+    {
+      "name": "Icosphere",
+      "reason": "Reviewed distant studio light geometry, not part of the aircraft."
+    }
+  ],
+  "scope": "Source shader/component review with explicit studio/duplicate omissions. No metric-scale, rights or runtime acceptance."
+}

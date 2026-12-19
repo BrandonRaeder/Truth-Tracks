@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_DH89",
+  "title": "De Havilland DH 89 Dragon Rapide (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/5d442f8f0c7a71ca9e16/review.blend",
+    "sha256": "3635f0e99110b5dadb9dcd2ec2cdaa6eea7c2b9a7a4ff23400bfbb4f04fa12a1"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/5d442f8f0c7a71ca9e16/source.blend",
+    "bytes": 9285264,
+    "sha256": "5d442f8f0c7a71ca9e16c9028d152bcf9516d49ab20004c39c27127655dd5944",
+    "archive_entry": "De Havilland DH 89 Dragon Rapide.blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/27977",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/next_propeller_geometry_inspection.json",
+        "sha256": "3475b3e6a18f23cb2ce0f01f21b54125efb81685add0af347d2871f34055f5de"
+      },
+      {
+        "file": "reports/next_propeller_primary_references.json",
+        "sha256": "43cfe55482a6c8fb434070bba2a48db4d935bbe70a55090df664ecedc88e6ed3"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_dh89.json",
+        "sha256": "fc1b856128db1fab6ecceae66e39fd4fea7ac104c2ef7ccf6ff6aeed732138ef"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader-declared CC BY4.0. Plain selected mesh only; publisher bitmaps/scripts,instruments and font meshes omitted. Upstream title/original creator identity unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 14.6304
+    },
+    "dimension_reference_objects": [
+      "aile2",
+      "aileB",
+      "aileH",
+      "aileronDB",
+      "aileronDH",
+      "aileronGB",
+      "aileronGH",
+      "anem",
+      "antenne",
+      "axeA",
+      "axes",
+      "bolanem",
+      "bolD",
+      "bolG",
+      "cables",
+      "door",
+      "echappes",
+      "flapD1",
+      "flapD2",
+      "flapG1",
+      "flapG2",
+      "fuselage",
+      "gouverne",
+      "heliceanem",
+      "heliceD",
+      "heliceG",
+      "joints",
+      "lampeGreen",
+      "lampeRed",
+      "moteurD",
+      "moteurG",
+      "profondeur",
+      "roueA",
+      "roueD",
+      "roueG",
+      "supportslampes",
+      "tourvitre",
+      "trous",
+      "vitreporte",
+      "vitres"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://heritage.baesystems.com/page/de-havilland-dh-89-dragon-rapide ; Height/length and ground-versus-level taildragger attitude are not established by this specification. Source reference pose,CG,ground handling and exact variant remain unverified; no vertical mesh compression inferred."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 14.6304,
+    "basis": "Retained reference subset contains the full selected main-wing lateral extrema. Span bound geometrically; aero area,CG/inertia and control derivatives remain scenario assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile2",
+        "aileB",
+        "aileH",
+        "aileronDB",
+        "aileronDH",
+        "aileronGB",
+        "aileronGH",
+        "anem",
+        "antenne",
+        "axeA",
+        "axes",
+        "bolanem",
+        "cables",
+        "door",
+        "echappes",
+        "flapD1",
+        "flapD2",
+        "flapG1",
+        "flapG2",
+        "fuselage",
+        "gouverne",
+        "heliceanem",
+        "joints",
+        "lampeGreen",
+        "lampeRed",
+        "moteurD",
+        "moteurG",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "supportslampes",
+        "tourvitre",
+        "trous",
+        "vitreporte",
+        "vitres"
+      ]
+    },
+    {
+      "role": "PropellerRight",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -3.8864729404449463,
+        1.819000005722046,
+        -0.750199019908905
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived source spinner localX frame and circular cross-sections where resolved; axial pivot at blade midplane. Fallback radial bounds centre is explicitly unmeasured."
+    },
+    {
+      "role": "PropellerLeft",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -3.8864729404449463,
+        -1.81877601146698,
+        -0.750199019908905
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived source spinner localX frame and circular cross-sections where resolved; axial pivot at blade midplane. Fallback radial bounds centre is explicitly unmeasured."
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.7,
+        0.73,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Plain fixed-gear-down exterior with separate explicit external propellers. Small anemometer/controls remain static. Boarding stairs omitted and whole-aircraft ground pitch neutralized for DH91.",
+  "changes": [
+    "Publisher bitmap/script graphs and detailed instrument/font meshes omitted; original scalar finishes retained. Uniform SI normalization and explicit render-sidedness/winding conversion.",
+    "External propellers use reviewed source spinner frames; constant signed RPM is an uncoupled visual assumption. No automatic name-based moving-part selection.",
+    "DH91 retains original geometry with a proper-rigid whole-aircraft pose correction and omitted boarding stairs; no mesh stretching or welding."
+  ],
+  "quality": {
+    "use_scope": "distant_view_fixed_gear_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "primary_dimensions": [
+      "width"
+    ],
+    "height_reference_pose_verified": false,
+    "fixed_gear_down": true
+  }
+}

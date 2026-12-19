@@ -1,0 +1,449 @@
+{
+ "schema": "truthtracks_ocean_ship_speeds_v1",
+ "scope": "OCEAN DATASET ONLY (tools/ocean_dataset_v1.py): per-hull transit speed range used instead of the catalog transit_speed_bounds_mps reviewed priors (fleet_catalog.json is unchanged). speed_max = min(real-world service speed prior, displacement limit Froude .30 (guard .35) / 20 m/s); faster planing motion is not modelled in v1.",
+ "models": {
+  "Workboat": {
+   "type": "workboat",
+   "length_m": 18.0,
+   "service_speed_max_mps": 5.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 3.986,
+   "speed_max_mps": 3.986,
+   "service_speed_range_mps": [
+    2.0,
+    5.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    2.0,
+    5.0
+   ]
+  },
+  "CargoShip": {
+   "type": "cargo",
+   "length_m": 150.0,
+   "service_speed_max_mps": 8.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 11.506,
+   "speed_max_mps": 8.0,
+   "service_speed_range_mps": [
+    6.0,
+    11.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    6.0,
+    11.0
+   ]
+  },
+  "Ship_ChrisCraft1969": {
+   "type": "runabout (planing; displacement range only in v1)",
+   "length_m": 8.781324822546106,
+   "service_speed_max_mps": 18.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 2.784,
+   "speed_max_mps": 2.784,
+   "service_speed_range_mps": [
+    2.0,
+    18.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    2.0,
+    3.99
+   ]
+  },
+  "Ship_NimitzAlexdark": {
+   "type": "carrier",
+   "length_m": 332.85,
+   "service_speed_max_mps": 15.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 17.14,
+   "speed_max_mps": 15.0,
+   "service_speed_range_mps": [
+    10.0,
+    17.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    10.0,
+    17.0
+   ]
+  },
+  "Ship_NewPlayerBoat": {
+   "type": "motor boat",
+   "length_m": 25.0,
+   "service_speed_max_mps": 12.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 4.697,
+   "speed_max_mps": 4.697,
+   "service_speed_range_mps": [
+    3.0,
+    12.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    3.0,
+    6.733
+   ]
+  },
+  "Ship_Bismarck": {
+   "type": "battleship",
+   "length_m": 251.0,
+   "service_speed_max_mps": 15.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 14.884,
+   "speed_max_mps": 14.884,
+   "service_speed_range_mps": [
+    10.0,
+    15.5
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    10.0,
+    15.5
+   ]
+  },
+  "Ship_Roussen": {
+   "type": "fast attack craft",
+   "length_m": 62.43302277552884,
+   "service_speed_max_mps": 18.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 7.423,
+   "speed_max_mps": 7.423,
+   "service_speed_range_mps": [
+    10.0,
+    20.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    10.0,
+    10.64
+   ]
+  },
+  "Ship_Kursk": {
+   "type": "submarine (surfaced)",
+   "length_m": 154.0172938290376,
+   "service_speed_max_mps": 8.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 11.659,
+   "speed_max_mps": 8.0,
+   "service_speed_range_mps": [
+    5.0,
+    9.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    5.0,
+    9.0
+   ]
+  },
+  "Ship_Motoryacht": {
+   "type": "motor yacht",
+   "length_m": 24.350119821916074,
+   "service_speed_max_mps": 12.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 4.636,
+   "speed_max_mps": 4.636,
+   "service_speed_range_mps": [
+    3.0,
+    12.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    3.0,
+    6.645
+   ]
+  },
+  "Ship_RowBoat": {
+   "type": "row boat",
+   "length_m": 4.5,
+   "service_speed_max_mps": 1.5,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 1.993,
+   "speed_max_mps": 1.5,
+   "service_speed_range_mps": [
+    0.5,
+    1.5
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    0.5,
+    1.5
+   ]
+  },
+  "Ship_Yamato": {
+   "type": "battleship",
+   "length_m": 264.1836563179635,
+   "service_speed_max_mps": 14.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 15.27,
+   "speed_max_mps": 14.0,
+   "service_speed_range_mps": [
+    10.0,
+    14.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    10.0,
+    14.0
+   ]
+  },
+  "Ship_CargoLoopo": {
+   "type": "cargo",
+   "length_m": 150.0,
+   "service_speed_max_mps": 8.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 11.506,
+   "speed_max_mps": 8.0,
+   "service_speed_range_mps": [
+    6.0,
+    11.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    6.0,
+    11.0
+   ]
+  },
+  "Ship_Sundew": {
+   "type": "buoy tender",
+   "length_m": 56.19679269483223,
+   "service_speed_max_mps": 7.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 7.043,
+   "speed_max_mps": 7.0,
+   "service_speed_range_mps": [
+    5.0,
+    7.5
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    5.0,
+    7.5
+   ]
+  },
+  "Ship_Swiftboat": {
+   "type": "patrol boat (planing; displacement range only in v1)",
+   "length_m": 15.240000000000002,
+   "service_speed_max_mps": 13.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 3.668,
+   "speed_max_mps": 3.668,
+   "service_speed_range_mps": [
+    5.0,
+    13.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    5.0,
+    5.257
+   ]
+  },
+  "Ship_Tartane": {
+   "type": "sailing / motor tartane",
+   "length_m": 23.85448542398899,
+   "service_speed_max_mps": 5.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 4.588,
+   "speed_max_mps": 4.588,
+   "service_speed_range_mps": [
+    2.0,
+    5.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    2.0,
+    5.0
+   ]
+  },
+  "Ship_Yacht": {
+   "type": "sailing yacht",
+   "length_m": 12.0,
+   "service_speed_max_mps": 5.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 3.254,
+   "speed_max_mps": 3.254,
+   "service_speed_range_mps": [
+    2.0,
+    5.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    2.0,
+    4.665
+   ]
+  },
+  "Ship_NimitzKarlabs": {
+   "type": "carrier",
+   "length_m": 335.5382099910893,
+   "service_speed_max_mps": 15.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 17.209,
+   "speed_max_mps": 15.0,
+   "service_speed_range_mps": [
+    10.0,
+    17.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    10.0,
+    17.0
+   ]
+  },
+  "CommercialTanker": {
+   "type": "tanker",
+   "length_m": 228.0,
+   "service_speed_max_mps": 7.46,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 14.186,
+   "speed_max_mps": 7.46,
+   "service_speed_range_mps": [
+    5.0,
+    8.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    5.0,
+    8.0
+   ]
+  },
+  "CommercialContainerShip": {
+   "type": "container ship",
+   "length_m": 260.0,
+   "service_speed_max_mps": 10.29,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 15.148,
+   "speed_max_mps": 10.29,
+   "service_speed_range_mps": [
+    7.5,
+    12.5
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    7.5,
+    12.5
+   ]
+  },
+  "CommercialBulkCarrier": {
+   "type": "bulk carrier",
+   "length_m": 190.0,
+   "service_speed_max_mps": 7.2,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 12.95,
+   "speed_max_mps": 7.2,
+   "service_speed_range_mps": [
+    5.0,
+    7.5
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    5.0,
+    7.5
+   ]
+  },
+  "CommercialTug": {
+   "type": "tug",
+   "length_m": 30.0,
+   "service_speed_max_mps": 6.17,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 5.146,
+   "speed_max_mps": 5.146,
+   "service_speed_range_mps": [
+    3.0,
+    6.2
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    3.0,
+    6.2
+   ]
+  },
+  "CommercialCoaster": {
+   "type": "coaster",
+   "length_m": 90.0,
+   "service_speed_max_mps": 5.92,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 8.913,
+   "speed_max_mps": 5.92,
+   "service_speed_range_mps": [
+    4.5,
+    6.5
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    4.5,
+    6.5
+   ]
+  },
+  "CommercialBarge": {
+   "type": "barge (towed)",
+   "length_m": 76.0,
+   "service_speed_max_mps": 3.6,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 8.19,
+   "speed_max_mps": 3.6,
+   "service_speed_range_mps": [
+    2.5,
+    4.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    2.5,
+    4.0
+   ]
+  },
+  "CommercialTrawler": {
+   "type": "fishing trawler",
+   "length_m": 38.0,
+   "service_speed_max_mps": 5.66,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 5.791,
+   "speed_max_mps": 5.66,
+   "service_speed_range_mps": [
+    3.0,
+    5.7
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    3.0,
+    5.7
+   ]
+  },
+  "CommercialSupplyVessel": {
+   "type": "offshore supply vessel",
+   "length_m": 80.0,
+   "service_speed_max_mps": 6.69,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 8.403,
+   "speed_max_mps": 6.69,
+   "service_speed_range_mps": [
+    5.0,
+    7.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    5.0,
+    7.0
+   ]
+  },
+  "CommercialRHIB": {
+   "type": "RHIB (planing; displacement range only in v1)",
+   "length_m": 8.5,
+   "service_speed_max_mps": 18.0,
+   "displacement_froude_limit": 0.3,
+   "displacement_speed_max_mps": 2.739,
+   "speed_max_mps": 2.739,
+   "service_speed_range_mps": [
+    2.0,
+    18.0
+   ],
+   "froude_cap_v2": 0.43,
+   "speed_range_v2_mps": [
+    2.0,
+    3.926
+   ]
+  }
+ },
+ "v2": "speed_range_v2_mps (route model recorded_window_v2): real-world service range per type, capped at the displacement route guard Froude .43 (prepare_fleet --max-froude .45) and 20 m/s; planing craft above their cap are not modelled"
+}

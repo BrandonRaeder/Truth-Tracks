@@ -1,0 +1,40 @@
+{
+  "id": "p40_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 9.687391916246263,
+  "wing_span_m": 11.3792,
+  "wing_area_m2": 21.92,
+  "mass_kg": 3700,
+  "inertia_kg_m2": [
+    9581.978255360002,
+    10416.857397423832,
+    18998.893870144642
+  ],
+  "propulsion": "power_prior",
+  "power_w": 857555,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06735614588409497,
+  "nominal_speed_mps": 105,
+  "accepted_speed_range_mps": [
+    75,
+    135
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Curtiss P-40 Warhawk-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196309/curtiss-p-40e-warhawk/ ; Uniform span scaling with independent length check. Source subtype remains a family-level description.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

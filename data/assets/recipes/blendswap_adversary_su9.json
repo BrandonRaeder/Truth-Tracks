@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Adversary_su9",
+  "title": "Su-9 interceptor family span-scaled proxy (experimental cruise)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "runtime_admission_allowed": true,
+  "source": {
+    "file": "Saved/AssetReview/modern_source_review/988636c943f8b2e2852d/frozen.blend",
+    "sha256": "2c5a532174a02116d171765eddf16a71e8a8309595f0d9dc6e27c2c69e216cca"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/988636c943f8b2e2852d/source.blend",
+    "sha256": "988636c943f8b2e2852d07ee80c601d21fa34275019c2538849d3feaa8b0a7f7",
+    "bytes": 4388244,
+    "archive_entry": "lo-poly Adversary aircraft.blend"
+  },
+  "source_collection": {
+    "id": "AdversaryAircraftPack",
+    "member_key": "su9"
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Ishmael",
+    "source_url": "https://blendswap.com/blend/31098",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/adversary_page.html",
+        "sha256": "badee27a29afcc8a037d62ec559ae0570300b2a6040345055e760186678c3a9b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+        "sha256": "4775aaabf2559dbe51fd349b73396c96b88b0e79103ee24c74ec77f6045c90a0"
+      },
+      {
+        "file": "Saved/AssetReview/adversary_evidence/su9_patriot_e080d24c399c11a6.html",
+        "sha256": "e080d24c399c11a6cc684d2562eb69cfc33e962c1419e186b89ab51b87e972ab"
+      },
+      {
+        "file": "data/assets/rights_reviews/adversary_su9_span.json",
+        "sha256": "1021e4d393ce893bc5626280dcfec0d92af88e141e5bf5893da7ce8cce65ca67"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific current Ishmael CC0 source-member mesh/scalar grant. Primary wing span anchors physical scale. Overall length and exact variant are explicitly unverified; no source bitmap or script retained."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 8.54
+    },
+    "origin": "bounds_center",
+    "dimension_tolerance_fraction": 0.01,
+    "dimension_basis": "https://parkpatriot.ru/o-parke/tekhnika-parka/samolet-su-9/ : family reference span only. Patriot Park1959 Su-9 interceptor reference lists span8.54m and length18.06m. The source resembles the later single-engine delta interceptor,not the1946 twin-engine Su-9. Simplified probe/body length remains unchecked."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "su9"
+      ]
+    }
+  ],
+  "materials": {
+    "black.001": {
+      "base_color": [
+        0.010021704249083996,
+        0.010021704249083996,
+        0.010021704249083996
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "dark_gray.001": {
+      "base_color": [
+        0.06071950122714043,
+        0.06071950122714043,
+        0.06071950122714043
+      ],
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "glass.001": {
+      "base_color": [
+        0.012,
+        0.025,
+        0.04
+      ],
+      "metallic": 0.15,
+      "roughness": 0.14,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "red": {
+      "base_color": [
+        0.015,
+        0.018,
+        0.02
+      ],
+      "metallic": 0.1,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "tan.001": {
+      "base_color": [
+        0.34,
+        0.36,
+        0.39
+      ],
+      "metallic": 0.35,
+      "roughness": 0.4,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "changes": [
+    "Source mesh topology,UV bindings,sharp-edge flags and proportions retained; uniform SI scale anchored only to the documented wing span.",
+    "Source render-surface policy corrects closed-shell winding and renders thin/open sheets from both sides; no opacity reduction.",
+    "Original neutral grey scalar coating with dark opaque canopy/intake approximation; no raster textures,marks,publisher scripts or cockpit detail."
+  ],
+  "configuration": "Airborne fixed-exterior distant-view family approximation. Primary span scale only; overall length and precise subtype remain unverified.",
+  "quality": {
+    "physical_span_verified": true,
+    "overall_length_verified": false,
+    "exact_variant_verified": false,
+    "use_scope": "distant_view_family_proxy"
+  }
+}

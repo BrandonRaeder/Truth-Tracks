@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_XB35",
+      "title": "Northrop xb 35",
+      "layers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "excluded_objects": {
+        "tourelles": "All838 source vertices nonfinite; replaced by six documented approximate fairings in the derived recovery. Original corrupt mesh preserved."
+      },
+      "dimensions": {
+        "width": 52.4256,
+        "length": 16.1544
+      },
+      "reference": "https://www.airandspaceforces.com/app/uploads/2025/11/0746_July1946_LR.pdf ; Air Force July1946 pp30-32:172ft span,53ft length,4000sqft wing area,162000lb normal gross weight,12000hp. NACA L5L27 figure3 provides wing turret stations. Heights and centerline fairing placement remain provisional.",
+      "rotors": [
+        {
+          "role": "Engine1Propeller1",
+          "objects": [
+            "helice"
+          ],
+          "pivot": [
+            6.480999946594238,
+            -9.223999977111816,
+            1.1260000467300415
+          ],
+          "axis_flu": [
+            -0.9702957272529602,
+            3.250434588153439e-08,
+            0.24192190170288086
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+        },
+        {
+          "role": "Engine1Propeller2",
+          "objects": [
+            "helice.004"
+          ],
+          "pivot": [
+            6.119991779327393,
+            -9.223999977111816,
+            1.035990595817566
+          ],
+          "axis_flu": [
+            -0.9702957272529602,
+            3.250434588153439e-08,
+            0.24192190170288086
+          ],
+          "spin_rpm": -1100,
+          "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+        },
+        {
+          "role": "Engine2Propeller1",
+          "objects": [
+            "helice.001"
+          ],
+          "pivot": [
+            5.646999835968018,
+            -3.875999927520752,
+            1.149999976158142
+          ],
+          "axis_flu": [
+            -0.9702957272529602,
+            3.250434588153439e-08,
+            0.24192190170288086
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+        },
+        {
+          "role": "Engine2Propeller2",
+          "objects": [
+            "helice.006"
+          ],
+          "pivot": [
+            5.219614028930664,
+            -3.875999927520752,
+            1.0434406995773315
+          ],
+          "axis_flu": [
+            -0.9702957272529602,
+            3.250434588153439e-08,
+            0.24192190170288086
+          ],
+          "spin_rpm": -1100,
+          "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+        },
+        {
+          "role": "Engine3Propeller1",
+          "objects": [
+            "helice.002"
+          ],
+          "pivot": [
+            5.646999835968018,
+            3.875999927520752,
+            1.149999976158142
+          ],
+          "axis_flu": [
+            -0.9702957272529602,
+            3.250434588153439e-08,
+            0.24192190170288086
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+        },
+        {
+          "role": "Engine3Propeller2",
+          "objects": [
+            "helice.007"
+          ],
+          "pivot": [
+            5.219614028930664,
+            3.875999927520752,
+            1.0434406995773315
+          ],
+          "axis_flu": [
+            -0.9702957272529602,
+            3.250434588153439e-08,
+            0.24192190170288086
+          ],
+          "spin_rpm": -1100,
+          "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+        },
+        {
+          "role": "Engine4Propeller1",
+          "objects": [
+            "helice.003"
+          ],
+          "pivot": [
+            6.480999946594238,
+            9.223999977111816,
+            1.1260000467300415
+          ],
+          "axis_flu": [
+            -0.9702957272529602,
+            3.250434588153439e-08,
+            0.24192190170288086
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+        },
+        {
+          "role": "Engine4Propeller2",
+          "objects": [
+            "helice.005"
+          ],
+          "pivot": [
+            6.119991779327393,
+            9.223999977111816,
+            1.035990595817566
+          ],
+          "axis_flu": [
+            -0.9702957272529602,
+            3.250434588153439e-08,
+            0.24192190170288086
+          ],
+          "spin_rpm": -1100,
+          "pivot_basis": "Preserved original shaft frame; paired pivots aligned by documented sub-4cm correction and swept diameter restored to15ft4in. Source14degree tilt retained provisionally; RPM/handedness are visual assumptions."
+        }
+      ],
+      "paint": [
+        0.58,
+        0.6,
+        0.62
+      ],
+      "accent": [
+        0.08,
+        0.09,
+        0.1
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [],
+      "texture_credit": "Northrop XB35:2009 Emmanuel BARANGER visibly printed on main paint image.",
+      "rights_basis": "Main exterior texture author matches named author and independent archive grant. Detailed instrument layers and all other images omitted; corrupt original turret mesh excluded explicitly. Six replacement fairings are original geometry, with uncertainty recorded.",
+      "display_name": "Northrop XB-35 (reconstructed, experimental motion)",
+      "configuration": "Static flight configuration with eight independently rotating four-bladed propellers. Six reconstructed static fairings; four wing positions based on original NACA drawing, two centerline positions approximate. No weapons simulation or historical fit claim.",
+      "prior": {
+        "mass": 73481.96,
+        "area": 371.61216,
+        "power": 8948398,
+        "speed": 95,
+        "envelope": [
+          70,
+          115
+        ]
+      }
+    }
+  ],
+  "held": []
+}

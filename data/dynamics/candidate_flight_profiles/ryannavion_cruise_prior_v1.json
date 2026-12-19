@@ -1,0 +1,40 @@
+{
+  "id": "ryannavion_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 8.621050387800643,
+  "wing_span_m": 10.1854,
+  "wing_area_m2": 17.094159360000003,
+  "mass_kg": 1200.0,
+  "inertia_kg_m2": [
+    2720.7709514536623,
+    2675.610352403914,
+    5126.562238664697
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06556192704278674,
+  "nominal_speed_mps": 50.0,
+  "accepted_speed_range_mps": [
+    40.0,
+    60.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Ryan Navion family-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from Navion-family wingspan33ft5in (10.1854m) from retained NTSB docket specification attachment; a specific1947owner publishes33ft4.5in. Explicit source ailes wing geometry anchors uniform scale; optional source tip tanks remain outside that aerodynamic reference. Full source length remains within5percent of family length. Full height and tip-tank variant remain uncalibrated; no manufacturer CAD claim.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Navion-family wingspan33ft5in (10.1854m) from retained NTSB docket specification attachment; a specific1947owner publishes33ft4.5in. Explicit source ailes wing geometry anchors uniform scale; optional source tip tanks remain outside that aerodynamic reference. Full source length remains within5percent of family length. Full height and tip-tank variant remain uncalibrated; no manufacturer CAD claim.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 137954.47632000002,
+  "propulsive_efficiency": 0.8
+}

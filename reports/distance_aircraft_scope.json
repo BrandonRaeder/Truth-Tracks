@@ -1,0 +1,36 @@
+{
+  "classification": "progress",
+  "runtime_admitted": false,
+  "models": [
+    "BlendSwap_CaudronG3",
+    "BlendSwap_FokkerTV",
+    "BlendSwap_Pe8",
+    "BlendSwap_Draco",
+    "BlendSwap_Saratoga",
+    "BlendSwap_Do26",
+    "BlendSwap_MirageIIING",
+    "BlendSwap_F11Tiger",
+    "BlendSwap_MewGull",
+    "BlendSwap_Campini",
+    "BlendSwap_P1101",
+    "BlendSwap_T50",
+    "BlendSwap_Hornet",
+    "BlendSwap_X19",
+    "BlendSwap_Adversary_fuselage",
+    "BlendSwap_Adversary_TU14_Bison",
+    "BlendSwap_Adversary_yak_50",
+    "BlendSwap_Adversary_j7g"
+  ],
+  "acceptance": "User17Oct: wrap up aircraft for almost exclusively distant use, then water/clouds/fog followed by building and scenery diversity/detail.",
+  "limitations": [
+    "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+    "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+    "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+    "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+    "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+  ],
+  "deferred": [
+    "Libelle: no established real built aircraft identity; keep out of realistic population.",
+    "Nimitz is a ship, handled with subsequent water/ship work rather than blocking aircraft completion."
+  ]
+}

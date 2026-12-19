@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "source_stage": {
+    "file": "tmp/urban_canopy_online_integration_v2/integration.patch",
+    "sha256": "c5eda7ab6413c830cef892183053bde50fa9863ff33f01f1634e331e1505f18f",
+    "bytes": 7614
+  },
+  "native_source_stage": "reports/urban_tree_sway_source_promotion_v1.json",
+  "merged_files": [
+    {
+      "file": "data/assets/vegetation/original_urban_canopy_online_code.json",
+      "sha256": "c4ffadbef2253b63375258e336a0dcd6ef1642868e3872d03492ca0cfaed7b50"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "sha256": "3b29e7ca7ac929c7d12a07727e4a7cb4bad475cf23fb4753257e77c1fc820593"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "sha256": "53b0620573a324fc22fa193f65dc4ecae78b3c234f08c67fe1ca1ab56aa295ae"
+    },
+    {
+      "file": "Source/TruthTracks/TruthUI.cpp",
+      "sha256": "cdc49bd07087cf8fb2f18c7e6a0d4bbd237afe86e289c9b038b72e3ad5a82807"
+    },
+    {
+      "file": "tools/prepare_location.py",
+      "sha256": "626d07e8efe7136a2c829417adf91f71177fa0a151956f4d33af388aadace43c"
+    },
+    {
+      "file": "tools/prepare_urban_canopy_optional.py",
+      "sha256": "74963b76eff5de53d41df16624fffc65443697f8dd482427405119ea7136afa1"
+    },
+    {
+      "file": "tools/URBAN_CANOPY_ONLINE_LICENSE",
+      "sha256": "f4b3a61dc176cd7cd2a7a1fb009058bf201fe91c7362f5d310f043dca496fa1d"
+    }
+  ],
+  "root_adjustment": "Append tree completion message to existing imagery-resolution feedback.",
+  "backup": "Saved/Diagnostics/urban_canopy_online_before_v1",
+  "compiled": false
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "tools/GROUND_VEHICLE_LICENSE",
+  "grant": "Only the original code files and original integration contributions listed here are granted under MIT. Downloaded vehicles, source images, notices, metadata grants, Unreal Engine and Blender remain separately licensed.",
+  "files": [
+    "tools/ground_vehicle_contract.py",
+    "tools/ground_vehicle_batch_blender.py",
+    "tools/ground_vehicle_analyze_blender.py",
+    "tools/ground_vehicle_catalog.py",
+    "tools/ground_vehicle_author_paint.py",
+    "tools/ground_vehicle_first_request.py",
+    "tools/ground_vehicle_prepare_request.py",
+    "tools/ground_vehicle_civilian_request.py",
+    "tools/ground_vehicle_run_batch.py",
+    "tools/ground_vehicle_fixture_blender.py",
+    "tools/tests/test_ground_vehicle_contract.py",
+    "tmp/ground_vehicle_batch/intake.py",
+    "tmp/ground_vehicle_batch/intake_append_02.py",
+    "tmp/ground_vehicle_batch/inspect_batch.py",
+    "tmp/ground_vehicle_batch/plan_ground_batches.py",
+    "tmp/ground_vehicle_batch/recover_source_metadata.py",
+    "tmp/ground_vehicle_batch/fetch_metadata.py",
+    "tmp/ground_vehicle_batch/fetch_supplement_metadata.py",
+    "tmp/ground_vehicle_batch/resolve_legacy_metadata.py",
+    "tmp/ground_vehicle_batch/enrich_inventory.py",
+    "tmp/ground_vehicle_batch/merge_append_evidence.py",
+    "tmp/ground_vehicle_batch/run_conversion_wave01.py",
+    "Source/TruthTracks/GroundVehicleSupport.h",
+    "Source/TruthTracks/TruthGroundVehicles.cpp",
+    "tools/ground_vehicle_visual_budget_blender.py",
+    "tools/ground_vehicle_visual_budget_fixture_blender.py",
+    "tools/ground_vehicle_review_blender.py",
+    "tools/ground_vehicle_remaining_request.py",
+    "tools/ground_vehicle_direction_blender.py"
+  ],
+  "original_integration_contributions_only": [
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "scope": "Ground visual catalog selection, source-versus-varied paint controls and generic runtime visual support declarations. Unreal Engine declarations/API dependencies are not relicensed."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "scope": "Ground catalog lifecycle/CLI integration and size-aware native traffic spacing/vehicle length inputs."
+    },
+    {
+      "file": "Source/TruthTracks/TruthVehicles.cpp",
+      "scope": "Generic hash-bound ground visuals and full-envelope road placement with explicit approximate support, source appearance and selective paint overrides."
+    },
+    {
+      "file": "Source/TruthTracks/TruthUI.cpp",
+      "scope": "Ground vehicle source appearance and varied body-paint controls."
+    }
+  ],
+  "asset_license_boundary": "Per-vehicle preparation manifests preserve the specific source grant, author, evidence receipts and conversion changes. Code licensing is not an asset ownership or trademark grant."
+}

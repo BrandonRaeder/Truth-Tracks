@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_Adversary_mig15",
+      "title": "MiG-15 family proxy",
+      "display_name": "MiG-15 family proxy (experimental cruise)",
+      "reference": "https://www.planesoffame.org/aircraft/plane-MiG-15-flyer : Planes of Fame flying MiG-15bis exhibit: span33ft1in,length33ft2in. Source family proxy fitted to this envelope; not identified as that serial or modification state.",
+      "prior": {
+        "mass": 5000.0,
+        "area": 20.6,
+        "thrust": 26700.0,
+        "speed": 200.0,
+        "envelope": [
+          140.0,
+          240.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Adversary_mig_17",
+      "title": "MiG-17 family proxy",
+      "display_name": "MiG-17 family proxy (experimental cruise)",
+      "reference": "https://tetonaviation.com/mig-17 : Teton Aviation operator MiG-17: span31ft7in,length37ft3in. Source family proxy fitted to this operator envelope; exact source subtype/probe definition not verified. Other museum published lengths differ; no manufacturer CAD claim.",
+      "prior": {
+        "mass": 5500.0,
+        "area": 22.6,
+        "thrust": 26000.0,
+        "speed": 200.0,
+        "envelope": [
+          150.0,
+          260.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Adversary_su7",
+      "title": "Su-7 family proxy",
+      "display_name": "Su-7 family proxy (experimental cruise)",
+      "reference": "https://muzeumlotnictwa.pl/eksponaty/suchoj-su-7bm/ : Polish Aviation Museum Su-7BM: span9.30m,length16.6m explicitly without the air-pressure probe. Source family proxy uses this non-probe body envelope; exact BM/BKL serial/configuration not identified.",
+      "prior": {
+        "mass": 10500.0,
+        "area": 34.0,
+        "thrust": 60000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          270.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Adversary_yak23",
+      "title": "Yak-23 family proxy with tanks",
+      "display_name": "Yak-23 family proxy with tanks (experimental cruise)",
+      "reference": "https://muzeumlotnictwa.pl/en/exhibits/jakowlew-jak-23-2/ : Polish Aviation Museum Yak-23: wing span8.73m,length8.16m. Source airframe is the span reference; external wingtip tanks remain,so total visual beam is slightly wider. Exact source serial and gear-up height unverified.",
+      "prior": {
+        "mass": 2900.0,
+        "area": 13.5,
+        "thrust": 15600.0,
+        "speed": 170.0,
+        "envelope": [
+          120.0,
+          215.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    }
+  ]
+}

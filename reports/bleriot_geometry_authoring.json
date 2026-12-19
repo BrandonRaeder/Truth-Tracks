@@ -1,0 +1,168 @@
+{
+  "id": "Bleriot",
+  "title": "Bleriot XI",
+  "passed": true,
+  "source": {
+    "file": "Saved/AssetReview/downloads/89f9086df17e232abe12/legacy_migration_ae42af8cb299f3ad8603/derived.blend",
+    "sha256": "a754fe77c46f53aa9d4c2e64a19eb194810ccbd561fafef810c0b9d4ce3ece2c"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/89f9086df17e232abe12/extracted/bleriot-XI/bleriot-XI.blend",
+    "archive_entry": "bleriot-XI/bleriot-XI.blend",
+    "bytes": 8343476,
+    "sha256": "ae42af8cb299f3ad8603cadd9d06c9b099f79822314572f006c343369a1a2528"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/pioneer_hss_flight/Bleriot/flight.blend",
+    "sha256": "a3055b35817136e5368beec95c4699cd92260eb7041c0ea289c9673330a71f9d"
+  },
+  "objects": [
+    "ailes",
+    "ailes2",
+    "ailesD1",
+    "ailesD2",
+    "ailesD3",
+    "ailesD4",
+    "ailesG1",
+    "ailesG2",
+    "ailesG3",
+    "ailesG4",
+    "ailestrans",
+    "ailestransD1",
+    "ailestransD2",
+    "ailestransD3",
+    "ailestransD4",
+    "ailestransG1",
+    "ailestransG2",
+    "ailestransG3",
+    "ailestransG4",
+    "axeavantD",
+    "axeavantG",
+    "axedessous",
+    "axedessus",
+    "axequeue",
+    "barreaile",
+    "bidon1",
+    "bidon2",
+    "bidon3",
+    "bidon4",
+    "bol",
+    "cadre",
+    "cables",
+    "derive",
+    "fuselage",
+    "gouverne",
+    "gouverne2",
+    "helice",
+    "moteur",
+    "prisesressort",
+    "profondeur",
+    "profondeur2",
+    "ressortD1",
+    "ressortD1B",
+    "ressortD2",
+    "ressortD2B",
+    "ressortG1",
+    "ressortG1B",
+    "ressortG2",
+    "ressortG2B",
+    "roueA",
+    "roueD",
+    "roueG",
+    "siege",
+    "suspensionAD",
+    "suspensionAG",
+    "suspensionbarre",
+    "suspensionBD",
+    "suspensionBG",
+    "suspensionCD",
+    "suspensionCG",
+    "suspensionQA",
+    "suspensionQB",
+    "suspensionQC",
+    "suspensionQD",
+    "suspensionQE",
+    "suspensionQF",
+    "volant"
+  ],
+  "materials": {
+    "TT_Wood": {
+      "base_color": [
+        0.23,
+        0.095,
+        0.028
+      ],
+      "metallic": 0.0,
+      "roughness": 0.55,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Linen": {
+      "base_color": [
+        0.68,
+        0.55,
+        0.33
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Metal": {
+      "base_color": [
+        0.07,
+        0.075,
+        0.08
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Rubber": {
+      "base_color": [
+        0.023,
+        0.023,
+        0.023
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "rotors": [
+    {
+      "role": "Propeller",
+      "objects": [
+        "helice"
+      ],
+      "pivot_source": [
+        -1.6237825155258179,
+        0.0,
+        0.0039789676666259766
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "spin_rpm": 1200.0,
+      "basis": "Two-blade source propeller radial bounds centre; 1200RPM is an uncoupled visual prior, not a verified Anzani engine operating speed."
+    }
+  ],
+  "changes": {
+    "source_dimensions": [
+      7.734267234802246,
+      8.464529991149902,
+      2.5128859281539917
+    ],
+    "source_forward_factor": 0.8841377222733092,
+    "basis": "Explicit source-X shortening before uniform SI normalization to the owner collection early Anzani-family span/length. Approximate proportion repair, not CAD or serial reconstruction. Reviewed full wing/rib/cloth layers retained, including segmented wing-warp geometry in its frozen neutral pose.",
+    "omissions": [
+      "Detailed instrument layer10, publisher scripts and all source images. Missing exterior image placeholders are not used."
+    ]
+  },
+  "source_files_modified": false,
+  "runtime_admitted": false
+}

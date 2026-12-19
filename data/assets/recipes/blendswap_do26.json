@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Do26",
+  "title": "Dornier Do 26 (distant approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/cbcf4b62d4c16ad9f519/review.blend",
+    "sha256": "6d4ba152e92a201e1598f69f06dade1934dd6ff96a903131c8ac12a5b3be12d5"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/cbcf4b62d4c16ad9f519/source.blend",
+    "bytes": 6693748,
+    "sha256": "cbcf4b62d4c16ad9f5192f9590607abb9566070dfe5f170948e627cefc49336f",
+    "archive_entry": "Dornier Do 26.blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/26706",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_do26.json",
+        "sha256": "6341c62bc82391fc0e427171ff4dc80f0bb146dbeb7690e153d70dd04dd07880"
+      }
+    ],
+    "notice": "Corresponding uploader-declared CC BY4 plain selected exterior. Account declaration does not independently warrant upstream ownership. No GPL code/FDM, source scripts, bitmaps or detailed instruments imported.",
+    "third_party_rights_pending": false,
+    "conflicting_terms": false
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 30.0
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Rounded30m flying-boat family span prior; supplied29.952m SI-like source. Fixed gear/floats; height, propeller diameter, exact rear nacelle hinge and performance uncalibrated."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "airDE",
+        "airDI",
+        "airGE",
+        "airGI",
+        "antenne",
+        "coque",
+        "derive",
+        "direction",
+        "entrees",
+        "flotteurD",
+        "flotteurG",
+        "fuselage",
+        "intmoteurD",
+        "intmoteurG",
+        "moteurD",
+        "moteurG",
+        "moteurs",
+        "porte",
+        "profondeurD",
+        "profondeurG",
+        "tourvitres",
+        "trous",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    },
+    {
+      "role": "RightFront",
+      "objects": [
+        "heliceDA",
+        "bolDA"
+      ],
+      "pivot_source": [
+        -6.921357154846191,
+        2.918225049972534,
+        -0.1091180071234703
+      ],
+      "axis_source": [
+        -1,
+        0,
+        0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration. Uncoupled visual RPM prior.",
+      "motion": "rotor"
+    },
+    {
+      "role": "RightRear",
+      "objects": [
+        "heliceDB",
+        "bolDB"
+      ],
+      "pivot_source": [
+        0.12881157906257598,
+        2.9182250982198576,
+        0.2921459444406632
+      ],
+      "axis_source": [
+        -0.9848077521541906,
+        2.2641149915507268e-08,
+        -0.17364818253298775
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration. Uncoupled visual RPM prior.",
+      "motion": "rotor"
+    },
+    {
+      "role": "LeftFront",
+      "objects": [
+        "heliceGA",
+        "bolGA"
+      ],
+      "pivot_source": [
+        -6.921357154846191,
+        -2.917409896850586,
+        -0.1091180071234703
+      ],
+      "axis_source": [
+        -1,
+        0,
+        0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration. Uncoupled visual RPM prior.",
+      "motion": "rotor"
+    },
+    {
+      "role": "LeftRear",
+      "objects": [
+        "heliceGB",
+        "bolGB"
+      ],
+      "pivot_source": [
+        0.1287933624513105,
+        -2.9174104219585963,
+        0.2921417710753117
+      ],
+      "axis_source": [
+        -0.9848077521541906,
+        2.2641149915507268e-08,
+        -0.17364818253298775
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration. Uncoupled visual RPM prior.",
+      "motion": "rotor"
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.47,
+        0.5,
+        0.52
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed source landing gear/controls and selected exterior. Important rotors animate; small moving parts remain static.",
+  "changes": [
+    "Uniform size normalization and explicit exterior selection; source indexed shape preserved unless a separately recorded rigid pose is applied.",
+    "Original unbranded scalar finish; publisher images/scripts and detailed instrument/font layers omitted. Explicit Unreal sidedness/winding preparation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_or_class_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "calibrated_dimensions": false,
+    "approximate_scale_basis": "Rounded30m flying-boat family span prior; supplied29.952m SI-like source. Fixed gear/floats; height, propeller diameter, exact rear nacelle hinge and performance uncalibrated.",
+    "default_scene_allowed": false,
+    "limitations": [
+      "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+      "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+      "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+      "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+      "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+    ]
+  },
+  "source_poses": [
+    {
+      "objects": [
+        "moteurD",
+        "intmoteurD",
+        "heliceDB",
+        "bolDB"
+      ],
+      "pivot_source": [
+        -2.24795,
+        2.918,
+        -0.185
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": 10.0,
+      "basis": "Approximate rear nacelle attachment centre; inverse10degree raised source pose, whole rear engine/propeller assembly. No exact hinge/seam claim."
+    },
+    {
+      "objects": [
+        "moteurG",
+        "intmoteurG",
+        "heliceGB",
+        "bolGB"
+      ],
+      "pivot_source": [
+        -2.24795,
+        -2.918,
+        -0.185
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": 10.0,
+      "basis": "Approximate rear nacelle attachment centre; inverse10degree raised source pose, whole rear engine/propeller assembly. No exact hinge/seam claim."
+    }
+  ],
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    },
+    "original_unbranded": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.47,
+            0.5,
+            0.52
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    }
+  }
+}

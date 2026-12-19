@@ -1,0 +1,40 @@
+{
+  "id": "t6_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 8.867081611288718,
+  "wing_span_m": 12.8016,
+  "wing_area_m2": 23.57,
+  "mass_kg": 2400,
+  "inertia_kg_m2": [
+    7866.28620288,
+    5661.009813690326,
+    12850.93121574181
+  ],
+  "propulsion": "power_prior",
+  "power_w": 447420,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.05722571356179574,
+  "nominal_speed_mps": 70,
+  "accepted_speed_range_mps": [
+    52,
+    90
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured North American T6 Texan-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196107/north-american-t-6d-mosquito/ ; Uniform span scaling with independent length check. Source subtype remains a family-level description. Source level-fuselage gear-down height differs from museum ground height; full ground-pose height is unresolved and not accepted by this span/length check.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

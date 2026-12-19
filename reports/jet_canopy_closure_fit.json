@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "Mirage5",
+      "frame": "canope",
+      "source_boundary": "Mirage5_canope_boundary1",
+      "target_boundary": "Mirage5_fuselage_boundary0",
+      "vertices": 38,
+      "maximum_boundary_error_source_units": 1.285439957903627e-06,
+      "operation": {
+        "objects": [
+          "canope",
+          "verriere"
+        ],
+        "pivot_source": [
+          0,
+          0,
+          0
+        ],
+        "axis_source": [
+          0,
+          1,
+          0
+        ],
+        "angle_deg": -55.0,
+        "translation_source": [
+          -0.4489149461035993,
+          1.272372616624222e-08,
+          1.7630111986661436
+        ],
+        "basis": "Archived opening angle plus centroid translation aligns the explicitly selected canopy outer boundary with its matching fuselage cockpit rim to less than0.00001source units. Fixed rigid closure; manufacturer hinge not identified."
+      }
+    },
+    {
+      "id": "MirageIV",
+      "frame": "canope1",
+      "source_boundary": "MirageIV_canope1_boundary1",
+      "target_boundary": "MirageIV_fuselage_boundary1",
+      "vertices": 58,
+      "maximum_boundary_error_source_units": 1.27649862527655e-06,
+      "operation": {
+        "objects": [
+          "canope1",
+          "vitres1"
+        ],
+        "pivot_source": [
+          0,
+          0,
+          0
+        ],
+        "axis_source": [
+          0,
+          1,
+          0
+        ],
+        "angle_deg": -45.0,
+        "translation_source": [
+          -1.1311867741554984,
+          -2.302655531383968e-07,
+          3.502927108540375
+        ],
+        "basis": "Archived opening angle plus centroid translation aligns the explicitly selected canopy outer boundary with its matching fuselage cockpit rim to less than0.00001source units. Fixed rigid closure; manufacturer hinge not identified."
+      }
+    },
+    {
+      "id": "MirageIV",
+      "frame": "canope2",
+      "source_boundary": "MirageIV_canope2_boundary0",
+      "target_boundary": "MirageIV_fuselage_boundary5",
+      "vertices": 26,
+      "maximum_boundary_error_source_units": 1.120467580195498e-06,
+      "operation": {
+        "objects": [
+          "canope2",
+          "vitres2"
+        ],
+        "pivot_source": [
+          0,
+          0,
+          0
+        ],
+        "axis_source": [
+          0,
+          1,
+          0
+        ],
+        "angle_deg": -45.0,
+        "translation_source": [
+          -0.6739805443463736,
+          -2.747733710988926e-07,
+          2.3991331693077154
+        ],
+        "basis": "Archived opening angle plus centroid translation aligns the explicitly selected canopy outer boundary with its matching fuselage cockpit rim to less than0.00001source units. Fixed rigid closure; manufacturer hinge not identified."
+      }
+    }
+  ],
+  "source_geometry": {
+    "file": "Saved/AssetReview/legacy_jet_batch/canopy_points.npz",
+    "sha256": "34d02bbc750b0c27565c89e2392c879eec7736a7ede2539f6a510cb267e19a62"
+  },
+  "accepted_models": [
+    "Mirage5",
+    "MirageIV"
+  ],
+  "held": [
+    {
+      "id": "Jaguar",
+      "reason": "Complete frame is a closed tube rather than a matching boundary loop. Exploratory body-rim fit leaves71.6mm maximum mismatch; not accepted for native flight configuration."
+    }
+  ],
+  "scope": "Explicit source-unit geometric correspondence only. No stretching,scale,vertex deletion or animation. Mirage manufacturer hinge and Jaguar closure remain uncalibrated."
+}

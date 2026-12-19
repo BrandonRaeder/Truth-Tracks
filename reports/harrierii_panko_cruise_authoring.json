@@ -1,0 +1,69 @@
+{
+  "id": "HarrierII",
+  "title": "Harrier II",
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/202b6e14b5ffa5d8e784/source.blend",
+    "bytes": 3803144,
+    "archive_entry": "Harrier II.blend",
+    "sha256": "202b6e14b5ffa5d8e78454576a52f036c28571223bf12ebb8a297bd844942aea"
+  },
+  "source": {
+    "file": "Saved/AssetReview/internal_geometry_review/202b6e14b5ffa5d8e784/uv_restored.blend",
+    "sha256": "765388c2c465b2cdbace5f920de158d71b9146f7a39d3c9d90b0199ea62540fd"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/panko_cruise/HarrierII/flight.blend",
+    "sha256": "4f01f93ba992a129f5c24e7b9689e3ecad337dd3811f22debdd2041f1b1b942d"
+  },
+  "objects": [
+    "Canopy",
+    "Engines",
+    "Fuel.pipe",
+    "Fuselage.1",
+    "Fuselage.2",
+    "Rpads",
+    "Wing.1",
+    "Wing.2",
+    "Wing.3"
+  ],
+  "materials": {
+    "TT_Original_Paint": {
+      "base_color": [
+        0.23,
+        0.27,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Window": {
+      "base_color": [
+        0.018,
+        0.03,
+        0.045
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "rotors": [],
+  "omitted_objects": [
+    "Cockpit",
+    "Landing.wheels",
+    "Fuel.tank",
+    "Lazer.bombes",
+    "Missiles",
+    "Pylon.missiles"
+  ],
+  "changes": [
+    "Explicit cruise gear/store/interior omissions; fixed source airframe and control surfaces retained.",
+    "Original unmarked scalar paint with opaque glossy windows; all source images/shaders/scripts omitted.",
+    "Fixed forward-flight jet exterior; no VTOL/nozzle transition model."
+  ],
+  "source_files_modified": false,
+  "runtime_admitted": false
+}

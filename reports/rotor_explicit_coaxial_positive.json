@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "manifest": {
+    "file": "Saved/AssetReview/prepared/BlendSwap_Ka50/manifest.json",
+    "sha256": "ee866964b2ae02c242cb1364bc7aa310f8522867a2dcef338e06dc17fb677ff5"
+  },
+  "rotors": [
+    {
+      "role": "UpperRotor",
+      "expected_diameter_m": 14.5,
+      "actual_diameter_m": 14.500000749543819,
+      "fbx": {
+        "file": "Saved/AssetReview/prepared/BlendSwap_Ka50/BlendSwap_Ka50_UpperRotor.fbx",
+        "sha256": "38dc5d947d2c039333af4df0c6f2a300a85a06e0f06952eb9e76c0b100e567fd"
+      }
+    },
+    {
+      "role": "LowerRotor",
+      "expected_diameter_m": 14.5,
+      "actual_diameter_m": 14.499999365796707,
+      "fbx": {
+        "file": "Saved/AssetReview/prepared/BlendSwap_Ka50/BlendSwap_Ka50_LowerRotor.fbx",
+        "sha256": "df8e83b60107f4d71efdbc68f900338d2387bf0efa82a3c520b1988cbf4e2ca2"
+      }
+    }
+  ],
+  "coaxial_offset_m": 8.324378578987586e-09,
+  "coaxial_pairs": [
+    {
+      "roles": [
+        "UpperRotor",
+        "LowerRotor"
+      ],
+      "offset_m": 8.324378578987586e-09
+    }
+  ],
+  "scope": "Actual exported geometry only. Does not establish aerodynamic blade section, flapping or calibrated vehicle handling."
+}

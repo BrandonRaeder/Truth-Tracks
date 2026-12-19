@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "tools/ASSET_PIPELINE_LICENSE",
+  "grant": "Only the original code files and original integration contributions listed here are granted under MIT. No downloaded Blender model, source image, geographic data, Blender application or Unreal Engine is relicensed.",
+  "files": [
+    "tools/inventory_ship_downloads.py",
+    "tools/inspect_ship_frozen_blender.py",
+    "tools/create_ship_conversion_request.py",
+    "tools/prepare_ship_batch_blender.py",
+    "tools/check_ship_surface_batch_blender.py",
+    "tools/shared_marine_catalog.py",
+    "tools/validate_shared_marine_staging.py"
+  ],
+  "original_integration_contributions_only": [
+    {
+      "file": "tools/inspect_staged_assets_blender.py",
+      "scope": "Guard absent legacy node_tree during read-only material inventory"
+    },
+    {
+      "file": "tools/freeze_cycles_aircraft_blender.py",
+      "scope": "Explicit geometry-only Blender Internal review opt-in; existing Cycles default unchanged"
+    },
+    {
+      "file": "tools/prepare_asset_blender.py",
+      "scope": "Bounded output-root argument for isolated Saved staging"
+    },
+    {
+      "file": "tools/asset_geometry.py",
+      "scope": "Finite explicit source reference origin for declared scenario waterlines"
+    },
+    {
+      "file": "tools/asset_surfaces_blender.py",
+      "scope": "One closed-component normal recalculation call while preserving source sheets and existing topology/material/UV checks"
+    },
+    {
+      "file": "tests/test_asset_pipeline.py",
+      "scope": "Hull-length and waterline normalization with taller mast and invalid-reference refusal"
+    },
+    {
+      "file": "tools/import_prepared_asset_review.py",
+      "scope": "Detached complete FStaticMaterial slot copies assigned as one array, with exact material/name/UV streaming/overlay post-compilation readback; preserves existing import/bounds/Nanite checks"
+    }
+  ]
+}

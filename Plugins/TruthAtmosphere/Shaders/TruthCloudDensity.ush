@@ -1,0 +1,151 @@
+// SPDX-License-Identifier: MIT
+// Original bounded, advected optical density. This is a procedural appearance
+// model, not prognostic weather, droplet microphysics or measured cloud water.
+#ifndef TRUTH_CLOUD_DENSITY
+#define TRUTH_CLOUD_DENSITY
+
+uint TruthCloudHash(uint2 p) {
+    uint v=p.x*0x9e3779b9u+p.y*0x85ebca6bu+0x68bc21ebu;
+    v^=v>>16;v*=0x7feb352du;v^=v>>15;v*=0x846ca68bu;return v^(v>>16);
+}
+float TruthCloudValue2(float2 uv,uint cells) {
+    float2 p=frac(uv)*cells;int2 i=int2(floor(p));float2 f=frac(p);f=f*f*f*(f*(f*6-15)+10);
+    uint mask=cells-1;
+    float a=(TruthCloudHash(uint2(i)&mask)&0x00ffffffu)*(1.0/16777215.0);
+    float b=(TruthCloudHash(uint2(i+int2(1,0))&mask)&0x00ffffffu)*(1.0/16777215.0);
+    float c=(TruthCloudHash(uint2(i+int2(0,1))&mask)&0x00ffffffu)*(1.0/16777215.0);
+    float d=(TruthCloudHash(uint2(i+int2(1,1))&mask)&0x00ffffffu)*(1.0/16777215.0);
+    return lerp(lerp(a,b,f.x),lerp(c,d,f.x),f.y);
+}
+float TruthCloudWeather(float2 uv) {
+    float w=.57*TruthCloudValue2(uv,8)+.29*TruthCloudValue2(uv+float2(.371,.173),16)+.14*TruthCloudValue2(uv+float2(.117,.713),32);
+    return saturate(.5+(w-.5)*1.45);
+}
+float TruthCloudLocalCoverage(float coverage,float weather) {
+    if(coverage<=0)return 0;
+    coverage=saturate(coverage);
+    // Coverage opens/closes broad regions rather than starving every cloud of
+    // its interior at low settings. It is an artistic control, not sky octas.
+    return smoothstep(1-coverage-.12,1-coverage+.12,weather)*lerp(.72,1.0,coverage);
+}
+float3 TruthCloudENU(float3 PositionCm) {return PositionCm*float3(.01,-.01,.01);}
+float TruthCloudNominalRayStepM(float ShadowDistanceCm) {
+    float stepM=0;
+    // These are existing UE cloud-pass uniforms, not added scenario controls.
+    // Generic volume previews use only the explicit view/pixel footprint.
+#if (defined(SHADER_RENDERVIEW_PS) && SHADER_RENDERVIEW_PS) || (defined(SHADER_RENDERVIEW_CS) && SHADER_RENDERVIEW_CS)
+    stepM=.01/max(1e-9,float(RenderVolumetricCloudParameters.SampleCountMax)*RenderVolumetricCloudParameters.InvDistanceToSampleCountMax);
+    if(ShadowDistanceCm>0)stepM=.01*RenderVolumetricCloudParameters.ShadowTracingMaxDistance/max(2.0,float(RenderVolumetricCloudParameters.ShadowSampleCountMax));
+#endif
+    return min(stepM,4096.0);
+}
+float TruthCloudNoiseMip(float PixelFootprintM,float RayStepM,float3 RayDirection,float3 UVScale,float Size,float Period,float MaxMip) {
+    // A conservative isotropic mip for an anisotropic transformed volume. Ray
+    // spacing is nominal: native depth-clipped/capped intervals are not exposed
+    // as material inputs. This is not exact nonlinear-density integration.
+    float pixelSpan=PixelFootprintM*max(UVScale.x,max(UVScale.y,UVScale.z));
+    float3 raySpan=abs(RayDirection)*UVScale*RayStepM;
+    float footprint=max(pixelSpan,max(raySpan.x,max(raySpan.y,raySpan.z)));
+    return clamp(log2(max(1.0,footprint*Size/Period)),0.0,MaxMip);
+}
+float TruthCloudHeight(float altitude,float base,float thickness) {return (altitude-base)/max(thickness,50.0);}
+float TruthCloudHeightEnvelope(float h,float type,float weather) {
+    if(h<=0||h>=1)return 0;
+    float lower=smoothstep(0,.075,h);
+    float upper=1-smoothstep(lerp(.62,.82,weather),.995,h);
+    if(type>1.5&&type<2.5)return lower*(1-smoothstep(.78,.995,h));
+    if(type>2.5&&type<3.5)return lower*(1-smoothstep(.84,.998,h));
+    if(type>3.5)return smoothstep(0,.20,h)*(1-smoothstep(.55,1,h));
+    return lower*upper*lerp(.55,1.0,smoothstep(.06,.30,h));
+}
+
+// Weather/profile evaluation is cached by UE's conservative-density input.
+// x is an occupancy bound (not density), y/z are deck coverage and w weather.
+float4 TruthCloudConservative(float3 PositionCm,float AltitudeCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,float4 CloudWeatherPhase) {
+    if(CloudType<.5||CloudExtinctionPerM<=0)return 0;
+    float altitude=AltitudeCm*.01;float3 p=TruthCloudENU(PositionCm);
+    float2 uv=p.xy/32768.0+CloudWeatherPhase.xy;
+    float weather=TruthCloudWeather(uv);
+    float mainCoverage=TruthCloudLocalCoverage(CloudCoverage,weather);
+    float upperWeather=TruthCloudWeather(uv.yx+float2(.413,.637));
+    float upperCoverage=CloudType<3.5?TruthCloudLocalCoverage(CloudCirrusCoverage,upperWeather):0;
+    float mainHeight=TruthCloudHeight(altitude,CloudBaseM,CloudThicknessM);
+    float upperHeight=TruthCloudHeight(altitude,CloudCirrusBaseM,CloudCirrusThicknessM);
+    // Exact empty height/coverage regions only; detailed erosion only removes.
+    if(mainHeight<=0||mainHeight>=1||CloudCoverage<=0)mainCoverage=0;
+    if(upperHeight<=0||upperHeight>=1||CloudCirrusCoverage<=0)upperCoverage=0;
+    return float4((mainCoverage>0||upperCoverage>0)?1.0:0.0,mainCoverage,upperCoverage,weather);
+}
+
+float TruthCloudDeck(float3 p,float altitude,float base,float thickness,float type,float coverage,float weather,
+    float PixelFootprintM,float RayStepM,float3 RayDirection,
+    float4 shapePhase,float4 erosionPhase,Texture3D shapeNoise,SamplerState shapeSampler,Texture3D erosionNoise,SamplerState erosionSampler) {
+    float h=TruthCloudHeight(altitude,base,thickness);
+    float envelope=TruthCloudHeightEnvelope(h,type,weather);
+    if(coverage<=0||envelope<=0)return 0;
+    float3 shapeUV=p/4096.0+shapePhase.xyz;
+    float3 erosionUV=p/512.0+erosionPhase.xyz;
+    // Integer UV transforms preserve the native modulo-phase seams exactly.
+    // Cirrus stretches across one horizontal axis into narrow ragged filaments.
+    bool cirrus=type>3.5;
+    float3 shapeScale=cirrus?float3(1,8,2):float3(1,1,1);
+    float3 erosionScale=cirrus?float3(1,3,1):float3(1,1,1);
+    shapeUV*=shapeScale;erosionUV*=erosionScale;
+    float shapeMip=TruthCloudNoiseMip(PixelFootprintM,RayStepM,RayDirection,shapeScale,128,4096,7);
+    float erosionMip=TruthCloudNoiseMip(PixelFootprintM,RayStepM,RayDirection,erosionScale,32,512,5);
+    float4 shape=shapeNoise.SampleLevel(shapeSampler,frac(shapeUV),shapeMip);
+    float3 erosion=erosionNoise.SampleLevel(erosionSampler,frac(erosionUV),erosionMip).rgb;
+    float billow=shape.r;
+    if(type>1.5&&type<2.5)billow=.48+.52*billow;
+    if(type>2.5&&type<3.5)billow=saturate(billow+smoothstep(.56,.78,h)*.15);
+    float threshold=1-coverage;
+    float body=saturate((billow-threshold)/max(coverage,.025));
+    float detail=dot(erosion,float3(.60,.28,.12));
+    // Erode borders more than dense interiors; no detail-animated opacity.
+    float edgeErosion=(1-detail)*lerp(.28,.07,body);
+    if(cirrus){body=saturate((shape.r*.65+shape.g*.35-(1-coverage))/max(coverage,.025));edgeErosion=(1-detail)*.20;}
+    float density=saturate((body-edgeErosion)*2.3)*envelope;
+    return density*(cirrus?.16:1.0);
+}
+
+float3 TruthCloudExtinction(float3 PositionCm,float AltitudeCm,float4 Conservative,
+    float3 CameraPositionCm,float2 ViewSize,float2 TanHalfFov,float ShadowDistanceCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,
+    float4 CloudWeatherPhase,float4 CloudShapePhase,float4 CloudErosionPhase,
+    Texture3D CloudShapeNoise128,SamplerState CloudShapeNoise128Sampler,
+    Texture3D CloudErosionNoise32,SamplerState CloudErosionNoise32Sampler) {
+    if(Conservative.x<=0||CloudType<.5)return 0;
+    float3 p=TruthCloudENU(PositionCm);float altitude=AltitudeCm*.01;
+    float3 cameraDelta=TruthCloudENU(PositionCm-CameraPositionCm);
+    float distanceM=length(cameraDelta);
+    float2 pixelAngle=2*abs(TanHalfFov)/max(ViewSize,float2(1,1));
+    float pixelFootprintM=distanceM*max(pixelAngle.x,pixelAngle.y);
+    float rayStepM=TruthCloudNominalRayStepM(ShadowDistanceCm);
+    float3 rayDirection=ShadowDistanceCm>0?float3(1,1,1):cameraDelta/max(distanceM,.001);
+    float main=TruthCloudDeck(p,altitude,CloudBaseM,CloudThicknessM,CloudType,Conservative.y,Conservative.w,
+        pixelFootprintM,rayStepM,rayDirection,
+        CloudShapePhase,CloudErosionPhase,CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler);
+    float upper=0;
+    if(CloudType<3.5&&Conservative.z>0)upper=TruthCloudDeck(p,altitude,CloudCirrusBaseM,CloudCirrusThicknessM,4,Conservative.z,Conservative.w,
+        pixelFootprintM,rayStepM,rayDirection,
+        CloudShapePhase,CloudErosionPhase,CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler);
+    return (saturate(main+upper)*clamp(CloudExtinctionPerM,0,.15)).xxx;
+}
+
+// Prescribed intracloud flash glow, not lightning radiative-transfer physics.
+// Engine cloud emission is integrated per metre. Density/height/coverage and
+// all existing noise/advection remain unchanged; zero inputs are exactly off.
+float3 TruthCloudLightningEmission(float3 PositionCm,float3 ExtinctionRGB,float CloudExtinctionPerM,
+    float4 StormLightningPositionENU,float4 StormLightningEmission) {
+    float radius=clamp(StormLightningPositionENU.w,0,10000);
+    float3 emission=clamp(StormLightningEmission.rgb,0,2000);
+    if(radius<=0||all(emission<=0)||CloudExtinctionPerM<=0)return 0;
+    float3 relative=(TruthCloudENU(PositionCm)-StormLightningPositionENU.xyz)/max(radius,1.0);
+    float radial=saturate(1-dot(relative,relative));
+    float cloudDensity=saturate(ExtinctionRGB.r/max(CloudExtinctionPerM,1e-6));
+    return emission*(radial*radial*cloudDensity);
+}
+#endif

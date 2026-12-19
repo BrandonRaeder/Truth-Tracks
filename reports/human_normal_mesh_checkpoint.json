@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "native_mesh_pose_image_accepted": true,
+  "source_inventory": {
+    "file": "data/assets/source_catalogs/humans_20261017/inventory.json",
+    "sha256": "35d45dc5d860f0bcc5162b6b135d01f69b390d3edad51ebe75f6c967f494701d",
+    "containers": 6
+  },
+  "component_rights": [
+    {
+      "file": "data/assets/source_catalogs/humans_20261017/mike_freeman_component_rights.json",
+      "sha256": "52dfba5731869cf95fdec8de4122987bebaeb2256cc58324bec7f4369d4900d7"
+    },
+    {
+      "file": "data/assets/source_catalogs/humans_20261017/mike_freeman_v4_component_rights.json",
+      "sha256": "8153eba4cc0060cc798e0bb7903f4abec0ccf08049226b679630dca7e0081d47"
+    }
+  ],
+  "prepared": [
+    {
+      "version": "v3",
+      "report_file": "Saved/AssetStaging/humans_20261017/mike_normal_v3/preparation_report.json",
+      "report_sha256": "2da109958069ccc3d821f3f4d355c267d868becb94d8c5b668a6bb6364f37202",
+      "roundtrip_file": "Saved/AssetStaging/humans_20261017/mike_normal_v3/fbx_roundtrip_check.json",
+      "roundtrip_sha256": "a60512f3104d474bbbdd7e03d3ac7d767949c32fb3394ea6d7c3596689edeb0f"
+    },
+    {
+      "version": "v4",
+      "report_file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/preparation_report.json",
+      "report_sha256": "f99e1bbf6b684cb28c6060868fc8ad24916ad2509b26a110e6cff7e4dbc518d1",
+      "roundtrip_file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/fbx_roundtrip_check.json",
+      "roundtrip_sha256": "153e2dd70f6c3f64a2520056a21f8bd17c98263d5b24e3d8329faea2489c84d6"
+    }
+  ],
+  "prototype_native_independent_check": {
+    "file": "reports/human_native_v2_independent_check.json",
+    "sha256": "989a2981d51c551fda86aa505d3a86e9828b8b7a62b7f7ab8a4583534817892f",
+    "visibility_accepted": false
+  },
+  "limits": [
+    "Normal Mike source mesh, original auto-weight rig and fitted shirt/trousers/shoe shells; one source hairstyle.",
+    "Full12s native numeric audit passed9216 actor shutter samples with max reference-head error3.36e-7m and current package/source identities exact.",
+    "Aggregate native logs expose bone-head error, not each actual GPU-skinned vertex or a shoe contact payload; stills provide basic distance visibility only.",
+    "Uniform adult stature, body lengths and stride scale together. Cloth/hair simulation, face/finger work and clothing-style diversity remain outside this prototype.",
+    "Earlier procedural v2 image remains rejected for visibility; its numeric audit alone was functional evidence.",
+    "Earlier v3/v4 namespace import failures remain preserved; successful V5 Unreal package uses unchanged v4 prepared source/FBX.",
+    "Actual Alki run used runtime terrain and exact prepared sidewalk support. The original camera native-terrain assumption is retained as a limitation; no Native Landscape visibility claim."
+  ],
+  "native_functional_accepted": true,
+  "basic_distance_visibility_accepted": true,
+  "acceptance_scope": "Native import, full12s explicit-clock rig/export and basic clothed distance visibility in inspected first/middle/final stills. No realtime movie or biomechanical natural-motion acceptance.",
+  "realtime_motion_reviewed": false,
+  "biomechanical_motion_validated": false,
+  "native_import": {
+    "file": "Saved/AssetStaging/humans_20261017/mike_normal_v4/unreal_import.json",
+    "sha256": "be63bc675ea19b0cc8214d137ff02af3d810ae65a5f86b3756fe9ecf238a3cfd"
+  },
+  "short_native_independent_check": {
+    "file": "reports/normal_human_population_20261017T225753_independent.json",
+    "sha256": "847ba31f0d2774785ff290086d5d759da495321ddb385f47de3c03306b8c9f68"
+  },
+  "full_native_independent_check": {
+    "file": "reports/normal_human_population_20261017T225852_independent.json",
+    "sha256": "b5116e081101855f7e59b9fbff2579175a6830ed56dcb5767cfdb20f7bc737bf"
+  },
+  "visual_review": {
+    "reviewed": true,
+    "frames": [
+      {
+        "file": "Saved/Runs/20261017T225910_E51C3958/images/rgb/000000.png",
+        "sha256": "e7c08bc8e0148530e75055732478381ce807da4b6668a2d2013e8296da7f14e1"
+      },
+      {
+        "file": "Saved/Runs/20261017T225910_E51C3958/images/rgb/000144.png",
+        "sha256": "c98f77ab8cd0ea99cb8612a1aa5db66131d2ee3e3647cc138f24a9d9530ab622"
+      },
+      {
+        "file": "Saved/Runs/20261017T225910_E51C3958/images/rgb/000287.png",
+        "sha256": "08ce355dc9f65bb258b70737a5b57fd69ff17fbd3a1b77ea872244305d912d32"
+      }
+    ],
+    "observations": [
+      "All four clothed normal-human silhouettes visible in each inspected frame; adult height/palette variation apparent.",
+      "No obvious exploded limbs or backface transparency in these views; shoe contacts appear plausible at this distance.",
+      "Walking people progress along sidewalk while the standing person remains in place; selected stills cannot establish full temporal gait quality."
+    ],
+    "exposure": {
+      "iso": 50,
+      "aperture": 11,
+      "exposure_s": 0.020833333333333332
+    },
+    "terrain_mode": "runtime",
+    "support": "Actual prepared sidewalk triangles, independently of DEM implementation.",
+    "camera_limit": "Original camera geometric terrain clearance assumed native Landscape; actual game used runtime terrain. These three actual native images provide visibility evidence, not a corrected continuous runtime camera geometry proof."
+  }
+}

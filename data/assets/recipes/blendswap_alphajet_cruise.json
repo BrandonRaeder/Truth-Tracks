@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_AlphaJet_Cruise",
+  "title": "Dassault-Dornier Alphajet (original plain finish) (static cruise)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_AlphaJet_Cruise/cruise.blend",
+    "sha256": "8a5dc5301c4225c2f28b361e964b98937247520b2c65a15e23a657ce699f97a5"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/extracted/Alphajet/alphajet.blend",
+    "bytes": 12496652,
+    "archive_entry": "Alphajet/alphajet.blend",
+    "sha256": "21261792b16f91d16f1ed367f425f9273c1f90187ed2cd44558ec51b214f7478"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66795",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/extracted/Alphajet/Read-Me.txt",
+        "sha256": "c24837a08d44cbd911028d6eb3f98f9b3fac4328ce9150abb2ad1f2e0da0e390"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "83a7b9dc86784da78384f02917560ed0683c62ae46b4bb35f523785c29d074ac"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_alphajet.json",
+        "sha256": "db4e87e9e154b16044a4247b063da6275a553823616d9271b7fea81686bb5e3d"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0 source grant selected; retained GPL notice and omitted texture decisions in asset review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.1,
+      "length": 12.0
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.dassault-aviation.com/fr/defense/soutien-militaire/avions-soutenus/alpha-jet/; ground-reference height excluded for authored gear-up pose"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile",
+        "aileronD",
+        "aileronG",
+        "ailette",
+        "ailette2",
+        "ailette3",
+        "antennes",
+        "derive",
+        "direction",
+        "freinD",
+        "freinG",
+        "fuselage",
+        "interieur",
+        "inttourverriere",
+        "inttourverriere1",
+        "inttourverriere2",
+        "intverriere",
+        "intverriere1",
+        "intverriere2",
+        "lampenoze",
+        "lampeR",
+        "lampesC",
+        "lampeV",
+        "moteur",
+        "plaque",
+        "profondeur",
+        "reservoir",
+        "retrosarrieres",
+        "retrosavants",
+        "separation",
+        "sortie",
+        "supportslampes",
+        "tourverriere",
+        "tourverriere1",
+        "tourverriere2",
+        "trous",
+        "tuyeaux",
+        "verriere",
+        "verriere1",
+        "verriere2",
+        "voletD",
+        "voletG",
+        "TT_ClosedPanel_0_0",
+        "TT_ClosedPanel_1_0",
+        "TT_ClosedPanel_2_0"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_6": {
+      "base_color": [
+        0.32,
+        0.37,
+        0.42
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_42": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/legacy_migration_21261792b16f91d16f1e/Textures/3281507825f47f7a0c91.png",
+        "sha256": "3281507825f47f7a0c91b4ad3cc701e7cb2ec34bbbeb39597184859ac1bbcba2"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_43": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_46": {
+      "base_color": [
+        0.9547970294952393,
+        0.16975900530815125,
+        0.16975900530815125
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_50": {
+      "base_color": [
+        0.1076200008392334,
+        0.8081600069999695,
+        0.28117600083351135
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.32,
+        0.37,
+        0.42
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {},
+  "configuration": "Authored static landing-gear-up exterior. Source cavity rims closed with original triangulated panels; not a measured retraction mechanism.",
+  "changes": [
+    "Selected exterior/basic cabin meshes and uniform SI normalization.",
+    "Original plain paint, rubber and turbine finishes replace omitted branded or separately credited textures.",
+    "Static gear-up derivative: remove explicitly listed exposed gear/doors and close author-provided bay rims; Falcon cabin door closed. Panel finish is an appearance prior."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/904cd7aadd4654a103f1/legacy_migration_21261792b16f91d16f1e/derived.blend",
+      "sha256": "a6d3d6b92b40701cbf741fdf584499d91635b24215ac32a894e7ee1dbda01105"
+    },
+    "opening_inventory": {
+      "file": "reports/jet_cruise_rims.json",
+      "sha256": "1317b5a28e826df048318dc78155d2d49112932eb4eb26f260856af6451df9fe"
+    },
+    "removed_objects": [
+      "axeAB",
+      "axeAH",
+      "axeD1",
+      "axeD2",
+      "axeD3",
+      "axeD4",
+      "axeD5",
+      "axeD6",
+      "axeG1",
+      "axeG2",
+      "axeG3",
+      "axeG4",
+      "axeG5",
+      "axeG6",
+      "porteA",
+      "porteAD",
+      "porteAG",
+      "porteD1",
+      "porteD2",
+      "porteD3",
+      "porteG1",
+      "porteG2",
+      "porteG3",
+      "roueA",
+      "roueD",
+      "roueG",
+      "verinA"
+    ],
+    "panels": [
+      {
+        "name": "TT_ClosedPanel_0_0",
+        "source_object": "trous",
+        "group": 0,
+        "loop": 0,
+        "vertices": 16,
+        "triangles": 14
+      },
+      {
+        "name": "TT_ClosedPanel_1_0",
+        "source_object": "trous",
+        "group": 1,
+        "loop": 0,
+        "vertices": 31,
+        "triangles": 29
+      },
+      {
+        "name": "TT_ClosedPanel_2_0",
+        "source_object": "trous",
+        "group": 2,
+        "loop": 0,
+        "vertices": 31,
+        "triangles": 29
+      }
+    ]
+  }
+}

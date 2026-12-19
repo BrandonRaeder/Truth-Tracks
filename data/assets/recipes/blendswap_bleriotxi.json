@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_BleriotXI",
+  "title": "Bleriot XI (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/pioneer_hss_flight/Bleriot/flight.blend",
+    "sha256": "a3055b35817136e5368beec95c4699cd92260eb7041c0ea289c9673330a71f9d"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/89f9086df17e232abe12/extracted/bleriot-XI/bleriot-XI.blend",
+    "archive_entry": "bleriot-XI/bleriot-XI.blend",
+    "bytes": 8343476,
+    "sha256": "ae42af8cb299f3ad8603cadd9d06c9b099f79822314572f006c343369a1a2528"
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "http://www.blendswap.com/blends/view/69242",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/89f9086df17e232abe12/extracted/bleriot-XI/Read-Me.txt",
+        "sha256": "b646e105a2eed396c7e6773564c535532ab11bd8d5aa20f02b45931c912db8fd"
+      },
+      {
+        "file": "Saved/AssetReview/downloads/89f9086df17e232abe12/extracted/69242 - LICENSE.html",
+        "sha256": "850649443e780ee498e270ee9287abd23b22a5702be0ada0cd6097e69452c20c"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_bleriotxi.json",
+        "sha256": "f14f85b028698aaa80aa5e60dc8d0af7ddcd0b04bb8ad5bde82cb3654404cab1"
+      },
+      {
+        "file": "reports/bleriot_geometry_authoring.json",
+        "sha256": "930bbb1c9287479ed2ce0c45cb62a6ee2169506b90e3919927a11ee1d3d58a5b"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Exact independent archive grant selected for listed meshes; full known contributor omissions and original changes recorded."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 8.7249,
+      "length": 7.0485
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.shuttleworth.org/discover/collection/aircraft/bleriot-type-xi ; Owner collection early single-seat 3-cylinder25hp Anzani family: span28ft7.5in=8.7249m,length23ft1.5in=7.0485m,max46mph. Source engine fan layout and open wooden truss reviewed; exact serial and equipment remain unidentified. Do not substitute the larger1914 Gnome specimen dimensions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "ailes",
+        "ailes2",
+        "ailesD1",
+        "ailesD2",
+        "ailesD3",
+        "ailesD4",
+        "ailesG1",
+        "ailesG2",
+        "ailesG3",
+        "ailesG4",
+        "ailestrans",
+        "ailestransD1",
+        "ailestransD2",
+        "ailestransD3",
+        "ailestransD4",
+        "ailestransG1",
+        "ailestransG2",
+        "ailestransG3",
+        "ailestransG4",
+        "axeavantD",
+        "axeavantG",
+        "axedessous",
+        "axedessus",
+        "axequeue",
+        "barreaile",
+        "bidon1",
+        "bidon2",
+        "bidon3",
+        "bidon4",
+        "bol",
+        "cadre",
+        "cables",
+        "derive",
+        "fuselage",
+        "gouverne",
+        "gouverne2",
+        "moteur",
+        "prisesressort",
+        "profondeur",
+        "profondeur2",
+        "ressortD1",
+        "ressortD1B",
+        "ressortD2",
+        "ressortD2B",
+        "ressortG1",
+        "ressortG1B",
+        "ressortG2",
+        "ressortG2B",
+        "roueA",
+        "roueD",
+        "roueG",
+        "siege",
+        "suspensionAD",
+        "suspensionAG",
+        "suspensionbarre",
+        "suspensionBD",
+        "suspensionBG",
+        "suspensionCD",
+        "suspensionCG",
+        "suspensionQA",
+        "suspensionQB",
+        "suspensionQC",
+        "suspensionQD",
+        "suspensionQE",
+        "suspensionQF",
+        "volant"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice"
+      ],
+      "pivot_source": [
+        -1.6237825155258179,
+        0.0,
+        0.0039789676666259766
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Two-blade source propeller radial bounds centre; 1200RPM is an uncoupled visual prior, not a verified Anzani engine operating speed."
+    }
+  ],
+  "materials": {
+    "TT_Wood": {
+      "base_color": [
+        0.23,
+        0.095,
+        0.028
+      ],
+      "metallic": 0.0,
+      "roughness": 0.55,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Linen": {
+      "base_color": [
+        0.68,
+        0.55,
+        0.33
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Metal": {
+      "base_color": [
+        0.07,
+        0.075,
+        0.08
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Rubber": {
+      "base_color": [
+        0.023,
+        0.023,
+        0.023
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Frozen neutral wing-warp segments, fixed source gear and separate propeller; no instrument or ground handling simulation.",
+  "changes": [
+    {
+      "source_dimensions": [
+        7.734267234802246,
+        8.464529991149902,
+        2.5128859281539917
+      ],
+      "source_forward_factor": 0.8841377222733092,
+      "basis": "Explicit source-X shortening before uniform SI normalization to the owner collection early Anzani-family span/length. Approximate proportion repair, not CAD or serial reconstruction. Reviewed full wing/rib/cloth layers retained, including segmented wing-warp geometry in its frozen neutral pose.",
+      "omissions": [
+        "Detailed instrument layer10, publisher scripts and all source images. Missing exterior image placeholders are not used."
+      ]
+    },
+    "Original scalar PBR finishes replace every source image; no placeholder or third-party livery retained. Final uniform SI normalization."
+  ]
+}

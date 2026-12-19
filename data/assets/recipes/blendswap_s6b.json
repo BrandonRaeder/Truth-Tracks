@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_S6B",
+  "title": "Supermarine S 6B (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/legacy_migration_4d7e00c083801c56cf52/derived.blend",
+    "sha256": "6e2322d0a56b94ddd6978b3695a47f65580f2a51de7634aecff85cc00108c022"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/extracted/Supermarine-S.6B/s6b.blend",
+    "bytes": 2357928,
+    "archive_entry": "Supermarine-S.6B/s6b.blend",
+    "sha256": "4d7e00c083801c56cf529989fba1cc398ee9da62e6c7feb1287a677daf8b132d"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/67054",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "26ea8d542e34ff4a3a5c2732cdf7eb0203ff00e8427d3cd207d77266f550ce15"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/extracted/Supermarine-S.6B/Read-Me.txt",
+        "sha256": "4037529afd742e8cc8f38292fe7e01b3de3a88895b99ad0b0bf433c4fb97e58b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_s6b.json",
+        "sha256": "31622065db0e5e5c585165ad3dd4ab489adddf6668a5dd881b4c8381f265fd6e"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.144,
+      "length": 8.7884,
+      "height": 3.7338
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://planesoffame.org/aircraft/plane-S-6B ; museum replica table based on 1931 model"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile",
+        "aile2",
+        "aileronD",
+        "aileronG",
+        "bol",
+        "cables",
+        "derive",
+        "dessusnez",
+        "direction",
+        "floteurs",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "inttourvitres",
+        "intvitres",
+        "poteau",
+        "profondeur",
+        "sousfloteurs",
+        "tourvitre",
+        "trous",
+        "vitres"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice"
+      ],
+      "pivot_source": [
+        -2.9804895,
+        0,
+        0.35774949
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner bounding centre in Y/Z, blade thickness midpoint in X; blade midpoint Z agrees within 0.2 mm."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.02,
+        0.095,
+        0.24
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        0.065,
+        0.075,
+        0.085
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_7": {
+      "base_color": [
+        0.547091007232666,
+        0.5656239986419678,
+        0.5959810018539429
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.45,
+        0.49,
+        0.54
+      ],
+      "metallic": 0.55,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "aile": "TT_Original_Accent",
+    "aile2": "TT_Original_Accent",
+    "aileronD": "TT_Original_Accent",
+    "aileronG": "TT_Original_Accent",
+    "bol": "TT_Original_Accent",
+    "dessusnez": "TT_Original_Accent",
+    "helice": "TT_Original_DarkMetal",
+    "sousfloteurs": "TT_Original_Accent",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed gear or fixed floats; propeller separated about reviewed hub axis. No instrument simulation, landing, water contact or gear animation. Ju87 small siren rotor remains static.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded; Ju87 separately credited interior omitted."
+  ]
+}

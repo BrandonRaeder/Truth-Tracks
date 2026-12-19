@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_F11Tiger",
+  "title": "Grumman F11 Tiger (distant approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/3e8f14c46a60fcf0aab4/review.blend",
+    "sha256": "15af76401e82075a716cdad48f96ee723a324864939dbe18ffbf919a6b91ea5c"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/3e8f14c46a60fcf0aab4/source.blend",
+    "bytes": 5442356,
+    "archive_entry": "Grumman F11 Tiger.blend",
+    "sha256": "3e8f14c46a60fcf0aab4838d318c61881544dc76bdfbe328b046e13f164bee72"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/25066",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_f11tiger.json",
+        "sha256": "24d89aec4e2e315b8a27ec921e30056ba99542b84e7abbdac05c6bdb2e1e279e"
+      }
+    ],
+    "notice": "Corresponding uploader-declared CC BY4 plain selected exterior. Account declaration does not independently warrant upstream ownership. No GPL code/FDM, source scripts, bitmaps or detailed instruments imported.",
+    "third_party_rights_pending": false,
+    "conflicting_terms": false
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.65
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Rounded9.65m Tiger-family span appearance anchor, consistent with museum-family values. Source fixed-gear height and exact variant remain uncalibrated."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "ajout",
+        "axeA2",
+        "axeA3",
+        "axeAB",
+        "axeAH",
+        "axeD2",
+        "axeDB",
+        "axeDH",
+        "axeG2",
+        "axeGB",
+        "axeGH",
+        "boutaileD",
+        "boutaileG",
+        "brakeA",
+        "brakeD",
+        "brakeG",
+        "canopy",
+        "direction",
+        "fuselage",
+        "hook",
+        "patin",
+        "plaques",
+        "porteAD",
+        "porteAG",
+        "porteD",
+        "porteD2",
+        "porteG",
+        "porteG2",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "slatD",
+        "slatG",
+        "supportpatin",
+        "trous",
+        "verriere",
+        "vitres",
+        "voletD",
+        "voletG"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.35,
+        0.39,
+        0.42
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed source landing gear/controls and selected exterior. Important rotors animate; small moving parts remain static.",
+  "changes": [
+    "Uniform size normalization and explicit exterior selection; source indexed shape preserved unless a separately recorded rigid pose is applied.",
+    "Original unbranded scalar finish; publisher images/scripts and detailed instrument/font layers omitted. Explicit Unreal sidedness/winding preparation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_or_class_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "calibrated_dimensions": false,
+    "approximate_scale_basis": "Rounded9.65m Tiger-family span appearance anchor, consistent with museum-family values. Source fixed-gear height and exact variant remain uncalibrated.",
+    "default_scene_allowed": false,
+    "limitations": [
+      "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+      "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+      "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+      "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+      "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+    ]
+  },
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    },
+    "original_unbranded": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.35,
+            0.39,
+            0.42
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    }
+  }
+}

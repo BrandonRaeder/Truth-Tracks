@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "status": "Targeted mapped-paving continuity improvement accepted; global ground appearance remains incomplete.",
+  "batch": {
+    "file": "reports/urban_paving_pair_batch_20261018T010422.json",
+    "sha256": "1f28c51cb5dd938c56beb078c55ba6414ba2f190325e5c1765ff5a265a3b3b90"
+  },
+  "actual_review": {
+    "file": "reports/urban_ground_continuity_actual_review_v3.json",
+    "sha256": "c28d0af19186db82326030ccd8dd93360949beaab3a947ff9d9b4d5b5da2679a"
+  },
+  "source_promotion": {
+    "file": "reports/urban_ground_continuity_source_promotion_v3.json",
+    "sha256": "0c596a56dc2f26bb4f99ab413cd3122ac53515f62288cbee7e5d01283f3df392"
+  },
+  "source_reconstruction": {
+    "file": "tmp/urban_ground_continuity_v3/independent_source_check_v1.json",
+    "sha256": "a0b7e081a68498c46cc508a0c6b69f3254fca58639f0546c3426375f212fe33c"
+  },
+  "exports": 9,
+  "actual_rgb_frames": 54,
+  "submitted_shutter_samples": 432,
+  "images": [
+    {
+      "case": "continuity_v3_ecology_denver_core_before",
+      "image": {
+        "file": "reports/screenshots/continuity_v3_ecology_denver_core_before_20261018.png",
+        "sha256": "fe94e48cb6de86ef323fa3b7ccf469081ae8e1b651ac341ec66310b1a8b30b04"
+      },
+      "source": "Saved\\Runs\\20261018T010656_3391176E\\images\\rgb\\000000.png",
+      "byte_identical": true
+    },
+    {
+      "case": "continuity_v3_ecology_denver_core_after",
+      "image": {
+        "file": "reports/screenshots/continuity_v3_ecology_denver_core_after_20261018.png",
+        "sha256": "a0fe59680850503be545f71bc51c8c2ece9670fd71fdbf056043c11a99f2057a"
+      },
+      "source": "Saved\\Runs\\20261018T010732_DACEA5AA\\images\\rgb\\000000.png",
+      "byte_identical": true
+    },
+    {
+      "case": "continuity_v3_ecology_denver_core_native_after",
+      "image": {
+        "file": "reports/screenshots/continuity_v3_ecology_denver_core_native_after_20261018.png",
+        "sha256": "cfd6c4e267a328b12acccc43f53bd87d91b9dc4beb791843bca3857572d380c8"
+      },
+      "source": "Saved\\Runs\\20261018T010926_A6BC2A22\\images\\rgb\\000000.png",
+      "byte_identical": true
+    }
+  ],
+  "behavior": [
+    "Existing partial natural material coverage now retains its portion while selected paving fills the remaining imagery portion.",
+    "Compatible tagged pedestrian paving no longer makes a white imagery stripe inside the same mapped paved area. Actual road/sidewalk geometry and crossing incompatible highways remain protected.",
+    "All four runtime before/after pairs share actual camera clocks, focus, exposure and environment. One native after export confirms the same targeted correction across324 material bindings.",
+    "The bounded online paving preparation now uses this policy. Original scenes, imagery, terrain and geometry were retained."
+  ],
+  "limits": [
+    "Unsupported and ambiguous elevated/roof areas still retain imagery, including large pale patches.",
+    "Photographed objects/shadows, generic concrete color, scan repetition and broader scenery diversity are unresolved.",
+    "The change is source-supported visual continuity, not globally photorealistic or calibrated ground truth."
+  ]
+}

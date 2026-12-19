@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "asset": "Supermarine S 6B",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/source.zip",
+    "sha256": "ba293b2be0e42d5ac00619dbf17a6969e2095d86d1f50a91cb616e5af1d5c221",
+    "bytes": 1655653
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/extracted/Supermarine-S.6B/s6b.blend",
+    "bytes": 2357928,
+    "archive_entry": "Supermarine-S.6B/s6b.blend",
+    "sha256": "4d7e00c083801c56cf529989fba1cc398ee9da62e6c7feb1287a677daf8b132d"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/67054",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "26ea8d542e34ff4a3a5c2732cdf7eb0203ff00e8427d3cd207d77266f550ce15"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/extracted/Supermarine-S.6B/Read-Me.txt",
+      "sha256": "4037529afd742e8cc8f38292fe7e01b3de3a88895b99ad0b0bf433c4fb97e58b"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. All source images replaced by original scalar PBR materials.",
+    "Ju87 interior and inner glazing excluded because Read-Me credits Patrizio Melis; no source image or interior texture retained."
+  ],
+  "selected_objects": [
+    "aile",
+    "aile2",
+    "aileronD",
+    "aileronG",
+    "bol",
+    "cables",
+    "derive",
+    "dessusnez",
+    "direction",
+    "floteurs",
+    "fuselage",
+    "helice",
+    "interieur",
+    "inttour",
+    "inttourvitres",
+    "intvitres",
+    "poteau",
+    "profondeur",
+    "sousfloteurs",
+    "tourvitre",
+    "trous",
+    "vitres"
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/legacy_migration_4d7e00c083801c56cf52/Textures/91d59cdc5513b612bfc8.png",
+      "sha256": "91d59cdc5513b612bfc8382b95e9fc41972b2adcae93282a38ccbd04054d4bba",
+      "reason": "All source images omitted; separate exterior credits: Laurent Hayvel / Emmanuel Baranger"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/ba293b2be0e42d5ac006/legacy_migration_4d7e00c083801c56cf52/Textures/71ecd710029b8a3c7622.png",
+      "sha256": "71ecd710029b8a3c7622eeb6e044cd464686ad58789a0f2991370ea8bff3af84",
+      "reason": "All source images omitted; separate exterior credits: Laurent Hayvel / Emmanuel Baranger"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

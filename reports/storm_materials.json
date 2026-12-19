@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "schema_version": 1,
+  "materials": {
+    "rain": {
+      "path": "/Game/Materials/M_TruthRain.M_TruthRain",
+      "file": "Content/Materials/M_TruthRain.uasset",
+      "bytes": 8840,
+      "sha256": "8c95ba3e227a5c1a21e38b85b8016509ad641d19584cabaeaeff490ed491e6f3",
+      "material_domain": "surface",
+      "shading": "unlit",
+      "blend": "translucent",
+      "two_sided": true,
+      "depth_test": true,
+      "material_time": false,
+      "textures": 0,
+      "radiance_parameter": "StormRainRadiance",
+      "radiance_default": 1.0
+    },
+    "lightning": {
+      "path": "/Game/Materials/M_TruthLightning.M_TruthLightning",
+      "file": "Content/Materials/M_TruthLightning.uasset",
+      "bytes": 6296,
+      "sha256": "9e856449a4f2939ac48cbc14dff0f4c23536d16e68fcc39d97259bea07851496",
+      "material_domain": "surface",
+      "shading": "unlit",
+      "blend": "opaque",
+      "two_sided": true,
+      "depth_test": true,
+      "material_time": false,
+      "textures": 0,
+      "radiance_parameter": "StormBoltRadiance",
+      "radiance_default": 0.0
+    }
+  },
+  "source_sha256": {
+    "tools/storm_material.py": "f3c80b76efac2f6f5302331a8795ad196c08ac2f04648aadec72d15ae10c4ad7",
+    "tools/author_storm_materials.py": "d2f526a562312d5dd43cd49ab85b99b07fd4332a823add93406b92f7c6fa1560",
+    "tools/audit_storm_materials.py": "4762c9b44bc5e79e3a57a9300f6458aafe2c2874a936f3703187d1686ea586fc"
+  },
+  "rain_mask_code_sha256": "e11a97fab88832d8b06b44b0d1f1d124b18d74ff070730a90e520b774cca3e05",
+  "rain_depth_fade_cm": 15.0,
+  "contract": {
+    "rain": "UV0 cross width/along streak; vertexRGB normalized linear tint, vertexA coverage/area weight; StormRainRadiance multiplies HDR brightness. Unlit appearance proxy, ordinary depth test/fogging, no sprites/Time or velocity blur.",
+    "lightning": "Opaque emissive vertexRGB normalized tint times StormBoltRadiance. Native component must hide at zero pulse to avoid a black opaque channel. Genuine world depth allows native cloud/fog attenuation.",
+    "time": "Native explicit per-subexposure geometry and scalar updates; shader has no clock/history."
+  },
+  "scope": "Saved material graph/package/source acceptance only. Rain/bolt appearance, occlusion, shelter handling, shutter integration, flash lighting and performance need native captures. No rain/lightning microphysics or calibrated radiometry."
+}

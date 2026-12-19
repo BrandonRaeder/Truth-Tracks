@@ -1,0 +1,388 @@
+{
+ "version": 1,
+ "tool": "tools/pack_surface_nr_v1.py",
+ "size": 2048,
+ "channels": "R,G = normal xy (DirectX, 0..1), B = roughness",
+ "assets": {
+  "Asphalt020L": {
+   "file": "data/assets/surfaces_v3/_packed/Asphalt020L_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_Asphalt020L_nr",
+   "sha256": "52132f7c0467b2a38e5bd5cd31e62ab3afa0ea9a7c79e1f674e2c31e160bded9"
+  },
+  "Grass001": {
+   "file": "data/assets/surfaces_v3/_packed/Grass001_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_Grass001_nr",
+   "sha256": "03fc2e8f92780240c5d634d5e3e552071c9664eac779add18c4b98f0f8cfa74c"
+  },
+  "Grass004": {
+   "file": "data/assets/surfaces_v3/_packed/Grass004_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_Grass004_nr",
+   "sha256": "dcbdfc566878a848740fafb71eb6fac9b3605d0cbef0a2e6bd8091e042abeb90"
+  },
+  "Gravel024": {
+   "file": "data/assets/surfaces_v3/_packed/Gravel024_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_Gravel024_nr",
+   "sha256": "8e0d379a5c966246b1665f414097862d7eb2e66d7888993dd5ba12506225bd7b"
+  },
+  "Ground037": {
+   "file": "data/assets/surfaces_v3/_packed/Ground037_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_Ground037_nr",
+   "sha256": "959daa0d0fd2c816d0adbaeed29b0d6cd6f7aab1a4527bace7e831f0af64ddc2"
+  },
+  "Ground052": {
+   "file": "data/assets/surfaces_v3/_packed/Ground052_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_Ground052_nr",
+   "sha256": "7b15dd8111ad9ac56da7fab87b6211c098785526ed82e7821071bbe746e85915"
+  },
+  "Ground106": {
+   "file": "data/assets/surfaces_v3/_packed/Ground106_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_Ground106_nr",
+   "sha256": "430d12c5200d9db2b8ef7976a6fd189de48654b60bde4282dac668f4e1504745"
+  },
+  "Moss001": {
+   "file": "data/assets/surfaces_v3/_packed/Moss001_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_Moss001_nr",
+   "sha256": "a6a3f048832c4325db6ac8b8c2997d774768f9c0eb36482b819953d3f69d6688"
+  },
+  "ScatteredLeaves009": {
+   "file": "data/assets/surfaces_v3/_packed/ScatteredLeaves009_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_ScatteredLeaves009_nr",
+   "sha256": "2acc9944b062ef8bf2c6c48f587a4f065061536e7239ad81ccdb7fa2685c75b1"
+  },
+  "Snow006": {
+   "file": "data/assets/surfaces_v3/_packed/Snow006_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_Snow006_nr",
+   "sha256": "9427780714e1174f46b7232a38a780104b90eca125b872770b243c927929a9df"
+  },
+  "asphalt_02": {
+   "file": "data/assets/surfaces_v3/_packed/asphalt_02_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_asphalt_02_nr",
+   "sha256": "fa56f1e7a211bab4400c83599e41c4b9c0583c67e1e6392b83df431a7b83912f"
+  },
+  "asphalt_04": {
+   "file": "data/assets/surfaces_v3/_packed/asphalt_04_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_asphalt_04_nr",
+   "sha256": "30983e87a5619c823b3a3b87aa1b09ffaa283ef59e65f8683560c389407e5749"
+  },
+  "brown_mud_03": {
+   "file": "data/assets/surfaces_v3/_packed/brown_mud_03_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_brown_mud_03_nr",
+   "sha256": "9af63af32c3f449aff0168c3b67cfe1c3d4c929227c0602f407ef9629c5ac4fe"
+  },
+  "brown_mud_dry": {
+   "file": "data/assets/surfaces_v3/_packed/brown_mud_dry_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_brown_mud_dry_nr",
+   "sha256": "4db3e4eeee602ea7a3ef462f11f949f66595af155fdb937b263657f0107447c1"
+  },
+  "brown_mud_leaves_01": {
+   "file": "data/assets/surfaces_v3/_packed/brown_mud_leaves_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_brown_mud_leaves_01_nr",
+   "sha256": "36ceca2ada8cabd25f9a8ffc6ba0323e2e5e08fe70b9dd39f581c718f2bcf543"
+  },
+  "burned_ground_01": {
+   "file": "data/assets/surfaces_v3/_packed/burned_ground_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_burned_ground_01_nr",
+   "sha256": "cf2bd4470de3e4eb7e0d7e27df7e9ee2bdeb2bbd2c05e91625318108c007a31a"
+  },
+  "clean_asphalt": {
+   "file": "data/assets/surfaces_v3/_packed/clean_asphalt_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_clean_asphalt_nr",
+   "sha256": "37a16988a45f54dbfaca2e32a3e08b5e7634cdceba6cd6097b4d6c05acc193c6"
+  },
+  "clean_pebbles": {
+   "file": "data/assets/surfaces_v3/_packed/clean_pebbles_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_clean_pebbles_nr",
+   "sha256": "513391cc051b669024c85f5863f23423e110ea9531a6d17a0fa05ba5168d7532"
+  },
+  "cliff_side": {
+   "file": "data/assets/surfaces_v3/_packed/cliff_side_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_cliff_side_nr",
+   "sha256": "25aab3ee8165ebdd4390190c57aeb9911772807bbbc2a93d5d50cf48cf127e25"
+  },
+  "coast_sand_03": {
+   "file": "data/assets/surfaces_v3/_packed/coast_sand_03_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_coast_sand_03_nr",
+   "sha256": "848799cc0de4223446ef1d9a5752fcf5302b14c2f3163abd9b14239104f198a5"
+  },
+  "cobblestone_pavement": {
+   "file": "data/assets/surfaces_v3/_packed/cobblestone_pavement_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_cobblestone_pavement_nr",
+   "sha256": "2bfaabf19a64ce9e91c2252e71ecdd03790522f652f8d5bed9f2f6418375c962"
+  },
+  "concrete_floor_01": {
+   "file": "data/assets/surfaces_v3/_packed/concrete_floor_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_concrete_floor_01_nr",
+   "sha256": "7b0cd1fae14f36c7cee0a4921b98f1eb8d994d4f70a2c5e71ac4ab5e16ca3ab1"
+  },
+  "concrete_floor_03": {
+   "file": "data/assets/surfaces_v3/_packed/concrete_floor_03_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_concrete_floor_03_nr",
+   "sha256": "8169e919cdc30ef783f00bd025ee23c69aa698b602b9865e49f136418804f0aa"
+  },
+  "concrete_tiles_02": {
+   "file": "data/assets/surfaces_v3/_packed/concrete_tiles_02_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_concrete_tiles_02_nr",
+   "sha256": "0dbe912ad3b79c4acb3d34fe1a0e09cc747d22a0fc6752694d394186e0e1509f"
+  },
+  "coral_gravel": {
+   "file": "data/assets/surfaces_v3/_packed/coral_gravel_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_coral_gravel_nr",
+   "sha256": "3b55a92c8be2c18f997316382e5410ee1e964820b3538b55107e185d3debc1c6"
+  },
+  "coral_mud_01": {
+   "file": "data/assets/surfaces_v3/_packed/coral_mud_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_coral_mud_01_nr",
+   "sha256": "832e7a2d3b1063bbe51845cc59722e62c69ea32f46a7bc4c371c8cb9df197c2a"
+  },
+  "cracked_concrete": {
+   "file": "data/assets/surfaces_v3/_packed/cracked_concrete_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_cracked_concrete_nr",
+   "sha256": "c0eb86edd70c1ab31d340e8feea724e7a906e803013d595f830b79992064d2a7"
+  },
+  "cracked_red_ground": {
+   "file": "data/assets/surfaces_v3/_packed/cracked_red_ground_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_cracked_red_ground_nr",
+   "sha256": "9bd938c344839b4a37bc49d489c71bb0872c5c43e2356182b552c5cb7f0bcd08"
+  },
+  "dark_rock": {
+   "file": "data/assets/surfaces_v3/_packed/dark_rock_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_dark_rock_nr",
+   "sha256": "61d8d885cc623aa6153e92f31312dc31cfcf3912703f5be6da1596aaf49db9b6"
+  },
+  "dense_sand": {
+   "file": "data/assets/surfaces_v3/_packed/dense_sand_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_dense_sand_nr",
+   "sha256": "2391a135701ffe4ac12876d1af66601d9978b9cc00e33212bda8d232a606df19"
+  },
+  "dirt_aerial_03": {
+   "file": "data/assets/surfaces_v3/_packed/dirt_aerial_03_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_dirt_aerial_03_nr",
+   "sha256": "bc8e622c6bd446f1b70e3aa955fea53a49103b04e5c60c94909652c561de7472"
+  },
+  "dry_decay_leaves": {
+   "file": "data/assets/surfaces_v3/_packed/dry_decay_leaves_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_dry_decay_leaves_nr",
+   "sha256": "82c82f29c14f9813ee4fa30620c4e975e3e22eb93493e392b40c61caaf298eb3"
+  },
+  "dry_ground_01": {
+   "file": "data/assets/surfaces_v3/_packed/dry_ground_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_dry_ground_01_nr",
+   "sha256": "e7faf7b4a746eb60e603d3f0f5a1066347a9d938e561ab9cded8ef56a33b9663"
+  },
+  "dry_mud_field_001": {
+   "file": "data/assets/surfaces_v3/_packed/dry_mud_field_001_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_dry_mud_field_001_nr",
+   "sha256": "3ed775415c6f7987bb57eb2591d8fa349aaa58d6ef410b34ae1f16960f88ff04"
+  },
+  "farm_furrows": {
+   "file": "data/assets/surfaces_v3/_packed/farm_furrows_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_farm_furrows_nr",
+   "sha256": "7f88b4af2d8c33345d47b74a0df62b43b2796cdb065aaed9b29d6bc0abebf7cc"
+  },
+  "farm_soil": {
+   "file": "data/assets/surfaces_v3/_packed/farm_soil_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_farm_soil_nr",
+   "sha256": "47db175b4150ccde93893c587ef5dc16deef2632f7bf60c25d7bb98b8675c442"
+  },
+  "forest_ground_04": {
+   "file": "data/assets/surfaces_v3/_packed/forest_ground_04_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_forest_ground_04_nr",
+   "sha256": "d392d4d0e8cb89193f8cfd2cf362834f75885f2ee4ca293bdb7520ff42019e88"
+  },
+  "forest_ground_05": {
+   "file": "data/assets/surfaces_v3/_packed/forest_ground_05_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_forest_ground_05_nr",
+   "sha256": "d8ae2de5ebbeb8bd5e57bab18b9c684e9eee5c7a5f34207e87191bdae4333f8e"
+  },
+  "forest_ground_06": {
+   "file": "data/assets/surfaces_v3/_packed/forest_ground_06_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_forest_ground_06_nr",
+   "sha256": "897925c94e4d6d6b45d5a2b352e1ed7af8de8a663e21a0acd3da95a29ab8dfff"
+  },
+  "forest_leaves_02": {
+   "file": "data/assets/surfaces_v3/_packed/forest_leaves_02_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_forest_leaves_02_nr",
+   "sha256": "8639aa083750366335c700fb472dfe9b74910a39637bb015d8a4c5fe12ec8ba0"
+  },
+  "forest_leaves_03": {
+   "file": "data/assets/surfaces_v3/_packed/forest_leaves_03_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_forest_leaves_03_nr",
+   "sha256": "dda979be27999fcb6d482ad05b186213e6ac7f2ffd7634aec11f688a51d40f07"
+  },
+  "forest_leaves_04": {
+   "file": "data/assets/surfaces_v3/_packed/forest_leaves_04_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_forest_leaves_04_nr",
+   "sha256": "78811a9ea7a6e305076eb0cabc44fbb5a8f75dd9e65f1ab86964e66142ccf6a9"
+  },
+  "forrest_ground_01": {
+   "file": "data/assets/surfaces_v3/_packed/forrest_ground_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_forrest_ground_01_nr",
+   "sha256": "01e7c8dee1a1486518f1f719ee4790b335313154657d1df981acd6f6173045ea"
+  },
+  "forrest_ground_03": {
+   "file": "data/assets/surfaces_v3/_packed/forrest_ground_03_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_forrest_ground_03_nr",
+   "sha256": "87916666e6701751ad37a1a13f844fa89344cb9c6eae968661a2c992db9a0e12"
+  },
+  "forrest_sand_01": {
+   "file": "data/assets/surfaces_v3/_packed/forrest_sand_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_forrest_sand_01_nr",
+   "sha256": "423516f05c96f9e9c48f3ac08d671bc06fe5b87c1ab161ab8682a87139742a0a"
+  },
+  "grass_ground": {
+   "file": "data/assets/surfaces_v3/_packed/grass_ground_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_grass_ground_nr",
+   "sha256": "bcf57370bedcf1dbfa856a4770a4dac04b25a52c65e6354434ab0252446bc8e1"
+  },
+  "gravel_embedded_concrete": {
+   "file": "data/assets/surfaces_v3/_packed/gravel_embedded_concrete_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_gravel_embedded_concrete_nr",
+   "sha256": "a1a14ad147d76b66ad6ed93d145741adc913933d530e7f2cc5e9c0b56590497c"
+  },
+  "gravel_stones": {
+   "file": "data/assets/surfaces_v3/_packed/gravel_stones_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_gravel_stones_nr",
+   "sha256": "9238c1a89284eae6a76f6dbc09df86d1af9703ce4e9f748428a029c339d73724"
+  },
+  "gravelly_sand": {
+   "file": "data/assets/surfaces_v3/_packed/gravelly_sand_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_gravelly_sand_nr",
+   "sha256": "38ff129b8035a90fe41c3f5396f9e0da47eee17a9e95f3a3af2d8d90546f82f2"
+  },
+  "herringbone_brick_02": {
+   "file": "data/assets/surfaces_v3/_packed/herringbone_brick_02_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_herringbone_brick_02_nr",
+   "sha256": "96786c2b1bcbc677739ffa21a82130fd726e45059b67d86463974e5c7d3a3f6b"
+  },
+  "interlocking_concrete_pavers": {
+   "file": "data/assets/surfaces_v3/_packed/interlocking_concrete_pavers_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_interlocking_concrete_pavers_nr",
+   "sha256": "33a7e42ac7f836f9ecb0dafc2169391f5027efd042e93973abcab7b83e4da97c"
+  },
+  "leafy_grass": {
+   "file": "data/assets/surfaces_v3/_packed/leafy_grass_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_leafy_grass_nr",
+   "sha256": "6afce8e1a2f4409ade134163794cd87b3f64c62b27f06b486bb7dd04afe0b1a9"
+  },
+  "leaves_forest_ground": {
+   "file": "data/assets/surfaces_v3/_packed/leaves_forest_ground_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_leaves_forest_ground_nr",
+   "sha256": "15507bb2746f0006607182bb0b773701521c7bbdc6e5f99c6c99fc5784dae9d0"
+  },
+  "lichen_rock": {
+   "file": "data/assets/surfaces_v3/_packed/lichen_rock_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_lichen_rock_nr",
+   "sha256": "8b8861e3fe7a1915376009af230463a599e1b41104f4e00e9846cb144ef06457"
+  },
+  "marble_rock_01": {
+   "file": "data/assets/surfaces_v3/_packed/marble_rock_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_marble_rock_01_nr",
+   "sha256": "d0e871fecc521756609934f98a7cce5428a4197ff2f5cc264bb4db825ff3be88"
+  },
+  "mossy_rock": {
+   "file": "data/assets/surfaces_v3/_packed/mossy_rock_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_mossy_rock_nr",
+   "sha256": "d50a479e3bfd1218fae3202da55efce98211a7e9871826d9fbc8d7c9b1c9bde7"
+  },
+  "mud_cracked_dry_riverbed_002": {
+   "file": "data/assets/surfaces_v3/_packed/mud_cracked_dry_riverbed_002_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_mud_cracked_dry_riverbed_002_nr",
+   "sha256": "06d4d12d538375c005cb907d7a951c117b061b76e34c3770d258e7697f6414ce"
+  },
+  "mud_forest": {
+   "file": "data/assets/surfaces_v3/_packed/mud_forest_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_mud_forest_nr",
+   "sha256": "9cd39178cc0acad684fd05add5969eb646a0695018c9b4f56dc60c76584bd1d9"
+  },
+  "raked_dirt": {
+   "file": "data/assets/surfaces_v3/_packed/raked_dirt_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_raked_dirt_nr",
+   "sha256": "3bfd614425ad0b08547862025c0f54bdfc9c81f2854f8cf55ea676aa7c759bb5"
+  },
+  "red_laterite_soil_stones": {
+   "file": "data/assets/surfaces_v3/_packed/red_laterite_soil_stones_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_red_laterite_soil_stones_nr",
+   "sha256": "c2fa6f9b6c287da805534a5cba7a8f8686878b500d35d6d289a69b3349d00566"
+  },
+  "red_sand": {
+   "file": "data/assets/surfaces_v3/_packed/red_sand_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_red_sand_nr",
+   "sha256": "6420afe9f9a4379a88a3de884879bb508406704463ce80ed638c7b2c1e8c02a0"
+  },
+  "rock_01": {
+   "file": "data/assets/surfaces_v3/_packed/rock_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_rock_01_nr",
+   "sha256": "b2ddb014696e87dd8a639dadbf02a81acedb668b01411fdda86164c075ec7551"
+  },
+  "rock_face_03": {
+   "file": "data/assets/surfaces_v3/_packed/rock_face_03_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_rock_face_03_nr",
+   "sha256": "7b33c8100cc6dbfbc66020cd64ccb53ace052784c10112b3f4fcede576767fa1"
+  },
+  "rock_pitted_mossy": {
+   "file": "data/assets/surfaces_v3/_packed/rock_pitted_mossy_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_rock_pitted_mossy_nr",
+   "sha256": "177d1bee74e9a608948c3748641fe3f75183f1f462470ea60168aa3c87bf7761"
+  },
+  "rocks_ground_09": {
+   "file": "data/assets/surfaces_v3/_packed/rocks_ground_09_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_rocks_ground_09_nr",
+   "sha256": "a36502fbfe68d45d038f5333f09752a07a1eeaf5bd474b2fe3d80e842978665b"
+  },
+  "rocky_terrain_02": {
+   "file": "data/assets/surfaces_v3/_packed/rocky_terrain_02_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_rocky_terrain_02_nr",
+   "sha256": "85e437def7d16d4fa0eea522fe148d1202f1fd8705fb9f0a33efbbea8f02a585"
+  },
+  "rocky_trail": {
+   "file": "data/assets/surfaces_v3/_packed/rocky_trail_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_rocky_trail_nr",
+   "sha256": "0a27f4d12297958aaa3158078203d4a7b7f8a4f4aa52cfbed3ab5621c147d9ec"
+  },
+  "roots": {
+   "file": "data/assets/surfaces_v3/_packed/roots_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_roots_nr",
+   "sha256": "b9ac949ba2200a5bc55999fc12c7aaeae00092acc57e0677011f1258c9fb79be"
+  },
+  "sand_02": {
+   "file": "data/assets/surfaces_v3/_packed/sand_02_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_sand_02_nr",
+   "sha256": "b6d7e7f27e82c4f9b17674c6ec0deb27ea8c944af7207f7db158b44bfddd518f"
+  },
+  "snow_01": {
+   "file": "data/assets/surfaces_v3/_packed/snow_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_snow_01_nr",
+   "sha256": "e2598af80a54e60243138b7acb66ce8370feff7c76be3f46612616ba28c75b5b"
+  },
+  "snow_02": {
+   "file": "data/assets/surfaces_v3/_packed/snow_02_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_snow_02_nr",
+   "sha256": "1638262abe5d5f2e7d73a209ffd4303e40fd79369aeed61af3ec8e60d301bd38"
+  },
+  "snow_04": {
+   "file": "data/assets/surfaces_v3/_packed/snow_04_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_snow_04_nr",
+   "sha256": "06da1c935eb9ae948d6dbadbf5b8d406dc1fe34bd0242959bd35f01a161437b4"
+  },
+  "sparse_grass": {
+   "file": "data/assets/surfaces_v3/_packed/sparse_grass_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_sparse_grass_nr",
+   "sha256": "9c78609538ed2f70c42f5c795044548d69c689bebaa9dc2a97e437cc78f3f717"
+  },
+  "tiger_rock": {
+   "file": "data/assets/surfaces_v3/_packed/tiger_rock_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_tiger_rock_nr",
+   "sha256": "862f7de8777974da3cba80e67520f4af8fb563c386e61e300ab6408d823d23a4"
+  },
+  "withered_grass": {
+   "file": "data/assets/surfaces_v3/_packed/withered_grass_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_withered_grass_nr",
+   "sha256": "f9957d8527fe56e41a70638805d4e7fc1a71607afe6fafb29dcf06e288773ea5"
+  },
+  "worn_rock_natural_01": {
+   "file": "data/assets/surfaces_v3/_packed/worn_rock_natural_01_nr.png",
+   "package": "/Game/Materials/SurfacesV3/T_worn_rock_natural_01_nr",
+   "sha256": "7a18a33a0307fd9e5716cdcf4ff1297fc34feb3edb3d675c469f56b1728c82ea"
+  }
+ }
+}

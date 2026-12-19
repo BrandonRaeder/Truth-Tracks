@@ -1,0 +1,42 @@
+{
+  "id": "harrierii_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 14.178270078470169,
+  "wing_span_m": 9.25,
+  "wing_area_m2": 22.6,
+  "mass_kg": 9000.0,
+  "inertia_kg_m2": [
+    15401.25,
+    54276.30245287147,
+    66193.67483022789
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.10509574036163141,
+  "nominal_speed_mps": 160.0,
+  "accepted_speed_range_mps": [
+    100.0,
+    240.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Harrier II-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.navair.navy.mil/product/AV-8B-Harrier ; USN NAVAIR lists AV8B span9.25m,length14.12m. Source page identifies GR7/GR9/AV8B family approximation; exact mark and gear-up height unverified. Forward cruise only: no hovering,vertical takeoff,nozzle transition,ground/ship contact or short-field acceptance.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 95000.0,
+  "density_lapse_exponent": 0.8
+}

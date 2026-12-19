@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "asset": "Northrop xb 35",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/source.zip",
+    "sha256": "c75139be43ff1ded21711c4f6885a43c29f841c82ee7526c9ef0ec4bbb9b9119",
+    "bytes": 2833171
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/extracted/Northrop-xb35/xb35.blend",
+    "bytes": 8147796,
+    "archive_entry": "Northrop-xb35/xb35.blend",
+    "sha256": "e5609e84c64bf2d26b1a199c6bf7282a29e4a10d9b2578b076cc0236d5a7ee6c"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69319",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "0c3e607a58cbf5f461e0bf1da8c13de6e5c5b0797f911643fb952d5296d396b4"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/extracted/Northrop-xb35/Read-Me.txt",
+      "sha256": "750f9c2495c4ea8c978e1ab7e681c6742f25288527efa5f0ceb85e5e2ea9e35a"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Main exterior texture author matches named author and independent archive grant. Detailed instrument layers and all other images omitted; corrupt original turret mesh excluded explicitly. Six replacement fairings are original geometry, with uncertainty recorded."
+  ],
+  "selected_objects": [
+    "aile",
+    "aileronD",
+    "aileronG",
+    "antenne",
+    "antenne2",
+    "axeA",
+    "axeD",
+    "axeG",
+    "bulle",
+    "bulleA",
+    "caches",
+    "echappe",
+    "fuselage",
+    "helice",
+    "helice.001",
+    "helice.002",
+    "helice.003",
+    "helice.004",
+    "helice.005",
+    "helice.006",
+    "helice.007",
+    "intbulle",
+    "intbulleA",
+    "interieur",
+    "intverriere",
+    "intvitres",
+    "moteur1.001",
+    "moteur2.001",
+    "moteur3.001",
+    "moteur4.001",
+    "pito",
+    "porteA1",
+    "porteA2",
+    "porteA3",
+    "porteD1",
+    "porteD2",
+    "porteD3",
+    "porteD4",
+    "porteG1",
+    "porteG2",
+    "porteG3",
+    "porteG4",
+    "prises",
+    "roueA",
+    "roueD",
+    "roueG",
+    "rudderDB",
+    "rudderDH",
+    "rudderGB",
+    "rudderGH",
+    "tours",
+    "tourvitre",
+    "trous",
+    "verriere",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "omitted_geometry": [
+    {
+      "name": "tourelles",
+      "reason": "All838 source vertices nonfinite; replaced by six documented approximate fairings in the derived recovery. Original corrupt mesh preserved.",
+      "geometry_finite": false
+    }
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/legacy_migration_e5609e84c64bf2d26b1a/Textures/49d06dd947866fbe309a.png",
+      "sha256": "49d06dd947866fbe309a424e01131d60b8c5cf36dd7d6725cfd5308a9e11d950"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/c75139be43ff1ded2171/legacy_migration_e5609e84c64bf2d26b1a/Textures/41b933f5ff6c4c721cf1.png",
+      "sha256": "41b933f5ff6c4c721cf12743481ec6e54a6fbb5a838d794c6b6c54a25af3ba06",
+      "reason": "Original scalar PBR replaces this source image; review: Northrop XB35:2009 Emmanuel BARANGER visibly printed on main paint image."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

@@ -1,0 +1,79 @@
+{
+  "id": "camera_quad_powered_prior_v1",
+  "integration": "multirotor_powered_v1",
+  "reference_length_m": 0.37979400157928467,
+  "wing_span_m": 0.5786727666854858,
+  "mass_kg": 1.5,
+  "inertia_kg_m2": [
+    0.025,
+    0.025,
+    0.04
+  ],
+  "rotor_radius_m": 0.127,
+  "motors": [
+    {
+      "part_name": "FrontLeft",
+      "spin": 1,
+      "position_flu_m": [
+        0.16255681216716766,
+        -0.16255679726600647,
+        0.11547595262527466
+      ]
+    },
+    {
+      "part_name": "FrontRight",
+      "spin": -1,
+      "position_flu_m": [
+        0.16255679726600647,
+        0.16255681216716766,
+        0.11547595262527466
+      ]
+    },
+    {
+      "part_name": "RearLeft",
+      "spin": -1,
+      "position_flu_m": [
+        -0.16255679726600647,
+        -0.16255681216716766,
+        0.11547595262527466
+      ]
+    },
+    {
+      "part_name": "RearRight",
+      "spin": 1,
+      "position_flu_m": [
+        -0.16255681216716766,
+        0.16255679726600647,
+        0.11547595262527466
+      ]
+    }
+  ],
+  "maximum_omega_rad_s": 900.0,
+  "thrust_coefficient_n_s2": 8.5e-06,
+  "torque_thrust_ratio_m": 0.022,
+  "motor_tau_s": 0.025,
+  "motor_acceleration_rad_s2": 6000.0,
+  "rotor_inertia_kg_m2": 1e-05,
+  "motor_efficiency": 0.85,
+  "maximum_electrical_power_w": 1500.0,
+  "battery_energy_wh": 55.0,
+  "drag_area_body_m2": [
+    0.035,
+    0.035,
+    0.08
+  ],
+  "maximum_speed_mps": 12.0,
+  "nominal_speed_mps": 6.0,
+  "accepted_speed_range_mps": [
+    0.0,
+    12.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "maximum_climb_mps": 2.0,
+  "maximum_descent_mps": 1.0,
+  "maximum_tilt_deg": 30.0,
+  "maximum_horizontal_acceleration_mps2": 2.8,
+  "maximum_jerk_mps3": 3.0,
+  "calibration": "Original generic1.5kg camera-quad scenario. No named airframe identification;10-inch propeller dimension anchor and measured selected mesh arm positions. All aerodynamic/drag/mass/inertia/battery/motor constants are unmeasured priors.",
+  "assumptions": "FLU body at selected geometric bounds centre, not measured CG. Four opposite spin motors; rigid-body forces/moments from motor states, lag/slew, reaction acceleration and gyroscopic coupling. External JSBSim480Hz; position/controller120Hz. No ground effect, contact, propwash, blade-element aerodynamics, rotor imbalance, gimbal or manufacturer calibration."
+}

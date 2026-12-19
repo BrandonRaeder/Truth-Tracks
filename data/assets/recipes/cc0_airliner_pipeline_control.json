@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "Pipeline_CC0_Airliner_Review",
+  "title": "Generic CC0 airliner pipeline control",
+  "asset_class": "aircraft",
+  "profile": "personal_noncommercial",
+  "source": {
+    "url": "https://opengameart.org/sites/default/files/passengerjet_gear_up.blend",
+    "file": "Saved/AssetReview/aircraft_20261015/jet-airplane/passengerjet_gear_up.blend",
+    "bytes": 713496,
+    "sha256": "d13e0a9ad2ef41c0b8b3a731db04e8983595b6a93201fece64a6d8fb9d0bec84"
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "weirdybeardyman",
+    "source_url": "https://opengameart.org/content/jet-airplane",
+    "evidence": [
+      {
+        "url": "https://opengameart.org/content/jet-airplane",
+        "file": "Saved/AssetReview/aircraft_20261015/license_evidence/jet-airplane.html",
+        "bytes": 29492,
+        "sha256": "810916c5754a30e00e8c3335306d014205cfbe5c08c3f84fa16e56d5ffe70f26"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "scope": "Staged review using publisher geometry and plain texture only; no named-aircraft or runtime admission"
+  },
+  "geometry": {
+    "forward_axis": "+X",
+    "up_axis": "+Z",
+    "scale_anchor": "length",
+    "target_dimensions_m": {
+      "length": 38
+    },
+    "dimension_basis": "Scenario-size prior, not a real aircraft dimension",
+    "origin": "bounds_center"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "objects": [
+        "Body",
+        "Engines"
+      ],
+      "motion": "static"
+    }
+  ],
+  "materials": {
+    "Engine": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "metallic": 0.1,
+      "roughness": 0.45,
+      "optical_basis": "Explicit uncalibrated review priors"
+    },
+    "EngineInterior": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "metallic": 0.1,
+      "roughness": 0.45,
+      "optical_basis": "Explicit uncalibrated review priors"
+    },
+    "EngineShiny": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "metallic": 0.1,
+      "roughness": 0.45,
+      "optical_basis": "Explicit uncalibrated review priors"
+    },
+    "Misc": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "metallic": 0.1,
+      "roughness": 0.45,
+      "optical_basis": "Explicit uncalibrated review priors"
+    },
+    "Livery": {
+      "base_color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "metallic": 0.1,
+      "roughness": 0.45,
+      "optical_basis": "Explicit uncalibrated review priors",
+      "base_color_texture": {
+        "url": "https://opengameart.org/sites/default/files/passengerjet_tex_plain.png",
+        "file": "Saved/AssetReview/aircraft_20261015/jet-airplane/passengerjet_tex_plain.png",
+        "bytes": 35758,
+        "sha256": "c6f2cd3545c4d434a6e27236a8469e6bbbaacb6558f180939e65028241a499b9"
+      }
+    }
+  }
+}

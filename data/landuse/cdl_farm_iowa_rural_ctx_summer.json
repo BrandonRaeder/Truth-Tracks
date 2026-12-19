@@ -1,0 +1,41 @@
+{
+ "schema_version": 1,
+ "file": "data/landuse/cdl_farm_iowa_rural_ctx_summer_8be0076906fdc367.png",
+ "sha256": "8be0076906fdc367b73d296daf9fc1a60306a3e3d156b76a89979ff5da959428",
+ "width": 151,
+ "height": 151,
+ "extent_m": {
+  "west_m": -752.7910393071286,
+  "east_m": 752.7910393071286,
+  "south_m": -750.008294470353,
+  "north_m": 750.008294470353
+ },
+ "year": 2021,
+ "item_id": "cropland_2021_163905_2182575_90000",
+ "source_url": "https://landcoverdata.blob.core.windows.net/usda-cdl/tiles/163905/2021_30m_cdls_163905_2182575_90000.tif",
+ "collection": "usda-cdl (Microsoft Planetary Computer)",
+ "license": "Public domain (USDA NASS Cropland Data Layer); attribution: USDA National Agricultural Statistics Service",
+ "license_url": "https://www.nass.usda.gov/Research_and_Science/Cropland/sarsfaqs2.php",
+ "native_resolution_m": 30.0,
+ "source_crs": "EPSG:5070",
+ "resampling": "nearest (categorical), 10 m grid",
+ "class_pixels": {
+  "1": 10908,
+  "5": 7939,
+  "36": 9,
+  "111": 45,
+  "121": 526,
+  "122": 63,
+  "123": 90,
+  "131": 9,
+  "141": 870,
+  "143": 36,
+  "176": 2147,
+  "190": 27,
+  "195": 132
+ },
+ "fetched_utc": "2026-10-18T11:37:03+00:00",
+ "limitations": [
+  "CDL 2021 crop map (30 m); crop rotation means the current-year crop may differ"
+ ]
+}

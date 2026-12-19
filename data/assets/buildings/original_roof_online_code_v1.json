@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "license_file": "tools/ROOF_ONLINE_LICENSE",
+  "scope": "Only original new roof online wrapper and roof-only Python/native cache/argument hunks. Historical project code, Unreal, mapped OSM/imagery and existing scan assets retain separate grants.",
+  "files": [
+    {
+      "file": "tools/prepare_building_roofs.py",
+      "snapshot": "tmp/shared_roof_online_v1/snapshots/tools/prepare_building_roofs.py",
+      "sha256": "4bfb5df14f163d6147177f3c537ad655277b2a6d2a2bdca644fe05e40db30384",
+      "bytes": 6794,
+      "new": true,
+      "base_sha256": null
+    },
+    {
+      "file": "tools/prepare_location.py",
+      "snapshot": "tmp/shared_roof_online_v1/snapshots/tools/prepare_location.py",
+      "sha256": "c6f92abfaa670a07fe827e081912390eff5fd2abb2e64e34d45f3db3eb77c481",
+      "bytes": 21733,
+      "new": false,
+      "base_sha256": "9e6d8933d9bf65cb9cfa4bc3dd4a84c7e330e86b98eb6ed18da294c1c5ec2176"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "snapshot": "tmp/shared_roof_online_v1/snapshots/Source/TruthTracks/TruthSimulation.cpp",
+      "sha256": "2cdb187fa91ab7549dd996e71ab48a3b9ef938bb5bf17053a95a3f58954e0283",
+      "bytes": 122127,
+      "new": false,
+      "base_sha256": "b1272c4f20790f8c0ff2cbccc12ba430f3800bdace7d8ce1435b7c21e13082e9"
+    },
+    {
+      "file": "tools/ROOF_ONLINE_LICENSE",
+      "snapshot": "tmp/shared_roof_online_v1/snapshots/tools/ROOF_ONLINE_LICENSE",
+      "sha256": "f515c69e70c1c4edb5dfcbcc7dce84f9af1724d739ec16da9bd9c5e9fd2d4b0e",
+      "bytes": 1434,
+      "new": true,
+      "base_sha256": null
+    }
+  ],
+  "accepted_shared_roof_material_catalog": {
+    "file": "data/assets/buildings/roof_surface_materials_v1.json",
+    "sha256": "555316e8c01cfeda896ff030436501b53eaba8171f0698afed989444f6edd0c8",
+    "bytes": 44630
+  },
+  "shared_roof_graph_deployment": {
+    "file": "reports/shared_roof_graph_deployment_v1.json",
+    "sha256": "44d4de1806304322e320731425c53403d90b450a01ec191bdcdac33113d64b60",
+    "bytes": 1005
+  },
+  "existing_renderer_scope": "Source/TruthTracks/BUILDING_ROOF_SURFACE_LICENSE",
+  "existing_scan_receipts": "data/assets/buildings/roof_surface_texture_inputs_v1.json",
+  "online_activation": "staged; not promoted/built/GPS-accepted",
+  "unreal_launched": false
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Astir",
+  "title": "Grob G 102 Astir (original finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/f16_astir_flight/Astir/geometry.blend",
+    "sha256": "81127dbd92c21fdff6060c3e85497f8d93693cd1db3a17b5ea80b8ad9ab3b532"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/astir.blend",
+    "archive_entry": "Grob-Astir/astir.blend",
+    "bytes": 2407032,
+    "sha256": "bec53dcbc96668cfd0aa34b34ff39aefa0649dee2b673685fdc6172d7b423fde"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "source_url": "http://www.blendswap.com/blends/view/71390",
+    "license_url": "http://creativecommons.org/licenses/by/3.0",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/Read-Me.txt",
+        "sha256": "b494ef790d91b24c64c99024dc95a9f7af25645f727f2432ab7d80ae5c0d8750"
+      },
+      {
+        "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/71390 - Grob G 102 Astir - License.html",
+        "sha256": "1146d0e623d211a6583ec97d9eb8c6c23b3a0cdf2f919d4705a36b018f66bf46"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_astir.json",
+        "sha256": "27a2a4c2c877b27d4f5c5acd13f7f60e5d269805bdefcfd2079296c5370bb558"
+      },
+      {
+        "file": "reports/f16_astir_geometry_authoring.json",
+        "sha256": "e02c4cce7fd60c2879350ec63b385e627ebc53e1f3b750db0da1030f472c1ddb"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC-BY-3.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 15.0,
+      "length": 6.47
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://flsc.org/portals/12/PDF/POH/Grob_POH.pdf ; manufacturer AstirCS drawing printedp17 actually inspected:span15m,length6.470m. Source is G102-family approximation with an explicit5.12-percent source-forward proportion correction; exact variant and height/local sections unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes2",
+        "ailesL0",
+        "ailesL1",
+        "ailesL2",
+        "ailesR0",
+        "ailesR1",
+        "ailesR2",
+        "cache",
+        "direction",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "inttourverriere",
+        "intverriere",
+        "porteD",
+        "porteG",
+        "profondeur",
+        "roueA",
+        "roueC",
+        "seat",
+        "sides",
+        "spoilerD",
+        "spoilerG",
+        "tourverriere",
+        "trous",
+        "trousaileronD",
+        "trousaileronG",
+        "trousspoilerD",
+        "trousspoilerG",
+        "vitres"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.88,
+        0.89,
+        0.91
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_9": {
+      "base_color": [
+        0.88,
+        0.89,
+        0.91
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_13": {
+      "base_color": [
+        0.6125519871711731,
+        0.6665520071983337,
+        0.7558450102806091
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.45,
+        0.035,
+        0.015
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "direction": "TT_Original_Accent",
+    "roueA": "TT_Original_Rubber",
+    "roueC": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Authored static cruise with main wheel/doors removed and bay capped; tail wheel retained. True zero-thrust unpowered flight only.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    {
+      "source_dimensions": [
+        6.732575178146362,
+        14.808978080749512,
+        1.2386360168457031
+      ],
+      "x_correction": 0.9487611663905126,
+      "basis": "Explicit authoring correction along source forward axis before final uniform SI normalization; preserves lateral/vertical source geometry. This is a reviewed approximate shape repair, not CAD reconstruction.",
+      "omissions": [
+        "Detailed instrument layers and publisher scripts excluded."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Mirage2000_Cruise",
+  "title": "Mirage 2000 5 (static cruise)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_Mirage2000_Cruise/cruise.blend",
+    "sha256": "a3cb362a33f59b43045632b0663d4b3298b1276d9b72ba07bd0ba9e9f74f6cf7"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/extracted/Mirage-2000/m2000-5.blend",
+    "bytes": 6909688,
+    "archive_entry": "Mirage-2000/m2000-5.blend",
+    "sha256": "fbd19c5e7b47b5fb631a6b638ca91884f2477bc919ef14cf6ca1e2f78e83da2d"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66495",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "ff379f46a89265c2b8f293f38bf4c88a8693f6874f21e24eaf09b225f8898969"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/extracted/Mirage-2000/Read-Me.txt",
+        "sha256": "6284b52b156e17e2f1ae0724efe69f12b4f036aff58243005bf24cd5f53a5f73"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_mirage2000.json",
+        "sha256": "cf04b0a80f8299af75a086ed45d2d72d9cf05fbad41a23ff8a015a06cfbec796"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0 source grant selected; retained GPL notice and omitted texture decisions in asset review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.1,
+      "length": 14.3
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.dassault-aviation.com/en/group/about-us/civil-and-military-aircraft/; ground-reference height excluded for authored gear-up pose"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailettes",
+        "antennes",
+        "canope",
+        "direction",
+        "elevonD",
+        "elevonG",
+        "entrees",
+        "fuselage",
+        "guns",
+        "intcanopy",
+        "interieur",
+        "inttour",
+        "intverriere",
+        "intvitres",
+        "perche",
+        "pylon.C.001",
+        "pylon1.L.002",
+        "pylon1.R",
+        "pylon2.L.002",
+        "pylon2.R",
+        "pylon3.L.002",
+        "pylon3.R",
+        "pylon4.L.002",
+        "pylon4.R",
+        "queue",
+        "seat",
+        "slatD1",
+        "slatD2",
+        "slatG1",
+        "slatG2",
+        "spoilerDB",
+        "spoilerDH",
+        "spoilerGB",
+        "spoilerGH",
+        "trous",
+        "tuyere01.003",
+        "verriere",
+        "vitres",
+        "TT_ClosedPanel_14_0",
+        "TT_ClosedPanel_15_0",
+        "TT_ClosedPanel_22_0"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/8552aab81b99e02ff871.png",
+        "sha256": "8552aab81b99e02ff8716412406c7911d9ed11c475d09a81ee479c5301a1e820"
+      },
+      "uv_layer": "texture.png",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_2": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/8552aab81b99e02ff871.png",
+        "sha256": "8552aab81b99e02ff8716412406c7911d9ed11c475d09a81ee479c5301a1e820"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_4": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/1425f9a1dd095168419f.png",
+        "sha256": "1425f9a1dd095168419fc3c69c19b429f03b52a8678efa21a7b4196e73f7c6f3"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        1.0,
+        1.0,
+        0.5
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.20000000298023224,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_8": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/8552aab81b99e02ff871.png",
+        "sha256": "8552aab81b99e02ff8716412406c7911d9ed11c475d09a81ee479c5301a1e820"
+      },
+      "uv_layer": "profile.png",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/87172c50745f09be9aeb.png",
+        "sha256": "87172c50745f09be9aeb4fad1412be15e8030e8bbd7534e39396f1a36ef66178"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_11": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/57c54fe05bb67ec51e0d.png",
+        "sha256": "57c54fe05bb67ec51e0d5aad1dfb41e8dd20e446d816776fdc46be5e3f246946"
+      },
+      "uv_layer": "seat.png",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_12": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/8552aab81b99e02ff871.png",
+        "sha256": "8552aab81b99e02ff8716412406c7911d9ed11c475d09a81ee479c5301a1e820"
+      },
+      "uv_layer": "texture.png",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_13": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/8552aab81b99e02ff871.png",
+        "sha256": "8552aab81b99e02ff8716412406c7911d9ed11c475d09a81ee479c5301a1e820"
+      },
+      "uv_layer": "texture.png",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_15": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/ba2509a675a606509e2d.png",
+        "sha256": "ba2509a675a606509e2d7fd1376a6fcf91abe81146a7e1882acb5fb37fdfc477"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_17": {
+      "base_color": [
+        1.0,
+        1.0,
+        0.5
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.20000000298023224,
+      "alpha_mode": "blend"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.34,
+        0.36,
+        0.36
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {},
+  "configuration": "Authored static landing-gear-up exterior. Source cavity rims closed with original triangulated panels; not a measured retraction mechanism.",
+  "changes": [
+    "Selected exterior/basic cabin meshes and uniform SI normalization.",
+    "Source livery retained; explicit appearance-prior PBR conversion.",
+    "Static gear-up derivative: remove explicitly listed exposed gear/doors and close author-provided bay rims; Falcon cabin door closed. Panel finish is an appearance prior."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/derived.blend",
+      "sha256": "cf44914a1135c50960c0afa2dc7db8720b0c0df0c9d5c7d6f5e3dc13d7df3867"
+    },
+    "opening_inventory": {
+      "file": "reports/jet_cruise_rims.json",
+      "sha256": "1317b5a28e826df048318dc78155d2d49112932eb4eb26f260856af6451df9fe"
+    },
+    "removed_objects": [
+      "axeA1",
+      "axeA2",
+      "axeAB",
+      "axeAH",
+      "axeD1",
+      "axeD2",
+      "axeD3",
+      "axeD4",
+      "axeDB",
+      "axeDH",
+      "axeG1",
+      "axeG2",
+      "axeG3",
+      "axeG4",
+      "axeGB",
+      "axeGH",
+      "porteA1",
+      "porteA2",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2",
+      "roueA",
+      "roueD",
+      "roueG"
+    ],
+    "panels": [
+      {
+        "name": "TT_ClosedPanel_14_0",
+        "source_object": "trous",
+        "group": 14,
+        "loop": 0,
+        "vertices": 16,
+        "triangles": 14
+      },
+      {
+        "name": "TT_ClosedPanel_15_0",
+        "source_object": "trous",
+        "group": 15,
+        "loop": 0,
+        "vertices": 21,
+        "triangles": 19
+      },
+      {
+        "name": "TT_ClosedPanel_22_0",
+        "source_object": "trous",
+        "group": 22,
+        "loop": 0,
+        "vertices": 21,
+        "triangles": 19
+      }
+    ]
+  }
+}

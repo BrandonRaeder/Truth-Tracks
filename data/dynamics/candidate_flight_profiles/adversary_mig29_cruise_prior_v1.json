@@ -1,0 +1,42 @@
+{
+  "id": "adversary_mig29_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 16.03962623820629,
+  "wing_span_m": 11.36,
+  "wing_area_m2": 38.1,
+  "mass_kg": 15000.0,
+  "inertia_kg_m2": [
+    38714.88,
+    115771.32443761002,
+    146761.89421572952
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.11747040153168264,
+  "nominal_speed_mps": 220.0,
+  "accepted_speed_range_mps": [
+    170.0,
+    280.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured MiG-29 family span-scaled proxy-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://victorymuseum.ru/encyclopedia/technic/voenno-vozdushnye-sily/samolet-istrebitel-mig-29-sssr/ : family reference span only. Victory Museum MiG-29 reference provides span11.36m and area38.10m2. Source has no verified serial/subtype or pressure-probe envelope; its total length is source-derived,not manufacturer-certified.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 98500.0,
+  "density_lapse_exponent": 0.8
+}

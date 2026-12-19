@@ -1,0 +1,256 @@
+{
+  "passed": true,
+  "profile_sha256": "5f56bc3340bab7f79de5ea1d5c93cdd3f0256628f243b0a8cd458b1b7e44ef05",
+  "cases": [
+    {
+      "case": "hover",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_velocity": true,
+        "final_heading": true,
+        "bounded_attitude": true,
+        "bounded_motors": true,
+        "power_envelope": true,
+        "positive_battery": true,
+        "exact_motor_replay": true,
+        "rotor_spin_signs": true,
+        "hover_altitude": true,
+        "hover_drift": true
+      },
+      "seconds": 40.0,
+      "dt_s": 0.008333333333333333,
+      "samples": 4801,
+      "final_altitude_error_m": 9.677121056483884e-06,
+      "final_speed_mps": 1.79306836746755e-05,
+      "final_heading_deg": 359.99999999999983,
+      "maximum_bank_pitch_deg": 0.00017378988819051214,
+      "peak_power_w": 257.1978817958022,
+      "energy_used_j": 10262.655753987397,
+      "motor_angle_replay_error_rad": 7.275957614183426e-12,
+      "motor_speed_replay_error_rad_s": 2.2737367544323206e-13,
+      "rotor_speed_range_rad_s": [
+        673.7908777405131,
+        674.3368844176796
+      ],
+      "wind_position_error_m": null,
+      "model_xml_sha256": "e25e5b4963bc37cc59233b193b0162b0c23aff64ae4f04ee6e285f7edb597f4c"
+    },
+    {
+      "case": "hover_yaw",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_velocity": true,
+        "final_heading": true,
+        "bounded_attitude": true,
+        "bounded_motors": true,
+        "power_envelope": true,
+        "positive_battery": true,
+        "exact_motor_replay": true,
+        "rotor_spin_signs": true
+      },
+      "seconds": 40.0,
+      "dt_s": 0.008333333333333333,
+      "samples": 4801,
+      "final_altitude_error_m": 1.909015480805465e-05,
+      "final_speed_mps": 1.793068387538747e-05,
+      "final_heading_deg": 60.000000000203755,
+      "maximum_bank_pitch_deg": 0.0003542096141748727,
+      "peak_power_w": 318.37326637794456,
+      "energy_used_j": 10282.611945028777,
+      "motor_angle_replay_error_rad": 7.275957614183426e-12,
+      "motor_speed_replay_error_rad_s": 2.2737367544323206e-13,
+      "rotor_speed_range_rad_s": [
+        312.4314182304162,
+        899.916366173525
+      ],
+      "wind_position_error_m": null,
+      "model_xml_sha256": "e25e5b4963bc37cc59233b193b0162b0c23aff64ae4f04ee6e285f7edb597f4c"
+    },
+    {
+      "case": "accelerate_brake",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_velocity": true,
+        "final_heading": true,
+        "bounded_attitude": true,
+        "bounded_motors": true,
+        "power_envelope": true,
+        "positive_battery": true,
+        "exact_motor_replay": true,
+        "rotor_spin_signs": true,
+        "reached_speed_before_braking": true
+      },
+      "seconds": 40.0,
+      "dt_s": 0.008333333333333333,
+      "samples": 4801,
+      "final_altitude_error_m": 0.003953488448303233,
+      "final_speed_mps": 1.7925705037295298e-05,
+      "final_heading_deg": 359.99999999999847,
+      "maximum_bank_pitch_deg": 16.59574765473101,
+      "peak_power_w": 280.1993250243204,
+      "energy_used_j": 10446.054191271638,
+      "motor_angle_replay_error_rad": 7.275957614183426e-12,
+      "motor_speed_replay_error_rad_s": 2.2737367544323206e-13,
+      "rotor_speed_range_rad_s": [
+        671.8256849619146,
+        693.8594644261968
+      ],
+      "wind_position_error_m": null,
+      "model_xml_sha256": "e25e5b4963bc37cc59233b193b0162b0c23aff64ae4f04ee6e285f7edb597f4c"
+    },
+    {
+      "case": "turn",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_velocity": true,
+        "final_heading": true,
+        "bounded_attitude": true,
+        "bounded_motors": true,
+        "power_envelope": true,
+        "positive_battery": true,
+        "exact_motor_replay": true,
+        "rotor_spin_signs": true
+      },
+      "seconds": 40.0,
+      "dt_s": 0.008333333333333333,
+      "samples": 4801,
+      "final_altitude_error_m": 0.00030313213767385605,
+      "final_speed_mps": 5.9999887066053255,
+      "final_heading_deg": 60.000205209106745,
+      "maximum_bank_pitch_deg": 13.656834463897027,
+      "peak_power_w": 317.975693732145,
+      "energy_used_j": 10378.32918494102,
+      "motor_angle_replay_error_rad": 7.275957614183426e-12,
+      "motor_speed_replay_error_rad_s": 2.2737367544323206e-13,
+      "rotor_speed_range_rad_s": [
+        317.70785680745144,
+        899.9406756809651
+      ],
+      "wind_position_error_m": null,
+      "model_xml_sha256": "e25e5b4963bc37cc59233b193b0162b0c23aff64ae4f04ee6e285f7edb597f4c"
+    },
+    {
+      "case": "climb",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_velocity": true,
+        "final_heading": true,
+        "bounded_attitude": true,
+        "bounded_motors": true,
+        "power_envelope": true,
+        "positive_battery": true,
+        "exact_motor_replay": true,
+        "rotor_spin_signs": true
+      },
+      "seconds": 40.0,
+      "dt_s": 0.008333333333333333,
+      "samples": 4801,
+      "final_altitude_error_m": 0.020659442967257746,
+      "final_speed_mps": 5.9999794865425935,
+      "final_heading_deg": 0.0001780049279459345,
+      "maximum_bank_pitch_deg": 4.170531978209462,
+      "peak_power_w": 339.3308812446069,
+      "energy_used_j": 10458.810475624738,
+      "motor_angle_replay_error_rad": 7.275957614183426e-12,
+      "motor_speed_replay_error_rad_s": 2.2737367544323206e-13,
+      "rotor_speed_range_rad_s": [
+        647.385852926704,
+        739.6445464939105
+      ],
+      "wind_position_error_m": null,
+      "model_xml_sha256": "e25e5b4963bc37cc59233b193b0162b0c23aff64ae4f04ee6e285f7edb597f4c"
+    },
+    {
+      "case": "descent",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_velocity": true,
+        "final_heading": true,
+        "bounded_attitude": true,
+        "bounded_motors": true,
+        "power_envelope": true,
+        "positive_battery": true,
+        "exact_motor_replay": true,
+        "rotor_spin_signs": true
+      },
+      "seconds": 40.0,
+      "dt_s": 0.008333333333333333,
+      "samples": 4801,
+      "final_altitude_error_m": -0.02866774576006037,
+      "final_speed_mps": 5.999980024642044,
+      "final_heading_deg": 0.00017824981231231096,
+      "maximum_bank_pitch_deg": 4.170531978209462,
+      "peak_power_w": 274.5304249851678,
+      "energy_used_j": 10255.194858061917,
+      "motor_angle_replay_error_rad": 7.275957614183426e-12,
+      "motor_speed_replay_error_rad_s": 2.2737367544323206e-13,
+      "rotor_speed_range_rad_s": [
+        633.3296889614735,
+        689.0095867195774
+      ],
+      "wind_position_error_m": null,
+      "model_xml_sha256": "e25e5b4963bc37cc59233b193b0162b0c23aff64ae4f04ee6e285f7edb597f4c"
+    },
+    {
+      "case": "wind_position",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_velocity": true,
+        "final_heading": true,
+        "bounded_attitude": true,
+        "bounded_motors": true,
+        "power_envelope": true,
+        "positive_battery": true,
+        "exact_motor_replay": true,
+        "rotor_spin_signs": true,
+        "wind_position_hold": true,
+        "wind_is_effective": true
+      },
+      "seconds": 40.0,
+      "dt_s": 0.008333333333333333,
+      "samples": 4801,
+      "final_altitude_error_m": 0.01807188266815274,
+      "final_speed_mps": 3.983934373239196e-05,
+      "final_heading_deg": 3.5416179110743802e-09,
+      "maximum_bank_pitch_deg": 16.408943987704625,
+      "peak_power_w": 336.32960174778367,
+      "energy_used_j": 10560.655691786302,
+      "motor_angle_replay_error_rad": 7.275957614183426e-12,
+      "motor_speed_replay_error_rad_s": 2.2737367544323206e-13,
+      "rotor_speed_range_rad_s": [
+        653.0357976698339,
+        738.061647507322
+      ],
+      "wind_position_error_m": 0.018071889798533327,
+      "model_xml_sha256": "e25e5b4963bc37cc59233b193b0162b0c23aff64ae4f04ee6e285f7edb597f4c"
+    }
+  ],
+  "integration_refinement": {
+    "velocity_error_mps": 5.323005515726525e-08,
+    "altitude_error_m": 3.6448540186029277e-07,
+    "attitude_error_rad": 1.1724557760225468e-10,
+    "energy_relative_error": 1.3447463862559239e-05,
+    "passed": true
+  },
+  "code_sha256": {
+    "motor_dynamics.py": "b1fb53a8af7b103ace5594209cb172de41e0cd6d94f4cc3618ef16acab783aa4",
+    "multirotor_dynamics.py": "d974659baa32eda5645d87304a1663f80c69a633e25d0207f8b80c83897630a3",
+    "validate_multirotor_candidate.py": "f6342760fe196a919ceb19f6f3e7a2816424f1905210e8a214da9005abc2a124"
+  },
+  "runtime_admitted": false,
+  "scope": "Unmeasured generic quad motor/rigid-body/controller prior only. No manufacturer calibration or native image/replay acceptance."
+}

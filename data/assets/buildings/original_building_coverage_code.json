@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "publication_state": "base_promoted_online_prune_followup_staged",
+  "grant": {
+    "file": "tools/BUILDING_COVERAGE_LICENSE",
+    "sha256": "9a18c609d8944477a65691b7d3db02163a19d53fbc8c935d819a19c6480af437",
+    "bytes": 2292
+  },
+  "original_additive_hunks_only": [
+    {
+      "file": "tools/prepare_context_features.py",
+      "base_sha256": "35daa9fa731945bc87aac99383c03e2e3c69799b316b1085f66a29747e562fe1",
+      "snapshot": "tmp/building_coverage_seam_v1/snapshots/tools/prepare_context_features.py",
+      "sha256": "2916eaa8137fc485509ad0b0625871e89bdacab1d389102a887383d27134cafd"
+    },
+    {
+      "file": "tools/context_features.py",
+      "base_sha256": "435afb5c1e347e50a19f76f27ef9410734be3b4520f0242809afecd4d4292fd5",
+      "snapshot": "tmp/building_coverage_seam_v1/snapshots/tools/context_features.py",
+      "sha256": "cbbe99ac1920ca1e43491a2de010dee44844b5090bc61c3d6df8c2c86281b880"
+    },
+    {
+      "file": "tools/prepare_urban_canopy_sway.py",
+      "base_sha256": "703b1132d2235019aa4a16bb168d4c2ef286fe969b389060903ba45c2775f4d9",
+      "snapshot": "tmp/building_coverage_seam_v1/snapshots/tools/prepare_urban_canopy_sway.py",
+      "sha256": "2f2f9892dc726a2d1d0c21177e00a474a76e8c732229191468a84d4f3010c8fe"
+    }
+  ],
+  "delta": {
+    "file": "tmp/building_coverage_seam_v1/integration.patch",
+    "sha256": "6953cf94d837a9d3f33c13c91a8b55487c24b1ab588249f6fdfbbdf883fd8865",
+    "bytes": 15773
+  },
+  "original_stage_tools": [
+    {
+      "file": "tmp/building_coverage_seam_v1/diagnose.py",
+      "sha256": "8bbe6f4d4980f7294ecfecfab96f84746eb7ad24bc7a9e9bc26760f571a7ae6d",
+      "bytes": 6164
+    },
+    {
+      "file": "tmp/building_coverage_seam_v1/check_fix.py",
+      "sha256": "50ba9ea1d372da502db448775b681c4c3abf45b5d536f4108edc95bdb63b9d79",
+      "bytes": 5426
+    },
+    {
+      "file": "tmp/building_coverage_seam_v1/prepare_cached_candidates.py",
+      "sha256": "49083e52a162d29b778922b1d192b99fdc67977c8bcc029e53c7e6343c60322c",
+      "bytes": 10053
+    },
+    {
+      "file": "tmp/building_coverage_online_prune_v1/check_pruning.py",
+      "sha256": "6f8501a1ee2b30b4fba60decb3de64338792846a13f19dee32bb5e0360efdbf6",
+      "bytes": 5393
+    }
+  ],
+  "scope": "This MIT grant covers only original additions in the exact integration.patch\nunder tmp/building_coverage_seam_v1: source-footprint dedup/open-roof admission\nin prepare_context_features.py; runtime triangular support/edge crossings and\nconservative water support rejection in context_features.py; and hash/origin-\nbound context-building footprint clearance in prepare_urban_canopy_sway.py.\nIt also covers the original diagnose.py, check_fix.py and\nprepare_cached_candidates.py in this stage. Whole-file snapshot hashes identify\nversions, not a new grant over legacy portions or dependencies. Source OSM data,\nderived geographic geometry, images, assets, profiles and Unreal Engine retain\ntheir separate terms. No raw/scenes/assets are relicensed.",
+  "additive_followups": [
+    {
+      "file": "tools/prepare_context_features.py",
+      "base_sha256": "2916eaa8137fc485509ad0b0625871e89bdacab1d389102a887383d27134cafd",
+      "snapshot": "tmp/building_coverage_online_prune_v1/snapshots/tools/prepare_context_features.py",
+      "sha256": "72fc1ae5b9834692d08f0809a23cf6025a6feb9fd13201f402768b13004c3ea4",
+      "delta": {
+        "file": "tmp/building_coverage_online_prune_v1/integration.patch",
+        "sha256": "7bb0b4c47be0adbb5e35c6a1baea4399af645e996bef0af9586e9bf9a130d7f9",
+        "bytes": 5829
+      },
+      "scope": "Only deterministic inferred core-stem pruning/provenance plus input SHA guard before atomic output replacement. No broad relicense of shared source."
+    }
+  ]
+}

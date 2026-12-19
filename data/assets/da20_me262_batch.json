@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_DA20",
+      "title": "Diamond Da 20 Katana",
+      "layers": [
+        0,
+        1,
+        4,
+        14
+      ],
+      "dimensions": {
+        "width": 10.84,
+        "length": 7.17,
+        "height": 2.11
+      },
+      "reference": "https://www.manualslib.com/manual/4266791/Diamond-Da20-Katana.html?page=15#manual ; Original Diamond DA202 Rev18 Jan18 2012 p1-4 dimensions10.84/7.17/2.11m, wing11.6m2. Three-view p1-3 actually inspected, labels2100mm height versus table2110mm. Local fin/T-tail height corrected; detailed section remains approximate.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.446997880935669,
+            0.0,
+            0.04731599986553192
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Spinner radial centre and propeller axial midpoint; 2200 RPM visual assumption, uncoupled from engine."
+        }
+      ],
+      "paint": [
+        0.82,
+        0.84,
+        0.86
+      ],
+      "accent": [
+        0.015,
+        0.1,
+        0.32
+      ],
+      "accent_objects": [
+        "bol"
+      ],
+      "silver_objects": [
+        "axeA",
+        "axeAB",
+        "axeD",
+        "axeG"
+      ],
+      "interior_materials": [
+        "TT_Legacy_34"
+      ],
+      "retained_images": [],
+      "texture_credit": "Exterior image visibly credits Emmanuel BARANGER2009 and RESKIN BY ARRAIAL; omit all source images.",
+      "rights_basis": "Independent archiveCC0 grant selected for named-author geometry. Source paint credits ARRAIAL without additional permission record, so omitted; detailed instrument layer excluded.",
+      "display_name": "Diamond DA20 Katana (corrected tail, experimental motion)",
+      "configuration": "Fixed landing gear and wheel fairings retained. Local tail height corrected to manufacturer table; no cockpit instrument simulation.",
+      "prior": {
+        "mass": 730,
+        "area": 11.6,
+        "power": 59656,
+        "speed": 45,
+        "envelope": [
+          35,
+          55
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_Me262",
+      "title": "Messerschmidt Me 262",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10,
+        14
+      ],
+      "dimensions": {
+        "width": 12.4968,
+        "length": 10.5918,
+        "height": 3.4544
+      },
+      "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/messerschmitt-me-262a-schwalbe/ ; museum41ft span,34ft9in length,11ft4in height. https://www.csobeech.com/files/ME-262_DesignAnalysis.pdf ; contemporary Aviation Oct/Nov1945 analysis and three-view inspected. ExplicitXYZ mesh proportion correction, detailed sections provisional.",
+      "rotors": [],
+      "paint": [
+        0.27,
+        0.31,
+        0.25
+      ],
+      "accent": [
+        0.12,
+        0.15,
+        0.12
+      ],
+      "accent_objects": [
+        "moteurs"
+      ],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [],
+      "texture_credit": "Main exterior image visibly credits ME262-2008 LH-Clic, unlike mesh author; omit all source images.",
+      "rights_basis": "Independent named-author archive grant used only for selected meshes. LH-Clic credited texture omitted. Detailed instrument layers excluded; no assumed third-party image permission.",
+      "display_name": "Messerschmitt Me262 (reconstructed proportions, experimental motion)",
+      "configuration": "Reconstructed airframe proportions; static gear-up configuration with capped bays. Internal turbine meshes remain static, no exposed propellers.",
+      "prior": {
+        "mass": 6400,
+        "area": 21.7,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 17615,
+        "speed": 160,
+        "envelope": [
+          130,
+          190
+        ]
+      }
+    }
+  ],
+  "held": []
+}

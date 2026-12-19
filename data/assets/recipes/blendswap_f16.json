@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_F16",
+  "title": "F16 jet fighter (reviewed original finishes)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/f16_astir_flight/F16/geometry.blend",
+    "sha256": "ce73dec0e01f9c57ebf952adbd16619aa37d1cd29dd2848fbfb46334013b5417"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/01fd1d8c6d33461a85ba/extracted/F16BlendSwap.blend",
+    "archive_entry": "F16BlendSwap.blend",
+    "bytes": 673856,
+    "sha256": "de449bfd3c892d09eb3f6af1a369797e2bd248548f7ec79c535d2738c900605b"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "http://www.blendswap.com/blends/view/82390",
+    "author": "GreenMotion",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/01fd1d8c6d33461a85ba/extracted/82390 - LICENSE.html",
+        "sha256": "65a81e6e85aaf1de620c1b0acd638d7ee64faa18a944db50cbcf1a49c254e571"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_f16.json",
+        "sha256": "6fe841cc9365a56fd28ad2ff1c2bc930b23cca950daece81f7c313bf32c15d81"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Exact archiveCC-BY3.0 retained; source creator and changed current listing recorded in rights review."
+  },
+  "geometry": {
+    "forward_axis": "+X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.9568,
+      "length": 15.0622
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.airmanmagazine.af.mil/Features/Display/Article/2595848/airframe-the-f-16-fighting-falcon/ ; USAF F16 family span32ft8in,length49ft5in converted exactly. Published metric approximations disagree. Exact source block/serial/local geometry and gear-up height remain unverified; explicit forward-axis proportion repair is recorded."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Body",
+        "Cocpit",
+        "Empennage",
+        "InsideFlaps",
+        "LeadingEdges",
+        "MissilesLunchPad",
+        "OutsideFlaps",
+        "Steer"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_F16_Body": {
+      "base_color": [
+        0.18,
+        0.22,
+        0.26
+      ],
+      "metallic": 0.25,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_F16_Glass": {
+      "base_color": [
+        0.055,
+        0.095,
+        0.13
+      ],
+      "metallic": 0.0,
+      "roughness": 0.07,
+      "opacity": 0.23,
+      "alpha_mode": "blend"
+    },
+    "TT_F16_Radome": {
+      "base_color": [
+        0.105,
+        0.12,
+        0.14
+      ],
+      "metallic": 0.0,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_F16_Nozzle": {
+      "base_color": [
+        0.045,
+        0.05,
+        0.06
+      ],
+      "metallic": 0.75,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Source gearless final model; intermediate references omitted. No fan animation,gear operation or weapons behavior.",
+  "changes": [
+    {
+      "source_dimensions": [
+        9.261173725128174,
+        5.534387111663818,
+        2.799220323562622
+      ],
+      "x_correction": 0.9040076979791791,
+      "basis": "Explicit authoring correction along source forward axis before final uniform SI normalization; preserves lateral/vertical source geometry. This is a reviewed approximate shape repair, not CAD reconstruction.",
+      "omissions": [
+        "Intermediate FuselageCrossSection16/20 source references and publisher scripts excluded."
+      ]
+    },
+    "Original scalar PBR finishes; explicit final uniform SI normalization."
+  ]
+}

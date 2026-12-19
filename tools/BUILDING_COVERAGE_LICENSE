@@ -1,0 +1,39 @@
+This MIT grant covers only original additions in the exact integration.patch
+under tmp/building_coverage_seam_v1: source-footprint dedup/open-roof admission
+in prepare_context_features.py; runtime triangular support/edge crossings and
+conservative water support rejection in context_features.py; and hash/origin-
+bound context-building footprint clearance in prepare_urban_canopy_sway.py.
+It also covers the original diagnose.py, check_fix.py and
+prepare_cached_candidates.py in this stage. Whole-file snapshot hashes identify
+versions, not a new grant over legacy portions or dependencies. Source OSM data,
+derived geographic geometry, images, assets, profiles and Unreal Engine retain
+their separate terms. No raw/scenes/assets are relicensed.
+
+The following additional original code is also included: the
+prune_inferred_core_stems helper, its preparation/provenance call sites and
+input-scene SHA guard in tools/prepare_context_features.py, as identified by
+tmp/building_coverage_online_prune_v1/integration.patch; and that stage's
+check_pruning.py. Existing mapped/unknown stem records and all third-party
+source/data terms remain outside this additional code grant.
+
+MIT License
+
+Copyright (c) 2026 TruthTracks contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,43 @@
+{
+  "id": "b7478_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 76.24999611559744,
+  "wing_span_m": 68.4,
+  "wing_area_m2": 554.0,
+  "mass_kg": 260000,
+  "inertia_kg_m2": [
+    24328512.0,
+    45349682.879503265,
+    66194285.135528095
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.0471148379378003,
+  "nominal_speed_mps": 200.0,
+  "accepted_speed_range_mps": [
+    150.0,
+    240.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Boeing 747 Intercontinental-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf ; Boeing January2026 RevE,section2.2.2,printed2-5/PDF16 passenger747-8 drawing actually inspected. Span68.40m,length76.25m. No freighter substitution; source local details and cruise height unverified.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "zero_lift_drag_coefficient": 0.019,
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 1040000,
+  "density_lapse_exponent": 0.8
+}

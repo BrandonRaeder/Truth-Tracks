@@ -1,0 +1,208 @@
+{
+  "asphalt_pixels": 0,
+  "compatible_footways": {
+    "compatible_source_corridor_pixels": 0,
+    "crossing_other_highway_still_blocked_pixels": 0,
+    "exempted_from_fresh_highway_only_pixels": 0,
+    "policy": "Named concrete/asphalt linear footway/pedestrian surface must match selected paving class; actual submitted geometry and crossing incompatible highways stay protected.",
+    "source_features": []
+  },
+  "concrete_pixels": 99,
+  "coverage_policy": "remaining_unknown_fraction_compatible_footways_v3",
+  "exclusions": {
+    "canopy_above2m": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 0,
+      "sha256_boolean_grid": "733fad100c3c16a93f309d03ca15f019e4d954b428f5265da6bfb86fd9260070"
+    },
+    "existing_ground_coverage": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 1515354,
+      "sha256_boolean_grid": "a36494e2cb0639574c0050c2635ee3c0b42788e3a6ddfdabd01d0f167b1cb082"
+    },
+    "forest_floor": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 1100444,
+      "sha256_boolean_grid": "9675af731919026d85cc6f97280f7f68cb5ff6bac81bb5063037cea018b305b2"
+    },
+    "fresh_osm_building_water_vegetation": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 25362,
+      "sha256_boolean_grid": "ab42e8f2d126104fc86c5183ca6080549aef2435a6cf86a4439366d5035bd561"
+    },
+    "fresh_osm_highways": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 55244,
+      "sha256_boolean_grid": "388e4835da5760b9832735a2dc1117efe341c31ec2e5371e59e9b11f3b7b6440"
+    },
+    "mapped_scene_obstacles": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 11076,
+      "sha256_boolean_grid": "7e013d96fe0b1c6d2da0e15f50f0d00dc7039b6dc98e7baecba193344ef32e7b"
+    },
+    "mapped_vegetation": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 0,
+      "sha256_boolean_grid": "733fad100c3c16a93f309d03ca15f019e4d954b428f5265da6bfb86fd9260070"
+    },
+    "natural_surfaces": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 0,
+      "sha256_boolean_grid": "733fad100c3c16a93f309d03ca15f019e4d954b428f5265da6bfb86fd9260070"
+    },
+    "slope_over25percent": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 0,
+      "sha256_boolean_grid": "733fad100c3c16a93f309d03ca15f019e4d954b428f5265da6bfb86fd9260070"
+    },
+    "unsupported_display_geometry": {
+      "mapped_candidate_pixels": 0,
+      "pixels": 0,
+      "sha256_boolean_grid": "733fad100c3c16a93f309d03ca15f019e4d954b428f5265da6bfb86fd9260070"
+    }
+  },
+  "fraction_accounting": {
+    "base_fraction": "saturate(max(assigned_alpha,sum(base_RGB))); existing material contributions unchanged",
+    "effective_urban_weight_sum_grid_pixels": 87.7493666827488,
+    "forest_fraction": "R, suppresses urban only in remaining unknown; metadata G/B/A ignored",
+    "mask_is_premultiplied_by_unknown": false,
+    "max_cpu_weight_closure_error": 0.0,
+    "natural_fraction": "saturate(R+G), final existing priority",
+    "partial_base_output_pixels": 7,
+    "partial_forest_output_pixels": 67,
+    "partial_natural_output_pixels": 0,
+    "scope": "Pixel-centre CPU material-weight accounting; not actual per-pixel GPU sampled coverage or radiometric validation.",
+    "urban_fraction": "mask_coverage * (1-base) * (1-natural) * (1-forest)"
+  },
+  "held": [],
+  "limits": [
+    "Mapped explicit paved surfaces or labelled ground-level parking material priors only; not measured albedo or current pavement survey.",
+    "No image-only paving inference. Ambiguous parking subtype is held by default. Missing vegetation/canopy evidence is explicitly recorded.",
+    "Partial existing coverage is preserved by unchanged shader fractions; supported paving may fill only remaining unknown. Full natural/forest/base and strong vegetation/obstacle exclusions remain.",
+    "Ambiguous roof/canopy footprints remain excluded; layer and total height do not prove ground clearance.",
+    "Mask does not alter source imagery, existing ground/natural/forest masks, terrain geometry, road materials or traffic contact."
+  ],
+  "mapped_candidate_pixels": 99,
+  "output_pixels": 99,
+  "protected_inputs": [
+    {
+      "file": "data/surroundings/ground_123b2fb7e2ac8982304f.png",
+      "role": "base_surface_mask",
+      "sha256": "123b2fb7e2ac8982304f3ba09f958c4a265e5d7274b885eaaa8783f3531433e0"
+    },
+    {
+      "coverage_channels": "R+G",
+      "file": "data/surroundings/ground_0b9c472bf1cf61dd50e1.png",
+      "height": 1338,
+      "resampling": "clamped_bilinear_pixel_centres_full_coverage_only_v3",
+      "role": "natural_surfaces",
+      "sha256": "0b9c472bf1cf61dd50e13c81094e19c185fc5864a82bea09d704d3f38da7c387",
+      "width": 1338
+    },
+    {
+      "coverage_channels": "R",
+      "file": "data/surroundings/ground_6c24cad2a810f0df75f8.png",
+      "height": 512,
+      "resampling": "clamped_bilinear_pixel_centres_full_coverage_only_v3",
+      "role": "forest_floor",
+      "sha256": "6c24cad2a810f0df75f85a9db91d5de7d4205a9aa3fa5c153f8b807bdff7335a",
+      "width": 512
+    },
+    {
+      "file": "data/urban_paving/43eef3ae7d294426ad47ec02ee5f05ed/context/display_support_917e09ecfa117998.png",
+      "height": 1338,
+      "resampling": "clamped_bilinear_pixel_centres_zero_is_unsupported",
+      "role": "display_support",
+      "sha256": "e95c5bebd29fda4b8a01c814dae9ecd9451eb0ae8a05e9ebf5e05bda22a91f6f",
+      "width": 1338
+    },
+    {
+      "file": "data/ecology/canopy_b0f73b397ba03a4fa964.npz",
+      "role": "canopy",
+      "sha256": "b0f73b397ba03a4fa9643a29842b910dcdb900c35dd458b73a73d8f3b870c794"
+    }
+  ],
+  "rules": {
+    "allow_parking_prior": true,
+    "allow_unspecified_parking": false,
+    "canopy_exclude_above_m": 2,
+    "max_feature_area_m2": 50000,
+    "nir_support_exclude_at": 0.2,
+    "slope_max": 0.25,
+    "smoothing_sigma_pixels": 0.5
+  },
+  "schema_version": 1,
+  "selected": [
+    {
+      "area_m2": 393.28638934140537,
+      "basis": "mapped_surface_concrete",
+      "id": "osm_way_244911098",
+      "mapped_pixel_count": 99,
+      "material": "concrete",
+      "regions": [
+        {
+          "exterior": [
+            [
+              161.13864794018716,
+              -701.5269276542806
+            ],
+            [
+              152.60552239419314,
+              -724.7340891515234
+            ],
+            [
+              167.55180846172436,
+              -730.1568402878238
+            ],
+            [
+              176.0955870991684,
+              -706.9496787909741
+            ],
+            [
+              161.13864794018716,
+              -701.5269276542806
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "source_id": 244911098,
+      "source_type": "way",
+      "tags": {
+        "leisure": "pitch",
+        "sport": "basketball",
+        "surface": "concrete"
+      }
+    }
+  ],
+  "source": {
+    "attribution_url": "https://www.openstreetmap.org/copyright",
+    "bbox_south_west_north_east": [
+      16.90791326358114,
+      121.04744383465267,
+      16.932086736418864,
+      121.07255616534734
+    ],
+    "bytes": 609057,
+    "extent_m": {
+      "east_m": 1337.6196663986718,
+      "north_m": 1337.6196663986718,
+      "south_m": -1337.6196663986718,
+      "west_m": -1337.6196663986718
+    },
+    "fetched_utc": "2026-10-18T09:29:34.295037+00:00",
+    "file": "data/urban_paving/43eef3ae7d294426ad47ec02ee5f05ed/source/7390d3289ecd22fd6a5397560b4003e3d7a4ec021ac57167d2210322c41d1064.json",
+    "license": "ODbL-1.0",
+    "origin": {
+      "latitude": 16.92,
+      "longitude": 121.06
+    },
+    "provider": "OpenStreetMap contributors",
+    "query": "[out:json][timeout:40];(nwr[\"amenity\"=\"parking\"](16.90791326358114,121.04744383465267,16.932086736418864,121.07255616534734);way[\"surface\"](16.90791326358114,121.04744383465267,16.932086736418864,121.07255616534734);relation[\"surface\"](16.90791326358114,121.04744383465267,16.932086736418864,121.07255616534734);way[\"highway\"](16.90791326358114,121.04744383465267,16.932086736418864,121.07255616534734);way[\"building\"](16.90791326358114,121.04744383465267,16.932086736418864,121.07255616534734);relation[\"building\"](16.90791326358114,121.04744383465267,16.932086736418864,121.07255616534734);way[\"natural\"~\"^(water|wood|scrub|wetland)$\"](16.90791326358114,121.04744383465267,16.932086736418864,121.07255616534734);relation[\"natural\"~\"^(water|wood|scrub|wetland)$\"](16.90791326358114,121.04744383465267,16.932086736418864,121.07255616534734););out geom;",
+    "request_url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A40%5D%3B%28nwr%5B%22amenity%22%3D%22parking%22%5D%2816.90791326358114%2C121.04744383465267%2C16.932086736418864%2C121.07255616534734%29%3Bway%5B%22surface%22%5D%2816.90791326358114%2C121.04744383465267%2C16.932086736418864%2C121.07255616534734%29%3Brelation%5B%22surface%22%5D%2816.90791326358114%2C121.04744383465267%2C16.932086736418864%2C121.07255616534734%29%3Bway%5B%22highway%22%5D%2816.90791326358114%2C121.04744383465267%2C16.932086736418864%2C121.07255616534734%29%3Bway%5B%22building%22%5D%2816.90791326358114%2C121.04744383465267%2C16.932086736418864%2C121.07255616534734%29%3Brelation%5B%22building%22%5D%2816.90791326358114%2C121.04744383465267%2C16.932086736418864%2C121.07255616534734%29%3Bway%5B%22natural%22~%22%5E%28water%7Cwood%7Cscrub%7Cwetland%29%24%22%5D%2816.90791326358114%2C121.04744383465267%2C16.932086736418864%2C121.07255616534734%29%3Brelation%5B%22natural%22~%22%5E%28water%7Cwood%7Cscrub%7Cwetland%29%24%22%5D%2816.90791326358114%2C121.04744383465267%2C16.932086736418864%2C121.07255616534734%29%3B%29%3Bout+geom%3B",
+    "sha256": "7390d3289ecd22fd6a5397560b4003e3d7a4ec021ac57167d2210322c41d1064"
+  },
+  "source_unsupported": {
+    "Open or branched source ring": 6
+  }
+}

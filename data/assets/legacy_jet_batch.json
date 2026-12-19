@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_Nimrod",
+      "title": "Hawker Siddeley Nimrod",
+      "display_name": "Hawker Siddeley Nimrod (fixed-gear inspection)",
+      "reference": "https://heritage.baesystems.com/page/hawker-siddeley-nimrod ; No length/height published in this specification. Source probe overhang and exact variant remain explicit geometry observations; no primary length acceptance claimed.",
+      "prior": {
+        "mass": 60000.0,
+        "area": 197.0,
+        "thrust": 160000.0,
+        "speed": 120.0,
+        "envelope": [
+          100.0,
+          140.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4",
+        "zero_lift_drag_coefficient": 0.045
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Caravelle12",
+      "title": "Sud-Aviation SE 210 Caravelle",
+      "display_name": "Sud-Aviation SE 210 Caravelle (fixed-gear inspection)",
+      "reference": "https://www.museeairespace.fr/aller-plus-haut/collections/sud-aviation-se-210-caravelle/ ; Select stretched-family approximation because source proportions match12,not the shorter early Caravelles. Exact source serial remains unverified.",
+      "prior": {
+        "mass": 45000.0,
+        "area": 146.7,
+        "thrust": 120000.0,
+        "speed": 110.0,
+        "envelope": [
+          90.0,
+          130.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4",
+        "zero_lift_drag_coefficient": 0.045
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Mirage5",
+      "title": "Dassault Mirage 5",
+      "display_name": "Dassault Mirage 5 (fixed-gear inspection)",
+      "reference": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-5/ ; Published maker family length/span; source exact variant/serial unverified.",
+      "prior": {
+        "mass": 8000.0,
+        "area": 35.0,
+        "thrust": 45000.0,
+        "speed": 120.0,
+        "envelope": [
+          100.0,
+          140.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4",
+        "zero_lift_drag_coefficient": 0.045
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Westwind",
+      "title": "IAI Westwind",
+      "display_name": "IAI Westwind (fixed-gear inspection)",
+      "reference": "https://atsl.cee.vt.edu/content/dam/atsl_cee_vt_edu/redim/Flight_Simulation_of_High_Speed_Runway_Exits.pdf ; Engineering reference dataset,not a manufacturer CAD/AFM dimension. Source tip-tank winglets match WestwindII form; exact serial,length/height and handling remain unverified.",
+      "prior": {
+        "mass": 8500.0,
+        "area": 28.6,
+        "thrust": 30000.0,
+        "speed": 110.0,
+        "envelope": [
+          90.0,
+          130.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4",
+        "zero_lift_drag_coefficient": 0.045
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_MirageIV",
+      "title": "Mirage IV",
+      "display_name": "Mirage IV (fixed-gear inspection)",
+      "reference": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-iv/ ; Source exact A/P serial and configuration are unverified. No afterburner calibration inferred.",
+      "prior": {
+        "mass": 20000.0,
+        "area": 78.0,
+        "thrust": 90000.0,
+        "speed": 130.0,
+        "envelope": [
+          110.0,
+          150.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4",
+        "zero_lift_drag_coefficient": 0.045
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    }
+  ],
+  "held": [
+    {
+      "id": "F11Tiger",
+      "reason": "Source fixed-gear height4.9726m disagrees with primary museum4.0132m by about24percent despite correct span. Gear/body configuration requires explicit review; no widened dimension tolerance."
+    },
+    {
+      "id": "MirageIIING",
+      "reason": "Maker page confirms NG foreplanes but dimension tables belong to earlier III variants. Exact NG primary metric reference remains unresolved; do not silently reuse IIIA/5 dimensions."
+    },
+    {
+      "id": "Jaguar",
+      "reason": "Canopy/frame closure not accepted. Original opening rotation alone leaves floating geometry; exploratory fitted pose has71.6mm maximum body-rim mismatch. Preserve the source and resolve the frame/hinge geometry before native flight admission."
+    }
+  ],
+  "limitations": [
+    "Fixed gear retained; bounded inspection flight only. Unmeasured mass,area,inertia,drag,controls and thrust priors; no manufacturer handling calibration.",
+    "No supersonic/afterburner,landing,takeoff,stall,combat or contact simulation. Explicit model selection required; defaults remain generic."
+  ]
+}

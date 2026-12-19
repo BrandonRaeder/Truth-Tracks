@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "models": [
+    "BlendSwap_D3A",
+    "BlendSwap_Alize",
+    "BlendSwap_Do28",
+    "BlendSwap_A26",
+    "BlendSwap_FW200",
+    "BlendSwap_HP42",
+    "BlendSwap_G38"
+  ],
+  "reviewed_views": [
+    "prepared exterior",
+    "prepared underside"
+  ],
+  "observations": [
+    "All fourteen actual prepared views inspected together. Complete selected airframes,main wings,fixed landing gear and eighteen external propellers are present.",
+    "Seven selected aircraft have closed exterior configurations; no source canopy or boarding-equipment poses were silently corrected.",
+    "Do28/FW200 level-flight and source-tyre-contact envelopes are recorded independently. No vertical stretching or claim of a measured ground attitude.",
+    "Original scalar factory-style finishes are plain; detailed instrumentation,pilots,liveries and source bitmaps/scripts are absent."
+  ],
+  "limitations": [
+    "Plain fixed-gear exterior inspection approximations; all mass,inertia,engine,drag,controls and constant RPM remain unmeasured priors.",
+    "No takeoff,landing,stall/spin,water contact,gear or engine-governor calibration. Level and tyre-contact heights are recorded separately.",
+    "Alize height and propeller diameter remain explicit source-envelope discrepancies. HP42/G38 exact variant,length and height are not accepted."
+  ],
+  "evidence": [
+    "Saved/Diagnostics/heritage_propeller/exterior_contact.png",
+    "Saved/Diagnostics/heritage_propeller/underside_contact.png",
+    "reports/heritage_propeller_fbx_motion_geometry.json",
+    "reports/remaining_propeller_geometry_inspection.json",
+    "reports/heritage_propeller_primary_references.json"
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_VG33",
+  "title": "Arsenal VG 33 (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_VG33/cruise.blend",
+    "sha256": "27f9a4ab58dafe6d4e8d9cc4c5aa01496bb9f7a33e11ef9835dbdeef6fc2f620"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/extracted/Arsenal-VG33/vg33.blend",
+    "bytes": 3093936,
+    "archive_entry": "Arsenal-VG33/vg33.blend",
+    "sha256": "9f76d576b5464eac365717cd9a24d57fcba1153339b9feedc3d337e58b45eb6c"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/67625",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/extracted/Arsenal-VG33/Read-Me.txt",
+        "sha256": "98b194ae945b6e25847a45cbc97b98b407dd78b875fc67790d9ebb379b7ed713"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "66a056344abfa6fb682cea01747cf82ef9b6ce9cfb4cc515420f479ded35d144"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_vg33.json",
+        "sha256": "ddb5170e2c160608fc40b7ef1c3ec8589788356760918e154637d03dc6424a73"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 10.8,
+      "length": 8.55
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "http://arsenalvg33.free.fr/caracteristiques.htm ; Franck Devillers original-document collector/reconstruction project: span10.80m, length8.55m, height3.28m with Olaer gear. Project lists original descriptive notices and wing/control calculation dossiers on on_recherche.htm. No original dimensioned scan or certified reproduction claim.; ground-reference height validated on original source pose, then removed from gear-up envelope targets"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile",
+        "aile2",
+        "aileronD",
+        "aileronG",
+        "air",
+        "air2",
+        "armes",
+        "derive",
+        "direction",
+        "echappement",
+        "fuselage",
+        "interieur",
+        "inttourverriere",
+        "inttourvitre",
+        "intverriere",
+        "intvitres",
+        "patte",
+        "pito",
+        "profondeur",
+        "tour",
+        "tourverriere",
+        "tourvitre",
+        "trous",
+        "verriere",
+        "vitres",
+        "voletD",
+        "voletG",
+        "TT_ClosedGearBay_13",
+        "TT_ClosedGearBay_14"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -3.979346990585327,
+        0.0,
+        -0.04347500205039978
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Source spinner radial centre and blade axial midpoint;1800RPM is an uncoupled visual assumption."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.22,
+        0.29,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        0.22,
+        0.29,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_7": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.055,
+        0.065,
+        0.075
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Silver": {
+      "base_color": [
+        0.5,
+        0.52,
+        0.55
+      ],
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.22,
+        0.29,
+        0.2
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "air": "TT_Original_DarkMetal",
+    "echappement": "TT_Original_Silver",
+    "helice": "TT_Original_DarkMetal",
+    "interieur": "TT_Original_Accent",
+    "inttourverriere": "TT_Original_Accent",
+    "inttourvitre": "TT_Original_Accent",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static gear-up VG33: both main wheels/struts/doors removed and reviewed main-wheel bay rims capped. Fixed tail skid, spinner aperture, radiator, control gaps and gun openings retained. No animated retraction or weapon operation.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/d607d371d2f129494738/legacy_migration_9f76d576b5464eac3657/derived.blend",
+      "sha256": "60bb98d3300fc4de8597bf27919368707ad4e5203c998612cc7f8c09be09449d"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.0006410325512138,
+      "bounds_flu_m": [
+        [
+          -4.19902077038067,
+          -5.4,
+          -1.6213997342667898
+        ],
+        [
+          4.1990207703806695,
+          5.4,
+          1.6213997342667896
+        ]
+      ],
+      "dimensions_flu_m": [
+        8.39804154076134,
+        10.8,
+        3.2427994685335797
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.017772919209200003,
+        "height": 0.011341625447079302
+      },
+      "dimension_basis": "http://arsenalvg33.free.fr/caracteristiques.htm ; Franck Devillers original-document collector/reconstruction project: span10.80m, length8.55m, height3.28m with Olaer gear. Project lists original descriptive notices and wing/control calculation dossiers on on_recherche.htm. No original dimensioned scan or certified reproduction claim.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/he177_vg33_bays.json",
+      "sha256": "df1b6d6eb61ccf59ab520d62a4b7b31d219594b6e5ec9d601c290bdd7af783e3"
+    },
+    "removed_objects": [
+      "axeDA",
+      "axeDB",
+      "axeGA",
+      "axeGB",
+      "roueD",
+      "roueG",
+      "porteD",
+      "porteG"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_13",
+        "source_group": 13,
+        "vertices": 25,
+        "triangles": 23,
+        "bounds": [
+          [
+            -1.8139139413833618,
+            0.5597910284996033,
+            -0.582177996635437
+          ],
+          [
+            -0.9440990090370178,
+            2.0318241119384766,
+            -0.14424902200698853
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_14",
+        "source_group": 14,
+        "vertices": 25,
+        "triangles": 23,
+        "bounds": [
+          [
+            -1.8139139413833618,
+            -2.031903028488159,
+            -0.582177996635437
+          ],
+          [
+            -0.9440990090370178,
+            -0.5598700046539307,
+            -0.14424902200698853
+          ]
+        ]
+      }
+    ],
+    "configuration_source": {
+      "file": "data/assets/vg33_cruise_configuration.json",
+      "sha256": "95c0dcd1e723970a74208c0c8b94fca94cca03791b21a3b44e484bfa95dd0e28"
+    }
+  }
+}

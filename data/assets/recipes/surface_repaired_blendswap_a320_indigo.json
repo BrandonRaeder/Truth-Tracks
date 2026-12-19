@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_A320_Indigo",
+  "title": "Indigo Flight Model A320 (reviewed paint reconstruction)",
+  "asset_class": "aircraft",
+  "nanite": false,
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/surface_repairs/BlendSwap_A320_Indigo/length_corrected.blend",
+    "sha256": "b6b7fae59cf5c96e5abce18d8dff5313d91f5b9fa5377bc63c4b2d54b0154124"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/1df2b6532e3aa9140bbf/extracted/Airplane1.blend",
+    "archive_entry": "Airplane1.blend",
+    "sha256": "f318c1d3baa5e605a585a7edbec7ba5de82000d3ecac59542d877691135bdb6f",
+    "bytes": 6607284
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "http://www.blendswap.com/blends/view/87404",
+    "author": null,
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/1df2b6532e3aa9140bbf/extracted/87404 - LICENSE.html",
+        "sha256": "b7a102417d5624e9f1f85bbc403694153baefa7abac24b5178bcde1cb6962d8d"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_a320_indigo.json",
+        "sha256": "544fa41d7f75ce412ee99c165ea11a9259c95ff32fef960648b83a9e95e79a89"
+      },
+      {
+        "file": "reports/blendswap_a320_indigo_surface_length_authoring.json",
+        "sha256": "4910e21d15915912f3f492fe87b95ccae19c385554b2deed40fbb2b92f151326"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Selected source grant and explicit component/material reconstruction recorded in rights review; retain source credits."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 34.1,
+      "length": 37.57
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://aircraft.airbus.com/sites/g/files/jlcbta126/files/2025-01/AC_A320_0624.pdf ; Airbus AC A320 June2024 PDFpp40-41 actually inspected: A320-200 wingtip-fence span34.10m,length37.57m. Exact engine/serial/subtype unverified. Source wheels are absent; no parked-height claim."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Cylinder",
+        "Cylinder.001",
+        "Cylinder.002",
+        "Cylinder.003",
+        "Cylinder.004",
+        "Cylinder.005",
+        "Cylinder.006"
+      ]
+    }
+  ],
+  "materials": {
+    "Blue": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.0,
+        0.018396567553281784,
+        0.472708523273468
+      ],
+      "normal_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/A320/Normal_0.png",
+        "sha256": "ed20818b467f75cbe24367fa4672f6c47cea6bb93bd7b6b04172baa1b2a12db2"
+      },
+      "normal_convention": "opengl",
+      "normal_strength": 1.0,
+      "uv_layer": "UVMap"
+    },
+    "Blue.001": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "base_color_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/A320/Color_1.png",
+        "sha256": "ff38ec5a0f904e9e676b3a771e92b59c1fa98cd1214bdca75c5b34bee38a38d2"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "UVMap.001",
+      "normal_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/A320/Normal_1.png",
+        "sha256": "2d48fd8b3939e2b8bff5fd0265d1b50dd77ffdf37489e2d12d2f41f40b00fd97"
+      },
+      "normal_convention": "opengl",
+      "normal_strength": 1.0
+    },
+    "Dark Silver": {
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.09462349116802216,
+        0.09462349116802216,
+        0.09462349116802216
+      ]
+    },
+    "Front Windshield": {
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "specular": 0.5,
+      "opacity": 0.3,
+      "alpha_mode": "blend",
+      "base_color": [
+        0.5936152935028076,
+        0.613784909248352,
+        0.7308973670005798
+      ]
+    },
+    "Light Silver": {
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.4479811191558838,
+        0.4479811191558838,
+        0.4479811191558838
+      ],
+      "normal_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/A320/Normal_4.png",
+        "sha256": "13bbbd5bd99dca5ceb5e71da8a109be0bccd426d00d84fab141128d672b5c258"
+      },
+      "normal_convention": "opengl",
+      "normal_strength": 1.0,
+      "uv_layer": "UVMap"
+    },
+    "Sliver": {
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.2765454947948456,
+        0.2765454947948456,
+        0.2765454947948456
+      ],
+      "normal_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/A320/Normal_5.png",
+        "sha256": "9c2baaca176bf902c9086b6d95a1e134f21f7d474592416dfffe3d9263ef864a"
+      },
+      "normal_convention": "opengl",
+      "normal_strength": 1.0,
+      "uv_layer": "UVMap"
+    },
+    "White": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "base_color_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/A320/Color_6.png",
+        "sha256": "deade5f98e3cad94ff1de7c578ce16b2347f8d1d5e1f80f8cd5657030ef57562"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "UVMap",
+      "normal_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/A320/Normal_6.png",
+        "sha256": "af123961adf36b37bbe180bdd5e161e14c4f50c84dd399b08040bb2d839ba0ee"
+      },
+      "normal_convention": "opengl",
+      "normal_strength": 1.0
+    },
+    "White Windbars": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.7873935103416443,
+        0.7873935103416443,
+        0.7873935103416443
+      ],
+      "normal_texture": {
+        "file": "Saved/AssetReview/cycles_pbr/A320/Normal_7.png",
+        "sha256": "6c66507981641b775304c32574908770e56803925db28abb5cf61fc5a3bee737"
+      },
+      "normal_convention": "opengl",
+      "normal_strength": 1.0,
+      "uv_layer": "UVMap"
+    },
+    "Light Silver_TT_NoUV": {
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.4479811191558838,
+        0.4479811191558838,
+        0.4479811191558838
+      ]
+    },
+    "Blue_TT_NoUV": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.0,
+        0.018396567553281784,
+        0.472708523273468
+      ]
+    }
+  },
+  "configuration": "Source gear-up exterior; no wheels/gear animation or ground operation. Side windows are painted; separate windshield is translucent.",
+  "changes": [
+    "Uniform SI scale from cited primary family dimensions; no nonuniform stretching.",
+    "Source paint and wear expressions baked explicitly; selected normal maps and emission channels retained.",
+    "Unmeasured PBR response and bounded cruise prior; no manufacturer handling calibration.",
+    "Explicit source-forward proportion correction byfactor0.9821551445395732 before uniform span/SI normalization to the already reviewed length/span reference. Rotor pivot adjusted with the airframe; local shape remains approximate."
+  ]
+}

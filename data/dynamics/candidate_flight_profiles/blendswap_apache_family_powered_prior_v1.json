@@ -1,0 +1,55 @@
+{
+  "id": "blendswap_apache_family_powered_prior_v1",
+  "integration": "rotorcraft_powered_v1",
+  "mass_kg": 6600.0,
+  "inertia_kg_m2": [
+    12000.0,
+    90000.0,
+    95000.0
+  ],
+  "rotor_radius_m": 7.3152,
+  "main_rpm": 289.0,
+  "maximum_continuous_power_w": 2200000.0,
+  "induced_power_factor": 1.15,
+  "profile_power_w": 200000.0,
+  "transmission_efficiency": 0.86,
+  "density_lapse_exponent": 1,
+  "maximum_thrust_weight_ratio": 1.8,
+  "tail_arm_m": 8.864302396774292,
+  "reaction_torque_sign": 1,
+  "drag_area_body_m2": [
+    3.0,
+    7.0,
+    6.5
+  ],
+  "maximum_speed_mps": 45,
+  "maximum_climb_mps": 3,
+  "maximum_descent_mps": 1.5,
+  "maximum_tilt_deg": 25,
+  "collective_slew_per_s": 0.25,
+  "attitude_slew_deg_s": 10,
+  "reference": "https://ntrs.nasa.gov/api/citations/19890008207/downloads/19890008207.pdf : MDHC/NASA CR177455,printed pp2-3/PDF8-9,main radius288in,289RPM,tail radius4.58ft and four blades in two opposite pairs60degrees apart. https://ntrs.nasa.gov/api/citations/19910006294/downloads/19910006294.pdf : GENHEL printed pp28-29/PDF34-35,main289RPM,tail1403RPM,body48.16ft,main-front12.57ft and swept-tail13.97ft heights. Actual relevant pages visually inspected. Family/reference-envelope approximation,not exact source serial or calibrated aircraft.",
+  "reference_scope": "Selected primary rotor dimensions,RPM and broad geometric envelopes. The2.2MW shaft power and other mass/aero/control values are scenario priors,not manufacturer engine calibration.",
+  "assumptions": "6600kg scenario mass and original inertia/drag/loss/controller assumptions. Governed main289RPM and tail1403RPM rigid visual replay. Tail moment arm is replaced by repaired mesh hub separation. No teetering,flapping,cyclic-pitch,ground effect,autorotation or named-type handling calibration. Tail moment arm uses measured selected mesh hub separation; CG remains a geometric reference.",
+  "excluded_operations": [
+    "ground contact",
+    "takeoff/landing acceptance",
+    "autorotation",
+    "engine failure",
+    "vortex ring state",
+    "steep descent",
+    "ground effect",
+    "blade stall",
+    "manufacturer handling calibration"
+  ],
+  "runtime_admitted": false,
+  "calibration": "Unmeasured Apache-family powered free-flight prior. Primary rotor radius/RPM references only; source exact variant,engine rating,losses,CG,inertia,drag,flapping and control response are not calibrated.",
+  "reference_length_m": 17.40903460440806,
+  "wing_span_m": 14.630400000000002,
+  "minimum_clearance_m": 300.0,
+  "nominal_speed_mps": 20.0,
+  "accepted_speed_range_mps": [
+    0,
+    45
+  ]
+}

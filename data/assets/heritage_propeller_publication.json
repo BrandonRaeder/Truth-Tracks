@@ -1,0 +1,31 @@
+{
+  "prefix": "heritage_propeller",
+  "baseline": "Saved/Diagnostics/heritage_propeller_existing_fleet",
+  "visual_review": "reports/heritage_propeller_runtime_visual_review.json",
+  "expected_new_models": 7,
+  "expected_runtime_models": 111,
+  "expected_unresolved_sources": 32,
+  "additional_evidence": [
+    "tools/inspect_configured_propeller_batch_blender.py",
+    "tools/create_configured_propeller_batch.py",
+    "tools/ground_support_geometry.py",
+    "tests/test_ground_support_geometry.py",
+    "tools/verify_configured_propellers_blender.py",
+    "tools/ASSET_PIPELINE_LICENSE",
+    "data/assets/remaining_propeller_inspection.json",
+    "data/assets/heritage_propeller_configuration.json",
+    "reports/remaining_propeller_geometry_inspection.json",
+    "reports/remaining_propeller_configuration_review.json",
+    "reports/heritage_propeller_primary_references.json",
+    "reports/heritage_propeller_preparation_visual_review.json",
+    "reports/heritage_propeller_fbx_motion_geometry.json",
+    "reports/blendswap_pending_metadata_bound.json",
+    "reports/blendswap_duplicate_filename_correspondence.json",
+    "reports/versionless_legacy_source_notices.json",
+    "Saved/References/remaining_propeller/fetch.json",
+    "Saved/Diagnostics/heritage_propeller/exterior_contact.png",
+    "Saved/Diagnostics/heritage_propeller/underside_contact.png",
+    "Saved/Diagnostics/remaining_propeller/source_contact.png",
+    "Saved/Diagnostics/heritage_propeller/native_first_last_contact.png"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "asset": "Junkers W34 \"Floats\"",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/source.zip",
+    "sha256": "47b29f9255014659b7291f9e2dcd51e453f944e18b1e01e442a1454adbe56e29",
+    "bytes": 8418400
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/extracted/Junkers-W34F/w34F.blend",
+    "archive_entry": "Junkers-W34F/w34F.blend",
+    "bytes": 21402108,
+    "sha256": "ee2b46d41fe0d38a6d431799b6a98f3e07d41c2ddd1aaab32ce53e8edfa49e52"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/68280",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "3153ff8624d0cfaab637392c9763eb531efecbbc7840783537adc981e314fa3e"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/extracted/Junkers-W34F/Read-Me.txt",
+      "sha256": "268a9545aa7424b1aee541d0f0c5bb59336a8ebf998d7e3d703dce92247d582d"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "7a85bb47875b4034823ec6ffeed6ed94e5254e4bc9df98c41bd4225eaaef8556"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/extracted/Junkers-W34/Read-Me.txt",
+      "sha256": "163aa7cb2a0be84343cef2926094cb51115036083cbcbb878a73ec713b94e867"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent named-author archive CC0/CC-BY grant for exterior/basic cabin meshes. All detailed instrument layers excluded. No downloaded flight-model code reused.",
+    "The float paint explicitly credits Cpt Goosen and is omitted. Replace its exterior material bindings with the independently packaged CC0 original W34 atlas, visibly credited Junkers W34:2013 BARANGER Emmanuel. Use the float mesh existing UV channels; prepared appearance review must check alignment. This is an unmarked family finish, not Canadian Airways CF-AQV reproduction."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "antenne",
+    "antennetail",
+    "attachepot",
+    "bloc.001",
+    "bol",
+    "cables",
+    "direction2",
+    "floats",
+    "floats2",
+    "helice",
+    "interieur",
+    "intporte",
+    "inttour",
+    "inttourporte",
+    "inttourvitre",
+    "inttourvitreporte",
+    "intvitreporte",
+    "intvitres",
+    "planchet",
+    "poignees",
+    "porte",
+    "pot",
+    "prises",
+    "profondeur",
+    "radioDirection",
+    "seat1",
+    "seat1.001",
+    "seat2",
+    "seat2.001",
+    "structure",
+    "supportyoke",
+    "supportyoke.001",
+    "tourvitre",
+    "tourvitre.002",
+    "tourvitreporte",
+    "trous",
+    "vitreporte",
+    "vitres",
+    "fuselage",
+    "yoke",
+    "yoke.001"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/76aff252f7d54cdf8555.png",
+      "sha256": "76aff252f7d54cdf8555e113cec727087d9dcc8f53cec3d43727a3689415e4a6"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/legacy_migration_ee2b46d41fe0d38a6d43/Textures/6a1d1eb0747f9a9668cc.png",
+      "sha256": "6a1d1eb0747f9a9668ccf00dc4154130fa8c2e5cc2eaf09db9435d54cbe16621",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected float atlas: BARANGER Emmanuel and Cpt Goosen. Float paint omitted; separately granted original W34 author atlas will replace it."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/legacy_migration_ee2b46d41fe0d38a6d43/Textures/6a1d1eb0747f9a9668cc.png",
+      "sha256": "6a1d1eb0747f9a9668ccf00dc4154130fa8c2e5cc2eaf09db9435d54cbe16621",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected float atlas: BARANGER Emmanuel and Cpt Goosen. Float paint omitted; separately granted original W34 author atlas will replace it."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/legacy_migration_ee2b46d41fe0d38a6d43/Textures/a7687568f440c0f1240f.png",
+      "sha256": "a7687568f440c0f1240ff2198a4d4167f9157048f0e4d67bd6a262b8c963f9eb",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected float atlas: BARANGER Emmanuel and Cpt Goosen. Float paint omitted; separately granted original W34 author atlas will replace it."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/legacy_migration_ee2b46d41fe0d38a6d43/Textures/6a1d1eb0747f9a9668cc.png",
+      "sha256": "6a1d1eb0747f9a9668ccf00dc4154130fa8c2e5cc2eaf09db9435d54cbe16621",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected float atlas: BARANGER Emmanuel and Cpt Goosen. Float paint omitted; separately granted original W34 author atlas will replace it."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/legacy_migration_ee2b46d41fe0d38a6d43/Textures/d1d94b699aa7b8e301ed.png",
+      "sha256": "d1d94b699aa7b8e301eddc056db0342fa2a8fd6552efc98026851c9bc8d9b865",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected float atlas: BARANGER Emmanuel and Cpt Goosen. Float paint omitted; separately granted original W34 author atlas will replace it."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/legacy_migration_ee2b46d41fe0d38a6d43/Textures/1302f909aac72293925e.png",
+      "sha256": "1302f909aac72293925e337790b99c626e040f4c8f6507822a16c76286618ca7",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected float atlas: BARANGER Emmanuel and Cpt Goosen. Float paint omitted; separately granted original W34 author atlas will replace it."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/47b29f9255014659b729/legacy_migration_ee2b46d41fe0d38a6d43/Textures/1302f909aac72293925e.png",
+      "sha256": "1302f909aac72293925e337790b99c626e040f4c8f6507822a16c76286618ca7",
+      "reason": "Original scalar PBR replaces this source image; review: Actually inspected float atlas: BARANGER Emmanuel and Cpt Goosen. Float paint omitted; separately granted original W34 author atlas will replace it."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights.",
+  "replacement_texture_source": {
+    "archive": {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/source.zip",
+      "sha256": "746c3af1d32539271917f8911a2a3fa62dcecd4f97fecdb90ac8ef814265c9bf",
+      "bytes": 8248016
+    },
+    "rights": {
+      "title": "Junkers W34",
+      "author": "Helijah",
+      "source_url": "http://www.blendswap.com/blends/view/68261",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "competing_notice_files": [
+        "Junkers-W34/Read-Me.txt"
+      ],
+      "status": "independent_grant_review_needed"
+    },
+    "materials": [
+      "TT_Legacy_0",
+      "TT_Legacy_1",
+      "TT_Legacy_6"
+    ],
+    "texture": {
+      "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/76aff252f7d54cdf8555.png",
+      "sha256": "76aff252f7d54cdf8555e113cec727087d9dcc8f53cec3d43727a3689415e4a6"
+    }
+  }
+}

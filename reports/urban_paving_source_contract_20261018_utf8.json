@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "observed_utc": "2026-10-18T00:13:09.763802+00:00",
+  "status": "primary_semantics_and_existing_source_review;candidate_masks_pending",
+  "primary_sources": [
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Tag:surface%3Dpaved",
+      "quote": "This value gives only a rough description; use a more precise value if possible.",
+      "implication": "Generic paved cover is evidence of paving, not a measured choice of concrete vs asphalt. A two-material rendering proxy must remain labelled inference."
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Tag:parking%3Dsurface",
+      "quote": "An open-air ground-level area explicitly designated for vehicle parking.",
+      "implication": "Use an actual polygon, retain parking subtype and map/source. Missing surface material can use a bounded labelled asphalt appearance prior; it is not a measured material."
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dparking",
+      "implication": "The parking subtype distinguishes surface, multi-storey, underground and rooftop. Missing subtype does not itself establish ground level; if supported, it needs a separate explicit assumption and strict non-ground exclusions."
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Key:area:highway",
+      "quote": "The area or “edge of pavement” of a road, pedestrian area, or traffic island.",
+      "implication": "Area identity supports footprint geometry, while surface and island vegetation must be evaluated separately. Unclosed highway lines cannot be filled as area polygons."
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Tag:highway%3Dpedestrian",
+      "implication": "highway=pedestrian plus area=yes represents a pedestrian area. This does not alone measure the physical surface material."
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Tag:landuse%3Dindustrial",
+      "implication": "Industrial land can include buildings, parking, roads and yards. Industrial/residential/commercial use alone never establishes blanket paving."
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Key:layer",
+      "quote": "describe vertical relationships between crossing or overlapping features",
+      "implication": "Layer is relative ordering, not altitude. A prototype may conservatively skip nonzero/ambiguous layer but must not present that as measured elevation."
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Key:location",
+      "implication": "Reject roof/bridge/underground/underwater/indoor locations from a ground material mask; also check bridge/tunnel/level/building/parking subtype tags."
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Tag:man_made%3Dcourtyard",
+      "implication": "A courtyard may contain vegetation, fountains or parking. Preserve multipolygon holes and nested exclusions rather than paving its whole outline from the name alone."
+    },
+    {
+      "url": "https://polyhaven.com/license",
+      "quote": "Our assets are all licensed as CC0",
+      "implication": "Existing PolyHaven texture assets retain their CC0 grants; website copy/previews and third-party marks are outside an original-code grant."
+    },
+    {
+      "url": "https://polyhaven.com/a/concrete_floor_01",
+      "implication": "Exact existing Concrete Floor01 texture set; Rob Tuytel credited in retained original asset metadata,2m repeating scale."
+    },
+    {
+      "url": "https://polyhaven.com/a/asphalt_02",
+      "implication": "Exact existing Asphalt02 texture set; Rob Tuytel credited in retained original asset metadata,3m repeating scale."
+    }
+  ],
+  "existing_source_facts": [
+    {
+      "scene": {
+        "file": "data/scenes/ecology_alki.json",
+        "sha256": "1634a07e8d1be77d50c2f48e5cb0bb49a67068e241143beea3022e8f8259a38c"
+      },
+      "prepared_landcover_parking": 0,
+      "prepared_landcover_paved": 0,
+      "context_raw": {
+        "file": "data/context_features/raw/15635c22dfbe3aeea9ce1500b5decee21d78cbf632fb019cf80507689a961c6b.json",
+        "sha256": "15635c22dfbe3aeea9ce1500b5decee21d78cbf632fb019cf80507689a961c6b"
+      },
+      "context_raw_parking_features": 0,
+      "context_scope": "Building/highway source query; this is not a complete amenity-area inventory.",
+      "core_raw_status": "Recorded original core cache blob is absent; retained derived scene/context source does not prove absence of ground-use areas."
+    },
+    {
+      "scene": {
+        "file": "data/scenes/ecology_denver.json",
+        "sha256": "69bd9d69a607d8fb464b9aa42b66846ce25bec44d360b7b17f26c110d6ca6be4"
+      },
+      "prepared_landcover_parking": 0,
+      "prepared_landcover_paved": 0,
+      "context_raw": {
+        "file": "data/context_features/raw/de51e1abd7008701bfc6058cc2597a14783d351d3d9bcb724d78acc8028db697.json",
+        "sha256": "de51e1abd7008701bfc6058cc2597a14783d351d3d9bcb724d78acc8028db697"
+      },
+      "context_raw_parking_features": 23,
+      "context_scope": "Building/highway source query; this is not a complete amenity-area inventory.",
+      "core_raw": {
+        "file": "data/cache/http/blobs/d8245aa428cff728a2709dbcd2009114b6120716b34c457cb50f09bafed33ce1",
+        "sha256": "d8245aa428cff728a2709dbcd2009114b6120716b34c457cb50f09bafed33ce1"
+      },
+      "core_raw_parking_features": 55,
+      "parking_tag_counts": [
+        {
+          "parking": "missing",
+          "surface": "missing",
+          "count": 17
+        },
+        {
+          "parking": "multi-storey",
+          "surface": "missing",
+          "count": 11
+        },
+        {
+          "parking": "surface",
+          "surface": "asphalt",
+          "count": 1
+        },
+        {
+          "parking": "surface",
+          "surface": "missing",
+          "count": 20
+        },
+        {
+          "parking": "underground",
+          "surface": "missing",
+          "count": 6
+        }
+      ]
+    }
+  ],
+  "texture_provenance": {
+    "file": "data/assets/surfaces/provenance.json",
+    "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a"
+  },
+  "reused_CC0_textures": {
+    "concrete": {
+      "asset": "concrete_floor_01",
+      "source": "https://polyhaven.com/a/concrete_floor_01",
+      "dimensions_m": [
+        2.0,
+        2.0
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/concrete_floor_01/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_diff_4k.png",
+          "sha256": "1adcfd039cf1fd50ffc42ad4efb2b27824f65075885e00f7ae23bd7fcc71d8de",
+          "md5": "a285b53b442a93d30eadee020fbf9622",
+          "bytes": 34393129,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/concrete_floor_01/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_nor_dx_4k.png",
+          "sha256": "cdcef8ea23b7be377fef9bd68866f5c30af05ab09412f5a1b95e28ae1d5e4849",
+          "md5": "dc0d87c0a6f28accb513173e1c40330e",
+          "bytes": 25136467,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/concrete_floor_01/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_floor_01/concrete_floor_01_rough_2k.png",
+          "sha256": "d35f79fe2c67256e6a91b4cf5fb427940aabfd9d93eaa3f256d0071dbaf668f2",
+          "md5": "0d7e48820aaa1e67e2cb5aa624c68207",
+          "bytes": 7738879,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    },
+    "asphalt": {
+      "asset": "asphalt_02",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "dimensions_m": [
+        3.000000238418579,
+        3.0
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/asphalt_02/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_diff_4k.png",
+          "sha256": "4ae49860c0323b7dc123b3e4e63d1d63b4bcd812ea70720f578e18f996556860",
+          "md5": "3e5c919c5cbe490c1fafb1214e6914b5",
+          "bytes": 37864817,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/asphalt_02/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_nor_dx_4k.png",
+          "sha256": "822f49078461e352b7fc329e0b1087c3415b6f328d107209e040b0e1b9a0a502",
+          "md5": "72c9e1afad03b697a8784988fbca489f",
+          "bytes": 34046778,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/asphalt_02/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_02/asphalt_02_rough_2k.png",
+          "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+          "md5": "abe845088afbcbfd05b8f103488df6b6",
+          "bytes": 2987659,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    }
+  },
+  "independent_contract": {
+    "schema": "ground_materials.urban_paving v1",
+    "channels": {
+      "r": "concrete proxy",
+      "g": "asphalt proxy",
+      "b": "zero",
+      "a": "assigned coverage"
+    },
+    "grid": "Exactly matches existing parent ground mask dimensions and extent.",
+    "positive_support": "Hash-bound mapped polygon regions with raw tags and holes; explicit mapped paving or bounded labelled surface-parking appearance prior. No urban/city blanket mask.",
+    "hard_exclusions": [
+      "Existing ground assigned A/valid RGB weights, natural R/G coverage and forest R woodland support, each correctly aligned by its own extent/grid; forest G/B/A are metadata and must not establish coverage.",
+      "Existing road/sidewalk/curb meshes and buildings with conservative clearance",
+      "Mapped water, natural vegetation/sand/wetland and retained NIR/canopy support",
+      "Bridge/roof/underground/indoor/aboveground area tags and non-surface parking",
+      "Actual unsupported or steep terrain; unresolved source/multipolygon topology"
+    ],
+    "edge_rule": "Filter only inside valid support; reapply every exclusion after filtering so no bleed reaches roads, holes or vegetation.",
+    "coverage_semantics_evidence": [
+      "tools/surface_materials.py:ground_weights",
+      "tools/surface_materials.py:ForestFloorMask R woodland support vs G needle/B source/A humid-strength metadata"
+    ]
+  },
+  "limits": [
+    "OSM tagging documentation is a primary semantic reference, not a guarantee of local completeness or surveyed material accuracy.",
+    "No native/material/scene acceptance is inferred by source/license review.",
+    "No new downloaded texture assets; exact existing source files verified by SHA."
+  ],
+  "independent_real_core_check": {
+    "file": "reports/urban_paving_core_source_check_v2.json",
+    "sha256": "1bcc857a1a2efa4f3445b1d43e401bb71812e6687b535f920f2f80ec443965a0",
+    "scope": "Actual two core candidates and four in-memory actual-grid corruption refusals. Mixed-grid context cases pending."
+  },
+  "serialization_receipt": {
+    "original": {
+      "file": "reports/urban_paving_source_contract_20261018.json",
+      "sha256": "295c55bcf08fed06785c0ab609aaba55c8e93e693a97c4534a6345b13b3d178b",
+      "bytes": 11978
+    },
+    "original_text_encoding": "Windows-1252",
+    "scope": "Lossless text decoding and UTF-8 JSON serialization only; primary-source findings unchanged."
+  }
+}

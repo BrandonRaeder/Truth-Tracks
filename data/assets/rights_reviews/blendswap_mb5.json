@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "asset": "Martin baker MB5",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/source.zip",
+    "sha256": "d5b969db45bc416756d88b4d6901decd7119eba4ebb1f2dac22b73c7b7406817",
+    "bytes": 2946174
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/extracted/Martin-Baker-MB5/mb5-complet.blend",
+    "bytes": 3140420,
+    "archive_entry": "Martin-Baker-MB5/mb5-complet.blend",
+    "sha256": "942dbc6910cec5f76cd28a2123a82e2b1b0209ca84c5644c1b05892193b64825"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66405",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "9b698a933c9ce4e9864b61baed8ced42b6b53c508b3fc61be6b9757acbfa899f"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/extracted/Martin-Baker-MB5/Read-Me.txt",
+      "sha256": "a6a377a9df7fa62959aeb640bfb1183c70332e047dc9ab938bca41141097560c"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Reviewed exterior texture author matches named mesh author and independent archive grant. Only layer 0 exterior and texture.png retained; detailed instruments and other source images omitted. Legacy GPL notice retained as provenance."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "axeA",
+    "axeD",
+    "axeG",
+    "bol1",
+    "bol2",
+    "canopy",
+    "direction",
+    "echappes",
+    "fuselage",
+    "guns",
+    "helice1",
+    "helice2",
+    "intake",
+    "noze",
+    "porteA",
+    "porteAD",
+    "porteAG",
+    "porteD1",
+    "porteD2",
+    "porteG1",
+    "porteG2",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "trous",
+    "verriere",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/d5b969db45bc416756d8/legacy_migration_942dbc6910cec5f76cd2/Textures/4e5beea6e5d58416729d.png",
+      "sha256": "4e5beea6e5d58416729dccce7a46fd4d255f039c3146e06e7827a1dbcd2ef00e"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

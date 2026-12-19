@@ -1,0 +1,41 @@
+{
+  "id": "mosquito_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 12.506044146290506,
+  "wing_span_m": 16.5,
+  "wing_area_m2": 42.2,
+  "mass_kg": 9000.0,
+  "inertia_kg_m2": [
+    49005.0,
+    42228.30785102109,
+    86671.64245847003
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.061674367295481945,
+  "nominal_speed_mps": 115.0,
+  "accepted_speed_range_mps": [
+    80.0,
+    150.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Mosquito DH.98-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.dehavillandmuseum.co.uk/aircraft/de-havilland-dh98-mosquito-fb-mk-vi/ ; deHavilland Aircraft Museum FBVI page lists span16.5m,2x1460hp and loaded10096kg. Only span is used as an independent metric anchor. Exact source mark,manufacturer length,height,continuous power and handling remain unverified; no B35 dimensions substituted.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Zero-alpha lift coefficient is an explicit unmeasured cambered-wing assumption; default profiles remain unchanged.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_alpha_lift_coefficient": 0.35,
+  "propulsion": "power_prior",
+  "power_w": 1800000.0,
+  "propulsive_efficiency": 0.8
+}

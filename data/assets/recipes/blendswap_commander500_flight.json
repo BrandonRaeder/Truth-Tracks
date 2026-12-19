@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Commander500",
+  "title": "Aero Commander 500 (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/exterior_texture_batch/BlendSwap_Commander500/source.blend",
+    "sha256": "9c503c3394e4a1a04bccf4a4135bcb737b8710e3b99a60b55bdcb8ecc204c170"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/extracted/Aero-Commander/commander.blend",
+    "bytes": 6237444,
+    "archive_entry": "Aero-Commander/commander.blend",
+    "sha256": "d911186b9a7894e2f866a0102819ccbe7cc9dfbcce10e1e08abcec3b482b037f"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66578",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/extracted/Aero-Commander/Read-Me.txt",
+        "sha256": "a3a12eb28489602262a746fceec82a022254085ed37ff6b820f48590a68d1d0c"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "5ce3d5210cd3568e8c0146a1e43af75ab92c750c9aa92076e05f3acb5d63db33"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_commander500.json",
+        "sha256": "72ec8ed221125a4903aac3c55177edc811252f7014a6b4116b10f8a3260cc798"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_commander500_exterior_texture.json",
+        "sha256": "e65e0c66b63bfc25d6e2eab4c35b23c99c44a637a4cdbe7662fe7012fe2ab9e2"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review. Selected exact archive exterior atlas is also covered by its specific texture review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 14.95,
+      "length": 10.7
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.twincommander.com/models/500 ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions. Family reference; source has three-bladed props and a longer nose, subtype not independently established.; ground-reference height validated on original source pose, then removed from gear-up envelope targets"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "airs",
+        "antennes",
+        "beacontrs",
+        "cables",
+        "cachescables",
+        "charniere1",
+        "charniere2",
+        "direction",
+        "echappes",
+        "fuselage",
+        "interieur",
+        "intportecargo",
+        "intportecrew",
+        "intportemain",
+        "inttour",
+        "intvitrecrew",
+        "intvitremain",
+        "intvitres",
+        "lampes",
+        "moteurs",
+        "phares",
+        "planchet",
+        "portecargo",
+        "portecrew",
+        "portemain",
+        "profondeurD",
+        "profondeurG",
+        "supportlampes",
+        "trous",
+        "vitrecrew",
+        "vitremain",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2",
+        "TT_ClosedGearBay_11",
+        "TT_ClosedGearBay_16",
+        "TT_ClosedGearBay_25"
+      ]
+    },
+    {
+      "role": "RotorLeft",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -2.488401174545288,
+        -1.9540525078773499,
+        -0.3731689602136612
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "RotorRight",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -2.488401174545288,
+        1.9540523886680603,
+        -0.3731689229607582
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/legacy_migration_d911186b9a7894e2f866/Textures/4dff9076b09f3d303052.png",
+        "sha256": "4dff9076b09f3d303052121329e94e09c964e61a2c283789b24295a0849e614a"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "TTExteriorUV"
+    },
+    "TT_Legacy_1": {
+      "base_color": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/legacy_migration_d911186b9a7894e2f866/Textures/4dff9076b09f3d303052.png",
+        "sha256": "4dff9076b09f3d303052121329e94e09c964e61a2c283789b24295a0849e614a"
+      },
+      "base_color_encoding": "srgb",
+      "uv_layer": "TTExteriorUV"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.20000000298023224,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_28": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_29": {
+      "base_color": [
+        0.7029150128364563,
+        0.7653639912605286,
+        0.8387460112571716
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Silver": {
+      "base_color": [
+        0.5,
+        0.52,
+        0.55
+      ],
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.06,
+        0.12,
+        0.22
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "bolD": "TT_Original_Silver",
+    "bolG": "TT_Original_Silver",
+    "direction": "TT_Original_Accent",
+    "echappes": "TT_Original_DarkMetal",
+    "heliceD": "TT_Original_DarkMetal",
+    "heliceG": "TT_Original_DarkMetal",
+    "profondeurD": "TT_Original_Accent",
+    "profondeurG": "TT_Original_Accent",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Authored static gear-up aircraft. Reviewed source bay rims closed with original panels. No measured retraction linkage or animation; no takeoff/landing.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged.",
+    "Restore reviewed exterior diffuse atlas using an exact UV-only source copy. Geometry, scale, profile, rotors and all other material specifications are retained."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/legacy_migration_d911186b9a7894e2f866/derived.blend",
+      "sha256": "ccf09d2aafdaff3b1be0d15eda55025ab4dbebef341c4caf7866027be7808789"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 0.9942691519339625,
+      "bounds_flu_m": [
+        [
+          -5.5951785937293765,
+          -7.475,
+          -2.2278074548505074
+        ],
+        [
+          5.5951785937293765,
+          7.475,
+          2.2278074548505074
+        ]
+      ],
+      "dimensions_flu_m": [
+        11.190357187458753,
+        14.95,
+        4.455614909701015
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.045827774528855496,
+        "height": 0.008057671878057641
+      },
+      "dimension_basis": "https://www.twincommander.com/models/500 ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions. Family reference; source has three-bladed props and a longer nose, subtype not independently established.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/large_propeller_bays.json",
+      "sha256": "061afcf24c174587d32c3fba39aef3130b632b23147f7b0eeb9386f0570c6104"
+    },
+    "removed_objects": [
+      "axeA",
+      "axeDB",
+      "axeDH",
+      "axeGB",
+      "axeGH",
+      "roueA",
+      "roueD",
+      "roueG",
+      "porteAD1",
+      "porteAD2",
+      "porteAG1",
+      "porteAG2",
+      "porteDE",
+      "porteDI",
+      "porteGE",
+      "porteGI"
+    ],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_11",
+        "source_group": 11,
+        "vertices": 12,
+        "triangles": 10,
+        "bounds": [
+          [
+            -5.390824317932129,
+            -0.12487465888261795,
+            -1.8762823343276978
+          ],
+          [
+            -4.570019245147705,
+            0.12487465143203735,
+            -1.3310844898223877
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_16",
+        "source_group": 16,
+        "vertices": 14,
+        "triangles": 12,
+        "bounds": [
+          [
+            -0.898378849029541,
+            -2.2059619426727295,
+            -0.9558897018432617
+          ],
+          [
+            0.6624338626861572,
+            -1.7429704666137695,
+            -0.16042575240135193
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_25",
+        "source_group": 25,
+        "vertices": 14,
+        "triangles": 12,
+        "bounds": [
+          [
+            -0.898378849029541,
+            1.7429704666137695,
+            -0.9558898210525513
+          ],
+          [
+            0.6624338626861572,
+            2.2059624195098877,
+            -0.1604258120059967
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+// SPDX-License-Identifier: MIT
+// TruthTracks cloud density V2: original procedural appearance model (not
+// prognostic weather or droplet microphysics). Fixes the V1 look:
+//  - V1 weather used axis-aligned value noise (square/rectangular cloud fields);
+//    V2 uses periodic gradient noise on integer-rotated lattices with a
+//    periodic domain warp, so no octave shares the world axes.
+//  - V1 thresholded one 128^3 sample with a x2.3 contrast, exposing trilinear
+//    voxel facets (staircase edges) and a 4.1 km repeat; V2 mixes two
+//    integer-rotated shape octaves and two erosion octaves with soft remaps.
+//  - V1 cirrus stretched the 3D shape x8 along the north axis (vertical comb
+//    streaks); V2 cirrus is a thin fibrous layer of ridged anisotropic noise
+//    aligned to one of eight integer wind directions, warped into hooks.
+// Every transform is an integer matrix on the native wrapped phase domains
+// (32768/4096/512 m), so phase wraps stay seamless and motion stays exactly
+// replayable from the existing native per-shutter phase clock.
+#ifndef TRUTH_CLOUD_DENSITY_V2
+#define TRUTH_CLOUD_DENSITY_V2
+
+uint TTC2Hash(uint3 p) {
+    uint v=p.x*0x9e3779b9u^(p.y*0x85ebca6bu+0x68bc21ebu)^(p.z*0xc2b2ae35u+0x27d4eb2fu);
+    v^=v>>16;v*=0x7feb352du;v^=v>>15;v*=0x846ca68bu;return v^(v>>16);
+}
+uint TTC2Wrap(int i,uint period) {int p=int(period);return uint(((i%p)+p)%p);}
+float TTC2Corner(int2 i,float2 f,uint2 period,uint salt) {
+    uint h=TTC2Hash(uint3(TTC2Wrap(i.x,period.x),TTC2Wrap(i.y,period.y),salt));
+    float a=float(h&0xffffu)*(6.28318530718/65536.0);
+    return dot(float2(cos(a),sin(a)),f);
+}
+// Periodic 2D gradient noise, roughly [-1,1]. q is in lattice cells; period in cells per axis.
+float TTC2Noise(float2 q,uint2 period,uint salt) {
+    float2 fl=floor(q);int2 i=int2(fl);float2 f=q-fl;float2 u=f*f*f*(f*(f*6-15)+10);
+    float a=TTC2Corner(i,f,period,salt),b=TTC2Corner(i+int2(1,0),f-float2(1,0),period,salt);
+    float c=TTC2Corner(i+int2(0,1),f-float2(0,1),period,salt),d=TTC2Corner(i+int2(1,1),f-float2(1,1),period,salt);
+    return 1.41421356*lerp(lerp(a,b,u.x),lerp(c,d,u.x),u.y);
+}
+// Integer rotations (scale sqrt2 / sqrt5) keep unit periodicity of uv.
+float2 TTC2R45(float2 v) {return float2(v.x-v.y,v.x+v.y);}
+float2 TTC2R27(float2 v) {return float2(2*v.x-v.y,v.x+2*v.y);}
+float2 TTC2R63(float2 v) {return float2(v.x+2*v.y,-2*v.x+v.y);}
+
+// Broad weather/coverage field on the 32768 m period, uv already phase-shifted.
+float TTC2Weather(float2 uv,uint salt) {
+    float2 warp=float2(TTC2Noise(TTC2R63(uv)*3,uint2(3,3),salt+11),TTC2Noise(TTC2R27(uv)*3,uint2(3,3),salt+12));
+    uv+=warp*.035;
+    float n=.50*TTC2Noise(TTC2R45(uv)*4,uint2(4,4),salt)
+           +.27*TTC2Noise(TTC2R27(uv)*7,uint2(7,7),salt+1)
+           +.15*TTC2Noise(TTC2R63(uv)*13,uint2(13,13),salt+2)
+           +.08*TTC2Noise(TTC2R45(uv)*29,uint2(29,29),salt+3);
+    return saturate(.5+1.2*n);
+}
+float TTC2Coverage(float coverage,float weather) {
+    if(coverage<=0)return 0;coverage=saturate(coverage);
+    if(coverage>=.999)return 1;
+    return smoothstep(1-coverage-.16,1-coverage+.16,weather);
+}
+int TTC2Type(float CloudType) {return int(round(CloudType));}
+float TTC2CoverageCap(int t) {return t==7?1.0:t==2?.90:t==3?.70:t==6?.62:t==1?.50:t==5?.40:.36;}
+// Cirrus coverage bands elongated along the fiber direction (integer frame).
+float2 TTC2FiberDir(float fiberDirection) {
+    int k=int(round(fiberDirection))&7;
+    return k==0?float2(1,0):k==1?float2(2,1):k==2?float2(1,1):k==3?float2(1,2):k==4?float2(0,1):k==5?float2(-1,2):k==6?float2(-1,1):float2(-2,1);
+}
+float2 TTC2FiberFrame(float2 uv,float2 d) {return float2(dot(uv,d),dot(uv,float2(-d.y,d.x)));}
+bool TTC2Stratiform(int t) {return t==2||t==7;}
+float TTC2Height(float altitude,float base,float thickness) {return (altitude-base)/max(thickness,50.0);}
+// Storm anvils spread coverage near the top of the deck.
+float TTC2DeckCoverage(int t,float c,float h) {
+    if(t==3)return lerp(c,saturate(c*2.2+.12*step(.02,c)),smoothstep(.70,.86,h));
+    return c;
+}
+
+float3 TruthCloudENUV2(float3 PositionCm) {return PositionCm*float3(.01,-.01,.01);}
+float TTC2NominalRayStepM(float ShadowDistanceCm) {
+    float stepM=0;
+#if (defined(SHADER_RENDERVIEW_PS) && SHADER_RENDERVIEW_PS) || (defined(SHADER_RENDERVIEW_CS) && SHADER_RENDERVIEW_CS)
+    stepM=.01/max(1e-9,float(RenderVolumetricCloudParameters.SampleCountMax)*RenderVolumetricCloudParameters.InvDistanceToSampleCountMax);
+    if(ShadowDistanceCm>0)stepM=.01*RenderVolumetricCloudParameters.ShadowTracingMaxDistance/max(2.0,float(RenderVolumetricCloudParameters.ShadowSampleCountMax));
+#endif
+    return min(stepM,4096.0);
+}
+// Footprint-driven mip: pixel footprint plus a fraction of the nominal ray
+// spacing (blue-noise jittered and shutter-averaged, so it need not be fully
+// prefiltered; V1 used the whole step and blurred, then thresholded hard).
+float TTC2Mip(float footprintM,float rayStepM,float scale,float size,float period,float maxMip) {
+    float span=max(footprintM,.35*rayStepM)*scale;
+    return clamp(log2(max(1.0,span*size/period)),0.0,maxMip);
+}
+
+float4 TTC2Conservative(float3 PositionCm,float AltitudeCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,float4 CloudWeatherPhase,float CloudFiberDirection) {
+    if(CloudType<.5||CloudExtinctionPerM<=0)return 0;
+    int t=TTC2Type(CloudType);float altitude=AltitudeCm*.01;float3 p=TruthCloudENUV2(PositionCm);
+    float2 uv=p.xy/32768.0+CloudWeatherPhase.xy;
+    float mainHeight=TTC2Height(altitude,CloudBaseM,CloudThicknessM);
+    float upperHeight=TTC2Height(altitude,CloudCirrusBaseM,CloudCirrusThicknessM);
+    float weather=0,mainCoverage=0,upperCoverage=0;
+    if(mainHeight>0&&mainHeight<1&&CloudCoverage>0) {
+        weather=TTC2Weather(uv,0u);
+        mainCoverage=TTC2DeckCoverage(t,TTC2Coverage(CloudCoverage,weather),mainHeight);
+    }
+    if(upperHeight>0&&upperHeight<1&&CloudCirrusCoverage>0)
+        upperCoverage=TTC2Coverage(CloudCirrusCoverage,TTC2Weather(TTC2FiberFrame(uv,TTC2FiberDir(CloudFiberDirection))*float2(1,3),100u));
+    return float4((mainCoverage>0||upperCoverage>0)?1.0:0.0,mainCoverage,upperCoverage,weather);
+}
+
+float TTC2Cumulus(float3 p,float h,int t,float c,float footprintM,float rayStepM,
+    float4 weatherPhase,float4 shapePhase,float4 erosionPhase,Texture3D shapeNoise,SamplerState shapeSampler,Texture3D erosionNoise,SamplerState erosionSampler) {
+    if(c<=0||h<=0||h>=1)return 0;
+    bool strat=TTC2Stratiform(t);
+    // Taller towers where the local weather is stronger; flat bases.
+    float topH=strat||t==3?1.0:lerp(.42,1.0,saturate(c*1.25));
+    float g;
+    if(t==7)g=smoothstep(0,.15,h)*(1-smoothstep(.72,1,h));
+    else if(t==2)g=smoothstep(0,.10,h)*(1-smoothstep(.50,1,h));
+    else if(t==3)g=smoothstep(0,.03,h)*(1-smoothstep(.92,1,h));
+    else g=smoothstep(0,.06,h)*(1-smoothstep(topH*.50,topH,h));
+    if(g<=0)return 0;
+    // Cell octave on the 32768 m weather domain x3 (7.7 km repeat, ~1 km cells),
+    // lobe octave on the 4096 m shape domain (1.8 km repeat, ~230 m lobes).
+    float3 sw=p/32768.0+weatherPhase.xyz;
+    float3 s=p/4096.0+shapePhase.xyz;
+    float mip1=TTC2Mip(footprintM,rayStepM,4.2426,128,32768,7),mip2=TTC2Mip(footprintM,rayStepM,2.2361,128,4096,7);
+    float4 s1=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R45(sw.xy)*3,sw.z*4)),mip1);
+    // Second cell octave on a different integer rotation (7.3 km) breaks the 7.7 km repeat.
+    float4 s3=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R27(sw.xy)*2,sw.z*4)+float3(.53,.19,.71)),mip1);
+    float4 s2=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R27(s.xy),2*s.z)+float3(.37,.61,.13)),mip2);
+    // Normalise the blended octaves (median ~.52, narrow) to a 0-1 cell field.
+    float base=saturate((.33*s1.r+.25*s3.r+.22*s1.g+.20*s2.r-.30)/.42);
+    if(strat)base=lerp(base,.55+.45*s2.g,.35);
+    float shaped=base*g;
+    // Weather opens regions; inside them the cap keeps separate cells (cumulus)
+    // or a closed lumpy deck (stratiform) instead of one merged slab.
+    float threshold=1-c*TTC2CoverageCap(t);
+    float d=saturate((shaped-threshold)/max(1-threshold,.10));
+    if(d<=0)return 0;
+    float3 e=p/512.0+erosionPhase.xyz;
+    float emip1=TTC2Mip(footprintM,rayStepM,1.4142,32,512,5),emip2=TTC2Mip(footprintM,rayStepM,2.2361,32,512,5);
+    float3 e1=erosionNoise.SampleLevel(erosionSampler,frac(float3(TTC2R45(e.xy),e.z)),emip1).rgb;
+    float3 e2=erosionNoise.SampleLevel(erosionSampler,frac(float3(TTC2R63(e.xy),2*e.z)+float3(.21,.47,.83)),emip2).rgb;
+    float billow=.62*dot(e1,float3(.60,.28,.12))+.38*dot(e2,float3(.60,.28,.12));
+    // Wispy (inverted cells) toward the base, billowy cauliflower toward the top.
+    float detail=lerp(1-billow,billow,saturate(h*5));
+    float strength=strat?.30:t==3?.38:.42;
+    float erode=(1-detail)*strength*lerp(1.0,.35,d);
+    d=saturate((d-erode)/max(1-erode,.05));
+    return d*(t==7?.9:1.0);
+}
+
+float TTC2Cirrus(float3 p,float h,float c,float footprintM,float4 weatherPhase,float fiberDirection,
+    float4 shapePhase,Texture3D shapeNoise,SamplerState shapeSampler) {
+    if(c<=0||h<=0||h>=1)return 0;
+    // Thin sheet (~1/3 of the deck depth) so oblique paths do not pile strands into a slab.
+    float g=smoothstep(.20,.40,h)*(1-smoothstep(.50,.75,h));
+    if(g<=0)return 0;
+    float2 uv=p.xy/32768.0+weatherPhase.xy;
+    float2 d=TTC2FiberDir(fiberDirection);float dl=length(d);
+    float2 w=TTC2FiberFrame(uv,d);
+    // Periodic hooks/curvature, and a height shear that slants fall streaks.
+    w.y+=.0045*TTC2Noise(w*5,uint2(5,5),201u)+.0012*TTC2Noise(w*19,uint2(19,19),202u)+h*.0016;
+    w.x+=.010*TTC2Noise(w*4,uint2(4,4),203u);
+    // Strands ~300/120/50 m across, ~7-8x longer along the fibre axis.
+    const uint2 P0=uint2(16,110),P1=uint2(32,270),P2=uint2(80,650);
+    float across1=32768.0/(270*dl),across2=32768.0/(650*dl);
+    float f0=1-abs(TTC2Noise(w*float2(P0),P0,211u));
+    float f1=1-abs(TTC2Noise(w*float2(P1),P1,212u));
+    float f2=1-abs(TTC2Noise(w*float2(P2),P2,213u));
+    f0*=f0;f0*=f0*f0;f1*=f1;f1*=f1*f1;f2*=f2;f2*=f2*f2; // ^6: thin ridges, mostly clear between
+    // Fade unresolved strands toward their mean (anti-aliasing at the horizon).
+    float a1=saturate(across1/(2*max(footprintM,1))-.5),a2=saturate(across2/(2*max(footprintM,1))-.5);
+    float fib=.45*f0+.35*lerp(.16,f1,a1)+.20*lerp(.16,f2,a2);
+    float3 sw=p/32768.0+weatherPhase.xyz;
+    float clump=shapeNoise.SampleLevel(shapeSampler,frac(float3(TTC2R63(sw.xy)*8,sw.z*8)+float3(.11,.29,.53)),3).g;
+    float density=saturate(fib*2.2-.42)*(.35+.65*clump)*c*c;
+    return density*g;
+}
+
+float3 TTC2Extinction(float3 PositionCm,float AltitudeCm,float4 Conservative,
+    float3 CameraPositionCm,float2 ViewSize,float2 TanHalfFov,float ShadowDistanceCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,
+    float4 CloudWeatherPhase,float4 CloudShapePhase,float4 CloudErosionPhase,float CloudFiberDirection,
+    Texture3D CloudShapeNoise128,SamplerState CloudShapeNoise128Sampler,
+    Texture3D CloudErosionNoise32,SamplerState CloudErosionNoise32Sampler) {
+    if(Conservative.x<=0||CloudType<.5)return 0;
+    int t=TTC2Type(CloudType);
+    float3 p=TruthCloudENUV2(PositionCm);float altitude=AltitudeCm*.01;
+    float3 cameraDelta=TruthCloudENUV2(PositionCm-CameraPositionCm);
+    float distanceM=length(cameraDelta);
+    float2 pixelAngle=2*abs(TanHalfFov)/max(ViewSize,float2(1,1));
+    float footprintM=ShadowDistanceCm>0?0:distanceM*max(pixelAngle.x,pixelAngle.y);
+    float rayStepM=TTC2NominalRayStepM(ShadowDistanceCm);
+    float mainDensity=TTC2Cumulus(p,TTC2Height(altitude,CloudBaseM,CloudThicknessM),t,Conservative.y,footprintM,rayStepM,
+        CloudWeatherPhase,CloudShapePhase,CloudErosionPhase,CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler);
+    float upperDensity=Conservative.z>0?TTC2Cirrus(p,TTC2Height(altitude,CloudCirrusBaseM,CloudCirrusThicknessM),Conservative.z,footprintM,
+        CloudWeatherPhase,CloudFiberDirection,CloudShapePhase,CloudShapeNoise128,CloudShapeNoise128Sampler):0;
+    // Ice cloud optical depth ~0.1-1 over ~1 km: fixed 1.5e-3 /m peak extinction.
+    float sigma=mainDensity*clamp(CloudExtinctionPerM,0,.15)+upperDensity*.0015;
+    return sigma.xxx;
+}
+
+// Same prescribed intracloud flash glow as V1 (appearance only).
+float3 TTC2LightningEmission(float3 PositionCm,float3 ExtinctionRGB,float CloudExtinctionPerM,
+    float4 StormLightningPositionENU,float4 StormLightningEmission) {
+    float radius=clamp(StormLightningPositionENU.w,0,10000);
+    float3 emission=clamp(StormLightningEmission.rgb,0,2000);
+    if(radius<=0||all(emission<=0)||CloudExtinctionPerM<=0)return 0;
+    float3 relative=(TruthCloudENUV2(PositionCm)-StormLightningPositionENU.xyz)/max(radius,1.0);
+    float radial=saturate(1-dot(relative,relative));
+    float cloudDensity=saturate(ExtinctionRGB.r/max(CloudExtinctionPerM,1e-6));
+    return emission*(radial*radial*cloudDensity);
+}
+#endif

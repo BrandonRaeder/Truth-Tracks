@@ -1,0 +1,41 @@
+{
+  "id": "a26_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 15.49670819058729,
+  "wing_span_m": 21.336,
+  "wing_area_m2": 50.2,
+  "mass_kg": 12500,
+  "inertia_kg_m2": [
+    113806.22399999999,
+    90055.48677908069,
+    193668.62524012665
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.043877093571861384,
+  "nominal_speed_mps": 95,
+  "accepted_speed_range_mps": [
+    80,
+    112
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Douglas A-26 Invader-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196114/douglas-b-26c-a-26c-invader/ ; A26C exhibit provides family width/length. Source exact glass/solid nose and serial configuration are unverified. Level versus tyre-contact heights are recorded separately; museum18ft3 converts to5.5626m,not the5.64m inconsistent conversion in a different compiled PDF.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "power_prior",
+  "power_w": 2982800,
+  "propulsive_efficiency": 0.8
+}

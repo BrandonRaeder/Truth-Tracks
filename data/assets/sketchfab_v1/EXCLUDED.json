@@ -1,0 +1,31 @@
+{
+  "note": "Sketchfab downloads that must never be used in scenes or datasets (licence/provenance doubtful). Tools selecting Sketchfab assets should skip these uids.",
+  "excluded": [
+    {"uid": "15e67a3076494bb99ba7504c9913ceb5", "reason": "Uploader description says the model was extracted from a commercial game (Traffic Rider); CC-BY label not trustworthy."},
+    {"uid": "f121301624174b179ca4d50158797b03", "reason": "Uploader description says the model was extracted from a commercial game (Traffic Rider); CC-BY label not trustworthy."},
+    {"uid": "29b42ccfdb494968ae9dfa5a8cef0e79", "reason": "Wildlife v3 review: the identical mesh is also uploaded by a second account ('Rein Deer' 651bd2523ba14cfb85d224a7c9ea9587) and both accounts carry the same dog / lion / goat meshes - likely a re-uploaded third-party pack; CC-BY label not trustworthy."},
+    {"uid": "a6f860e43e364619bccb174a1ac7d0c9", "reason": "Wildlife v3 review: game-style rig (BN_ bones, saddle / bridle / horseshoes, 28 gameplay clips) with no source statement - provenance doubtful."},
+    {"uid": "82bd37c5065040098fb0b86e07fcb959", "reason": "Vehicles v4 review: uploader marks the model NoAI (may not be used in datasets / AI training)."},
+    {"uid": "eee53feaf00741f0a5e5535cad0dcae4", "reason": "Vehicles v4 review: uploader (BHP3D) marks the model NoAI."},
+    {"uid": "dad66ee4a05a4f51bd0b9bf64ba6d4ef", "reason": "Vehicles v4 review: uploader (BHP3D) marks the model NoAI."},
+    {"uid": "e45dbd5e86df4090abf1651e74447e1f", "reason": "Vehicles v4 review: uploader (BHP3D) marks the model NoAI."},
+    {"uid": "d870db9c6ca54e6dae5637fcf8657d6c", "reason": "Vehicles v4 review: uploader (BHP3D) marks the model NoAI."},
+    {"uid": "adcc7ff83891422d9f3dcaf55debc073", "reason": "Vehicles v4 review: description says exported from a GTA San Andreas mod (game rip)."},
+    {"uid": "6e28f0e4e12840d6ba80422e039bbe9c", "reason": "Vehicles v4 review: description says ripped from a GTA San Andreas car mod."},
+    {"uid": "e93ac097ee9a46a4a9decca9aceed03c", "reason": "Vehicles v4 review: description says the model comes from the manufacturer website (not the uploader's work)."},
+    {"uid": "91a5454aaf02492a9c7e959b8eb6db9f", "reason": "Vehicles v4 review: re-upload crediting another author (provenance unclear)."},
+    {"uid": "dcfa96eb21e947a9b41e7d09d6f7437b", "reason": "Vehicles v4 review: re-upload crediting another author (provenance unclear)."},
+    {"uid": "232aeedf868b4e70b864bc4a8f24170a", "reason": "Vehicles v4 review: titled as a bus-simulator game asset (likely game rip)."},
+    {"uid": "d695cdb421974a2b84a027cff1b89692", "reason": "Vehicles v4 review: titled as a bus-simulator game asset (likely game rip)."},
+    {"uid": "874a3991a69c4bd3ae8da28227288e37", "reason": "Vehicles v4 review: titled as a bus-simulator game asset (likely game rip)."},
+    {"uid": "954addfee4e1447c9612237cb921476f", "reason": "Vehicles v4 review: titled as a bus-simulator game asset (likely game rip)."},
+    {"uid": "a69d3b3d20b14e5dbfa9e0d6cb2f089a", "reason": "Vehicles v4 review: titled as a bus-simulator game asset (likely game rip)."},
+    {"uid": "6050ff0b25f642bf926080d6f74e9865", "reason": "Vehicles v4 review: commercial game asset (Call of Duty)."},
+    {"uid": "650bfb150cd84e2f9d61e4f51541b855", "reason": "Vehicles v4 review: commercial game asset (Halo 2), uploader says not their rip."},
+    {"uid": "18cc6e027d464fc0ab868bfd6df0b096", "reason": "Vehicles v4 review: commercial game asset (Halo 3)."},
+    {"uid": "53b77b85e0014ee9926ebecb799d0f38", "reason": "Vehicles v4 review: commercial game asset (Burnout Legends)."},
+    {"uid": "d1a986c5d7f34d9eb027e612502c4874", "reason": "Vehicles v4 review: uploader states \"Not my model\"."},
+    {"uid": "8f97fc30c28243988684882cfef44ae9", "reason": "Vehicles v4 review: replica of a film vehicle with real branding."},
+    {"uid": "3a0fe7933a4047dcbed9b82f6e149cb5", "reason": "Vehicles v4 review: real company livery (FedEx)."}
+  ]
+}

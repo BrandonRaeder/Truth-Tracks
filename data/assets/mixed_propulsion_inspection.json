@@ -1,0 +1,51 @@
+{
+  "models": [
+    {
+      "title": "Convair B-36 Peacemaker",
+      "id": "B36",
+      "rotors": [
+        [
+          "RightInner",
+          "heliceDI",
+          "Cylinder.009"
+        ],
+        [
+          "RightCentre",
+          "heliceDC",
+          "Cylinder.008"
+        ],
+        [
+          "RightOuter",
+          "heliceDE",
+          "Cylinder.007"
+        ],
+        [
+          "LeftInner",
+          "heliceGI",
+          "Cylinder.006"
+        ],
+        [
+          "LeftCentre",
+          "heliceGC",
+          "Cylinder.005"
+        ],
+        [
+          "LeftOuter",
+          "heliceGE",
+          "Cylinder.001"
+        ]
+      ],
+      "ground_supports": [
+        [
+          "roueDA",
+          "roueDB",
+          "roueGA",
+          "roueGB"
+        ],
+        [
+          "roueA"
+        ]
+      ]
+    }
+  ]
+}

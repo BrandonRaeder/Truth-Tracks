@@ -1,0 +1,16 @@
+// Original TruthTracks implementation, MIT. FFT node (i,j) represents
+// ENU (i*L/N,j*L/N); hardware textures put texel centres at (i+0.5)/N.
+#ifndef TRUTH_OCEAN_SAMPLING
+#define TRUTH_OCEAN_SAMPLING
+float2 TruthOceanGridUV(float2 eastNorthM,float periodM,float2 dimensions) {
+    return eastNorthM/periodM+0.5/dimensions;
+}
+// Filter only the rendered displacement to the measured vertex footprint.
+// Texture levels are box averages of FFT nodes. Their mean-node positions
+// retain this same base-level half-texel anchor; using a mip-sized offset
+// would introduce a spacing-dependent phase shift. The physical field and
+// the pixel slope/variance model are unchanged.
+float TruthOceanGeometryMip(float edgeM,float periodM,float gridSize) {
+    return clamp(log2(max(1.0,2.0*max(0.0,edgeM)*gridSize/max(periodM,0.001))),0.0,log2(gridSize));
+}
+#endif

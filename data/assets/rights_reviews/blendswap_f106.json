@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "asset": "Convair F106 Delta Dart",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/source.zip",
+    "sha256": "0aab0d1cb96d6f46161cebae2acdefcc141700abba2be40f42a883da110e5514",
+    "bytes": 2648855
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/extracted/F-106-dart/f106.blend",
+    "archive_entry": "F-106-dart/f106.blend",
+    "bytes": 6523388,
+    "sha256": "85ef1f7a7e4dcd21f688aeeca90ff34cc9d9b32ad6d3a621079dbb777385b97a"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69637",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "b7c8ffd97bc698da7b8c521c87883d5098abe47d5c4df3b565cc8c85c384bb53"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/extracted/F-106-dart/Read-Me.txt",
+      "sha256": "9b7819270dec088c83831746d8f8637591afbfa79b50b05e03b1ff0d39064ced"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Convair F106 Delta Dart:2009 BARANGER Emmanuel visible on reviewed atlas. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "articuleB",
+    "articuleDB",
+    "articuleDH",
+    "articuleGB",
+    "articuleGH",
+    "articuleH",
+    "axeAB",
+    "axeAH",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "derive",
+    "direction",
+    "fuselage",
+    "interieur",
+    "inttour",
+    "inttour2",
+    "intverriere",
+    "intvitreA",
+    "intvitreB",
+    "plaques",
+    "porteA",
+    "porteD1",
+    "porteD2",
+    "porteG1",
+    "porteG2",
+    "reservoirs",
+    "roueA",
+    "roueD",
+    "roueG",
+    "sortiemoteur",
+    "spoilerD",
+    "spoilerG",
+    "supports",
+    "trous",
+    "verriere",
+    "vitreA",
+    "vitreB",
+    "voletD",
+    "voletG"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/legacy_migration_85ef1f7a7e4dcd21f688/Textures/a76750fe3bf3c2002558.png",
+      "sha256": "a76750fe3bf3c2002558e773c10561d3fc6755214a2cd56f8c8e4c4820d61177"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/0aab0d1cb96d6f46161c/legacy_migration_85ef1f7a7e4dcd21f688/Textures/2c81227d5768791080f9.png",
+      "sha256": "2c81227d5768791080f916030745b2f4685a8385b800998c5555822547a54fd2",
+      "reason": "Original scalar PBR replaces this source image; review: Convair F106 Delta Dart:2009 BARANGER Emmanuel visible on reviewed atlas."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

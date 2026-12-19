@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": {
+    "file": "tools/BICYCLE_RUNTIME_LICENSE",
+    "sha256": "b94ba0acfac82d158c10c4b0760e49896ea0d3179014c7bc332c3bdccdc9a606",
+    "bytes": 1720
+  },
+  "snapshot_utc": "2026-10-17T23:52:27.405158+00:00",
+  "grant_scope": "Only listed original new code and specifically described optional bicycle additions. Prior walking/standing/motorcycle code and downloaded assets retain their separate grants.",
+  "original_files": {
+    "Source/TruthTracks/TruthRiderParts.cpp": "bdd6ddbe6b153d537177827d0249d22f8d20230249a7a798ebba5b90d49c8dd2",
+    "tools/check_bicycle_native_run.py": "3b3d648f40b8bf8ff6f34482fd6fcdaa245a3dd324455ce9be3d3ace763be094",
+    "tmp/wabi_native_integration_v2/stage.py": "9b703bdb4583f79b81eac47f5c4a1c16744cdf20c9edd73e65004cd6f5f99b1c",
+    "tmp/wabi_native_integration_v2/audit_bundle.py": "f71e2375c6d429c675b3b8085f2585c48fa203923676a377b09c66c08d65a1be",
+    "tmp/wabi_native_integration_v2/tools/bicycle_reference.py": "d566a02966acbfae7ea1a0c7d28345b220af83f5139eeb2aca3e94102fb33f97",
+    "tmp/wabi_native_integration_v2/tools/prepare_bicycle_clip.py": "8189134c510516e561c0857ecf8209ee1b742aa1b528882da49c78c88d3074d1",
+    "tmp/wabi_native_integration_v2/tools/prepare_bicycle_profile.py": "57ae969419766e6af3e3345a79ca8f8b6b094e8ef589619cce2e5bf2e05c1d93",
+    "tmp/wabi_native_integration_v2/tools/prepare_runtime_admission.py": "31edb1904e906c3d529265f99133fb00fbf9e3b4ce03c3df729228139ee0d26d",
+    "tmp/wabi_native_integration_v2/tools/test_bicycle_stage.py": "ccf9c338e4410d1352659d93b02e3218481b1beb4f1cf5da0a62a120c96a1860",
+    "tmp/wabi_native_integration_v2/TruthRiderParts.cpp": "bdd6ddbe6b153d537177827d0249d22f8d20230249a7a798ebba5b90d49c8dd2",
+    "tmp/wabi_native_integration_v2/tools/check_bicycle_native_run.py": "3b3d648f40b8bf8ff6f34482fd6fcdaa245a3dd324455ce9be3d3ace763be094"
+  },
+  "original_integration_contributions_only": [
+    {
+      "file": "Source/TruthTracks/RiderAttachmentData.h",
+      "sha256_snapshot": "acce2d286307ae7c4f57efee3e3bad63fa87842d80203f9e966611b48bb3a4ac",
+      "base_sha256": "22a9cb57caf9163bde70c9eb393491d91060a8279953693c8e592cf028854f2e",
+      "grant_scope": "Optional bicycle part/config data and signed distance member; existing motorcycle struct remains separately licensed. Unrelated source/engine implementations are outside this added grant."
+    },
+    {
+      "file": "Source/TruthTracks/TruthRiders.cpp",
+      "sha256_snapshot": "327101da06b80e56435bbda69f163b4e208a1c330db35d8cce11a704a56d51c8",
+      "base_sha256": "8dcc4fdf13562ff03fe15ab92c2d635ff11efa6ed2358d6f3d879f6984a39987",
+      "grant_scope": "Gated bicycle dispatch, lifecycle, distance verification, dynamic local pose/part hooks and readback/source-proof fields only. Unrelated source/engine implementations are outside this added grant."
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "sha256_snapshot": "3601dcfc82cc4fb8d3a681ab1fc25a2c774a954ad3cefc73b6c9a555a23f9fe1",
+      "base_sha256": "97d097a06e180b50f1109e68a49fc257d8bfbe6f7a7858441874fbdaedc6a123",
+      "grant_scope": "Five new optional bicycle helper declarations only. Unrelated source/engine implementations are outside this added grant."
+    },
+    {
+      "file": "Source/TruthTracks/HumanPoseData.h",
+      "sha256_snapshot": "d7942b8e05c6619cb199b1dde1eb0dcd39293e1752b946231591b42f4af376a8",
+      "base_sha256": "6e90cfee35529c56f8302830db1e08dac5b2ced65703918fb6b6535c6b559f12",
+      "grant_scope": "Optional foot-frame vectors/state only, default disabled. Unrelated source/engine implementations are outside this added grant."
+    },
+    {
+      "file": "Source/TruthTracks/TruthHumans.cpp",
+      "sha256_snapshot": "3ac1023241f739724f95a14dec6344021b8b24440da8c1698863031d09c04bc0",
+      "base_sha256": "fa9f00250e0d1ea060ddc42a1555fd0e0f01e0525d2c1648ec031b541a46d154",
+      "grant_scope": "Only verified bicycle_pedaling state predicate; people UI and walking code outside this grant. Unrelated source/engine implementations are outside this added grant."
+    },
+    {
+      "file": "Source/TruthTracks/TruthHumanSkeletal.cpp",
+      "sha256_snapshot": "ba3b272ee83869455457f6ae167d6bda79fa91b429837be609d099dee08a751d",
+      "base_sha256": "9cf4d8f797948584835ea3b39e8fa5e309e58d1346f343a6f7288fc836eaeb56",
+      "grant_scope": "Only optional pedal-plane foot-direction mapping; default ordinary/motorcycle path unchanged. Unrelated source/engine implementations are outside this added grant."
+    },
+    {
+      "file": "tools/validate_image_dataset.py",
+      "sha256_snapshot": "7b8f5022f8c459da7e40e5cd53cecf0428a42de72bb45c544fdfc93feaab62de",
+      "base_sha256": "6ceb971505bc7f970acf25c94fecfdf57b0af2ea418d2d18c44c1666b0a210f9",
+      "grant_scope": "Only explicit bicycle-proof dispatch to the new independent validator; old motorcycle validator unchanged. Unrelated source/engine implementations are outside this added grant."
+    }
+  ],
+  "authoritative_stage": {
+    "original_grant": {
+      "file": "tmp/wabi_native_integration_v2/original_code.json",
+      "sha256": "db1226c46c113227e0aeebaed3f286dca0dcdc56480bb362cedb67eaecea72eb",
+      "bytes": 3625
+    },
+    "license": {
+      "file": "tmp/wabi_native_integration_v2/LICENSE",
+      "sha256": "112d8e804c63ecb19730bac8bff9fedeefdc275949920a13a2184698e71fe76b",
+      "bytes": 1895
+    },
+    "patch": {
+      "file": "tmp/wabi_native_integration_v2/integration.patch",
+      "sha256": "0b190847cf7a973d0d989099f1ec4ed42c47685c8922d36b8303a1de8e58523b",
+      "bytes": 57799
+    },
+    "stage_manifest": {
+      "file": "tmp/wabi_native_integration_v2/stage_manifest.json",
+      "sha256": "3cdae86201694d75c3bceaaf10829737c9df9465883023275197278a645834cd",
+      "bytes": 2947
+    },
+    "byte_audit": {
+      "file": "tmp/wabi_native_integration_v2/byte_audit_v2.json",
+      "sha256": "b12807a46e14958382089a543b442abe26fec1f715b23a4b16df5575f2d3d363",
+      "bytes": 10477
+    },
+    "tests": {
+      "file": "tmp/wabi_native_integration_v2/test_results_v2.json",
+      "sha256": "f3fa4f5c7ebe28da01ab2ab2834c9082e9f48c0bf94b2c4fd78474e4df2ab6a3",
+      "bytes": 554
+    }
+  },
+  "current_native_build": {
+    "file": "reports/ground_humans_build_20261017T234756.json",
+    "sha256": "cc306c8a3b1da2659b7eebbb5476750e8e670ba9e9719292b7d0f434c3f031c9",
+    "bytes": 2426
+  },
+  "activation_status": "applied_and_both_targets_compiled; actual_bicycle_RGB_and_shutter_acceptance_pending",
+  "runtime_acceptance": {
+    "status": "pending",
+    "note": "Root sequential bicycle/motorcycle/walker GPU batch is in progress. Source/license readiness and compilation do not certify visual/contact/dynamic behavior."
+  },
+  "existing_acceptance_boundary": "Earlier People UI build233721 and motorcycle exact run232826 remain historical source/render identities. They are not silently rebound to this bicycle build.",
+  "asset_readiness": {
+    "file": "data/assets/vehicles/wabi_articulated_readiness_v2.json",
+    "sha256": "c4623bdae01f5f8120c7a099f119369bfbf6b2cf30ca3469ff489b98b0f0db23",
+    "bytes": 33326
+  },
+  "engine_boundary": "Original UE API usage only. No installed-engine implementation, third-party tool code or engine assets relicensed."
+}

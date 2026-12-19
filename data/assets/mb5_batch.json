@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_MB5",
+      "title": "Martin baker MB5",
+      "layers": [
+        0
+      ],
+      "dimensions": {
+        "width": 10.66,
+        "length": 11.45
+      },
+      "reference": "https://modellvanner.se/old/1947/flyg_1947-2.pdf ; Flyg 2/1947 printed page 26, Agatons spalt by Bjorn Karlstrom. Contemporary table: span 10.66 m, length 11.45 m, area 24.3 m2, flight mass 5225 kg. Locally saved and visually read page. No height specified; vertical shape and exact prototype configuration remain provisional.",
+      "rotors": [
+        {
+          "role": "Propeller1",
+          "objects": [
+            "helice1",
+            "bol1"
+          ],
+          "pivot": [
+            -4.854981899261475,
+            -9.98377799987793e-07,
+            0.06926700472831726
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800,
+          "pivot_basis": "Spinner radial centre and blade axial midpoint. Opposed rotations reproduce coaxial operation; exact RPM and handedness assignment are visual assumptions."
+        },
+        {
+          "role": "Propeller2",
+          "objects": [
+            "helice2",
+            "bol2"
+          ],
+          "pivot": [
+            -5.140838146209717,
+            -9.98377799987793e-07,
+            0.06926800310611725
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": -1800,
+          "pivot_basis": "Spinner radial centre and blade axial midpoint. Opposed rotations reproduce coaxial operation; exact RPM and handedness assignment are visual assumptions."
+        }
+      ],
+      "paint": [
+        0.24,
+        0.28,
+        0.18
+      ],
+      "accent": [
+        0.08,
+        0.09,
+        0.08
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice1",
+        "helice2",
+        "bol1",
+        "bol2"
+      ],
+      "texture_credit": "Emmanuel BARANGER 2011, visibly credited on exterior paint.",
+      "rights_basis": "Reviewed exterior texture author matches named mesh author and independent archive grant. Only layer 0 exterior and texture.png retained; detailed instruments and other source images omitted. Legacy GPL notice retained as provenance.",
+      "configuration": "Static airborne gear-up MB5 with two coaxial three-blade propeller assemblies. No animated gear, ground operations or measured retraction mechanism.",
+      "display_name": "Martin-Baker MB5 (experimental motion)",
+      "prior": {
+        "mass": 5225,
+        "area": 24.3,
+        "power": 1721067,
+        "speed": 130,
+        "envelope": [
+          90,
+          160
+        ]
+      }
+    }
+  ],
+  "held": []
+}

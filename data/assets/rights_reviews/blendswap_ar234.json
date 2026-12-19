@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "asset": "Arado AR 234",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/source.zip",
+    "sha256": "fca56ceacadc01afbf08dbc0c6df9619e3b49dabbf8ae58c1b5eae641fd0f4f5",
+    "bytes": 2897238
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/extracted/AR-234/ar234-complet.blend",
+    "bytes": 7410328,
+    "archive_entry": "AR-234/ar234-complet.blend",
+    "sha256": "bb1d05149ca37199f426f616693f3295b70d8b0e23e98a7cd3251fcbc20353c9"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66520",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/extracted/AR-234/Read-Me.txt",
+      "sha256": "d148ac225af1e51e6df557b7202c8ac347337e63053fd5a7a1fb7463b183d064"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "d791d68122f6e51b3cd270303b4977a76ed23fc0c28dd20dd534bab3d7eff14a"
+    }
+  ],
+  "decision": "Select the separately supplied CC0 grant for these named meshes and retained texture files; preserve the GPL author notice as additional provenance.",
+  "basis": [
+    "Archive CC0 notice identifies Helijah; the source Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Explicit exterior/basic interior selection excludes detailed instrument meshes, fonts and source scripts.",
+    "Retained exterior textures for Arado and Mirage visibly credit BARANGER. Original plain materials replace the separately credited Alpha Jet livery and branded Falcon exterior."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "antenne",
+    "articuleD1",
+    "articuleD2",
+    "articuleG1",
+    "articuleG2",
+    "axeA1",
+    "axeA2",
+    "axeD",
+    "axeD1",
+    "axeG",
+    "axeG1",
+    "cables",
+    "canopy",
+    "canopytrans",
+    "centremoteurD",
+    "centremoteurG",
+    "derive",
+    "fuselage",
+    "gouverne",
+    "heliceD1",
+    "heliceD2",
+    "heliceG1",
+    "heliceG2",
+    "moteurD",
+    "moteurG",
+    "pate",
+    "periscope",
+    "pitot",
+    "porteAD",
+    "porteAG",
+    "porteD1",
+    "porteD2",
+    "porteG1",
+    "porteG2",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "tourverriere",
+    "trous",
+    "verriere",
+    "voletD1",
+    "voletD2",
+    "voletG1",
+    "voletG2"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/fca56ceacadc01afbf08/legacy_migration_bb1d05149ca37199f426/Textures/f325b2bffc83ad0c9fee.png",
+      "sha256": "f325b2bffc83ad0c9feed9af09b86a46a19d74f23c885e8c074e84c786b00d8c"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Asset-specific grant selection, not blanket clearance for unrelated components or trademark/endorsement rights. Static landing-gear-down geometry; flight admission remains separate."
+}

@@ -1,0 +1,355 @@
+{
+  "provider": "Poly Haven",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "fetched_utc": "2026-10-13T00:22:24.869322+00:00",
+  "materials": {
+    "asphalt": {
+      "asset": "asphalt_02",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "dimensions_m": [
+        3.000000238418579,
+        3.0
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/asphalt_02/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_diff_4k.png",
+          "sha256": "4ae49860c0323b7dc123b3e4e63d1d63b4bcd812ea70720f578e18f996556860",
+          "md5": "3e5c919c5cbe490c1fafb1214e6914b5",
+          "bytes": 37864817,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/asphalt_02/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_nor_dx_4k.png",
+          "sha256": "822f49078461e352b7fc329e0b1087c3415b6f328d107209e040b0e1b9a0a502",
+          "md5": "72c9e1afad03b697a8784988fbca489f",
+          "bytes": 34046778,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/asphalt_02/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_02/asphalt_02_rough_2k.png",
+          "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+          "md5": "abe845088afbcbfd05b8f103488df6b6",
+          "bytes": 2987659,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    },
+    "concrete": {
+      "asset": "concrete_floor_01",
+      "source": "https://polyhaven.com/a/concrete_floor_01",
+      "dimensions_m": [
+        2.0,
+        2.0
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/concrete_floor_01/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_diff_4k.png",
+          "sha256": "1adcfd039cf1fd50ffc42ad4efb2b27824f65075885e00f7ae23bd7fcc71d8de",
+          "md5": "a285b53b442a93d30eadee020fbf9622",
+          "bytes": 34393129,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/concrete_floor_01/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_nor_dx_4k.png",
+          "sha256": "cdcef8ea23b7be377fef9bd68866f5c30af05ab09412f5a1b95e28ae1d5e4849",
+          "md5": "dc0d87c0a6f28accb513173e1c40330e",
+          "bytes": 25136467,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/concrete_floor_01/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_floor_01/concrete_floor_01_rough_2k.png",
+          "sha256": "d35f79fe2c67256e6a91b4cf5fb427940aabfd9d93eaa3f256d0071dbaf668f2",
+          "md5": "0d7e48820aaa1e67e2cb5aa624c68207",
+          "bytes": 7738879,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    },
+    "soil": {
+      "asset": "brown_mud_dry",
+      "source": "https://polyhaven.com/a/brown_mud_dry",
+      "dimensions_m": [
+        1.299996018409729,
+        1.299996018409729
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/brown_mud_dry/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/brown_mud_dry/brown_mud_dry_diff_4k.png",
+          "sha256": "c9dc2fc469713e33e3a789fd31b1a4223a59545cf83ab80468e9fd4cbc271db3",
+          "md5": "eddbb6fc13fcb9498f1d6d3c9344aab2",
+          "bytes": 36177150,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/brown_mud_dry/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/brown_mud_dry/brown_mud_dry_nor_dx_4k.png",
+          "sha256": "11d89a6115686b500f1836e1875fccf18fb4acd2abadf770d7099655af5a5ea5",
+          "md5": "98c603e0dae0a47d644fcd0c521e247c",
+          "bytes": 31910726,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/brown_mud_dry/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brown_mud_dry/brown_mud_dry_rough_2k.png",
+          "sha256": "f2026ce7a227def955ac4687a8b18f463a7fb8ada7f1acdb408eab44fc406a2c",
+          "md5": "8fa40f640e770bbd366260406cde5e10",
+          "bytes": 7795860,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    },
+    "grass": {
+      "asset": "grass_ground",
+      "source": "https://polyhaven.com/a/grass_ground",
+      "dimensions_m": [
+        2.509999990463257,
+        2.509999990463257
+      ],
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/grass_ground/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_diff_4k.png",
+          "sha256": "baa1141d9b9d0f72a5a6ab73b5f59164e18c4f6cc362c7febdc05c1f20bb67e3",
+          "md5": "e1f6319a67008511c6fff35367682a88",
+          "bytes": 92110422,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/grass_ground/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_nor_dx_4k.png",
+          "sha256": "2fcfdd6e355203742d848a5d699ae14bbc914aac6306252eccd07a3145fd840f",
+          "md5": "d80bfe1c133285e18412b18d3a98cdb9",
+          "bytes": 98025463,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/grass_ground/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/grass_ground/grass_ground_rough_2k.png",
+          "sha256": "4bb2ecca7bca7aa8a84a8b4fc604abad633e7d1b73c0bf62c3279a2f28554da2",
+          "md5": "b425a0540738155d38f34ebe8006d974",
+          "bytes": 6773940,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    },
+    "sand": {
+      "asset": "sand_02",
+      "source": "https://polyhaven.com/a/sand_02",
+      "dimensions_m": [
+        2.140000104904175,
+        2.140000104904175
+      ],
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/sand_02/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/sand_02/sand_02_diff_4k.png",
+          "sha256": "662c717985ba6d8592bd4312eb055cdd402aede8345455c460b0f30987386ed0",
+          "md5": "a6d24027fd94078446edbe9f20478316",
+          "bytes": 93863163,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/sand_02/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/sand_02/sand_02_nor_dx_4k.png",
+          "sha256": "23950e1ab675bbed88c73d4c0539d8e702802dad8abe28f47dbe72b7fb3651fa",
+          "md5": "88ff6aad141a4ad7fdda043980eb3130",
+          "bytes": 97449409,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/sand_02/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/sand_02/sand_02_rough_2k.png",
+          "sha256": "c477c47a3e4f0f8aa3e124660549c7da0b7d67884745acfce64e0a4b26715eaf",
+          "md5": "fed9526b226d9bc3ce626dd965bdc4fe",
+          "bytes": 9623922,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    },
+    "gravel": {
+      "asset": "clean_pebbles",
+      "source": "https://polyhaven.com/a/clean_pebbles",
+      "dimensions_m": [
+        2.0,
+        2.0
+      ],
+      "authors": {
+        "Dario Barresi": "Processing ",
+        "Charlotte Baglioni": "Photography"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/clean_pebbles/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/clean_pebbles/clean_pebbles_diff_4k.png",
+          "sha256": "7e67b0051dbd67807c4820461f98267ed87741e0762e753bcb167be7eafce70e",
+          "md5": "f43a73470ec55d759dc2829520203c53",
+          "bytes": 86938876,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/clean_pebbles/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/clean_pebbles/clean_pebbles_nor_dx_4k.png",
+          "sha256": "fe92ca39757c8b54f47f8a5e1b752b68f43df25a3d4756086fe1febb0ce3acf1",
+          "md5": "c87b56c7dda1877d3ffa85fefb04e0d1",
+          "bytes": 33833477,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/clean_pebbles/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/clean_pebbles/clean_pebbles_rough_2k.png",
+          "sha256": "e9da195693df7b1a12b86f19568205162242945ebd30cd2e4efb27e03536f451",
+          "md5": "b1f990c469d85bc31a1998f9c3996fdc",
+          "bytes": 10066187,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    },
+    "rock": {
+      "asset": "rock_face_03",
+      "source": "https://polyhaven.com/a/rock_face_03",
+      "dimensions_m": [
+        2.6999995708465576,
+        2.6999995708465576
+      ],
+      "authors": {
+        "Dario Barresi": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/rock_face_03/color_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rock_face_03/rock_face_03_diff_2k.png",
+          "sha256": "09c30549220c8297c06eabcb25d272fcc1b514548be712221bd9d47f010def8b",
+          "md5": "98cae14bd2f598f849f9e998f9f7e607",
+          "bytes": 22809381,
+          "resolution": "2k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/rock_face_03/normal_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rock_face_03/rock_face_03_nor_dx_2k.png",
+          "sha256": "5015a7a17d037d54d97b043a864b58f2df3bb6cd7a4d92b04a72063c56aac0d7",
+          "md5": "c1e35f43856f897b993074ff3f592377",
+          "bytes": 23159226,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/rock_face_03/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rock_face_03/rock_face_03_rough_2k.png",
+          "sha256": "9ba99f1441a94235f729d24ddaabd4dd4b978a460bd71b593dc6275b745044f6",
+          "md5": "f33027a425e7143cc41ece4135215c6d",
+          "bytes": 7453585,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    },
+    "snow": {
+      "asset": "snow_02",
+      "source": "https://polyhaven.com/a/snow_02",
+      "dimensions_m": [
+        2.0,
+        2.0
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/snow_02/color_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/snow_02/snow_02_diff_2k.png",
+          "sha256": "9abe413e1740fa91564ce8111eb9cf11ae52b8de2914b884dda39c162e598289",
+          "md5": "b2b84ea0435f960b3f5d69274e1a675c",
+          "bytes": 5321286,
+          "resolution": "2k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/snow_02/normal_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/snow_02/snow_02_nor_dx_2k.png",
+          "sha256": "a9b0ec89592a3ff112e57c7a9d5c4c3c562d6b7ddb3f85567432add9eca793ce",
+          "md5": "d128db3a26c40191a49dc5fb87cbc1c1",
+          "bytes": 8900038,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/snow_02/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/snow_02/snow_02_rough_2k.png",
+          "sha256": "0dcb2775b1220cee03dae5b92b57cc3e55bcece6a7e9fa0ac7a22b56dbbb6863",
+          "md5": "315f17fbf6cd4573fb500f9a83f5e899",
+          "bytes": 1656423,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      }
+    }
+  },
+  "source_bytes": 816036263
+}

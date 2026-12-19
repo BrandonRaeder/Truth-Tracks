@@ -1,0 +1,190 @@
+{
+  "id": "Mosquito",
+  "title": "Mosquito DH.98",
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/33a06d277b6cf3b5191c/source.blend",
+    "bytes": 3197980,
+    "sha256": "33a06d277b6cf3b5191cfa9a16ca037e79d6f6c171fb920705ed19c514e4ddc6",
+    "archive_entry": "Mosquito DH.98.blend"
+  },
+  "source": {
+    "file": "Saved/AssetReview/internal_geometry_review/33a06d277b6cf3b5191c/uv_restored.blend",
+    "sha256": "d4b5abfcae602d63487c1bc19fd765bd653ce5469e92999388855e88ca87112e"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/panko_cruise/Mosquito/flight.blend",
+    "sha256": "3ae9f99ea1d1723b3db43686e132ed60bcf922835d8510012891777a2aaa6600"
+  },
+  "objects": [
+    "Cockpit.beams",
+    "Cockpit.glass.1",
+    "Engines",
+    "Flaps.1",
+    "Guns.1",
+    "Guns.2",
+    "Hull",
+    "Hull.ropes",
+    "TT_Original_BombBayCover",
+    "TT_Original_LeftGearCover",
+    "TT_Original_RightGearCover",
+    "PropellerLeft",
+    "PropellerRight"
+  ],
+  "materials": {
+    "TT_Original_Paint": {
+      "base_color": [
+        0.2,
+        0.25,
+        0.17
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Window": {
+      "base_color": [
+        0.018,
+        0.03,
+        0.045
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Dark": {
+      "base_color": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "rotors": [
+    {
+      "role": "PropellerLeft",
+      "objects": [
+        "PropellerLeft"
+      ],
+      "pivot": [
+        -1.2905761007177574,
+        -2.106178708268876,
+        -0.012436311668978739
+      ],
+      "pivot_basis": "Centroid of the three balanced source blade meshes on this side, source-world coordinates; independent source-axis partition.",
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "spin_rpm": 1800.0
+    },
+    {
+      "role": "PropellerRight",
+      "objects": [
+        "PropellerRight"
+      ],
+      "pivot": [
+        1.2905761039460715,
+        -2.106178689288989,
+        -0.012436313052928825
+      ],
+      "pivot_basis": "Centroid of the three balanced source blade meshes on this side, source-world coordinates; independent source-axis partition.",
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "spin_rpm": 1800.0
+    }
+  ],
+  "omitted_objects": [
+    "Wheels.1",
+    "Wheels.1a",
+    "Wheels.2",
+    "Wheels.2a",
+    "Bomb",
+    "Bomb .pylons",
+    "H2",
+    "Engines.1",
+    "Cockpit.instruments",
+    "Cockpit.main.str",
+    "Cockpit.seat.ropes",
+    "Cockpit.seats"
+  ],
+  "changes": [
+    "Explicit cruise gear/store/interior omissions; fixed source airframe and control surfaces retained.",
+    "Original unmarked scalar paint with opaque glossy windows; all source images/shaders/scripts omitted.",
+    "Two source Mosquito propellers partitioned across the symmetry plane without dropping any blade vertex.",
+    "Source open bomb/gear doors omitted; three original curved lower-envelope covers close the reviewed cruise bay regions. Explicit source cross-section sampling,offsets and bounds recorded; approximate appearance,not manufacturer retraction kinematics or watertight CAD."
+  ],
+  "source_files_modified": false,
+  "runtime_admitted": false,
+  "door_changes": [
+    {
+      "name": "TT_Original_BombBayCover",
+      "source_airframe": "Hull",
+      "region_y_m_source": [
+        -1.03,
+        0.543
+      ],
+      "sample_region_x_m_source": [
+        -0.36,
+        0.36
+      ],
+      "cover_x_m_source": [
+        -0.3,
+        0.3
+      ],
+      "vertices": 289,
+      "faces": 256,
+      "outward_offset_source_units": 0.001,
+      "basis": "Original static lower-envelope cover sampled from source airframe cross-sections in the explicitly reviewed bay region. Source open doors omitted. Approximate closed cruise skin; no retraction linkage,watertight CAD or manufacturer panel-detail claim."
+    },
+    {
+      "name": "TT_Original_LeftGearCover",
+      "source_airframe": "Engines",
+      "region_y_m_source": [
+        -1.19,
+        -0.15
+      ],
+      "sample_region_x_m_source": [
+        -1.56,
+        -1.02
+      ],
+      "cover_x_m_source": [
+        -1.525,
+        -1.055
+      ],
+      "vertices": 289,
+      "faces": 256,
+      "outward_offset_source_units": 0.001,
+      "basis": "Original static lower-envelope cover sampled from source airframe cross-sections in the explicitly reviewed bay region. Source open doors omitted. Approximate closed cruise skin; no retraction linkage,watertight CAD or manufacturer panel-detail claim."
+    },
+    {
+      "name": "TT_Original_RightGearCover",
+      "source_airframe": "Engines",
+      "region_y_m_source": [
+        -1.19,
+        -0.15
+      ],
+      "sample_region_x_m_source": [
+        1.02,
+        1.56
+      ],
+      "cover_x_m_source": [
+        1.055,
+        1.525
+      ],
+      "vertices": 289,
+      "faces": 256,
+      "outward_offset_source_units": 0.001,
+      "basis": "Original static lower-envelope cover sampled from source airframe cross-sections in the explicitly reviewed bay region. Source open doors omitted. Approximate closed cruise skin; no retraction linkage,watertight CAD or manufacturer panel-detail claim."
+    }
+  ]
+}

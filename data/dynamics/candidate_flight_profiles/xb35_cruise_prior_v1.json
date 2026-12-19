@@ -1,0 +1,40 @@
+{
+  "id": "xb35_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 16.34039137761539,
+  "wing_span_m": 52.4256,
+  "wing_area_m2": 371.61216,
+  "mass_kg": 73481.96,
+  "inertia_kg_m2": [
+    4039220.358551643,
+    588608.9958330223,
+    4396437.886665432
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.05379764166167365,
+  "nominal_speed_mps": 95,
+  "accepted_speed_range_mps": [
+    70,
+    115
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Northrop xb 35-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.airandspaceforces.com/app/uploads/2025/11/0746_July1946_LR.pdf ; Air Force July1946 pp30-32:172ft span,53ft length,4000sqft wing area,162000lb normal gross weight,12000hp. NACA L5L27 figure3 provides wing turret stations. Heights and centerline fairing placement remain provisional.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 8948398,
+  "propulsive_efficiency": 0.8
+}

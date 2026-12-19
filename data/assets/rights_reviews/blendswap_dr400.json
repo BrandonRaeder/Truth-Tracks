@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "asset": "Robin DR 400",
+  "archive": {
+    "file": "Saved/AssetReview/downloads/ee8e753f6c8ab98af0a9/source.zip",
+    "sha256": "ee8e753f6c8ab98af0a9c7a597e66a2a0d45b8e9a7161b4bd936fe2bab3e2b3b",
+    "bytes": 8241392
+  },
+  "source": {
+    "file": "Saved/AssetReview/downloads/ee8e753f6c8ab98af0a9/extracted/DR400/dr400.blend",
+    "archive_entry": "DR400/dr400.blend",
+    "bytes": 11627504,
+    "sha256": "d16c602a89b2acb9d64add5453c0710fd67a23c4586f4c6f33faad6c5b63999c"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/67792",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/ee8e753f6c8ab98af0a9/extracted/DR400/Read-Me.txt",
+      "sha256": "ea09d7359f38069c6e21600e14784f3c420ad29f419c71a74b88bd267cc9d852"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/ee8e753f6c8ab98af0a9/extracted/67792 - LICENSE.html",
+      "sha256": "742f22fb28a4bc708d1cd473cfd5e4cfd566fcd4e6fc8e00285a924001152375"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Reviewed exterior atlas credits Laurent HAYVEL, Christian THIROT/PATTEN and BARANGER. All source images omitted; original color finish used. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "antenne_droite",
+    "axeA",
+    "axeD",
+    "axeflapsD",
+    "axeflapsG",
+    "axeG",
+    "bol",
+    "bouchon_reservoir",
+    "bout1",
+    "bout2",
+    "cacheA",
+    "cacheD",
+    "cacheG",
+    "ceintures",
+    "commandeflapsD",
+    "commandeflapsG",
+    "direction",
+    "echappe",
+    "ecrous-canopy",
+    "ecrous-canopy.001",
+    "ecrous_vis",
+    "fuselage",
+    "helice",
+    "interieur",
+    "inttour",
+    "intverriere",
+    "intverriere2",
+    "lampe",
+    "lampe_aile",
+    "lampeD",
+    "lampeG",
+    "longeronint",
+    "planchet",
+    "poignee-canopy",
+    "poignees_bas",
+    "poignees_haut",
+    "poingee-longeron",
+    "portefusibles",
+    "profondeur",
+    "protege",
+    "roueA",
+    "roueD",
+    "roueG",
+    "sieges",
+    "sonde_pitot",
+    "sono",
+    "strobe",
+    "strobetrs",
+    "toitverriere",
+    "toitverriereint",
+    "toitverriereint2",
+    "tourverriere",
+    "trimprof",
+    "tringleaileronD",
+    "tringleaileronG",
+    "tringleD",
+    "tringleG",
+    "troucacheA",
+    "troucacheD",
+    "troucacheG",
+    "trous",
+    "verriere",
+    "verriereAR",
+    "vis-bol",
+    "vis_profondeur",
+    "vis_sabotAB",
+    "vis_sabotAH",
+    "vis_sabotD",
+    "vis_sabotG",
+    "voletD",
+    "voletG"
+  ],
+  "omitted_geometry": [
+    {
+      "name": "acces_gauge",
+      "reason": "Instrument/access mesh omitted from exterior simulation selection.",
+      "geometry_finite": true
+    },
+    {
+      "name": "garmin",
+      "reason": "Detailed avionics excluded from the exterior/basic interior grant selection.",
+      "geometry_finite": true
+    }
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/downloads/ee8e753f6c8ab98af0a9/legacy_migration_d16c602a89b2acb9d64a/Textures/91b2d691d1bc7230df21.png",
+      "sha256": "91b2d691d1bc7230df21f4bb7244af0bfd21f28b15b372a9e45d3e83af7f0cb5",
+      "reason": "Original scalar PBR replaces this source image; review: Reviewed exterior atlas credits Laurent HAYVEL, Christian THIROT/PATTEN and BARANGER. All source images omitted; original color finish used."
+    },
+    {
+      "file": "Saved/AssetReview/downloads/ee8e753f6c8ab98af0a9/legacy_migration_d16c602a89b2acb9d64a/Textures/fa4bc08b1771419c5aaf.png",
+      "sha256": "fa4bc08b1771419c5aaf6ed03ca73ba3707bc677339c3c7b0175b30bed567a75",
+      "reason": "Original scalar PBR replaces this source image; review: Reviewed exterior atlas credits Laurent HAYVEL, Christian THIROT/PATTEN and BARANGER. All source images omitted; original color finish used."
+    },
+    {
+      "file": "Saved/AssetReview/downloads/ee8e753f6c8ab98af0a9/legacy_migration_d16c602a89b2acb9d64a/Textures/678629cab7e75ae04d19.png",
+      "sha256": "678629cab7e75ae04d19771246370c50012717f42928f8a148c05a99c7db62db",
+      "reason": "Original scalar PBR replaces this source image; review: Reviewed exterior atlas credits Laurent HAYVEL, Christian THIROT/PATTEN and BARANGER. All source images omitted; original color finish used."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

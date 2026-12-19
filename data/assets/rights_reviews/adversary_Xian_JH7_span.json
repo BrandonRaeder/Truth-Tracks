@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_Xian_JH7",
+  "source_mesh_grant": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+  "primary_reference": {
+    "url": "https://odin.t2com.army.mil/WEG/Asset/JH-7_%28Flounder%29_Chinese_Fighter%3A%3ABomber",
+    "evidence": {
+      "file": "Saved/AssetReview/adversary_evidence/jh7_odin_observed_fields.json",
+      "sha256": "dcf40edf0fdfe7955bec9c2a1fa1caa436c79973280cd75fba94b0cd7151e9a4"
+    }
+  },
+  "accepted_dimension": "wing_span_only",
+  "target_span_m": 12.8,
+  "source_derived_dimensions_flu_m": [
+    19.904369704045543,
+    12.8,
+    5.6034507386957735
+  ],
+  "uniform_scale_m_per_source_unit": 0.09985544151285504,
+  "overall_length_verified": false,
+  "ground_height_verified": false,
+  "exact_variant_verified": false,
+  "reference_definition": "Selected Army span12.80m. Reference total length21.00m differs from shorter source envelope; no longitudinal stretch or exact A/E subtype/probe definition acceptance.",
+  "scope": "Physically scaled distant-view family proxy. Source proportions retained unchanged; no manufacturer CAD,exact variant,pressure-probe length or close-up realism acceptance.",
+  "limitations": [
+    "Metric wingspan is verified against the selected primary reference; overall length and gear-up height remain approximations.",
+    "Mass,inertias,aerodynamics,engine response and bounded controller are explicit scenario priors,not measured type data.",
+    "Specific uploader CC0 declaration is retained with the original source receipt; no source raster,script,interior or exact serial claim."
+  ]
+}

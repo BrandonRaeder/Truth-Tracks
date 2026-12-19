@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Campini",
+  "title": "Campini Camproni N1 (distant approximation)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/historical_review/Campini/review.blend",
+    "sha256": "873787ea51e3b06d096aab6701cac0cad8c7091484b939b9c77fc3337c7f1888"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/4bf091db88f0f0f9c15d/extracted/Campini-Caproni-N1/ccn1.blend",
+    "archive_entry": "Campini-Caproni-N1/ccn1.blend",
+    "bytes": 3790076,
+    "sha256": "24c2e67cd19c50c7fb3a369cc24ae5cf47a37bd45eb7005fd62e32edecd627fa"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "http://www.blendswap.com/blends/view/66760",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/4bf091db88f0f0f9c15d/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "d1a9f6ca48e812700fb6df4206b02f0bb8668d2fb741a7b7e2b7dac144aa766b"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/4bf091db88f0f0f9c15d/extracted/Campini-Caproni-N1/Read-Me.txt",
+        "sha256": "e04efbf2f848a82a797f6e317e56cf18f079b6272b4ec5a959d6270ab10772d5"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_campini.json",
+        "sha256": "cc0e435b8d1b69243f9f5bf0c9424a8cc453fcd6f022e84f1049e784f6ef036c"
+      }
+    ],
+    "notice": "Select the independently supplied, asset-specific CC0 declaration in this exact archive. The same named creator supplied a separate GPL Read-Me, preserved as provenance. CC0 is the selected alternative grant for exterior geometry; no blanket relicensing, GPL code, FDM, source scripts, publisher bitmap or detailed instrument selection. No independent upstream title warranty.",
+    "third_party_rights_pending": false,
+    "conflicting_terms": false
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 15.85
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Rounded15.85m SI-like source span for a Campini-family appearance approximation; exact manufacturer dimensions unverified. Internal compressor fan static."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "anneau",
+        "axeA",
+        "axeD",
+        "axeG",
+        "canopy1",
+        "canopy2",
+        "direction",
+        "fleche",
+        "fuselage",
+        "helice",
+        "intcanopy1",
+        "intcanopy2",
+        "interieur",
+        "inttour",
+        "intverriere1",
+        "intverriere2",
+        "intvitres",
+        "planchet",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "portroulette",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "trous",
+        "tuyere",
+        "verriere1",
+        "verriere2",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    }
+  ],
+  "materials": {
+    "Historical_Campini_aileronD_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_aileronG_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_ailes_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_ailes2_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_anneau_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_axeA_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_axeD_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_axeG_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_canopy1_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_canopy2_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_direction_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_fleche_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_fuselage_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_helice_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_intcanopy1_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_intcanopy2_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_interieur_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_inttour_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_intverriere1_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_Campini_intverriere2_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_Campini_intvitres_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_Campini_planchet_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_porteD1_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_porteD2_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_porteG1_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_porteG2_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_portroulette_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_profondeur_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_roueA_0": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_roueD_0": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_roueG_0": {
+      "base_color": [
+        0.025,
+        0.028,
+        0.03
+      ],
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_trous_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_trous_1": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_tuyere_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_verriere1_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_Campini_verriere2_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_Campini_vitres_0": {
+      "base_color": [
+        0.1,
+        0.17,
+        0.2
+      ],
+      "metallic": 0.05,
+      "roughness": 0.08,
+      "opacity": 0.25,
+      "alpha_mode": "blend"
+    },
+    "Historical_Campini_voletD1_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_voletD2_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_voletG1_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Historical_Campini_voletG2_0": {
+      "base_color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed source landing gear/controls and selected exterior. Important rotors animate; small moving parts remain static.",
+  "changes": [
+    "Uniform size normalization and explicit exterior selection; source indexed shape preserved unless a separately recorded rigid pose is applied.",
+    "Original unbranded scalar finish; publisher images/scripts and detailed instrument/font layers omitted. Explicit Unreal sidedness/winding preparation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_or_class_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "calibrated_dimensions": false,
+    "approximate_scale_basis": "Rounded15.85m SI-like source span for a Campini-family appearance approximation; exact manufacturer dimensions unverified. Internal compressor fan static.",
+    "default_scene_allowed": false,
+    "limitations": [
+      "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+      "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+      "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+      "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+      "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+    ]
+  }
+}

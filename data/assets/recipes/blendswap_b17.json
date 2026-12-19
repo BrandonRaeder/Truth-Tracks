@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_B17",
+  "title": "Boeing B 17 \"Flying Fortress\" (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/legacy_migration_a9b7af7b0084209c3322/derived.blend",
+    "sha256": "82a086b3cc294ab05214797811066036c48979aa622527553356edccf0f903c7"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/extracted/B-17/b17.blend",
+    "bytes": 62839232,
+    "archive_entry": "B-17/b17.blend",
+    "sha256": "a9b7af7b0084209c3322ba271a3186d1722752d938a4bbb75e9b555ee399ca0e"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69039",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/extracted/B-17/Read-Me.txt",
+        "sha256": "18b44210bd4a295c4f041d21d37cd6a1eae72a6d4fe9074efca78908bfb64ab2"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "64a0b577fb02ba0f7901e37f78172cb1fc200d5b7858159f07f6bbbabe43eb93"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_b17.json",
+        "sha256": "ebc8ad7bb0a9d780692f471ef6105c7cfd2832991910b96d5bc3c246bf3da2a1"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 31.623,
+      "length": 22.7838
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history/pdf/Boeing_Products.pdf ; Uniform span scale and independent length check. Source subtype not established; family-level label retained. Reference is generic Boeing history; no claim of F/G subtype or ground-height acceptance. Level-fuselage source height includes deployed gear."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "ailetteDE",
+        "ailetteDI",
+        "ailetteGE",
+        "ailetteGI",
+        "antenne",
+        "axeD",
+        "axeD2",
+        "axeD3",
+        "axeG",
+        "axeG2",
+        "axeG3",
+        "bendix1",
+        "bendix2",
+        "blindage",
+        "cables",
+        "direction",
+        "echappes",
+        "fuselage",
+        "guns",
+        "guns.001",
+        "guns.002",
+        "guns.003",
+        "guns.004",
+        "guns.005",
+        "guns.006",
+        "guns.007",
+        "guns.008",
+        "guns.009",
+        "guns.010",
+        "guns.011",
+        "moteurDE",
+        "moteurDI",
+        "moteurGE",
+        "moteurGI",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "tourelle1",
+        "tourelle2",
+        "trous",
+        "verretourelle1",
+        "verretourelle2",
+        "verriere",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "PropellerDE",
+      "motion": "rotor",
+      "objects": [
+        "heliceDE",
+        "bolDE"
+      ],
+      "pivot_source": [
+        -7.838627576828003,
+        6.504999876022339,
+        -0.18405050598084927
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+    },
+    {
+      "role": "PropellerDI",
+      "motion": "rotor",
+      "objects": [
+        "heliceDI",
+        "bolDI"
+      ],
+      "pivot_source": [
+        -8.419923782348633,
+        3.0209994316101074,
+        -0.5850505083799362
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+    },
+    {
+      "role": "PropellerGE",
+      "motion": "rotor",
+      "objects": [
+        "heliceGE",
+        "bolGE"
+      ],
+      "pivot_source": [
+        -7.838627576828003,
+        -6.504999876022339,
+        -0.18405050598084927
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+    },
+    {
+      "role": "PropellerGI",
+      "motion": "rotor",
+      "objects": [
+        "heliceGI",
+        "bolGI"
+      ],
+      "pivot_source": [
+        -8.419923782348633,
+        -3.0209994316101074,
+        -0.5850505083799362
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        0.42,
+        0.45,
+        0.36
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_22": {
+      "base_color": [
+        0.42,
+        0.45,
+        0.36
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_24": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "echappes": "TT_Original_DarkMetal",
+    "guns": "TT_Original_DarkMetal",
+    "heliceDE": "TT_Original_DarkMetal",
+    "heliceDI": "TT_Original_DarkMetal",
+    "heliceGE": "TT_Original_DarkMetal",
+    "heliceGI": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Original source pose before explicit static airborne authoring; no gear animation or ground-operation acceptance.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

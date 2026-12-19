@@ -1,0 +1,42 @@
+{
+  "id": "me262_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 10.591799854622822,
+  "wing_span_m": 12.4968,
+  "wing_area_m2": 21.7,
+  "mass_kg": 6400,
+  "inertia_kg_m2": [
+    19989.76131072,
+    21539.7550387945,
+    39453.04053203877
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.05528689951077333,
+  "nominal_speed_mps": 160,
+  "accepted_speed_range_mps": [
+    130,
+    190
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Messerschmidt Me 262-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/messerschmitt-me-262a-schwalbe/ ; museum41ft span,34ft9in length,11ft4in height. https://www.csobeech.com/files/ME-262_DesignAnalysis.pdf ; contemporary Aviation Oct/Nov1945 analysis and three-view inspected. ExplicitXYZ mesh proportion correction, detailed sections provisional.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 17615,
+  "density_lapse_exponent": 0.8
+}

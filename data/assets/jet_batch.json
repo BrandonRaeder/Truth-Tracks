@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_AlphaJet",
+      "title": "Dassault-Dornier Alphajet",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10
+      ],
+      "exclude": [],
+      "forward_axis": "-X",
+      "dimensions": {
+        "width": 9.1,
+        "length": 12.0,
+        "height": 4.2
+      },
+      "reference": "https://www.dassault-aviation.com/fr/defense/soutien-militaire/avions-soutenus/alpha-jet/"
+    },
+    {
+      "id": "BlendSwap_Ar234",
+      "title": "Arado AR 234",
+      "layers": [
+        0,
+        1
+      ],
+      "exclude": [],
+      "forward_axis": "-X",
+      "dimensions": {
+        "width": 14.4
+      },
+      "reference": "https://airandspace.si.edu/collection-objects/arado-ar-234-b-2-blitz-lightning/nasm_A19600312000"
+    },
+    {
+      "id": "BlendSwap_Mirage2000",
+      "title": "Mirage 2000 5",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12
+      ],
+      "exclude": [
+        "tmp0",
+        "tmp1"
+      ],
+      "forward_axis": "-X",
+      "dimensions": {
+        "width": 9.1,
+        "length": 14.3,
+        "height": 5.2
+      },
+      "reference": "https://www.dassault-aviation.com/en/group/about-us/civil-and-military-aircraft/"
+    },
+    {
+      "id": "BlendSwap_Me262",
+      "title": "Messerschmidt Me 262",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10,
+        14
+      ],
+      "exclude": [],
+      "forward_axis": "-X",
+      "dimensions": {
+        "width": 12.4968,
+        "length": 10.5918
+      },
+      "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/messerschmitt-me-262a-schwalbe/",
+      "hold_reason": "Fuselage is along source X, but measured span/length proportions disagree substantially with museum references; requires geometry/configuration investigation."
+    },
+    {
+      "id": "BlendSwap_Falcon50",
+      "title": "Dassault Falcon 50",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10
+      ],
+      "exclude": [
+        "winglets"
+      ],
+      "forward_axis": "-X",
+      "dimensions": {
+        "width": 18.86,
+        "length": 18.52,
+        "height": 6.98
+      },
+      "reference": "https://www.dassault-aviation.com/en/passion/aircraft/civil-dassault-aircraft/falcon-50/"
+    }
+  ]
+}

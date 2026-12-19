@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "asset": "Boeing B 17 \"Flying Fortress\"",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/source.zip",
+    "sha256": "f712acf92d59679f0e5bb063b0822de023d097af22da98689c8707b70d916af0",
+    "bytes": 23129451
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/extracted/B-17/b17.blend",
+    "bytes": 62839232,
+    "archive_entry": "B-17/b17.blend",
+    "sha256": "a9b7af7b0084209c3322ba271a3186d1722752d938a4bbb75e9b555ee399ca0e"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69039",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/extracted/B-17/Read-Me.txt",
+      "sha256": "18b44210bd4a295c4f041d21d37cd6a1eae72a6d4fe9074efca78908bfb64ab2"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "64a0b577fb02ba0f7901e37f78172cb1fc200d5b7858159f07f6bbbabe43eb93"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Only separately CC0-granted author exterior geometry selected. Brett Harrison 2009 credit visible in source exterior texture; texture omitted. All source images and detailed instruments omitted."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "ailetteDE",
+    "ailetteDI",
+    "ailetteGE",
+    "ailetteGI",
+    "antenne",
+    "axeD",
+    "axeD2",
+    "axeD3",
+    "axeG",
+    "axeG2",
+    "axeG3",
+    "bendix1",
+    "bendix2",
+    "blindage",
+    "bolDE",
+    "bolDI",
+    "bolGE",
+    "bolGI",
+    "cables",
+    "direction",
+    "echappes",
+    "fuselage",
+    "guns",
+    "guns.001",
+    "guns.002",
+    "guns.003",
+    "guns.004",
+    "guns.005",
+    "guns.006",
+    "guns.007",
+    "guns.008",
+    "guns.009",
+    "guns.010",
+    "guns.011",
+    "heliceDE",
+    "heliceDI",
+    "heliceGE",
+    "heliceGI",
+    "moteurDE",
+    "moteurDI",
+    "moteurGE",
+    "moteurGI",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "tourelle1",
+    "tourelle2",
+    "trous",
+    "verretourelle1",
+    "verretourelle2",
+    "verriere",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/legacy_migration_a9b7af7b0084209c3322/Textures/944dd9826d584c12c075.png",
+      "sha256": "944dd9826d584c12c075e778b4f2e0fa45db0bcb8e4a03c5d9fcd00bd7473759",
+      "reason": "Original scalar PBR replaces this source image; review: Brett Harrison 2009 credit visible in source exterior texture; texture omitted."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/f712acf92d59679f0e5b/legacy_migration_a9b7af7b0084209c3322/Textures/bcaac66b5e0bf6a18649.png",
+      "sha256": "bcaac66b5e0bf6a186497586ad196e2838070f7385769b960bcaf41dc517bdf2",
+      "reason": "Original scalar PBR replaces this source image; review: Brett Harrison 2009 credit visible in source exterior texture; texture omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

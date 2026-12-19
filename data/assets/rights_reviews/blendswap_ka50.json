@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "asset": "Kamov Ka 50 \"Black Shark\"",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/source.zip",
+    "sha256": "aad4fa9826a3cc61eeea7002c2d320574edf0d229f9bd325176d96579feee10c",
+    "bytes": 5371110
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/extracted/Ka-50/ka50.blend",
+    "bytes": 13213528,
+    "archive_entry": "Ka-50/ka50.blend",
+    "sha256": "da53095c5c4a0c13e63d78b1e445299cc5f236a9d005cdaad3751df3504ca3a0"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/67677",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "f2272c99b76f6d9b058117ffb6b29e123596fb6b91b57983f662eea8f6e38d6b"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/extracted/Ka-50/Read-Me.txt",
+      "sha256": "eb3954934d97207eb0a9d7b160673b2eb8c2c58705b76702fda79d26a12936f7"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected meshes and exterior paint identify BARANGER Emmanuel, matching independent archive grant. Instrument layer3 and weapon payload layers4/5 omitted; all other images replaced with original scalar finishes."
+  ],
+  "selected_objects": [
+    "ailes",
+    "ailes2",
+    "ailettes",
+    "antenne",
+    "attache.003",
+    "attache.004",
+    "attache.005",
+    "attache2.003",
+    "attache2.004",
+    "attache2.005",
+    "attache3.003",
+    "attache3.004",
+    "attache3.005",
+    "attache4.003",
+    "attache4.004",
+    "attache4.005",
+    "attachemoteurs",
+    "attaches",
+    "axeAB",
+    "axeAH",
+    "axeD1",
+    "axeD2",
+    "axeD3",
+    "axeD4",
+    "axeG1",
+    "axeG2",
+    "axeG3",
+    "axeG4",
+    "blade1.003",
+    "blade1.004",
+    "blade1.005",
+    "blade2.003",
+    "blade2.004",
+    "blade2.005",
+    "blade3.003",
+    "blade3.004",
+    "blade3.005",
+    "blade4",
+    "blade4.003",
+    "blade4.004",
+    "blade4.005",
+    "bossages",
+    "boutsailes",
+    "derive",
+    "direction",
+    "echappes",
+    "entreemoteurs",
+    "fuselage",
+    "fuselage.003",
+    "interieur",
+    "intvitres",
+    "lampeD",
+    "lampeG",
+    "lampetoit",
+    "mitrailleurse",
+    "partrotorB3",
+    "partrotorB4",
+    "partrotorH1",
+    "partrotorH2",
+    "porteAD",
+    "porteAG",
+    "porteD",
+    "porteG",
+    "portemissiles",
+    "profondeurD",
+    "profondeurG",
+    "roueA",
+    "roueD",
+    "roueG",
+    "supports",
+    "trimdir",
+    "trous",
+    "vertical",
+    "vitreavant",
+    "vitres"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/legacy_migration_da53095c5c4a0c13e63d/Textures/e0945f6ad5d54d45c91d.png",
+      "sha256": "e0945f6ad5d54d45c91d26d544180077cc553eee9cf61c56cde82836c8f2355a"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/aad4fa9826a3cc61eeea/legacy_migration_da53095c5c4a0c13e63d/Textures/4cdf130d69999d9dfeed.png",
+      "sha256": "4cdf130d69999d9dfeedd62dc87e004c9e404aa014d4c858d04820458be24bdc",
+      "reason": "Original scalar PBR replaces this source image; review: Kamov KA 50 : 2009 BARANGER Emmanuel visibly printed on texture.png."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

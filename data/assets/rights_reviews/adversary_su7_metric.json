@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_su7",
+  "source_mesh_grant": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+  "primary_reference": {
+    "url": "https://muzeumlotnictwa.pl/eksponaty/suchoj-su-7bm/",
+    "evidence": {
+      "file": "Saved/AssetReview/adversary_evidence/su7bm_polish.html",
+      "sha256": "a3fba3891af8950a64043ea4c13fa952349576698791995e66cbd93ff37b1a03"
+    }
+  },
+  "target_span_m": 9.3,
+  "target_length_m": 16.6,
+  "reference_objects": [
+    "su7"
+  ],
+  "reference_definition": "Polish Aviation Museum Su-7BM: span9.30m,length16.6m explicitly without the air-pressure probe. Source family proxy uses this non-probe body envelope; exact BM/BKL serial/configuration not identified.",
+  "authoring": {
+    "file": "reports/adversary_su7_metric_authoring.json",
+    "sha256": "014cbb4fcff5907d5cf05c8b283afa9e18067c880c89fbc6691872ae5811a8f6"
+  },
+  "limitations": [
+    "Family/reference-envelope approximation,not a certified manufacturer digital twin or exact source serial identification.",
+    "Ground height,CG,mass properties,engine/aero behavior and cockpit detail remain unmeasured. Source proxy geometry is low polygon.",
+    "Forward source fit is recorded separately from the uniform SI scale. Public reference values can differ by variant/probe/gear definition."
+  ]
+}

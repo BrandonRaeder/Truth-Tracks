@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_W34",
+  "title": "Junkers W34 (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/derived.blend",
+    "sha256": "26635fc8bc16fdbe227cfa3f23a79f0073a396812b2c308cdb75ec09d9a0ed91"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/extracted/Junkers-W34/w34.blend",
+    "bytes": 21841420,
+    "archive_entry": "Junkers-W34/w34.blend",
+    "sha256": "49f4b440de09f9deac7021560fce8a3d4c0a20acd5111c6b1ebdcf10580574ca"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/68261",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "7a85bb47875b4034823ec6ffeed6ed94e5254e4bc9df98c41bd4225eaaef8556"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/extracted/Junkers-W34/Read-Me.txt",
+        "sha256": "163aa7cb2a0be84343cef2926094cb51115036083cbcbb878a73ec713b94e867"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_w34.json",
+        "sha256": "c813a0eea515b2ba5c7779878f12c644eb62f124f83548b6f1aff00472c5bbef"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 18.35,
+      "length": 10.5
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://hugo.junkers.de/blog/flugzeuge/junkers-w-34/ ; Junkers heritage family span18.35m,length10.50m. Source late-family equipment is unverified; heritage notes spans17.75..18.48m across variants. Published3.18m height is not accepted for this source antenna/gear configuration. Floats overhang the airframe nose; length validation uses explicitly selected airframe parts and full runtime bounds include the floats."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "antenne",
+        "antennetail",
+        "attachepot",
+        "axeA",
+        "axeDB",
+        "axeDH",
+        "axeDI",
+        "axeGB",
+        "axeGH",
+        "axeGI",
+        "bloc.001",
+        "cables",
+        "direction",
+        "interieur",
+        "intporte",
+        "inttour",
+        "inttourporte",
+        "inttourvitre",
+        "inttourvitreporte",
+        "intvitreporte",
+        "intvitres",
+        "planchet",
+        "poignees",
+        "porte",
+        "pot",
+        "prises",
+        "profondeur",
+        "radioDirection",
+        "roueA",
+        "roueG",
+        "roueD",
+        "seat1",
+        "seat1.001",
+        "seat2",
+        "seat2.001",
+        "structure",
+        "supportyoke",
+        "supportyoke.001",
+        "tourvitre",
+        "tourvitre.002",
+        "tourvitreporte",
+        "trous",
+        "vitreporte",
+        "vitres",
+        "fuselage",
+        "yoke",
+        "yoke.001"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -5.073685646057129,
+        0.0,
+        0.2740364819765091
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner radial centre and blade axial midpoint; visual RPM is an uncoupled scenario prior. Pusher geometry retained for Starship."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/76aff252f7d54cdf8555.png",
+        "sha256": "76aff252f7d54cdf8555e113cec727087d9dcc8f53cec3d43727a3689415e4a6"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_1": {
+      "base_color": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/746c3af1d32539271917/legacy_migration_49f4b440de09f9deac70/Textures/76aff252f7d54cdf8555.png",
+        "sha256": "76aff252f7d54cdf8555e113cec727087d9dcc8f53cec3d43727a3689415e4a6"
+      },
+      "uv_layer": "texture.png",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_2": {
+      "base_color": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_11": {
+      "base_color": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_12": {
+      "base_color": [
+        0.699999988079071,
+        0.699999988079071,
+        0.800000011920929
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_15": {
+      "base_color": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_16": {
+      "base_color": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "roueA": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal",
+    "bloc.001": "TT_Original_DarkMetal",
+    "pot": "TT_Original_DarkMetal",
+    "helice": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed source landing gear and independent propeller; exact equipment and height remain unverified.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Original dark metallic radial-engine block, exhaust and propeller finish replaces unused engine-photo materials."
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "F16",
+      "title": "F16 jet fighter",
+      "passed": true,
+      "source": {
+        "file": "Saved/AssetReview/downloads/01fd1d8c6d33461a85ba/legacy_migration_de449bfd3c892d09eb3f/derived.blend",
+        "sha256": "8705d1274d4e1316fa49db8cf5b0f97d52d9ebec487fe27f07d95fe42907bac3"
+      },
+      "original_source": {
+        "file": "Saved/AssetReview/downloads/01fd1d8c6d33461a85ba/extracted/F16BlendSwap.blend",
+        "archive_entry": "F16BlendSwap.blend",
+        "bytes": 673856,
+        "sha256": "de449bfd3c892d09eb3f6af1a369797e2bd248548f7ec79c535d2738c900605b"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/f16_astir_flight/F16/geometry.blend",
+        "sha256": "ce73dec0e01f9c57ebf952adbd16619aa37d1cd29dd2848fbfb46334013b5417"
+      },
+      "objects": [
+        "Body",
+        "Cocpit",
+        "Empennage",
+        "InsideFlaps",
+        "LeadingEdges",
+        "MissilesLunchPad",
+        "OutsideFlaps",
+        "Steer"
+      ],
+      "forward_axis": "+X",
+      "target_dimensions_m": {
+        "width": 9.9568,
+        "length": 15.0622
+      },
+      "materials": {
+        "TT_F16_Body": {
+          "base_color": [
+            0.18,
+            0.22,
+            0.26
+          ],
+          "metallic": 0.25,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_F16_Glass": {
+          "base_color": [
+            0.055,
+            0.095,
+            0.13
+          ],
+          "metallic": 0.0,
+          "roughness": 0.07,
+          "opacity": 0.23,
+          "alpha_mode": "blend"
+        },
+        "TT_F16_Radome": {
+          "base_color": [
+            0.105,
+            0.12,
+            0.14
+          ],
+          "metallic": 0.0,
+          "roughness": 0.48,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_F16_Nozzle": {
+          "base_color": [
+            0.045,
+            0.05,
+            0.06
+          ],
+          "metallic": 0.75,
+          "roughness": 0.36,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      },
+      "changes": {
+        "source_dimensions": [
+          9.261173725128174,
+          5.534387111663818,
+          2.799220323562622
+        ],
+        "x_correction": 0.9040076979791791,
+        "basis": "Explicit authoring correction along source forward axis before final uniform SI normalization; preserves lateral/vertical source geometry. This is a reviewed approximate shape repair, not CAD reconstruction.",
+        "omissions": [
+          "Intermediate FuselageCrossSection16/20 source references and publisher scripts excluded."
+        ]
+      },
+      "source_files_modified": false,
+      "runtime_admitted": false
+    },
+    {
+      "id": "Astir",
+      "title": "Grob G 102 Astir",
+      "passed": true,
+      "source": {
+        "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/legacy_migration_bec53dcbc96668cfd0aa/derived.blend",
+        "sha256": "6b5d97c3bd00102745dd8ca20e7b5c8fe6e62d514026009ee9ae354f45b20d0d"
+      },
+      "original_source": {
+        "file": "Saved/AssetReview/downloads/d7cc554296a68b466c8a/extracted/Grob-Astir/astir.blend",
+        "archive_entry": "Grob-Astir/astir.blend",
+        "bytes": 2407032,
+        "sha256": "bec53dcbc96668cfd0aa34b34ff39aefa0649dee2b673685fdc6172d7b423fde"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/f16_astir_flight/Astir/geometry.blend",
+        "sha256": "81127dbd92c21fdff6060c3e85497f8d93693cd1db3a17b5ea80b8ad9ab3b532"
+      },
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes2",
+        "ailesL0",
+        "ailesL1",
+        "ailesL2",
+        "ailesR0",
+        "ailesR1",
+        "ailesR2",
+        "cache",
+        "direction",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "inttourverriere",
+        "intverriere",
+        "porteD",
+        "porteG",
+        "profondeur",
+        "roueA",
+        "roueC",
+        "seat",
+        "sides",
+        "spoilerD",
+        "spoilerG",
+        "tourverriere",
+        "trous",
+        "trousaileronD",
+        "trousaileronG",
+        "trousspoilerD",
+        "trousspoilerG",
+        "vitres"
+      ],
+      "forward_axis": "-X",
+      "target_dimensions_m": {
+        "width": 15.0,
+        "length": 6.47
+      },
+      "materials": {},
+      "changes": {
+        "source_dimensions": [
+          6.732575178146362,
+          14.808978080749512,
+          1.2386360168457031
+        ],
+        "x_correction": 0.9487611663905126,
+        "basis": "Explicit authoring correction along source forward axis before final uniform SI normalization; preserves lateral/vertical source geometry. This is a reviewed approximate shape repair, not CAD reconstruction.",
+        "omissions": [
+          "Detailed instrument layers and publisher scripts excluded."
+        ]
+      },
+      "source_files_modified": false,
+      "runtime_admitted": false
+    }
+  ],
+  "scope": "Source selection and explicit forward-axis proportion cleanup; no native or dynamics admission."
+}

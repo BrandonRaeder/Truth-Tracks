@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_P38",
+  "title": "lockheed p-38 lightning (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_P38/cruise.blend",
+    "sha256": "4268ff94aa9dea8454b44a92b686a3e47228a5a3a4d46bcade1d3f40f57ba3e0"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/extracted/Lockheed-P38/p38.blend",
+    "bytes": 7338076,
+    "archive_entry": "Lockheed-P38/p38.blend",
+    "sha256": "ecc05148b03c4d6bdc0d974853410a97d45a7f5e1b58d92a8a32d321c2a59702"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/66741",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "d105759c8239cda592b7c476e8f2f0f79ccadb4830293b8c33644ee74de31b7d"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/extracted/Lockheed-P38/Read-Me.txt",
+        "sha256": "bf40288e564d9ca97260aa12a30da2f1f2eaef7c89ad6f83cad6c382caaeda9c"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_p38.json",
+        "sha256": "3ec8bddc5b558e8b9f823a9b0f28361720954734dd11aafe297e9875f64f48e8"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 15.8496,
+      "length": 11.531600000000001
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196280/lockheed-p-38l-lightning/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions. Reference is museum P-38L painted as J; source subtype not independently established.; ground-reference height validated on original source pose, then removed from gear-up envelope targets"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "air",
+        "bouchons",
+        "canope",
+        "directionD",
+        "directionG",
+        "fenetreD",
+        "fenetreG",
+        "fuselage",
+        "guns",
+        "moteurs",
+        "porteairDD",
+        "porteairDG",
+        "porteairGD",
+        "porteairGG",
+        "prises",
+        "profondeur",
+        "trous",
+        "turbos",
+        "vitrecanope",
+        "vitrefenD",
+        "vitrefenG",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2",
+        "TT_ClosedGearBay_4",
+        "TT_ClosedGearBay_5",
+        "TT_ClosedGearBay_6"
+      ]
+    },
+    {
+      "role": "RotorLeft",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -4.188728094100952,
+        -2.404047966003418,
+        0.12918049842119217
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "RotorRight",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -4.188728094100952,
+        2.4040520191192627,
+        0.12918049842119217
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/legacy_migration_ecc05148b03c4d6bdc0d/Textures/6e3d9f9f184bebc04478.png",
+        "sha256": "6e3d9f9f184bebc0447870a398fc212148f4d9f81969b6818ced146cfdd89c34"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_19": {
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.39,
+        0.42,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "air": "TT_Original_DarkMetal",
+    "guns": "TT_Original_DarkMetal",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Authored static gear-up aircraft. Reviewed source bay rims closed with original panels. No measured retraction linkage or animation; no takeoff/landing.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/54cc2e7b6747dd8059ff/legacy_migration_ecc05148b03c4d6bdc0d/derived.blend",
+      "sha256": "07d624b3da58544477dc5db119a16755b6eb01b00585d98f5da84fee2b37c578"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.0037904273621767,
+      "bounds_flu_m": [
+        [
+          -5.781167775396541,
+          -7.9248,
+          -1.9558746163936855
+        ],
+        [
+          5.781167775396542,
+          7.9248,
+          1.9558746163936855
+        ]
+      ],
+      "dimensions_flu_m": [
+        11.562335550793083,
+        15.8496,
+        3.911749232787371
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.0026653327199244194,
+        "height": 3.815134148958682e-05
+      },
+      "dimension_basis": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196280/lockheed-p-38l-lightning/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions. Reference is museum P-38L painted as J; source subtype not independently established.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/large_propeller_bays.json",
+      "sha256": "061afcf24c174587d32c3fba39aef3130b632b23147f7b0eeb9386f0570c6104"
+    },
+    "removed_objects": [
+      "axeAB",
+      "axeAH",
+      "axeDB",
+      "axeDH",
+      "axeGB",
+      "axeGH",
+      "roueA",
+      "roueD",
+      "roueG",
+      "porteA",
+      "porteDE",
+      "porteDI",
+      "porteGE",
+      "porteGI"
+    ],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_4",
+        "source_group": 4,
+        "vertices": 26,
+        "triangles": 24,
+        "bounds": [
+          [
+            -4.268535137176514,
+            -0.19262999296188354,
+            -0.6530240774154663
+          ],
+          [
+            -2.004486083984375,
+            0.14226099848747253,
+            0.04662400484085083
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_5",
+        "source_group": 5,
+        "vertices": 30,
+        "triangles": 28,
+        "bounds": [
+          [
+            -1.7934290170669556,
+            -2.7774839401245117,
+            -0.5855089426040649
+          ],
+          [
+            0.9344749450683594,
+            -2.030611038208008,
+            0.47148799896240234
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_6",
+        "source_group": 6,
+        "vertices": 30,
+        "triangles": 28,
+        "bounds": [
+          [
+            -1.7934290170669556,
+            2.030611038208008,
+            -0.5855089426040649
+          ],
+          [
+            0.9344749450683594,
+            2.7774839401245117,
+            0.47148799896240234
+          ]
+        ]
+      }
+    ]
+  }
+}

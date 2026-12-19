@@ -1,0 +1,70 @@
+{
+  "classification": "primary_reference_facts_and_explicit_limits",
+  "sources": [
+    {
+      "id": "TBM930",
+      "url": "https://www.tbm.aero/news/card/DaherdeliversitsfirstTBM930ModelYear2017aircraftwithahostofnewfeatures/92",
+      "publisher": "Daher",
+      "observed": "Maker2017TBM930 specification read directly through web tool.",
+      "dimensions_m": {"width": 12.833, "length": 10.736, "height": 4.355},
+      "nominal_power_shp": 850,
+      "maximum_takeoff_mass_kg": 3354,
+      "limitation": "Exact model serial and detailed shape are unverified; uniform wing-span normalization is checked against the full published family envelope."
+    },
+    {
+      "id": "Caribou",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196056/de-havilland-c-7a-caribou/",
+      "publisher": "National Museum of the United States Air Force",
+      "observed": "Complete primary museum technical notes returned by indexed primary-source search; direct open returned403. No access restriction bypass.",
+      "dimensions_ft_in": {"width": [95,7], "length": [72,7], "height": [31,8]},
+      "dimensions_m": {"width": 29.1338, "length": 22.1234, "height": 9.652},
+      "combined_engine_hp": 2900,
+      "maximum_weight_lb": 28500,
+      "cruise_mph": 152,
+      "limitation": "C7A is the referenced DHC4 family; source exact serial unverified. Propeller diameter,RPM and blade handedness are not established by this reference."
+    },
+    {
+      "id": "F27",
+      "url": "https://www.jaermuseet.no/flyhistorisk/fokker-f-27-100-friendship/",
+      "publisher": "Flyhistorisk Museum Sola / Jaermuseet",
+      "observed": "Museum's own F27-100 exhibit specification read directly. Related current manufacturer TCDS search located,but direct PDF open failed.",
+      "dimensions_m": {"width": 29.0},
+      "limitation": "Museum model100 length23.6m must not be applied to the longer25.04source body. Span is the metric anchor only; source exact stretched variant,length/height and engine configuration remain unverified."
+    },
+    {
+      "id": "DH89",
+      "url": "https://heritage.baesystems.com/page/de-havilland-dh-89-dragon-rapide",
+      "publisher": "BAE Systems Heritage",
+      "observed": "Maker heritage specification read directly through web tool.",
+      "span_ft": 48,
+      "dimensions_m": {"width": 14.6304},
+      "combined_engine_hp": 400,
+      "cruise_mph": 132,
+      "limitation": "Height/length and ground-versus-level taildragger attitude are not established by this specification. Source reference pose,CG,ground handling and exact variant remain unverified; no vertical mesh compression inferred."
+    },
+    {
+      "id": "N262",
+      "url": "https://www.museeairespace.fr/aller-plus-haut/collections/nord-aviation-nord-262-e-fregate-72/",
+      "publisher": "Musee de l'Air et de l'Espace",
+      "observed": "Own Nord262E serial72 exhibit specification read directly through web tool.",
+      "dimensions_m": {"width": 21.9, "length": 19.28, "height": 6.27},
+      "wing_area_m2": 55,
+      "loaded_mass_kg": 10650,
+      "limitation": "E is the cited family reference. Source exact civil/naval configuration and engine/propeller calibration remain unverified."
+    },
+    {
+      "id": "DH91",
+      "url": "https://aviadejavu.ru/Site/Crafts/Craft26442.htm",
+      "publisher": "Flight,October and November1938; contemporary article transcription hosted by AviaDejavu",
+      "observed": "Explicit contemporary Flight article sections read independently from the page's later encyclopedia summary. Article specifies105ft span,71ft6in tail-up length and22ft3in height. Original facsimile not independently inspected; transcription/OCR uncertainty retained.",
+      "dimensions_ft_in": {"width": [105,0], "length": [71,6], "height": [22,3]},
+      "dimensions_m": {"width": 32.004, "length": 21.7932},
+      "listed_height_m": 6.7818,
+      "wing_area_sqft": 1078,
+      "combined_takeoff_hp": 2100,
+      "passenger_gross_weight_lb": 29500,
+      "limitation": "Source whole-aircraft frame carries an8.5degree ground display pitch. Flight preparation must neutralize the full assembly,keep shaft/pivot transforms consistent,and omit boarding stairs. Height/CG/exact serial and engine-RPM calibration remain unaccepted."
+    }
+  ],
+  "scope": "Metric reference evidence for explicit approximate models. Mass,drag,inertia,control derivatives,speed envelope,RPM/handedness and handling remain declared scenario priors rather than validated manufacturer simulation."
+}

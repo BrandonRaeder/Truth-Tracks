@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "asset": "Nieuport 11 \"B\u00e9b\u00e9\"",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/source.zip",
+    "sha256": "e2da656fc3a2e94f3c39e86bb5ccd81f067f46d29e3d1e83014470a7aeae7928",
+    "bytes": 3039744
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/extracted/Nieuport-11/nieuport11.blend",
+    "bytes": 7471228,
+    "archive_entry": "Nieuport-11/nieuport11.blend",
+    "sha256": "79fee26e1c9fa8f8c7ea9564024acd5ae9448eb7ddc7a0fd6fa423bccbb429b7"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69485",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "4e5b14a5161968ca2462688b9ea44a579734f3b1dfa0bb94e41ee766e23e6ada"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/extracted/Nieuport-11/Read-Me.txt",
+      "sha256": "48b0896d794aca824e7bd4104d65ece979a359cfc517f398d828b3ba7ffef019"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "The selected exterior image visibly identifies BARANGER Emmanuel, matching Helijah's CC0 archive notice and author Read-Me. All other source images omitted; no detailed instrument geometry."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes2",
+    "ailesB",
+    "ailesH",
+    "axe",
+    "baguette",
+    "cables",
+    "caches",
+    "capot",
+    "direction",
+    "fuselage",
+    "gun",
+    "helice",
+    "interieur",
+    "intvitres",
+    "montants",
+    "moteur",
+    "pieds",
+    "profondeur",
+    "roueD",
+    "roueG",
+    "structure",
+    "structure.001",
+    "tourvitres",
+    "trous",
+    "vitres"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/legacy_migration_79fee26e1c9fa8f8c7ea/Textures/97c9b15f1f2aa1731597.png",
+      "sha256": "97c9b15f1f2aa173159740e1907a7965c85b306ed7fef1b6ab07df7c935f1ea9"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/e2da656fc3a2e94f3c39/legacy_migration_79fee26e1c9fa8f8c7ea/Textures/a476cc0ae6558e850176.png",
+      "sha256": "a476cc0ae6558e850176bdc694218ea651ae5175d5155c37af9835966ae3f4b3",
+      "reason": "Original scalar PBR replaces this source image; review: Main exterior image visibly credits BARANGER Emmanuel 2011; engine/interior images omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

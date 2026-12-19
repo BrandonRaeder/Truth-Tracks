@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "id": "declared_ka50_coaxial",
+      "passed": true,
+      "expected_command_success": true,
+      "actual_command_success": true,
+      "log": "Saved/Logs/rotor_coaxial_controls/declared_ka50_coaxial.log"
+    },
+    {
+      "id": "separated_f27_default",
+      "passed": true,
+      "expected_command_success": true,
+      "actual_command_success": true,
+      "log": "Saved/Logs/rotor_coaxial_controls/separated_f27_default.log"
+    },
+    {
+      "id": "f27_false_coaxial_rejected",
+      "passed": true,
+      "expected_command_success": false,
+      "actual_command_success": false,
+      "log": "Saved/Logs/rotor_coaxial_controls/f27_false_coaxial_rejected.log"
+    }
+  ],
+  "scope": "Actual existing exported geometry: declared Ka50 coaxial assembly passes; separated F27 engines pass by default and fail an explicitly false coaxial declaration. No source mesh/runtime changes."
+}

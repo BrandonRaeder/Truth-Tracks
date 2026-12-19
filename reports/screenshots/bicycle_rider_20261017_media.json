@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "video": {
+    "file": "reports/screenshots/bicycle_rider_20261017.mp4",
+    "sha256": "6a2c5537a13e3046127b805da98eeb219ca2d062feaf4c2e8529e7808d6eb170",
+    "bytes": 353580
+  },
+  "stream": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "avg_frame_rate": "24/1",
+    "duration": "4.000000",
+    "nb_frames": "96"
+  },
+  "render": {
+    "file": "reports/bicycle_20261017T235005.json",
+    "sha256": "d68857f61d290f946c4475c93dd8c087394168aba76271111a6fab8afe3f5189",
+    "bytes": 3120
+  },
+  "independent_check": {
+    "file": "reports/bicycle_20261017T235005_independent.json",
+    "sha256": "5dc2cb5efa00bd7476e71f66938cd03e5d7f0544ad267315b27dcd7b340b7396",
+    "bytes": 19957
+  },
+  "native_build": {
+    "file": "reports/ground_humans_build_20261017T234756.json",
+    "sha256": "cc306c8a3b1da2659b7eebbb5476750e8e670ba9e9719292b7d0f434c3f031c9",
+    "bytes": 2426
+  },
+  "source_frames": {
+    "run": "Saved\\Runs\\20261017T235023_3BBC474B",
+    "count": 96,
+    "sequence_sha256": "a38bd8b392773a9900325164c6a2544a57b0a9e6a8e8486754a67b834eaaaf78"
+  },
+  "people": [
+    {
+      "id": "bicycle_rider_0",
+      "stature_m": 1.9,
+      "uniform_scale": 1.0857142857142856,
+      "palette": {
+        "hair": [
+          0.34,
+          0.27,
+          0.15
+        ],
+        "shirt": [
+          0.22,
+          0.12,
+          0.28
+        ],
+        "shoe": [
+          0.018,
+          0.02,
+          0.025
+        ],
+        "skin": [
+          0.68,
+          0.43,
+          0.29
+        ],
+        "trousers": [
+          0.08,
+          0.105,
+          0.15
+        ]
+      }
+    }
+  ],
+  "optics": {
+    "frame_rate_hz": 24,
+    "temporal_samples": 8,
+    "exposure_s": 0.020833333333333332
+  },
+  "visual_review": {
+    "sampled_frame_indices": [
+      0,
+      48,
+      95
+    ],
+    "observations": "Frames 0, 48 and 95 show a clothed rider seated and leaning at the grips, cycling away on a complete bicycle with changing leg phase. No gross detached parts were visible. Individual pedal contact is small at this distance; the checker measures bone/rig-offset surrogates, not GPU sole contact. Old bright fixture scenery is not accepted as photorealistic.",
+    "limits": "Sampled visual review; no calibrated biomechanics, reactive crowd avoidance, GPU sole/seat contact or general scene photorealism acceptance."
+  },
+  "credits": {
+    "human": "Mike_Freeman, P\u00e9ter J\u00f3zsa Jr. / PixelPete, CC0-1.0; source grant and original CC0 rig/garment additions recorded separately.",
+    "code": "Scoped original motion/integration MIT; Unreal Engine remains proprietary. Geographic and vehicle source grants, when present, remain separate."
+  },
+  "scope": "Actual Unreal RGB PNG sequence encoded to H.264 without retiming, interpolation, generated imagery or visual enhancement.",
+  "asset_credits": [
+    {
+      "receipt": {
+        "file": "data/assets/vehicles/WabiBicycleRuntimeV1_credits.json",
+        "sha256": "7bdcc8d3b52d03cc5051881a6bc7671aef2f66b0fb2fb44cb07e33e34da15b7a",
+        "bytes": 4754
+      },
+      "credit": {
+        "asset_id": "WabiBicycleRuntimeV1",
+        "title": "Wabi Lightning SE optional articulated bicycle",
+        "author": "semyonfilippov",
+        "source_url": "http://www.blendswap.com/blends/view/89932",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "changes": [
+          "Explicit source selection and evaluated source pose with scripts disabled; uniform SI dimensions and actual-ground-envelope origin.",
+          "Source scalar colors/direct UV image maps and material-face assignments retained except explicitly recorded offline body-finish substitutions; unsupported shader branches explicitly listed.",
+          "Partitioned all208 retained occurrences exactly once into six visual assemblies, preserving source-rest pose, active UVs, material faces and uniform SI geometry; no duplicate static wheel/pedal geometry.",
+          "Separate optional articulated bicycle admission candidate after strict six-part native review and exact actual-FBX source-rest surface/material/UV equivalence checks; no ordinary traffic or force-model admission."
+        ],
+        "notice": "Retain this asset-specific grant and attribution with derived asset packs. Embedded publisher scripts, studio backdrops and unrelated scene assets are excluded from the conversion selection.",
+        "evidence": [
+          {
+            "file": "data/assets/source_catalogs/ground_vehicles_20261017/notices/a43fe2ebd108c6c1ea1c/43e98be4a222a037_89932 - LICENSE.html.txt",
+            "sha256": "43e98be4a222a0371a0d43075640bb640d6e0f2efc89e56ca2d822e21707bf54"
+          },
+          {
+            "file": "data/assets/source_catalogs/ground_vehicles_20261017/metadata_records/asset_20657_249f6d6a0bb7f713.json",
+            "sha256": "249f6d6a0bb7f713e3472b86b75dedc464e660fc17731df2a53f7224c22f1621"
+          },
+          {
+            "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/wabi_assembly/assembly_review.json",
+            "sha256": "7f8efb07f60dc841af3109dd1d6987585abc8cde270c1fc99c2fc6137c8387f0",
+            "bytes": 616567
+          },
+          {
+            "file": "Saved/AssetStaging/ground_vehicles_20261017/wave_remaining_controls/wabi_library_closure.json",
+            "sha256": "1f0a4acc8460c3379707384a53610891fb60e480a5940e1be2dcd59a736b6a5c",
+            "bytes": 15485
+          },
+          {
+            "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_articulated_v1/partition_proof.json",
+            "sha256": "822becd27ac05f7d675b68226e95958a8d8f1c5cb9219d1a039a47603864953c",
+            "bytes": 69459
+          },
+          {
+            "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_articulated_v1/prepared/WabiArticulationV1/unreal_review.json",
+            "sha256": "faa693a878da4b23aa9c2f6e9778d1fb7b6af80762630cecb3d231d016c32e79",
+            "bytes": 145495
+          },
+          {
+            "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_articulated_v1/actual_fbx_equivalence.json",
+            "sha256": "7620157a481d4b62335f5a898c457ee8a25fe205ea08aecf4992487fcf3b318c",
+            "bytes": 907
+          }
+        ],
+        "source_title": "Wabi Lightning SE",
+        "creator_display_name": "Semyon Filippov",
+        "creator_username": "semyonfilippov",
+        "preferred_project_credit": "3d model from the Arara project: https://arara.bike",
+        "source_url_current": "https://blendswap.com/blend/20657",
+        "license_observations": [
+          {
+            "license_id": "CC-BY-3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "basis": "Packaged license header and immutable preparation/import metadata."
+          },
+          {
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "basis": "Uploader description in the same packaged notice and current recorded primary API metadata."
+          }
+        ],
+        "license_version_note": "Both observed notices are retained. Preparation is recorded as CC-BY-3.0; current uploader declaration says CC-BY-4.0. This receipt does not relabel the immutable upstream/preparation records or resolve rights beyond the observed grants.",
+        "prepared_manifest": {
+          "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/manifest.json",
+          "sha256": "3d4239de0babf6a8bc8858105c9f7d42867582c28920f3fc11c156c1110e6b0c",
+          "bytes": 75912
+        },
+        "imported_manifest": {
+          "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/prepared/WabiBicycleRuntimeV1/unreal_fleet.json",
+          "sha256": "27196eff6236ca485e189d2b001da76ec7f3c4ce940a7165ed8d8eae2ecfea1c",
+          "bytes": 147502
+        },
+        "native_import": {
+          "file": "Saved/AssetStaging/ground_vehicles_20261017/wabi_runtime_candidate_v1/native_import_report_v1.json",
+          "sha256": "494126de0d4223337f5360720e78bb4b24fb7d531d6bfb78f7ed46e5e0b42ffa",
+          "bytes": 1184
+        }
+      }
+    }
+  ]
+}

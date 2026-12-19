@@ -1,0 +1,39 @@
+The MIT grant below covers only the new original tools/prepare_urban_ground.py;
+the original online orchestration additions to tools/prepare_location.py and
+geographic-origin receipt addition to tools/urban_paving.py identified by
+tmp/urban_ground_orchestration_v1/orchestration.patch and the final completion
+status hunks in tmp/urban_ground_orchestration_v2/completion_status.patch;
+the original CPU test
+script tmp/urban_ground_orchestration_v1/test_orchestration.py and origin-pack
+verification script tmp/urban_ground_orchestration_v1/migrate_source_packs_v1.py;
+and the original README fragments staged under tmp/urban_ground_docs_v1.
+
+Whole-file hashes identify reviewed snapshots and do not relicense unrelated
+legacy code. Imported project helpers, Unreal Engine, third-party libraries,
+OpenStreetMap and source-derived geographic data, aerial/elevation/canopy data,
+and Poly Haven textures remain outside this grant and retain their own terms.
+Existing producer and native/material code grants are separately scoped in
+tools/URBAN_PAVING_LICENSE and tools/URBAN_GROUND_NATIVE_LICENSE. No acquired
+geographic payload or third-party texture is relicensed by this grant.
+
+MIT License
+
+Copyright (c) 2026 TruthTracks contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

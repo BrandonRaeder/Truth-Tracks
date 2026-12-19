@@ -1,0 +1,29 @@
+{
+  "models": {
+    "BlendSwap_B17": {
+      "bays": [],
+      "doors": [],
+      "remove_objects": ["axeD", "axeD2", "axeD3", "axeG", "axeG2", "axeG3", "roueA"],
+      "panel_color": [0.42, 0.45, 0.36],
+      "static_rotations": [
+        {"objects": ["roueD"], "pivot_source": [-4.7, 3.148, -0.9], "axis": "Y", "angle_deg": 70},
+        {"objects": ["roueG"], "pivot_source": [-4.7, -3.148, -0.9], "axis": "Y", "angle_deg": 70}
+      ],
+      "description": "Authored static airborne configuration: main wheels placed into inner nacelle bays, retaining exposed tire portions; deployed braces and tail wheel omitted. Pose is a visual approximation from mesh bay geometry, not measured retraction linkage or animation. No ground operations or subtype-height acceptance."
+    },
+    "BlendSwap_I16": {
+      "bays": [4, 5],
+      "doors": ["porteD1", "porteD2", "porteG1", "porteG2"],
+      "remove_objects": ["roueD", "roueG", "axeD", "axeG", "porteD1", "porteD2", "porteG1", "porteG2"],
+      "panel_color": [0.25, 0.31, 0.17],
+      "description": "Static gear-up exterior with original panels closing the two main gear bay rims. Fixed tail wheel and its strut retained; cockpit side doors retained. No gear animation, ground operations or subtype certification."
+    },
+    "BlendSwap_Yak18T": {
+      "bays": [2, 4, 5],
+      "doors": ["porteD", "porteG"],
+      "remove_objects": ["roueA", "roueD", "roueG", "axeAB", "axeAH", "axeAH2", "axeDB", "axeDH", "axeDH2", "axeGB", "axeGH", "axeGH2", "porteD", "porteG", "LeftBrakeLine", "RightBrakeLine", "TrenDEL", "TrenDEL2"],
+      "panel_color": [0.72, 0.73, 0.74],
+      "description": "Static gear-up exterior with three source gear bay rims closed by original panels. Cabin doors and tail control assembly named axes retained. No gear animation or ground operations."
+    }
+  }
+}

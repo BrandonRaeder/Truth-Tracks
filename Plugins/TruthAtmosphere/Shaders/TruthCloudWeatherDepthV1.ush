@@ -1,0 +1,30 @@
+// SPDX-License-Identifier: MIT
+// Field-changing diagnostic only; no accepted storm/cloud material includes it.
+#ifndef TRUTH_CLOUD_WEATHER_DEPTH_V1
+#define TRUTH_CLOUD_WEATHER_DEPTH_V1
+#include "/Plugin/TruthAtmosphere/TruthCloudSamplingV1.ush"
+float4 TruthCloudWeatherDepthConservative(float3 PositionCm,float AltitudeCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,
+    float4 CloudWeatherPhase,float CloudWeatherDepthMode,float CloudWeatherDepthEast,float CloudWeatherDepthNorth) {
+    if(CloudWeatherDepthMode<.5)return TruthCloudConservative(PositionCm,AltitudeCm,
+        CloudCoverage,CloudType,CloudExtinctionPerM,CloudBaseM,CloudThicknessM,
+        CloudCirrusCoverage,CloudCirrusBaseM,CloudCirrusThicknessM,CloudWeatherPhase);
+    if(CloudType<.5||CloudExtinctionPerM<=0)return 0;
+    float3 p=TruthCloudENU(PositionCm);float altitude=AltitudeCm*.01;
+    float2 heightShift=float2(CloudWeatherDepthEast,CloudWeatherDepthNorth)*(altitude-CloudBaseM)/32768.0;
+    float2 uv=p.xy/32768.0+CloudWeatherPhase.xy+heightShift;
+    float weather=TruthCloudWeather(uv);
+    // Copy the original admission/envelope bounds verbatim; only the broad
+    // weather lookup coordinates differ. No density coefficient reduction.
+    float mainCoverage=TruthCloudLocalCoverage(CloudCoverage,weather);
+    float upperWeather=TruthCloudWeather(uv.yx+float2(.413,.637));
+    float upperCoverage=CloudType<3.5?TruthCloudLocalCoverage(CloudCirrusCoverage,upperWeather):0;
+    float mainHeight=TruthCloudHeight(altitude,CloudBaseM,CloudThicknessM);
+    float upperHeight=TruthCloudHeight(altitude,CloudCirrusBaseM,CloudCirrusThicknessM);
+    // Exact empty height/coverage regions only; detailed erosion only removes.
+    if(mainHeight<=0||mainHeight>=1||CloudCoverage<=0)mainCoverage=0;
+    if(upperHeight<=0||upperHeight>=1||CloudCirrusCoverage<=0)upperCoverage=0;
+    return float4((mainCoverage>0||upperCoverage>0)?1.0:0.0,mainCoverage,upperCoverage,weather);
+}
+#endif

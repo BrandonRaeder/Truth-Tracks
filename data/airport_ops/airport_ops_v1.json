@@ -1,0 +1,50 @@
+{
+  "schema": "truthtracks_airport_ops_v1",
+  "scope": "Generic aerodrome ground/flight operation priors for tools/prepare_airport_ops_v1.py. Typical operational magnitudes for scenario realism, not certified performance of a specific aircraft or airport procedure. Geometry (runways, taxiways, stands, helipads, holding positions) always comes from the scene's own OpenStreetMap aeroway=* data; nothing here is location-specific.",
+  "sources": {
+    "glide_slope": "ICAO Doc 8168 PANS-OPS Vol. II: nominal ILS/approach glide path 3.0 deg",
+    "taxi_speed": "FAA AC 150/5300-13B (taxiway design: curve design speeds 10-20 kt); typical airline SOP straight taxi <= 25-30 kt, turns <= 10 kt",
+    "approach_speeds": "Typical published Vref / approach speed categories (ICAO Doc 8168 aircraft approach categories A-E: A < 91 kt, B 91-120, C 121-140, D 141-165)",
+    "rollout": "Typical autobrake LOW/MED average decelerations ~1.7-3 m/s^2 (manufacturer FCOM magnitudes)",
+    "takeoff": "Typical average takeoff-roll accelerations 1.5-2.5 m/s^2; initial climb pitch 10-15 deg airliners, 7-10 deg light aircraft",
+    "helicopter": "Typical light/medium helicopter hover-taxi <= 10 m AGL, vertical climb 1-2 m/s, transition acceleration 1-2 m/s^2"
+  },
+  "categories": {
+    "airliner": {
+      "models": {"BlendSwap_A320_Indigo": 3, "BlendSwap_B777_Longbody": 1, "BlendSwap_B7478": 1},
+      "label_attribute": "airliner", "gear_clearance_m": 0.6, "taxi_speed_mps": 8.0, "turn_lateral_accel_mps2": 0.8,
+      "approach_speed_mps": 70.0, "touchdown_pitch_deg": 5.0, "approach_pitch_deg": 2.5, "rollout_decel_mps2": 2.0, "exit_speed_mps": 15.0,
+      "takeoff_accel_mps2": 2.0, "rotate_speed_mps": 75.0, "liftoff_speed_mps": 80.0, "climb_pitch_deg": 13.0, "climb_path_deg": 7.0
+    },
+    "regional": {
+      "models": {"BlendSwap_Dash8_400": 1},
+      "label_attribute": "regional", "gear_clearance_m": 0.9, "taxi_speed_mps": 7.0, "turn_lateral_accel_mps2": 0.9,
+      "approach_speed_mps": 62.0, "touchdown_pitch_deg": 4.0, "approach_pitch_deg": 2.0, "rollout_decel_mps2": 2.2, "exit_speed_mps": 14.0,
+      "takeoff_accel_mps2": 2.0, "rotate_speed_mps": 60.0, "liftoff_speed_mps": 64.0, "climb_pitch_deg": 10.0, "climb_path_deg": 7.0
+    },
+    "business": {
+      "models": {"BlendSwap_Learjet75": 1, "BlendSwap_Falcon50_Cruise": 1},
+      "label_attribute": "business_jet", "gear_clearance_m": 0.4, "taxi_speed_mps": 7.0, "turn_lateral_accel_mps2": 1.0,
+      "approach_speed_mps": 62.0, "touchdown_pitch_deg": 5.0, "approach_pitch_deg": 2.5, "rollout_decel_mps2": 2.4, "exit_speed_mps": 14.0,
+      "takeoff_accel_mps2": 2.4, "rotate_speed_mps": 62.0, "liftoff_speed_mps": 66.0, "climb_pitch_deg": 14.0, "climb_path_deg": 9.0
+    },
+    "general_aviation": {
+      "models": {"BlendSwap_DA20": 1, "BlendSwap_G115": 1, "BlendSwap_Saratoga": 1, "BlendSwap_TBM930": 1, "BlendSwap_Caravan_Longbody": 1, "BlendSwap_DR400": 1},
+      "label_attribute": "general_aviation", "gear_clearance_m": 0.35, "taxi_speed_mps": 5.0, "turn_lateral_accel_mps2": 1.0,
+      "approach_speed_mps": 33.0, "touchdown_pitch_deg": 6.0, "approach_pitch_deg": 3.0, "rollout_decel_mps2": 1.8, "exit_speed_mps": 8.0,
+      "takeoff_accel_mps2": 1.6, "rotate_speed_mps": 28.0, "liftoff_speed_mps": 31.0, "climb_pitch_deg": 9.0, "climb_path_deg": 6.0,
+      "pattern_height_m": 300.0, "pattern_speed_mps": 48.0
+    },
+    "helicopter": {
+      "models": {"BlendSwap_R44Raven": 2, "BlendSwap_R44Clipper": 1, "BlendSwap_Griffon": 1, "BlendSwap_Alouette": 1, "BlendSwap_R22": 1},
+      "label_attribute": "helicopter", "gear_clearance_m": 0.0, "hover_height_m": 6.0, "vertical_climb_mps": 1.5,
+      "transition_accel_mps2": 1.3, "cruise_speed_mps": 35.0, "climb_rate_mps": 3.0, "transition_pitch_deg": -7.0,
+      "transit_height_m": 150.0
+    }
+  },
+  "separation": {
+    "ground_margin_m": 6.0,
+    "air_vertical_m": 40.0,
+    "check_hz": 4.0
+  }
+}

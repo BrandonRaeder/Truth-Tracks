@@ -1,0 +1,34 @@
+--- a/Source/TruthTracks/TruthSimulation.cpp
++++ b/Source/TruthTracks/TruthSimulation.cpp
+@@ -51,6 +51,13 @@
+ #endif
+ 
+ namespace {
++// Original MIT. Explicit validated CLI focus survives automatic camera setup;
++// without it, existing preset focus and interactive camera settings stay intact.
++float CameraFocusDistanceCm(double AutomaticCm) {
++    double RequestedM=0;
++    const bool Explicit=FParse::Value(FCommandLine::Get(),TEXT("TTFocusM="),RequestedM)&&FMath::IsFinite(RequestedM)&&RequestedM>=.1&&RequestedM<=100000;
++    return static_cast<float>(Explicit?RequestedM*100.:AutomaticCm);
++}
+ bool ApplyEarlyRendererOptions() {
+     struct FOption {const TCHAR* Flag;const TCHAR* CVar;int32 Maximum;};
+     const FOption Options[]={
+@@ -391,7 +398,7 @@
+         Cine->SetCurrentFocalLength(static_cast<float>(FocalMm));
+         Cine->SetCurrentAperture(static_cast<float>(Aperture));
+         FCameraFocusSettings Focus;Focus.FocusMethod=ECameraFocusMethod::Manual;
+-        Focus.ManualFocusDistance=RadiusM*160;Focus.bSmoothFocusChanges=false;Cine->SetFocusSettings(Focus);
++        Focus.ManualFocusDistance=CameraFocusDistanceCm(RadiusM*160);Focus.bSmoothFocusChanges=false;Cine->SetFocusSettings(Focus);
+         // UE 5.8 aperture-sampled DOF is an opt-in MRQ/editor rendering path.
+         // Game preview still uses cinematic raster DOF; attaching this component
+         // does not claim that preview screenshots are accumulation renders.
+@@ -1193,7 +1200,7 @@
+     else {Location=FVector(-RadiusM*90,-RadiusM*85,RadiusM*100);}
+     OverviewCamera->SetActorLocation(Location); OverviewCamera->SetActorRotation((LookAt-Location).Rotation());
+     if(auto* Cine=Cast<UCineCameraComponent>(OverviewCamera->GetCameraComponent())) {
+-        auto Focus=Cine->FocusSettings;Focus.ManualFocusDistance=FVector::Distance(Location,LookAt);Cine->SetFocusSettings(Focus);
++        auto Focus=Cine->FocusSettings;Focus.ManualFocusDistance=CameraFocusDistanceCm(FVector::Distance(Location,LookAt));Cine->SetFocusSettings(Focus);
+         FocusM=Focus.ManualFocusDistance/100.;if(FocusInput) FocusInput->SetText(FText::FromString(FString::SanitizeFloat(FocusM)));
+     }
+     if(auto* PC=GetWorld()->GetFirstPlayerController()) {PC->SetViewTarget(OverviewCamera);if(PC->PlayerCameraManager)PC->PlayerCameraManager->SetGameCameraCutThisFrame();}

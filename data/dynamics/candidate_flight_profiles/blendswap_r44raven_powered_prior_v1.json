@@ -1,0 +1,55 @@
+{
+  "id": "blendswap_r44raven_powered_prior_v1",
+  "integration": "rotorcraft_powered_v1",
+  "mass_kg": 1000,
+  "inertia_kg_m2": [
+    950.0,
+    3000.0,
+    3500.0
+  ],
+  "rotor_radius_m": 5.0292,
+  "main_rpm": 408,
+  "maximum_continuous_power_w": 152868.5,
+  "induced_power_factor": 1.15,
+  "profile_power_w": 22000,
+  "transmission_efficiency": 0.86,
+  "density_lapse_exponent": 1,
+  "maximum_thrust_weight_ratio": 1.8,
+  "tail_arm_m": 5.816324949264526,
+  "reaction_torque_sign": 1,
+  "drag_area_body_m2": [
+    1.4,
+    3,
+    3
+  ],
+  "maximum_speed_mps": 45,
+  "maximum_climb_mps": 3,
+  "maximum_descent_mps": 1.5,
+  "maximum_tilt_deg": 25,
+  "collective_slew_per_s": 0.25,
+  "attitude_slew_deg_s": 10,
+  "reference": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44_poh_1_cf172d7bf5.pdf",
+  "reference_scope": "Manufacturer R44 POH section 1 supplies 33-foot main rotor diameter, 400 RPM at 100 percent and 205 BHP maximum continuous rating at 102 percent. This is an R44 I power reference, not R44 II certification or identification of either downloaded asset.",
+  "assumptions": "Mass, inertia, drag areas, rotor losses, tail arm, controller, speed envelope and 14-percent shaft-power reserve for transmission/accessories/tail rotor are unmeasured scenario assumptions. Constant governed RPM; no blade flapping or cyclic disk lag model. Tail moment arm uses measured selected mesh hub separation; CG remains a geometric reference.",
+  "excluded_operations": [
+    "ground contact",
+    "takeoff/landing acceptance",
+    "autorotation",
+    "engine failure",
+    "vortex ring state",
+    "steep descent",
+    "ground effect",
+    "blade stall",
+    "manufacturer handling calibration"
+  ],
+  "runtime_admitted": false,
+  "reference_length_m": 9.042608933601885,
+  "wing_span_m": 10.0584,
+  "minimum_clearance_m": 300.0,
+  "nominal_speed_mps": 20.0,
+  "accepted_speed_range_mps": [
+    0,
+    45
+  ],
+  "calibration": "Unmeasured R44-family powered free-flight prior. Rotor diameter, RPM and R44 I continuous power anchored to manufacturer POH; source engine variant, handling, payload and rotor losses uncalibrated."
+}

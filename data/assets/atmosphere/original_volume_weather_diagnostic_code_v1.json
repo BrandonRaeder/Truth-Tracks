@@ -1,0 +1,29 @@
+{
+  "stage": {
+    "file": "tmp/cumulus_volume_weather_v1/readiness.json",
+    "sha256": "c01285107a181c5819e5e37b145c48dbed7974b7cd2c88201f1bcf2743d2117b"
+  },
+  "files": [
+    {
+      "file": "Source/TruthTracks/TruthClouds.cpp",
+      "sha256": "de1577b736989c35b24ed407028164bd6a742112786d4fc26d5d4b00c22ee45f"
+    },
+    {
+      "file": "tools/run_dataset_export.py",
+      "sha256": "fe6dcab02982a6548b9e01f1df113257042ff7fe3b3b274816bb80450953e568"
+    },
+    {
+      "file": "tools/cloud_replay.py",
+      "sha256": "e80edcf9d666c2cf0d4ed4e9d738f1cd2a552d2ef97fa32ef3b52f7e792fdc71"
+    },
+    {
+      "file": "Plugins/TruthAtmosphere/Shaders/TruthCloudVolumeWeatherV1.ush",
+      "sha256": "2508a1f700428bb4ca4a987a247cda1a4ff3b491f95b7e15c3195c6bb9da16ae"
+    }
+  ],
+  "license": {
+    "file": "Plugins/TruthAtmosphere/CLOUD_VOLUME_WEATHER_LICENSE",
+    "sha256": "8a9301300b1929eefe2b0363f80316ada690fef9bd994ea2504e3fc4d4bf4a2e"
+  },
+  "grant": "MIT original additive code only. Existing sources, assets, data and engine retain their grants."
+}

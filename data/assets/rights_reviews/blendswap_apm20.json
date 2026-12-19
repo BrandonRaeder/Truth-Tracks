@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "asset": "APM 20 \"Lionceau\"",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/source.zip",
+    "sha256": "585865cf6e66e7bede7f386258133053c87986db0745623e79f7afea988e89c1",
+    "bytes": 2147923
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/extracted/Lionceau/lionceau.blend",
+    "bytes": 5300864,
+    "archive_entry": "Lionceau/lionceau.blend",
+    "sha256": "4a3817d8acc1e593b2ddbb50ca6dfe522c5728ce8bc1029d3f0a579b7bd776ac"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/68100",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "7272060f6a249a3376dd4b68229ee412989397112373cab90c6ed57cee522dc4"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/extracted/Lionceau/Read-Me.txt",
+      "sha256": "f1156a40be3f475d81631e846654286b89bd61f480c807597dcef94f570186b9"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. All source images replaced by original scalar PBR materials.",
+    "Ju87 interior and inner glazing excluded because Read-Me credits Patrizio Melis; no source image or interior texture retained."
+  ],
+  "selected_objects": [
+    "aile",
+    "aile2",
+    "aileronD",
+    "aileronG",
+    "air",
+    "antenne",
+    "axeA",
+    "axeA2",
+    "axeD",
+    "axeD2",
+    "axeG",
+    "axeG2",
+    "backpanel",
+    "barreverriere",
+    "bol",
+    "cableB",
+    "cableH",
+    "cacheA",
+    "cacheAint",
+    "cacheB",
+    "cacheD",
+    "cacheDint",
+    "cacheG",
+    "cacheGint",
+    "cacheH",
+    "couv",
+    "direction",
+    "disqueD",
+    "disqueG",
+    "dosverriere",
+    "echappe",
+    "entreesair",
+    "essieuD",
+    "essieuG",
+    "fuselage",
+    "helice",
+    "interieur",
+    "inttour",
+    "intverriere",
+    "intverriere2",
+    "lampeD",
+    "lampeG",
+    "lampes",
+    "machoireD",
+    "machoireG",
+    "pito",
+    "pocheD",
+    "pocheG",
+    "poigne",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "siege",
+    "trimprof",
+    "trous",
+    "tuyauD",
+    "tuyauD2",
+    "tuyauG",
+    "tuyauG2",
+    "verriere",
+    "verriere2",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/legacy_migration_4a3817d8acc1e593b2dd/Textures/dd29dd5a992f5411fc52.png",
+      "sha256": "dd29dd5a992f5411fc52149eeee9d66a5801c5ff7ad42fbbfd55c52bf1709737",
+      "reason": "All source images omitted; separate exterior credits: LH-Clic"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/legacy_migration_4a3817d8acc1e593b2dd/Textures/5fe5ee4617bec6b7a003.png",
+      "sha256": "5fe5ee4617bec6b7a003ad3f01ba79f2491f689d727f49cf92408cfb4762f2c6",
+      "reason": "All source images omitted; separate exterior credits: LH-Clic"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

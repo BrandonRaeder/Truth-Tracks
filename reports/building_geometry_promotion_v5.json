@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "scope": "Only reviewed Python producers and new versioned context payloads. Native code, engine, materials, source assets and original scenes untouched.",
+  "review": "tmp\\building_archetypes\\integration_v5_geometry\\review.json",
+  "review_sha256": "6c865a228015f3ec1ea44f6b8ad2efae8de892264e7aaf71c6d492c6bd282f09",
+  "candidate_batch": "Saved\\Diagnostics\\building_diversity_geometry_v5_final\\batch_report.json",
+  "candidate_batch_sha256": "e27017ddad97f9af6ed1b5ab29f51762ca004839c6eaa4f962b5f6ec103bbfc1",
+  "files": {
+    "tools/generate_building_details.py": {
+      "base_sha256": "c0f8320d45b98b9618af809013c16115798664129a7e31efe1404da10eca6e45",
+      "snapshot": "tmp/building_archetypes/integration_v5_geometry/snapshots/tools/generate_building_details.py",
+      "snapshot_sha256": "a09a4fc325a696096a96243a9cc42216a3cab2b2c5a364f02aa0bc6e8989786b"
+    },
+    "tools/context_features.py": {
+      "base_sha256": "f50abf24e0892fe07a3aee2200227c12e82f5e36322fe8c8c08c2ead18fa927e",
+      "snapshot": "tmp/building_archetypes/integration_v5_geometry/snapshots/tools/context_features.py",
+      "snapshot_sha256": "435afb5c1e347e50a19f76f27ef9410734be3b4520f0242809afecd4d4292fd5"
+    },
+    "tools/prepare_context_features.py": {
+      "base_sha256": "bab4934a927cb9afb9e60d138453837c43894af61e187580d82eacf823661608",
+      "snapshot": "tmp/building_archetypes/integration_v5_geometry/snapshots/tools/prepare_context_features.py",
+      "snapshot_sha256": "35daa9fa731945bc87aac99383c03e2e3c69799b316b1085f66a29747e562fe1"
+    },
+    "tools/prepare_location.py": {
+      "base_sha256": "e199a27d8e0752f6bafb40f6ebfc8561b06437a057a90482acea7c0c34a7b6b2",
+      "snapshot": "tmp/building_archetypes/integration_v5_geometry/snapshots/tools/prepare_location.py",
+      "snapshot_sha256": "b6edbd0411f781ab48dfd9ab7032ee3b2d481541dcb93baca4913bd18a249fb8"
+    },
+    "tools/generate_facades.py": {
+      "base_sha256": "227dfb454604aef6bcf230aaa74fb24c6499c68e7ec66f9b7d1f11e7ed394916",
+      "snapshot": "tmp/building_archetypes/integration_v5_geometry/snapshots/tools/generate_facades.py",
+      "snapshot_sha256": "0244a71072bae8c6079f5d9528d3e5c2df37ab00e73edd2d50177c77e2694c8c"
+    },
+    "tools/building_roof_forms.py": {
+      "base_sha256": null,
+      "snapshot": "tmp/building_archetypes/integration_v5_geometry/snapshots/tools/building_roof_forms.py",
+      "snapshot_sha256": "6bd140533e3ac69b66d0a2732436fde252febc7e9253cca76bcfa2bc2cbbc1bc"
+    },
+    "tools/building_height_priors.py": {
+      "base_sha256": null,
+      "snapshot": "tmp/building_archetypes/integration_v5_geometry/snapshots/tools/building_height_priors.py",
+      "snapshot_sha256": "72c84ca11c10f4f3138fdf4db5ed6ab27ae31812e5cabfa93029a6d2da10249a"
+    }
+  },
+  "context_promotions": [
+    {
+      "source": "Saved/Diagnostics/building_diversity_geometry_v5_final/ecology_alki/context_features.json",
+      "destination": "data/context_features/building_diversity_b826addaa8ee4229c3a8.json",
+      "sha256": "b826addaa8ee4229c3a8a964c1c153f0a072be40eea45741f890d786314e1add",
+      "bytes": 21239674
+    },
+    {
+      "source": "Saved/Diagnostics/building_diversity_geometry_v5_final/ecology_denver/context_features.json",
+      "destination": "data/context_features/building_diversity_f44bc384f7d1bc4f7fa4.json",
+      "sha256": "f44bc384f7d1bc4f7fa4fb9d2cb3a3438ca8adb96b6729202bf7a655fcbbca8e",
+      "bytes": 7702162
+    }
+  ],
+  "backups": "Saved\\Diagnostics\\building_geometry_before_v5"
+}

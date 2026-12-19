@@ -1,0 +1,392 @@
+{
+ "schema": "truthtracks_ocean_ship_speeds_v2",
+ "scope": "OCEAN DATASET v2 (tools/ocean_dataset_v2.py): realistic per-type transit speed range per hull. Displacement hulls are capped at Froude 0.45 (prepare_fleet guard); planing-capable craft above it use kinematic_planing_v1 (tools/ship_manoeuvres_v2.py).",
+ "type_ranges_mps": {
+  "carriers / battleships": [
+   8,
+   17
+  ],
+  "fast attack / patrol": [
+   8,
+   20
+  ],
+  "merchant": [
+   5,
+   12.5
+  ],
+  "tug / OSV / trawler": [
+   3,
+   7
+  ],
+  "small craft incl. planing": [
+   2,
+   20
+  ]
+ },
+ "models": {
+  "Ship_RowBoat": {
+   "type": "row boat",
+   "length_m": 4.5,
+   "speed_range_mps": [
+    0.5,
+    1.5
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 2.989,
+   "effective_range_mps": [
+    0.5,
+    1.5
+   ]
+  },
+  "CommercialRHIB": {
+   "type": "RHIB",
+   "length_m": 8.5,
+   "speed_range_mps": [
+    2.0,
+    20.0
+   ],
+   "planing_capable": true,
+   "displacement_cap_mps": 4.108,
+   "effective_range_mps": [
+    2.0,
+    20.0
+   ]
+  },
+  "Ship_ChrisCraft1969": {
+   "type": "runabout",
+   "length_m": 8.781324822546106,
+   "speed_range_mps": [
+    2.0,
+    18.0
+   ],
+   "planing_capable": true,
+   "displacement_cap_mps": 4.176,
+   "effective_range_mps": [
+    2.0,
+    18.0
+   ]
+  },
+  "Ship_Yacht": {
+   "type": "sailing yacht",
+   "length_m": 12.0,
+   "speed_range_mps": [
+    1.0,
+    4.8
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 4.882,
+   "effective_range_mps": [
+    1.0,
+    4.8
+   ]
+  },
+  "Ship_Swiftboat": {
+   "type": "patrol boat",
+   "length_m": 15.240000000000002,
+   "speed_range_mps": [
+    3.0,
+    13.0
+   ],
+   "planing_capable": true,
+   "displacement_cap_mps": 5.501,
+   "effective_range_mps": [
+    3.0,
+    13.0
+   ]
+  },
+  "Workboat": {
+   "type": "workboat",
+   "length_m": 18.0,
+   "speed_range_mps": [
+    2.0,
+    5.9
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 5.979,
+   "effective_range_mps": [
+    2.0,
+    5.9
+   ]
+  },
+  "Ship_Tartane": {
+   "type": "sailing / motor tartane",
+   "length_m": 23.85448542398899,
+   "speed_range_mps": [
+    1.5,
+    5.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 6.883,
+   "effective_range_mps": [
+    1.5,
+    5.0
+   ]
+  },
+  "Ship_Motoryacht": {
+   "type": "motor yacht",
+   "length_m": 24.350119821916074,
+   "speed_range_mps": [
+    3.0,
+    15.0
+   ],
+   "planing_capable": true,
+   "displacement_cap_mps": 6.954,
+   "effective_range_mps": [
+    3.0,
+    15.0
+   ]
+  },
+  "Ship_NewPlayerBoat": {
+   "type": "motor boat",
+   "length_m": 25.0,
+   "speed_range_mps": [
+    3.0,
+    15.0
+   ],
+   "planing_capable": true,
+   "displacement_cap_mps": 7.046,
+   "effective_range_mps": [
+    3.0,
+    15.0
+   ]
+  },
+  "CommercialTug": {
+   "type": "tug",
+   "length_m": 30.0,
+   "speed_range_mps": [
+    3.0,
+    7.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 7.719,
+   "effective_range_mps": [
+    3.0,
+    7.0
+   ]
+  },
+  "CommercialTrawler": {
+   "type": "fishing trawler",
+   "length_m": 38.0,
+   "speed_range_mps": [
+    3.0,
+    7.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 8.687,
+   "effective_range_mps": [
+    3.0,
+    7.0
+   ]
+  },
+  "Ship_Sundew": {
+   "type": "buoy tender",
+   "length_m": 56.19679269483223,
+   "speed_range_mps": [
+    4.0,
+    8.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 10.564,
+   "effective_range_mps": [
+    4.0,
+    8.0
+   ]
+  },
+  "Ship_Roussen": {
+   "type": "fast attack craft",
+   "length_m": 62.43302277552884,
+   "speed_range_mps": [
+    8.0,
+    20.0
+   ],
+   "planing_capable": true,
+   "displacement_cap_mps": 11.135,
+   "effective_range_mps": [
+    8.0,
+    20.0
+   ]
+  },
+  "CommercialBarge": {
+   "type": "barge",
+   "length_m": 76.0,
+   "speed_range_mps": [
+    2.0,
+    4.5
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 12.285,
+   "effective_range_mps": [
+    2.0,
+    4.5
+   ]
+  },
+  "CommercialSupplyVessel": {
+   "type": "offshore supply vessel",
+   "length_m": 80.0,
+   "speed_range_mps": [
+    3.0,
+    7.5
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 12.604,
+   "effective_range_mps": [
+    3.0,
+    7.5
+   ]
+  },
+  "CommercialCoaster": {
+   "type": "coaster",
+   "length_m": 90.0,
+   "speed_range_mps": [
+    5.0,
+    8.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 13.369,
+   "effective_range_mps": [
+    5.0,
+    8.0
+   ]
+  },
+  "CargoShip": {
+   "type": "cargo",
+   "length_m": 150.0,
+   "speed_range_mps": [
+    5.0,
+    12.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 17.259,
+   "effective_range_mps": [
+    5.0,
+    12.0
+   ]
+  },
+  "Ship_CargoLoopo": {
+   "type": "cargo",
+   "length_m": 150.0,
+   "speed_range_mps": [
+    5.0,
+    12.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 17.259,
+   "effective_range_mps": [
+    5.0,
+    12.0
+   ]
+  },
+  "Ship_Kursk": {
+   "type": "submarine",
+   "length_m": 154.0172938290376,
+   "speed_range_mps": [
+    5.0,
+    10.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 17.489,
+   "effective_range_mps": [
+    5.0,
+    10.0
+   ]
+  },
+  "CommercialBulkCarrier": {
+   "type": "bulk carrier",
+   "length_m": 190.0,
+   "speed_range_mps": [
+    5.0,
+    8.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 19.424,
+   "effective_range_mps": [
+    5.0,
+    8.0
+   ]
+  },
+  "CommercialTanker": {
+   "type": "tanker",
+   "length_m": 228.0,
+   "speed_range_mps": [
+    5.0,
+    8.5
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 20,
+   "effective_range_mps": [
+    5.0,
+    8.5
+   ]
+  },
+  "Ship_Bismarck": {
+   "type": "battleship",
+   "length_m": 251.0,
+   "speed_range_mps": [
+    8.0,
+    15.5
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 20,
+   "effective_range_mps": [
+    8.0,
+    15.5
+   ]
+  },
+  "CommercialContainerShip": {
+   "type": "container ship",
+   "length_m": 260.0,
+   "speed_range_mps": [
+    7.0,
+    12.5
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 20,
+   "effective_range_mps": [
+    7.0,
+    12.5
+   ]
+  },
+  "Ship_Yamato": {
+   "type": "battleship",
+   "length_m": 264.1836563179635,
+   "speed_range_mps": [
+    8.0,
+    14.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 20,
+   "effective_range_mps": [
+    8.0,
+    14.0
+   ]
+  },
+  "Ship_NimitzAlexdark": {
+   "type": "carrier",
+   "length_m": 332.85,
+   "speed_range_mps": [
+    8.0,
+    17.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 20,
+   "effective_range_mps": [
+    8.0,
+    17.0
+   ]
+  },
+  "Ship_NimitzKarlabs": {
+   "type": "carrier",
+   "length_m": 335.5382099910893,
+   "speed_range_mps": [
+    8.0,
+    17.0
+   ],
+   "planing_capable": false,
+   "displacement_cap_mps": 20,
+   "effective_range_mps": [
+    8.0,
+    17.0
+   ]
+  }
+ }
+}

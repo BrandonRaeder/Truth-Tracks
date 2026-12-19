@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "status": "Optional extra urban trees and bounded same-mesh breeze accepted in full-project preview/dataset operation.",
+  "build": {
+    "file": "reports/urban_ground_build_20261018T012500.json",
+    "sha256": "0111ccc8ff06be37e18a4d5ccf45c40adcddaeb12dcbc9d427d4c842482cc606"
+  },
+  "material_author_audit": {
+    "file": "reports/urban_sway_material_author_20261018T011154.json",
+    "sha256": "388f98b05b10565b72a6d01465571d964388311fbf2cfeabc23ce60a3bc7ec8b"
+  },
+  "source_promotion": {
+    "file": "reports/urban_tree_sway_source_promotion_v1.json",
+    "sha256": "ca5d3de24c7edd1468791391b6fa901bc553b0430954cb5e1b79b856623c6bf8"
+  },
+  "online_ui_merge": {
+    "file": "reports/urban_canopy_online_source_promotion_v1.json",
+    "sha256": "ebab34ee658c7ffd7dd2dcb881be5a7f1111a7ddc96be9aec65aac38e9d8f15d"
+  },
+  "static_milestone": {
+    "file": "reports/urban_canopy_static_milestone_v2.json",
+    "sha256": "7b2e10f4335ff90c89a79b2cc0bc7392d0090390653b30ecd8c107ef5315c8c4"
+  },
+  "actual_batch": {
+    "file": "reports/urban_paving_pair_batch_20261018T012700.json",
+    "sha256": "17e7ca790762ac08885474ad7402821b9a89e88e4ebef2648c0d1a9b55d1e06f"
+  },
+  "independent_review": {
+    "file": "reports/urban_canopy_sway_actual_readbacks_v1.json",
+    "sha256": "c63d426583a972f51a726de263225a813b11a1ab75759f978ca478d7ccb6d7b0"
+  },
+  "visual_review": {
+    "file": "reports/urban_canopy_sway_actual_visual_review_v1.json",
+    "sha256": "fe67c06051a117e4c67d6eb94003a5636bf430e05e21b9a3cbe854ad3f867025"
+  },
+  "videos": {
+    "file": "reports/urban_tree_sway_videos_v1.json",
+    "sha256": "5316b806b6634d94c4ae698016a69500f03d60f77037a21b752f724022189380"
+  },
+  "actual_rgb_frames": 96,
+  "submitted_shutter_samples": 768,
+  "new_materials": 14,
+  "source_meshes_retained": 8,
+  "source_textures_retained": 40,
+  "sway_case_additions": {
+    "alki": 231,
+    "denver": 251
+  },
+  "behavior": [
+    "New optional checkbox: Extra trees from maps and imagery. Default off; new online preparation runs it after final geometry, ground materials, context, utilities and evidence.",
+    "The optional adapter preserves the original parent outside temporary staging. Missing evidence or zero admitted trees keeps prior objects/tree cover and publishes a concise completion message.",
+    "The live offline optional adapter produced251 Denver additions from the accepted sway producer. That exact resulting scene was used for the Denver RGB export, which also constructed the actual interface.",
+    "The same static CC0 meshes and original optics are retained. New component material copies add current/previous explicit-clock sway, bounded at min(0.12m,0.008*tree height). Clearance includes that additional radial motion beyond source uncertainty.",
+    "Actual tree material identities, bounded custom data and current/previous clocks are read at every exported shutter. Original mesh/material/texture packages remain unchanged."
+  ],
+  "limits": [
+    "Small artistic breeze only: not calibrated to weather wind speed/direction, branch mechanics or storm loading.",
+    "Sparse/uncertain tree species, missing observation dates and source-derived positions/heights remain priors. Existing intersections are not certified.",
+    "Full-project preview/dataset workflow requires source/recipe files and direct asset packages. A source-free cooked/Pak release still needs portable verification receipts.",
+    "The UI was constructed in the real engine; no claim that this batch clicked the online GPS/download button. CLI step composition and the actual optional producer were separately checked.",
+    "Pale/stretched source imagery, flat photographed features and generic building materials remain the main visual limitations."
+  ],
+  "build_repairs": [
+    "Explicit FString conversion for UE5.8 shared JSON map keys in the new binder.",
+    "Matching-header-first include order in the existing urban paving implementation. No material/geometry behavior change."
+  ],
+  "source_credits": [
+    "Existing tree geometry/textures retain their recorded Poly Haven CC0 notices and source manifests.",
+    "OpenStreetMap geographic records keep ODbL attribution; imagery/canopy/climate inputs keep their recorded provider terms.",
+    "Original code additions have scoped MIT grants. Unreal Engine remains an external proprietary dependency."
+  ]
+}

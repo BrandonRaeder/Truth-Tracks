@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "models": [
+    "BlendSwap_Jaguar"
+  ],
+  "reviewed_frames": [
+    0,
+    3
+  ],
+  "reviewed_views": [
+    "front",
+    "rear",
+    "underside"
+  ],
+  "evidence": [
+    "Saved/Diagnostics/jaguar_canopy/native_first_last_contact.png"
+  ],
+  "observations": [
+    "Viewed first/final frames of all three actual Unreal captures together. Closed canopy, recognizable Jaguar silhouette, attached fixed gear, continuous surfaces and consistent orientation are suitable for distant use.",
+    "Twelve actual RGB frames and 768 shutter samples passed independent image and pose checks. All 617 shared Python tests and five bounded flight cases passed."
+  ],
+  "limitations": [
+    "Approximate Jaguar family appearance and generic subsonic motion; no exact variant, calibrated handling, manufacturer CAD or detailed cockpit claim.",
+    "The canopy is a bounded geometric adaptation, not an original rigid hinge restoration. Fixed gear and neutral original unbranded paint remain.",
+    "Aircraft integration images do not accept worldwide terrain, water or scenery fidelity."
+  ]
+}

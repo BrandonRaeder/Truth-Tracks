@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "tools/ASSET_PIPELINE_LICENSE",
+  "grant": "Only the original code and original integration contributions listed here are granted under MIT. No Unreal Engine source, other pre-existing code, downloaded asset or geographic data is relicensed.",
+  "files": [
+    "tests/coastal_mesh.cpp",
+    "tools/test_coastal_mesh.cmd",
+    "tools/benchmark_coastal_mesh.py"
+  ],
+  "original_integration_contributions_only": [
+    {"file": "Source/TruthTracks/AdaptiveLakeMesh.h", "scope": "Optional contact-first coastal refiner, continuous projected camera edge selection, conforming projected-priority budget pass and explicit coverage/quality statistics; existing lake refiner remains unchanged."},
+    {"file": "Source/TruthTracks/TruthCoastalDetail.cpp", "scope": "Swept full visual ship boxes, generic coastal quality options, conservative GPU-position/FP16 UV1 upload readback and bounded exact submitted-geometry recording."},
+    {"file": "Source/TruthTracks/TruthWater.cpp", "scope": "Conservative float32-position incident-edge stamping to exact-half UV1 for runtime coastal/context procedural meshes, preserving existing other attributes."},
+    {"file": "Source/TruthTracks/TruthSimulation.h", "scope": "Coastal refinement/geometry recording member declarations and state only."}
+  ]
+}

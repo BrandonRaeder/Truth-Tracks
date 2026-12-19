@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "asset": "Folcke Wulf F 19 Ente",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/source.zip",
+    "sha256": "59be1cbc73ce46edc0369c55eabba7253bb6623789e11a7b74a54b2c898a49b1",
+    "bytes": 4883410
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/extracted/Focke-Wulf-F19-Ente/f19-complet.blend",
+    "bytes": 12138540,
+    "archive_entry": "Focke-Wulf-F19-Ente/f19-complet.blend",
+    "sha256": "562abc3d86bb12b458336b49e2c5f28c115d52c6117b74eb90286d3c09d16ade"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66409",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "d53af1f84168360706b3a4502df0ef652d676b1b51d5866ecdf1dd1a4d357ab2"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/extracted/Focke-Wulf-F19-Ente/Read-Me.txt",
+      "sha256": "dd998b70ace979d5cdced8a3265b89bb98e47a15979607cc5b668063891ac8b9"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent named-author archive grant for selected meshes and reviewed BARANGER exterior atlas. Detailed instrument layers excluded, remaining images omitted."
+  ],
+  "selected_objects": [
+    "barreau",
+    "barreauporte",
+    "cabine",
+    "cable",
+    "axes",
+    "contour",
+    "derives",
+    "Front Gear",
+    "Front Wheel",
+    "Fuselage",
+    "Glass",
+    "Glass Door",
+    "Int Glass",
+    "Int Glass Door",
+    "interieur",
+    "intporte",
+    "inttour",
+    "Left Aileron",
+    "Left Elevator",
+    "Left Engine",
+    "Left Gear",
+    "Left Prop",
+    "Left Spinner",
+    "Left Wheel",
+    "moteurs",
+    "porte",
+    "renforts",
+    "rideau",
+    "rideauporte",
+    "Right Aileron",
+    "Right Elevator",
+    "Right Engine",
+    "Right Gear",
+    "Right Prop",
+    "Right Spinner",
+    "Right Wheel ",
+    "Rudder",
+    "seat",
+    "Stabilizer Horizontal",
+    "tourcabine",
+    "trous",
+    "Wing"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/legacy_migration_562abc3d86bb12b45833/Textures/85f1ddf362d692344f82.png",
+      "sha256": "85f1ddf362d692344f821d030bdf2b9951262a0477770b6f28d3e0fc2d23cb7b"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/legacy_migration_562abc3d86bb12b45833/Textures/a998bf5cede7c2c54866.png",
+      "sha256": "a998bf5cede7c2c548662f6c25a891f5a8cdbaf462502c76f1799caa3b39bc0e",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior atlas inspected: Focke Wulf F19,2012 BARANGER Emmanuel; D-1960 markings. Both legacy image names resolve to the same reviewed atlas."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/legacy_migration_562abc3d86bb12b45833/Textures/a7687568f440c0f1240f.png",
+      "sha256": "a7687568f440c0f1240ff2198a4d4167f9157048f0e4d67bd6a262b8c963f9eb",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior atlas inspected: Focke Wulf F19,2012 BARANGER Emmanuel; D-1960 markings. Both legacy image names resolve to the same reviewed atlas."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/legacy_migration_562abc3d86bb12b45833/Textures/a998bf5cede7c2c54866.png",
+      "sha256": "a998bf5cede7c2c548662f6c25a891f5a8cdbaf462502c76f1799caa3b39bc0e",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior atlas inspected: Focke Wulf F19,2012 BARANGER Emmanuel; D-1960 markings. Both legacy image names resolve to the same reviewed atlas."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

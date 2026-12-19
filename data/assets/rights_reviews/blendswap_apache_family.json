@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "asset": "Apache Helicopter",
+  "original_source": {
+    "sha256": "af100b2e9c5b80976587e96d758a6e668cdb559a5d499e98ed28d301a8b1191c",
+    "archive_entry": "apache helicopter.blend",
+    "file": "Saved/AssetReview/downloads/1ac5ad05f9ee9ced5934/extracted/apache helicopter.blend",
+    "bytes": 5546384
+  },
+  "archive": {
+    "file": "Saved/AssetReview/downloads/1ac5ad05f9ee9ced5934/source.zip",
+    "sha256": "1ac5ad05f9ee9ced593411437d1404547050de4fb892da62834da418a945279f",
+    "bytes": 2196294
+  },
+  "author": "ericblender7",
+  "selected_grant": "CC-BY-3.0",
+  "license_evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/1ac5ad05f9ee9ced5934/extracted/74535 - Apache Helicopter - License.html",
+      "sha256": "8904ea9f0e03a302cbe04147f9d21157df762b5ba14a1557afcde611acfd9334"
+    }
+  ],
+  "primary_dimensions": [
+    {
+      "file": "Saved/AssetReview/held_aircraft_evidence/apache_camrad_d694acc16515d369.pdf",
+      "sha256": "d694acc16515d369c706cdeca98efea272dd6b3439f4b3a67dfd434c1049ec89"
+    },
+    {
+      "file": "Saved/AssetReview/held_aircraft_evidence/apache_genhel_1e47cf6d76599966.pdf",
+      "sha256": "1e47cf6d76599966c11186f6e56646e6686a1e6656b93249cba1586a1a52dcb2"
+    }
+  ],
+  "selected_objects": [
+    "BODY",
+    "BODY.001",
+    "BezierCurve",
+    "Cube",
+    "Cube.001",
+    "Cube.002",
+    "Cube.003",
+    "Cylinder",
+    "Cylinder.001",
+    "Cylinder.002",
+    "Cylinder.003",
+    "Cylinder.004",
+    "Cylinder.005",
+    "Cylinder.006",
+    "Cylinder.007",
+    "Cylinder.008",
+    "Cylinder.009",
+    "Cylinder.010",
+    "Cylinder.011",
+    "Cylinder.012",
+    "Cylinder.013",
+    "Cylinder.014",
+    "Cylinder.015",
+    "Cylinder.016",
+    "Cylinder.019"
+  ],
+  "authoring": {
+    "file": "reports/apache_rotor_repair_authoring.json",
+    "sha256": "713fe59d04a224ca7bec0265b81ab73e3ed3db5f64e34b508b4db122ad7e3a41"
+  },
+  "geometry_changes": {
+    "uniform_source_to_m_scale": 1.7135684963540996,
+    "vertical_source_fit": 0.7539689212427276,
+    "body_length_m": 14.679167999999999,
+    "main_radius_m": 7.315200071500328,
+    "tail_radius_m": 1.3959840316726952,
+    "main_phase_rad": -0.7518258219632742,
+    "tail_layout": [
+      {
+        "source_blade_component": 17,
+        "attached_component_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18
+        ],
+        "tip_phase_rad": -1.5707963267948966,
+        "rotation_rad": -0.3138035440783349
+      },
+      {
+        "source_blade_component": 35,
+        "attached_component_indices": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "tip_phase_rad": 3.665191429188092,
+        "rotation_rad": 6.492980649075934
+      },
+      {
+        "source_blade_component": 53,
+        "attached_component_indices": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "tip_phase_rad": 1.5707963267948966,
+        "rotation_rad": -0.3138034000906933
+      },
+      {
+        "source_blade_component": 71,
+        "attached_component_indices": [
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "tip_phase_rad": 0.5235987755982988,
+        "rotation_rad": 0.2097951058485774
+      }
+    ],
+    "main_hub_height_reference_m": 3.8313360000000003,
+    "tail_swept_height_m": 4.258056000000001,
+    "tail_hub_z_shift_m": -0.2836237958645742,
+    "all_corner_bindings_unchanged": true,
+    "all_sharp_edge_flags_unchanged": true,
+    "scope": "AH64A-reference-envelope family approximation with explicit vertical/radial/layout repairs. No manufacturer CAD,exact serial,measured CG,blade flapping,teetering,cyclic-pitch or source hub-linkage calibration. Rotor spin signs are visual assumptions; speeds follow GENHEL data."
+  },
+  "retained_images": [],
+  "retained_scripts": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Specific independently packaged CC BY3 mesh grant with original scalar finishes. Explicit envelope,shaft and rotor-layout repair; no warranty of upstream title,exact variant,manufacturer CAD or flight handling."
+}

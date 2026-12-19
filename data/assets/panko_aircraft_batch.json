@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_Mosquito",
+      "title": "Mosquito DH.98",
+      "display_name": "Mosquito DH.98 (experimental cruise)",
+      "reference": "https://www.dehavillandmuseum.co.uk/aircraft/de-havilland-dh98-mosquito-fb-mk-vi/ ; deHavilland Aircraft Museum FBVI page lists span16.5m,2x1460hp and loaded10096kg. Only span is used as an independent metric anchor. Exact source mark,manufacturer length,height,continuous power and handling remain unverified; no B35 dimensions substituted.",
+      "prior": {
+        "mass": 9000.0,
+        "area": 42.2,
+        "power": 1800000.0,
+        "speed": 115.0,
+        "envelope": [
+          80.0,
+          150.0
+        ],
+        "controller": "coordinated_energy_v4",
+        "zero_alpha_lift_coefficient": 0.35
+      },
+      "rotors": [
+        {
+          "role": "PropellerLeft",
+          "objects": [
+            "PropellerLeft"
+          ],
+          "pivot": [
+            -1.2905761007177574,
+            -2.106178708268876,
+            -0.012436311668978739
+          ],
+          "pivot_basis": "Centroid of the three balanced source blade meshes on this side, source-world coordinates; independent source-axis partition.",
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800.0
+        },
+        {
+          "role": "PropellerRight",
+          "objects": [
+            "PropellerRight"
+          ],
+          "pivot": [
+            1.2905761039460715,
+            -2.106178689288989,
+            -0.012436313052928825
+          ],
+          "pivot_basis": "Centroid of the three balanced source blade meshes on this side, source-world coordinates; independent source-axis partition.",
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800.0
+        }
+      ],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_HarrierII",
+      "title": "Harrier II",
+      "display_name": "Harrier II (experimental cruise)",
+      "reference": "https://www.navair.navy.mil/product/AV-8B-Harrier ; USN NAVAIR lists AV8B span9.25m,length14.12m. Source page identifies GR7/GR9/AV8B family approximation; exact mark and gear-up height unverified. Forward cruise only: no hovering,vertical takeoff,nozzle transition,ground/ship contact or short-field acceptance.",
+      "prior": {
+        "mass": 9000.0,
+        "area": 22.6,
+        "thrust": 95000.0,
+        "speed": 160.0,
+        "envelope": [
+          100.0,
+          240.0
+        ],
+        "controller": "coordinated_energy_v4",
+        "propulsion": "jet_thrust_prior"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Predator",
+      "title": "MQ-1B Predator",
+      "display_name": "MQ-1B Predator (experimental cruise)",
+      "reference": "https://www.holloman.af.mil/Portals/101/Environmental%20documents/DTIC_a635485%20%20FEA%20MQ-1%20MQ-9%202nd%20FTU%20HAFB.pdf?ver=2017-07-25-165248-317 ; USAF Holloman2008 MQ1/MQ9 area-development assessment lists older MQ1 span14.8m,length8.22m. The USAF September2015 factsheet instead lists55ft/16.8m span; do not conflate these configurations. Source accepted as older-span family approximation,not an identified serial.",
+      "prior": {
+        "mass": 850.0,
+        "area": 11.5,
+        "power": 74000.0,
+        "speed": 40.0,
+        "envelope": [
+          30.0,
+          55.0
+        ],
+        "controller": "coordinated_energy_v4",
+        "zero_alpha_lift_coefficient": 0.6,
+        "zero_lift_drag_coefficient": 0.022
+      },
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "Propelers"
+          ],
+          "pivot": [
+            0.000676697406315793,
+            2.967750653303021,
+            0.19741398416449718
+          ],
+          "pivot_basis": "Centroid of the balanced source pusher blade/spinner assembly in frozen source-world coordinates; visual pivot, not manufacturer propeller CAD.",
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2100.0
+        }
+      ],
+      "motion_type": "fixed_wing"
+    }
+  ]
+}

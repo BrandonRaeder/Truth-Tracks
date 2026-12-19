@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_SuperEtendard",
+  "title": "Dassault-Breguet Super Etendard (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/legacy_migration_5c0ddb3bd4333f217bbc/derived.blend",
+    "sha256": "5f950e5410bec5ac2961403ece9139c60a5b42db9e82cc02f44e8b46bdd4762e"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/extracted/Super-Etendard/super-etendard.blend",
+    "bytes": 4402204,
+    "archive_entry": "Super-Etendard/super-etendard.blend",
+    "sha256": "5c0ddb3bd4333f217bbcd383d9e39b02c1991ddae135316af4a0e6d1b8049b27"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69724",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "f1e31cce6f4a6e810cb472a6e6046c9d004779955608ae89b093b9b7cbc3f09d"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/extracted/Super-Etendard/Read-Me.txt",
+        "sha256": "b12d8a88fa837ac88022a9c6dcec56368728707fcf20eccd33bcdf95fe7e8b9f"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_superetendard.json",
+        "sha256": "4d71599a825e4a97757a5ffe80ccf64d54548d7e6d04922cf66ebf2846ec05eb"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.6,
+      "length": 14.31,
+      "height": 3.85
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.museeairespace.fr/aller-plus-haut/collections/dassault-super-etendard-modernise-sem-64/ ; museum SEM64 span/length/height. Source is family geometry, no exact modernization fit claim. Height checked with all three tire contacts level before authored gear-up conversion."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "ailettes",
+        "ajouts",
+        "antennes",
+        "attacheD",
+        "attacheG",
+        "attaches",
+        "axeAB",
+        "axeAC",
+        "axeAD",
+        "axeAH",
+        "axeD",
+        "axeDB",
+        "axeDC",
+        "axeDD",
+        "axeG",
+        "axeGB",
+        "axeGC",
+        "axeGD",
+        "boutaileD",
+        "boutaileG",
+        "boutslatD",
+        "boutslatG",
+        "caches",
+        "canopy",
+        "capot1",
+        "capot2",
+        "crosse",
+        "direction",
+        "freinD",
+        "freinD2",
+        "freinG",
+        "freinG2",
+        "fuselage",
+        "guns",
+        "intcanopy",
+        "interieur",
+        "inttour",
+        "inttourcanopy",
+        "intvitres",
+        "porteA1",
+        "porteA2",
+        "porteA3",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "probe",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "seat",
+        "slatD",
+        "slatG",
+        "tourcanopy",
+        "trous",
+        "vitres",
+        "voletavantD",
+        "voletavantG",
+        "voletD",
+        "voletG"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_8": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_9": {
+      "base_color": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_12": {
+      "base_color": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.035,
+        0.045,
+        0.055
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "guns": "TT_Original_DarkMetal",
+    "probe": "TT_Original_Accent",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static airborne gear-up configuration, closed airbrakes and source gear bays; no measured retraction linkage or ground-contact model.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

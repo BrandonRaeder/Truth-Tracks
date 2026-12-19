@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "sources": [
+    {
+      "id": "Pioneer200",
+      "url": "https://www.pioneer-aircraft.de/flugzeuge/200/",
+      "dimensions_m": {
+        "width": 7.55,
+        "length": 6.15
+      },
+      "published_height_m": 2.07,
+      "observed": "Supplier P200UL data:7.55m span,6.15m fuselage length,10.5m2 area,Rotax91280hp. Manufacturer manual revision1.3(2005-05-31) indexed from Aero Club Cremona also gives7.55m/6.15m/2.07m; full33MB manual not read here.",
+      "supporting_url": "https://www.aeroclubcremona.it/files/Pioneer-200-manual.pdf",
+      "limitation": "P200 family supplier scale reference; exact serial/engine/propeller and ground-pose height unverified. Manufacturer current web page omits dimensions and contradicts itself on two/three blades; source three blades retained as an unmeasured visual configuration."
+    },
+    {
+      "id": "TBD",
+      "url": "https://www.midway.org/visit/aircraft-gallery/tbd-devastator",
+      "dimensions_m": {
+        "width": 15.24,
+        "length": 10.668000000000001
+      },
+      "published_height_m": 4.5974,
+      "observed": "Own museum page:50ft span,35ft length,15ft1in height,422sqft wing,900hp engine,three-blade variable-pitch propeller.",
+      "limitation": "Museum aircraft-family envelope. Proper-rigid source wing-root closure accepted; exact serial,gear loading,engine continuous rating,RPM and flight handling remain uncalibrated."
+    },
+    {
+      "id": "S11",
+      "url": "https://kluhv.nl/portfolio/fokkers11/",
+      "dimensions_m": {
+        "width": 11.0,
+        "length": 8.18
+      },
+      "published_height_m": 2.4,
+      "observed": "Operating historic flight:S11.1 span11.00m,length8.18m,height2.40m,LycomingO435A190metricHP,maxweight1100kg.",
+      "limitation": "Operating fleet family envelope; source cowl closure matched to closed opposite source panel. Level-flight versus tyre-supported height remains separate. Aviodrome currently prints8.15m for both length and span; do not use that conflicting span."
+    },
+    {
+      "id": "VegaFloats",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/240984?AssetId=THF39672",
+      "dimensions_m": {
+        "width": 12.4968,
+        "length": 8.382
+      },
+      "observed": "Museum-owned Vega5B object68.45.1:492in width,330in length. These describe a landplane; only selected airframe/wing dimensions are bound to this reference.",
+      "supporting_url": "https://airandspace.si.edu/collection-objects/lockheed-vega-5b-amelia-earhart/nasm_A19670093000",
+      "limitation": "Vega family wing/airframe scale only. Float configuration extends full length toabout9.07m and height beyond landplane; those envelopes are preserved,not forced to landplane dimensions. Float make/model,buoyancy,water operation and exact subtype remain unverified. NASM indexed corroboration12.49m/8.38m; direct fetch403."
+    },
+    {
+      "id": "Me209",
+      "url": "https://muzeumlotnictwa.pl/en/eksponaty/messerschmitt-me-209-v1-2/",
+      "scale_anchor": "length",
+      "dimensions_m": {
+        "length": 7.24
+      },
+      "observed": "Owning museum page explicitly gives Me209V1 length7.24m. Its span cell renders malformed text \"11 7.8m\"; do not accept a numeric span from that cell. Source SI wing span derived from length anchoring is recorded separately.",
+      "limitation": "Only unambiguous museum7.24m length anchors SI scale. Width is a source-geometry measurement,not independently primary-verified. Earlier open-canopy hold disproved by actual coincident source boundaries. Exact variants,ground height,continuous power,record-speed cooling and handling remain uncalibrated."
+    }
+  ],
+  "scope": "Primary supplier/operator/owning-museum dimension observations verified2026-10-17UTC. Facts do not grant source image/model copyright or calibrate flight dynamics."
+}

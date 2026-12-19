@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "name": "bicycle",
+      "passed": true,
+      "report": "reports\\bicycle_20261017T235005.json",
+      "independent": "reports\\bicycle_20261017T235005_independent.json",
+      "runs": [
+        "Saved\\Runs\\20261017T235023_3BBC474B"
+      ]
+    },
+    {
+      "name": "motorcycle_regression",
+      "passed": true,
+      "report": "reports\\motorcycle_regression_20261017T235005.json",
+      "independent": "reports\\motorcycle_regression_20261017T235005_independent.json",
+      "runs": [
+        "Saved\\Runs\\20261017T235129_DD34F510"
+      ]
+    },
+    {
+      "name": "walking_regression",
+      "passed": true,
+      "report": "reports\\walking_regression_20261017T235005.json",
+      "independent": "reports\\walking_regression_20261017T235005_independent.json",
+      "runs": [
+        "Saved\\Runs\\20261017T235215_5D8354BD"
+      ]
+    }
+  ],
+  "static_camera_duration_copies": [
+    {
+      "source": "Saved/Diagnostics/motorcycle_rider_alki_v2/camera_runtime.json",
+      "source_sha256": "ac2eb09c285fc7d140471cdc64cec71ddb7b537d7820e60975af84ca2fdb62b6",
+      "file": "Saved/Diagnostics/final_human_rider_cameras_20261017T235005/motorcycle_regression.json",
+      "sha256": "43bdde216afc1b276274c0881117bcaa33c7b4918ccb9896f01466989bb1e5b6",
+      "change": "Only declared duration shortened; identical static start/end camera transforms"
+    },
+    {
+      "source": "Saved/Diagnostics/human_motion_alki_population_v1/camera.json",
+      "source_sha256": "3242edf02eefa2a9d38eb45cceb93961ac964c7dc54832f4d54f417fc4dda225",
+      "file": "Saved/Diagnostics/final_human_rider_cameras_20261017T235005/walking_regression.json",
+      "sha256": "75ef221a0a9ee2b7b17700cb0c706ec356886576eba231b25893abd23b3f46d8",
+      "change": "Only declared duration shortened; identical static start/end camera transforms"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Mosquito",
+  "title": "Mosquito DH.98 (original static cruise finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/panko_cruise/Mosquito/flight.blend",
+    "sha256": "3ae9f99ea1d1723b3db43686e132ed60bcf922835d8510012891777a2aaa6600"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/33a06d277b6cf3b5191c/source.blend",
+    "sha256": "33a06d277b6cf3b5191cfa9a16ca037e79d6f6c171fb920705ed19c514e4ddc6",
+    "bytes": 3197980,
+    "archive_entry": "Mosquito DH.98.blend"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/27207",
+    "author": "panko10",
+    "evidence": [
+      {
+        "file": "data/assets/rights_reviews/blendswap_mosquito_source_binding.json",
+        "sha256": "82d44a7d1c18459c45a5b2cd48ff949384805be36cb119cd85eba0bfa19123f7"
+      },
+      {
+        "file": "reports/mosquito_panko_cruise_authoring.json",
+        "sha256": "edf584fc09862ae8d28b8e979f0e4a4054ed1354617570c582bb20ac89ed174f"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_mosquito.json",
+        "sha256": "f5fafb933662fb7825a1fb948df00e9c42dd6e6ee13d75768c08470c8840f1e7"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current individual creator grant/file binding selected; source images/scripts omitted. Fan-art/non-copyright-rights limitations and changes recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 16.5
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.dehavillandmuseum.co.uk/aircraft/de-havilland-dh98-mosquito-fb-mk-vi/ ; deHavilland Aircraft Museum FBVI page lists span16.5m,2x1460hp and loaded10096kg. Only span is used as an independent metric anchor. Exact source mark,manufacturer length,height,continuous power and handling remain unverified; no B35 dimensions substituted."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Cockpit.beams",
+        "Cockpit.glass.1",
+        "Engines",
+        "Flaps.1",
+        "Guns.1",
+        "Guns.2",
+        "Hull",
+        "Hull.ropes",
+        "TT_Original_BombBayCover",
+        "TT_Original_LeftGearCover",
+        "TT_Original_RightGearCover"
+      ]
+    },
+    {
+      "role": "PropellerLeft",
+      "motion": "rotor",
+      "objects": [
+        "PropellerLeft"
+      ],
+      "pivot_source": [
+        -1.2905761007177574,
+        -2.106178708268876,
+        -0.012436311668978739
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Centroid of the three balanced source blade meshes on this side, source-world coordinates; independent source-axis partition."
+    },
+    {
+      "role": "PropellerRight",
+      "motion": "rotor",
+      "objects": [
+        "PropellerRight"
+      ],
+      "pivot_source": [
+        1.2905761039460715,
+        -2.106178689288989,
+        -0.012436313052928825
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Centroid of the three balanced source blade meshes on this side, source-world coordinates; independent source-axis partition."
+    }
+  ],
+  "materials": {
+    "TT_Original_Paint": {
+      "base_color": [
+        0.2,
+        0.25,
+        0.17
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Window": {
+      "base_color": [
+        0.018,
+        0.03,
+        0.045
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Dark": {
+      "base_color": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "metallic": 0.0,
+      "roughness": 0.43,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Static cruise exterior; fixed source controls and stores omitted. Important propellers separated; no retracting gear,cockpit,landing or weapons simulation. Harrier has forward flight only.",
+  "changes": [
+    "Explicit cruise gear/store/interior omissions; fixed source airframe and control surfaces retained.",
+    "Original unmarked scalar paint with opaque glossy windows; all source images/shaders/scripts omitted.",
+    "Two source Mosquito propellers partitioned across the symmetry plane without dropping any blade vertex.",
+    "Source open bomb/gear doors omitted; three original curved lower-envelope covers close the reviewed cruise bay regions. Explicit source cross-section sampling,offsets and bounds recorded; approximate appearance,not manufacturer retraction kinematics or watertight CAD."
+  ]
+}

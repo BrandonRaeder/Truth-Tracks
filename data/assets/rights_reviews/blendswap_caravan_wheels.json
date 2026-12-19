@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-10-15T16:27:25.874401+00:00",
+  "asset": "BlendSwap Cessna 208 Caravan Wheels",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/source.zip",
+    "sha256": "d1844080a0e120646d6bfb2cf9cc4cf6ad3b6ac8e0de33e874152b11f316854d",
+    "bytes": 6357819
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/extracted/Cessna-208-CaravanW/caravanW.blend",
+    "bytes": 9534508,
+    "archive_entry": "Cessna-208-CaravanW/caravanW.blend",
+    "sha256": "15267ff8a5972f5be7e0fac0b1aee596e100f57048c14d02cc20ff57785c2c39"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "https://blendswap.com/blend/8327",
+  "source_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "cf6522386e09e8e3a8e897e3f970037c0f1befd75882f716df6a7fc4453f0fb2"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/d1844080a0e120646d6b/extracted/Cessna-208-CaravanW/Read-Me.txt",
+      "sha256": "00649ffed6c52d19b41e3884ef445e272ec7d61a1efb30c577e0aa4b52ab8510"
+    }
+  ],
+  "decision": "Use the separately offered CC0 grant for the selected source meshes and two original texture images",
+  "basis": [
+    "The downloaded archive explicitly identifies Helijah and offers this blend under CC0; current matching listing also labels it CC0.",
+    "The author Read-Me identifies Emmanuel BARANGER (helijah); the exterior texture separately credits BARANGER Emmanuel, 2010.",
+    "The GPL Read-Me is retained as additional licensing provenance. A creator can offer the same work under independent grants; this is selection of the observed CC0 grant, not conversion of GPL into CC0.",
+    "Selected exterior/basic cabin objects contain no third-party code or fonts. The two used texture files were visually reviewed; no separate creator/license claim was found in the accompanying notices."
+  ],
+  "authority_links": [
+    "https://blendswap.com/terms",
+    "https://www.gnu.org/licenses/gpl-faq.en.html#HeardOtherLicense",
+    "https://creativecommons.org/faq/"
+  ],
+  "scope": "Asset-specific source grant review based on publisher and author evidence, not a warranty of title or clearance for every aircraft archive. CC0 does not grant trademark, patent or endorsement rights.",
+  "retained_other_notice": "Read-Me GPL notice retained in evidence; not treated as an additional cumulative condition on the independently offered CC0 copy.",
+  "source_redistribution_review_complete": true,
+  "third_party_rights_pending": false,
+  "runtime_admitted": false
+}

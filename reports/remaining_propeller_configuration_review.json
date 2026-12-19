@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "source_inspection": "reports/remaining_propeller_geometry_inspection.json",
+  "actual_source_views": "Saved/Diagnostics/remaining_propeller/source_contact.png",
+  "inspected_source_count": 18,
+  "prepared_for_native": [
+    "BlendSwap_D3A",
+    "BlendSwap_Alize",
+    "BlendSwap_Do28",
+    "BlendSwap_A26",
+    "BlendSwap_FW200",
+    "BlendSwap_HP42",
+    "BlendSwap_G38"
+  ],
+  "runtime_admitted_by_this_review": false,
+  "held": [
+    {
+      "id": "Pioneer200",
+      "reason": "Source front-hinged canopy open; close against its own airframe boundaries before admission."
+    },
+    {
+      "id": "CaudronG3",
+      "reason": "Primary museum width/length located; height/propeller/ground-reference configuration needs resolution."
+    },
+    {
+      "id": "TBD",
+      "reason": "Source wings folded and whole aircraft saved at14degree ground pitch; full proper-rigid flight configuration required."
+    },
+    {
+      "id": "S11",
+      "reason": "Source maintenance cowls open; cockpit/cowl boundary closure and height datum unresolved."
+    },
+    {
+      "id": "VegaFloats",
+      "reason": "Float meshes omitted from the current exterior selection; restore and review original geometry."
+    },
+    {
+      "id": "Me209",
+      "reason": "Source cockpit canopy open; close against source rim and establish exact V1 references."
+    },
+    {
+      "id": "Saratoga",
+      "reason": "Source doors open and approximately9.88m span resembles short-wing PA32 rather than the primary long-wing Saratoga; exact variant unresolved."
+    },
+    {
+      "id": "Draco",
+      "reason": "Need builder-specific modified-aircraft dimensions and propeller configuration,not standard Wilga assumptions."
+    },
+    {
+      "id": "FokkerTV",
+      "reason": "Own Fokker heritage drawings/history located,but numerical primary span/length reference not yet read."
+    },
+    {
+      "id": "Pe8",
+      "reason": "Corporate-museum project book reference returned404; current readable primary dimensions still needed. Tyre-contact diagnostic height remains separate."
+    },
+    {
+      "id": "Do26",
+      "reason": "Rear engine source shafts tilted10degrees; review full rear nacelle/propeller flight configuration and primary scale references."
+    }
+  ],
+  "additional": "B36 needs separate explicit six-pusher hub/shaft review and mixed-engine flight prior; not included in this18source diagnosis."
+}

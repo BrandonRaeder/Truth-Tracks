@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_APM20", "title": "APM 20 \"Lionceau\"", "layers": [0,1,4],
+      "dimensions": {"width": 8.6, "length": 6.6, "height": 2.4},
+      "reference": "https://www.issoire-aviation.fr/doc_avia_gen/MdVAPM20Ed1R3.pdf ; Edition 1 revision 3, Section 1-3",
+      "pivot": [-3.045254707336426,0.00016555562615394592,-0.125194251537323],
+      "pivot_basis": "Source propeller origin agrees with spinner centre within 0.6 mm in Y/Z.",
+      "paint": [0.78,0.80,0.82], "accent": [0.025,0.12,0.26], "accent_objects": ["bol","direction","cacheA","cacheD","cacheG"],
+      "interior_materials": ["TT_Legacy_10"],
+      "texture_credit": "LH-Clic", "rpm": 2300,
+      "prior": {"mass":600,"area":9.5,"power":59000,"speed":45,"envelope":[32,62]}
+    },
+    {
+      "id": "BlendSwap_Ju87", "title": "Junkers Ju 87 \"Stuka\"", "layers": [0],
+      "dimensions": {"width": 13.8, "length": 11.0, "height": 4.23},
+      "reference": "https://www.aeronautica.difesa.it/en/2023/10/05/junkers_ju_87/ ; family envelope, exact source variant unresolved",
+      "pivot": [-4.989269,0.0000005066,0.2449475005],
+      "pivot_basis": "Spinner bounding centre in Y/Z, blade thickness midpoint in X; source propeller object origin was zero and is not used.",
+      "paint": [0.12,0.15,0.095], "accent": [0.065,0.08,0.06], "accent_objects": ["bol","caches","pieds"],
+      "interior_materials": [],
+      "texture_credit": "Brett Harrison; interior independently credited to Patrizio Melis excluded with layers 1 and 4", "rpm": 2000,
+      "prior": {"mass":4300,"area":32,"power":850000,"speed":75,"envelope":[55,100]}
+    },
+    {
+      "id": "BlendSwap_S6B", "title": "Supermarine S 6B", "layers": [0,1],
+      "dimensions": {"width": 9.144, "length": 8.7884, "height": 3.7338},
+      "reference": "https://planesoffame.org/aircraft/plane-S-6B ; museum replica table based on 1931 model",
+      "pivot": [-2.9804895,0,0.35774949],
+      "pivot_basis": "Spinner bounding centre in Y/Z, blade thickness midpoint in X; blade midpoint Z agrees within 0.2 mm.",
+      "paint": [0.02,0.095,0.24], "accent": [0.45,0.49,0.54], "accent_objects": ["aile","aile2","aileronD","aileronG","dessusnez","bol","sousfloteurs"],
+      "interior_materials": ["TT_Legacy_6"],
+      "texture_credit": "Laurent Hayvel / Emmanuel Baranger", "rpm": 2200,
+      "prior": {"mass":2600,"area":13.5,"power":1750000,"speed":140,"envelope":[110,175]}
+    }
+  ],
+  "held": [{"id":"BlendSwap_DA20","title":"Diamond Da 20 Katana","reason":"At the A1 reference span of 10.84 m the source height is about 2.252 m versus 2.10 m in EASA IM.A.223 Issue 02. Variant/geometry review required; do not stretch or relabel to bypass the 5% dimensional check."}]
+}

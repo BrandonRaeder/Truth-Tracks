@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "asset": "Mirage 2000 5",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/source.zip",
+    "sha256": "7074122bdfd9d14ae6b1c8189bcf92e3b4a18019416db0a831383616bad88bf3",
+    "bytes": 3225613
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/extracted/Mirage-2000/m2000-5.blend",
+    "bytes": 6909688,
+    "archive_entry": "Mirage-2000/m2000-5.blend",
+    "sha256": "fbd19c5e7b47b5fb631a6b638ca91884f2477bc919ef14cf6ca1e2f78e83da2d"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66495",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "ff379f46a89265c2b8f293f38bf4c88a8693f6874f21e24eaf09b225f8898969"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/extracted/Mirage-2000/Read-Me.txt",
+      "sha256": "6284b52b156e17e2f1ae0724efe69f12b4f036aff58243005bf24cd5f53a5f73"
+    }
+  ],
+  "decision": "Select the separately supplied CC0 grant for these named meshes and retained texture files; preserve the GPL author notice as additional provenance.",
+  "basis": [
+    "Archive CC0 notice identifies Helijah; the source Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Explicit exterior/basic interior selection excludes detailed instrument meshes, fonts and source scripts.",
+    "Retained exterior textures for Arado and Mirage visibly credit BARANGER. Original plain materials replace the separately credited Alpha Jet livery and branded Falcon exterior."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailettes",
+    "antennes",
+    "axeA1",
+    "axeA2",
+    "axeAB",
+    "axeAH",
+    "axeD1",
+    "axeD2",
+    "axeD3",
+    "axeD4",
+    "axeDB",
+    "axeDH",
+    "axeG1",
+    "axeG2",
+    "axeG3",
+    "axeG4",
+    "axeGB",
+    "axeGH",
+    "canope",
+    "direction",
+    "elevonD",
+    "elevonG",
+    "entrees",
+    "fuselage",
+    "guns",
+    "intcanopy",
+    "interieur",
+    "inttour",
+    "intverriere",
+    "intvitres",
+    "perche",
+    "porteA1",
+    "porteA2",
+    "porteD1",
+    "porteD2",
+    "porteG1",
+    "porteG2",
+    "pylon.C.001",
+    "pylon1.L.002",
+    "pylon1.R",
+    "pylon2.L.002",
+    "pylon2.R",
+    "pylon3.L.002",
+    "pylon3.R",
+    "pylon4.L.002",
+    "pylon4.R",
+    "queue",
+    "roueA",
+    "roueD",
+    "roueG",
+    "seat",
+    "slatD1",
+    "slatD2",
+    "slatG1",
+    "slatG2",
+    "spoilerDB",
+    "spoilerDH",
+    "spoilerGB",
+    "spoilerGH",
+    "trous",
+    "tuyere01.003",
+    "verriere",
+    "vitres"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/8552aab81b99e02ff871.png",
+      "sha256": "8552aab81b99e02ff8716412406c7911d9ed11c475d09a81ee479c5301a1e820"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/1425f9a1dd095168419f.png",
+      "sha256": "1425f9a1dd095168419fc3c69c19b429f03b52a8678efa21a7b4196e73f7c6f3"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/87172c50745f09be9aeb.png",
+      "sha256": "87172c50745f09be9aeb4fad1412be15e8030e8bbd7534e39396f1a36ef66178"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/57c54fe05bb67ec51e0d.png",
+      "sha256": "57c54fe05bb67ec51e0d5aad1dfb41e8dd20e446d816776fdc46be5e3f246946"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/7074122bdfd9d14ae6b1/legacy_migration_fbd19c5e7b47b5fb631a/Textures/ba2509a675a606509e2d.png",
+      "sha256": "ba2509a675a606509e2d7fd1376a6fcf91abe81146a7e1882acb5fb37fdfc477"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Asset-specific grant selection, not blanket clearance for unrelated components or trademark/endorsement rights. Static landing-gear-down geometry; flight admission remains separate."
+}

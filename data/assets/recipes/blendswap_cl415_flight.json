@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_CL415",
+  "title": "Bombardier CL 415 \"Canadair\" (original finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_CL415/cruise.blend",
+    "sha256": "722c59dbd8c341b226ebbe3979e4b4fc111cf439ef97177fb31c8ce3fc562544"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/extracted/Bombardier-415/cl415.blend",
+    "archive_entry": "Bombardier-415/cl415.blend",
+    "bytes": 4327324,
+    "sha256": "aa884d870ff69e9abf69827ae6d9ba6c99583180177170ee9dfb1136e3456da1"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "source_url": "http://www.blendswap.com/blends/view/71254",
+    "license_url": "http://creativecommons.org/licenses/by/3.0",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/extracted/Bombardier-415/Read-Me.txt",
+        "sha256": "9e3f2a7376df83d710b09ab028e3a5eac601ac984581378fb2d402e3fd5d8631"
+      },
+      {
+        "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/extracted/71254 - Bombardier CL 415 %22Canadair%22 - License.html",
+        "sha256": "929e0a71e86b9eb92015d698b5936a531341bd5540379feed5edefa7428247d8"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_cl415.json",
+        "sha256": "a8a27732180dfd3134c22d3507ebacdf20f3be483da53f02b0c20889e68886f5"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC-BY-3.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 28.6,
+      "length": 19.8
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.avincis.com/wp-content/uploads/2024/11/A4-CL-415-Specifications-Flyer-Low-Res.pdf ; operator CL415 brochure, overall land dimensions and28.60m span. Exact serial/mission equipment unverified; no DHC515 relabeling.; ground-reference height validated on original source pose, then removed from gear-up envelope targets"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "cloison",
+        "cotes.001",
+        "derive",
+        "derive2",
+        "direction",
+        "flotteurD",
+        "flotteurG",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "intvitres",
+        "moteurs",
+        "parapD1",
+        "parapD2",
+        "parapG1",
+        "parapG2",
+        "planchet",
+        "profondeur",
+        "surailes",
+        "trappeD",
+        "trappeG",
+        "trous",
+        "vitres",
+        "voletD",
+        "voletG",
+        "TT_ClosedGearBay_11",
+        "TT_ClosedGearBay_12",
+        "TT_ClosedGearBay_13"
+      ]
+    },
+    {
+      "role": "PropellerD",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -5.254786968231201,
+        3.4095985889434814,
+        0.26169800758361816
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+    },
+    {
+      "role": "PropellerG",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -5.254786968231201,
+        -3.4095981121063232,
+        0.26169800758361816
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        0.92,
+        0.64,
+        0.07
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_4": {
+      "base_color": [
+        0.92,
+        0.64,
+        0.07
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_8": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.6,
+        0.035,
+        0.02
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.92,
+        0.64,
+        0.07
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "derive": "TT_Original_Accent",
+    "direction": "TT_Original_Accent",
+    "heliceD": "TT_Original_DarkMetal",
+    "heliceG": "TT_Original_DarkMetal",
+    "profondeur": "TT_Original_Accent",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "CL415 static gear-up cruise: nose-wheel bay and both vertical side-wheel bays capped outward, wheels/struts/doors removed. Wing floats, hull and water-system exterior retained. No water contact, scooping or dumping simulation.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/legacy_migration_aa884d870ff69e9abf69/derived.blend",
+      "sha256": "2ad7c71bcce4614cefe11db423ef45b3412f8e29c98c3e94b3753dc5c07ffc69"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 0.9935725200935777,
+      "bounds_flu_m": [
+        [
+          -9.834068352951483,
+          -14.3,
+          -4.379623837054666
+        ],
+        [
+          9.834068352951482,
+          14.3,
+          4.379623837054665
+        ]
+      ],
+      "dimensions_flu_m": [
+        19.668136705902967,
+        28.6,
+        8.759247674109332
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.006659762328133204,
+        "height": 0.01581486807760317
+      },
+      "dimension_basis": "https://www.avincis.com/wp-content/uploads/2024/11/A4-CL-415-Specifications-Flyer-Low-Res.pdf ; operator CL415 brochure, overall land dimensions and28.60m span. Exact serial/mission equipment unverified; no DHC515 relabeling.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/download2_transport_bays.json",
+      "sha256": "e9dcad5435b217290c802a9a12f4c4ecdf61eac6da4785cdfea68b121a69ab3b"
+    },
+    "removed_objects": [
+      "axeA",
+      "axeD1",
+      "axeD2",
+      "axeD3",
+      "axeD4",
+      "axeG1",
+      "axeG2",
+      "axeG3",
+      "axeG4",
+      "roueA",
+      "roueD",
+      "roueG",
+      "porteD",
+      "porteG"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_11",
+        "source_group": 11,
+        "vertices": 16,
+        "triangles": 14,
+        "bounds": [
+          [
+            -8.489908218383789,
+            -0.36321401596069336,
+            -3.985198974609375
+          ],
+          [
+            -6.700186729431152,
+            0.36321398615837097,
+            -3.0149500370025635
+          ]
+        ],
+        "outward_normal_source": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_12",
+        "source_group": 12,
+        "vertices": 4,
+        "triangles": 2,
+        "bounds": [
+          [
+            -1.4634560346603394,
+            0.6404899954795837,
+            -3.502246141433716
+          ],
+          [
+            -0.691256046295166,
+            1.324552059173584,
+            -1.0477010011672974
+          ]
+        ],
+        "outward_normal_source": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_13",
+        "source_group": 13,
+        "vertices": 4,
+        "triangles": 2,
+        "bounds": [
+          [
+            -1.4634560346603394,
+            -1.3245519399642944,
+            -3.502246141433716
+          ],
+          [
+            -0.691256046295166,
+            -0.6404899954795837,
+            -1.0477010011672974
+          ]
+        ],
+        "outward_normal_source": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "configuration_source": {
+      "file": "data/assets/download2_transport_cruise_configuration.json",
+      "sha256": "8e48e65323b2a77178079f95defed1a53545e28ee9745d0f2eb6d0ca5426c0e8"
+    }
+  }
+}

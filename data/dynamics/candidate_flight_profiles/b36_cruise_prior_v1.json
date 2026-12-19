@@ -1,0 +1,47 @@
+{
+  "id": "b36_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 50.02652309192629,
+  "wing_span_m": 70.104,
+  "wing_area_m2": 443.3,
+  "mass_kg": 120000,
+  "inertia_kg_m2": [
+    11794969.9584,
+    9009550.845601324,
+    19764294.763801258
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.03588990214717318,
+  "nominal_speed_mps": 103.0,
+  "accepted_speed_range_mps": [
+    88.0,
+    130.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Convair B-36 Peacemaker-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://pimaair.org/museum-aircraft/convair-b-36j/ ; Museum J-family span/length anchors SI scale; exact source subtype,manufacturer ground height and RPM unverified. Actual spinner circles and repeated blade geometry define six source shafts; two middle blades recentered by0.10m without span scaling. Selected source diameters about6.078m exceed indexed19ft reference about5percent; original1952 PDF fetch403,so diameter is explicitly uncalibrated. Ground-support diagnostic failed2.75cm tyre-plane spread; no ground-height acceptance.120t scenario mass,15MW total propeller shaft power and density-loss/controller priors are unmeasured; these are not maximum gross/engine-rating performance curves.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar. Separate propeller shaft-power and auxiliary jet-thrust priors. Jets have an independent slew-limited command; initial cruise setting is recorded. No asymmetric engines or measured coupling.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.025,
+  "maximum_climb_mps": 2.0,
+  "maximum_descent_mps": 2.0,
+  "propulsion": "mixed_power_thrust_prior",
+  "power_w": 15000000,
+  "propulsive_efficiency": 0.8,
+  "maximum_thrust_n": 92523.0095974184,
+  "density_lapse_exponent": 0.8,
+  "initial_jet_throttle": 0.0,
+  "jet_throttle_slew_per_s": 0.25
+}

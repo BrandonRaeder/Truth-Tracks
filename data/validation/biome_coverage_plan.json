@@ -1,0 +1,72 @@
+{
+  "scope": "Global generative coverage plan; entries are not visual acceptance claims. Locations are benchmark inputs, never generation branches.",
+  "current_benchmarks_file": "data/validation/biome_demo_locations.json",
+  "additional_biomes": [
+    {
+      "biome": "arctic and alpine tundra",
+      "needs": "Low shrubs, moss and lichen, seasonal snow, exposed ground and treeline",
+      "status": "planned"
+    },
+    {
+      "biome": "boreal forest and taiga",
+      "needs": "Needleleaf diversity, peatlands, sparse understory and seasonal transitions",
+      "status": "planned"
+    },
+    {
+      "biome": "Mediterranean woodland and scrub",
+      "needs": "Drought-adapted tree crowns, shrubs, rocky dry ground and seasonal grasses",
+      "status": "planned"
+    },
+    {
+      "biome": "mangrove and estuary",
+      "needs": "Class 95 woody cover, tidal inundation, prop roots, sediment and brackish water",
+      "status": "planned"
+    },
+    {
+      "biome": "temperate deciduous forest",
+      "needs": "Multiple canopy species and ages, leaf litter, understory and seasonal foliage",
+      "status": "planned"
+    },
+    {
+      "biome": "tropical dry forest",
+      "needs": "Seasonal leaf state, dry-season ground cover and varied canopy shapes",
+      "status": "planned"
+    },
+    {
+      "biome": "steppe and cold desert",
+      "needs": "Sparse graminoids and shrubs, exposed soils and wind-shaped surfaces",
+      "status": "planned"
+    },
+    {
+      "biome": "floodplain and wooded swamp",
+      "needs": "Hydroperiod evidence, swamp tree morphology, wet substrate and shallow seasonal water",
+      "status": "source_backed_US_dated_water_and_canopy_prototype_not_accepted",
+      "evidence_research": "reports/wetland_evidence_research.json",
+      "checkpoint": "reports/foliage_volume_checkpoint.json",
+      "remaining": "Worldwide wetland evidence and hydroperiod coverage; regional forms, knees/epiphytes, microflora, calibrated optics and photorealism acceptance."
+    },
+    {
+      "biome": "peat bog and fen",
+      "needs": "Water-table evidence, peat and moss hummocks, sedges, low shrubs and seasonal saturation",
+      "status": "planned"
+    },
+    {
+      "biome": "salt marsh and tidal flat",
+      "needs": "Tidal elevation compatibility, saline emergent plants, exposed mud and channels",
+      "status": "planned"
+    },
+    {
+      "biome": "river corridor and riparian woodland",
+      "needs": "Connected water surfaces, banks, floodplain moisture and vegetation transitions",
+      "status": "planned"
+    }
+  ],
+  "common_requirements": [
+    "Source-backed location-dependent selection",
+    "Record inference and acquisition dates",
+    "Bounded online downloads and reusable assets",
+    "Ground and aerial render review",
+    "No location-specific generator branches",
+    "No Google imagery ingestion"
+  ]
+}

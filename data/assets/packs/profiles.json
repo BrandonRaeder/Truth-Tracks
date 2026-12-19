@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "local_default_profile": "personal_noncommercial",
+  "release_default_profile": "commercial_ccby",
+  "profiles": {
+    "cc0_core": {
+      "licenses": [
+        "CC0-1.0",
+        "explicit verified public domain"
+      ],
+      "commercial": true
+    },
+    "commercial_ccby": {
+      "extends": "cc0_core",
+      "licenses": [
+        "versioned CC-BY"
+      ],
+      "commercial": true,
+      "credits_required": true
+    },
+    "personal_noncommercial": {
+      "extends": "commercial_ccby",
+      "licenses": [
+        "versioned CC-BY-NC without ShareAlike/ND"
+      ],
+      "commercial": false,
+      "enabled_locally_by_default": true,
+      "credits_required": true
+    }
+  },
+  "source_scope": "Per-model and per-texture independent grants; source location or FlightGear tags do not change a license.",
+  "excluded_pending_compatible_grant": [
+    "GPL",
+    "AGPL",
+    "CC-BY-SA",
+    "CC-BY-NC-SA",
+    "ND",
+    "unknown or conflicting rights"
+  ],
+  "integration_status": "Shared preparation/pack filtering only; no new pack admitted to the fleet UI yet.",
+  "last_user_instruction": "Fixed-wing distant appearance and motion first; animation principally for helicopter/quadrotor rotors. Reuse this pipeline for ships, cars, military vehicles and scenery."
+}

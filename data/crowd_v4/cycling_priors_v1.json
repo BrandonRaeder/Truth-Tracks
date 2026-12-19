@@ -1,0 +1,33 @@
+{
+ "schema_version": 1,
+ "model": "cycling_priors_v1",
+ "status": "Coarse, rounded priors - NOT measured local counts. share = approximate share of daily trips whose main mode is the bicycle, national level, rounded to one significant figure, compiled from national travel surveys and the EU Special Eurobarometer on mobility (main-mode-on-a-typical-day questions); city-level shares (e.g. capitals with dedicated networks) can be far higher or lower. helmet = approximate share of adult cyclists wearing a helmet (observational/self-reported studies; mandatory-helmet countries high). Countries absent from the table use their UN M49 subregion value (Natural Earth SUBREGION names). Used only to scale the expected cyclist flow on mapped cycling infrastructure and the helmet draw; recorded in every crowd file and run manifest so datasets can be re-balanced.",
+ "flow_model": "bikes per hour per directed lane on dedicated infrastructure at the midday time-of-day factor = reference_flow_per_h x share; density = flow / mean speed; runtime count = sum(lane length x density x kind factor) x time-of-day factor",
+ "reference_flow_per_h": 4000,
+ "kind_factor": {"cycleway": 1.0, "road_lane": 0.8, "shared_path": 0.5, "connector": 0.0},
+ "speed_mps": {"mean": 4.6, "adult": [3.6, 6.4], "elderly": [3.0, 5.0]},
+ "countries": {
+  "NLD": {"share": 0.27, "helmet": 0.03}, "DNK": {"share": 0.16, "helmet": 0.4}, "DEU": {"share": 0.11, "helmet": 0.3}, "BEL": {"share": 0.09, "helmet": 0.15},
+  "SWE": {"share": 0.09, "helmet": 0.45}, "FIN": {"share": 0.08, "helmet": 0.45}, "NOR": {"share": 0.05, "helmet": 0.5}, "AUT": {"share": 0.07, "helmet": 0.25},
+  "CHE": {"share": 0.07, "helmet": 0.45}, "HUN": {"share": 0.09, "helmet": 0.1}, "CZE": {"share": 0.05, "helmet": 0.3}, "SVK": {"share": 0.05, "helmet": 0.3},
+  "SVN": {"share": 0.05, "helmet": 0.3}, "POL": {"share": 0.04, "helmet": 0.2}, "EST": {"share": 0.04, "helmet": 0.3}, "LVA": {"share": 0.04, "helmet": 0.2},
+  "LTU": {"share": 0.03, "helmet": 0.2}, "ITA": {"share": 0.04, "helmet": 0.1}, "FRA": {"share": 0.03, "helmet": 0.3}, "GBR": {"share": 0.02, "helmet": 0.4},
+  "IRL": {"share": 0.02, "helmet": 0.5}, "ESP": {"share": 0.02, "helmet": 0.3}, "PRT": {"share": 0.01, "helmet": 0.3}, "GRC": {"share": 0.02, "helmet": 0.1},
+  "JPN": {"share": 0.13, "helmet": 0.1}, "CHN": {"share": 0.1, "helmet": 0.05}, "TWN": {"share": 0.05, "helmet": 0.1}, "KOR": {"share": 0.02, "helmet": 0.2},
+  "IND": {"share": 0.07, "helmet": 0.02}, "BGD": {"share": 0.06, "helmet": 0.02}, "PAK": {"share": 0.04, "helmet": 0.02}, "VNM": {"share": 0.06, "helmet": 0.05},
+  "THA": {"share": 0.02, "helmet": 0.1}, "IDN": {"share": 0.02, "helmet": 0.1}, "PHL": {"share": 0.01, "helmet": 0.1},
+  "USA": {"share": 0.006, "helmet": 0.5}, "CAN": {"share": 0.015, "helmet": 0.5}, "AUS": {"share": 0.012, "helmet": 0.9}, "NZL": {"share": 0.012, "helmet": 0.9},
+  "MEX": {"share": 0.02, "helmet": 0.1}, "BRA": {"share": 0.025, "helmet": 0.1}, "COL": {"share": 0.03, "helmet": 0.2}, "ARG": {"share": 0.02, "helmet": 0.15}, "CHL": {"share": 0.02, "helmet": 0.4},
+  "ZAF": {"share": 0.005, "helmet": 0.3}, "KEN": {"share": 0.02, "helmet": 0.02}, "NGA": {"share": 0.01, "helmet": 0.02}, "EGY": {"share": 0.01, "helmet": 0.02}
+ },
+ "subregions": {
+  "Western Europe": {"share": 0.06, "helmet": 0.25}, "Northern Europe": {"share": 0.06, "helmet": 0.4}, "Eastern Europe": {"share": 0.03, "helmet": 0.2},
+  "Southern Europe": {"share": 0.02, "helmet": 0.2}, "Eastern Asia": {"share": 0.07, "helmet": 0.1}, "South-Eastern Asia": {"share": 0.03, "helmet": 0.1},
+  "Southern Asia": {"share": 0.06, "helmet": 0.02}, "Western Asia": {"share": 0.01, "helmet": 0.1}, "Central Asia": {"share": 0.02, "helmet": 0.05},
+  "Northern America": {"share": 0.008, "helmet": 0.5}, "Central America": {"share": 0.02, "helmet": 0.1}, "South America": {"share": 0.02, "helmet": 0.15},
+  "Caribbean": {"share": 0.01, "helmet": 0.1}, "Northern Africa": {"share": 0.01, "helmet": 0.02}, "Eastern Africa": {"share": 0.03, "helmet": 0.02},
+  "Western Africa": {"share": 0.02, "helmet": 0.02}, "Middle Africa": {"share": 0.02, "helmet": 0.02}, "Southern Africa": {"share": 0.008, "helmet": 0.2},
+  "Australia and New Zealand": {"share": 0.012, "helmet": 0.9}, "Melanesia": {"share": 0.01, "helmet": 0.05}, "Micronesia": {"share": 0.01, "helmet": 0.05},
+  "Polynesia": {"share": 0.01, "helmet": 0.05}, "global": {"share": 0.03, "helmet": 0.2}
+ }
+}

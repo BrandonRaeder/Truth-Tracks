@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "license_file": {
+    "file": "tmp/pedestrian_surfaces_v1/snapshots/Source/TruthTracks/PEDESTRIAN_SURFACE_LICENSE",
+    "sha256": "d2b158ef95238f5c6b74c7d28839a6bbb7e3604181dfb40a6434430387019479",
+    "bytes": 2560
+  },
+  "stage_only": true,
+  "native_acceptance": {
+    "status": "pending_build_render_and_actual_saved_readback",
+    "unreal_launched_by_this_stage": false
+  },
+  "new_original_files": [
+    {
+      "file": "Source/TruthTracks/PEDESTRIAN_SURFACE_LICENSE",
+      "snapshot": "tmp/pedestrian_surfaces_v1/snapshots/Source/TruthTracks/PEDESTRIAN_SURFACE_LICENSE",
+      "sha256": "d2b158ef95238f5c6b74c7d28839a6bbb7e3604181dfb40a6434430387019479",
+      "new": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthPedestrianSurfaces.cpp",
+      "snapshot": "tmp/pedestrian_surfaces_v1/snapshots/Source/TruthTracks/TruthPedestrianSurfaces.cpp",
+      "sha256": "2744b2b6b17330a41b3bdbeb2820941294277f4590d1c584c68e7369c4f3d893",
+      "new": true
+    },
+    {
+      "file": "tools/pedestrian_surface_exclusions.py",
+      "snapshot": "tmp/pedestrian_surfaces_v1/snapshots/tools/pedestrian_surface_exclusions.py",
+      "sha256": "668d198489788f0b76b60ea1bcf5d18061bcfaf361b3f1a1cc1e62491f7823a3",
+      "new": true
+    },
+    {
+      "file": "tools/pedestrian_surface_replay.py",
+      "snapshot": "tmp/pedestrian_surfaces_v1/snapshots/tools/pedestrian_surface_replay.py",
+      "sha256": "4b06236e9e868e44a28f0866f2221016ce0385d8cfdf838e4fa67e5c1742892e",
+      "new": true
+    },
+    {
+      "file": "tools/prepare_pedestrian_scene.py",
+      "snapshot": "tmp/pedestrian_surfaces_v1/snapshots/tools/prepare_pedestrian_scene.py",
+      "sha256": "c1a65144d95fbcc39dfe91840294c9c3dacad8f29b59523c01a500d28a89599e",
+      "new": true
+    },
+    {
+      "file": "tools/prepare_pedestrian_surfaces.py",
+      "snapshot": "tmp/pedestrian_surfaces_v1/snapshots/tools/prepare_pedestrian_surfaces.py",
+      "sha256": "9692d3aad95d240e661c0fe79795208b2c137f48300c65f426e602c0e4b9dba4",
+      "new": true
+    }
+  ],
+  "shared_contributions": [
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "scope": "Only exact additive optional pedestrian state/build/save or physical-mask forwarding/root/source-receipt hunks; no broad file relicensing.",
+      "base_sha256": "fe5b159ac1657941fdd28b3522c765ee4ab6a0ac043dd9550ba8d9d37bfe419c",
+      "snapshot_sha256": "d619cac2b960eb63c47f148062a4a86a0d5e2b365c67e2eeddc313ad559b512a"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "scope": "Only exact additive optional pedestrian state/build/save or physical-mask forwarding/root/source-receipt hunks; no broad file relicensing.",
+      "base_sha256": "1484136822dc29c0f27b1549559239944bd6872096b0d798a95d983b40af8026",
+      "snapshot_sha256": "b0bf1073443f66783b8a038201c64920d6cb9d7a33452410382940ed2ca1b984"
+    },
+    {
+      "file": "tools/prepare_surface_mask.py",
+      "scope": "Only exact additive optional pedestrian state/build/save or physical-mask forwarding/root/source-receipt hunks; no broad file relicensing.",
+      "base_sha256": "85ba69d81216b543b04144a6100d09b9c3829ad401a10d0d8f926b711d0efb55",
+      "snapshot_sha256": "01e166c8627b1d9a403abc23214981205a9f51f2ba5a18f1d83aa0c5611d4488"
+    },
+    {
+      "file": "tools/prepare_context_ground.py",
+      "scope": "Only exact additive optional pedestrian state/build/save or physical-mask forwarding/root/source-receipt hunks; no broad file relicensing.",
+      "base_sha256": "42b345a6ab644740debddcf497c6638bdaacd8170f37ad2176de4c33a6e98307",
+      "snapshot_sha256": "7bce79473a78ecd681896b6d1d1e3a425abeddca1bcf0a8334219c6a137d9e13"
+    },
+    {
+      "file": "tools/prepare_urban_ground.py",
+      "scope": "Only exact additive optional pedestrian state/build/save or physical-mask forwarding/root/source-receipt hunks; no broad file relicensing.",
+      "base_sha256": "db4fd519b62f938232cc3845064c07e3b9fb3d921395b5788c47f979e7eae5ba",
+      "snapshot_sha256": "8e087e1a8c9bd510588f6d3577289c302484889c2378bac26289a3afa70a6577"
+    }
+  ],
+  "patches": [
+    {
+      "file": "tmp/pedestrian_surfaces_v1/integration.patch",
+      "sha256": "e2737daeb3f78357fb571b88a916725fb3ea74931ebf2c6ee9fac174a9097e3b",
+      "bytes": 3114
+    },
+    {
+      "file": "tmp/pedestrian_surfaces_v1/mask_integration.patch",
+      "sha256": "cdb6de08b25fa9194bdbf80e3257b54f85e59e24967c4c5df2465e25d96555f2",
+      "bytes": 29505
+    }
+  ],
+  "diagnostic_original_code": [
+    {
+      "file": "tmp/pedestrian_surfaces_v1/prepare_final_pair.py",
+      "sha256": "393e74bb15ce2b254626504b4ae0b47480e44681a4c098d24b30bc00276bd823",
+      "bytes": 5003
+    },
+    {
+      "file": "tmp/pedestrian_surfaces_v1/check_final_pair.py",
+      "sha256": "2c7c76a7997800fae91648e4994537622a73238c7f8270d85c4e5fad8d0dfdb2",
+      "bytes": 9230
+    },
+    {
+      "file": "tmp/pedestrian_surfaces_v1/prepare_path_views.py",
+      "sha256": "65d593a333cc0fc7045165697f52068f05bf99176e7bc788dd2468308dd228bf",
+      "bytes": 6687
+    },
+    {
+      "file": "tmp/pedestrian_surfaces_v1/test_pedestrian_surfaces.py",
+      "sha256": "b98fe7cb8640ff8ff93e51c066747d07520d6de1d367e83a6eb4e8f669271ced",
+      "bytes": 6333
+    }
+  ],
+  "cpu_acceptance": {
+    "independent_pair": {
+      "file": "tmp/pedestrian_surfaces_v1/final_pair_v7/independent_pair.json",
+      "sha256": "b964b84946d319fbc0796babfc053f2778325b50c4c4e7f3c157164b4a9ecd13",
+      "bytes": 4888
+    },
+    "full_chain": {
+      "file": "tmp/pedestrian_surfaces_v1/final_pair_v7/batch.json",
+      "sha256": "cd2c8408affa832dfd67c3ad4560112018a55b6f58352e2a7d85f1bebaa4a67d",
+      "bytes": 23050
+    },
+    "unit_batch": {
+      "file": "tmp/pedestrian_surfaces_v1/cpu_tests.json",
+      "sha256": "030b665f205423f07b51c40807331e91bbd7855f754d18009340978cc865bb57",
+      "bytes": 683
+    }
+  },
+  "third_party": {
+    "geographic_source_terms": "OpenStreetMap contributors, recorded ODbL-1.0 source receipts. Generated mapped geometry is not relicensed by this MIT code grant.",
+    "source_copyright_url": "https://www.openstreetmap.org/copyright",
+    "existing_texture_provenance": {
+      "file": "data/assets/surfaces/provenance.json",
+      "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a",
+      "bytes": 14613
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "retained_materials": {
+      "concrete": {
+        "asset": "concrete_floor_01",
+        "source": "https://polyhaven.com/a/concrete_floor_01",
+        "dimensions_m": [
+          2.0,
+          2.0
+        ],
+        "authors": {
+          "Rob Tuytel": "All"
+        },
+        "files": {
+          "color": {
+            "path": "data/assets/surfaces/concrete_floor_01/color_4k.png",
+            "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_diff_4k.png",
+            "sha256": "1adcfd039cf1fd50ffc42ad4efb2b27824f65075885e00f7ae23bd7fcc71d8de",
+            "md5": "a285b53b442a93d30eadee020fbf9622",
+            "bytes": 34393129,
+            "resolution": "4k",
+            "color_space": "sRGB",
+            "normal_convention": null
+          },
+          "normal": {
+            "path": "data/assets/surfaces/concrete_floor_01/normal_4k.png",
+            "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_nor_dx_4k.png",
+            "sha256": "cdcef8ea23b7be377fef9bd68866f5c30af05ab09412f5a1b95e28ae1d5e4849",
+            "md5": "dc0d87c0a6f28accb513173e1c40330e",
+            "bytes": 25136467,
+            "resolution": "4k",
+            "color_space": "linear",
+            "normal_convention": "DirectX"
+          },
+          "roughness": {
+            "path": "data/assets/surfaces/concrete_floor_01/roughness_2k.png",
+            "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_floor_01/concrete_floor_01_rough_2k.png",
+            "sha256": "d35f79fe2c67256e6a91b4cf5fb427940aabfd9d93eaa3f256d0071dbaf668f2",
+            "md5": "0d7e48820aaa1e67e2cb5aa624c68207",
+            "bytes": 7738879,
+            "resolution": "2k",
+            "color_space": "linear",
+            "normal_convention": null
+          }
+        }
+      },
+      "asphalt": {
+        "asset": "asphalt_02",
+        "source": "https://polyhaven.com/a/asphalt_02",
+        "dimensions_m": [
+          3.000000238418579,
+          3.0
+        ],
+        "authors": {
+          "Rob Tuytel": "All"
+        },
+        "files": {
+          "color": {
+            "path": "data/assets/surfaces/asphalt_02/color_4k.png",
+            "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_diff_4k.png",
+            "sha256": "4ae49860c0323b7dc123b3e4e63d1d63b4bcd812ea70720f578e18f996556860",
+            "md5": "3e5c919c5cbe490c1fafb1214e6914b5",
+            "bytes": 37864817,
+            "resolution": "4k",
+            "color_space": "sRGB",
+            "normal_convention": null
+          },
+          "normal": {
+            "path": "data/assets/surfaces/asphalt_02/normal_4k.png",
+            "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_nor_dx_4k.png",
+            "sha256": "822f49078461e352b7fc329e0b1087c3415b6f328d107209e040b0e1b9a0a502",
+            "md5": "72c9e1afad03b697a8784988fbca489f",
+            "bytes": 34046778,
+            "resolution": "4k",
+            "color_space": "linear",
+            "normal_convention": "DirectX"
+          },
+          "roughness": {
+            "path": "data/assets/surfaces/asphalt_02/roughness_2k.png",
+            "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_02/asphalt_02_rough_2k.png",
+            "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+            "md5": "abe845088afbcbfd05b8f103488df6b6",
+            "bytes": 2987659,
+            "resolution": "2k",
+            "color_space": "linear",
+            "normal_convention": null
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "Only runtime triangle terrain; native Landscape switch is explicitly rejected.",
+    "Missing widths are labelled 1.5m priors, not surveyed boundaries/curbs.",
+    "Physical mask clearing includes the recorded source pixel diagonal plus .55m grass footprint; no full GPU blade-envelope claim.",
+    "Appearance only: no pedestrian routing, traffic roads, collision or accessibility claim.",
+    "Existing inferred understory only is removed, with exact IDs/reasons and preserved source layer receipt; every mapped/unknown/core/context tree row is preserved."
+  ],
+  "source_only_transitions": [
+    {
+      "file": "tmp/pedestrian_surfaces_v1/encoding_fix_v1/transition.json",
+      "sha256": "fb41be92a8e5a136fd54f3c191c60bcecab230e55c13356686119dbe11b31c82",
+      "bytes": 3316
+    },
+    {
+      "file": "tmp/pedestrian_surfaces_v1/source_receipts_fix_v2/transition.json",
+      "sha256": "10150ac22fb4d142824f208490a8b03cb640b2759c4bf13497a9b912137ab110",
+      "bytes": 2395
+    }
+  ],
+  "cpu_execution_scope": "V7 generated data with its actual preserved pre-fix context producer SHA. The deployment snapshot has only reviewed status/error-text and source-receipt bookkeeping corrections; data hashes are unchanged, not silently rebound."
+}

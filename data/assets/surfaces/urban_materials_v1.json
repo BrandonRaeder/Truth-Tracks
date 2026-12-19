@@ -1,0 +1,289 @@
+{
+  "version": "truthtracks_urban_materials_v1",
+  "passed": true,
+  "source_sha256": {
+    "tools/surface_materials.py": "30cccb889636422e6ecd45850515e8856826194fa0ead7910855964917a08e33",
+    "tools/urban_ground_material.py": "12eb07271d1cabb56dc84dd32eb894fa7ff8ac0c4f4c0d4f2f20949cf905dd81",
+    "tools/author_urban_ground.py": "3a0849578cd21d4d190fe91ab8f5734ee87b70d10ab45fdeb42a7dbc8708dff8",
+    "tools/wet_surface_material.py": "a9b12a4d53c39ff263be8a7d5576317281045274b44308c91eb0910a95a78aba",
+    "tools/context_material_graph.py": "b4e69149896b180872244b5228f90e5d24ae8ecb366bef13b62dc3628d7d6842",
+    "data/assets/surfaces/provenance.json": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a",
+    "data/assets/surfaces/forest_provenance.json": "aeae5fca0a1a48ad8accba3c3f3879171abdb0d0fe96ba52f55a9c3cbc99a047",
+    "data/assets/surfaces/humid_forest_provenance.json": "857f4af2434b7d54984ccf1f20114134e8a16af6eef7b6c4e8f20929f8346726",
+    "data/assets/surfaces/palette_stats.json": "2d9eb9604b631a07f3b6191ed91166be1bcffa9e30d602d0dac4235d3f37d62b"
+  },
+  "materials": {
+    "core": {
+      "path": "/Game/Materials/M_GroundSurfaceUrbanV1.M_GroundSurfaceUrbanV1",
+      "file": "Content/Materials/M_GroundSurfaceUrbanV1.uasset",
+      "sha256": "23128915ada42fdc687b16d5d9b3787f2858df82650101cda3fc4c87d69adea7",
+      "bytes": 797101,
+      "graph_readback": true,
+      "urban_custom_nodes": [
+        {
+          "code_sha256": "fa9b8955d053f6590e4f04079b5e5ae5efc0f5e629fc7ea16902c2d0d8a5c3f5",
+          "inputs": [
+            "Urban",
+            "Unknown",
+            "Forest",
+            "Enabled"
+          ],
+          "count": 1
+        },
+        {
+          "code_sha256": "473ce2bd9162710c8d7037a52e930e878dd10ee07d62597c2f2415156d9b2cdc",
+          "inputs": [
+            "Scan",
+            "Macro",
+            "Strength"
+          ],
+          "count": 2
+        },
+        {
+          "code_sha256": "ad47a4fe7e2a0190cb399096f07f73f3a3763ab4a7a1015984c53b9d194fa4ea",
+          "inputs": [
+            "N",
+            "Scan"
+          ],
+          "count": 2
+        }
+      ],
+      "pbr_scales_m": {
+        "concrete": [
+          2.0,
+          2.0
+        ],
+        "asphalt": [
+          3.000000238418579,
+          3.0
+        ]
+      },
+      "extra_urban_pbr_texture_samples": 6,
+      "class_distance_fade": false,
+      "normal_filter": "Implicit texture derivatives/mips in continuous world-metre UVs",
+      "statistics": {
+        "num_vertex_shader_instructions": 148,
+        "num_pixel_shader_instructions": 1814,
+        "num_samplers": 3,
+        "num_vertex_texture_samples": 0,
+        "num_pixel_texture_samples": 156,
+        "num_virtual_texture_samples": 0,
+        "num_uv_scalars": 0,
+        "num_interpolator_scalars": 0
+      }
+    },
+    "wet": {
+      "path": "/Game/Materials/M_WetGroundUrbanV1.M_WetGroundUrbanV1",
+      "file": "Content/Materials/M_WetGroundUrbanV1.uasset",
+      "sha256": "2c6de61e14dc077f9d2bc815bf9e0bc2a1817c59dc02dcd3243d945f298e2c7f",
+      "bytes": 832069,
+      "graph_readback": true,
+      "urban_custom_nodes": [
+        {
+          "code_sha256": "fa9b8955d053f6590e4f04079b5e5ae5efc0f5e629fc7ea16902c2d0d8a5c3f5",
+          "inputs": [
+            "Urban",
+            "Unknown",
+            "Forest",
+            "Enabled"
+          ],
+          "count": 1
+        },
+        {
+          "code_sha256": "473ce2bd9162710c8d7037a52e930e878dd10ee07d62597c2f2415156d9b2cdc",
+          "inputs": [
+            "Scan",
+            "Macro",
+            "Strength"
+          ],
+          "count": 2
+        },
+        {
+          "code_sha256": "ad47a4fe7e2a0190cb399096f07f73f3a3763ab4a7a1015984c53b9d194fa4ea",
+          "inputs": [
+            "N",
+            "Scan"
+          ],
+          "count": 2
+        }
+      ],
+      "pbr_scales_m": {
+        "concrete": [
+          2.0,
+          2.0
+        ],
+        "asphalt": [
+          3.000000238418579,
+          3.0
+        ]
+      },
+      "extra_urban_pbr_texture_samples": 6,
+      "class_distance_fade": false,
+      "normal_filter": "Implicit texture derivatives/mips in continuous world-metre UVs",
+      "statistics": {
+        "num_vertex_shader_instructions": 148,
+        "num_pixel_shader_instructions": 3272,
+        "num_samplers": 4,
+        "num_vertex_texture_samples": 0,
+        "num_pixel_texture_samples": 158,
+        "num_virtual_texture_samples": 0,
+        "num_uv_scalars": 0,
+        "num_interpolator_scalars": 0
+      }
+    },
+    "context": {
+      "path": "/Game/Materials/M_ContextSurfaceUrbanV1.M_ContextSurfaceUrbanV1",
+      "file": "Content/Materials/M_ContextSurfaceUrbanV1.uasset",
+      "sha256": "6664e44d5aed9cbaedbd76da2cd775b27913d010c5f7d5a92ec558f40da8ae3e",
+      "bytes": 913334,
+      "graph_readback": true,
+      "urban_custom_nodes": [
+        {
+          "code_sha256": "fa9b8955d053f6590e4f04079b5e5ae5efc0f5e629fc7ea16902c2d0d8a5c3f5",
+          "inputs": [
+            "Urban",
+            "Unknown",
+            "Forest",
+            "Enabled"
+          ],
+          "count": 1
+        },
+        {
+          "code_sha256": "473ce2bd9162710c8d7037a52e930e878dd10ee07d62597c2f2415156d9b2cdc",
+          "inputs": [
+            "Scan",
+            "Macro",
+            "Strength"
+          ],
+          "count": 2
+        },
+        {
+          "code_sha256": "ad47a4fe7e2a0190cb399096f07f73f3a3763ab4a7a1015984c53b9d194fa4ea",
+          "inputs": [
+            "N",
+            "Scan"
+          ],
+          "count": 2
+        }
+      ],
+      "pbr_scales_m": {
+        "concrete": [
+          2.0,
+          2.0
+        ],
+        "asphalt": [
+          3.000000238418579,
+          3.0
+        ]
+      },
+      "extra_urban_pbr_texture_samples": 6,
+      "class_distance_fade": false,
+      "normal_filter": "Implicit texture derivatives/mips in continuous world-metre UVs",
+      "statistics": {
+        "num_vertex_shader_instructions": 148,
+        "num_pixel_shader_instructions": 2061,
+        "num_samplers": 3,
+        "num_vertex_texture_samples": 0,
+        "num_pixel_texture_samples": 165,
+        "num_virtual_texture_samples": 0,
+        "num_uv_scalars": 0,
+        "num_interpolator_scalars": 0
+      }
+    }
+  },
+  "sources": {
+    "concrete": {
+      "asset": "concrete_floor_01",
+      "source": "https://polyhaven.com/a/concrete_floor_01",
+      "dimensions_m": [
+        2.0,
+        2.0
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/concrete_floor_01/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_diff_4k.png",
+          "sha256": "1adcfd039cf1fd50ffc42ad4efb2b27824f65075885e00f7ae23bd7fcc71d8de",
+          "md5": "a285b53b442a93d30eadee020fbf9622",
+          "bytes": 34393129,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/concrete_floor_01/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_nor_dx_4k.png",
+          "sha256": "cdcef8ea23b7be377fef9bd68866f5c30af05ab09412f5a1b95e28ae1d5e4849",
+          "md5": "dc0d87c0a6f28accb513173e1c40330e",
+          "bytes": 25136467,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/concrete_floor_01/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_floor_01/concrete_floor_01_rough_2k.png",
+          "sha256": "d35f79fe2c67256e6a91b4cf5fb427940aabfd9d93eaa3f256d0071dbaf668f2",
+          "md5": "0d7e48820aaa1e67e2cb5aa624c68207",
+          "bytes": 7738879,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "provider": "Poly Haven"
+    },
+    "asphalt": {
+      "asset": "asphalt_02",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "dimensions_m": [
+        3.000000238418579,
+        3.0
+      ],
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "files": {
+        "color": {
+          "path": "data/assets/surfaces/asphalt_02/color_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_diff_4k.png",
+          "sha256": "4ae49860c0323b7dc123b3e4e63d1d63b4bcd812ea70720f578e18f996556860",
+          "md5": "3e5c919c5cbe490c1fafb1214e6914b5",
+          "bytes": 37864817,
+          "resolution": "4k",
+          "color_space": "sRGB",
+          "normal_convention": null
+        },
+        "normal": {
+          "path": "data/assets/surfaces/asphalt_02/normal_4k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_nor_dx_4k.png",
+          "sha256": "822f49078461e352b7fc329e0b1087c3415b6f328d107209e040b0e1b9a0a502",
+          "md5": "72c9e1afad03b697a8784988fbca489f",
+          "bytes": 34046778,
+          "resolution": "4k",
+          "color_space": "linear",
+          "normal_convention": "DirectX"
+        },
+        "roughness": {
+          "path": "data/assets/surfaces/asphalt_02/roughness_2k.png",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_02/asphalt_02_rough_2k.png",
+          "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+          "md5": "abe845088afbcbfd05b8f103488df6b6",
+          "bytes": 2987659,
+          "resolution": "2k",
+          "color_space": "linear",
+          "normal_convention": null
+        }
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "provider": "Poly Haven"
+    }
+  },
+  "scope": "New optional physical-surface appearance on unknown only. Existing natural/forest/ground coverage keeps precedence; low-strength chromaticity modulation excludes raw imagery luminance. GPU frame cost/radiometry not accepted by graph audit alone."
+}

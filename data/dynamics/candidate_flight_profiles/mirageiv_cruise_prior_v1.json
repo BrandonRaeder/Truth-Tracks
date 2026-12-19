@@ -1,0 +1,43 @@
+{
+  "id": "mirageiv_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 23.64246877177118,
+  "wing_span_m": 11.84,
+  "wing_area_m2": 78.0,
+  "mass_kg": 20000.0,
+  "inertia_kg_m2": [
+    56074.24000000002,
+    335379.7977745053,
+    371881.33588578005
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.22138660392308188,
+  "nominal_speed_mps": 130.0,
+  "accepted_speed_range_mps": [
+    110.0,
+    150.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Mirage IV-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-iv/ ; Source exact A/P serial and configuration are unverified. No afterburner calibration inferred.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Aerodynamic span is bound to explicit selected wing geometry; visual beam and the unmeasured envelope-based inertia remain separate. Reference subset contains reviewed full main-wing lateral extrema. Span is geometrically bound; area/mass/derivatives remain explicit scenario assumptions. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "zero_lift_drag_coefficient": 0.045,
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 90000.0,
+  "density_lapse_exponent": 0.8
+}

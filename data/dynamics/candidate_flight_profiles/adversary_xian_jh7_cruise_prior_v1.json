@@ -1,0 +1,42 @@
+{
+  "id": "adversary_xian_jh7_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 19.904369704045543,
+  "wing_span_m": 12.8,
+  "wing_area_m2": 52.3,
+  "mass_kg": 23000.0,
+  "inertia_kg_m2": [
+    75366.40000000002,
+    273366.9139875749,
+    331296.6482881962
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.12701116216592595,
+  "nominal_speed_mps": 220.0,
+  "accepted_speed_range_mps": [
+    170.0,
+    280.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured JH-7 family span-scaled proxy-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://odin.t2com.army.mil/WEG/Asset/JH-7_%28Flounder%29_Chinese_Fighter%3A%3ABomber : family reference span only. Selected Army span12.80m. Reference total length21.00m differs from shorter source envelope; no longitudinal stretch or exact A/E subtype/probe definition acceptance.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 110000.0,
+  "density_lapse_exponent": 0.8
+}

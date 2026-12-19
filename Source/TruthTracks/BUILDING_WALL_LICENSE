@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 TruthTracks contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original wall-appearance Software expressly identified below, to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Scope: the new original TruthWallAppearance.h/.cpp, tools/building_wall_appearance.py,
+wall_shader.py, author_wall_materials.py, audit_wall_materials.py,
+test_wall_appearance.py, and deployment_v1/deploy_wall_materials.py and
+deployment_v1/refork_tree_profiles.py in the reviewed wall-appearance stage.
+The new material graph recipes are original code under this grant.
+
+For existing TruthBuildings.cpp, TruthContextFeatures.cpp, TruthMeshPartition.h,
+TruthSimulation.cpp and TruthSimulation.h, this grant covers ONLY the original
+optional wall role/linear-albedo consumers, separate context metre-UV0 and
+retained window-grid UV1, bounded material/provenance readbacks and guarded
+state/save additions in the exact integration.patch identified by
+data/assets/buildings/original_wall_appearance_code.json. It does not relicense
+whole shared files or any unrelated implementation. Future online/UI adapter
+changes have their own separate contribution scope.
+
+Existing texture images, their material input data and associated credits retain
+their recorded CC0 terms; this grant does not replace their source provenance.
+No grant is made here for Unreal Engine, other third-party software or geographic
+observations/OSM geometry. Source code rights do not imply native, image,
+calibrated-reflectance or photorealism acceptance.

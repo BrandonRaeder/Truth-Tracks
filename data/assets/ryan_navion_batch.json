@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_RyanNavion",
+      "title": "Ryan Navion family",
+      "display_name": "Navion family (unmarked,gear-down inspection)",
+      "reference": "Navion-family wingspan33ft5in (10.1854m) from retained NTSB docket specification attachment; a specific1947owner publishes33ft4.5in. Explicit source ailes wing geometry anchors uniform scale; optional source tip tanks remain outside that aerodynamic reference. Full source length remains within5percent of family length. Full height and tip-tank variant remain uncalibrated; no manufacturer CAD claim.",
+      "prior": {
+        "mass": 1200.0,
+        "area": 17.094159360000003,
+        "power": 137954.47632000002,
+        "speed": 50.0,
+        "envelope": [
+          40.0,
+          60.0
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [
+        {
+          "role": "Propeller",
+          "spin_rpm": 2300
+        }
+      ],
+      "motion_type": "fixed_wing"
+    }
+  ]
+}

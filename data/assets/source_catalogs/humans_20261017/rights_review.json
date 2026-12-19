@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "inventory_file": "data/assets/source_catalogs/humans_20261017/inventory.json",
+  "inventory_sha256": "35d45dc5d860f0bcc5162b6b135d01f69b390d3edad51ebe75f6c967f494701d",
+  "geometry_inventory_file": "Saved/AssetStaging/humans_20261017/geometry_inventory.json",
+  "geometry_inventory_sha256": "5e19594bb3b5cfc3cb72145a7552b8f0fac26f5a7e9a8adce865b658bd3d611e",
+  "results": [
+    {
+      "download_name": "Human Male Base Mesh with armature.zip",
+      "archive_sha256": "1823d8516e2d5e7e6a6c89f1e4f5b9affebeb8160925b35392093e070182768c",
+      "decision": "hold_upstream_grant_and_unweighted",
+      "reason": "Packaged CC0 label but explicit Nick Zuccarello upstream free ZBrush model has no compatible upstream grant established here; embedded GPL Blender UI text not retained.651008tri and no weights.",
+      "runtime_admitted": false
+    },
+    {
+      "download_name": "Human Male Basemesh.zip",
+      "archive_sha256": "7478149c641546d7c34f500699ee1c391eaebc2bc2dc9a6c77865c502016fffd",
+      "decision": "eligible_supplied_cc0_unrigged_review_needed",
+      "reason": "Creator contmike CC0 supplied notice. Multiple transformed duplicates/Mirror/Subsurf; select proper canonical object before later conversion.",
+      "runtime_admitted": false
+    },
+    {
+      "download_name": "Mike_Freeman human basemesh.zip",
+      "archive_sha256": "78ef9d6871e9bb110eb90edd1650a7cef4d2680d4d2ac55e53d2a62976f6fb3e",
+      "decision": "eligible_cc0_component_review_complete",
+      "reason": "Explicit creator CC0 text plus publisher CC0. See immutable derived component receipt.",
+      "runtime_admitted": false
+    },
+    {
+      "download_name": "Realistic Female Character.zip",
+      "archive_sha256": "71a12a2d16d318e3f0246f9a5a13faa86d95a92dff97c74fa966991bca48f619",
+      "decision": "eligible_supplied_ccby3_unrigged_review_needed",
+      "reason": "danikreuter CC-BY3 supplied notice. Unrigged legacy mirrored/subdivision objects; later normalization/rigging needed.",
+      "runtime_admitted": false
+    },
+    {
+      "download_name": "Rigged Female Figure.zip",
+      "archive_sha256": "17389c391a2589f820fbfb1dbff2eec007b2e9e1079d0fdec02f4a6eae28e576",
+      "decision": "excluded_ccby_sa3",
+      "reason": "Receipt and embedded Usage explicitly CC-BY-SA3. Ignore under user policy; do not convert/import.",
+      "runtime_admitted": false
+    },
+    {
+      "download_name": "Very Low Poly Human Basemesh.zip",
+      "archive_sha256": "64fbeae160039f29891a608d56debd94b6579a729652940b6cb8a7589ccface5",
+      "decision": "eligible_supplied_ccby3_unrigged_review_needed",
+      "reason": "tweediez CC-BY3 supplied HTML.560tri half mesh plus Mirror; unrigged. Preserve attribution if later converted.",
+      "runtime_admitted": false
+    }
+  ],
+  "scope": "Supplied exact source notices and source inspection; only Mike derivative recommended for pending native import/pose verification. Existing observation inventory is not relabeled."
+}

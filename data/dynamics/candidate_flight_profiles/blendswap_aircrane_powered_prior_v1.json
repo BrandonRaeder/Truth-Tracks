@@ -1,0 +1,55 @@
+{
+  "id": "blendswap_aircrane_powered_prior_v1",
+  "integration": "rotorcraft_powered_v1",
+  "mass_kg": 12000,
+  "inertia_kg_m2": [
+    72241.40390399999,
+    131339.97569170425,
+    167460.67764370426
+  ],
+  "rotor_radius_m": 10.9728,
+  "main_rpm": 185,
+  "maximum_continuous_power_w": 4200000,
+  "induced_power_factor": 1.15,
+  "profile_power_w": 420000,
+  "transmission_efficiency": 0.86,
+  "density_lapse_exponent": 1,
+  "maximum_thrust_weight_ratio": 1.8,
+  "tail_arm_m": 13.329751014709473,
+  "reaction_torque_sign": 1,
+  "drag_area_body_m2": [
+    8,
+    16,
+    18
+  ],
+  "maximum_speed_mps": 45,
+  "maximum_climb_mps": 3,
+  "maximum_descent_mps": 1.5,
+  "maximum_tilt_deg": 25,
+  "collective_slew_per_s": 0.25,
+  "attitude_slew_deg_s": 10,
+  "reference": "https://sikorskyarchives.com/home/sikorsky-product-history/helicopter-innovation-era/sikorsky-s-64/",
+  "reference_scope": "S64E archive table read:72ft main,16ft tail,88ft6 overall,25ft5 height,6600hp transmission limit. Maker2023 PDF read:69ft8 fuselage,9000shp available; main72ft2.85 labelled22.7m is internally inconsistent,so that metric label is not used.",
+  "assumptions": "Independent powered free-flight prior. Fixed governed RPM; no cyclic disk lag,blade flapping,engine-governor/load coupling,airfoil/twist model,measured CG,inertia,ground effect or manufacturer handling calibration. Power reserve and transmission efficiency are unmeasured assumptions. Source height/reference configuration unresolved. Tail moment arm uses measured selected mesh hub separation; CG remains a geometric reference.",
+  "excluded_operations": [
+    "ground contact",
+    "takeoff/landing acceptance",
+    "autorotation",
+    "engine failure",
+    "vortex ring state",
+    "steep descent",
+    "ground effect",
+    "blade stall",
+    "manufacturer handling calibration"
+  ],
+  "runtime_admitted": false,
+  "calibration": "Unmeasured Erickson S 64 E AirCrane-shaped powered prior. Primary main diameter and explicit mesh shaft geometry anchor visuals; mass,inertia,continuous power,drag,rotor loss and controller remain scenario assumptions.",
+  "reference_length_m": 26.640815348185193,
+  "wing_span_m": 19.503636124411365,
+  "minimum_clearance_m": 300.0,
+  "nominal_speed_mps": 20.0,
+  "accepted_speed_range_mps": [
+    0,
+    45
+  ]
+}

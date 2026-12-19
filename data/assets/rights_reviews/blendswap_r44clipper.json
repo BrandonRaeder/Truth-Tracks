@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "asset": "Robinson R44 \"Clipper\"",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/source.zip",
+    "sha256": "fd3c7b20898e81dfa67dc86301c3800ea760f38b0da8119ffb039a65f9b45106",
+    "bytes": 2079735
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/extracted/Clipper/clipper.blend",
+    "bytes": 6166032,
+    "archive_entry": "Clipper/clipper.blend",
+    "sha256": "5adb8e4df6c4cef13f798891ea25215bf7a45bfcdd0dfa04ba32c902f25a0a76"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/67809",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "eb643df187f531e9c1fb2f5b691c3cc18037ba51ad57855f7e1fae561ad4be2f"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/extracted/Clipper/Read-Me.txt",
+      "sha256": "76f916684b61fbe455c82eb42fa56425f34908c6c2c00d1d91568cc753fbec15"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Archive separately grants author geometry under CC0; Read-Me identifies Emmanuel BARANGER. Selected cabin shell/seats have no separately credited contributor. Only matching author exterior paint retained; all other images omitted."
+  ],
+  "selected_objects": [
+    "axe",
+    "axe.001",
+    "axe1",
+    "axe1.001",
+    "axe2",
+    "axe2.001",
+    "blade",
+    "blade.001",
+    "blade1",
+    "blade1.001",
+    "blade2",
+    "blade2.001",
+    "blade3",
+    "blade3.001",
+    "blade4",
+    "blade4.001",
+    "derive",
+    "echappe",
+    "flotteurs",
+    "fuselage",
+    "greenlight",
+    "interieur",
+    "intporteAD",
+    "intporteAG",
+    "intporteBD",
+    "intporteBG",
+    "inttour",
+    "intvitreAD",
+    "intvitreAG",
+    "intvitreBD",
+    "intvitreBG",
+    "intvitres",
+    "lights",
+    "pate",
+    "patins",
+    "planchet",
+    "porteAD",
+    "porteAG",
+    "porteBD",
+    "porteBG",
+    "protection",
+    "redlight",
+    "rotor0",
+    "rotor1",
+    "rotor10",
+    "rotor2",
+    "rotor3",
+    "rotor4",
+    "rotor5",
+    "rotor6",
+    "rotor7",
+    "rotor8",
+    "rotor9",
+    "rotortail",
+    "rotortail1",
+    "rotortail2",
+    "seat",
+    "seat.001",
+    "seat.002",
+    "seat.003",
+    "supportlampe",
+    "trous_1",
+    "verrelampe",
+    "vitreAD",
+    "vitreAG",
+    "vitreBD",
+    "vitreBG",
+    "vitres"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/legacy_migration_5adb8e4df6c4cef13f79/Textures/77c54772e71780af0c7e.png",
+      "sha256": "77c54772e71780af0c7ecd352e6910345367976e9815d0b34c46bc800e1f355e"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/legacy_migration_5adb8e4df6c4cef13f79/Textures/19fad1be06c729918701.png",
+      "sha256": "19fad1be06c729918701b2723507464279d50e8766f8dc5706e69923b03562a2",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2011 visible on Clipper paint"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/legacy_migration_5adb8e4df6c4cef13f79/Textures/27fc5b9a06e4af8987c0.png",
+      "sha256": "27fc5b9a06e4af8987c0bc9418621676589185683b7f49de3797d31bcbc656d3",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2011 visible on Clipper paint"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/legacy_migration_5adb8e4df6c4cef13f79/Textures/16cc642794748ef988fc.png",
+      "sha256": "16cc642794748ef988fce4ab6bab33e69bf3e1120f80538d2644f8667f39c814",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2011 visible on Clipper paint"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/fd3c7b20898e81dfa67d/legacy_migration_5adb8e4df6c4cef13f79/Textures/b967e63d9cd42115577b.png",
+      "sha256": "b967e63d9cd42115577b3863b9a6b3026ec021318958281ac7c7677225187315",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2011 visible on Clipper paint"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

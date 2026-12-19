@@ -1,0 +1,812 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Su34",
+  "title": "Suchoi Su-34 (reference-family approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/remaining_jets/Su34/flight.blend",
+    "sha256": "4768020a098e99d3ae41501f343b64604fcfcdec8a328b2c7b762b7d4f472f57"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/56fa021bc07045fd4c3d/extracted/suchoi.blend",
+    "archive_entry": "suchoi.blend",
+    "sha256": "6dda4dbb4cdfecd431443d2a392819135cc764602bf60eb45d802acc630ca374",
+    "bytes": 6627444
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "author": "simon_k",
+    "source_url": "http://www.blendswap.com/blends/view/25555",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/56fa021bc07045fd4c3d/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "8f01b1dacef0511d5aa6c62dabd8afc673ca0c4c98b29a30cda074dea829e5dc"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_su34.json",
+        "sha256": "29a0ea7aeb608dbdc2a793d82891b9933166b4b60d064fc59f5dced368761ec6"
+      },
+      {
+        "file": "reports/remaining_jet_authoring.json",
+        "sha256": "6efb3b2c303dcffcde7948adb707814ff3d0eac43b297bba9182f668607fd5ab"
+      },
+      {
+        "file": "reports/remaining_jet_primary_references.json",
+        "sha256": "f68da3cb9c95a6d61a7882e787e39ac1133ba7161bb42c654772da94e88b4ffc"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific packaged versioned mesh grant. Publisher bitmap/script graphs omitted; known borrowed components excluded. Source and approximation details retained."
+  },
+  "geometry": {
+    "forward_axis": "+X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 15.2,
+      "length": 23.4,
+      "height": 6.09
+    },
+    "dimension_tolerance_fraction": 0.005,
+    "origin": "bounds_center",
+    "dimension_basis": "https://uacrussia.ru/en/aircraft/lineup/lineup/su-34/ ; UAC Su34E reference envelope23.4m length,15.2m span,6.09m height. Explicit source longitudinal/vertical proportion correction,not measured CAD or exact serial. Navy lists14.7/15.2m alternative spans; these remain documented rather than mixed into the UAC fit."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Su34_Body"
+      ]
+    }
+  ],
+  "materials": {
+    "Duese": {
+      "metallic": 0.7,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.07079269737005234,
+        0.0726536214351654,
+        0.07420018315315247
+      ]
+    },
+    "Metall_Lack_Matt": {
+      "metallic": 0.7,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.16020868718624115,
+        0.16020868718624115,
+        0.16020868718624115
+      ]
+    },
+    "Spiegel": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.1752980649471283,
+        0.1752980649471283,
+        0.1752980649471283
+      ]
+    },
+    "Targetdes_glas": {
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.16,
+      "alpha_mode": "blend",
+      "base_color": [
+        0.6252321004867554,
+        1.0,
+        0.7803651094436646
+      ]
+    },
+    "TruthUnassignedMetal": {
+      "base_color": [
+        0.34,
+        0.36,
+        0.38
+      ],
+      "metallic": 0.12,
+      "roughness": 0.55,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Rocket": {
+      "metallic": 0.08,
+      "roughness": 0.55,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.34,
+        0.36,
+        0.38
+      ]
+    },
+    "Rocket2": {
+      "metallic": 0.08,
+      "roughness": 0.55,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.34,
+        0.36,
+        0.38
+      ]
+    },
+    "Rocket_white": {
+      "metallic": 0.08,
+      "roughness": 0.55,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.34,
+        0.36,
+        0.38
+      ]
+    },
+    "Gurte": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.8099504709243774,
+        0.7579439282417297,
+        0.6302160620689392
+      ]
+    },
+    "Metall_Lack_Matt.001": {
+      "metallic": 0.7,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.31951162219047546,
+        0.31951162219047546,
+        0.31951162219047546
+      ]
+    },
+    "seat_leather": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.36776596307754517,
+        0.36776596307754517,
+        0.36776596307754517
+      ]
+    },
+    "Targetdes_metall": {
+      "metallic": 0.7,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.16457445919513702,
+        0.1828279048204422,
+        0.1985107809305191
+      ]
+    },
+    "blue_paint": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.15440621972084045,
+        0.5202020406723022,
+        0.8654783368110657
+      ]
+    },
+    "Re": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Re.001": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.024540074169635773,
+        0.024540074169635773,
+        0.024540074169635773
+      ]
+    },
+    "Cockpitglas": {
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.16,
+      "alpha_mode": "blend",
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Reifen": {
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.007058163173496723,
+        0.007058163173496723,
+        0.007058163173496723
+      ]
+    },
+    "Radfelge": {
+      "metallic": 0.7,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.3438567519187927,
+        0.5902038216590881,
+        0.25455242395401
+      ]
+    },
+    "Rockettrger": {
+      "metallic": 0.08,
+      "roughness": 0.55,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.34,
+        0.36,
+        0.38
+      ]
+    },
+    "Cockpit": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.14080384373664856,
+        0.14080384373664856,
+        0.14080384373664856
+      ]
+    },
+    "Instrumente_Cockpit": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.012103226967155933,
+        0.012899886816740036,
+        0.011814426630735397
+      ]
+    },
+    "Lampenglas_Bugrad": {
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.16,
+      "alpha_mode": "blend",
+      "base_color": [
+        0.7367054224014282,
+        0.9149948358535767,
+        1.0
+      ]
+    },
+    "Seat": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.5187886953353882,
+        0.5187886953353882,
+        0.5187886953353882
+      ]
+    },
+    "Seat.001": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.10841930657625198,
+        0.10841930657625198,
+        0.10841930657625198
+      ]
+    }
+  },
+  "configuration": "Single retained upper aircraft copy,joined without welding/simplification. Fixed landing gear down and static stores; bounded low-speed inspection flight only,no landing or gear-retraction simulation.",
+  "changes": [
+    {
+      "type": "explicit_reference_family_envelope_fit",
+      "source_dimensions": [
+        9.414345264434814,
+        5.72381854057312,
+        2.502569794654846
+      ],
+      "target_dimensions_flu_m": [
+        23.4,
+        15.2,
+        6.09
+      ],
+      "source_axis_scale": [
+        2.4855684960269837,
+        2.6555698599204787,
+        2.433498563359721
+      ],
+      "relative_shape_fit": [
+        0.9359830948305063,
+        1.0,
+        0.9163752760142383
+      ],
+      "basis": "UAC published Su34E family envelope; source serial/configuration not identified. Explicit6.4-percent longitudinal and8.4-percent vertical correction relative to span anchor,not measured CAD.",
+      "source_to_flu_matrix": [
+        [
+          -2.4855684960269837,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -2.6555698599204787,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.433498563359721,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "parts_joined": 263,
+      "no_vertex_welding": true,
+      "unassigned_material_repair": [
+        {
+          "source_object": "Cube.001",
+          "slot": null,
+          "source_faces": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "reason": "Source object had no material slots."
+        },
+        {
+          "source_object": "Cube.004",
+          "slot": null,
+          "source_faces": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49
+          ],
+          "reason": "Source object had no material slots."
+        },
+        {
+          "source_object": "Cylinder.018",
+          "slot": null,
+          "source_faces": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159
+          ],
+          "reason": "Source object had no material slots."
+        },
+        {
+          "source_object": "Plane.005",
+          "slot": null,
+          "source_faces": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147
+          ],
+          "reason": "Source object had no material slots."
+        }
+      ]
+    }
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "reference_envelope_checked": true,
+    "source_shape_fit": "explicit_reference_family_envelope_fit",
+    "fixed_gear_down": true,
+    "high_poly_source": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "id": "BlendSwap_Adversary_shenyang_j8II",
+  "source_mesh_grant": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+  "primary_reference": {
+    "url": "https://odin.t2com.army.mil/WEG/Asset/0d5368a7d3ed9c0d12a2f1a45eb4900c",
+    "evidence": {
+      "file": "Saved/AssetReview/adversary_evidence/j8_family_odin_observed_fields.json",
+      "sha256": "a74f3a71bd43b418103548bfd9ca579d0f7d1de8da2c43b52ba9d47b033bec86"
+    }
+  },
+  "accepted_dimension": "wing_span_only",
+  "target_span_m": 9.344,
+  "source_derived_dimensions_flu_m": [
+    20.02059533229061,
+    9.344,
+    4.436803642867443
+  ],
+  "uniform_scale_m_per_source_unit": 0.09989507278491956,
+  "overall_length_verified": false,
+  "ground_height_verified": false,
+  "exact_variant_verified": false,
+  "reference_definition": "Source name J8II is misleading: source has nose intake. Displayed as early nose-intake J8-family approximation. Later JZ8F reference span is only a family-scale anchor,not early variant manufacturer certification.",
+  "scope": "Physically scaled distant-view family proxy. Source proportions retained unchanged; no manufacturer CAD,exact variant,pressure-probe length or close-up realism acceptance.",
+  "limitations": [
+    "Metric wingspan is verified against the selected primary reference; overall length and gear-up height remain approximations.",
+    "Mass,inertias,aerodynamics,engine response and bounded controller are explicit scenario priors,not measured type data.",
+    "Specific uploader CC0 declaration is retained with the original source receipt; no source raster,script,interior or exact serial claim."
+  ]
+}

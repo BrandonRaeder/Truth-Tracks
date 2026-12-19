@@ -1,0 +1,41 @@
+{
+  "id": "saratoga_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 8.471957181875506,
+  "wing_span_m": 10.0,
+  "wing_area_m2": 16.21,
+  "mass_kg": 1400,
+  "inertia_kg_m2": [
+    2800.0,
+    3014.510456644343,
+    5523.784933812125
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06449754068799059,
+  "nominal_speed_mps": 65,
+  "accepted_speed_range_mps": [
+    48,
+    85
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured PA-32R / Lance family (approximate)-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from Rounded10m classic short-wing PA32R/Lance-family span appearance anchor. Piper VB840 issued20Aug1976 printed1-2 three-view inspected locally. Source title Saratoga retained in provenance; exact serial/height not calibrated.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "zero_lift_drag_coefficient": 0.035,
+  "propulsion": "power_prior",
+  "power_w": 223700,
+  "propulsive_efficiency": 0.8
+}

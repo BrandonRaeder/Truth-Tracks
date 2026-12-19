@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_H4",
+      "title": "Hughes H4 Hercules",
+      "layers": [
+        0
+      ],
+      "dimensions": {
+        "width": 97.51060000000001,
+        "length": 66.6496,
+        "height": 24.1808
+      },
+      "reference": "https://www.evergreenmuseum.org/exhibit/the-spruce-goose/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions.",
+      "rotors": [
+        {
+          "role": "Rotor1",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -9.634719848632812,
+            -26.155948638916016,
+            6.772853374481201
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Explicit spinner bol radial bounds define shaft Y/Z; blade helice axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "Rotor2",
+          "objects": [
+            "helice.001",
+            "bol.001"
+          ],
+          "pivot": [
+            -10.485719680786133,
+            -19.94394874572754,
+            6.438853740692139
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Explicit spinner bol.001 radial bounds define shaft Y/Z; blade helice.001 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "Rotor3",
+          "objects": [
+            "helice.002",
+            "bol.002"
+          ],
+          "pivot": [
+            -10.98971939086914,
+            -13.785949230194092,
+            5.905853748321533
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Explicit spinner bol.002 radial bounds define shaft Y/Z; blade helice.002 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "Rotor4",
+          "objects": [
+            "helice.003",
+            "bol.003"
+          ],
+          "pivot": [
+            -11.802719116210938,
+            -7.532949209213257,
+            5.420853614807129
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Explicit spinner bol.003 radial bounds define shaft Y/Z; blade helice.003 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "Rotor5",
+          "objects": [
+            "helice.004",
+            "bol.004"
+          ],
+          "pivot": [
+            -11.802719116210938,
+            7.533051252365112,
+            5.420853614807129
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Explicit spinner bol.004 radial bounds define shaft Y/Z; blade helice.004 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "Rotor6",
+          "objects": [
+            "helice.005",
+            "bol.005"
+          ],
+          "pivot": [
+            -10.98971939086914,
+            13.786051273345947,
+            5.905853748321533
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Explicit spinner bol.005 radial bounds define shaft Y/Z; blade helice.005 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "Rotor7",
+          "objects": [
+            "helice.006",
+            "bol.006"
+          ],
+          "pivot": [
+            -10.485719680786133,
+            19.94405174255371,
+            6.438853740692139
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Explicit spinner bol.006 radial bounds define shaft Y/Z; blade helice.006 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "Rotor8",
+          "objects": [
+            "helice.007",
+            "bol.007"
+          ],
+          "pivot": [
+            -9.634719848632812,
+            26.156051635742188,
+            6.772853374481201
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1100,
+          "pivot_basis": "Explicit spinner bol.007 radial bounds define shaft Y/Z; blade helice.007 axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        }
+      ],
+      "paint": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "accent": [
+        0.06,
+        0.12,
+        0.22
+      ],
+      "accent_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "helice.001",
+        "helice.002",
+        "helice.003",
+        "helice.004",
+        "helice.005",
+        "helice.006",
+        "helice.007"
+      ],
+      "silver_objects": [],
+      "texture_credit": "BARANGER Emmanuel 2009/2010",
+      "rights_basis": "Selected main exterior image visibly identifies BARANGER Emmanuel 2009/2010, consistent with Helijah / Emmanuel BARANGER archive grant and Read-Me. Other source images and detailed instruments excluded.",
+      "configuration": "Source pose for scale validation before static cruise authoring; original flight configuration and retraction mechanics not yet accepted.",
+      "prior": {
+        "mass": 135000,
+        "area": 1061,
+        "power": 17900000,
+        "speed": 67,
+        "envelope": [
+          55,
+          82
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_Dolphin",
+      "title": "Douglas Dolphin",
+      "layers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "dimensions": {
+        "width": 18.288,
+        "length": 13.792200000000001
+      },
+      "reference": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/r/rd-4-dolphin.html ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions.",
+      "rotors": [
+        {
+          "role": "RotorLeft",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot": [
+            -4.25662088394165,
+            -1.4140005111694336,
+            1.2749996185302734
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800,
+          "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "RotorRight",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot": [
+            -4.25662088394165,
+            1.4139999747276306,
+            1.2749996185302734
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800,
+          "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        }
+      ],
+      "paint": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "accent": [
+        0.06,
+        0.12,
+        0.22
+      ],
+      "accent_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "heliceG",
+        "heliceD"
+      ],
+      "silver_objects": [],
+      "texture_credit": "BARANGER Emmanuel 2009",
+      "rights_basis": "Selected main exterior image visibly identifies BARANGER Emmanuel 2009, consistent with Helijah / Emmanuel BARANGER archive grant and Read-Me. Other source images and detailed instruments excluded.",
+      "configuration": "Source pose for scale validation before static cruise authoring; original flight configuration and retraction mechanics not yet accepted.",
+      "prior": {
+        "mass": 3800,
+        "area": 55.7,
+        "power": 670000,
+        "speed": 52,
+        "envelope": [
+          42,
+          65
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_Noratlas",
+      "title": "Nord 2501 - \"Noratlas\"",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 32.48,
+        "length": 21.95,
+        "height": 6
+      },
+      "reference": "https://aatlse.org/fr/appareils/n2501-noratlas-alu/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions.",
+      "rotors": [
+        {
+          "role": "RotorLeft",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot": [
+            -6.1314170360565186,
+            -3.57182240486145,
+            0.33322952687740326
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1600,
+          "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "RotorRight",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot": [
+            -6.130717992782593,
+            3.5720006227493286,
+            0.33322952687740326
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1600,
+          "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        }
+      ],
+      "paint": [
+        0.24,
+        0.27,
+        0.2
+      ],
+      "accent": [
+        0.06,
+        0.12,
+        0.22
+      ],
+      "accent_objects": [],
+      "interior_materials": [],
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "silver_objects": [
+        "bolG",
+        "bolD"
+      ],
+      "texture_credit": "Property of derek cowap 07/01/2013; Slowman GAF 99-14 Noratlas2501",
+      "rights_basis": "All source images omitted, including separately credited or unattributed paint: Property of derek cowap 07/01/2013; Slowman GAF 99-14 Noratlas2501. Original scalar finishes replace them; explicitly selected author meshes only.",
+      "configuration": "Source pose for scale validation before static cruise authoring; original flight configuration and retraction mechanics not yet accepted.",
+      "prior": {
+        "mass": 19000,
+        "area": 101.2,
+        "power": 3132000,
+        "speed": 100,
+        "envelope": [
+          75,
+          125
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_DH88",
+      "title": "De Havilland D.H. 88   Comet",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 13.411200000000001,
+        "length": 8.8392
+      },
+      "reference": "https://www.shuttleworth.org/discover/collection/aircraft/de-havilland-dh88-comet ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions.",
+      "rotors": [
+        {
+          "role": "RotorLeft",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot": [
+            -3.4831420183181763,
+            -1.4677630066871643,
+            -0.38659199327230453
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "RotorRight",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot": [
+            -3.4831409454345703,
+            1.4680004715919495,
+            -0.38659199327230453
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        }
+      ],
+      "paint": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "accent": [
+        0.06,
+        0.12,
+        0.22
+      ],
+      "accent_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "heliceG",
+        "heliceD"
+      ],
+      "silver_objects": [],
+      "texture_credit": "BARANGER 2008",
+      "rights_basis": "Selected main exterior image visibly identifies BARANGER 2008, consistent with Helijah / Emmanuel BARANGER archive grant and Read-Me. Other source images and detailed instruments excluded.",
+      "configuration": "Source pose for scale validation before static cruise authoring; original flight configuration and retraction mechanics not yet accepted.",
+      "prior": {
+        "mass": 1800,
+        "area": 19.7,
+        "power": 305000,
+        "speed": 80,
+        "envelope": [
+          55,
+          98
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_Commander500",
+      "title": "Aero Commander 500",
+      "layers": [
+        0,
+        1
+      ],
+      "dimensions": {
+        "width": 14.95,
+        "length": 10.7,
+        "height": 4.42
+      },
+      "reference": "https://www.twincommander.com/models/500 ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions. Family reference; source has three-bladed props and a longer nose, subtype not independently established.",
+      "rotors": [
+        {
+          "role": "RotorLeft",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot": [
+            -2.488401174545288,
+            -1.9540525078773499,
+            -0.3731689602136612
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2300,
+          "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "RotorRight",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot": [
+            -2.488401174545288,
+            1.9540523886680603,
+            -0.3731689229607582
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2300,
+          "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        }
+      ],
+      "paint": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "accent": [
+        0.06,
+        0.12,
+        0.22
+      ],
+      "accent_objects": [
+        "direction",
+        "profondeurD",
+        "profondeurG"
+      ],
+      "interior_materials": [],
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "silver_objects": [
+        "bolG",
+        "bolD"
+      ],
+      "texture_credit": "Main image has no visible author credit; all source images omitted pending separate evidence.",
+      "rights_basis": "All source images omitted, including separately credited or unattributed paint: Main image has no visible author credit; all source images omitted pending separate evidence.. Original scalar finishes replace them; explicitly selected author meshes only.",
+      "configuration": "Source pose for scale validation before static cruise authoring; original flight configuration and retraction mechanics not yet accepted.",
+      "prior": {
+        "mass": 2600,
+        "area": 23.7,
+        "power": 373000,
+        "speed": 80,
+        "envelope": [
+          60,
+          98
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_P38",
+      "title": "lockheed p-38 lightning",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "dimensions": {
+        "width": 15.8496,
+        "length": 11.531600000000001,
+        "height": 3.9116000000000004
+      },
+      "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196280/lockheed-p-38l-lightning/ ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions. Reference is museum P-38L painted as J; source subtype not independently established.",
+      "rotors": [
+        {
+          "role": "RotorLeft",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot": [
+            -4.188728094100952,
+            -2.404047966003418,
+            0.12918049842119217
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": -2400,
+          "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        },
+        {
+          "role": "RotorRight",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot": [
+            -4.188728094100952,
+            2.4040520191192627,
+            0.12918049842119217
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2400,
+          "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+        }
+      ],
+      "paint": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "accent": [
+        0.06,
+        0.12,
+        0.22
+      ],
+      "accent_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "heliceG",
+        "heliceD"
+      ],
+      "silver_objects": [],
+      "texture_credit": "BARANGER Emmanuel 2010",
+      "rights_basis": "Selected main exterior image visibly identifies BARANGER Emmanuel 2010, consistent with Helijah / Emmanuel BARANGER archive grant and Read-Me. Other source images and detailed instruments excluded.",
+      "configuration": "Source pose for scale validation before static cruise authoring; original flight configuration and retraction mechanics not yet accepted.",
+      "prior": {
+        "mass": 7900,
+        "area": 30.4,
+        "power": 2200000,
+        "speed": 120,
+        "envelope": [
+          85,
+          160
+        ]
+      }
+    }
+  ],
+  "held": []
+}

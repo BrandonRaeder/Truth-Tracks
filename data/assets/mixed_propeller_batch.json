@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_B17",
+      "title": "Boeing B 17 \"Flying Fortress\"",
+      "layers": [
+        0
+      ],
+      "dimensions": {
+        "width": 31.623,
+        "length": 22.7838
+      },
+      "reference": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history/pdf/Boeing_Products.pdf ; Uniform span scale and independent length check. Source subtype not established; family-level label retained. Reference is generic Boeing history; no claim of F/G subtype or ground-height acceptance. Level-fuselage source height includes deployed gear.",
+      "rotors": [
+        {
+          "role": "PropellerDE",
+          "objects": [
+            "heliceDE",
+            "bolDE"
+          ],
+          "pivot": [
+            -7.838627576828003,
+            6.504999876022339,
+            -0.18405050598084927
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2000,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+        },
+        {
+          "role": "PropellerDI",
+          "objects": [
+            "heliceDI",
+            "bolDI"
+          ],
+          "pivot": [
+            -8.419923782348633,
+            3.0209994316101074,
+            -0.5850505083799362
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2000,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+        },
+        {
+          "role": "PropellerGE",
+          "objects": [
+            "heliceGE",
+            "bolGE"
+          ],
+          "pivot": [
+            -7.838627576828003,
+            -6.504999876022339,
+            -0.18405050598084927
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2000,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+        },
+        {
+          "role": "PropellerGI",
+          "objects": [
+            "heliceGI",
+            "bolGI"
+          ],
+          "pivot": [
+            -8.419923782348633,
+            -3.0209994316101074,
+            -0.5850505083799362
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2000,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+        }
+      ],
+      "paint": [
+        0.42,
+        0.45,
+        0.36
+      ],
+      "accent": [
+        0.42,
+        0.025,
+        0.018
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [],
+      "texture_credit": "Brett Harrison 2009 credit visible in source exterior texture; texture omitted.",
+      "rights_basis": "Only separately CC0-granted author exterior geometry selected. Brett Harrison 2009 credit visible in source exterior texture; texture omitted. All source images and detailed instruments omitted.",
+      "configuration": "Original source pose before explicit static airborne authoring; no gear animation or ground-operation acceptance.",
+      "prior": {
+        "mass": 22000,
+        "area": 131.92,
+        "power": 3579360,
+        "speed": 95,
+        "envelope": [
+          70,
+          115
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_I16",
+      "title": "Polikarpov I-16",
+      "layers": [
+        0
+      ],
+      "dimensions": {
+        "width": 8.9916,
+        "length": 6.1213999999999995
+      },
+      "reference": "https://www.militaryaviationmuseum.org/aircraft/polikarpov-i-16/ ; Uniform span scale and independent length check. Source subtype not established; family-level label retained. Museum reference is restored 1939 serial 2421028 with replacement engine, not proof of source subtype or historical engine configuration.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -2.7734761238098145,
+            0.0,
+            0.02978399395942688
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2100,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+        }
+      ],
+      "paint": [
+        0.25,
+        0.31,
+        0.17
+      ],
+      "accent": [
+        0.42,
+        0.025,
+        0.018
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [],
+      "texture_credit": "No legible author credit established on the source exterior texture; texture omitted.",
+      "rights_basis": "Only separately CC0-granted author exterior geometry selected. No legible author credit established on the source exterior texture; texture omitted. All source images and detailed instruments omitted.",
+      "configuration": "Original source pose before explicit static airborne authoring; no gear animation or ground-operation acceptance.",
+      "prior": {
+        "mass": 1850,
+        "area": 14.5,
+        "power": 745700,
+        "speed": 80,
+        "envelope": [
+          60,
+          110
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_Yak18T",
+      "title": "Yakolev Yak 18T",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "dimensions": {
+        "width": 11.16,
+        "length": 8.39,
+        "height": 3.4
+      },
+      "reference": "https://beardsell.com/flying/yak/Yak_18T_Pilot_Operating_Handbook.pdf ; Uniform span scale and independent length check. Source subtype not established; family-level label retained. Dimensions from pp11-12 of owner-compiled translated manuals, explicitly unapproved by Yakovlev; original-pose height checked before gear changes.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -4.024940013885498,
+            -1.996755599975586e-06,
+            -0.08922000229358673
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z, blade axial midpoint defines X. RPM is an uncoupled visual prior."
+        }
+      ],
+      "paint": [
+        0.72,
+        0.73,
+        0.74
+      ],
+      "accent": [
+        0.42,
+        0.025,
+        0.018
+      ],
+      "accent_objects": [
+        "direction"
+      ],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [],
+      "texture_credit": "Samaliet 2012 credit visible in source exterior texture; texture omitted.",
+      "rights_basis": "Only separately CC0-granted author exterior geometry selected. Samaliet 2012 credit visible in source exterior texture; texture omitted. All source images and detailed instruments omitted.",
+      "configuration": "Original source pose before explicit static airborne authoring; no gear animation or ground-operation acceptance.",
+      "prior": {
+        "mass": 1550,
+        "area": 18.8,
+        "power": 268452,
+        "speed": 60,
+        "envelope": [
+          45,
+          78
+        ]
+      }
+    }
+  ],
+  "held": []
+}

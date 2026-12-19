@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": {
+    "file": "tools/DATASET_ROAD_REFERENCE_LICENSE",
+    "sha256": "c332cbbc8c813a577b27821d91e108167b3e461b24241dd84225c9ea4424fb3b"
+  },
+  "snapshot_utc": "2026-10-17T23:44:59.133143+00:00",
+  "original_files": {
+    "tests/test_dataset_road_reference.py": "1e762cd2af45e0f6716415aa95e964029726d880efad384991a59216572525ac"
+  },
+  "original_integration_contributions_only": [
+    {
+      "file": "tools/validate_image_dataset.py",
+      "sha256_snapshot": "6ceb971505bc7f970acf25c94fecfdf57b0af2ea418d2d18c44c1666b0a210f9",
+      "scope": "Only original rows() CSV context-manager addition, road_reference() and its caller integration: keyed frame/target union of legacy/generic pose writers; car/van/truck/bus/ground_vehicle complete truth coverage; exact per-target model/class/catalog/hash/support/quaternion checks; duplicate/missing binding refusals. No unrelated renderer/water/fleet/human/rider logic is relicensed."
+    }
+  ],
+  "verification": {
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_dataset_road_reference.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "tests": 6,
+    "passed": true,
+    "tested_at_utc": "2026-10-17T23:44:59.133143+00:00",
+    "scope": "Mixed native/generic writers plus corruption rejection for missing pose/truth frames, cross-file duplicates, catalog class mismatch and unsupported bodies. No UE launched."
+  },
+  "bound_dataset_recheck": {
+    "file": "reports/people_ui_dataset_20261017T233911_rechecked.json",
+    "sha256": "1124175cc3323b1963075abbf6bf9ce230b033bb697fb8185e3a99faa1ef0b5c"
+  },
+  "boundary": "Original project code only; no downloaded vehicle/human asset rights or Unreal/Blender dependencies are granted by this inventory."
+}

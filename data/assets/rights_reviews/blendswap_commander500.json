@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "asset": "Aero Commander 500",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/source.zip",
+    "sha256": "9c7471579291297c81ce6a291798a0ecb4cc1d02fa7d5286e25d3f9b7188f826",
+    "bytes": 3168337
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/extracted/Aero-Commander/commander.blend",
+    "bytes": 6237444,
+    "archive_entry": "Aero-Commander/commander.blend",
+    "sha256": "d911186b9a7894e2f866a0102819ccbe7cc9dfbcce10e1e08abcec3b482b037f"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66578",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/extracted/Aero-Commander/Read-Me.txt",
+      "sha256": "a3a12eb28489602262a746fceec82a022254085ed37ff6b820f48590a68d1d0c"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "5ce3d5210cd3568e8c0146a1e43af75ab92c750c9aa92076e05f3acb5d63db33"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "All source images omitted, including separately credited or unattributed paint: Main image has no visible author credit; all source images omitted pending separate evidence.. Original scalar finishes replace them; explicitly selected author meshes only."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "airs",
+    "antennes",
+    "axeA",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "beacontrs",
+    "bolD",
+    "bolG",
+    "cables",
+    "cachescables",
+    "charniere1",
+    "charniere2",
+    "direction",
+    "echappes",
+    "fuselage",
+    "heliceD",
+    "heliceG",
+    "interieur",
+    "intportecargo",
+    "intportecrew",
+    "intportemain",
+    "inttour",
+    "intvitrecrew",
+    "intvitremain",
+    "intvitres",
+    "lampes",
+    "moteurs",
+    "phares",
+    "planchet",
+    "porteAD1",
+    "porteAD2",
+    "porteAG1",
+    "porteAG2",
+    "portecargo",
+    "portecrew",
+    "porteDE",
+    "porteDI",
+    "porteGE",
+    "porteGI",
+    "portemain",
+    "profondeurD",
+    "profondeurG",
+    "roueA",
+    "roueD",
+    "roueG",
+    "supportlampes",
+    "trous",
+    "vitrecrew",
+    "vitremain",
+    "vitres",
+    "voletD1",
+    "voletD2",
+    "voletG1",
+    "voletG2"
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/legacy_migration_d911186b9a7894e2f866/Textures/4dff9076b09f3d303052.png",
+      "sha256": "4dff9076b09f3d303052121329e94e09c964e61a2c283789b24295a0849e614a",
+      "reason": "Original scalar PBR replaces this source image; review: Main image has no visible author credit; all source images omitted pending separate evidence."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/legacy_migration_d911186b9a7894e2f866/Textures/4dff9076b09f3d303052.png",
+      "sha256": "4dff9076b09f3d303052121329e94e09c964e61a2c283789b24295a0849e614a",
+      "reason": "Original scalar PBR replaces this source image; review: Main image has no visible author credit; all source images omitted pending separate evidence."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/9c7471579291297c81ce/legacy_migration_d911186b9a7894e2f866/Textures/cd2fd15ce9ec486c653a.png",
+      "sha256": "cd2fd15ce9ec486c653a4340d8038bcd2d4e8763bf103d09fe36ea3a8dd3653e",
+      "reason": "Original scalar PBR replaces this source image; review: Main image has no visible author credit; all source images omitted pending separate evidence."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

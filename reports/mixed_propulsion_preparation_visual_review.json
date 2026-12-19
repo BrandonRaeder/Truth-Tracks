@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "models": [
+    "BlendSwap_B36"
+  ],
+  "reviewed_views": [
+    "prepared exterior",
+    "prepared underside"
+  ],
+  "observations": [
+    "Both actual prepared views inspected. Complete selected B36-family airframe,source fixed gear,six three-blade pushers and paired jet pods are present. Spinner/blade geometry is attached after explicit center translation repairs.",
+    "All six actual FBX shafts and metric full-turn diameters passed readback. Blade geometry is translated onto its own circle-derived spinner axis,without span/chord scaling; original metallic paint replaces neutral scalar paint.",
+    "Five normal jets-off maneuver cases,five jets-on maneuver cases and one180s independent boost/speed/climb/turn/return program pass. Actual JSBSim body force/acceleration response and exact jets-off equivalence to power-only replay are unit checked."
+  ],
+  "limitations": [
+    "Unmeasured mixed propulsion/cruise prior:120t scenario mass,15MW shaft-power ceiling and4x5200lbf sea-level auxiliary jet ceiling. Independent group jet throttle has finite slew; no individual engine failures,asymmetric thrust,engine start/fuel/governor/propwash or manufacturer performance calibration.",
+    "Primary J-family span/length anchor SI scale. Exact source subtype,manufacturer ground height and900RPM visual prior remain unverified. Six measured source propeller diameters about6.078m are about5percent above the indexed19ft reference; the original1952 PDF fetch403 is preserved and no blind blade resizing is applied.",
+    "Ground-support diagnostic failed about2.75cm tyre-plane spread,so no ground-height,takeoff/landing or ground-contact acceptance is claimed.",
+    "Original scalar metallic finish; detailed liveries,weathering,pilots,cockpit material detail,finish-selection UI and auxiliary jet-command UI remain incomplete."
+  ],
+  "evidence": [
+    "Saved/Diagnostics/mixed_propulsion/exterior_contact.png",
+    "Saved/Diagnostics/mixed_propulsion/underside_contact.png",
+    "reports/mixed_propulsion_fbx_motion_geometry.json",
+    "reports/b36_propeller_centers.json",
+    "reports/b36_auxiliary_jet_validation.json",
+    "reports/mixed_propulsion_primary_references.json"
+  ]
+}

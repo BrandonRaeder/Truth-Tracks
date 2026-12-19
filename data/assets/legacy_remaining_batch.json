@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "migration_report": "reports/legacy_remaining_selected_migration.json",
+  "intake_report": "reports/legacy_remaining_selected_intake.json",
+  "models": [
+    {
+      "id": "BlendSwap_Starship",
+      "title": "Beechcraft StarShip One",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 16.57858,
+        "length": 14.046199999999999
+      },
+      "reference": "https://pimaair.org/museum-aircraft/beechcraft-starship/ ; owner museum2000A span54ft4.7in,length46ft1in. Source is a Starship-family approximation, not an identified serial or proof-of-concept scale model. Height/propeller diameter and local sections remain unverified.",
+      "rotors": [
+        {
+          "role": "PropellerD",
+          "objects": [
+            "heliceD",
+            "bolD"
+          ],
+          "pivot": [
+            5.570713996887207,
+            1.558469533920288,
+            0.17660099267959595
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1700,
+          "pivot_basis": "Reviewed spinner radial centre and blade axial midpoint; visual RPM is an uncoupled scenario prior. Pusher geometry retained for Starship."
+        },
+        {
+          "role": "PropellerG",
+          "objects": [
+            "heliceG",
+            "bolG"
+          ],
+          "pivot": [
+            5.570713996887207,
+            -1.558469533920288,
+            0.17660099267959595
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1700,
+          "pivot_basis": "Reviewed spinner radial centre and blade axial midpoint; visual RPM is an uncoupled scenario prior. Pusher geometry retained for Starship."
+        }
+      ],
+      "paint": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "accent": [
+        0.025,
+        0.065,
+        0.16
+      ],
+      "accent_objects": [
+        "canardD",
+        "canardG",
+        "derives"
+      ],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "texture_credit": "Source atlas actually inspected; use original scalar white/blue finish; all source images omitted.",
+      "rights_basis": "Independent named-author archive CC0/CC-BY grant for exterior/basic cabin meshes. All detailed instrument layers excluded. No downloaded flight-model code reused.",
+      "prior": {
+        "mass": 5500,
+        "area": 26.1,
+        "power": 1790000,
+        "speed": 110,
+        "envelope": [
+          75,
+          145
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "display_name": "Beechcraft StarShip One (experimental cruise)",
+      "configuration": "Authored static cruise, with two independent pusher propellers and closed gear bays.",
+      "excluded_objects": {}
+    },
+    {
+      "id": "BlendSwap_W34",
+      "title": "Junkers W34",
+      "layers": [
+        0,
+        1
+      ],
+      "dimensions": {
+        "width": 18.35,
+        "length": 10.5
+      },
+      "reference": "https://hugo.junkers.de/blog/flugzeuge/junkers-w-34/ ; Junkers heritage family span18.35m,length10.50m. Source late-family equipment is unverified; heritage notes spans17.75..18.48m across variants. Published3.18m height is not accepted for this source antenna/gear configuration. Floats overhang the airframe nose; length validation uses explicitly selected airframe parts and full runtime bounds include the floats.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -5.073685646057129,
+            0.0,
+            0.2740364819765091
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800,
+          "pivot_basis": "Reviewed spinner radial centre and blade axial midpoint; visual RPM is an uncoupled scenario prior. Pusher geometry retained for Starship."
+        }
+      ],
+      "paint": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "accent": [
+        0.025,
+        0.065,
+        0.16
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "cote.png",
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "Actually inspected source atlas: Junkers W34:2013 BARANGER Emmanuel.",
+      "rights_basis": "Independent named-author archive CC0/CC-BY grant for exterior/basic cabin meshes. All detailed instrument layers excluded. No downloaded flight-model code reused.",
+      "prior": {
+        "mass": 2600,
+        "area": 43.0,
+        "power": 420000,
+        "speed": 55,
+        "envelope": [
+          40,
+          65
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "display_name": "Junkers W34 (experimental cruise)",
+      "configuration": "Fixed source landing gear and independent propeller; exact equipment and height remain unverified.",
+      "excluded_objects": {}
+    },
+    {
+      "id": "BlendSwap_W34Floats",
+      "title": "Junkers W34 \"Floats\"",
+      "layers": [
+        0,
+        1,
+        2
+      ],
+      "dimensions": {
+        "width": 18.35,
+        "length": 10.5
+      },
+      "reference": "https://hugo.junkers.de/blog/flugzeuge/junkers-w-34/ ; Junkers heritage family span18.35m,length10.50m. Source late-family equipment is unverified; heritage notes spans17.75..18.48m across variants. Published3.18m height is not accepted for this source antenna/gear configuration. Floats overhang the airframe nose; length validation uses explicitly selected airframe parts and full runtime bounds include the floats.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -5.073685646057129,
+            0.0,
+            0.2740364819765091
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800,
+          "pivot_basis": "Reviewed spinner radial centre and blade axial midpoint; visual RPM is an uncoupled scenario prior. Pusher geometry retained for Starship."
+        }
+      ],
+      "paint": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "accent": [
+        0.025,
+        0.065,
+        0.16
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [],
+      "retain_textured_objects": [],
+      "texture_credit": "Actually inspected float atlas: BARANGER Emmanuel and Cpt Goosen. Float paint omitted; separately granted original W34 author atlas will replace it.",
+      "rights_basis": "Independent named-author archive CC0/CC-BY grant for exterior/basic cabin meshes. All detailed instrument layers excluded. No downloaded flight-model code reused.",
+      "prior": {
+        "mass": 2600,
+        "area": 43.0,
+        "power": 420000,
+        "speed": 55,
+        "envelope": [
+          40,
+          65
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "display_name": "Junkers W34 \"Floats\" (experimental cruise)",
+      "configuration": "Fixed floats and independent propeller; no water-contact/takeoff/landing acceptance.",
+      "excluded_objects": {},
+      "dimension_reference_objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "antenne",
+        "antennetail",
+        "attachepot",
+        "bloc.001",
+        "bol",
+        "cables",
+        "direction2",
+        "helice",
+        "interieur",
+        "intporte",
+        "inttour",
+        "inttourporte",
+        "inttourvitre",
+        "inttourvitreporte",
+        "intvitreporte",
+        "intvitres",
+        "planchet",
+        "poignees",
+        "porte",
+        "pot",
+        "prises",
+        "profondeur",
+        "radioDirection",
+        "seat1",
+        "seat1.001",
+        "seat2",
+        "seat2.001",
+        "structure",
+        "supportyoke",
+        "supportyoke.001",
+        "tourvitre",
+        "tourvitre.002",
+        "tourvitreporte",
+        "trous",
+        "vitreporte",
+        "vitres",
+        "fuselage",
+        "yoke",
+        "yoke.001"
+      ]
+    }
+  ],
+  "held": [],
+  "limitations": [
+    "Unmeasured family flight priors; no exact serial or manufacturer handling acceptance.",
+    "Published source-family heights and local dimensions remain unaccepted where equipment/ground-attitude references differ."
+  ]
+}

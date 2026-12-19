@@ -1,0 +1,1667 @@
+{
+  "schema": "truthtracks.vegetation_textures.v1",
+  "generated_utc": "2026-10-18T08:01:04.729335+00:00",
+  "generator": "tools/build_vegetation_textures_v1.py",
+  "source_provenance": "data/assets/vegetation_procedural_v1/_sources/provenance_v1.json",
+  "normal_convention": "both *_Normal_GL (OpenGL, Blender) and *_Normal_DX (DirectX, Unreal) provided",
+  "alpha": "leaf/blade/frond BaseColor PNGs carry the opacity mask in A; colour is edge-padded under alpha",
+  "textures": [
+    {
+      "name": "T_oak_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_oak_Bark_BaseColor.jpg",
+          "sha256": "d87e97687eb0abd61031161f2895ab7eafc241c850380e978d011ef98a45a67b"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_oak_Bark_Normal_GL.jpg",
+          "sha256": "2984fe9d23f2cfb9b235fc50eea85f514b27be3f4addc7c7142afba077c9970e"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_oak_Bark_Normal_DX.jpg",
+          "sha256": "aa8ae34b67dc623ba39514a7d74cf87861bf34ea729290045f4f528ad4945404"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_oak_Bark_Roughness.jpg",
+          "sha256": "fc3cc861befbd9dcaec295d7ddb54b41c68ecf153a49a18fc8460c25b3f57c49"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:bark_willow"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "tile_m": [
+          1.0,
+          1.0
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_apple_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_apple_Bark_BaseColor.jpg",
+          "sha256": "285051e34826ace29f4ab438ad35cc1201b2aae0a6157a5f3c0bf6667bbc539e"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_apple_Bark_Normal_GL.jpg",
+          "sha256": "aaba4529c3167a7811b4dbf5b4327d054a166c2fc8ea08ebd249a2692adace41"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_apple_Bark_Normal_DX.jpg",
+          "sha256": "a1e756405db98475735da2b6defdc502b6f2e1d499fa0a4a9d503437ce65ce7c"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_apple_Bark_Roughness.jpg",
+          "sha256": "adafcab150c1ca99150c77198329e251437dc00fa1f66019f75624366926996e"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:bark_brown_02"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "tile_m": [
+          1.0,
+          1.0
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_acacia_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_acacia_Bark_BaseColor.jpg",
+          "sha256": "6bec05b58cad3907ba2704010f2d6878152b679e5f5ab5c6c6ff7d449c373a76"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_acacia_Bark_Normal_GL.jpg",
+          "sha256": "53a852294a3cd51d55579615d33c73a6d439e380c375af627247b8ef39c38936"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_acacia_Bark_Normal_DX.jpg",
+          "sha256": "a97754ba6c21c99f266398b19a6bb14efee7669776d73a72ddefe6f0cc082269"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_acacia_Bark_Roughness.jpg",
+          "sha256": "360bfce5b6f8ff6fd6ab5c8b61dcdaa4bcc36c86c920964c71d38e8fc671ebcb"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:bark_willow_02"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "tile_m": [
+          2.15,
+          2.15
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_olive_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_olive_Bark_BaseColor.jpg",
+          "sha256": "2eb8d1e79a64827ad70b20bc80bec2171494a442310099ac88d15970a46e6c5f"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_olive_Bark_Normal_GL.jpg",
+          "sha256": "f0c17caeafb7aad681e7a376e754ed1593a6bf61acc0bc71a45d9850f29e2ae3"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_olive_Bark_Normal_DX.jpg",
+          "sha256": "224e6c24fbd2926ecabbf4b1a6d8cd3b5fe759b01bf794cdb0c34f6177d91cb2"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_olive_Bark_Roughness.jpg",
+          "sha256": "831efb4bfef79ee43270f99e0c0428b2723c34725341ca4357b102102b1d0eec"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:jolcham_oak_bark_01"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "tile_m": [
+          1.0,
+          2.0
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_palm_coconut_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_coconut_Bark_BaseColor.jpg",
+          "sha256": "808b70b2b1f94d292b689e71ca761b99e2c1593706883495c041b6bf36b6bab4"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_coconut_Bark_Normal_GL.jpg",
+          "sha256": "b22e8b4498d7a6db6593a4f93aee33811120f0aaf61313ee3b71897526678d21"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_coconut_Bark_Normal_DX.jpg",
+          "sha256": "ce3eeca1617e23851dfd86e541ed0f1fdf2d88bc526efa7fd0f35cf8e9ef58f0"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_coconut_Bark_Roughness.jpg",
+          "sha256": "25b7b82a0218df0a3b778004855cf217665fc8b4e6874800819c296907fe7b23"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:palm_tree_bark"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "tile_m": [
+          1.3,
+          1.3
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_palm_date_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_date_Bark_BaseColor.jpg",
+          "sha256": "5be19ff60fef0cbddb4381e345a76fdeabcc184d643efbf55f0b34ec687cf480"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_date_Bark_Normal_GL.jpg",
+          "sha256": "03aec0241647d43f3d14a7596bb54ba2d43d1f4cd3a28b5a880b4abd9bf08161"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_date_Bark_Normal_DX.jpg",
+          "sha256": "cb0e398ffd0eccbe4604351963d4174573828d0d63a20f52565a1c7f2452df9b"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_date_Bark_Roughness.jpg",
+          "sha256": "385d843d72193f1039fe9fa5ca521c0cc8ad335c9e456cff21beb727a36896cf"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:palm_bark"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "tile_m": [
+          1.86,
+          1.86
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_mangrove_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_mangrove_Bark_BaseColor.jpg",
+          "sha256": "cd2480dfb768cde70a480b93f13a0b94913ca452cc93ac41d04fc253a3af52be"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_mangrove_Bark_Normal_GL.jpg",
+          "sha256": "43cac4758cea838b054daac646306c1dfaddf01a76fe6219761b27b3354d628a"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_mangrove_Bark_Normal_DX.jpg",
+          "sha256": "29b7a56457a27f661eff9201060fffbff4587bc18856daffab4f4b8b3084cae1"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_mangrove_Bark_Roughness.jpg",
+          "sha256": "a1e0cc8bee597c4f4e3577804d2489aca7ec312a0be1322fe37f8177ab5a1208"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:chinese_hackberry_bark"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "tile_m": [
+          1.8,
+          1.8
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_grape_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grape_Bark_BaseColor.jpg",
+          "sha256": "0cdd066f34d357fdbf7eb99159e668a6dc346bb7fd093a9e27058eb827d09b9a"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grape_Bark_Normal_GL.jpg",
+          "sha256": "971289c90963ef6a3eaf988662f2bce71dbb1024f5382a7dfe9e51e3cd127030"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grape_Bark_Normal_DX.jpg",
+          "sha256": "fcd832acb93e0e5ef51f522da02aed7cc2fcebf2c1e1b9ccb90e1c6df5c46374"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grape_Bark_Roughness.jpg",
+          "sha256": "8ce13f1be85940fcb9a3dc78afd1529755c6aec6b52e683656bffa92820887d8"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:bark_brown_01"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "tile_m": [
+          1.0,
+          1.0
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_birch_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_birch_Bark_BaseColor.png",
+          "sha256": "f0ebb1f03a7688872d2f41567c458780a0eab8d0f540fe8c0b51a8e0796173bf"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_birch_Bark_Roughness.png",
+          "sha256": "029abba2f1337ae7904e9c86fd059f6e0d2490f93e2c05268dbfdf02dc4bc4df"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_birch_Bark_Normal_GL.png",
+          "sha256": "9d01b953343b2c684c1162375f18817c53ccedbdd6d5680dc7a024ea658a7fd0"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_birch_Bark_Normal_DX.png",
+          "sha256": "0ce617f279ec43d7d20f28c84e3a7baa6501d70c796c0a247474273e173a7cd1"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "seed": 11,
+        "tile_m": [
+          1.0,
+          2.0
+        ],
+        "method": "numpy fBm + lenticel dashes + diamond scars"
+      }
+    },
+    {
+      "name": "T_birch_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_birch_LeafCard_BaseColor.png",
+          "sha256": "36aaad5408ce3895a28c89f9e0f51d0906475b037b1e43df4f0a4868181de194"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_birch_LeafCard_Normal_GL.png",
+          "sha256": "5e26a5405dc7aa2b24a45948a93533652c3a28abd2a14028a30c0fc0add80cd0"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_birch_LeafCard_Normal_DX.png",
+          "sha256": "a17ced7367bdb833f8f8bf07a1ce5a8435fd00882b46225ecfe44a840dab51c2"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:LeafSet024"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "atlas": "LeafSet024",
+        "leaf": 0.055,
+        "card": 0.5,
+        "count": 72,
+        "twig": [
+          0.3,
+          0.17,
+          0.12
+        ],
+        "ang": [
+          35,
+          75
+        ],
+        "style": "weeping",
+        "size_px": 1024,
+        "seed": 100,
+        "card_m": 0.5,
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    },
+    {
+      "name": "T_oak_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_oak_LeafCard_BaseColor.png",
+          "sha256": "9350f87ace5a5992dea73ea46e9671bc665609528556f10db6f8e983d83c04a4"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_oak_LeafCard_Normal_GL.png",
+          "sha256": "c7dbe76351d1fdc0a7775190c06bda56076b152c58e832ca34a5f3c05edc09a4"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_oak_LeafCard_Normal_DX.png",
+          "sha256": "059c931f17d0d4dc1ef3158ec69935756d4d8628dc11f70e94605eef6fcd8dd6"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:LeafSet016"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "atlas": "LeafSet016",
+        "leaf": 0.1,
+        "card": 0.6,
+        "count": 48,
+        "twig": [
+          0.33,
+          0.26,
+          0.19
+        ],
+        "ang": [
+          30,
+          80
+        ],
+        "style": "tufted",
+        "size_px": 1024,
+        "seed": 101,
+        "card_m": 0.6,
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    },
+    {
+      "name": "T_apple_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_apple_LeafCard_BaseColor.png",
+          "sha256": "03536af5c34d8a73867bc8c0c8cd448c9f5d63784cb4f67f309bdf6a4f843460"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_apple_LeafCard_Normal_GL.png",
+          "sha256": "dfe750a6327091d314008e0d61e921fb7819acaebe2787fe07788da1b9517521"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_apple_LeafCard_Normal_DX.png",
+          "sha256": "631637c3b29dc05139618b7000b3f2379cd7ece84c1e8c64581b94e9193a7b78"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:LeafSet005"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "atlas": "LeafSet005",
+        "leaf": 0.075,
+        "card": 0.5,
+        "count": 54,
+        "twig": [
+          0.3,
+          0.22,
+          0.17
+        ],
+        "ang": [
+          35,
+          70
+        ],
+        "style": "spur",
+        "size_px": 1024,
+        "seed": 102,
+        "card_m": 0.5,
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    },
+    {
+      "name": "T_acacia_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_acacia_LeafCard_BaseColor.png",
+          "sha256": "37404ecdc180ba558b996d62537e52bdc6ddd8a54f8e782769c7429a9412a201"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_acacia_LeafCard_Normal_GL.png",
+          "sha256": "930e01cada583326f7afd27e3636f2372188b8f865d043b98a493a8edea79c9e"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_acacia_LeafCard_Normal_DX.png",
+          "sha256": "730ed030acf0c086c7e19079e13df35e7a13789091fa5f698cb3e59bc7240a51"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:LeafSet002"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "atlas": "LeafSet002",
+        "leaf": 0.05,
+        "card": 0.45,
+        "count": 100,
+        "twig": [
+          0.26,
+          0.2,
+          0.16
+        ],
+        "ang": [
+          40,
+          85
+        ],
+        "style": "zigzag",
+        "size_px": 1024,
+        "seed": 103,
+        "card_m": 0.45,
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    },
+    {
+      "name": "T_olive_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_olive_LeafCard_BaseColor.png",
+          "sha256": "40e3ed48a9b23a34bbc63f4d501b0adc3596ad034ffd8e3f8a2a655f006a2561"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_olive_LeafCard_Normal_GL.png",
+          "sha256": "345858860e4a8667699c57cf174d87f725c27ec144f591cf51add7276da2a157"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_olive_LeafCard_Normal_DX.png",
+          "sha256": "de1b5ee08f025686b8b0c1c3aa459f4754173604b9d48e64ac7889d977d6c926"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:LeafSet013"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "atlas": "LeafSet013",
+        "leaf": 0.065,
+        "card": 0.45,
+        "count": 80,
+        "twig": [
+          0.4,
+          0.38,
+          0.32
+        ],
+        "ang": [
+          25,
+          55
+        ],
+        "style": "straight",
+        "size_px": 1024,
+        "seed": 104,
+        "card_m": 0.45,
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    },
+    {
+      "name": "T_mangrove_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_mangrove_LeafCard_BaseColor.png",
+          "sha256": "ec3adf1800e4ff0f3ac2122342418f2f2931964e4ffde3968be459983190b850"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_mangrove_LeafCard_Normal_GL.png",
+          "sha256": "3f4ff584e35a6228d96c84932aed36831198a311cfdff1abc071a2659c3762b1"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_mangrove_LeafCard_Normal_DX.png",
+          "sha256": "dc2a2960f2efdf5de01bbbc9d8f02257432e63222a2a1c93ef012ddaa04f40db"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:LeafSet022"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "atlas": "LeafSet022",
+        "leaf": 0.11,
+        "card": 0.55,
+        "count": 40,
+        "twig": [
+          0.3,
+          0.24,
+          0.18
+        ],
+        "ang": [
+          30,
+          70
+        ],
+        "style": "tufted",
+        "size_px": 1024,
+        "seed": 105,
+        "card_m": 0.55,
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    },
+    {
+      "name": "T_grape_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grape_LeafCard_BaseColor.png",
+          "sha256": "834a2be0133c9d448c75f1d9a1f0107fc17efbdf6878a8235d1cbcb55156e1ef"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grape_LeafCard_Normal_GL.png",
+          "sha256": "095bc12200762cb78e3ccc15df7d67bd3ccd20a7d74a7ebfa907fd35854d3f16"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grape_LeafCard_Normal_DX.png",
+          "sha256": "b59c9f556e0f4b4f107cd23514785435d45f65dde647f8fcfb923243dd2c630a"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:LeafSet029"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "atlas": "LeafSet029",
+        "leaf": 0.15,
+        "card": 0.6,
+        "count": 16,
+        "twig": [
+          0.4,
+          0.33,
+          0.2
+        ],
+        "ang": [
+          40,
+          80
+        ],
+        "style": "cane",
+        "size_px": 1024,
+        "seed": 106,
+        "card_m": 0.6,
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    },
+    {
+      "name": "T_palm_coconut_Frond",
+      "kind": "palm_frond_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_coconut_Frond_BaseColor.png",
+          "sha256": "f8680c1be71c609a75a02deb412ccfc1ca2606809d20f43d92bfa749a3b6dea3"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_coconut_Frond_Normal_GL.png",
+          "sha256": "b118e0494991a39823979510988960157802e08fade5b798ed71ed2f8d65e54c"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_coconut_Frond_Normal_DX.png",
+          "sha256": "f786fdf84b62d1ca73c0e19cf2c0f3233f58d9ae8df0250b8da8e91f5b613341"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:Foliage001"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "width_m": 1.4,
+        "length_m": 5.6,
+        "pinna_len_m": 0.85,
+        "pinna_width_m": 0.035,
+        "angle_deg": 58,
+        "seed": 201,
+        "layout": "rachis along V at u=0.5; v=0 frond base, v=1 tip"
+      }
+    },
+    {
+      "name": "T_palm_date_Frond",
+      "kind": "palm_frond_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_date_Frond_BaseColor.png",
+          "sha256": "a640e45901fe9f509239ada15a10207a9c099dd28824edead5854c27d661911d"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_date_Frond_Normal_GL.png",
+          "sha256": "e527d86c28497c56daa47d6b49a013006c73167b6ba2d595bc484126aba9d986"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_palm_date_Frond_Normal_DX.png",
+          "sha256": "7d2cd3046f044c54d2005b8e23e4d0307ed78ad441035193f6f9915cda538a9d"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:Foliage001"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "width_m": 1.0,
+        "length_m": 4.0,
+        "pinna_len_m": 0.4,
+        "pinna_width_m": 0.025,
+        "angle_deg": 38,
+        "seed": 202,
+        "layout": "rachis along V at u=0.5; v=0 frond base, v=1 tip"
+      }
+    },
+    {
+      "name": "T_corn_Leaf",
+      "kind": "strip_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_corn_Leaf_BaseColor.png",
+          "sha256": "c8c550844878b56d90827a51386ca683ae8e4615208837367618f36c932ca343"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_corn_Leaf_Normal_GL.png",
+          "sha256": "178eb029ada6bf6c2f1a25b7775f7a6bbcdc290df2384061074d2da1a5bdb7a9"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_corn_Leaf_Normal_DX.png",
+          "sha256": "928bb52cf7c3afe51575f792d0b1cc6286884fc22c3ddad71614f5ac933bfb74"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:Foliage001"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "columns": 4,
+        "seed": 301,
+        "layout": "column i spans u in [i/4,(i+1)/4]; base at v=0, tip at v=1"
+      }
+    },
+    {
+      "name": "T_reed_Leaf",
+      "kind": "strip_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_reed_Leaf_BaseColor.png",
+          "sha256": "9a67b9051a2a960e4001d1008ca8264ee927e3015d538098333189dfa383de45"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_reed_Leaf_Normal_GL.png",
+          "sha256": "178eb029ada6bf6c2f1a25b7775f7a6bbcdc290df2384061074d2da1a5bdb7a9"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_reed_Leaf_Normal_DX.png",
+          "sha256": "928bb52cf7c3afe51575f792d0b1cc6286884fc22c3ddad71614f5ac933bfb74"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:Foliage001"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "columns": 4,
+        "seed": 302,
+        "layout": "column i spans u in [i/4,(i+1)/4]; base at v=0, tip at v=1"
+      }
+    },
+    {
+      "name": "T_rice_Leaf",
+      "kind": "strip_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_rice_Leaf_BaseColor.png",
+          "sha256": "37ddb3a1c5dfec2a7553b41fe187005a872f168eaf8319487ba585ce961a0f12"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_rice_Leaf_Normal_GL.png",
+          "sha256": "178eb029ada6bf6c2f1a25b7775f7a6bbcdc290df2384061074d2da1a5bdb7a9"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_rice_Leaf_Normal_DX.png",
+          "sha256": "928bb52cf7c3afe51575f792d0b1cc6286884fc22c3ddad71614f5ac933bfb74"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:Foliage001"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "columns": 4,
+        "seed": 303,
+        "layout": "column i spans u in [i/4,(i+1)/4]; base at v=0, tip at v=1"
+      }
+    },
+    {
+      "name": "T_reed_Plume",
+      "kind": "strip_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_reed_Plume_BaseColor.png",
+          "sha256": "d01c0ecab5a0efa3f6dc083243900eed4ec7af2ebc23d7698aa2c76ba0326051"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_reed_Plume_Normal_GL.png",
+          "sha256": "706e6fb3aa8ec3c958aa2370b6c7a68699e58b8a046610dc0495b1cb421f1fd8"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_reed_Plume_Normal_DX.png",
+          "sha256": "ae20d9419d8a603e0d1188986542f175b042a95359bede62ffe2f20cb38bc142"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:Foliage002"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "columns": 4,
+        "seed": 304,
+        "layout": "column i spans u in [i/4,(i+1)/4]; base at v=0, tip at v=1"
+      }
+    },
+    {
+      "name": "T_rice_Panicle",
+      "kind": "strip_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_rice_Panicle_BaseColor.png",
+          "sha256": "36e172ce05e8d09055bab94f0865c86ebf95474b3db0e5fd78f2494e0242259f"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_rice_Panicle_Normal_GL.png",
+          "sha256": "706e6fb3aa8ec3c958aa2370b6c7a68699e58b8a046610dc0495b1cb421f1fd8"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_rice_Panicle_Normal_DX.png",
+          "sha256": "ae20d9419d8a603e0d1188986542f175b042a95359bede62ffe2f20cb38bc142"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:Foliage002"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "columns": 4,
+        "seed": 305,
+        "layout": "column i spans u in [i/4,(i+1)/4]; base at v=0, tip at v=1"
+      }
+    },
+    {
+      "name": "T_wheat_Ear",
+      "kind": "strip_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_wheat_Ear_BaseColor.png",
+          "sha256": "0a93ddb8a1034dee837700da424bbae93888ff2d2f9039af063c135dd55a40d9"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_wheat_Ear_Normal_GL.png",
+          "sha256": "c2fafd5ce50944f38f816ca50fdec3f788f97b99f7478d09d612d92cd260755c"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_wheat_Ear_Normal_DX.png",
+          "sha256": "f2f7f7262397df7b6cb370ef67cf04bd7672b25a61428db54e4e194d8b17d5c6"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:ThatchedRoof001A (luminance detail only)"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "columns": 4,
+        "column_m": [
+          0.05,
+          0.2
+        ],
+        "seed": 7,
+        "note": "columns 0-1 ripe gold, 2-3 green-gold"
+      }
+    },
+    {
+      "name": "T_cattail_Spike",
+      "kind": "tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_cattail_Spike_BaseColor.png",
+          "sha256": "a62fb1b7f3fdb22c07be1e7b56b3289b2948539c77afe6ba4ee3fc6b06f2db7d"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_cattail_Spike_Normal_GL.png",
+          "sha256": "d4eb95f1ba83b2480f81a2b62b5d793c0860f6567c0507fc11b405ea250d75af"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_cattail_Spike_Normal_DX.png",
+          "sha256": "678fec2b0cf553f80ba06185a9269b58cbdcc542300ca94ed6e33bb511a65d81"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "seed": 13
+      }
+    },
+    {
+      "name": "T_hay_Side",
+      "kind": "tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_hay_Side_BaseColor.jpg",
+          "sha256": "9a8cf06ca1fb1331720a617e0411b6b585163d0223f5c4846c52491abe8bd01a"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_hay_Side_Roughness.jpg",
+          "sha256": "bd12f1c66856e72fd71338225fd969da9fbd0843f3b6e5c45cc10ae003875be0"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_hay_Side_Normal_GL.png",
+          "sha256": "0f13451d4c63364e5b2166523a0ea8539a0843e0007ca6e1b9d45e9e6e2aaf6b"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_hay_Side_Normal_DX.png",
+          "sha256": "ebb88ed4a4919935889af8db4bbea963c5d4460ace0a41b47a654aca4e52c6ad"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:ThatchedRoof001A"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "seed": 17,
+        "note": "recoloured to hay gold; fibres run along V"
+      }
+    },
+    {
+      "name": "T_hay_End",
+      "kind": "tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_hay_End_BaseColor.jpg",
+          "sha256": "f260c80b6e86b371264679ea98b1152c5be45f6718b52d8099948ee6e76b9aff"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_hay_End_Roughness.jpg",
+          "sha256": "f36a71235424a43aa11a3397b4e09c1d0cc110944b9057b4c9b89b62b330242d"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_hay_End_Normal_GL.png",
+          "sha256": "7653112af71f70835081592e08fdea590760f5281e86fe08f635cbc311acfc20"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_hay_End_Normal_DX.png",
+          "sha256": "735e9ae011efcb40d6b70956e2a13298057c3cf50bfe4770fbf4077a01be885c"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:reed_roof_04",
+        "ambientcg:ThatchedRoof001A"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_vegetation_textures_v1.py",
+      "params": {
+        "seed": 18,
+        "version": 2,
+        "size_px": 2048,
+        "layers_per_radius": 10.5,
+        "note": "photo cut-straw ends (planar) + tangential straw fibres (polar) + subtle noisy concentric layering; recoloured to hay gold; disc fills UV square"
+      }
+    },
+    {
+      "name": "T_grass_temperate_lawn_Leaf",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_BaseColor.png",
+          "sha256": "0c481c70a53dd9bd352ebf7d7cb15340c37cc7415978e77799eb4c56e6ab2bd8"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_GL.png",
+          "sha256": "1b12961e050b0cfaf9ed4e3506ef54669b39a692a1474179c86318be3e02c441"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_lawn_Leaf_Normal_DX.png",
+          "sha256": "46af9563e20981056f39b5e6a1993c73c783c238cbd2e1d1bacecfa571fcf396"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "h": 0.12,
+        "n": [
+          150,
+          190
+        ],
+        "L": [
+          0.045,
+          0.1
+        ],
+        "w": [
+          0.0014,
+          0.0024
+        ],
+        "spread": 16,
+        "arch": [
+          0.0,
+          0.25
+        ],
+        "base": 0.42,
+        "dry": 0.04,
+        "blunt": 0.75,
+        "column_px": [
+          512,
+          512
+        ],
+        "columns": 4,
+        "card_m": [
+          0.12,
+          0.12
+        ],
+        "seed": 5000,
+        "layout": "column i spans u in [i/4,(i+1)/4]; tuft base at bottom centre (v=0)"
+      },
+      "coverage": 0.409
+    },
+    {
+      "name": "T_grass_temperate_meadow_Leaf",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_BaseColor.png",
+          "sha256": "01cba03a633b7458f499713f0e90b0338e51c848c2e1060d37a0e70aba3a2a14"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_GL.png",
+          "sha256": "e9440da4b6817fd1ba134f6dc8d8553cc03206b45d608ed68781f2654053ca00"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Leaf_Normal_DX.png",
+          "sha256": "22d7b217f9632dbf510b8628527450e569d62a09c3dff7bdc90468b6cf491368"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "h": 0.55,
+        "n": [
+          55,
+          75
+        ],
+        "L": [
+          0.18,
+          0.48
+        ],
+        "w": [
+          0.003,
+          0.006
+        ],
+        "spread": 22,
+        "arch": [
+          0.15,
+          0.6
+        ],
+        "base": 0.3,
+        "dry": 0.15,
+        "blunt": 0,
+        "column_px": [
+          512,
+          1024
+        ],
+        "columns": 4,
+        "card_m": [
+          0.275,
+          0.55
+        ],
+        "seed": 5001,
+        "layout": "column i spans u in [i/4,(i+1)/4]; tuft base at bottom centre (v=0)"
+      },
+      "coverage": 0.212
+    },
+    {
+      "name": "T_grass_temperate_meadow_Panicle",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_BaseColor.png",
+          "sha256": "04a028de1195fcd43dcbf906231d3016b4916b4fbb277f70968ae46704e08cb6"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_GL.png",
+          "sha256": "256a8b63dc861a16fc1ece99d37782ff04afbf6828aa36783e5532d4cd2a1fca"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_temperate_meadow_Panicle_Normal_DX.png",
+          "sha256": "616d219d9f1cd0db9f871433e20bf14bf845a9024146f5bc19c21dde2b002fe1"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:Foliage002",
+        "ambientcg:Foliage003"
+      ],
+      "license": "CC0-1.0 (generated, derived from CC0 inputs)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "kinds": [
+          "meadow_heads",
+          "meadow_heads",
+          "flowers",
+          "flowers"
+        ],
+        "column_px": [
+          512,
+          1024
+        ],
+        "card_m": [
+          0.375,
+          0.75
+        ],
+        "seed": 5001
+      },
+      "coverage": 0.06
+    },
+    {
+      "name": "T_grass_tallgrass_prairie_Leaf",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_BaseColor.png",
+          "sha256": "1ba45c71ffa8c7d58ed8cda7d744ad89a0f7638d2322cd78862072112eef6c71"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_GL.png",
+          "sha256": "7ed39ed9502569a0edcee2a519e6cc9dcc5d4966cac592762cc3717e174fefe9"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Leaf_Normal_DX.png",
+          "sha256": "be7763259dc5c28d2432a41bf0803c744ed8b25fef7fe3b891d65b27e3f4f42c"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "h": 1.0,
+        "n": [
+          95,
+          125
+        ],
+        "L": [
+          0.3,
+          0.95
+        ],
+        "w": [
+          0.003,
+          0.0055
+        ],
+        "spread": 17,
+        "arch": [
+          0.12,
+          0.85
+        ],
+        "base": 0.22,
+        "dry": 0.25,
+        "blunt": 0,
+        "column_px": [
+          512,
+          2048
+        ],
+        "columns": 4,
+        "card_m": [
+          0.25,
+          1.0
+        ],
+        "seed": 5002,
+        "layout": "column i spans u in [i/4,(i+1)/4]; tuft base at bottom centre (v=0)"
+      },
+      "coverage": 0.25
+    },
+    {
+      "name": "T_grass_tallgrass_prairie_Panicle",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_BaseColor.png",
+          "sha256": "c10c1170e325c7c57bfcc8238d7d6f8d22b6cd1cf30f5c52a05d3e537071a152"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_GL.png",
+          "sha256": "8f84168b5066bb8fb06f04feae24a8fb193d22bcb9c4d61eba34b6b0fabe7926"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tallgrass_prairie_Panicle_Normal_DX.png",
+          "sha256": "808f78bf8d35beb7ccbdb0deb96d2da9a559236cea5950d5e55c472a00592091"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "kinds": [
+          "turkeyfoot",
+          "turkeyfoot",
+          "switchgrass",
+          "switchgrass"
+        ],
+        "column_px": [
+          512,
+          2048
+        ],
+        "card_m": [
+          0.4625,
+          1.85
+        ],
+        "seed": 5002
+      },
+      "coverage": 0.056
+    },
+    {
+      "name": "T_grass_savanna_tussock_Leaf",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_BaseColor.png",
+          "sha256": "5090ebd1c6a81e650d7dbc55cb552cced76f8add3cdaf96e264ce23826fbbc34"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_GL.png",
+          "sha256": "b9e8342a73b193a2f42006a865e8a00e97abfe1f2f22df1bbb7cab1bd9ba9d48"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Leaf_Normal_DX.png",
+          "sha256": "86150474fc604c5c33f0a2ed1757d913efda396296b281ca4d1ca7812aebddfe"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "h": 0.65,
+        "n": [
+          60,
+          80
+        ],
+        "L": [
+          0.2,
+          0.6
+        ],
+        "w": [
+          0.002,
+          0.004
+        ],
+        "spread": 24,
+        "arch": [
+          0.3,
+          1.0
+        ],
+        "base": 0.28,
+        "dry": 0.7,
+        "blunt": 0,
+        "column_px": [
+          512,
+          1024
+        ],
+        "columns": 4,
+        "card_m": [
+          0.325,
+          0.65
+        ],
+        "seed": 5003,
+        "layout": "column i spans u in [i/4,(i+1)/4]; tuft base at bottom centre (v=0)"
+      },
+      "coverage": 0.146
+    },
+    {
+      "name": "T_grass_savanna_tussock_Panicle",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_BaseColor.png",
+          "sha256": "f20db936e31b8b60ba722418d504b89a23a6387fb96b7104d0b9d9b1aaa9f6e9"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_GL.png",
+          "sha256": "71ad438ff0578f41793cb8a09154c52d3376d28869feb1dbb8bf2567bf638aca"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_savanna_tussock_Panicle_Normal_DX.png",
+          "sha256": "e2d63280eec05f8245192c8d7c2848b08ca7478ec9773c4f4ec7d5c7130de5cc"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "kinds": [
+          "themeda",
+          "themeda",
+          "savanna_panicle",
+          "savanna_panicle"
+        ],
+        "column_px": [
+          512,
+          1024
+        ],
+        "card_m": [
+          0.5,
+          1.0
+        ],
+        "seed": 5003
+      },
+      "coverage": 0.027
+    },
+    {
+      "name": "T_grass_arid_sparse_Leaf",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_BaseColor.png",
+          "sha256": "f78f633b4ab70697703fe4822070f555c37e60d8717d4e1cef63a36b626db20f"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_GL.png",
+          "sha256": "4d1bb647afb4dcada1757e8b2d17bc41112890669b4e60b20a91d3b1ba353122"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Leaf_Normal_DX.png",
+          "sha256": "07d89c71051da2c5f6c95db0c8d9aeaf59e0eb33216433776cd0b9d60f6738a6"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "h": 0.38,
+        "n": [
+          28,
+          42
+        ],
+        "L": [
+          0.1,
+          0.34
+        ],
+        "w": [
+          0.0012,
+          0.0022
+        ],
+        "spread": 28,
+        "arch": [
+          0.0,
+          0.35
+        ],
+        "base": 0.22,
+        "dry": 0.6,
+        "blunt": 0,
+        "column_px": [
+          512,
+          1024
+        ],
+        "columns": 4,
+        "card_m": [
+          0.19,
+          0.38
+        ],
+        "seed": 5004,
+        "layout": "column i spans u in [i/4,(i+1)/4]; tuft base at bottom centre (v=0)"
+      },
+      "coverage": 0.078
+    },
+    {
+      "name": "T_grass_arid_sparse_Panicle",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_BaseColor.png",
+          "sha256": "83440b637755024666e71b672acdeacd2ffb55093d83bb03463688cff36e38ca"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_GL.png",
+          "sha256": "3889684529017f2f4930baa474b2fe8adcfecf93d127cec3ae3b68d494f5a72e"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_arid_sparse_Panicle_Normal_DX.png",
+          "sha256": "03f15bd5df674346c823909701c33294b79230def9aaaa80a064734a12cbee4d"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "kinds": [
+          "arid_panicle",
+          "arid_panicle",
+          "arid_panicle",
+          "arid_panicle"
+        ],
+        "column_px": [
+          512,
+          1024
+        ],
+        "card_m": [
+          0.225,
+          0.45
+        ],
+        "seed": 5004
+      },
+      "coverage": 0.042
+    },
+    {
+      "name": "T_grass_alpine_tussock_Leaf",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_BaseColor.png",
+          "sha256": "9fda0eb247d781544ef439a7f9a5c8d2926a8ba2719976555d687ea0f25c94a4"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_GL.png",
+          "sha256": "435e2803e1668dd1b1e0fac96dbeacef7420c9c013f5c94c2e6ca6ee4ce83513"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Leaf_Normal_DX.png",
+          "sha256": "9d66a44efb0793aa6af6ab9c9e667775ca1118dc6a0114f02317aa80916cdaba"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "h": 0.26,
+        "n": [
+          80,
+          110
+        ],
+        "L": [
+          0.08,
+          0.24
+        ],
+        "w": [
+          0.0015,
+          0.0025
+        ],
+        "spread": 30,
+        "arch": [
+          0.3,
+          1.1
+        ],
+        "base": 0.25,
+        "dry": 0.45,
+        "blunt": 0,
+        "column_px": [
+          512,
+          512
+        ],
+        "columns": 4,
+        "card_m": [
+          0.26,
+          0.26
+        ],
+        "seed": 5005,
+        "layout": "column i spans u in [i/4,(i+1)/4]; tuft base at bottom centre (v=0)"
+      },
+      "coverage": 0.18
+    },
+    {
+      "name": "T_grass_alpine_tussock_Panicle",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_BaseColor.png",
+          "sha256": "711668eedf01b5b6dbbe475498536e28be2fbfe76b4da9c2464fe2213dbb3d62"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_GL.png",
+          "sha256": "79bf18f0a2899f8602814ded99dfe8da812190e05f179b7060c4af379de0bc5e"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_alpine_tussock_Panicle_Normal_DX.png",
+          "sha256": "78c9e3032421af2b46762bbf4851e20d748063bc309f5358de67c8cd2b898378"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "kinds": [
+          "alpine_spike",
+          "alpine_spike",
+          "alpine_spike",
+          "alpine_spike"
+        ],
+        "column_px": [
+          512,
+          512
+        ],
+        "card_m": [
+          0.32,
+          0.32
+        ],
+        "seed": 5005
+      },
+      "coverage": 0.041
+    },
+    {
+      "name": "T_grass_tundra_sedge_Leaf",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_BaseColor.png",
+          "sha256": "fb6d8702efbe8f43da72a3fbe8eb7afe356befcf4e1ad523f64bf793a851f1e6"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_GL.png",
+          "sha256": "8d946d40d979da3f8865121b9cb7edb679e3d4951d90ad66346b59a9c1222e49"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Leaf_Normal_DX.png",
+          "sha256": "f38dc54ffc4124678a13e6923ed955e000a71fabcd433e41f2143596060bf69c"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "h": 0.11,
+        "n": [
+          40,
+          60
+        ],
+        "L": [
+          0.025,
+          0.1
+        ],
+        "w": [
+          0.002,
+          0.003
+        ],
+        "spread": 26,
+        "arch": [
+          0.1,
+          0.6
+        ],
+        "base": 0.3,
+        "dry": 0.25,
+        "blunt": 0,
+        "column_px": [
+          512,
+          512
+        ],
+        "columns": 4,
+        "card_m": [
+          0.11,
+          0.11
+        ],
+        "seed": 5006,
+        "layout": "column i spans u in [i/4,(i+1)/4]; tuft base at bottom centre (v=0)"
+      },
+      "coverage": 0.195
+    },
+    {
+      "name": "T_grass_tundra_sedge_Panicle",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_BaseColor.png",
+          "sha256": "f397064c56d4f1c6449f760bfffa1d37ae2071cbd7d51f75d4ba90a2ffbc9160"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_GL.png",
+          "sha256": "98bad4f6db0bfd24d12af2af4e2e142170e51cca7c3d02e6a2eae1bdd4b8b8b7"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_tundra_sedge_Panicle_Normal_DX.png",
+          "sha256": "e6acf3700b15a6343b4c5da51aee8e884f9e7993d633103bc78c29e9bca6b264"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "kinds": [
+          "cottongrass",
+          "cottongrass",
+          "sedge_spike",
+          "sedge_spike"
+        ],
+        "column_px": [
+          512,
+          512
+        ],
+        "card_m": [
+          0.18,
+          0.18
+        ],
+        "seed": 5006
+      },
+      "coverage": 0.065
+    },
+    {
+      "name": "T_grass_wetland_sedge_Leaf",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_BaseColor.png",
+          "sha256": "ab8411b25d5842f622aeb16968be420f7ff34f18494d4e821da1745247dd35e5"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_GL.png",
+          "sha256": "f3d5c37b6c2e54e39b14dd92c05928b27bf3a6638691c8b28ce7faf2e48b5bcf"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Leaf_Normal_DX.png",
+          "sha256": "b3fca8ae27947f3c5dd2e24a61f20ed40678222d0ddb2262ad422602864c6794"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "h": 1.05,
+        "n": [
+          30,
+          42
+        ],
+        "L": [
+          0.45,
+          1.0
+        ],
+        "w": [
+          0.005,
+          0.009
+        ],
+        "spread": 14,
+        "arch": [
+          0.1,
+          0.6
+        ],
+        "base": 0.2,
+        "dry": 0.1,
+        "blunt": 0,
+        "column_px": [
+          512,
+          2048
+        ],
+        "columns": 4,
+        "card_m": [
+          0.2625,
+          1.05
+        ],
+        "seed": 5007,
+        "layout": "column i spans u in [i/4,(i+1)/4]; tuft base at bottom centre (v=0)"
+      },
+      "coverage": 0.19
+    },
+    {
+      "name": "T_grass_wetland_sedge_Panicle",
+      "kind": "grass_card_atlas",
+      "files": [
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_BaseColor.png",
+          "sha256": "e0bc11a709c05dbd892a7015ec2f6a57b5ed17be2dc0956c7eebfacadd8072ad"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_GL.png",
+          "sha256": "e0e04110266183e37771268b5c1a8706b512a522129f75a9ccc784fd80ce50fe"
+        },
+        {
+          "path": "data/assets/vegetation_procedural_v1/textures/T_grass_wetland_sedge_Panicle_Normal_DX.png",
+          "sha256": "6243dbfffbb7de28992bbf2d5d64958b01abb3175395b1e73e6ce7fd6becad1f"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_grass_textures_v1.py",
+      "params": {
+        "kinds": [
+          "rush",
+          "rush",
+          "sedge_culm",
+          "sedge_culm"
+        ],
+        "column_px": [
+          512,
+          2048
+        ],
+        "card_m": [
+          0.3125,
+          1.25
+        ],
+        "seed": 5007
+      },
+      "coverage": 0.063
+    }
+  ],
+  "updated_utc": "2026-10-18T11:53:22.996558+00:00"
+}

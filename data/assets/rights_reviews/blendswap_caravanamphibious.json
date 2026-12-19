@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "asset": "Cessna 208 Caravan (Amphibious version)",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/source.zip",
+    "sha256": "bc55e4e0cbc72afb574368f7e57eb40babf7e4742228ca9c8dbdca86b1ff6fdc",
+    "bytes": 6496790
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/extracted/Cessna-208-CaravanA/caravanA.blend",
+    "bytes": 10041520,
+    "archive_entry": "Cessna-208-CaravanA/caravanA.blend",
+    "sha256": "e9fa80839ec256bb7fe0ba2ac8efd9c1d43bd47ee42c067a50e510af8c476e21"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66878",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "321d0574012059b1f52acf0eccb1830d1a30a31e5c91b9406e73553d3940a8a7"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/extracted/Cessna-208-CaravanA/Read-Me.txt",
+      "sha256": "b54ccf4ed89e2563ae4bb42f77d1dfeff761970dc79c94395e7715d62112f0f2"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected exterior texture visibly identifies BARANGER Emmanuel 2010, matching archive author and independent CC0 grant. All instrument and other images omitted."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronD2",
+    "aileronG",
+    "aileronG2",
+    "ailerons",
+    "ailes",
+    "ailes2",
+    "antennes",
+    "attaches",
+    "axeFD",
+    "axeFG",
+    "axes",
+    "barres",
+    "bol",
+    "bulbe",
+    "direction",
+    "echappe",
+    "flotteurs",
+    "fuselage",
+    "gouvernailD",
+    "gouvernailG",
+    "helice",
+    "lampes",
+    "lampetrs",
+    "lampetrsD",
+    "lampetrsG",
+    "pito",
+    "porteAD",
+    "porteAG",
+    "porteB",
+    "porteH",
+    "profondeur",
+    "rame",
+    "roueAFD",
+    "roueAFG",
+    "roueFD",
+    "roueFG",
+    "souslampes",
+    "trous",
+    "trousF",
+    "vitres",
+    "vitresAD",
+    "vitresAG",
+    "vitresporte",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/bc55e4e0cbc72afb5743/legacy_migration_e9fa80839ec256bb7fe0/Textures/05cbbafb1f49ee9df7d6.png",
+      "sha256": "05cbbafb1f49ee9df7d6e1b199fc800e46c48836293f8a601990bdd6f8205de6"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "tools/BUILDING_ARCHETYPES_LICENSE",
+  "license_text_sha256": "c994a08771d86da09476d6bc8cf0187d9e14b1e3e5f93f9e896a064357a653e6",
+  "grant": "Only original code, authored palette, schema and staging/preview helpers listed here. No geographic data, existing source snapshots, referenced artwork/materials or Unreal Engine is relicensed.",
+  "files": {
+    "tools/building_archetypes.py": "e7706b111072c5b8d89371dbd61dd891daaf7f558ef85ff41007899d8b12739a",
+    "tests/test_building_archetypes.py": "2bf4bd127ba87a298dca8406470e2806ba61f3748ac776a34d0f1cf0c288c657",
+    "data/assets/buildings/archetype_palette_v1.json": "5e464caefd8683d4e0e22cfd6f7899095ec452e923f657a38221fd9fd3de0899",
+    "data/schemas/building_archetype_v1.schema.json": "5607fcb7417d84fa2a0c89b782e7dd7dbf5bfc02c6ad822f7b4e55b3783c4f00",
+    "tmp/building_archetypes/stage_integration.py": "7d0709afed04aa5551abc906aa0a11b333adfa98e7ed69a1a73d1dc02d97028c",
+    "tmp/building_archetypes/preview_examples.py": "a12f3cee22e91a854210a8736fd851dc5571d10fe617b0424cc8f2fc9d88a289",
+    "tmp/building_archetypes/integration_v2/stage.py": "8788e6f33cdb040fd3d18f9c8d87f0597cf5a6c7f6e536ff0ce8bfb74debb2a3",
+    "tmp/building_archetypes/integration_v2/test_staged_pipeline.py": "e0d52555a133762bed24f3a97d60dfdb3a9eda103c4821c6affbd8ef1e2f27e4"
+  },
+  "scope": "Deterministic building profile preview, map-tag precedence, explicit inferred attributes, common core/context adapters; not native rendering acceptance or surveyed architectural reconstruction."
+}

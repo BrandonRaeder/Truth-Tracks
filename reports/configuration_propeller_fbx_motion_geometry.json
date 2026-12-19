@@ -1,0 +1,151 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "BlendSwap_Pioneer200",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "Propeller",
+          "passed": true,
+          "diameter_m": 1.6490679408714093,
+          "source_metric_diameter_m": 1.6490680117983316,
+          "absolute_error_m": 7.092692233534592e-08,
+          "pivot_flu_m": [
+            2.854604959487915,
+            0.00025279022520408034,
+            0.10238698869943619
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_Pioneer200/BlendSwap_Pioneer200_Propeller.fbx",
+            "sha256": "3385bc1bf1af8f6be26d3bcb701ef5d4c7c56fb4f5bf4f9566808fd9d4c138bb"
+          }
+        }
+      ],
+      "minimum_engine_separation_m": null,
+      "coaxial_pairs": []
+    },
+    {
+      "id": "BlendSwap_TBD",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "Propeller",
+          "passed": true,
+          "diameter_m": 3.3756063934971183,
+          "source_metric_diameter_m": 3.3756063541999053,
+          "absolute_error_m": 3.929721303919109e-08,
+          "pivot_flu_m": [
+            5.0639166831970215,
+            1.1880532468921956e-07,
+            -0.09597128629684448
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_TBD/BlendSwap_TBD_Propeller.fbx",
+            "sha256": "0ec35f03e647c69325e50fe9c8a3eb26ab4b2481bb947bd28c58b22a5183bf30"
+          }
+        }
+      ],
+      "minimum_engine_separation_m": null,
+      "coaxial_pairs": []
+    },
+    {
+      "id": "BlendSwap_S11",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "Propeller",
+          "passed": true,
+          "diameter_m": 2.201671794424336,
+          "source_metric_diameter_m": 2.2016716842241344,
+          "absolute_error_m": 1.1020020140861675e-07,
+          "pivot_flu_m": [
+            3.9333243370056152,
+            8.543054718757048e-05,
+            0.019865654408931732
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_S11/BlendSwap_S11_Propeller.fbx",
+            "sha256": "7dcf1eddd5c57ec1cf0aa98ae779ac7e833239f6c08f43a35e9ec358ef4de365"
+          }
+        }
+      ],
+      "minimum_engine_separation_m": null,
+      "coaxial_pairs": []
+    },
+    {
+      "id": "BlendSwap_VegaFloats",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "Propeller",
+          "passed": true,
+          "diameter_m": 2.8857121469871063,
+          "source_metric_diameter_m": 2.885712389518234,
+          "absolute_error_m": 2.4253112762551154e-07,
+          "pivot_flu_m": [
+            3.582259178161621,
+            -1.8140472093364224e-05,
+            0.30594903230667114
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_VegaFloats/BlendSwap_VegaFloats_Propeller.fbx",
+            "sha256": "b64f05166199a25dcf7fdfba46c03544f316d33c898eefa7c011e5f05533ecf8"
+          }
+        }
+      ],
+      "minimum_engine_separation_m": null,
+      "coaxial_pairs": []
+    },
+    {
+      "id": "BlendSwap_Me209",
+      "passed": true,
+      "rotors": [
+        {
+          "role": "Propeller",
+          "passed": true,
+          "diameter_m": 2.6769125207385596,
+          "source_metric_diameter_m": 2.6769124563860407,
+          "absolute_error_m": 6.435251886927063e-08,
+          "pivot_flu_m": [
+            3.3055460453033447,
+            4.426079976838082e-05,
+            0.25074252486228943
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "geometry": {
+            "file": "Saved/AssetReview/prepared/BlendSwap_Me209/BlendSwap_Me209_Propeller.fbx",
+            "sha256": "06cdef4622d7d9214d0b6d9da1580e53dda19251591961f61533fd072ded2baf"
+          }
+        }
+      ],
+      "minimum_engine_separation_m": null,
+      "coaxial_pairs": []
+    }
+  ],
+  "scope": "Actual FBX full-turn diameter,forward shaft and separate-engine placement preserved after SI normalization. No manufacturer propeller,RPM or force calibration."
+}

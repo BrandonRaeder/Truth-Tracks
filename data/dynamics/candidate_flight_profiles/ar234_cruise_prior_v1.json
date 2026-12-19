@@ -1,0 +1,40 @@
+{
+  "id": "ar234_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 12.85508967652505,
+  "wing_span_m": 14.4,
+  "wing_area_m2": 26,
+  "mass_kg": 7500,
+  "inertia_kg_m2": [
+    31104.0,
+    37181.999383087714,
+    64871.69941393332
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 18000,
+  "density_lapse_exponent": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.04988942564126733,
+  "nominal_speed_mps": 150,
+  "accepted_speed_range_mps": [
+    110,
+    205
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Ar234-shaped cruise prior. Geometry matches this visual; scenario mass, wing reference area, inertia, thrust, aerodynamics and control response are not manufacturer calibration.",
+  "parameter_basis": "Original scenario priors. Inertia estimated from declared mass and mesh span/length; induced drag uses geometric aspect ratio and assumed efficiency 0.8.",
+  "accepted_operations": [
+    "bounded subsonic cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "stall/spin",
+    "supersonic flight",
+    "afterburner",
+    "engine failure"
+  ]
+}

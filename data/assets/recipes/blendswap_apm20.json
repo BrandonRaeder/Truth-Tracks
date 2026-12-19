@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_APM20",
+  "title": "APM 20 \"Lionceau\" (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/legacy_migration_4a3817d8acc1e593b2dd/derived.blend",
+    "sha256": "01ade605616764ac2eb62f39f7f1f903c0e515326af927c8c3ec2c877641b834"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/extracted/Lionceau/lionceau.blend",
+    "bytes": 5300864,
+    "archive_entry": "Lionceau/lionceau.blend",
+    "sha256": "4a3817d8acc1e593b2ddbb50ca6dfe522c5728ce8bc1029d3f0a579b7bd776ac"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/68100",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "7272060f6a249a3376dd4b68229ee412989397112373cab90c6ed57cee522dc4"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/585865cf6e66e7bede7f/extracted/Lionceau/Read-Me.txt",
+        "sha256": "f1156a40be3f475d81631e846654286b89bd61f480c807597dcef94f570186b9"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_apm20.json",
+        "sha256": "305f6381cbd3e7f7d27f6e6960853dac18fcdfb74912391d291954376a98c5d9"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 8.6,
+      "length": 6.6,
+      "height": 2.4
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.issoire-aviation.fr/doc_avia_gen/MdVAPM20Ed1R3.pdf ; Edition 1 revision 3, Section 1-3"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile",
+        "aile2",
+        "aileronD",
+        "aileronG",
+        "air",
+        "antenne",
+        "axeA",
+        "axeA2",
+        "axeD",
+        "axeD2",
+        "axeG",
+        "axeG2",
+        "backpanel",
+        "barreverriere",
+        "bol",
+        "cableB",
+        "cableH",
+        "cacheA",
+        "cacheAint",
+        "cacheB",
+        "cacheD",
+        "cacheDint",
+        "cacheG",
+        "cacheGint",
+        "cacheH",
+        "couv",
+        "direction",
+        "disqueD",
+        "disqueG",
+        "dosverriere",
+        "echappe",
+        "entreesair",
+        "essieuD",
+        "essieuG",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "intverriere",
+        "intverriere2",
+        "lampeD",
+        "lampeG",
+        "lampes",
+        "machoireD",
+        "machoireG",
+        "pito",
+        "pocheD",
+        "pocheG",
+        "poigne",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "siege",
+        "trimprof",
+        "trous",
+        "tuyauD",
+        "tuyauD2",
+        "tuyauG",
+        "tuyauG2",
+        "verriere",
+        "verriere2",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice"
+      ],
+      "pivot_source": [
+        -3.045254707336426,
+        0.00016555562615394592,
+        -0.125194251537323
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Source propeller origin agrees with spinner centre within 0.6 mm in Y/Z."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.78,
+        0.8,
+        0.82
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_9": {
+      "base_color": [
+        0.78,
+        0.8,
+        0.82
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        0.065,
+        0.075,
+        0.085
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_22": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_23": {
+      "base_color": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_24": {
+      "base_color": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.025,
+        0.12,
+        0.26
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "air": "TT_Original_DarkMetal",
+    "bol": "TT_Original_Accent",
+    "cacheA": "TT_Original_Accent",
+    "cacheD": "TT_Original_Accent",
+    "cacheG": "TT_Original_Accent",
+    "direction": "TT_Original_Accent",
+    "echappe": "TT_Original_DarkMetal",
+    "entreesair": "TT_Original_DarkMetal",
+    "helice": "TT_Original_DarkMetal",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed gear or fixed floats; propeller separated about reviewed hub axis. No instrument simulation, landing, water contact or gear animation. Ju87 small siren rotor remains static.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded; Ju87 separately credited interior omitted."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mc72_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 8.261864479227622,
+  "wing_span_m": 9.48,
+  "wing_area_m2": 15.4,
+  "mass_kg": 2908,
+  "inertia_kg_m2": [
+    5226.862464,
+    5954.86322368326,
+    10622.639403299096
+  ],
+  "propulsion": "power_prior",
+  "power_w": 1900000,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06818112870353277,
+  "nominal_speed_mps": 135,
+  "accepted_speed_range_mps": [
+    100,
+    165
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Macchi Castoldi M.C. 72-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.aeronautica.difesa.it/2022/12/22/macchi-mc72/ ; span and length. Museum height 3.30 m differs from the source pose's approximately 3.52 m blade-inclusive envelope; height is retained from the source, not independently validated. No nonuniform stretching.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

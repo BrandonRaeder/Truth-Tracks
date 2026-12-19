@@ -1,0 +1,320 @@
+{
+  "model": "cc0_compact_coupe",
+  "license": "CC0-1.0",
+  "source_archive_sha256": "644d48ad8381c4e1e96be34a9900574b4df08d348e35a3394870e23c3baeffa6",
+  "scale_model": "Uniform normalization to 4.4 m overall length; not manufacturer-calibrated",
+  "dimensions_m": [
+    4.4,
+    1.9261990965917337,
+    1.4843993391402852
+  ],
+  "blender_forward_axis": "+X",
+  "blender_up_axis": "+Z",
+  "assets": [
+    {
+      "name": "Body",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Body.fbx",
+      "sha256": "6816ad81427cc1b2fa9c687e37ee031eaff7872f3123f734d70c94b2d04158a3",
+      "materials": [
+        "CarShellNew",
+        "interiorRoof",
+        "MatteBlack",
+        "Interior",
+        "Chrome",
+        "BlackPlastic",
+        "HeadLightAngelEye",
+        "HeadlightReflector",
+        "HeadlightChrome",
+        "HeadlightMatte",
+        "ChromeMatte",
+        "Plate",
+        "BMWWhite",
+        "BMWSilver",
+        "BMWBlack",
+        "BMWBlue",
+        "Mirror",
+        "Tailight"
+      ],
+      "polygons": 219627
+    },
+    {
+      "name": "Glass",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Glass.fbx",
+      "sha256": "3900b11d7d6e46aebe274c3813fbf8da005ec7e1a2a72b1a18cbd72e6e413419",
+      "materials": [
+        "HeadlightGlass",
+        "Glass"
+      ],
+      "polygons": 2488
+    },
+    {
+      "name": "Wheel_FL",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Wheel_FL.fbx",
+      "sha256": "b5f11f8b4b01862a598567c168e29f77bc245d0262daf69a6460d868e95c162c",
+      "materials": [
+        "Brake",
+        "ChromeMatte",
+        "BMWSilver",
+        "BMWWhite",
+        "BMWBlack",
+        "BMWBlue",
+        "TireRubber"
+      ],
+      "polygons": 40454
+    },
+    {
+      "name": "Caliper_FL",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Caliper_FL.fbx",
+      "sha256": "a2679a579f4495fefb9c78b38d5a40c3066eff6660247d7b27f22aea1c758748",
+      "materials": [
+        "Material"
+      ],
+      "polygons": 108
+    },
+    {
+      "name": "Wheel_FR",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Wheel_FR.fbx",
+      "sha256": "db279cdeebdbf6f8a264681c3bc9632dca28de3754e5b7238e81a82b0ce23a20",
+      "materials": [
+        "Brake",
+        "ChromeMatte",
+        "BMWSilver",
+        "BMWWhite",
+        "BMWBlack",
+        "BMWBlue",
+        "TireRubber"
+      ],
+      "polygons": 40454
+    },
+    {
+      "name": "Caliper_FR",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Caliper_FR.fbx",
+      "sha256": "317f0a309f09f14bceaa0f5227785f8864e446f2eb09de397ea95f474f6a2211",
+      "materials": [
+        "Material"
+      ],
+      "polygons": 108
+    },
+    {
+      "name": "Wheel_RR",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Wheel_RR.fbx",
+      "sha256": "15df420b9c18e3c3fe0fa4faf1a78b10a56e29d0284ce696c96f4195f6480af0",
+      "materials": [
+        "Brake",
+        "ChromeMatte",
+        "BMWSilver",
+        "BMWWhite",
+        "BMWBlack",
+        "BMWBlue",
+        "TireRubber"
+      ],
+      "polygons": 40454
+    },
+    {
+      "name": "Caliper_RR",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Caliper_RR.fbx",
+      "sha256": "0eeaccc318060c28c6b6a5375441007ee7a82bf30ed067841bf19d694ed4ef50",
+      "materials": [
+        "Material"
+      ],
+      "polygons": 108
+    },
+    {
+      "name": "Wheel_RL",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Wheel_RL.fbx",
+      "sha256": "6f0eecb4acf37b2ebc8c870f8ff7b2e1b53f282fcffb9ccf65a080bb94a69b5a",
+      "materials": [
+        "Brake",
+        "ChromeMatte",
+        "BMWSilver",
+        "BMWWhite",
+        "BMWBlack",
+        "BMWBlue",
+        "TireRubber"
+      ],
+      "polygons": 40454
+    },
+    {
+      "name": "Caliper_RL",
+      "file": "data/assets/vehicles/mcguire_bmw/prepared/Caliper_RL.fbx",
+      "sha256": "0d7b46743d3dbc84aeb6272f072e084fc59e0f436ff1eb8be37d99eae39be46d",
+      "materials": [
+        "Material"
+      ],
+      "polygons": 108
+    }
+  ],
+  "wheels": {
+    "FL": {
+      "radius_m": 0.3476046787724744,
+      "position_m": [
+        1.4344202280044556,
+        0.7412810921669006,
+        0.3538859486579895
+      ]
+    },
+    "FR": {
+      "radius_m": 0.3476009772902119,
+      "position_m": [
+        1.4344202280044556,
+        -0.7407143712043762,
+        0.3476009964942932
+      ]
+    },
+    "RR": {
+      "radius_m": 0.3476009772902119,
+      "position_m": [
+        -1.2459406852722168,
+        -0.7407143712043762,
+        0.3476009964942932
+      ]
+    },
+    "RL": {
+      "radius_m": 0.3476046787724744,
+      "position_m": [
+        -1.2459406852722168,
+        0.7412810921669006,
+        0.3538859486579895
+      ]
+    }
+  },
+  "limitations": [
+    "One coupe body, not a diverse fleet",
+    "Source materials converted to procedural UE PBR approximations",
+    "No measured suspension/tyre data"
+  ],
+  "wheelbase_m": 2.6803609132766724,
+  "track_m": 1.4819954633712769,
+  "meshes": {
+    "Body": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Body",
+      "bounds_origin_cm": [
+        0.0,
+        0.0,
+        84.64499187469482
+      ],
+      "bounds_extent_cm": [
+        220.0,
+        96.30995178222656,
+        63.79493427276611
+      ]
+    },
+    "Glass": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Glass",
+      "bounds_origin_cm": [
+        16.303619384765625,
+        0.000354766845703125,
+        102.04595947265625
+      ],
+      "bounds_extent_cm": [
+        189.1200714111328,
+        80.08002853393555,
+        40.135009765625
+      ]
+    },
+    "Wheel_FL": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Wheel_FL",
+      "bounds_origin_cm": [
+        -5.7220458984375e-06,
+        -0.08925294876098633,
+        0.0
+      ],
+      "bounds_extent_cm": [
+        34.75491523742676,
+        14.804813861846924,
+        34.760467529296875
+      ]
+    },
+    "Caliper_FL": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Caliper_FL",
+      "bounds_origin_cm": [
+        17.96575689315796,
+        -4.254232466220856,
+        -2.926517963409424
+      ],
+      "bounds_extent_cm": [
+        4.235708713531494,
+        2.8409690260887146,
+        9.666179180145264
+      ]
+    },
+    "Wheel_FR": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Wheel_FR",
+      "bounds_origin_cm": [
+        -5.7220458984375e-06,
+        0.08926010131835938,
+        -3.814697265625e-06
+      ],
+      "bounds_extent_cm": [
+        34.75491523742676,
+        14.805184364318848,
+        34.76009750366211
+      ]
+    },
+    "Caliper_FR": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Caliper_FR",
+      "bounds_origin_cm": [
+        17.965758323669434,
+        4.254604637622833,
+        2.9268877506256104
+      ],
+      "bounds_extent_cm": [
+        4.235709190368652,
+        2.840974986553192,
+        9.666179418563843
+      ]
+    },
+    "Wheel_RR": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Wheel_RR",
+      "bounds_origin_cm": [
+        -9.5367431640625e-06,
+        0.08926010131835938,
+        -3.814697265625e-06
+      ],
+      "bounds_extent_cm": [
+        34.75491142272949,
+        14.805184364318848,
+        34.76009750366211
+      ]
+    },
+    "Caliper_RR": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Caliper_RR",
+      "bounds_origin_cm": [
+        17.966122150421143,
+        4.254604637622833,
+        2.9268877506256104
+      ],
+      "bounds_extent_cm": [
+        4.235345363616943,
+        2.840974986553192,
+        9.666179418563843
+      ]
+    },
+    "Wheel_RL": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Wheel_RL",
+      "bounds_origin_cm": [
+        -9.5367431640625e-06,
+        -0.08369779586791992,
+        0.0
+      ],
+      "bounds_extent_cm": [
+        34.75491142272949,
+        14.799258708953857,
+        34.760467529296875
+      ]
+    },
+    "Caliper_RL": {
+      "path": "/Game/Vehicles/CompactCoupe/Meshes/SM_Caliper_RL",
+      "bounds_origin_cm": [
+        17.966120719909668,
+        -4.254232466220856,
+        -2.926517963409424
+      ],
+      "bounds_extent_cm": [
+        4.235344886779785,
+        2.8409690260887146,
+        9.666179180145264
+      ]
+    }
+  }
+}

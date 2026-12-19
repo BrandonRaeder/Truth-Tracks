@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "id": "AeroEnvelopeControl",
+  "title": "Original aerodynamic-span control geometry",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "source": {
+    "file": "Saved/Fixtures/flight_geometry/control.blend",
+    "sha256": "56a05ebf684095126bcdff2acda8389595dbde01eeea4cbc5360c9e70aec4ab7"
+  },
+  "original_source": {
+    "file": "Saved/Fixtures/flight_geometry/control.blend",
+    "sha256": "56a05ebf684095126bcdff2acda8389595dbde01eeea4cbc5360c9e70aec4ab7"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "TruthTracks contributors",
+    "source_url": "local:tools/create_aero_envelope_control_blender.py",
+    "evidence": [
+      {
+        "file": "Saved/Fixtures/flight_geometry/CC0_GEOMETRY.txt",
+        "sha256": "f3391bfd397b6b01cc1439808ce3cce6a1fdeaf6ffe7d91beac0cd0b1edf9d79"
+      },
+      {
+        "file": "tools/create_aero_envelope_control_blender.py",
+        "sha256": "4ba1c377fa298e38406fb45ccd2c383cdc9caf261ef86edbefd9d68b70e8d1d6"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Original CC0 diagnostic geometry only. No real-aircraft identity,performance or appearance claim."
+  },
+  "geometry": {
+    "forward_axis": "+X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 8.0
+    },
+    "dimension_reference_objects": [
+      "Wing"
+    ],
+    "dimension_tolerance_fraction": 0.005,
+    "origin": "bounds_center",
+    "dimension_basis": "Original8m lifting-wing box. Outboard rotor geometry extends gross visual width to11m."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 8.0,
+    "basis": "Original source Wing object measures8m span and16m2 gross planform; independent of11m outboard-propeller envelope."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Fuselage",
+        "Wing",
+        "Tail",
+        "Fin"
+      ]
+    },
+    {
+      "role": "LeftPropeller",
+      "motion": "rotor",
+      "objects": [
+        "LeftBlade",
+        "LeftHub"
+      ],
+      "pivot_source": [
+        2.5,
+        4.0,
+        0.1
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Original diagnostic geometry centre"
+    },
+    {
+      "role": "RightPropeller",
+      "motion": "rotor",
+      "objects": [
+        "RightBlade",
+        "RightHub"
+      ],
+      "pivot_source": [
+        2.5,
+        -4.0,
+        0.1
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Original diagnostic geometry centre"
+    }
+  ],
+  "materials": {
+    "ControlFinish": {
+      "base_color": [
+        0.22,
+        0.34,
+        0.62
+      ],
+      "metallic": 0.05,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Original diagnostic boxes and two rigid rotating blades,not an aircraft model or realism sample.",
+  "quality": {
+    "diagnostic_only": true,
+    "default_scene_allowed": false,
+    "manufacturer_CAD_verified": false,
+    "exact_variant_verified": false
+  }
+}

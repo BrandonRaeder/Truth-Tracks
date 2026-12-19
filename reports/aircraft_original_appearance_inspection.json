@@ -1,0 +1,5627 @@
+{
+  "passed": true,
+  "inspected": 2,
+  "expected": 2,
+  "results": [
+    {
+      "id": "BlendSwap_P51_Mustang",
+      "recipe": "data/assets/recipes/blendswap_p51_mustang.json",
+      "source": {
+        "file": "Saved/AssetReview/blendswap/e7bfcffb98763c82d64a/extracted/P51_Mustang_packed.blend",
+        "archive_entry": "P51_Mustang_packed.blend",
+        "sha256": "92a7f176dc84629760cc2f2b8fa6476f8c7dad0eb14a8f5c8d68cf4c59fc39a1",
+        "bytes": 8833052
+      },
+      "original_source": {
+        "file": "Saved/AssetReview/blendswap/e7bfcffb98763c82d64a/extracted/P51_Mustang_packed.blend",
+        "archive_entry": "P51_Mustang_packed.blend",
+        "sha256": "92a7f176dc84629760cc2f2b8fa6476f8c7dad0eb14a8f5c8d68cf4c59fc39a1",
+        "bytes": 8833052
+      },
+      "materials": [
+        {
+          "name": "Material.001",
+          "diffuse": [
+            0.027208108454942703,
+            0.027208108454942703,
+            0.027208108454942703,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.027208108454942703,
+                    0.027208108454942703,
+                    0.027208108454942703,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.027208108454942703,
+                    0.027208108454942703,
+                    0.027208108454942703,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": true
+        },
+        {
+          "name": "Tire",
+          "diffuse": [
+            0.04970656335353851,
+            0.04970656335353851,
+            0.04970656335353851,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.05000000074505806,
+                    0.05000000074505806,
+                    0.05000000074505806,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "Wheel Cap",
+          "diffuse": [
+            0.5028864741325378,
+            0.5028864741325378,
+            0.5028864741325378,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Mix Shader",
+                "type": "MIX_SHADER",
+                "inputs": {
+                  "Factor": 0.20000000298023224
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.5,
+                    0.5,
+                    0.5,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              },
+              {
+                "name": "Glossy BSDF",
+                "type": "BSDF_GLOSSY",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.7071067690849304,
+                  "Anisotropy": 0.0,
+                  "Rotation": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Mix Shader",
+                "source_socket": "Shader",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Mix Shader",
+                "target_socket": "Shader"
+              },
+              {
+                "source": "Glossy BSDF",
+                "source_socket": "BSDF",
+                "target": "Mix Shader",
+                "target_socket": "Shader"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "Wheel Strut",
+          "diffuse": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Mix Shader",
+                "type": "MIX_SHADER",
+                "inputs": {
+                  "Factor": 0.30000001192092896
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              },
+              {
+                "name": "Glossy BSDF",
+                "type": "BSDF_GLOSSY",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.4472135901451111,
+                  "Anisotropy": 0.0,
+                  "Rotation": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Mix Shader",
+                "source_socket": "Shader",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Mix Shader",
+                "target_socket": "Shader"
+              },
+              {
+                "source": "Glossy BSDF",
+                "source_socket": "BSDF",
+                "target": "Mix Shader",
+                "target_socket": "Shader"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "acmat_6.001",
+          "diffuse": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "glass",
+          "diffuse": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Glass BSDF",
+                "type": "BSDF_GLASS",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "IOR": 1.4500000476837158,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Texture Coordinate",
+                "type": "TEX_COORD",
+                "inputs": {}
+              },
+              {
+                "name": "Image Texture",
+                "type": "TEX_IMAGE",
+                "inputs": {
+                  "Vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "image": "P51_canopy.tif",
+                "extension": "REPEAT",
+                "interpolation": "Linear"
+              },
+              {
+                "name": "Invert",
+                "type": "INVERT",
+                "inputs": {
+                  "Factor": 1.0,
+                  "Color": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Glass BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Image Texture",
+                "source_socket": "Color",
+                "target": "Invert",
+                "target_socket": "Color"
+              },
+              {
+                "source": "Texture Coordinate",
+                "source_socket": "UV",
+                "target": "Image Texture",
+                "target_socket": "Vector"
+              },
+              {
+                "source": "Invert",
+                "source_socket": "Color",
+                "target": "Glass BSDF",
+                "target_socket": "Color"
+              }
+            ]
+          },
+          "recipe_material": true
+        },
+        {
+          "name": "p51",
+          "diffuse": [
+            0.36722975969314575,
+            0.36722975969314575,
+            0.36722975969314575,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Mix Shader",
+                "type": "MIX_SHADER",
+                "inputs": {
+                  "Factor": 0.5
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.9000000357627869,
+                    0.9000000357627869,
+                    0.9000000357627869,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              },
+              {
+                "name": "Glossy BSDF",
+                "type": "BSDF_GLOSSY",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.4472135901451111,
+                  "Anisotropy": 0.0,
+                  "Rotation": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              },
+              {
+                "name": "Texture Coordinate",
+                "type": "TEX_COORD",
+                "inputs": {}
+              },
+              {
+                "name": "Image Texture",
+                "type": "TEX_IMAGE",
+                "inputs": {
+                  "Vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "image": "P51_Mustang.tif",
+                "extension": "REPEAT",
+                "interpolation": "Linear"
+              }
+            ],
+            "links": [
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Mix Shader",
+                "target_socket": "Shader"
+              },
+              {
+                "source": "Mix Shader",
+                "source_socket": "Shader",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Texture Coordinate",
+                "source_socket": "UV",
+                "target": "Image Texture",
+                "target_socket": "Vector"
+              },
+              {
+                "source": "Image Texture",
+                "source_socket": "Color",
+                "target": "Diffuse BSDF",
+                "target_socket": "Color"
+              },
+              {
+                "source": "Image Texture",
+                "source_socket": "Color",
+                "target": "Glossy BSDF",
+                "target_socket": "Color"
+              },
+              {
+                "source": "Glossy BSDF",
+                "source_socket": "BSDF",
+                "target": "Mix Shader",
+                "target_socket": "Shader"
+              }
+            ]
+          },
+          "recipe_material": true
+        }
+      ],
+      "images": [
+        {
+          "name": "bump.tif",
+          "type": "IMAGE",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "/home\\gavin\\3D Work\\Projects\\AEI\\textures\\bump.tif",
+          "packed": true,
+          "users": 1,
+          "file": "Saved/AssetReview/appearance_binding_review/BlendSwap_P51_Mustang/8f251cbf6cc44df3df3c.tif",
+          "sha256": "8f251cbf6cc44df3df3c39528f19b0d96a45dcfc903538f2d91eee957f923878",
+          "bytes": 433308,
+          "review_copy": "exact packed bytes"
+        },
+        {
+          "name": "P51_canopy.tif",
+          "type": "IMAGE",
+          "size": [
+            512,
+            512
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "/home\\gavin\\3D Work\\Projects\\AEI\\textures\\P51_canopy.tif",
+          "packed": true,
+          "users": 2,
+          "file": "Saved/AssetReview/appearance_binding_review/BlendSwap_P51_Mustang/e5900113a195292aaae8.tif",
+          "sha256": "e5900113a195292aaae87d1f5a145a5fe21cc89c05f597c556f00a0c471d8e50",
+          "bytes": 2029352,
+          "review_copy": "exact packed bytes"
+        },
+        {
+          "name": "P51_Mustang.tif",
+          "type": "IMAGE",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "/home\\gavin\\3D Work\\Projects\\AEI\\textures\\P51_Mustang.tif",
+          "packed": true,
+          "users": 2,
+          "file": "Saved/AssetReview/appearance_binding_review/BlendSwap_P51_Mustang/a98301ee48db3c4a10e0.tif",
+          "sha256": "a98301ee48db3c4a10e059c71bc5b5a8aa4215be1e6b4f0f994ec0d2773cf40b",
+          "bytes": 3744220,
+          "review_copy": "exact packed bytes"
+        },
+        {
+          "name": "Pilot_1.rgb",
+          "type": "IMAGE",
+          "size": [
+            512,
+            512
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "/home\\gavin\\3D Work\\Projects\\AEI\\textures\\Pilot_1.rgb",
+          "packed": true,
+          "users": 1,
+          "file": "Saved/AssetReview/appearance_binding_review/BlendSwap_P51_Mustang/98f5b14e1bdf8b420746.iris",
+          "sha256": "98f5b14e1bdf8b420746b2f07c8a06b34885b56ce916c0f945b4b211c369825f",
+          "bytes": 179147,
+          "review_copy": "exact packed bytes"
+        },
+        {
+          "name": "Pilot_2.rgb",
+          "type": "IMAGE",
+          "size": [
+            512,
+            512
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "/home\\gavin\\3D Work\\Projects\\AEI\\textures\\Pilot_2.rgb",
+          "packed": true,
+          "users": 1,
+          "file": "Saved/AssetReview/appearance_binding_review/BlendSwap_P51_Mustang/6f4c978093b83320dea5.iris",
+          "sha256": "6f4c978093b83320dea5071d80e31e2cbb2f3262d12d8b77ba1ef45df1b5cae0",
+          "bytes": 320384,
+          "review_copy": "exact packed bytes"
+        },
+        {
+          "name": "warbird-down-2.jpg",
+          "type": "IMAGE",
+          "size": [
+            400,
+            356
+          ],
+          "colorspace": "sRGB",
+          "source": "FILE",
+          "filepath": "/home\\gavin\\3D Work\\Projects\\AEI\\textures\\warbird-down-2.jpg",
+          "packed": true,
+          "users": 1,
+          "file": "Saved/AssetReview/appearance_binding_review/BlendSwap_P51_Mustang/7f56349e3d638f7955fc.jpg",
+          "sha256": "7f56349e3d638f7955fc68d42d62e972915c35f3d7ad3c8b40f037cc1a2cd9bf",
+          "bytes": 124865,
+          "review_copy": "exact packed bytes"
+        }
+      ],
+      "assignments": [
+        {
+          "object": "Mustang",
+          "material": "p51",
+          "faces": 2823,
+          "uv_layers": [
+            "UVMap"
+          ]
+        },
+        {
+          "object": "Mustang",
+          "material": "Tire",
+          "faces": 1152,
+          "uv_layers": [
+            "UVMap"
+          ]
+        },
+        {
+          "object": "Mustang",
+          "material": "Wheel Cap",
+          "faces": 288,
+          "uv_layers": [
+            "UVMap"
+          ]
+        },
+        {
+          "object": "Mustang",
+          "material": "Wheel Strut",
+          "faces": 645,
+          "uv_layers": [
+            "UVMap"
+          ]
+        },
+        {
+          "object": "Mustang",
+          "material": "glass",
+          "faces": 292,
+          "uv_layers": [
+            "UVMap"
+          ]
+        },
+        {
+          "object": "Mustang",
+          "material": "Material.001",
+          "faces": 148,
+          "uv_layers": [
+            "UVMap"
+          ]
+        },
+        {
+          "object": "Mustang",
+          "material": "acmat_6.001",
+          "faces": 1790,
+          "uv_layers": [
+            "UVMap"
+          ]
+        }
+      ],
+      "rights_evidence": [
+        {
+          "file": "Saved/AssetReview/blendswap/e7bfcffb98763c82d64a/extracted/BLENDSWAP_LICENSE.txt",
+          "sha256": "224e591c20fa35ec003b93cee6735ff985087576c7587084b25cd42e2a2e0aff"
+        },
+        {
+          "file": "data/assets/rights_reviews/blendswap_p51_mustang.json",
+          "sha256": "ba59ca8ce1df4d90e29fb82619b0963d46fafa6bad24f77ce2ada29fe93090ad"
+        },
+        {
+          "file": "data/assets/rights_reviews/p51_full_bay_repair.json",
+          "sha256": "2efb4c789e5237f482b0cf7a72f423a3c35fe2cbf5700c39618c593cf6f619df"
+        },
+        {
+          "file": "reports/p51_full_bay_repair_authoring.json",
+          "sha256": "e95ae7491ca68c390f46915fd6f09dfdd9d35b0fd473370015140544ccccb034"
+        },
+        {
+          "file": "reports/p51_full_cover_geometry.json",
+          "sha256": "49263de9ca99614d8a207f340085baafff393fd89bdf829d41f625af91095179"
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Typhoon",
+      "recipe": "data/assets/recipes/blendswap_typhoon.json",
+      "source": {
+        "sha256": "bc73e73a5fc40bb85a735bf113e35a5950bd4801120d71d81bea3854dc5646ef",
+        "archive_entry": "typhoon_cycles.blend",
+        "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/extracted/typhoon_cycles.blend",
+        "bytes": 9724756
+      },
+      "original_source": {
+        "sha256": "bc73e73a5fc40bb85a735bf113e35a5950bd4801120d71d81bea3854dc5646ef",
+        "archive_entry": "typhoon_cycles.blend",
+        "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/extracted/typhoon_cycles.blend",
+        "bytes": 9724756
+      },
+      "materials": [
+        {
+          "name": "Fuselage",
+          "diffuse": [
+            0.6399999856948853,
+            0.6399999856948853,
+            0.6399999856948853,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Image Texture",
+                "type": "TEX_IMAGE",
+                "inputs": {
+                  "Vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "image": "typhoon_hires.png",
+                "extension": "REPEAT",
+                "interpolation": "Linear"
+              },
+              {
+                "name": "Glossy BSDF",
+                "type": "BSDF_GLOSSY",
+                "inputs": {
+                  "Color": [
+                    0.30057811737060547,
+                    0.33261775970458984,
+                    0.31957346200942993,
+                    1.0
+                  ],
+                  "Roughness": 0.7266360521316528,
+                  "Anisotropy": 0.0,
+                  "Rotation": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Glossy BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Image Texture",
+                "source_socket": "Color",
+                "target": "Glossy BSDF",
+                "target_socket": "Color"
+              }
+            ]
+          },
+          "recipe_material": true
+        },
+        {
+          "name": "Glass",
+          "diffuse": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Light Path",
+                "type": "LIGHT_PATH",
+                "inputs": {}
+              },
+              {
+                "name": "Glass BSDF",
+                "type": "BSDF_GLASS",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.2898276150226593,
+                  "IOR": 1.7696800231933594,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Displacement",
+                "type": "DISPLACEMENT",
+                "inputs": {
+                  "Height": 0.0,
+                  "Midlevel": 0.0,
+                  "Scale": 0.10000000149011612,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Glass BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Light Path",
+                "source_socket": "Is Glossy Ray",
+                "target": "Displacement",
+                "target_socket": "Height"
+              },
+              {
+                "source": "Displacement",
+                "source_socket": "Displacement",
+                "target": "Material Output",
+                "target_socket": "Displacement"
+              }
+            ]
+          },
+          "recipe_material": true
+        },
+        {
+          "name": "HARRgear.001",
+          "diffuse": [
+            0.21176470816135406,
+            0.21176470816135406,
+            0.21176470816135406,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.21176470816135406,
+                    0.21176470816135406,
+                    0.21176470816135406,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.21176470816135406,
+                    0.21176470816135406,
+                    0.21176470816135406,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "HARRmetl.001",
+          "diffuse": [
+            0.4000000059604645,
+            0.4000000059604645,
+            0.4000000059604645,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.4000000059604645,
+                    0.4000000059604645,
+                    0.4000000059604645,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.4000000059604645,
+                    0.4000000059604645,
+                    0.4000000059604645,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "HARRwhit.001",
+          "diffuse": [
+            0.8980392217636108,
+            0.8980392217636108,
+            0.8980392217636108,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.8980392217636108,
+                    0.8980392217636108,
+                    0.8980392217636108,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.8980392217636108,
+                    0.8980392217636108,
+                    0.8980392217636108,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "Material",
+          "diffuse": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Emission",
+                "type": "EMISSION",
+                "inputs": {
+                  "Color": [
+                    0.9756187200546265,
+                    1.0,
+                    0.8735089302062988,
+                    1.0
+                  ],
+                  "Strength": 3.8000006675720215,
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Emission",
+                "source_socket": "Emission",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "Material.001",
+          "diffuse": [
+            0.44090232253074646,
+            0.44090232253074646,
+            0.44090232253074646,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              },
+              {
+                "name": "Image Texture",
+                "type": "TEX_IMAGE",
+                "inputs": {
+                  "Vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "image": "typhoon_clone1.pn.000",
+                "extension": "REPEAT",
+                "interpolation": "Linear"
+              }
+            ],
+            "links": [
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Image Texture",
+                "source_socket": "Color",
+                "target": "Diffuse BSDF",
+                "target_socket": "Color"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "Material.002",
+          "diffuse": [
+            0.6399999856948853,
+            0.6399999856948853,
+            0.6399999856948853,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Emission",
+                "type": "EMISSION",
+                "inputs": {
+                  "Color": [
+                    0.5602964758872986,
+                    0.6710569262504578,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Strength": 1.0,
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Emission",
+                "source_socket": "Emission",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "Material.010",
+          "diffuse": [
+            0.30980393290519714,
+            0.32549020648002625,
+            0.21176470816135406,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.30980393290519714,
+                    0.32549020648002625,
+                    0.21176470816135406,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.30980393290519714,
+                    0.32549020648002625,
+                    0.21176470816135406,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "Material.013",
+          "diffuse": [
+            0.27710506319999695,
+            0.2694341242313385,
+            0.18888917565345764,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.27710506319999695,
+                    0.2694341242313385,
+                    0.18888917565345764,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.0008049494936130941,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.27710506319999695,
+                    0.2694341242313385,
+                    0.18888917565345764,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "Material.016",
+          "diffuse": [
+            0.07708978652954102,
+            0.07556600123643875,
+            0.07556600123643875,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.07708978652954102,
+                    0.07556600123643875,
+                    0.07556600123643875,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.07708978652954102,
+                    0.07556600123643875,
+                    0.07556600123643875,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "afterburners",
+          "diffuse": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Image Texture",
+                "type": "TEX_IMAGE",
+                "inputs": {
+                  "Vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "image": "aftburn.png.001",
+                "extension": "REPEAT",
+                "interpolation": "Linear"
+              },
+              {
+                "name": "Glossy BSDF",
+                "type": "BSDF_GLOSSY",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.4774934649467468,
+                  "Anisotropy": 0.0,
+                  "Rotation": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              },
+              {
+                "name": "Texture Coordinate",
+                "type": "TEX_COORD",
+                "inputs": {}
+              }
+            ],
+            "links": [
+              {
+                "source": "Glossy BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Image Texture",
+                "source_socket": "Color",
+                "target": "Glossy BSDF",
+                "target_socket": "Color"
+              },
+              {
+                "source": "Texture Coordinate",
+                "source_socket": "UV",
+                "target": "Image Texture",
+                "target_socket": "Vector"
+              }
+            ]
+          },
+          "recipe_material": true
+        },
+        {
+          "name": "aim",
+          "diffuse": [
+            0.6399999856948853,
+            0.6399999856948853,
+            0.6399999856948853,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              },
+              {
+                "name": "Image Texture",
+                "type": "TEX_IMAGE",
+                "inputs": {
+                  "Vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "image": "bottom.png.001",
+                "extension": "REPEAT",
+                "interpolation": "Linear"
+              }
+            ],
+            "links": [
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Image Texture",
+                "source_socket": "Color",
+                "target": "Diffuse BSDF",
+                "target_socket": "Color"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "blackball.001",
+          "diffuse": [
+            0.0953318402171135,
+            0.09377367049455643,
+            0.09377367049455643,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.0953318402171135,
+                    0.09377367049455643,
+                    0.09377367049455643,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.699999988079071,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.0953318402171135,
+                    0.09377367049455643,
+                    0.09377367049455643,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "eyeball.001",
+          "diffuse": [
+            1.0,
+            0.9749476313591003,
+            0.9749476313591003,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Glass BSDF",
+                "type": "BSDF_GLASS",
+                "inputs": {
+                  "Color": [
+                    1.0,
+                    0.9749476313591003,
+                    0.9749476313591003,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "IOR": 1.937511920928955,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Glass BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "facesykes01.001",
+          "diffuse": [
+            0.5293999910354614,
+            0.5293999910354614,
+            0.5293999910354614,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.5293999910354614,
+                    0.5293999910354614,
+                    0.5293999910354614,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.5293999910354614,
+                    0.5293999910354614,
+                    0.5293999910354614,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "greenlights",
+          "diffuse": [
+            0.013068181462585926,
+            0.5622961521148682,
+            0.08639763295650482,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.013068181462585926,
+                    0.5622961521148682,
+                    0.08639763295650482,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.013068181462585926,
+                    0.5622961521148682,
+                    0.08639763295650482,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": true
+        },
+        {
+          "name": "helmet_002na01.001",
+          "diffuse": [
+            0.7843192219734192,
+            0.5789145231246948,
+            0.38943469524383545,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.7843192219734192,
+                    0.5789145231246948,
+                    0.38943469524383545,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.0888981968164444,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.7843192219734192,
+                    0.5789145231246948,
+                    0.38943469524383545,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "helmetnew.001",
+          "diffuse": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.059533778578042984,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "light_top",
+          "diffuse": [
+            0.9374374747276306,
+            0.9374374747276306,
+            0.9374374747276306,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Glass BSDF",
+                "type": "BSDF_GLASS",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.4472135901451111,
+                  "IOR": 1.4500000476837158,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Glass BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": true
+        },
+        {
+          "name": "mask.001",
+          "diffuse": [
+            0.33739182353019714,
+            0.3315165340900421,
+            0.31780755519866943,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.33739182353019714,
+                    0.3315165340900421,
+                    0.31780755519866943,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.23572026193141937,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.33739182353019714,
+                    0.3315165340900421,
+                    0.31780755519866943,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "mouthteeth_01.001",
+          "diffuse": [
+            0.5175999999046326,
+            0.5175999999046326,
+            0.5175999999046326,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.5175999999046326,
+                    0.5175999999046326,
+                    0.5175999999046326,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.5175999999046326,
+                    0.5175999999046326,
+                    0.5175999999046326,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "noneeye_blue01.001",
+          "diffuse": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "ring.001",
+          "diffuse": [
+            0.5960784554481506,
+            0.615686297416687,
+            0.6392157077789307,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Frame",
+                "type": "FRAME",
+                "inputs": {}
+              },
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Principled BSDF",
+                "type": "BSDF_PRINCIPLED",
+                "inputs": {
+                  "Base Color": [
+                    0.5960784554481506,
+                    0.615686297416687,
+                    0.6392157077789307,
+                    1.0
+                  ],
+                  "Metallic": 0.0,
+                  "Roughness": 0.5,
+                  "IOR": 1.5,
+                  "Alpha": 1.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0,
+                  "Diffuse Roughness": 0.0,
+                  "Subsurface Weight": 0.0,
+                  "Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "Subsurface Scale": 0.05000000074505806,
+                  "Subsurface IOR": 1.399999976158142,
+                  "Subsurface Anisotropy": 0.0,
+                  "Specular IOR Level": 0.5,
+                  "Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Anisotropic": 0.0,
+                  "Anisotropic Rotation": 0.0,
+                  "Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Transmission Weight": 0.0,
+                  "Coat Weight": 0.0,
+                  "Coat Roughness": 0.029999999329447746,
+                  "Coat IOR": 1.5,
+                  "Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Sheen Weight": 0.0,
+                  "Sheen Roughness": 0.5,
+                  "Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "Emission Strength": 0.0,
+                  "Thin Film Thickness": 0.0,
+                  "Thin Film IOR": 1.3300000429153442
+                }
+              },
+              {
+                "name": "Material Output.001",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.5960784554481506,
+                    0.615686297416687,
+                    0.6392157077789307,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              }
+            ],
+            "links": [
+              {
+                "source": "Principled BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output.001",
+                "target_socket": "Surface"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "rocket.001",
+          "diffuse": [
+            0.6399999856948853,
+            0.6399999856948853,
+            0.6399999856948853,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              },
+              {
+                "name": "Image Texture",
+                "type": "TEX_IMAGE",
+                "inputs": {
+                  "Vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "image": "missle1Cylinder.png",
+                "extension": "REPEAT",
+                "interpolation": "Linear"
+              },
+              {
+                "name": "Texture Coordinate",
+                "type": "TEX_COORD",
+                "inputs": {}
+              }
+            ],
+            "links": [
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Image Texture",
+                "source_socket": "Color",
+                "target": "Diffuse BSDF",
+                "target_socket": "Color"
+              },
+              {
+                "source": "Texture Coordinate",
+                "source_socket": "UV",
+                "target": "Image Texture",
+                "target_socket": "Vector"
+              }
+            ]
+          },
+          "recipe_material": false
+        },
+        {
+          "name": "tail.001",
+          "diffuse": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "use_nodes": true,
+          "graph": {
+            "nodes": [
+              {
+                "name": "Material Output",
+                "type": "OUTPUT_MATERIAL",
+                "inputs": {
+                  "Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Thickness": 0.0
+                }
+              },
+              {
+                "name": "Diffuse BSDF",
+                "type": "BSDF_DIFFUSE",
+                "inputs": {
+                  "Color": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                  ],
+                  "Roughness": 0.0,
+                  "Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "Weight": 0.0
+                }
+              },
+              {
+                "name": "Image Texture",
+                "type": "TEX_IMAGE",
+                "inputs": {
+                  "Vector": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "image": "tail.png",
+                "extension": "REPEAT",
+                "interpolation": "Linear"
+              }
+            ],
+            "links": [
+              {
+                "source": "Diffuse BSDF",
+                "source_socket": "BSDF",
+                "target": "Material Output",
+                "target_socket": "Surface"
+              },
+              {
+                "source": "Image Texture",
+                "source_socket": "Color",
+                "target": "Diffuse BSDF",
+                "target_socket": "Color"
+              }
+            ]
+          },
+          "recipe_material": false
+        }
+      ],
+      "images": [
+        {
+          "name": "-bm 0.3000 Map__2",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "-bm 0.3000 Map__24_Normal Bump.tga",
+          "packed": false,
+          "users": 1
+        },
+        {
+          "name": "-bm 0.3000 Map__3",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "-bm 0.3000 Map__33_Normal Bump.tga",
+          "packed": false,
+          "users": 1
+        },
+        {
+          "name": "-bm 0.3000 Map__3.001",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "-bm 0.3000 Map__30_Normal Bump.tga",
+          "packed": false,
+          "users": 1
+        },
+        {
+          "name": "-bm 0.3000 Map__6",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "-bm 0.3000 Map__6_Normal Bump.tga",
+          "packed": false,
+          "users": 1
+        },
+        {
+          "name": "-bm 0.4000 Map__1",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "-bm 0.4000 Map__18_Normal Bump.tga",
+          "packed": false,
+          "users": 1
+        },
+        {
+          "name": "aftburn.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\..\\photos\\eurofighter\\textures\\aftburn.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "aftburn.png.001",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\..\\photos\\eurofighter\\textures\\aftburn.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "bottom.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\..\\photos\\eurofighter\\textures\\bottom.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "bottom.png.001",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\..\\photos\\eurofighter\\textures\\bottom.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "eye_generic.dds.001",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "G:\\crysis\\textures\\eye_generic.dds",
+          "packed": false,
+          "users": 2
+        },
+        {
+          "name": "Eye_Lish.dds.001",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "G:\\crysis\\textures\\Eye_Lish.dds",
+          "packed": false,
+          "users": 3
+        },
+        {
+          "name": "front_Nanosuit.00",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "//..\\..\\..\\..\\bob\\effigy rd\\blender\\textures\\harrier\\front_Nanosuit.003.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "HARR_wings.png.001",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "c:\\bob\\Blender\\downloads\\HARR\\HARR\\HARR_wings.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "HARRTXTT.JPG.001",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "//..\\..\\..\\..\\bob\\Blender\\downloads\\HARR\\HARR\\HARRTXTT.JPG",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "helmet.png.001",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "//..\\..\\..\\..\\bob\\effigy rd\\blender\\textures\\harrier\\helmet.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "left_side2.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "c:\\bob\\effigy rd\\photos\\eurofighter\\textures\\left_side2.png",
+          "packed": false,
+          "users": 0,
+          "missing_external_file": true
+        },
+        {
+          "name": "missle1Cylinder.p",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\textures\\harrier\\missle1Cylinder.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "missle1Cylinder.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\textures\\harrier\\missle1Cylinder.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "NanoSuit_us.dds.001",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "G:\\crysis\\Nano_suit\\NanoSuit_us.dds",
+          "packed": false,
+          "users": 2
+        },
+        {
+          "name": "Nanosuit_us_Helme",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "G:\\crysis\\Nano_suit\\Nanosuit_us_Helmet.dds",
+          "packed": false,
+          "users": 0
+        },
+        {
+          "name": "Nanosuit_us_Neck.",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "G:\\crysis\\Nano_suit\\Nanosuit_us_Neck.dds",
+          "packed": false,
+          "users": 2
+        },
+        {
+          "name": "Nanosuit_us_Visor",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "G:\\crysis\\Nano_suit\\Nanosuit_us_Visorlight.dds",
+          "packed": false,
+          "users": 2
+        },
+        {
+          "name": "pilotjacket.jpg.001",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "//..\\..\\..\\..\\bob\\effigy rd\\blender\\textures\\harrier\\pilotjacket.jpg",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "planecrash.jpg",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "e:\\bob\\effigy rd\\promo\\planecrash.jpg",
+          "packed": false,
+          "users": 0,
+          "missing_external_file": true
+        },
+        {
+          "name": "right_side2.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "c:\\bob\\effigy rd\\photos\\eurofighter\\textures\\right_side2.png",
+          "packed": false,
+          "users": 0,
+          "missing_external_file": true
+        },
+        {
+          "name": "Scratches.png.001",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "//..\\..\\..\\..\\bob\\effigy rd\\blender\\textures\\harrier\\Scratches.png",
+          "packed": false,
+          "users": 2,
+          "missing_external_file": true
+        },
+        {
+          "name": "Sykes.dds.001",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "G:\\crysis\\Laurence_barnes_headonly\\Sykes.dds",
+          "packed": false,
+          "users": 2
+        },
+        {
+          "name": "tail.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\textures\\harrier\\tail.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "tail.png.001",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\textures\\harrier\\tail.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "teeth.dds.001",
+          "type": "UV_TEST",
+          "size": [
+            4,
+            4
+          ],
+          "colorspace": "Non-Color",
+          "source": "GENERATED",
+          "filepath": "G:\\crysis\\textures\\teeth.dds",
+          "packed": false,
+          "users": 2
+        },
+        {
+          "name": "top.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "c:\\bob\\effigy rd\\photos\\eurofighter\\textures\\top.png",
+          "packed": false,
+          "users": 0,
+          "missing_external_file": true
+        },
+        {
+          "name": "typhoon_clone.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "c:\\bob\\effigy rd\\photos\\eurofighter\\textures\\typhoon_clone.png",
+          "packed": false,
+          "users": 0,
+          "missing_external_file": true
+        },
+        {
+          "name": "typhoon_clone1.pn.000",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\..\\photos\\eurofighter\\textures\\typhoon_clone1.png",
+          "packed": false,
+          "users": 1,
+          "missing_external_file": true
+        },
+        {
+          "name": "typhoon_clone1.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "c:\\bob\\effigy rd\\photos\\eurofighter\\textures\\typhoon_clone1.png",
+          "packed": false,
+          "users": 0,
+          "missing_external_file": true
+        },
+        {
+          "name": "typhoon_hires.png",
+          "type": "IMAGE",
+          "size": [
+            0,
+            0
+          ],
+          "colorspace": "Non-Color",
+          "source": "FILE",
+          "filepath": "E:\\bob\\effigy rd\\effigy rd\\blender\\newblends\\..\\..\\photos\\eurofighter\\textures\\typhoon_hires.png",
+          "packed": false,
+          "users": 3,
+          "missing_external_file": true
+        }
+      ],
+      "assignments": [
+        {
+          "object": "Canpee_Fuselage",
+          "material": "Fuselage",
+          "faces": 80,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Canpee_Glass",
+          "material": "Glass",
+          "faces": 46,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Circle",
+          "material": "light_top",
+          "faces": 16,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder",
+          "material": "rocket.001",
+          "faces": 324,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.002",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.003",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.004",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.005",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.006",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.007",
+          "material": "ring.001",
+          "faces": 129,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.008",
+          "material": "ring.001",
+          "faces": 51,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.009",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.010",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.011",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.015",
+          "material": "ring.001",
+          "faces": 51,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.016",
+          "material": "ring.001",
+          "faces": 71,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.017",
+          "material": "ring.001",
+          "faces": 88,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.018",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.019",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.020",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.021",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.022",
+          "material": "rocket.001",
+          "faces": 324,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.023",
+          "material": "ring.001",
+          "faces": 71,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.024",
+          "material": "ring.001",
+          "faces": 51,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.025",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.026",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.027",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.028",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.029",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.030",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.031",
+          "material": "ring.001",
+          "faces": 51,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.032",
+          "material": "ring.001",
+          "faces": 129,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.033",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.038",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.039",
+          "material": "rocket.001",
+          "faces": 324,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.040",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.041",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.046",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.047",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.048",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.049",
+          "material": "ring.001",
+          "faces": 129,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.050",
+          "material": "ring.001",
+          "faces": 51,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.051",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.052",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.053",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.054",
+          "material": "ring.001",
+          "faces": 51,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.055",
+          "material": "ring.001",
+          "faces": 71,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.056",
+          "material": "ring.001",
+          "faces": 88,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.057",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.058",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.059",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.060",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.061",
+          "material": "rocket.001",
+          "faces": 324,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.062",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.063",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.064",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.065",
+          "material": "eyeball.001",
+          "faces": 36,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.066",
+          "material": "ring.001",
+          "faces": 88,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.067",
+          "material": "ring.001",
+          "faces": 71,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.068",
+          "material": "ring.001",
+          "faces": 51,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.069",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.070",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.071",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.072",
+          "material": "ring.001",
+          "faces": 51,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.073",
+          "material": "ring.001",
+          "faces": 129,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.074",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.075",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder.076",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.077",
+          "material": "tail.001",
+          "faces": 104,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder.082",
+          "material": "Material.010",
+          "faces": 29,
+          "uv_layers": []
+        },
+        {
+          "object": "Cylinder01_10___Defau",
+          "material": "Material.001",
+          "faces": 17982,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder01_10___Defau",
+          "material": "02___Default",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder01_10___Defau",
+          "material": "17___Default",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder01_10___Defau",
+          "material": "03___Default",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder01_10___Defau",
+          "material": "07___Default",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder01_10___Defau",
+          "material": "15___Default",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder01_10___Defau",
+          "material": "04___Default",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder01_10___Defau",
+          "material": "05___Default",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_P",
+          "material": "Blue_Plastic",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_P",
+          "material": "Red_Plastic",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_P",
+          "material": "aim",
+          "faces": 14539,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_P",
+          "material": "Metal_Plastic",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_P",
+          "material": "White_Plastic",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_Plast",
+          "material": "Blue_Plastic",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_Plast",
+          "material": "Red_Plastic",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_Plast",
+          "material": "aim",
+          "faces": 14539,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_Plast",
+          "material": "Metal_Plastic",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Cylinder05_Blue_Plast",
+          "material": "White_Plastic",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage",
+          "material": "Fuselage",
+          "faces": 2708,
+          "uv_layers": [
+            "result",
+            "bottom",
+            "top",
+            "leftside",
+            "right_side"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage",
+          "material": "HARRtxTP.001",
+          "faces": 0,
+          "uv_layers": [
+            "result",
+            "bottom",
+            "top",
+            "leftside",
+            "right_side"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage",
+          "material": "Fuselage",
+          "faces": 0,
+          "uv_layers": [
+            "result",
+            "bottom",
+            "top",
+            "leftside",
+            "right_side"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.006",
+          "material": "afterburners",
+          "faces": 180,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.007",
+          "material": "Fuselage",
+          "faces": 54,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.008",
+          "material": "Fuselage",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.008",
+          "material": "afterburners",
+          "faces": 180,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.010",
+          "material": "Fuselage",
+          "faces": 48,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.010",
+          "material": "HARRtxTP.001",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.010",
+          "material": "greenlights",
+          "faces": 48,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.011",
+          "material": "Fuselage",
+          "faces": 48,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.011",
+          "material": "HARRtxTP.001",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Fuselage_Fuselage.011",
+          "material": "greenlights",
+          "faces": 48,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Glass_Glass",
+          "material": "Glass",
+          "faces": 32,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "HARRdLta_HARRgear",
+          "material": "HARRgear.001",
+          "faces": 192,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "HARRdLta_HARRgear.001",
+          "material": "HARRgear.001",
+          "faces": 192,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "HARRdLta_HARRgear.002",
+          "material": "HARRgear.001",
+          "faces": 192,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "HARRdLta_HARRmetl",
+          "material": "HARRmetl.001",
+          "faces": 73,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "HARRdLta_HARRmetl.001",
+          "material": "HARRmetl.001",
+          "faces": 73,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "HARRdLta_HARRwhit",
+          "material": "HARRwhit.001",
+          "faces": 128,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "HARRdLta_HARRwhit.001",
+          "material": "HARRwhit.001",
+          "faces": 128,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "HARRdLta_HARRwhit.002",
+          "material": "HARRwhit.001",
+          "faces": 404,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "glasses_002n01.000",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "noneeye_blue01.001",
+          "faces": 9,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "mouthteeth_01.001",
+          "faces": 46,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "facesykes01.001",
+          "faces": 68,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "helmet_002na01.001",
+          "faces": 95,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "Material__59.001",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "eye_overlayb01.001",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "07___Default.001",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "Material.013",
+          "faces": 835,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "Material.014",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "Material.015",
+          "faces": 0,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "mask.001",
+          "faces": 1120,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "Material.016",
+          "faces": 1189,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Nanosuit.002",
+          "material": "helmetnew.001",
+          "faces": 556,
+          "uv_layers": [
+            "UVTex"
+          ]
+        },
+        {
+          "object": "Plane",
+          "material": "Material",
+          "faces": 1,
+          "uv_layers": []
+        },
+        {
+          "object": "Plane.001",
+          "material": "Material.002",
+          "faces": 1,
+          "uv_layers": []
+        },
+        {
+          "object": "Plane.002",
+          "material": "Material.002",
+          "faces": 1,
+          "uv_layers": []
+        },
+        {
+          "object": "Plane.003",
+          "material": "Material",
+          "faces": 1,
+          "uv_layers": []
+        },
+        {
+          "object": "Sphere",
+          "material": "blackball.001",
+          "faces": 108,
+          "uv_layers": []
+        },
+        {
+          "object": "Sphere.001",
+          "material": "eyeball.001",
+          "faces": 108,
+          "uv_layers": []
+        },
+        {
+          "object": "Sphere.002",
+          "material": "eyeball.001",
+          "faces": 108,
+          "uv_layers": []
+        },
+        {
+          "object": "Sphere.003",
+          "material": "blackball.001",
+          "faces": 108,
+          "uv_layers": []
+        },
+        {
+          "object": "Sphere.004",
+          "material": "blackball.001",
+          "faces": 108,
+          "uv_layers": []
+        },
+        {
+          "object": "Sphere.005",
+          "material": "eyeball.001",
+          "faces": 108,
+          "uv_layers": []
+        },
+        {
+          "object": "Sphere.006",
+          "material": "eyeball.001",
+          "faces": 108,
+          "uv_layers": []
+        },
+        {
+          "object": "Sphere.007",
+          "material": "blackball.001",
+          "faces": 108,
+          "uv_layers": []
+        },
+        {
+          "object": "Tail_CS_Fuselage",
+          "material": "Fuselage",
+          "faces": 16,
+          "uv_layers": [
+            "UVTex"
+          ]
+        }
+      ],
+      "rights_evidence": [
+        {
+          "file": "Saved/AssetReview/blendswap/0ca0f2825b4fc13096a2/extracted/BLENDSWAP_LICENSE.txt",
+          "sha256": "5780bd65045fe6524956468e21f3ff2719b2ce4cdc8e63db074ad4d479ce60f6"
+        },
+        {
+          "file": "data/assets/rights_reviews/blendswap_typhoon.json",
+          "sha256": "c7cf4848b2e4e43614404defaeb9248e8da21c09ecbc7f2d7100de0b27e4bab5"
+        },
+        {
+          "file": "reports/remaining_jet_authoring.json",
+          "sha256": "6efb3b2c303dcffcde7948adb707814ff3d0eac43b297bba9182f668607fd5ab"
+        },
+        {
+          "file": "reports/remaining_jet_primary_references.json",
+          "sha256": "f68da3cb9c95a6d61a7882e787e39ac1133ba7161bb42c654772da94e88b4ffc"
+        }
+      ]
+    }
+  ],
+  "source_files_modified": false,
+  "runtime_assets_modified": false,
+  "scope": "Read-only actual selected-material shader and image inventory. Availability/binding evidence only; source grant and component credits require separate review."
+}

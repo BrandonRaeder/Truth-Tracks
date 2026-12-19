@@ -1,0 +1,138 @@
+{
+  "case": {
+    "name": "dataset",
+    "count": 6,
+    "seed": 73,
+    "low": 1.55,
+    "high": 1.9,
+    "radius": 250,
+    "duration": 12
+  },
+  "command": [
+    "C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor.exe",
+    "TruthTracks.uproject",
+    "/Game/Maps/TruthTracks",
+    "-game",
+    "-windowed",
+    "-ResX=960",
+    "-ResY=600",
+    "-unattended",
+    "-nosplash",
+    "-nosound",
+    "-TTDatasetTest",
+    "-TTView=7",
+    "-TTCount=0",
+    "-TTDuration=12",
+    "-TTImageWidth=1280",
+    "-TTImageHeight=720",
+    "-TTImageFPS=24",
+    "-TTTemporalSamples=8",
+    "-TTExposureS=0.020833333333333332",
+    "-TTScene=data/scenes/demo_konza.json",
+    "-noxgeshadercompile",
+    "-TTUtc=2026-06-21T19:00:00Z",
+    "-TTISO=50.0",
+    "-TTAperture=11.0",
+    "-TTFocalMm=28",
+    "-TTFocusM=18.006614374068896",
+    "-TTTreeRootAudit",
+    "-TTCameraPath=Saved/Diagnostics/scene_people_camera_export_20261017T231908_443094/camera.json",
+    "-TTStaticWater",
+    "-TTAircraftPaint=Source",
+    "-TTCloudPreset=1",
+    "-TTCloudQuality=1",
+    "-abslog=Saved/Logs/people_ui_dataset_20261017T233911.log",
+    "-TTScenePeopleUIAudit",
+    "-TTUiPeopleCount=6",
+    "-TTUiPeopleSeed=73",
+    "-TTUiPeopleMinHeight=1.55",
+    "-TTUiPeopleMaxHeight=1.9",
+    "-TTUiPeopleRadius=250"
+  ],
+  "log": "Saved\\Logs\\people_ui_dataset_20261017T233911.log",
+  "passed": false,
+  "process_id": 31572,
+  "exit_code": 0,
+  "runs": [
+    "Saved\\Runs\\20261017T233945_E26DD868"
+  ],
+  "native_ui_audit": {
+    "file": "Saved\\Diagnostics\\scene_people_ui_8B1411514A7F04E0B0A480BAB04819FC.json",
+    "sha256": "0e1040845be52b6806da68a83b0c16d69fedec2da474c28734465b15ba15d53e"
+  },
+  "audit": {
+    "requested_count": 6,
+    "requested_seed": 73,
+    "requested_min_height_m": 1.55,
+    "requested_max_height_m": 1.9,
+    "requested_radius_m": 250,
+    "requested_duration_s": 12,
+    "actual_terrain_mode": "runtime",
+    "passed": true,
+    "phase": "native_people_loaded",
+    "checks": [
+      {
+        "check": "unattended_actual_panel_zero_other_targets_and_explicit_mode",
+        "passed": true
+      },
+      {
+        "check": "strict_requested_options",
+        "passed": true
+      },
+      {
+        "check": "count_zero_skips_worker_and_disabled_settings",
+        "passed": true
+      },
+      {
+        "check": "inverted_height_range_refuses_without_worker",
+        "passed": true
+      },
+      {
+        "check": "valid_requested_controls_have_nonempty_key",
+        "passed": true
+      },
+      {
+        "check": "mode_seed_duration_scene_changes_invalidate_keys",
+        "passed": true
+      },
+      {
+        "check": "generic_scene_invalidation_clears_clip_and_pending_adoption",
+        "passed": true
+      }
+    ],
+    "requested_demo": false,
+    "scope": "Actual native Slate controls and request-key invalidation before asynchronous scene-people preparation. Native loaded counts and worker adoption are appended; actual Dataset pixels/bones/tracks require the separate native run checker.",
+    "worker_status": {
+      "phase": "complete",
+      "passed": true,
+      "message": "People prepared. Checking normal-human asset and starting the requested mode.",
+      "request": {
+        "request_key": "45c0c01187327c05b7d02dcb8fc114b54c4197ff0e904051b9403af9e588380d",
+        "scene_sha256": "648d99693b53c211c6aef5f21d18741fa6ea919ee950fc722fb4c1d1cd19080a",
+        "count": 6,
+        "seed": 73,
+        "duration_s": 12,
+        "sample_hz": 60,
+        "terrain_mode": "runtime",
+        "surface": "auto",
+        "placement_radius_m": 250,
+        "stature_range_m": [
+          1.55,
+          1.9
+        ]
+      },
+      "clip_file": "Saved/PeopleClips/BA036DB84B6647AEF150F793DB9E1401/clip/human_clip.json",
+      "clip_sha256": "e31c979dd2b73709a477148611c7fbddeac6c3ee44e44d5495e422b5407539ea",
+      "preparation_report": "Saved/PeopleClips/BA036DB84B6647AEF150F793DB9E1401/clip/preparation_report.json",
+      "worker_sha256": "cb99843210e561fd328b601aef6c43428aa9bb83f8c10cda95577a6bc3880ce7"
+    },
+    "actual_count": 6,
+    "actual_min_height_m": 1.5599719974402368,
+    "actual_max_height_m": 1.8532061952008516,
+    "actual_recording": true,
+    "actual_clip_sha256": "e31c979dd2b73709a477148611c7fbddeac6c3ee44e44d5495e422b5407539ea"
+  },
+  "render_resource_warnings": [],
+  "render_material_warnings": [],
+  "error": "Traceback (most recent call last):\n  File \"tmp\\run_scene_people_ui_batch.py\", line 47, in <module>\n    assert len(runs)==1 and audit['phase']=='native_loaded'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

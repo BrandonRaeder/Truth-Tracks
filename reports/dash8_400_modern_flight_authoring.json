@@ -1,0 +1,382 @@
+{
+  "passed": true,
+  "id": "Dash8_400",
+  "title": "Dash-8 q400 with cockpit",
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/f9776f6a88f4a62de428/source.blend",
+    "sha256": "f9776f6a88f4a62de428061bc5a0202b3fb1b6941df654040ccea4f64371765f",
+    "bytes": 154387260,
+    "archive_entry": "Dash-8 q400 with cockpit.blend"
+  },
+  "review_source": {
+    "file": "Saved/AssetReview/modern_source_review/f9776f6a88f4a62de428/anatomy.blend",
+    "sha256": "9c658bd0f86ea43684e7fbd6c130e4e1788ac91dbb4c86a629d0cfb06ccdb9ad"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/modern_fixed_wing/Dash8_400/flight.blend",
+    "sha256": "948b2ca0e2a92e3399539279e6fb74e206002b12efecd882d11ccb253990db6d"
+  },
+  "objects": [
+    "wings.002",
+    "wings.001",
+    "wings",
+    "tailplane",
+    "spinner",
+    "rudder trim tab",
+    "rudder",
+    "fuselarge.002",
+    "fuselarge.001",
+    "fuselarge",
+    "engien pods",
+    "elevtor trim tabs",
+    "elevtor",
+    "Cylinder.018",
+    "Cylinder.017",
+    "Cylinder.016",
+    "Cube.056",
+    "Cube.055",
+    "Cube.054",
+    "Cube.053",
+    "Cube.052",
+    "Cube.051",
+    "Cube.050",
+    "Cube.037",
+    "Cube.021",
+    "Cube",
+    "cockpit scape hacth",
+    "PropellerLeft",
+    "PropellerRight"
+  ],
+  "omitted_objects": [
+    "Cube.013",
+    "Cube.015",
+    "Cube.016",
+    "Cube.017",
+    "Cube.022",
+    "Cube.023",
+    "Cube.025",
+    "Cube.026",
+    "Cube.034",
+    "Cube.057",
+    "Cube.097",
+    "Cube.099",
+    "Cube.100",
+    "Cube.111",
+    "Cube.112",
+    "Cube.113",
+    "Cube.125",
+    "Cube.126",
+    "Cube.127",
+    "Cube.142",
+    "Cube.145",
+    "Cube.146",
+    "Cube.147",
+    "Cube.148",
+    "Cylinder",
+    "Cylinder.001",
+    "Cylinder.013",
+    "Cylinder.014",
+    "Cylinder.015",
+    "Plane",
+    "Torus.000",
+    "Torus.001",
+    "Torus.002",
+    "Torus.003",
+    "Torus.004",
+    "Torus.005",
+    "Torus.006",
+    "Torus.007",
+    "Torus.008",
+    "Torus.009",
+    "cabin ceiling",
+    "cabin chairs",
+    "cockpit above",
+    "cockpit wall and toilet",
+    "left engien throttek",
+    "mid cockpit board",
+    "mid cockpit board.001",
+    "mid cockpit board.002",
+    "right engine throttel"
+  ],
+  "materials": {
+    "Leather blue": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Unassigned": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Windshield": {
+      "base_color": [
+        0.025,
+        0.036,
+        0.045
+      ],
+      "roughness": 0.12,
+      "metallic": 0.0,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black leather": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black.001": {
+      "base_color": [
+        0.16,
+        0.2,
+        0.24
+      ],
+      "roughness": 0.6,
+      "metallic": 0.05,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "black.002": {
+      "base_color": [
+        0.16,
+        0.2,
+        0.24
+      ],
+      "roughness": 0.6,
+      "metallic": 0.05,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "doors": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "floor": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "fuselarge": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/Dash8_400/original_paint.png",
+        "sha256": "fadeeabac0765c98f20d1ccdc6ea55d2dda15ec9d6c79e462f507a873c517461"
+      },
+      "base_color_encoding": "srgb",
+      "roughness_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/Dash8_400/original_roughness.png",
+        "sha256": "00a208b7bc9494ae256b65ea95d0510391215d6918491eedadac80ca8a922848"
+      },
+      "roughness_channel": "r",
+      "uv_layer": "automap"
+    },
+    "fuselarge blavk": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "props": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "red glow": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "rotors": [
+    {
+      "role": "PropellerLeft",
+      "objects": [
+        "PropellerLeft"
+      ],
+      "pivot": [
+        -3.1296747260623508,
+        1.5888927314016554,
+        1.4355383374624782
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "spin_rpm": 900.0,
+      "pivot_basis": "Six balanced source blade islands; centroid shaft centre. Direction/RPM900 are explicit visual cruise assumptions, below EASA1020maximum."
+    },
+    {
+      "role": "PropellerRight",
+      "objects": [
+        "PropellerRight"
+      ],
+      "pivot": [
+        3.1296747310294046,
+        1.5888927314016554,
+        1.4355383374624782
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "spin_rpm": 900.0,
+      "pivot_basis": "Six balanced source blade islands; centroid shaft centre. Direction/RPM900 are explicit visual cruise assumptions, below EASA1020maximum."
+    }
+  ],
+  "rotor_authoring": [
+    {
+      "role": "PropellerLeft",
+      "blade_islands": 6,
+      "vertices_per_blade": 12,
+      "source_diameter_m": 3.886107932520453,
+      "target_swept_diameter_m": 4.11,
+      "radial_factor": 1.0576134454748238,
+      "uv_corner_binding_preserved": true
+    },
+    {
+      "role": "PropellerRight",
+      "blade_islands": 6,
+      "vertices_per_blade": 12,
+      "source_diameter_m": 3.886107342242295,
+      "target_swept_diameter_m": 4.11,
+      "radial_factor": 1.057613606120442,
+      "uv_corner_binding_preserved": true
+    }
+  ],
+  "source_forward_factor": 0.9999665514485486,
+  "original_material_notice": {
+    "file": "Saved/AssetReview/modern_fixed_wing/Dash8_400/ORIGINAL_PAINT_NOTICE.txt",
+    "sha256": "9dd1926295b8592d68cb1c977a9af535f02916c3edee6973d0c9522d3e98c9a0"
+  },
+  "retained_images": [
+    {
+      "name": "original_paint.png",
+      "file": "Saved/AssetReview/modern_fixed_wing/Dash8_400/original_paint.png"
+    }
+  ],
+  "publisher_shader_groups_removed": true,
+  "windshield_face_selection": [
+    1043
+  ],
+  "window_uv_annotation": {
+    "file": "reports/dash8_window_uv_annotations.json",
+    "sha256": "29f1713d7697e87aed534a86147fec048aa73770009576f5807953385ceae486"
+  },
+  "target_span_m": 28.42,
+  "target_length_m": 32.83,
+  "reference_height_verified": false,
+  "unassigned_materials_filled": [
+    {
+      "object": "Cube.056",
+      "slot": 0,
+      "reason": "Source mesh has no material slots"
+    },
+    {
+      "object": "Cube.055",
+      "slot": 0,
+      "reason": "Source mesh has no material slots"
+    },
+    {
+      "object": "Cube.054",
+      "slot": 0,
+      "reason": "Source mesh has no material slots"
+    },
+    {
+      "object": "Cube.053",
+      "slot": 0,
+      "reason": "Source mesh has no material slots"
+    },
+    {
+      "object": "Cube.052",
+      "slot": 0,
+      "reason": "Source mesh has no material slots"
+    },
+    {
+      "object": "Cube.051",
+      "slot": 0,
+      "reason": "Source mesh has no material slots"
+    },
+    {
+      "object": "Cube.050",
+      "slot": 0,
+      "reason": "Source mesh has no material slots"
+    }
+  ],
+  "changes": [
+    "Explicit reviewed exterior/cruise selection; source originals unchanged.",
+    "Small recorded source-forward proportion fit before uniform span/SI normalization; no ground-height or manufacturer CAD claim.",
+    "Original unbranded geometric window/door/coating atlases replace all publisher images; canonical CC0 Metal040 normal only for F22.",
+    "Dash8 source gear/interior objects omitted, source underside engine covers retained; six-blade props split and repaired radially to4.11m."
+  ],
+  "source_files_modified": false,
+  "scope": "Explicit original paint and static flight configuration, not aerodynamic calibration or runtime acceptance."
+}

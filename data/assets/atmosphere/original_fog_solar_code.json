@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "tools/FOG_SOLAR_LICENSE",
+  "license_text_sha256": "8af42934565edd3a613f96e27b35f2549652ef8857ae79dd126209c3028265ba",
+  "files": {
+    "Plugins/TruthFogSolar/Intermediate/Build/Win64/x64/UnrealEditor/Development/TruthFogSolar/Definitions.TruthFogSolar.h": "24a731113061264724b5c6c1699d240d9f0e222b7cba9008e74912ad8ec8bf9d",
+    "Plugins/TruthFogSolar/Intermediate/Build/Win64/x64/UnrealEditor/Development/TruthFogSolar/Module.TruthFogSolar.cpp": "a4be26036de5263b4ae35e29646bac5fa651a3a45396d0e6a9e0a3ce06760254",
+    "Plugins/TruthFogSolar/Intermediate/Build/Win64/x64/UnrealEditor/Development/TruthFogSolar/PerModuleInline.gen.cpp": "23d538867742c8ee05f9af47c5f98a172e00203b7865f83af22e5e93b10ce4c8",
+    "Plugins/TruthFogSolar/Intermediate/Build/Win64/x64/UnrealGame/Development/TruthFogSolar/Definitions.TruthFogSolar.h": "1c29c41f0655578cdca932b7d2a96279521969c55d30383683aa3d3844dec22e",
+    "Plugins/TruthFogSolar/Shaders/TruthFogSolar.ush": "3415163dfa508018f30544acbdbbc23de383d029205ad51ba2b15e362edb42f1",
+    "Plugins/TruthFogSolar/Source/TruthFogSolar/Private/TruthFogSolarModule.cpp": "330c2a6221712d89aba08f616719b6c0faa8a2142932a365345b6523aa4e9916",
+    "Plugins/TruthFogSolar/Source/TruthFogSolar/TruthFogSolar.Build.cs": "e5ff3c958cbd4ccd3e9b954ecdccb603a94763374928615f29b488c55f9232b2",
+    "Plugins/TruthFogSolar/TruthFogSolar.uplugin": "9d20f3d5caa0c4afffad7740e06a0666bdc8a3b26dbdba72b0ec48b0c7da3c06",
+    "Source/TruthTracks/TruthFogSolarFreshWater.inl": "9c4696019f0587286f9adfa6e28a98cd48b054870e0102d69df4bbcef52b8885",
+    "Source/TruthTracks/TruthFogSolarLighting.cpp": "ab0fd7abb1f6a56da866287e3ae3d8ecb50dfa2408fe11414e2eafcf415d6111",
+    "Source/TruthTracks/TruthFogSolarProbe.cpp": "2a5b79d9f9a14669e2bd339fd9b8b38f1e6a06a202e4d38ef7f17fab8ec15958",
+    "tests/test_fog_solar_profile.py": "19fe98844f63657216cc74767382cc75d1e4fa3e3ce6e718dd6d27978dda918b",
+    "tmp/fog_solar_override/TruthFogSolar.ush": "3415163dfa508018f30544acbdbbc23de383d029205ad51ba2b15e362edb42f1",
+    "tmp/fog_solar_override/fog_solar_incident_reference.py": "2f0bb0203d782bf4564931e2e69e15070249456da296dc9fb17a16360de2df5f",
+    "tmp/fog_solar_override/fresh_water_diagnostic.inl": "9c4696019f0587286f9adfa6e28a98cd48b054870e0102d69df4bbcef52b8885",
+    "tmp/fog_solar_override/plugin/Shaders/TruthFogSolar.ush": "3415163dfa508018f30544acbdbbc23de383d029205ad51ba2b15e362edb42f1",
+    "tmp/fog_solar_override/plugin/Source/TruthFogSolar/Private/TruthFogSolarModule.cpp": "0b6fa4595ed2d90b561907311e2e8d4019d2534a3e8a8f42af42d68369ff98f5",
+    "tmp/fog_solar_override/plugin/Source/TruthFogSolar/TruthFogSolar.Build.cs": "e5ff3c958cbd4ccd3e9b954ecdccb603a94763374928615f29b488c55f9232b2",
+    "tmp/fog_solar_override/plugin/TruthFogSolar.uplugin": "9d20f3d5caa0c4afffad7740e06a0666bdc8a3b26dbdba72b0ec48b0c7da3c06",
+    "tmp/fog_solar_override/prepare_shader_mirror.py": "6f2a52081de7eb6210fa514eed95e632ee4ceb3a6c57effc8746c85e68df864b",
+    "tmp/fog_solar_override/runtime/TruthFogSolarLighting.cpp": "ea5b687e6d1c885e9fc76da6915c3a06810ff24bb82feef2e6aa4ba4a29c8154",
+    "tmp/fog_solar_override/test_fog_solar_incident.py": "5755607ecb4472d33627ab5d3b307a4cd91a175fd591cfde454f241b14aa0177",
+    "tmp/fog_solar_override/test_prepare_shader_mirror.py": "a44dfdf1a883feb9ba6ff19b44f23ad4991539cac8ff7f8bf25ea792cd6a32e9",
+    "tmp/fog_solar_probe/native/TruthFogSolarProbe.cpp": "2bf379a73adbe59cd2cb93319907146da66ed041ed78232ae6e696375856503f",
+    "tmp/fog_solar_probe/tests/test_fog_solar_probe.py": "bf0bb69ed6336420f74aa8cb20bcdecc15528b59f22ec1ddd8422a4d0f63eb77",
+    "tmp/fog_solar_probe/tests/test_fog_solar_validator.py": "88f5509a825d119233ed15bb0dee0a62fae1f75fe9ec954fe69a4bd5c71ed44b",
+    "tmp/fog_solar_probe/tools/audit_fog_solar_probe.py": "deb824e4cfee3970f91ef3c61e782b791b5e0d024e0fbd08672e37b385c0ed94",
+    "tmp/fog_solar_probe/tools/author_fog_solar_probe.py": "8e2ba6238b6afc7f5c90938795f235c3140f4acc6d72bd88a07e725b6b04f0f6",
+    "tmp/fog_solar_probe/tools/fog_solar_probe_material.py": "16f07c573018bbc446200cd1154fbe53435aa56165810d70b4712f81b82a82df",
+    "tmp/fog_solar_probe/tools/fog_solar_reference.py": "1382a531be81040f1e6a1b38b6b98e4d2540740d578167fafb14b43d58c247ff",
+    "tmp/fog_solar_probe/tools/validate_fog_solar_probe.py": "84f40ed3eab20ab0c8ee49202d189a19df9348736a792f591c9a45383993aa8a",
+    "tmp/run_fog_solar_author.py": "37f85615cf69035150025ae1c261626dd552a0c8d3256482ac9b04b0bb58b4aa",
+    "tmp/run_fog_solar_native.py": "5b27b73306d64d37b500e4bb22b88b8095ea262f46accd938e87c59ea5dbd452",
+    "tmp/write_fog_solar_license_inventory.py": "f868dfea0da88bded4811dbf5cfd567c6e7bc0b6dd5f79f1ae65db2998332a6b",
+    "tools/fog_solar_profile.py": "a843b596a372615065d7cc14c7bc73b0d5a7f4a9d127582cd173c5e7dbed0f84"
+  },
+  "original_integration_contributions_only": [
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "scope": "Original fog solar diagnostic/runtime method declarations, pending flag and weak restoration map only.",
+      "sha256": "bf6439f1cb4384794de89c43133281d8ac99de5f10599778511f6ad6545f40b0"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "scope": "Original isolated fog solar probe command-line and tick dispatch hooks only.",
+      "sha256": "6dd57aa6313819eadaba3703fd8936e48a88b1b254b7287c009e576929367ba7"
+    },
+    {
+      "file": "Source/TruthTracks/TruthDemo.cpp",
+      "scope": "Original UpdateFogSolarLighting call and failure handling only.",
+      "sha256": "41731be56f61407c0a4ec6ac8ab83b1f6c6ce9a3895e9c80d9b2b0f022764e96"
+    },
+    {
+      "file": "Source/TruthTracks/TruthFog.cpp",
+      "scope": "Original UpdateFogSolarLighting call and failure handling only.",
+      "sha256": "ddc70dee56e2ab2444ebc8891bbb61c60820e7902108234cb0e6c3f822f29143"
+    },
+    {
+      "file": "TruthTracks.uproject",
+      "scope": "TruthFogSolar plugin enable entry only; enabling the module does not select an experimental shader profile.",
+      "sha256": "64a35061d9bf13fee21ea0745fe4d176c04f773c8ff375f39432d8cc32005038"
+    },
+    {
+      "file": "tools/run_dataset_export.py",
+      "scope": "Optional incident-fog cache argument, native argument and actual startup profile validation/metadata only.",
+      "sha256": "f25c948d5299499307f9d678eba27109e707e02e4713ed39060555e26400f8f1"
+    },
+    {
+      "file": "tools/run_thunderstorm_demo.py",
+      "scope": "Optional incident-fog cache validation/passthrough and explicit render-setting descriptor only.",
+      "sha256": "564f0aec97d70cbc9687a7d2b9b70838d09f52435fa9b288c32e824b0807d254"
+    },
+    {
+      "file": "tmp/render_storm_final_batch.py",
+      "scope": "Optional incident-fog cache passthrough and source identity for the original batch only.",
+      "sha256": "6c7ce768dc02ecdde19f02f72071e9814a6f733ddda7c5309b13fb0d84494c89"
+    }
+  ],
+  "excluded": [
+    "All Epic source/copied or adapted engine shader files in generated Saved/ShaderOverrides caches.",
+    "Unreal Engine, referenced artwork, other historical dependency contributions and geographic data."
+  ],
+  "generated_cache_policy": "Local proprietary engine-derived dependency, ignored by Git, never part of the MIT source or asset distribution. Original generator and mathematical helper are included above.",
+  "material_graph_authorship": "The original procedural graph is authored by the listed original scripts; this inventory does not purport to relicense Epic serialized engine data or engine references."
+}

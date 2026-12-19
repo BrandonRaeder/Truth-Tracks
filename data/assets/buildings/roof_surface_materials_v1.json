@@ -1,0 +1,1178 @@
+{
+  "schema_version": 1,
+  "model": "shared_roof_surface_v1",
+  "passed": true,
+  "materials": [
+    {
+      "role": "membrane",
+      "path": "/Game/Buildings/RoofSurfaceV1/M_Roof_membrane.M_Roof_membrane",
+      "file": "Content/Buildings/RoofSurfaceV1/M_Roof_membrane.uasset",
+      "sha256": "2c209c7b853e2690a4124014046b630ea3ebf6671b26a93e3f9b9910ad0e93db",
+      "graph": {
+        "nodes": [
+          {
+            "name": "MaterialExpressionComponentMask_0",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionWorldPosition_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_1",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_2",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_1"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_3",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_2"
+            ]
+          },
+          {
+            "name": "MaterialExpressionConstant2Vector_0",
+            "kind": "MaterialExpressionConstant2Vector",
+            "inputs": [],
+            "r": 3.000000238418579,
+            "g": 3.0
+          },
+          {
+            "name": "MaterialExpressionConstant_0",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.1049719974398613
+          },
+          {
+            "name": "MaterialExpressionConstant_1",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.0
+          },
+          {
+            "name": "MaterialExpressionCustom_0",
+            "kind": "MaterialExpressionCustom",
+            "inputs": [
+              "MaterialExpressionComponentMask_1",
+              "MaterialExpressionConstant_0",
+              "MaterialExpressionLinearInterpolate_0"
+            ],
+            "code": "float detail=clamp(dot(TextureColor,float3(.2126,.7152,.0722))/Mean,.35,1.8);return min(Albedo*detail,.95);",
+            "pins": [
+              "TextureColor",
+              "Mean",
+              "Albedo"
+            ]
+          },
+          {
+            "name": "MaterialExpressionCustom_1",
+            "kind": "MaterialExpressionCustom",
+            "inputs": [
+              "MaterialExpressionTextureCoordinate_1"
+            ],
+            "code": "float2 p=frac(UV/float2(1.,8.));return lerp(.84,1.,smoothstep(0,.015,min(p.x,1.-p.x)));",
+            "pins": [
+              "UV"
+            ]
+          },
+          {
+            "name": "MaterialExpressionDivide_0",
+            "kind": "MaterialExpressionDivide",
+            "inputs": [
+              "MaterialExpressionTextureCoordinate_0",
+              "MaterialExpressionConstant2Vector_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionLinearInterpolate_0",
+            "kind": "MaterialExpressionLinearInterpolate",
+            "inputs": [
+              "MaterialExpressionVectorParameter_0",
+              "MaterialExpressionVertexColor_0",
+              "MaterialExpressionScalarParameter_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionMultiply_0",
+            "kind": "MaterialExpressionMultiply",
+            "inputs": [
+              "MaterialExpressionCustom_0",
+              "MaterialExpressionCustom_1"
+            ]
+          },
+          {
+            "name": "MaterialExpressionScalarParameter_0",
+            "kind": "MaterialExpressionScalarParameter",
+            "inputs": [],
+            "parameter": "RoofVertexColor",
+            "default": 0.0
+          },
+          {
+            "name": "MaterialExpressionTextureCoordinate_0",
+            "kind": "MaterialExpressionTextureCoordinate",
+            "inputs": [],
+            "index": 0
+          },
+          {
+            "name": "MaterialExpressionTextureCoordinate_1",
+            "kind": "MaterialExpressionTextureCoordinate",
+            "inputs": [],
+            "index": 0
+          },
+          {
+            "name": "MaterialExpressionTextureSample_0",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Materials/Surfaces/T_asphalt_color.T_asphalt_color",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_1",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Materials/Surfaces/T_asphalt_normal.T_asphalt_normal",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_NORMAL: 3>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_2",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Materials/Surfaces/T_asphalt_roughness.T_asphalt_roughness",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_LINEAR_GRAYSCALE: 7>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionVectorParameter_0",
+            "kind": "MaterialExpressionVectorParameter",
+            "inputs": [],
+            "parameter": "RoofAlbedo",
+            "default": [
+              0.15000000596046448,
+              0.1599999964237213,
+              0.15000000596046448,
+              1.0
+            ]
+          },
+          {
+            "name": "MaterialExpressionVertexColor_0",
+            "kind": "MaterialExpressionVertexColor",
+            "inputs": []
+          },
+          {
+            "name": "MaterialExpressionWorldPosition_0",
+            "kind": "MaterialExpressionWorldPosition",
+            "inputs": []
+          }
+        ],
+        "outputs": {
+          "base": "MaterialExpressionMultiply_0",
+          "normal": "MaterialExpressionComponentMask_2",
+          "roughness": "MaterialExpressionComponentMask_3",
+          "metallic": "MaterialExpressionConstant_1",
+          "emissive": null
+        }
+      }
+    },
+    {
+      "role": "shingle",
+      "path": "/Game/Buildings/RoofSurfaceV1/M_Roof_shingle.M_Roof_shingle",
+      "file": "Content/Buildings/RoofSurfaceV1/M_Roof_shingle.uasset",
+      "sha256": "152fb1123dfda63e23b2c336cdd6f475d11200e0ad14ee1d29b5f86820e9002b",
+      "graph": {
+        "nodes": [
+          {
+            "name": "MaterialExpressionComponentMask_0",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionWorldPosition_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_1",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_2",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_1"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_3",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_2"
+            ]
+          },
+          {
+            "name": "MaterialExpressionConstant2Vector_0",
+            "kind": "MaterialExpressionConstant2Vector",
+            "inputs": [],
+            "r": 3.000000238418579,
+            "g": 3.0
+          },
+          {
+            "name": "MaterialExpressionConstant_0",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.1049719974398613
+          },
+          {
+            "name": "MaterialExpressionConstant_1",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.0
+          },
+          {
+            "name": "MaterialExpressionCustom_0",
+            "kind": "MaterialExpressionCustom",
+            "inputs": [
+              "MaterialExpressionComponentMask_1",
+              "MaterialExpressionConstant_0",
+              "MaterialExpressionLinearInterpolate_0"
+            ],
+            "code": "float detail=clamp(dot(TextureColor,float3(.2126,.7152,.0722))/Mean,.35,1.8);return min(Albedo*detail,.95);",
+            "pins": [
+              "TextureColor",
+              "Mean",
+              "Albedo"
+            ]
+          },
+          {
+            "name": "MaterialExpressionCustom_1",
+            "kind": "MaterialExpressionCustom",
+            "inputs": [
+              "MaterialExpressionTextureCoordinate_1"
+            ],
+            "code": "float row=floor(-UV.y/.18);float2 p=frac(float2(UV.x/.32+row*.5,-UV.y/.18));return lerp(.65,1.,smoothstep(0,.018,p.y)*smoothstep(0,.035,p.x));",
+            "pins": [
+              "UV"
+            ]
+          },
+          {
+            "name": "MaterialExpressionDivide_0",
+            "kind": "MaterialExpressionDivide",
+            "inputs": [
+              "MaterialExpressionTextureCoordinate_0",
+              "MaterialExpressionConstant2Vector_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionLinearInterpolate_0",
+            "kind": "MaterialExpressionLinearInterpolate",
+            "inputs": [
+              "MaterialExpressionVectorParameter_0",
+              "MaterialExpressionVertexColor_0",
+              "MaterialExpressionScalarParameter_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionMultiply_0",
+            "kind": "MaterialExpressionMultiply",
+            "inputs": [
+              "MaterialExpressionCustom_0",
+              "MaterialExpressionCustom_1"
+            ]
+          },
+          {
+            "name": "MaterialExpressionScalarParameter_0",
+            "kind": "MaterialExpressionScalarParameter",
+            "inputs": [],
+            "parameter": "RoofVertexColor",
+            "default": 0.0
+          },
+          {
+            "name": "MaterialExpressionTextureCoordinate_0",
+            "kind": "MaterialExpressionTextureCoordinate",
+            "inputs": [],
+            "index": 0
+          },
+          {
+            "name": "MaterialExpressionTextureCoordinate_1",
+            "kind": "MaterialExpressionTextureCoordinate",
+            "inputs": [],
+            "index": 0
+          },
+          {
+            "name": "MaterialExpressionTextureSample_0",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Materials/Surfaces/T_asphalt_color.T_asphalt_color",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_1",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Materials/Surfaces/T_asphalt_normal.T_asphalt_normal",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_NORMAL: 3>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_2",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Materials/Surfaces/T_asphalt_roughness.T_asphalt_roughness",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_LINEAR_GRAYSCALE: 7>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionVectorParameter_0",
+            "kind": "MaterialExpressionVectorParameter",
+            "inputs": [],
+            "parameter": "RoofAlbedo",
+            "default": [
+              0.15000000596046448,
+              0.1599999964237213,
+              0.15000000596046448,
+              1.0
+            ]
+          },
+          {
+            "name": "MaterialExpressionVertexColor_0",
+            "kind": "MaterialExpressionVertexColor",
+            "inputs": []
+          },
+          {
+            "name": "MaterialExpressionWorldPosition_0",
+            "kind": "MaterialExpressionWorldPosition",
+            "inputs": []
+          }
+        ],
+        "outputs": {
+          "base": "MaterialExpressionMultiply_0",
+          "normal": "MaterialExpressionComponentMask_2",
+          "roughness": "MaterialExpressionComponentMask_3",
+          "metallic": "MaterialExpressionConstant_1",
+          "emissive": null
+        }
+      }
+    },
+    {
+      "role": "slate",
+      "path": "/Game/Buildings/RoofSurfaceV1/M_Roof_slate.M_Roof_slate",
+      "file": "Content/Buildings/RoofSurfaceV1/M_Roof_slate.uasset",
+      "sha256": "e7679cb89169e99d7b001b99dd451ad938cc7e9262b73ed4d81b2c6295f44807",
+      "graph": {
+        "nodes": [
+          {
+            "name": "MaterialExpressionComponentMask_0",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionWorldPosition_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_1",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_2",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_1"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_3",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_2"
+            ]
+          },
+          {
+            "name": "MaterialExpressionConstant2Vector_0",
+            "kind": "MaterialExpressionConstant2Vector",
+            "inputs": [],
+            "r": 3.0,
+            "g": 3.0
+          },
+          {
+            "name": "MaterialExpressionConstant_0",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.2548142075538635
+          },
+          {
+            "name": "MaterialExpressionConstant_1",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.0
+          },
+          {
+            "name": "MaterialExpressionCustom_0",
+            "kind": "MaterialExpressionCustom",
+            "inputs": [
+              "MaterialExpressionComponentMask_1",
+              "MaterialExpressionConstant_0",
+              "MaterialExpressionLinearInterpolate_0"
+            ],
+            "code": "float detail=clamp(dot(TextureColor,float3(.2126,.7152,.0722))/Mean,.35,1.8);return min(Albedo*detail,.95);",
+            "pins": [
+              "TextureColor",
+              "Mean",
+              "Albedo"
+            ]
+          },
+          {
+            "name": "MaterialExpressionDivide_0",
+            "kind": "MaterialExpressionDivide",
+            "inputs": [
+              "MaterialExpressionTextureCoordinate_0",
+              "MaterialExpressionConstant2Vector_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionLinearInterpolate_0",
+            "kind": "MaterialExpressionLinearInterpolate",
+            "inputs": [
+              "MaterialExpressionVectorParameter_0",
+              "MaterialExpressionVertexColor_0",
+              "MaterialExpressionScalarParameter_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionScalarParameter_0",
+            "kind": "MaterialExpressionScalarParameter",
+            "inputs": [],
+            "parameter": "RoofVertexColor",
+            "default": 0.0
+          },
+          {
+            "name": "MaterialExpressionTextureCoordinate_0",
+            "kind": "MaterialExpressionTextureCoordinate",
+            "inputs": [],
+            "index": 0
+          },
+          {
+            "name": "MaterialExpressionTextureSample_0",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Buildings/Materials/T_slate_color.T_slate_color",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_1",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Buildings/Materials/T_slate_normal.T_slate_normal",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_NORMAL: 3>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_2",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Buildings/Materials/T_slate_roughness.T_slate_roughness",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_LINEAR_GRAYSCALE: 7>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionVectorParameter_0",
+            "kind": "MaterialExpressionVectorParameter",
+            "inputs": [],
+            "parameter": "RoofAlbedo",
+            "default": [
+              0.15000000596046448,
+              0.1599999964237213,
+              0.15000000596046448,
+              1.0
+            ]
+          },
+          {
+            "name": "MaterialExpressionVertexColor_0",
+            "kind": "MaterialExpressionVertexColor",
+            "inputs": []
+          },
+          {
+            "name": "MaterialExpressionWorldPosition_0",
+            "kind": "MaterialExpressionWorldPosition",
+            "inputs": []
+          }
+        ],
+        "outputs": {
+          "base": "MaterialExpressionCustom_0",
+          "normal": "MaterialExpressionComponentMask_2",
+          "roughness": "MaterialExpressionComponentMask_3",
+          "metallic": "MaterialExpressionConstant_1",
+          "emissive": null
+        }
+      }
+    },
+    {
+      "role": "metal",
+      "path": "/Game/Buildings/RoofSurfaceV1/M_Roof_metal.M_Roof_metal",
+      "file": "Content/Buildings/RoofSurfaceV1/M_Roof_metal.uasset",
+      "sha256": "592958725b0416a9baa7915de975f014613cca964a5f9d7be2e496e8441e874c",
+      "graph": {
+        "nodes": [
+          {
+            "name": "MaterialExpressionComponentMask_0",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionWorldPosition_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_1",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_2",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_1"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_3",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_2"
+            ]
+          },
+          {
+            "name": "MaterialExpressionConstant2Vector_0",
+            "kind": "MaterialExpressionConstant2Vector",
+            "inputs": [],
+            "r": 3.0,
+            "g": 3.0
+          },
+          {
+            "name": "MaterialExpressionConstant_0",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.16377167403697968
+          },
+          {
+            "name": "MaterialExpressionConstant_1",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.0
+          },
+          {
+            "name": "MaterialExpressionCustom_0",
+            "kind": "MaterialExpressionCustom",
+            "inputs": [
+              "MaterialExpressionComponentMask_1",
+              "MaterialExpressionConstant_0",
+              "MaterialExpressionLinearInterpolate_0"
+            ],
+            "code": "float detail=clamp(dot(TextureColor,float3(.2126,.7152,.0722))/Mean,.35,1.8);return min(Albedo*detail,.95);",
+            "pins": [
+              "TextureColor",
+              "Mean",
+              "Albedo"
+            ]
+          },
+          {
+            "name": "MaterialExpressionDivide_0",
+            "kind": "MaterialExpressionDivide",
+            "inputs": [
+              "MaterialExpressionTextureCoordinate_0",
+              "MaterialExpressionConstant2Vector_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionLinearInterpolate_0",
+            "kind": "MaterialExpressionLinearInterpolate",
+            "inputs": [
+              "MaterialExpressionVectorParameter_0",
+              "MaterialExpressionVertexColor_0",
+              "MaterialExpressionScalarParameter_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionScalarParameter_0",
+            "kind": "MaterialExpressionScalarParameter",
+            "inputs": [],
+            "parameter": "RoofVertexColor",
+            "default": 0.0
+          },
+          {
+            "name": "MaterialExpressionTextureCoordinate_0",
+            "kind": "MaterialExpressionTextureCoordinate",
+            "inputs": [],
+            "index": 0
+          },
+          {
+            "name": "MaterialExpressionTextureSample_0",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Buildings/Materials/T_metal_color.T_metal_color",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_1",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Buildings/Materials/T_metal_normal.T_metal_normal",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_NORMAL: 3>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_2",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Buildings/Materials/T_metal_roughness.T_metal_roughness",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_LINEAR_GRAYSCALE: 7>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionVectorParameter_0",
+            "kind": "MaterialExpressionVectorParameter",
+            "inputs": [],
+            "parameter": "RoofAlbedo",
+            "default": [
+              0.15000000596046448,
+              0.1599999964237213,
+              0.15000000596046448,
+              1.0
+            ]
+          },
+          {
+            "name": "MaterialExpressionVertexColor_0",
+            "kind": "MaterialExpressionVertexColor",
+            "inputs": []
+          },
+          {
+            "name": "MaterialExpressionWorldPosition_0",
+            "kind": "MaterialExpressionWorldPosition",
+            "inputs": []
+          }
+        ],
+        "outputs": {
+          "base": "MaterialExpressionCustom_0",
+          "normal": "MaterialExpressionComponentMask_2",
+          "roughness": "MaterialExpressionComponentMask_3",
+          "metallic": "MaterialExpressionConstant_1",
+          "emissive": null
+        }
+      }
+    },
+    {
+      "role": "grass",
+      "path": "/Game/Buildings/RoofSurfaceV1/M_Roof_grass.M_Roof_grass",
+      "file": "Content/Buildings/RoofSurfaceV1/M_Roof_grass.uasset",
+      "sha256": "73a034336b39af605fbaba10f8652a511bc3ef48bfefa23d241aa8406e82049b",
+      "graph": {
+        "nodes": [
+          {
+            "name": "MaterialExpressionComponentMask_0",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionWorldPosition_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_1",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_2",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_1"
+            ]
+          },
+          {
+            "name": "MaterialExpressionComponentMask_3",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionTextureSample_2"
+            ]
+          },
+          {
+            "name": "MaterialExpressionConstant2Vector_0",
+            "kind": "MaterialExpressionConstant2Vector",
+            "inputs": [],
+            "r": 2.509999990463257,
+            "g": 2.509999990463257
+          },
+          {
+            "name": "MaterialExpressionConstant_0",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.12148284167051315
+          },
+          {
+            "name": "MaterialExpressionConstant_1",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.0
+          },
+          {
+            "name": "MaterialExpressionCustom_0",
+            "kind": "MaterialExpressionCustom",
+            "inputs": [
+              "MaterialExpressionComponentMask_1",
+              "MaterialExpressionConstant_0",
+              "MaterialExpressionLinearInterpolate_0"
+            ],
+            "code": "float detail=clamp(dot(TextureColor,float3(.2126,.7152,.0722))/Mean,.35,1.8);return min(Albedo*detail,.95);",
+            "pins": [
+              "TextureColor",
+              "Mean",
+              "Albedo"
+            ]
+          },
+          {
+            "name": "MaterialExpressionDivide_0",
+            "kind": "MaterialExpressionDivide",
+            "inputs": [
+              "MaterialExpressionTextureCoordinate_0",
+              "MaterialExpressionConstant2Vector_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionLinearInterpolate_0",
+            "kind": "MaterialExpressionLinearInterpolate",
+            "inputs": [
+              "MaterialExpressionVectorParameter_0",
+              "MaterialExpressionVertexColor_0",
+              "MaterialExpressionScalarParameter_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionScalarParameter_0",
+            "kind": "MaterialExpressionScalarParameter",
+            "inputs": [],
+            "parameter": "RoofVertexColor",
+            "default": 0.0
+          },
+          {
+            "name": "MaterialExpressionTextureCoordinate_0",
+            "kind": "MaterialExpressionTextureCoordinate",
+            "inputs": [],
+            "index": 0
+          },
+          {
+            "name": "MaterialExpressionTextureSample_0",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Materials/Surfaces/T_grass_color.T_grass_color",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_1",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Materials/Surfaces/T_grass_normal.T_grass_normal",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_NORMAL: 3>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionTextureSample_2",
+            "kind": "MaterialExpressionTextureSample",
+            "inputs": [
+              "MaterialExpressionDivide_0",
+              null,
+              null
+            ],
+            "texture": "/Game/Materials/Surfaces/T_grass_roughness.T_grass_roughness",
+            "sampler": "<MaterialSamplerType.SAMPLERTYPE_LINEAR_GRAYSCALE: 7>",
+            "source": "<SamplerSourceMode.SSM_WRAP_WORLD_GROUP_SETTINGS: 1>"
+          },
+          {
+            "name": "MaterialExpressionVectorParameter_0",
+            "kind": "MaterialExpressionVectorParameter",
+            "inputs": [],
+            "parameter": "RoofAlbedo",
+            "default": [
+              0.15000000596046448,
+              0.1599999964237213,
+              0.15000000596046448,
+              1.0
+            ]
+          },
+          {
+            "name": "MaterialExpressionVertexColor_0",
+            "kind": "MaterialExpressionVertexColor",
+            "inputs": []
+          },
+          {
+            "name": "MaterialExpressionWorldPosition_0",
+            "kind": "MaterialExpressionWorldPosition",
+            "inputs": []
+          }
+        ],
+        "outputs": {
+          "base": "MaterialExpressionCustom_0",
+          "normal": "MaterialExpressionComponentMask_2",
+          "roughness": "MaterialExpressionComponentMask_3",
+          "metallic": "MaterialExpressionConstant_1",
+          "emissive": null
+        }
+      }
+    },
+    {
+      "role": "glass",
+      "path": "/Game/Buildings/RoofSurfaceV1/M_Roof_glass.M_Roof_glass",
+      "file": "Content/Buildings/RoofSurfaceV1/M_Roof_glass.uasset",
+      "sha256": "8fc11661c2153b3029c6292e2f7ebee42c7bb96cdadc7a4bed7338efeca88fa0",
+      "graph": {
+        "nodes": [
+          {
+            "name": "MaterialExpressionComponentMask_0",
+            "kind": "MaterialExpressionComponentMask",
+            "inputs": [
+              "MaterialExpressionWorldPosition_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionConstant3Vector_0",
+            "kind": "MaterialExpressionConstant3Vector",
+            "inputs": [],
+            "constant": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "name": "MaterialExpressionConstant_0",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.12999999523162842
+          },
+          {
+            "name": "MaterialExpressionConstant_1",
+            "kind": "MaterialExpressionConstant",
+            "inputs": [],
+            "r": 0.0
+          },
+          {
+            "name": "MaterialExpressionLinearInterpolate_0",
+            "kind": "MaterialExpressionLinearInterpolate",
+            "inputs": [
+              "MaterialExpressionVectorParameter_0",
+              "MaterialExpressionVertexColor_0",
+              "MaterialExpressionScalarParameter_0"
+            ]
+          },
+          {
+            "name": "MaterialExpressionScalarParameter_0",
+            "kind": "MaterialExpressionScalarParameter",
+            "inputs": [],
+            "parameter": "RoofVertexColor",
+            "default": 0.0
+          },
+          {
+            "name": "MaterialExpressionVectorParameter_0",
+            "kind": "MaterialExpressionVectorParameter",
+            "inputs": [],
+            "parameter": "RoofAlbedo",
+            "default": [
+              0.15000000596046448,
+              0.1599999964237213,
+              0.15000000596046448,
+              1.0
+            ]
+          },
+          {
+            "name": "MaterialExpressionVertexColor_0",
+            "kind": "MaterialExpressionVertexColor",
+            "inputs": []
+          },
+          {
+            "name": "MaterialExpressionWorldPosition_0",
+            "kind": "MaterialExpressionWorldPosition",
+            "inputs": []
+          }
+        ],
+        "outputs": {
+          "base": "MaterialExpressionLinearInterpolate_0",
+          "normal": "MaterialExpressionConstant3Vector_0",
+          "roughness": "MaterialExpressionConstant_0",
+          "metallic": "MaterialExpressionConstant_1",
+          "emissive": null
+        }
+      }
+    }
+  ],
+  "textures": [
+    {
+      "path": "/Game/Materials/Surfaces/T_asphalt_color.T_asphalt_color",
+      "file": "Content/Materials/Surfaces/T_asphalt_color.uasset",
+      "sha256": "31bdb78b6a2e0fa98aefb41e833695eadf6b3aafac19959a1c7daee481417cc7",
+      "source": {
+        "path": "data/assets/surfaces/asphalt_02/color_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_diff_4k.png",
+        "sha256": "4ae49860c0323b7dc123b3e4e63d1d63b4bcd812ea70720f578e18f996556860",
+        "md5": "3e5c919c5cbe490c1fafb1214e6914b5",
+        "bytes": 37864817,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_asphalt_normal.T_asphalt_normal",
+      "file": "Content/Materials/Surfaces/T_asphalt_normal.uasset",
+      "sha256": "9a5ad2b32bf84887586648d4a5f7e599bb442993d20adeee1facff8fc715fc47",
+      "source": {
+        "path": "data/assets/surfaces/asphalt_02/normal_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/asphalt_02/asphalt_02_nor_dx_4k.png",
+        "sha256": "822f49078461e352b7fc329e0b1087c3415b6f328d107209e040b0e1b9a0a502",
+        "md5": "72c9e1afad03b697a8784988fbca489f",
+        "bytes": 34046778,
+        "resolution": "4k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_asphalt_roughness.T_asphalt_roughness",
+      "file": "Content/Materials/Surfaces/T_asphalt_roughness.uasset",
+      "sha256": "a0d38f4cb45a546fbb7b95a42945740f3ec39056943dcef0cd8eedcfb8678aa8",
+      "source": {
+        "path": "data/assets/surfaces/asphalt_02/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_02/asphalt_02_rough_2k.png",
+        "sha256": "778fc203e68ddeee5fd42214f199a3d43498f46cda75a60dc9286074d81c9fff",
+        "md5": "abe845088afbcbfd05b8f103488df6b6",
+        "bytes": 2987659,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_slate_color.T_slate_color",
+      "file": "Content/Buildings/Materials/T_slate_color.uasset",
+      "sha256": "1db26da4236ea040990c401e0c3ca4c1512169f5248fb500983a35b8defe92db",
+      "source": {
+        "path": "data/assets/buildings/roof_slates_02/color_4k.jpg",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/roof_slates_02/roof_slates_02_diff_4k.jpg",
+        "sha256": "34fb590275ce0e6f66cf4472577d222265957a7d56c315254df11da339555edc",
+        "md5": "9c24999354d88b0aba7ad8db9213c48c",
+        "bytes": 6013502,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_slate_normal.T_slate_normal",
+      "file": "Content/Buildings/Materials/T_slate_normal.uasset",
+      "sha256": "a8f2066164eea981e5cb561d7904cfcc6cc400d0bbfbc212aa6d2a54bafc9d2e",
+      "source": {
+        "path": "data/assets/buildings/roof_slates_02/normal_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/roof_slates_02/roof_slates_02_nor_dx_2k.png",
+        "sha256": "2267bb3dfabeb23c4223c2e8484407c1fbe846dd0585cd93c5ba68d796139502",
+        "md5": "c01fb6b21f212ea5b65bd4c569565815",
+        "bytes": 23806898,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_slate_roughness.T_slate_roughness",
+      "file": "Content/Buildings/Materials/T_slate_roughness.uasset",
+      "sha256": "34d673d19c6ddec43b6e401eaceb7d48371b8304de3ac0a7caf5c9ae76b01e7f",
+      "source": {
+        "path": "data/assets/buildings/roof_slates_02/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/roof_slates_02/roof_slates_02_rough_2k.png",
+        "sha256": "42c10ee19706419435a930f8a5525bb786b6bc8ae32a088c06d7c56cd606eee0",
+        "md5": "35898a535ffd197016f4602d6ccd679c",
+        "bytes": 8221453,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_metal_color.T_metal_color",
+      "file": "Content/Buildings/Materials/T_metal_color.uasset",
+      "sha256": "54d9bee551e828d26bea73d8a33fa5e33ada50225277adcb7e94585eb57c7dfa",
+      "source": {
+        "path": "data/assets/buildings/factory_wall/color_4k.jpg",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/factory_wall/factory_wall_diff_4k.jpg",
+        "sha256": "134c28bfe07ff836f7f1756b56037f72762afcc2374c96636acdb7806cabefd3",
+        "md5": "d73641ac4a0499ec2b75e52782f2ea85",
+        "bytes": 4123366,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_metal_normal.T_metal_normal",
+      "file": "Content/Buildings/Materials/T_metal_normal.uasset",
+      "sha256": "ead0746878e35f339a10af2f274ac9295fcd269baf1974f4ce7fec94a24c3f98",
+      "source": {
+        "path": "data/assets/buildings/factory_wall/normal_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/factory_wall/factory_wall_nor_dx_2k.png",
+        "sha256": "dcf5fc6ae13bd4e0ee131099e5730ee37dae0d3cebc2e0ad273429258d4246a8",
+        "md5": "fc9e29f41e6521c77466c58b5c853279",
+        "bytes": 2455960,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_metal_roughness.T_metal_roughness",
+      "file": "Content/Buildings/Materials/T_metal_roughness.uasset",
+      "sha256": "830ce564ee7cd33ba1f59e77a6079c8dcd3c91c98d0d77f58e0146e8728fdcaa",
+      "source": {
+        "path": "data/assets/buildings/factory_wall/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/factory_wall/factory_wall_rough_2k.png",
+        "sha256": "f94cb398b0f4eee7f28e8a7a4e663b84a32f099631b925411158d85dd33a1537",
+        "md5": "69a7002a44d869d4371eae909e3ee579",
+        "bytes": 1400805,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_grass_color.T_grass_color",
+      "file": "Content/Materials/Surfaces/T_grass_color.uasset",
+      "sha256": "2fa25b6dcd40ab42df5167f35d41948731467ab10346ed3a24925a93cdea6bb5",
+      "source": {
+        "path": "data/assets/surfaces/grass_ground/color_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_diff_4k.png",
+        "sha256": "baa1141d9b9d0f72a5a6ab73b5f59164e18c4f6cc362c7febdc05c1f20bb67e3",
+        "md5": "e1f6319a67008511c6fff35367682a88",
+        "bytes": 92110422,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_grass_normal.T_grass_normal",
+      "file": "Content/Materials/Surfaces/T_grass_normal.uasset",
+      "sha256": "36cd2b8036e178055c36bb5aab2c5830d77b01c1cd2335218e33afd59579b39b",
+      "source": {
+        "path": "data/assets/surfaces/grass_ground/normal_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grass_ground/grass_ground_nor_dx_4k.png",
+        "sha256": "2fcfdd6e355203742d848a5d699ae14bbc914aac6306252eccd07a3145fd840f",
+        "md5": "d80bfe1c133285e18412b18d3a98cdb9",
+        "bytes": 98025463,
+        "resolution": "4k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_grass_roughness.T_grass_roughness",
+      "file": "Content/Materials/Surfaces/T_grass_roughness.uasset",
+      "sha256": "757d1c40edd1d0aa924a9ded3d99c01ce26c8812c897ff4b7ab8e1714a0b92ac",
+      "source": {
+        "path": "data/assets/surfaces/grass_ground/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/grass_ground/grass_ground_rough_2k.png",
+        "sha256": "4bb2ecca7bca7aa8a84a8b4fc604abad633e7d1b73c0bf62c3279a2f28554da2",
+        "md5": "b425a0540738155d38f34ebe8006d974",
+        "bytes": 6773940,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    }
+  ],
+  "reused_source_licenses": [
+    {
+      "file": "data/assets/surfaces/provenance.json",
+      "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a"
+    },
+    {
+      "file": "data/assets/buildings/provenance.json",
+      "sha256": "dd53cfb2f24930a7b99a462160a4613bac3c6ba28d4af6acfc4bf4d69ac18b03"
+    }
+  ],
+  "source_sha256": {
+    "tools/author_roof_surface_materials.py": "9f9c8e2225a77a67272aab23e32c439b040d7d6b49fd593b4ed469929577bf4c",
+    "tools/roof_surface_materials.py": "6e7eff65e4cce983c2ec48989a055f88da953ec7ad114523edede19df6d20ce4",
+    "tools/surface_materials.py": "30cccb889636422e6ecd45850515e8856826194fa0ead7910855964917a08e33",
+    "data/assets/buildings/roof_surface_texture_inputs_v1.json": "e7a56bfccd6e77ac8e7146e3d319325bfd95e172bba2030e30f311339412e8da"
+  },
+  "scope": "Saved graph/package/default/texture inputs validated in a fresh process. No instruction-count/performance, native submitted-binding or GPU-pixel acceptance inferred.",
+  "audit_source_sha256": {
+    "tools/audit_roof_surface_materials.py": "7e092604317883fb94c92715c8a0669420400b02fb8a86144a9a120588d3f32a"
+  }
+}

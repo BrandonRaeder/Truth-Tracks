@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "asset": "Macchi Castoldi M.C. 72",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/source.zip",
+    "sha256": "e910ab2322d5a55019e47dbc000aae342abec8bf28a5608b0fe517e37c0b150e",
+    "bytes": 2055723
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/extracted/Macchi-Castoldi-MC72/mc72.blend",
+    "bytes": 3102460,
+    "archive_entry": "Macchi-Castoldi-MC72/mc72.blend",
+    "sha256": "956a5f9bbac086b5bffe9baf62255861a52206f7345d2c71b5b6dff9c172cbb3"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/70556",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "739882df29a49052f4e2407223fe7010d0ca31b97aa42454b168bcd35481aba4"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/extracted/Macchi-Castoldi-MC72/Read-Me.txt",
+      "sha256": "a34508991de52f70531a7e6782ee0bd084c033b2bd87a4b0c0af5c4d4083fcdc"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC-BY-3.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC-BY-3.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Archive separately supplies CC-BY-3.0 from Helijah for his authored meshes, and Read-Me identifies BARANGER. All source images, including jointly credited exterior paint, and detailed instrument layers are excluded. Attribution remains required for the geometry."
+  ],
+  "selected_objects": [
+    "aile",
+    "aile2",
+    "aileronD",
+    "aileronG",
+    "appuis",
+    "armature1",
+    "armature2",
+    "armature3",
+    "bol1",
+    "bol2",
+    "cables",
+    "cache.001",
+    "Cube",
+    "cylinder",
+    "direction",
+    "echappe",
+    "floteurs",
+    "fuselage",
+    "helice1",
+    "helice2",
+    "interieur",
+    "inttourvitre",
+    "intvitres",
+    "pedaleD",
+    "pedaleG",
+    "poteau",
+    "profondeur",
+    "sousfloteurs",
+    "tourvitre",
+    "vitres"
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/legacy_migration_956a5f9bbac086b5bffe/Textures/2c0491c05988253525f6.png",
+      "sha256": "2c0491c05988253525f641cfb3ee6d3a2caf741a64cba9dbb8a906f669046fed",
+      "reason": "Original scalar PBR replaces this source image; review: Source exterior image credits Vespasiano / Emmanuel BARANGER (2008), updated Patrizio MELLIS (2013). All source images excluded; original red/gold scalar PBR replaces them."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/e910ab2322d5a55019e4/legacy_migration_956a5f9bbac086b5bffe/Textures/cd93fdacb93f5943f447.png",
+      "sha256": "cd93fdacb93f5943f44799dd98f92313d06d3784240b1d4b6977787b9328d110",
+      "reason": "Original scalar PBR replaces this source image; review: Source exterior image credits Vespasiano / Emmanuel BARANGER (2008), updated Patrizio MELLIS (2013). All source images excluded; original red/gold scalar PBR replaces them."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

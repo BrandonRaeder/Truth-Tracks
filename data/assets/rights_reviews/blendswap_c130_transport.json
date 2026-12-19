@@ -1,0 +1,594 @@
+{
+  "passed": true,
+  "asset": "C-130 Transport",
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/66e4447c465cc9e60cab/extracted/HJ Media Studios - C130 Transport.blend",
+    "archive_entry": "HJ Media Studios - C130 Transport.blend",
+    "sha256": "c644c207d9111dafb838437aecfbe1cbf05f6249dd105c4c63d5ee7b54431884",
+    "bytes": 3065960
+  },
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/66e4447c465cc9e60cab/source.zip",
+    "sha256": "66e4447c465cc9e60cabed4eda514de2995f40b107e3ed2d79e8c3d6eea4c7fb",
+    "bytes": 4134936
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "hjmediastudios",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/66e4447c465cc9e60cab/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "2f7ef2c25753571827d36bd821bd630a4c75aeef07daad24f8fe1303d3329e5d"
+    }
+  ],
+  "decision": "Use the independently packaged exact source grant for the listed geometry and selected reconstructed channels.",
+  "selected_objects": [
+    "Cable",
+    "CableHook.L",
+    "CableHook.R",
+    "Cameras.Front.L",
+    "Cameras.Front.R",
+    "Cameras.Rear.L",
+    "Cameras.Rear.R",
+    "DoorHandle.L",
+    "DoorHandle.R",
+    "DoorHinges",
+    "DropTank.1.L",
+    "DropTank.1.R",
+    "DropTank.2.L",
+    "DropTank.2.R",
+    "Elevator.L",
+    "Elevator.R",
+    "Engine.1.L",
+    "Engine.1.R",
+    "Engine.2.L",
+    "Engine.2.R",
+    "Flap.1.L",
+    "Flap.1.R",
+    "Flap.2.L",
+    "Flap.2.R",
+    "Front Intake",
+    "Fuselage",
+    "Gear Cowling",
+    "Gear.Front",
+    "Gear.Middle.L",
+    "Gear.Middle.R",
+    "Gear.Rear.R",
+    "Gear.Rear.R.001",
+    "GearFlap.Front.L",
+    "GearFlap.Front.R",
+    "GearFlap.Rear.L",
+    "GearFlap.Rear.R",
+    "Interior Lights",
+    "Interior Struts",
+    "Latch",
+    "Light.Tail",
+    "Light.Wing.L",
+    "Light.Wing.R",
+    "OilLine",
+    "Port.1.L",
+    "Port.1.R",
+    "Port.2.L",
+    "Port.2.R",
+    "Port.3.L",
+    "Port.3.R",
+    "Port.4.L",
+    "Port.4.R",
+    "Port.5.L",
+    "Port.5.R",
+    "Port.6.L",
+    "Port.6.R",
+    "Prong.Front.L",
+    "Prong.L",
+    "Prong.R",
+    "Prong.Top.1",
+    "Prong.Top.2",
+    "Prop.1.L",
+    "Prop.1.R",
+    "Prop.2.L",
+    "Prop.2.R",
+    "Radar.Rear",
+    "Radome.L",
+    "Radome.R",
+    "Ramp",
+    "RampHooks.Top",
+    "RampPiston.B.L",
+    "RampPiston.B.R",
+    "Rudder",
+    "Sensor.Tail.L",
+    "Sensor.Tail.R",
+    "Wheels.Front",
+    "Wheels.Middle.L",
+    "Wheels.Middle.R",
+    "Wheels.Rear.L",
+    "Wheels.Rear.R",
+    "Wings",
+    "Wiper.L",
+    "Wiper.R"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/cycles_pbr/C130/Color_2.png",
+      "sha256": "d9ba26f5ca6256110af0f3abb00e078e0e0b9952598c3658fd70ee253e5e4bf2"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/C130/Color_3.png",
+      "sha256": "6a30963bfc9cf90a97dbf481773028716f2fa629965917d68f4f88f9ff067196"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/C130/Color_5.png",
+      "sha256": "a83dab2307deac004b5ba5043de0b9c4f0a357ca98bc42744023ef8ab415b26b"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/C130/Color_7.png",
+      "sha256": "962506e2dbf69a9e41103fe59110101af34507c5c896b1841b68e0ecbff7755e"
+    },
+    {
+      "file": "Saved/AssetReview/cycles_pbr/C130/Color_15.png",
+      "sha256": "60c147a081ce7f4e7a8f28cec84d867b4270013be88e4f97f0c7b0df8e4ef148"
+    }
+  ],
+  "omissions": [
+    "Studio lights, camera/ground/reference geometry and publisher executable scripts are absent from the selected output.",
+    "Unused C130 environment map excluded."
+  ],
+  "material_basis": "Reviewed source paint/color expressions baked in linear shader space and encoded as sRGB images; normal maps bake actual selected mesh tangent-space response. PBR response parameters are explicit appearance priors.",
+  "limitations": [
+    "Explicit approximate PBR response, not exact equivalence to legacy BSDF mixtures or measured paint.",
+    "Source constant colors and explicitly selected color graphs retained."
+  ],
+  "source_redistribution_review_complete": true,
+  "third_party_rights_pending": false,
+  "scope": "Specific archive grant and selected components only. No endorsement, model accuracy or manufacturer performance acceptance.",
+  "authored_missing_uvs": [
+    {
+      "object": "CableHook.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "CableHook.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Cameras.Front.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Cameras.Front.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Cameras.Rear.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Cameras.Rear.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "DoorHandle.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "DoorHandle.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Front Intake",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "GearFlap.Front.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "GearFlap.Front.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "GearFlap.Rear.L",
+      "material": "Fuselage",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Latch",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.1.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.1.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.2.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.2.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.3.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.3.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.4.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.4.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.5.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.5.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.6.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Port.6.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Prong.Front.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Prong.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Prong.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Prong.Top.1",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Prong.Top.2",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Radome.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Radome.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Ramp",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "RampHooks.Top",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "RampPiston.B.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "RampPiston.B.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Sensor.Tail.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Sensor.Tail.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Wheels.Front",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Wheels.Middle.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Wheels.Middle.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Wheels.Rear.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Wheels.Rear.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Wiper.L",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    },
+    {
+      "object": "Wiper.R",
+      "material": "Hull",
+      "uv_layer": "UVMap",
+      "coordinate": [
+        0,
+        0
+      ],
+      "basis": "Source image vector is implicit active UV; this source object had no UV map. Preserve its constant zero-coordinate lookup explicitly, without inventing a projection."
+    }
+  ]
+}

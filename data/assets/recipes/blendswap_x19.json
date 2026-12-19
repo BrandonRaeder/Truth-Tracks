@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_X19",
+  "title": "Curtiss-Wright X-19 (distant approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/pending_rotor_review/X19/review.blend",
+    "sha256": "e7562528a54573dd4756d233ebecfdf4482bdc17d4d565a3a9c52cdf8175d2f5"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/54983e9ea8ee083c63ca/source.blend",
+    "bytes": 5983544,
+    "archive_entry": "Curtiss-Wright X-19.blend",
+    "sha256": "54983e9ea8ee083c63ca21c6f7bc6409b2d824357de717f687dcc88dc1a002e6"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/27234",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_x19.json",
+        "sha256": "ed0cdb5379d3f0019096fffef2db979213dae02566cfc99fec3cce4027a94144"
+      }
+    ],
+    "notice": "Corresponding uploader-declared CC BY4 plain selected exterior. Account declaration does not independently warrant upstream ownership. No GPL code/FDM, source scripts, bitmaps or detailed instruments imported.",
+    "third_party_rights_pending": false,
+    "conflicting_terms": false
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 6.615315914
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "SI-like source wing/nacelle width6.615m retained uniformly, approximately13m class tilt-prop aircraft. Full rotor sweep differs from static phase bounds; exact dimensions uncalibrated."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronAD",
+        "aileronAG",
+        "aileronBD",
+        "aileronBG",
+        "ailes",
+        "ailes2",
+        "axeA",
+        "axeD1",
+        "axeD2",
+        "axeD3",
+        "axeD4",
+        "axeG1",
+        "axeG2",
+        "axeG3",
+        "axeG4",
+        "direction",
+        "fuselage",
+        "moteurAD",
+        "moteurAG",
+        "moteurBD",
+        "moteurBG",
+        "porteAD",
+        "porteAG",
+        "porteD",
+        "porteG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "sortie",
+        "trous",
+        "vitres",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "PropellerAD",
+      "objects": [
+        "heliceAD",
+        "bolAD"
+      ],
+      "pivot_source": [
+        -2.9432051181793213,
+        2.7722458839416504,
+        -0.12532931566238403
+      ],
+      "axis_source": [
+        -0.7071067811865475,
+        -0.0,
+        0.7071067811865475
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "motion": "rotor"
+    },
+    {
+      "role": "PropellerAG",
+      "objects": [
+        "heliceAG",
+        "bolAG"
+      ],
+      "pivot_source": [
+        -2.9538331031799316,
+        -2.7717769145965576,
+        -0.1126207709312439
+      ],
+      "axis_source": [
+        -0.7071067811865475,
+        -0.0,
+        0.7071067811865475
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "motion": "rotor"
+    },
+    {
+      "role": "PropellerBD",
+      "objects": [
+        "heliceBD",
+        "bolBD"
+      ],
+      "pivot_source": [
+        3.4558067321777344,
+        3.069622039794922,
+        -0.05091613531112671
+      ],
+      "axis_source": [
+        -0.7071067811865475,
+        -0.0,
+        0.7071067811865475
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "motion": "rotor"
+    },
+    {
+      "role": "PropellerBG",
+      "objects": [
+        "heliceBG",
+        "bolBG"
+      ],
+      "pivot_source": [
+        3.445178985595703,
+        -3.0691540241241455,
+        -0.03820759057998657
+      ],
+      "axis_source": [
+        -0.7071067811865475,
+        -0.0,
+        0.7071067811865475
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "motion": "rotor"
+    }
+  ],
+  "materials": {
+    "RotorReview_X19_0": {
+      "base_color": [
+        0.4,
+        0.42,
+        0.44
+      ],
+      "metallic": 0.12,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_X19_1": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_X19_2": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_X19_3": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed approximate forward-cruise nacelles with four independent propellers; no hover, tilt transition or actual demonstrated historic conversion performance claimed.",
+  "changes": [
+    "Uniform size normalization and explicit exterior selection; source indexed shape preserved unless a separately recorded rigid pose is applied.",
+    "Original unbranded scalar finish; publisher images/scripts and detailed instrument/font layers omitted. Explicit Unreal sidedness/winding preparation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_family_or_class_approximation",
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "calibrated_dimensions": false,
+    "approximate_scale_basis": "SI-like source wing/nacelle width6.615m retained uniformly, approximately13m class tilt-prop aircraft. Full rotor sweep differs from static phase bounds; exact dimensions uncalibrated.",
+    "default_scene_allowed": false,
+    "limitations": [
+      "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+      "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+      "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+      "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+      "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+    ]
+  },
+  "source_poses": [
+    {
+      "objects": [
+        "heliceAD",
+        "bolAD",
+        "moteurAD"
+      ],
+      "pivot_source": [
+        -2.3323044776916504,
+        2.730441093444824,
+        -0.734149694442749
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": -45.0,
+      "basis": "Approximate cruise pose: rotate each complete45degree source nacelle/propeller about its archived nacelle attachment origin; no recovered hinge or transition calibration."
+    },
+    {
+      "objects": [
+        "heliceAG",
+        "bolAG",
+        "moteurAG"
+      ],
+      "pivot_source": [
+        -2.332304000854492,
+        -2.730441093444824,
+        -0.7341499328613281
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": -45.0,
+      "basis": "Approximate cruise pose: rotate each complete45degree source nacelle/propeller about its archived nacelle attachment origin; no recovered hinge or transition calibration."
+    },
+    {
+      "objects": [
+        "heliceBD",
+        "bolBD",
+        "moteurBD"
+      ],
+      "pivot_source": [
+        4.181510925292969,
+        3.0338478088378906,
+        -0.7745394706726074
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": -45.0,
+      "basis": "Approximate cruise pose: rotate each complete45degree source nacelle/propeller about its archived nacelle attachment origin; no recovered hinge or transition calibration."
+    },
+    {
+      "objects": [
+        "heliceBG",
+        "bolBG",
+        "moteurBG"
+      ],
+      "pivot_source": [
+        4.181510925292969,
+        -3.0338480472564697,
+        -0.7745397090911865
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": -45.0,
+      "basis": "Approximate cruise pose: rotate each complete45degree source nacelle/propeller about its archived nacelle attachment origin; no recovered hinge or transition calibration."
+    }
+  ],
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "RotorReview_X19_0": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_X19_1": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_X19_2": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_X19_3": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    },
+    "original_unbranded": {
+      "materials": {
+        "RotorReview_X19_0": {
+          "base_color": [
+            0.4,
+            0.42,
+            0.44
+          ],
+          "metallic": 0.12,
+          "roughness": 0.45,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_X19_1": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_X19_2": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_X19_3": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    }
+  }
+}

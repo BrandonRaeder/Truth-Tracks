@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<fdm_config name="TruthTracks generic light aircraft" version="2.0" release="ALPHA">
+  <fileheader>
+    <author>TruthTracks project</author>
+    <description>Original generic rigid-body test aircraft. Forces and moments are supplied by flight_dynamics.py; no manufacturer calibration or borrowed aircraft definition.</description>
+  </fileheader>
+  <metrics>
+    <wingarea unit="M2">16</wingarea><wingspan unit="M">11</wingspan><chord unit="M">1.4545454545</chord>
+    <location name="AERORP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+    <location name="EYEPOINT" unit="M"><x>0</x><y>0</y><z>0</z></location>
+    <location name="VRP" unit="M"><x>0</x><y>0</y><z>0</z></location>
+  </metrics>
+  <mass_balance>
+    <ixx unit="KG*M2">1300</ixx><iyy unit="KG*M2">1800</iyy><izz unit="KG*M2">2500</izz>
+    <emptywt unit="KG">1200</emptywt>
+    <location name="CG" unit="M"><x>0</x><y>0</y><z>0</z></location>
+  </mass_balance>
+  <ground_reactions/>
+  <propulsion/>
+  <flight_control name="External generic autopilot"/>
+  <external_reactions>
+    <property>truth/thrust-lbs</property>
+    <force name="generic_propeller" frame="BODY">
+      <function><property>truth/thrust-lbs</property></function>
+      <location unit="M"><x>0</x><y>0</y><z>0</z></location>
+      <direction><x>1</x><y>0</y><z>0</z></direction>
+    </force>
+  </external_reactions>
+  <aerodynamics>
+    <property>truth/drag-lbs</property><property>truth/lift-lbs</property><property>truth/side-lbs</property>
+    <property>truth/roll-lbft</property><property>truth/pitch-lbft</property><property>truth/yaw-lbft</property>
+    <axis name="DRAG"><function name="truth/drag"><property>truth/drag-lbs</property></function></axis>
+    <axis name="LIFT"><function name="truth/lift"><property>truth/lift-lbs</property></function></axis>
+    <axis name="SIDE"><function name="truth/side"><property>truth/side-lbs</property></function></axis>
+    <axis name="ROLL"><function name="truth/roll"><property>truth/roll-lbft</property></function></axis>
+    <axis name="PITCH"><function name="truth/pitch"><property>truth/pitch-lbft</property></function></axis>
+    <axis name="YAW"><function name="truth/yaw"><property>truth/yaw-lbft</property></function></axis>
+  </aerodynamics>
+</fdm_config>

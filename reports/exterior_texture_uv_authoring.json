@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "BlendSwap_Typhoon",
+      "source": {
+        "file": "Saved/AssetReview/remaining_jets/Typhoon/flight.blend",
+        "sha256": "0ed8c2b9cdcc4891d5bec59b910f27c0849192a6a3e61db6442e957ab64a8583"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/exterior_texture_revision/BlendSwap_Typhoon/source.blend",
+        "sha256": "3a13532effabe3c0c0c42421eb6cfb22ce23b9ff071a2fe941558bc478b4532c"
+      },
+      "geometry_unchanged": true,
+      "geometry_binding_sha256": "b4a2678737edb023a19f0cf730b411d044397d0ff4e0fa9b1fe0c03ed232cccd",
+      "existing_uv_layers_unchanged": true,
+      "changes": [
+        {
+          "object": "Canpee_Fuselage",
+          "type": "exact copy of source render-active UV layer",
+          "source_layer": "UVTex",
+          "target_layer": "TTExteriorUV",
+          "loops": 320
+        },
+        {
+          "object": "Fuselage_Fuselage",
+          "type": "exact copy of source render-active UV layer",
+          "source_layer": "result",
+          "target_layer": "TTExteriorUV",
+          "loops": 10395
+        },
+        {
+          "object": "Fuselage_Fuselage.007",
+          "type": "exact copy of source render-active UV layer",
+          "source_layer": "UVTex",
+          "target_layer": "TTExteriorUV",
+          "loops": 216
+        },
+        {
+          "object": "Fuselage_Fuselage.008",
+          "type": "exact copy of source render-active UV layer",
+          "source_layer": "UVTex",
+          "target_layer": "TTExteriorUV",
+          "loops": 720
+        },
+        {
+          "object": "Fuselage_Fuselage.010",
+          "type": "exact copy of source render-active UV layer",
+          "source_layer": "UVTex",
+          "target_layer": "TTExteriorUV",
+          "loops": 368
+        },
+        {
+          "object": "Fuselage_Fuselage.011",
+          "type": "exact copy of source render-active UV layer",
+          "source_layer": "UVTex",
+          "target_layer": "TTExteriorUV",
+          "loops": 368
+        },
+        {
+          "object": "Tail_CS_Fuselage",
+          "type": "exact copy of source render-active UV layer",
+          "source_layer": "UVTex",
+          "target_layer": "TTExteriorUV",
+          "loops": 64
+        }
+      ]
+    }
+  ],
+  "source_files_modified": false,
+  "runtime_assets_modified": false
+}

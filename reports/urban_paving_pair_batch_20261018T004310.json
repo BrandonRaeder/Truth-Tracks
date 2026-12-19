@@ -1,0 +1,1864 @@
+{
+  "passed": true,
+  "plan": "tmp\\urban_ground_validation_v1\\wet_header_repair_v1\\dry_pairs_plan.json",
+  "plan_sha256": "5073d4565a3ac938ffe6adc37efb457e93c9de94c80325b347c179add3cecb73",
+  "results": [
+    {
+      "case": "ecology_alki_core_before",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_alki_core_before_20261018T003559.json",
+      "runs": [
+        "Saved\\Runs\\20261018T003656_FE25945F"
+      ],
+      "elapsed_s": 32.98961290001171,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T003656_FE25945F",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 2,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 96,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 5.050837142832296e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 5.402247785468717e-05,
+        "camera_precision": {
+          "origin_error_m": 5.050837142832296e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351617104653e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 3.9177179223699385e-13,
+          "renderer_model_rounding_max_abs_limit": 7.361673218046416e-13,
+          "view_translation_consistency_error_m": 4.4360604078974575e-10,
+          "view_translation_consistency_limit_m": 1.1441134759196468e-09,
+          "translation_max_abs_error_m": 5.402247785468717e-05,
+          "translation_max_abs_limit_m": 5.402391504969856e-05,
+          "orthogonality_max_abs_error": 3.5116184556578296e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 123.97757269965278,
+            "std": 52.834759787958426,
+            "bytes": 908567
+          },
+          {
+            "mean": 123.9985304542824,
+            "std": 52.84265560907233,
+            "bytes": 908048
+          },
+          {
+            "mean": 124.0027101417824,
+            "std": 52.84686089323694,
+            "bytes": 907862
+          },
+          {
+            "mean": 124.00426830150462,
+            "std": 52.850434288209215,
+            "bytes": 908249
+          },
+          {
+            "mean": 124.00690610532408,
+            "std": 52.8543098807035,
+            "bytes": 908240
+          },
+          {
+            "mean": 124.00901403356481,
+            "std": 52.85844476316688,
+            "bytes": 907918
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.04212745949074074,
+          0.017917390046296295,
+          0.012098524305555556,
+          0.011604094328703704,
+          0.01127097800925926
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T003656_FE25945F",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 0,
+        "scope": "No declared core urban paving or runtime layer; context not inferred from absence."
+      }
+    },
+    {
+      "case": "ecology_alki_core_after",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_alki_core_after_20261018T003559.json",
+      "runs": [
+        "Saved\\Runs\\20261018T003731_1A4062B6"
+      ],
+      "elapsed_s": 32.54863370000385,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T003731_1A4062B6",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 2,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 96,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 5.050837142832296e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 5.402247785468717e-05,
+        "camera_precision": {
+          "origin_error_m": 5.050837142832296e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351617104653e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 3.9177179223699385e-13,
+          "renderer_model_rounding_max_abs_limit": 7.361673218046416e-13,
+          "view_translation_consistency_error_m": 4.4360604078974575e-10,
+          "view_translation_consistency_limit_m": 1.1441134759196468e-09,
+          "translation_max_abs_error_m": 5.402247785468717e-05,
+          "translation_max_abs_limit_m": 5.402391504969856e-05,
+          "orthogonality_max_abs_error": 3.5116184556578296e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 142.32750361689816,
+            "std": 45.595530783555525,
+            "bytes": 1381908
+          },
+          {
+            "mean": 142.35281611689814,
+            "std": 45.601076474036205,
+            "bytes": 1381531
+          },
+          {
+            "mean": 142.35904984085647,
+            "std": 45.60499884186266,
+            "bytes": 1381494
+          },
+          {
+            "mean": 142.3610203269676,
+            "std": 45.60900280386266,
+            "bytes": 1381026
+          },
+          {
+            "mean": 142.36402524594908,
+            "std": 45.61313665385552,
+            "bytes": 1381566
+          },
+          {
+            "mean": 142.36625831886573,
+            "std": 45.617043868358316,
+            "bytes": 1381300
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.045625,
+          0.018868272569444445,
+          0.012774884259259258,
+          0.012261284722222222,
+          0.01209273726851852
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T003731_1A4062B6",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 3,
+        "native_material_bindings": 0,
+        "context_bindings": 2,
+        "masks": {
+          "b0dc71fdb792b1ceae7de55b5dc04236aa9a7a50cb94be9bbc53fdc4219f8269": {
+            "width": 1255,
+            "height": 1252,
+            "nonzero_pixels": 167
+          },
+          "578b6f091fb29bca2152e1270f94cd860521f484c6e4f96227fea8fa447da29e": {
+            "width": 1228,
+            "height": 1228,
+            "nonzero_pixels": 186
+          }
+        },
+        "strict_current_assets": true,
+        "scope": "Saved static CPU material/mask/component binding evidence, raw-source preservation and hashes. No shader pixels/performance/calibrated albedo acceptance."
+      }
+    },
+    {
+      "case": "ecology_alki_context_before",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_alki_context_before_20261018T003559.json",
+      "runs": [
+        "Saved\\Runs\\20261018T003806_C44904F6"
+      ],
+      "elapsed_s": 31.452888900006656,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T003806_C44904F6",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 2,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 96,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 5.579488529579537e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 6.39670428199679e-05,
+        "camera_precision": {
+          "origin_error_m": 5.579488529579537e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351560127567e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 4.135580766728708e-13,
+          "renderer_model_rounding_max_abs_limit": 7.355975509331596e-13,
+          "view_translation_consistency_error_m": 7.639755494892597e-10,
+          "view_translation_consistency_limit_m": 1.184735430218353e-09,
+          "translation_max_abs_error_m": 6.39670428199679e-05,
+          "translation_max_abs_limit_m": 6.396854174000253e-05,
+          "orthogonality_max_abs_error": 8.08464406532039e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 163.15577546296296,
+            "std": 45.78141647429522,
+            "bytes": 947157
+          },
+          {
+            "mean": 163.2512152777778,
+            "std": 45.716167025322896,
+            "bytes": 923689
+          },
+          {
+            "mean": 163.28198386863426,
+            "std": 45.695202095779194,
+            "bytes": 916532
+          },
+          {
+            "mean": 163.29334816261573,
+            "std": 45.68614331655487,
+            "bytes": 916589
+          },
+          {
+            "mean": 163.2954741753472,
+            "std": 45.68649567349546,
+            "bytes": 916380
+          },
+          {
+            "mean": 163.29606192129629,
+            "std": 45.68663229214378,
+            "bytes": 916528
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.1628125,
+          0.07435583043981482,
+          0.03449869791666667,
+          0.019798177083333333,
+          0.014293619791666667
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T003806_C44904F6",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 0,
+        "scope": "No declared core urban paving or runtime layer; context not inferred from absence."
+      }
+    },
+    {
+      "case": "ecology_alki_context_after",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_alki_context_after_20261018T003559.json",
+      "runs": [
+        "Saved\\Runs\\20261018T003839_E60A9BE7"
+      ],
+      "elapsed_s": 30.55543489998672,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T003839_E60A9BE7",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 2,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 96,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 5.579488529579537e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 6.39670428199679e-05,
+        "camera_precision": {
+          "origin_error_m": 5.579488529579537e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351560127567e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 4.135580766728708e-13,
+          "renderer_model_rounding_max_abs_limit": 7.355975509331596e-13,
+          "view_translation_consistency_error_m": 7.639755494892597e-10,
+          "view_translation_consistency_limit_m": 1.184735430218353e-09,
+          "translation_max_abs_error_m": 6.39670428199679e-05,
+          "translation_max_abs_limit_m": 6.396854174000253e-05,
+          "orthogonality_max_abs_error": 8.08464406532039e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 158.23163013599537,
+            "std": 43.6736947192311,
+            "bytes": 1108015
+          },
+          {
+            "mean": 158.30650716145834,
+            "std": 43.617873698835254,
+            "bytes": 1085261
+          },
+          {
+            "mean": 158.32459418402777,
+            "std": 43.61068850220699,
+            "bytes": 1079854
+          },
+          {
+            "mean": 158.3264840133102,
+            "std": 43.61517772016021,
+            "bytes": 1080108
+          },
+          {
+            "mean": 158.3273314525463,
+            "std": 43.615991584353296,
+            "bytes": 1080145
+          },
+          {
+            "mean": 158.32665834780093,
+            "std": 43.61880389489585,
+            "bytes": 1080259
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.15737485532407408,
+          0.07001338252314815,
+          0.03313042534722222,
+          0.019037543402777777,
+          0.015037254050925927
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T003839_E60A9BE7",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 3,
+        "native_material_bindings": 0,
+        "context_bindings": 2,
+        "masks": {
+          "b0dc71fdb792b1ceae7de55b5dc04236aa9a7a50cb94be9bbc53fdc4219f8269": {
+            "width": 1255,
+            "height": 1252,
+            "nonzero_pixels": 167
+          },
+          "578b6f091fb29bca2152e1270f94cd860521f484c6e4f96227fea8fa447da29e": {
+            "width": 1228,
+            "height": 1228,
+            "nonzero_pixels": 186
+          }
+        },
+        "strict_current_assets": true,
+        "scope": "Saved static CPU material/mask/component binding evidence, raw-source preservation and hashes. No shader pixels/performance/calibrated albedo acceptance."
+      }
+    },
+    {
+      "case": "ecology_alki_core_native_before",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_alki_core_native_before_20261018T003559.json",
+      "runs": [
+        "Saved\\Runs\\20261018T003910_A6E1D2D1"
+      ],
+      "elapsed_s": 33.794587500044145,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T003910_A6E1D2D1",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 2,
+          "material_kinds": [
+            "native",
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 96,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 5.050837142832296e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 5.402247785468717e-05,
+        "camera_precision": {
+          "origin_error_m": 5.050837142832296e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351617104653e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 3.9177179223699385e-13,
+          "renderer_model_rounding_max_abs_limit": 7.361673218046416e-13,
+          "view_translation_consistency_error_m": 4.4360604078974575e-10,
+          "view_translation_consistency_limit_m": 1.1441134759196468e-09,
+          "translation_max_abs_error_m": 5.402247785468717e-05,
+          "translation_max_abs_limit_m": 5.402391504969856e-05,
+          "orthogonality_max_abs_error": 3.5116184556578296e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 123.87718388310185,
+            "std": 53.17672386806392,
+            "bytes": 910028
+          },
+          {
+            "mean": 123.96371817129629,
+            "std": 53.16547466369233,
+            "bytes": 908894
+          },
+          {
+            "mean": 123.99326208043982,
+            "std": 53.161064390894,
+            "bytes": 908639
+          },
+          {
+            "mean": 124.0020580150463,
+            "std": 53.160111131086204,
+            "bytes": 908328
+          },
+          {
+            "mean": 124.00534975405093,
+            "std": 53.15973773678851,
+            "bytes": 908290
+          },
+          {
+            "mean": 124.00681749131944,
+            "std": 53.16058658476484,
+            "bytes": 907593
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.1038722511574074,
+          0.04215530960648148,
+          0.019204644097222223,
+          0.013332971643518519,
+          0.011061197916666666
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T003910_A6E1D2D1",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 0,
+        "scope": "No declared core urban paving or runtime layer; context not inferred from absence."
+      }
+    },
+    {
+      "case": "ecology_alki_core_native_after",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_alki_core_native_after_20261018T003559.json",
+      "runs": [
+        "Saved\\Runs\\20261018T003947_CAF02D0C"
+      ],
+      "elapsed_s": 32.64690569997765,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T003947_CAF02D0C",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 2,
+          "material_kinds": [
+            "native",
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 96,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 5.050837142832296e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 5.402247785468717e-05,
+        "camera_precision": {
+          "origin_error_m": 5.050837142832296e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351617104653e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 3.9177179223699385e-13,
+          "renderer_model_rounding_max_abs_limit": 7.361673218046416e-13,
+          "view_translation_consistency_error_m": 4.4360604078974575e-10,
+          "view_translation_consistency_limit_m": 1.1441134759196468e-09,
+          "translation_max_abs_error_m": 5.402247785468717e-05,
+          "translation_max_abs_limit_m": 5.402391504969856e-05,
+          "orthogonality_max_abs_error": 3.5116184556578296e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 142.12353949652777,
+            "std": 45.94164097612974,
+            "bytes": 1385015
+          },
+          {
+            "mean": 142.26749059606482,
+            "std": 45.9304656572105,
+            "bytes": 1381681
+          },
+          {
+            "mean": 142.32486183449075,
+            "std": 45.92964481626451,
+            "bytes": 1381719
+          },
+          {
+            "mean": 142.34505931712962,
+            "std": 45.930941781602705,
+            "bytes": 1380807
+          },
+          {
+            "mean": 142.35065321180556,
+            "std": 45.932245607709504,
+            "bytes": 1381200
+          },
+          {
+            "mean": 142.35360677083332,
+            "std": 45.933181807754835,
+            "bytes": 1380891
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.1592578125,
+          0.06847005208333333,
+          0.029048032407407408,
+          0.01602936921296296,
+          0.012423321759259259
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T003947_CAF02D0C",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 402,
+        "native_material_bindings": 400,
+        "context_bindings": 2,
+        "masks": {
+          "b0dc71fdb792b1ceae7de55b5dc04236aa9a7a50cb94be9bbc53fdc4219f8269": {
+            "width": 1255,
+            "height": 1252,
+            "nonzero_pixels": 167
+          },
+          "578b6f091fb29bca2152e1270f94cd860521f484c6e4f96227fea8fa447da29e": {
+            "width": 1228,
+            "height": 1228,
+            "nonzero_pixels": 186
+          }
+        },
+        "strict_current_assets": true,
+        "scope": "Saved static CPU material/mask/component binding evidence, raw-source preservation and hashes. No shader pixels/performance/calibrated albedo acceptance."
+      }
+    },
+    {
+      "case": "ecology_denver_core_before",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_denver_core_before_20261018T004310.json",
+      "runs": [
+        "Saved\\Runs\\20261018T004331_421D7EE3"
+      ],
+      "elapsed_s": 33.80698779999511,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T004331_421D7EE3",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 1,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 48,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 6.323541099039001e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 4.344361707353528e-05,
+        "camera_precision": {
+          "origin_error_m": 6.323541099039001e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351238310564e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 3.9457326295178063e-13,
+          "renderer_model_rounding_max_abs_limit": 7.32379380905887e-13,
+          "view_translation_consistency_error_m": 8.095071279967669e-10,
+          "view_translation_consistency_limit_m": 1.1168820542668573e-09,
+          "translation_max_abs_error_m": 4.344361707353528e-05,
+          "translation_max_abs_limit_m": 4.34447581588033e-05,
+          "orthogonality_max_abs_error": 8.595346656647962e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 191.03569842303241,
+            "std": 58.303454834437325,
+            "bytes": 917509
+          },
+          {
+            "mean": 191.06432942708332,
+            "std": 58.2953463320202,
+            "bytes": 908836
+          },
+          {
+            "mean": 191.0754984085648,
+            "std": 58.298053910711154,
+            "bytes": 906723
+          },
+          {
+            "mean": 191.08194227430556,
+            "std": 58.30030610680967,
+            "bytes": 906266
+          },
+          {
+            "mean": 191.08702220775464,
+            "std": 58.302692378972466,
+            "bytes": 906348
+          },
+          {
+            "mean": 191.09242006655091,
+            "std": 58.30400936293705,
+            "bytes": 906446
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.07248227719907407,
+          0.033330439814814816,
+          0.01978877314814815,
+          0.015228949652777778,
+          0.013645833333333333
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T004331_421D7EE3",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 0,
+        "scope": "No declared core urban paving or runtime layer; context not inferred from absence."
+      }
+    },
+    {
+      "case": "ecology_denver_core_after",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_denver_core_after_20261018T004310.json",
+      "runs": [
+        "Saved\\Runs\\20261018T004406_AE9B45CE"
+      ],
+      "elapsed_s": 34.84260139998514,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T004406_AE9B45CE",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 1,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 48,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 6.323541099039001e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 4.344361707353528e-05,
+        "camera_precision": {
+          "origin_error_m": 6.323541099039001e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351238310564e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 3.9457326295178063e-13,
+          "renderer_model_rounding_max_abs_limit": 7.32379380905887e-13,
+          "view_translation_consistency_error_m": 8.095071279967669e-10,
+          "view_translation_consistency_limit_m": 1.1168820542668573e-09,
+          "translation_max_abs_error_m": 4.344361707353528e-05,
+          "translation_max_abs_limit_m": 4.34447581588033e-05,
+          "orthogonality_max_abs_error": 8.595346656647962e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 172.5293771701389,
+            "std": 50.662433747904466,
+            "bytes": 1383799
+          },
+          {
+            "mean": 172.56237919560186,
+            "std": 50.64828341786357,
+            "bytes": 1373745
+          },
+          {
+            "mean": 172.57390516493055,
+            "std": 50.64808496703032,
+            "bytes": 1372651
+          },
+          {
+            "mean": 172.57993561921296,
+            "std": 50.64995041222549,
+            "bytes": 1372020
+          },
+          {
+            "mean": 172.5828168402778,
+            "std": 50.652718267961355,
+            "bytes": 1372705
+          },
+          {
+            "mean": 172.58594075520833,
+            "std": 50.65459116634363,
+            "bytes": 1371539
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.08715133101851852,
+          0.03886899594907407,
+          0.022741247106481483,
+          0.016606626157407406,
+          0.014218388310185185
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T004406_AE9B45CE",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 3,
+        "native_material_bindings": 0,
+        "context_bindings": 2,
+        "masks": {
+          "14056f658cd8726a04155f99b6182885663f74d752be3325c8be2e32cac3457c": {
+            "width": 1129,
+            "height": 1125,
+            "nonzero_pixels": 8527
+          },
+          "d99a1da43d5eb0b84b3b3e8d1229998e59cb83b5887df7cad78f8e6bffdbe99d": {
+            "width": 1000,
+            "height": 1000,
+            "nonzero_pixels": 8182
+          }
+        },
+        "strict_current_assets": true,
+        "scope": "Saved static CPU material/mask/component binding evidence, raw-source preservation and hashes. No shader pixels/performance/calibrated albedo acceptance."
+      }
+    },
+    {
+      "case": "ecology_denver_context_before",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_denver_context_before_20261018T004310.json",
+      "runs": [
+        "Saved\\Runs\\20261018T004443_39D7AADE"
+      ],
+      "elapsed_s": 33.98620449996088,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T004443_39D7AADE",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 1,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 48,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 1.7905361934628637e-11,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 7.033575332116015e-05,
+        "camera_precision": {
+          "origin_error_m": 1.7905361934628637e-11,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351232259453e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 0.0,
+          "float_pi_model_max_abs_error": 4.5211411136394753e-13,
+          "renderer_model_rounding_max_abs_limit": 7.323188697914854e-13,
+          "view_translation_consistency_error_m": 5.105675882077776e-10,
+          "view_translation_consistency_limit_m": 1.4332799275835638e-09,
+          "translation_max_abs_error_m": 7.033575332116015e-05,
+          "translation_max_abs_limit_m": 7.033769713094657e-05,
+          "orthogonality_max_abs_error": 4.761746552617296e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 159.3824681712963,
+            "std": 58.717558541384435,
+            "bytes": 936499
+          },
+          {
+            "mean": 159.43207429108796,
+            "std": 58.67065488721227,
+            "bytes": 920263
+          },
+          {
+            "mean": 159.44530888310186,
+            "std": 58.66016356568594,
+            "bytes": 916685
+          },
+          {
+            "mean": 159.45093822337964,
+            "std": 58.65484838251146,
+            "bytes": 916018
+          },
+          {
+            "mean": 159.4489963107639,
+            "std": 58.658822063330604,
+            "bytes": 915819
+          },
+          {
+            "mean": 159.44692238136574,
+            "std": 58.662169685750456,
+            "bytes": 917120
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.10017975983796296,
+          0.04463288483796296,
+          0.019540653935185184,
+          0.01290328414351852,
+          0.00978443287037037
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T004443_39D7AADE",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 0,
+        "scope": "No declared core urban paving or runtime layer; context not inferred from absence."
+      }
+    },
+    {
+      "case": "ecology_denver_context_after",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_denver_context_after_20261018T004310.json",
+      "runs": [
+        "Saved\\Runs\\20261018T004519_05896218"
+      ],
+      "elapsed_s": 34.01325280003948,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T004519_05896218",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 1,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 48,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 1.7905361934628637e-11,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 7.033575332116015e-05,
+        "camera_precision": {
+          "origin_error_m": 1.7905361934628637e-11,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351232259453e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 0.0,
+          "float_pi_model_max_abs_error": 4.5211411136394753e-13,
+          "renderer_model_rounding_max_abs_limit": 7.323188697914854e-13,
+          "view_translation_consistency_error_m": 5.105675882077776e-10,
+          "view_translation_consistency_limit_m": 1.4332799275835638e-09,
+          "translation_max_abs_error_m": 7.033575332116015e-05,
+          "translation_max_abs_limit_m": 7.033769713094657e-05,
+          "orthogonality_max_abs_error": 4.761746552617296e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 142.02500831886573,
+            "std": 50.398185288614236,
+            "bytes": 1301295
+          },
+          {
+            "mean": 142.04590313946758,
+            "std": 50.37050153846849,
+            "bytes": 1289613
+          },
+          {
+            "mean": 142.04878038194445,
+            "std": 50.3639493995474,
+            "bytes": 1286525
+          },
+          {
+            "mean": 142.04968569155093,
+            "std": 50.36260172774531,
+            "bytes": 1285988
+          },
+          {
+            "mean": 142.0501584201389,
+            "std": 50.36338014954666,
+            "bytes": 1286342
+          },
+          {
+            "mean": 142.04978624131945,
+            "std": 50.364069269372045,
+            "bytes": 1286682
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.10526620370370371,
+          0.045951605902777776,
+          0.02169379340277778,
+          0.013397352430555556,
+          0.010526982060185186
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T004519_05896218",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 3,
+        "native_material_bindings": 0,
+        "context_bindings": 2,
+        "masks": {
+          "14056f658cd8726a04155f99b6182885663f74d752be3325c8be2e32cac3457c": {
+            "width": 1129,
+            "height": 1125,
+            "nonzero_pixels": 8527
+          },
+          "d99a1da43d5eb0b84b3b3e8d1229998e59cb83b5887df7cad78f8e6bffdbe99d": {
+            "width": 1000,
+            "height": 1000,
+            "nonzero_pixels": 8182
+          }
+        },
+        "strict_current_assets": true,
+        "scope": "Saved static CPU material/mask/component binding evidence, raw-source preservation and hashes. No shader pixels/performance/calibrated albedo acceptance."
+      }
+    },
+    {
+      "case": "ecology_denver_core_native_before",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_denver_core_native_before_20261018T004310.json",
+      "runs": [
+        "Saved\\Runs\\20261018T004556_CA60BD6F"
+      ],
+      "elapsed_s": 34.25965590000851,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T004556_CA60BD6F",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 1,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 48,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 6.323541099039001e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 4.344361707353528e-05,
+        "camera_precision": {
+          "origin_error_m": 6.323541099039001e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351238310564e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 3.9457326295178063e-13,
+          "renderer_model_rounding_max_abs_limit": 7.32379380905887e-13,
+          "view_translation_consistency_error_m": 8.095071279967669e-10,
+          "view_translation_consistency_limit_m": 1.1168820542668573e-09,
+          "translation_max_abs_error_m": 4.344361707353528e-05,
+          "translation_max_abs_limit_m": 4.34447581588033e-05,
+          "orthogonality_max_abs_error": 8.595346656647962e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 191.53427589699075,
+            "std": 57.97215360693511,
+            "bytes": 929257
+          },
+          {
+            "mean": 191.63597330729166,
+            "std": 57.92896778192565,
+            "bytes": 911434
+          },
+          {
+            "mean": 191.67883716724538,
+            "std": 57.91720376618678,
+            "bytes": 908979
+          },
+          {
+            "mean": 191.69434642650464,
+            "std": 57.91452478437572,
+            "bytes": 909512
+          },
+          {
+            "mean": 191.69943178530093,
+            "std": 57.91453147139304,
+            "bytes": 908964
+          },
+          {
+            "mean": 191.70187572337963,
+            "std": 57.91311531712945,
+            "bytes": 909119
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.1398195167824074,
+          0.06396195023148148,
+          0.028896846064814814,
+          0.016163194444444445,
+          0.01250904224537037
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T004556_CA60BD6F",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 0,
+        "scope": "No declared core urban paving or runtime layer; context not inferred from absence."
+      }
+    },
+    {
+      "case": "ecology_denver_core_native_after",
+      "passed": true,
+      "exit_code": 0,
+      "render_report": "reports\\urban_paving_ecology_denver_core_native_after_20261018T004310.json",
+      "runs": [
+        "Saved\\Runs\\20261018T004631_AF0005B0"
+      ],
+      "elapsed_s": 36.00670749996789,
+      "image_dataset_audit": {
+        "passed": true,
+        "run": "Saved\\Runs\\20261018T004631_AF0005B0",
+        "frames": 6,
+        "samples": 48,
+        "resolution": [
+          1280,
+          720
+        ],
+        "vessel_wakes": {
+          "applicable": true,
+          "passed": true,
+          "enabled": true,
+          "sources": 0,
+          "materials": 1,
+          "material_kinds": [
+            "runtime"
+          ],
+          "spectral_composition": false,
+          "sample_rows": 48,
+          "maximum_uniform_rounding_error": 0,
+          "scope": "Actual submitted material source/count/clock parameters against the preserved fleet clip, checked within float32 parameter precision. Not GPU fluid-force or radiometric validation."
+        },
+        "clouds": {
+          "applicable": false,
+          "enabled": false,
+          "preset": 0,
+          "renderer_ownership": {
+            "applicable": true,
+            "passed": true,
+            "job_cvars": 0,
+            "outer_cvars": 0,
+            "external_changes_preserved": 0,
+            "scope": "Actual boundary readbacks prove engine overrides unwind into the owned job guard, the guard into the outer policy, and the outer policy into the saved baseline, or explicitly preserved external changes."
+          }
+        },
+        "storm_effects": {
+          "applicable": false,
+          "enabled": false
+        },
+        "sea_spray": {
+          "applicable": false,
+          "reason": "Recording predates optical spray provenance or has no applied spectral ocean"
+        },
+        "fleet_history_reuse": {
+          "applicable": false
+        },
+        "target_pose_validation_applicable": false,
+        "target_pose_samples": 0,
+        "separate_human_rider_audit": null,
+        "maximum_intrinsics_error_px": 6.684187610517256e-06,
+        "maximum_camera_origin_error_m": 6.323541099039001e-10,
+        "maximum_engine_sequence_time_difference_s": 2.0844140000142453e-06,
+        "moving_camera": true,
+        "maximum_camera_extrinsics_error": 4.344361707353528e-05,
+        "camera_precision": {
+          "origin_error_m": 6.323541099039001e-10,
+          "rotation_max_abs_error": 8.7423e-08,
+          "rotation_max_abs_limit": 8.742351238310564e-08,
+          "rotation_unit_float32_ulps": 0.733357277184,
+          "native_path_nlerp_branch": 1.0,
+          "native_path_interpolation_max_abs_delta": 2.220446049250313e-16,
+          "float_pi_model_max_abs_error": 3.9457326295178063e-13,
+          "renderer_model_rounding_max_abs_limit": 7.32379380905887e-13,
+          "view_translation_consistency_error_m": 8.095071279967669e-10,
+          "view_translation_consistency_limit_m": 1.1168820542668573e-09,
+          "translation_max_abs_error_m": 4.344361707353528e-05,
+          "translation_max_abs_limit_m": 4.34447581588033e-05,
+          "orthogonality_max_abs_error": 8.595346656647962e-13
+        },
+        "maximum_articulation_position_error_m": 0,
+        "maximum_articulation_orientation_error_rad": 0,
+        "maximum_articulation_attachment_error_m": 0,
+        "maximum_render_pose_vs_30hz_reference_error_m": 0,
+        "maximum_orientation_reference_error_rad": 0,
+        "maximum_fleet_render_pose_error_m": 0,
+        "maximum_fleet_render_orientation_error_rad": 0,
+        "frame_pixel_statistics": [
+          {
+            "mean": 172.91145326967592,
+            "std": 50.38576095359067,
+            "bytes": 1388735
+          },
+          {
+            "mean": 173.05615451388888,
+            "std": 50.30864604400046,
+            "bytes": 1374327
+          },
+          {
+            "mean": 173.11667136863426,
+            "std": 50.28089120230344,
+            "bytes": 1372582
+          },
+          {
+            "mean": 173.13886320891203,
+            "std": 50.2715855228003,
+            "bytes": 1371936
+          },
+          {
+            "mean": 173.14611834490742,
+            "std": 50.26856968969807,
+            "bytes": 1372311
+          },
+          {
+            "mean": 173.1489040798611,
+            "std": 50.2670716581368,
+            "bytes": 1372094
+          }
+        ],
+        "adjacent_frame_mean_absolute_change": [
+          0.19196976273148147,
+          0.08618091724537037,
+          0.03896267361111111,
+          0.020341796875,
+          0.014643373842592592
+        ],
+        "tracks": {
+          "run": "Saved\\Runs\\20261018T004631_AF0005B0",
+          "rows": 0,
+          "targets": 0,
+          "frames": 8,
+          "samples_per_target": null,
+          "noise_sigma_measured_m": null,
+          "max_displacement_per_frame_m": null,
+          "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+          "errors": [],
+          "passed": true
+        },
+        "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+      },
+      "urban_paving_audit": {
+        "passed": true,
+        "bindings": 326,
+        "native_material_bindings": 324,
+        "context_bindings": 2,
+        "masks": {
+          "14056f658cd8726a04155f99b6182885663f74d752be3325c8be2e32cac3457c": {
+            "width": 1129,
+            "height": 1125,
+            "nonzero_pixels": 8527
+          },
+          "d99a1da43d5eb0b84b3b3e8d1229998e59cb83b5887df7cad78f8e6bffdbe99d": {
+            "width": 1000,
+            "height": 1000,
+            "nonzero_pixels": 8182
+          }
+        },
+        "strict_current_assets": true,
+        "scope": "Saved static CPU material/mask/component binding evidence, raw-source preservation and hashes. No shader pixels/performance/calibrated albedo acceptance."
+      }
+    }
+  ],
+  "native_maps_authored": true,
+  "previous_batch": {
+    "file": "reports\\urban_paving_pair_batch_20261018T004202.json",
+    "sha256": "cbd7877fbb7d0b87c5ba9956ef77eeb814a822af851aad33b188ccfe810e6e63"
+  },
+  "native_author": {
+    "exit_code": 0,
+    "command": [
+      "C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor.exe",
+      "TruthTracks.uproject",
+      "-ExecutePythonScript=tmp/urban_ground_validation_v1/paired_01/author_native_batch.py",
+      "-d3d12",
+      "-unattended",
+      "-nosplash",
+      "-nosound",
+      "-RenderOffscreen",
+      "-NoLiveCoding",
+      "-NoHotReloadFromIDE",
+      "-noxgeshadercompile",
+      "-abslog=Saved/Logs/urban_native_map_author_20261018T003559.log"
+    ],
+    "log": "Saved\\Logs\\urban_native_map_author_20261018T003559.log",
+    "log_sha256": "af925c1e6bd2edcdb295e24be1272158ce57726f9e6c47bf6613892ae2f9d922",
+    "legacy_maps_unchanged": true
+  }
+}

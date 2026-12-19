@@ -1,0 +1,37 @@
+// SPDX-License-Identifier: MIT
+// Diagnostic only: identical original optical field and fixed primary filter
+// footprint while the native primary ray budget changes. Never a production
+// density/morphology correction, and no accepted material includes this file.
+#ifndef TRUTH_CLOUD_SAMPLING_V1
+#define TRUTH_CLOUD_SAMPLING_V1
+#include "/Plugin/TruthAtmosphere/TruthCloudDensity.ush"
+
+float3 TruthCloudSamplingExtinction(float3 PositionCm,float AltitudeCm,float4 Conservative,
+    float3 CameraPositionCm,float2 ViewSize,float2 TanHalfFov,float ShadowDistanceCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,
+    float4 CloudWeatherPhase,float4 CloudShapePhase,float4 CloudErosionPhase,
+    Texture3D CloudShapeNoise128,SamplerState CloudShapeNoise128Sampler,
+    Texture3D CloudErosionNoise32,SamplerState CloudErosionNoise32Sampler,
+    float CloudSamplingFilterStepM) {
+    if(Conservative.x<=0||CloudType<.5)return 0;
+    float3 p=TruthCloudENU(PositionCm);float altitude=AltitudeCm*.01;
+    float3 cameraDelta=TruthCloudENU(PositionCm-CameraPositionCm);
+    float distanceM=length(cameraDelta);
+    float2 pixelAngle=2*abs(TanHalfFov)/max(ViewSize,float2(1,1));
+    float pixelFootprintM=distanceM*max(pixelAngle.x,pixelAngle.y);
+    float rayStepM=TruthCloudNominalRayStepM(ShadowDistanceCm);
+#if (defined(SHADER_RENDERVIEW_PS) && SHADER_RENDERVIEW_PS) || (defined(SHADER_RENDERVIEW_CS) && SHADER_RENDERVIEW_CS)
+    if(ShadowDistanceCm<=0)rayStepM=CloudSamplingFilterStepM;
+#endif
+    float3 rayDirection=ShadowDistanceCm>0?float3(1,1,1):cameraDelta/max(distanceM,.001);
+    float main=TruthCloudDeck(p,altitude,CloudBaseM,CloudThicknessM,CloudType,Conservative.y,Conservative.w,
+        pixelFootprintM,rayStepM,rayDirection,
+        CloudShapePhase,CloudErosionPhase,CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler);
+    float upper=0;
+    if(CloudType<3.5&&Conservative.z>0)upper=TruthCloudDeck(p,altitude,CloudCirrusBaseM,CloudCirrusThicknessM,4,Conservative.z,Conservative.w,
+        pixelFootprintM,rayStepM,rayDirection,
+        CloudShapePhase,CloudErosionPhase,CloudShapeNoise128,CloudShapeNoise128Sampler,CloudErosionNoise32,CloudErosionNoise32Sampler);
+    return (saturate(main+upper)*clamp(CloudExtinctionPerM,0,.15)).xxx;
+}
+#endif

@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_DH88",
+  "title": "De Havilland D.H. 88   Comet (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_DH88/cruise.blend",
+    "sha256": "01ff802db8f376831799d74a3256b18faf84310c37a49c9b28bb0dcd9ff0f655"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/extracted/DH-88/dh88.blend",
+    "bytes": 4661164,
+    "archive_entry": "DH-88/dh88.blend",
+    "sha256": "d352b3661fa103d59179add56d6a6cb2227dcb93a9529301372be136311c7aaa"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "source_url": "http://www.blendswap.com/blends/view/70715",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "3f450bafe5ddd0b75de3dd8aba33a60fb527593275910259989c675ed7f28343"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/extracted/DH-88/Read-Me.txt",
+        "sha256": "741f0a6975de38450e3abd59298acca20144beb39b7e87ae9cc9c50c434494f7"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_dh88.json",
+        "sha256": "89772f763668d666626131f708fc86505e1c8189b66e9d0bd1aea5f0fef631ca"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC-BY-3.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 13.411200000000001,
+      "length": 8.8392
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.shuttleworth.org/discover/collection/aircraft/de-havilland-dh88-comet ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions.; ground-reference height validated on original source pose, then removed from gear-up envelope targets"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aile2",
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "direction",
+        "echapp",
+        "fuselage",
+        "interieur",
+        "inttourvitre",
+        "intvitres",
+        "lampD",
+        "lampG",
+        "lampR",
+        "lamps",
+        "moteurs",
+        "nez",
+        "pate",
+        "phare",
+        "pito",
+        "planchet",
+        "profondeur",
+        "tourvitre",
+        "trous",
+        "vitres",
+        "voletD",
+        "voletG",
+        "TT_ClosedGearBay_10",
+        "TT_ClosedGearBay_26"
+      ]
+    },
+    {
+      "role": "RotorLeft",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -3.4831420183181763,
+        -1.4677630066871643,
+        -0.38659199327230453
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolG radial bounds define shaft Y/Z; blade heliceG axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    },
+    {
+      "role": "RotorRight",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -3.4831409454345703,
+        1.4680004715919495,
+        -0.38659199327230453
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bolD radial bounds define shaft Y/Z; blade heliceD axial midpoint defines X. Three-blade bounds centres are not used for radial pivots. RPM is a visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/legacy_migration_d352b3661fa103d59179/Textures/ec185e8d8c68da1900d3.png",
+        "sha256": "ec185e8d8c68da1900d3c5c80d2b72f21659b0a584557904e3dab650c8085fd4"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_16": {
+      "base_color": [
+        0.68,
+        0.7,
+        0.72
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_17": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_18": {
+      "base_color": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.6000000238418579,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_19": {
+      "base_color": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.6000000238418579,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_20": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.55,
+        0.015,
+        0.01
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Authored static gear-up aircraft. Reviewed source bay rims closed with original panels. No measured retraction linkage or animation; no takeoff/landing.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/b98dc733dc5d9eefa38d/legacy_migration_d352b3661fa103d59179/derived.blend",
+      "sha256": "b359924af2a4cd612e3651412cd937d252ce3d1aa71dd7954d62542f66da7291"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.0034180717056926,
+      "bounds_flu_m": [
+        [
+          -4.395959064069529,
+          -6.7056000000000004,
+          -1.548994519135149
+        ],
+        [
+          4.395959064069529,
+          6.7056000000000004,
+          1.5489945191351489
+        ]
+      ],
+      "dimensions_flu_m": [
+        8.791918128139057,
+        13.411200000000001,
+        3.097989038270298
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.005349112121113049
+      },
+      "dimension_basis": "https://www.shuttleworth.org/discover/collection/aircraft/de-havilland-dh88-comet ; Holding-museum or manufacturer dimensions; uniform span normalization, retained source proportions.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/large_propeller_bays.json",
+      "sha256": "061afcf24c174587d32c3fba39aef3130b632b23147f7b0eeb9386f0570c6104"
+    },
+    "removed_objects": [
+      "axeD",
+      "axeD1",
+      "axeD2",
+      "axeG",
+      "axeG1",
+      "axeG2",
+      "roueD",
+      "roueG",
+      "cacheD",
+      "cacheG"
+    ],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_10",
+        "source_group": 10,
+        "vertices": 22,
+        "triangles": 20,
+        "bounds": [
+          [
+            -2.290709972381592,
+            1.3368959426879883,
+            -0.9401040077209473
+          ],
+          [
+            -1.267886996269226,
+            1.5991040468215942,
+            -0.36355599761009216
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_26",
+        "source_group": 26,
+        "vertices": 22,
+        "triangles": 20,
+        "bounds": [
+          [
+            -2.290709972381592,
+            -1.5989160537719727,
+            -0.9401040077209473
+          ],
+          [
+            -1.267886996269226,
+            -1.3367079496383667,
+            -0.36355599761009216
+          ]
+        ]
+      }
+    ]
+  }
+}

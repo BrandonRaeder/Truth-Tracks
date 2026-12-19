@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_SuperEtendard",
+  "title": "Dassault-Breguet Super Etendard (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_SuperEtendard/cruise.blend",
+    "sha256": "c9e8ea6ce370f8828512283492e1782390a161a0033c0d15d2c57074ecc8f5ff"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/extracted/Super-Etendard/super-etendard.blend",
+    "bytes": 4402204,
+    "archive_entry": "Super-Etendard/super-etendard.blend",
+    "sha256": "5c0ddb3bd4333f217bbcd383d9e39b02c1991ddae135316af4a0e6d1b8049b27"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69724",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "f1e31cce6f4a6e810cb472a6e6046c9d004779955608ae89b093b9b7cbc3f09d"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/extracted/Super-Etendard/Read-Me.txt",
+        "sha256": "b12d8a88fa837ac88022a9c6dcec56368728707fcf20eccd33bcdf95fe7e8b9f"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_superetendard.json",
+        "sha256": "4d71599a825e4a97757a5ffe80ccf64d54548d7e6d04922cf66ebf2846ec05eb"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.6,
+      "length": 14.31
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.museeairespace.fr/aller-plus-haut/collections/dassault-super-etendard-modernise-sem-64/ ; museum SEM64 span/length/height. Source is family geometry, no exact modernization fit claim. Height checked with all three tire contacts level before authored gear-up conversion.; ground-reference height validated on original source pose, then removed from gear-up envelope targets"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "ailettes",
+        "ajouts",
+        "antennes",
+        "attacheD",
+        "attacheG",
+        "attaches",
+        "boutaileD",
+        "boutaileG",
+        "boutslatD",
+        "boutslatG",
+        "caches",
+        "canopy",
+        "capot1",
+        "capot2",
+        "crosse",
+        "direction",
+        "freinD",
+        "freinD2",
+        "freinG",
+        "freinG2",
+        "fuselage",
+        "guns",
+        "intcanopy",
+        "interieur",
+        "inttour",
+        "inttourcanopy",
+        "intvitres",
+        "probe",
+        "profondeurD",
+        "profondeurG",
+        "seat",
+        "slatD",
+        "slatG",
+        "tourcanopy",
+        "trous",
+        "vitres",
+        "voletavantD",
+        "voletavantG",
+        "voletD",
+        "voletG",
+        "TT_ClosedGearBay_2",
+        "TT_ClosedGearBay_3",
+        "TT_ClosedGearBay_16"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_8": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_9": {
+      "base_color": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_12": {
+      "base_color": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.035,
+        0.045,
+        0.055
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_CruisePanel": {
+      "base_color": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "metallic": 0.0,
+      "roughness": 0.36,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "guns": "TT_Original_DarkMetal",
+    "probe": "TT_Original_Accent",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static gear-up Super Etendard family exterior. Three source gear-bay rims closed with original panels. Source closed airbrakes, intake openings and stowed arresting hook retained. Ground-reference height checked separately from the tire-defined pose. No exact SEM64 avionics fit, retracting mechanism or landing operation.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/35215f27bbedb191ff8d/legacy_migration_5c0ddb3bd4333f217bbc/derived.blend",
+      "sha256": "5f950e5410bec5ac2961403ece9139c60a5b42db9e82cc02f44e8b46bdd4762e"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 1.0008676620065438,
+      "bounds_flu_m": [
+        [
+          -7.150174291031373,
+          -4.8,
+          -2.2383083523976834
+        ],
+        [
+          7.150174291031372,
+          4.8,
+          2.238308352397684
+        ]
+      ],
+      "dimensions_flu_m": [
+        14.300348582062746,
+        9.6,
+        4.476616704795367
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.000674452686041664
+      },
+      "dimension_basis": "https://www.museeairespace.fr/aller-plus-haut/collections/dassault-super-etendard-modernise-sem-64/ ; museum SEM64 span/length/height. Source is family geometry, no exact modernization fit claim. Height checked with all three tire contacts level before authored gear-up conversion.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/super_etendard_bays.json",
+      "sha256": "32588e8eb6998d6c1a3a403db23eb67ae8f76fd496f397421b5ff855b7da5f99"
+    },
+    "removed_objects": [
+      "axeAB",
+      "axeAC",
+      "axeAD",
+      "axeAH",
+      "axeD",
+      "axeDB",
+      "axeDC",
+      "axeDD",
+      "axeG",
+      "axeGB",
+      "axeGC",
+      "axeGD",
+      "porteA1",
+      "porteA2",
+      "porteA3",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2",
+      "roueA",
+      "roueD",
+      "roueG"
+    ],
+    "static_rotations": [],
+    "panels": [
+      {
+        "name": "TT_ClosedGearBay_2",
+        "source_group": 2,
+        "vertices": 29,
+        "triangles": 27,
+        "bounds": [
+          [
+            0.969107985496521,
+            -1.692736029624939,
+            -1.0047760009765625
+          ],
+          [
+            1.8458119630813599,
+            -0.07594600319862366,
+            -0.5690659284591675
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_3",
+        "source_group": 3,
+        "vertices": 29,
+        "triangles": 27,
+        "bounds": [
+          [
+            0.969107985496521,
+            0.07594600319862366,
+            -1.0047760009765625
+          ],
+          [
+            1.8458110094070435,
+            1.692736029624939,
+            -0.5690659284591675
+          ]
+        ]
+      },
+      {
+        "name": "TT_ClosedGearBay_16",
+        "source_group": 16,
+        "vertices": 48,
+        "triangles": 46,
+        "bounds": [
+          [
+            -3.745593786239624,
+            -0.26374199986457825,
+            -0.9757059812545776
+          ],
+          [
+            -1.976027011871338,
+            0.26374199986457825,
+            -0.21430397033691406
+          ]
+        ]
+      }
+    ],
+    "ground_pose_validation": {
+      "pitch_deg": 4.16043876488402,
+      "contact_objects": {
+        "front": [
+          "roueA"
+        ],
+        "rear": [
+          "roueD",
+          "roueG"
+        ]
+      },
+      "contact_heights_source": {
+        "roueA": -2.0468528270721436,
+        "roueD": -2.0468530654907227,
+        "roueG": -2.0468530654907227
+      },
+      "scale_validation": {
+        "uniform_scale": 1.0008676620065438,
+        "bounds_flu_m": [
+          [
+            -7.241013987129937,
+            -4.8,
+            -1.8704803520282118
+          ],
+          [
+            7.241013987129936,
+            4.8,
+            1.870480352028212
+          ]
+        ],
+        "dimensions_flu_m": [
+          14.482027974259871,
+          9.6,
+          3.740960704056424
+        ],
+        "relative_reference_errors": {
+          "width": 0.0,
+          "length": 0.012021521611451497,
+          "height": 0.028321895050279475
+        },
+        "dimension_basis": "https://www.museeairespace.fr/aller-plus-haut/collections/dassault-super-etendard-modernise-sem-64/ ; museum SEM64 span/length/height. Source is family geometry, no exact modernization fit claim. Height checked with all three tire contacts level before authored gear-up conversion.",
+        "origin": "bounds_center",
+        "origin_scope": "Geometric reference, not a measured centre of gravity"
+      },
+      "scope": "Rigid pitch chosen only by equal tire-contact heights, never fitted to aircraft height. Airborne source pose is unchanged."
+    },
+    "configuration_source": {
+      "file": "data/assets/super_etendard_cruise_config.json",
+      "sha256": "5a592b2a4b75a538c77ebb56118755163f2b52b50c84ca692bf0059378491914"
+    }
+  }
+}

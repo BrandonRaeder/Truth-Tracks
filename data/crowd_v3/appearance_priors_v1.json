@@ -1,0 +1,96 @@
+{
+ "schema_version": 1,
+ "model": "appearance_priors_v1",
+ "status": "Coarse priors, NOT measured per-country distributions. No open, global, per-country dataset of skin tone or natural hair colour exists; these broad multi-component mixtures per UN M49 subregion (Natural Earth SUBREGION names) are documented modelling assumptions informed by the general latitude/UV gradient of constitutive skin pigmentation (Jablonski and Chaplin 2000, Journal of Human Evolution 39:57-106) and by the documented concentration of light natural hair colours in northern/western European ancestry. Every region mixes several components and a global admixture share; per-agent draws are recorded in crowd metadata so datasets can be audited and re-balanced.",
+ "skin_index": "0 very light .. 1 very dark; components are Gaussian (mean skin, sd skin_sd), clamped to [0,1]",
+ "hair_classes": ["black", "dark_brown", "brown", "blond", "red"],
+ "stature_sd_cm": {"men": 7.0, "women": 6.5},
+ "elderly_stature_loss_cm": 2.0,
+ "global_admixture": 0.08,
+ "fallback": "global",
+ "global_mix": [
+  {"weight": 0.30, "skin": 0.30, "skin_sd": 0.10, "hair": [0.75, 0.22, 0.03, 0.0, 0.0]},
+  {"weight": 0.25, "skin": 0.52, "skin_sd": 0.12, "hair": [0.80, 0.18, 0.02, 0.0, 0.0]},
+  {"weight": 0.17, "skin": 0.78, "skin_sd": 0.10, "hair": [0.90, 0.10, 0.0, 0.0, 0.0]},
+  {"weight": 0.16, "skin": 0.14, "skin_sd": 0.07, "hair": [0.08, 0.35, 0.30, 0.22, 0.05]},
+  {"weight": 0.12, "skin": 0.38, "skin_sd": 0.10, "hair": [0.55, 0.35, 0.09, 0.01, 0.0]}
+ ],
+ "subregions": {
+  "global": {"components": [{"weight": 1.0, "skin": 0.45, "skin_sd": 0.22, "hair": [0.6, 0.27, 0.08, 0.04, 0.01]}]},
+  "Northern Europe": {"components": [
+   {"weight": 0.86, "skin": 0.11, "skin_sd": 0.06, "hair": [0.04, 0.25, 0.30, 0.34, 0.07]},
+   {"weight": 0.07, "skin": 0.40, "skin_sd": 0.12, "hair": [0.60, 0.35, 0.05, 0.0, 0.0]},
+   {"weight": 0.07, "skin": 0.75, "skin_sd": 0.12, "hair": [0.90, 0.10, 0.0, 0.0, 0.0]}]},
+  "Western Europe": {"components": [
+   {"weight": 0.80, "skin": 0.14, "skin_sd": 0.07, "hair": [0.07, 0.33, 0.32, 0.23, 0.05]},
+   {"weight": 0.11, "skin": 0.38, "skin_sd": 0.11, "hair": [0.65, 0.32, 0.03, 0.0, 0.0]},
+   {"weight": 0.09, "skin": 0.76, "skin_sd": 0.11, "hair": [0.90, 0.10, 0.0, 0.0, 0.0]}]},
+  "Southern Europe": {"components": [
+   {"weight": 0.87, "skin": 0.21, "skin_sd": 0.08, "hair": [0.15, 0.45, 0.27, 0.11, 0.02]},
+   {"weight": 0.08, "skin": 0.40, "skin_sd": 0.11, "hair": [0.65, 0.32, 0.03, 0.0, 0.0]},
+   {"weight": 0.05, "skin": 0.76, "skin_sd": 0.11, "hair": [0.90, 0.10, 0.0, 0.0, 0.0]}]},
+  "Eastern Europe": {"components": [
+   {"weight": 0.92, "skin": 0.13, "skin_sd": 0.06, "hair": [0.07, 0.35, 0.33, 0.22, 0.03]},
+   {"weight": 0.08, "skin": 0.32, "skin_sd": 0.10, "hair": [0.55, 0.38, 0.07, 0.0, 0.0]}]},
+  "Northern America": {"components": [
+   {"weight": 0.60, "skin": 0.15, "skin_sd": 0.07, "hair": [0.07, 0.35, 0.30, 0.23, 0.05]},
+   {"weight": 0.19, "skin": 0.33, "skin_sd": 0.10, "hair": [0.55, 0.38, 0.06, 0.01, 0.0]},
+   {"weight": 0.13, "skin": 0.70, "skin_sd": 0.13, "hair": [0.88, 0.12, 0.0, 0.0, 0.0]},
+   {"weight": 0.08, "skin": 0.30, "skin_sd": 0.08, "hair": [0.85, 0.15, 0.0, 0.0, 0.0]}]},
+  "Central America": {"components": [
+   {"weight": 0.85, "skin": 0.38, "skin_sd": 0.10, "hair": [0.65, 0.32, 0.03, 0.0, 0.0]},
+   {"weight": 0.10, "skin": 0.18, "skin_sd": 0.07, "hair": [0.15, 0.45, 0.28, 0.10, 0.02]},
+   {"weight": 0.05, "skin": 0.68, "skin_sd": 0.12, "hair": [0.88, 0.12, 0.0, 0.0, 0.0]}]},
+  "Caribbean": {"components": [
+   {"weight": 0.50, "skin": 0.64, "skin_sd": 0.14, "hair": [0.85, 0.15, 0.0, 0.0, 0.0]},
+   {"weight": 0.35, "skin": 0.38, "skin_sd": 0.11, "hair": [0.62, 0.34, 0.04, 0.0, 0.0]},
+   {"weight": 0.15, "skin": 0.18, "skin_sd": 0.07, "hair": [0.15, 0.45, 0.28, 0.10, 0.02]}]},
+  "South America": {"components": [
+   {"weight": 0.45, "skin": 0.32, "skin_sd": 0.10, "hair": [0.45, 0.42, 0.10, 0.03, 0.0]},
+   {"weight": 0.30, "skin": 0.18, "skin_sd": 0.07, "hair": [0.15, 0.45, 0.28, 0.10, 0.02]},
+   {"weight": 0.15, "skin": 0.40, "skin_sd": 0.10, "hair": [0.80, 0.18, 0.02, 0.0, 0.0]},
+   {"weight": 0.10, "skin": 0.66, "skin_sd": 0.13, "hair": [0.88, 0.12, 0.0, 0.0, 0.0]}]},
+  "Northern Africa": {"components": [
+   {"weight": 0.85, "skin": 0.36, "skin_sd": 0.10, "hair": [0.62, 0.34, 0.04, 0.0, 0.0]},
+   {"weight": 0.15, "skin": 0.62, "skin_sd": 0.13, "hair": [0.88, 0.12, 0.0, 0.0, 0.0]}]},
+  "Western Africa": {"components": [
+   {"weight": 0.96, "skin": 0.82, "skin_sd": 0.08, "hair": [0.95, 0.05, 0.0, 0.0, 0.0]},
+   {"weight": 0.04, "skin": 0.45, "skin_sd": 0.12, "hair": [0.70, 0.28, 0.02, 0.0, 0.0]}]},
+  "Middle Africa": {"components": [
+   {"weight": 0.97, "skin": 0.82, "skin_sd": 0.08, "hair": [0.95, 0.05, 0.0, 0.0, 0.0]},
+   {"weight": 0.03, "skin": 0.45, "skin_sd": 0.12, "hair": [0.70, 0.28, 0.02, 0.0, 0.0]}]},
+  "Eastern Africa": {"components": [
+   {"weight": 0.93, "skin": 0.77, "skin_sd": 0.09, "hair": [0.95, 0.05, 0.0, 0.0, 0.0]},
+   {"weight": 0.05, "skin": 0.45, "skin_sd": 0.12, "hair": [0.75, 0.24, 0.01, 0.0, 0.0]},
+   {"weight": 0.02, "skin": 0.15, "skin_sd": 0.07, "hair": [0.10, 0.40, 0.30, 0.17, 0.03]}]},
+  "Southern Africa": {"components": [
+   {"weight": 0.78, "skin": 0.76, "skin_sd": 0.10, "hair": [0.94, 0.06, 0.0, 0.0, 0.0]},
+   {"weight": 0.12, "skin": 0.42, "skin_sd": 0.12, "hair": [0.75, 0.24, 0.01, 0.0, 0.0]},
+   {"weight": 0.08, "skin": 0.15, "skin_sd": 0.07, "hair": [0.10, 0.40, 0.30, 0.17, 0.03]},
+   {"weight": 0.02, "skin": 0.45, "skin_sd": 0.10, "hair": [0.85, 0.15, 0.0, 0.0, 0.0]}]},
+  "Western Asia": {"components": [
+   {"weight": 0.85, "skin": 0.30, "skin_sd": 0.10, "hair": [0.55, 0.38, 0.06, 0.01, 0.0]},
+   {"weight": 0.15, "skin": 0.52, "skin_sd": 0.13, "hair": [0.80, 0.18, 0.02, 0.0, 0.0]}]},
+  "Central Asia": {"components": [
+   {"weight": 0.70, "skin": 0.30, "skin_sd": 0.09, "hair": [0.78, 0.20, 0.02, 0.0, 0.0]},
+   {"weight": 0.30, "skin": 0.18, "skin_sd": 0.07, "hair": [0.20, 0.45, 0.25, 0.09, 0.01]}]},
+  "Southern Asia": {"components": [
+   {"weight": 1.0, "skin": 0.52, "skin_sd": 0.13, "hair": [0.82, 0.17, 0.01, 0.0, 0.0]}]},
+  "Eastern Asia": {"components": [
+   {"weight": 1.0, "skin": 0.24, "skin_sd": 0.07, "hair": [0.86, 0.13, 0.01, 0.0, 0.0]}]},
+  "South-Eastern Asia": {"components": [
+   {"weight": 1.0, "skin": 0.38, "skin_sd": 0.10, "hair": [0.88, 0.12, 0.0, 0.0, 0.0]}]},
+  "Australia and New Zealand": {"components": [
+   {"weight": 0.70, "skin": 0.14, "skin_sd": 0.07, "hair": [0.07, 0.34, 0.30, 0.24, 0.05]},
+   {"weight": 0.18, "skin": 0.30, "skin_sd": 0.10, "hair": [0.80, 0.18, 0.02, 0.0, 0.0]},
+   {"weight": 0.12, "skin": 0.55, "skin_sd": 0.15, "hair": [0.82, 0.17, 0.01, 0.0, 0.0]}]},
+  "Melanesia": {"components": [
+   {"weight": 0.92, "skin": 0.72, "skin_sd": 0.10, "hair": [0.90, 0.09, 0.0, 0.01, 0.0]},
+   {"weight": 0.08, "skin": 0.45, "skin_sd": 0.12, "hair": [0.80, 0.18, 0.02, 0.0, 0.0]}]},
+  "Micronesia": {"components": [
+   {"weight": 1.0, "skin": 0.48, "skin_sd": 0.12, "hair": [0.88, 0.12, 0.0, 0.0, 0.0]}]},
+  "Polynesia": {"components": [
+   {"weight": 0.85, "skin": 0.46, "skin_sd": 0.11, "hair": [0.88, 0.12, 0.0, 0.0, 0.0]},
+   {"weight": 0.15, "skin": 0.16, "skin_sd": 0.07, "hair": [0.10, 0.40, 0.30, 0.17, 0.03]}]}
+ }
+}

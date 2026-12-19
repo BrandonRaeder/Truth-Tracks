@@ -1,0 +1,544 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_B36",
+  "title": "Convair B-36 Peacemaker (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/b36/flight.blend",
+    "sha256": "a0f31c93f5eab2043147d798037a8b22f845f21960815a79232712505adb54f6"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/29ce1824a138cae55718/source.blend",
+    "bytes": 10234152,
+    "sha256": "29ce1824a138cae557188daec18d80aebd5da4d50cc55ac3ca5cd8c833d71565",
+    "archive_entry": "Convair B-36 Peacemaker.blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/28197",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/mixed_propulsion_configured_inspection.json",
+        "sha256": "3a4b33d26e91203175e6bcc25287918b9f062cad2243956c4e1a96d9821cfa57"
+      },
+      {
+        "file": "reports/mixed_propulsion_primary_references.json",
+        "sha256": "7379cec255832d924ec5420f7775f4c5997e47f61202687679615de3d3ca8097"
+      },
+      {
+        "file": "reports/b36_blade_inspection.json",
+        "sha256": "7e1cedb6f0668fa221a7e02f0309b86183bc59f744475287bc9c0411383a0d22"
+      },
+      {
+        "file": "reports/b36_propeller_centers.json",
+        "sha256": "4b58700b756f199e4adbb90badbc1cb996c3b453f344411a44cc63a0b6baf77a"
+      },
+      {
+        "file": "reports/b36_propeller_authoring.json",
+        "sha256": "2109548545550f0d4cac76b46d4aa7d918566e6d966db580735a22fc439ff78b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_b36.json",
+        "sha256": "d89fb83e72b99b3908252afbf662f0d4c6b8fb744b2118a83274242aed83e6e8"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader declaration. Plain mesh only; original creator identity, exact variant and noncopyright rights unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 70.104,
+      "length": 49.403000000000006
+    },
+    "dimension_reference_objects": [
+      "aileronD",
+      "aileronG",
+      "ailes",
+      "ailes2",
+      "axeAB",
+      "axeAH",
+      "axeD1",
+      "axeD2",
+      "axeD3",
+      "axeD4",
+      "axeG1",
+      "axeG2",
+      "axeG3",
+      "axeG4",
+      "Cylinder.001",
+      "Cylinder.005",
+      "Cylinder.006",
+      "Cylinder.007",
+      "Cylinder.008",
+      "Cylinder.009",
+      "derive",
+      "direction",
+      "fanDE",
+      "fanDI",
+      "fanGE",
+      "fanGI",
+      "fuselage",
+      "heliceDC",
+      "heliceDE",
+      "heliceDI",
+      "heliceGC",
+      "heliceGE",
+      "heliceGI",
+      "moteurs",
+      "porteAD",
+      "porteAG",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2",
+      "profondeurD",
+      "profondeurG",
+      "reacteurs",
+      "roueA",
+      "roueDA",
+      "roueDB",
+      "roueGA",
+      "roueGB",
+      "supports",
+      "tourvitres",
+      "trous",
+      "vitres",
+      "voletDC",
+      "voletDE",
+      "voletDI",
+      "voletGC",
+      "voletGE",
+      "voletGI"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://pimaair.org/museum-aircraft/convair-b-36j/ ; Museum J-family span/length anchors SI scale; exact source subtype,manufacturer ground height and RPM unverified. Actual spinner circles and repeated blade geometry define six source shafts; two middle blades recentered by0.10m without span scaling. Selected source diameters about6.078m exceed indexed19ft reference about5percent; original1952 PDF fetch403,so diameter is explicitly uncalibrated. Ground-support diagnostic failed2.75cm tyre-plane spread; no ground-height acceptance.120t scenario mass,15MW total propeller shaft power and density-loss/controller priors are unmeasured; these are not maximum gross/engine-rating performance curves."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 70.104,
+    "basis": "Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "axeAB",
+        "axeAH",
+        "axeD1",
+        "axeD2",
+        "axeD3",
+        "axeD4",
+        "axeG1",
+        "axeG2",
+        "axeG3",
+        "axeG4",
+        "derive",
+        "direction",
+        "fanDE",
+        "fanDI",
+        "fanGE",
+        "fanGI",
+        "fuselage",
+        "moteurs",
+        "porteAD",
+        "porteAG",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "profondeurD",
+        "profondeurG",
+        "reacteurs",
+        "roueA",
+        "roueDA",
+        "roueDB",
+        "roueGA",
+        "roueGB",
+        "supports",
+        "tourvitres",
+        "trous",
+        "vitres",
+        "voletDC",
+        "voletDE",
+        "voletDI",
+        "voletGC",
+        "voletGE",
+        "voletGI"
+      ]
+    },
+    {
+      "role": "RightInner",
+      "motion": "rotor",
+      "objects": [
+        "heliceDI",
+        "Cylinder.009"
+      ],
+      "pivot_source": [
+        3.107316017150879,
+        7.736999499869628,
+        -2.5689998706829824
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    },
+    {
+      "role": "RightCentre",
+      "motion": "rotor",
+      "objects": [
+        "heliceDC",
+        "Cylinder.008"
+      ],
+      "pivot_source": [
+        3.41955304145813,
+        13.737000221534718,
+        -2.3319999524840225
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    },
+    {
+      "role": "RightOuter",
+      "motion": "rotor",
+      "objects": [
+        "heliceDE",
+        "Cylinder.007"
+      ],
+      "pivot_source": [
+        3.7042388916015625,
+        19.73699913267183,
+        -2.1023029637466455
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    },
+    {
+      "role": "LeftInner",
+      "motion": "rotor",
+      "objects": [
+        "heliceGI",
+        "Cylinder.006"
+      ],
+      "pivot_source": [
+        3.107316017150879,
+        -7.737001993796422,
+        -2.568999895695977
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    },
+    {
+      "role": "LeftCentre",
+      "motion": "rotor",
+      "objects": [
+        "heliceGC",
+        "Cylinder.005"
+      ],
+      "pivot_source": [
+        3.4195525646209717,
+        -13.737000565859836,
+        -2.3319999357806327
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    },
+    {
+      "role": "LeftOuter",
+      "motion": "rotor",
+      "objects": [
+        "heliceGE",
+        "Cylinder.001"
+      ],
+      "pivot_source": [
+        3.7042388916015625,
+        -19.736999568389308,
+        -2.1023029757288305
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.42,
+        0.46,
+        0.5
+      ],
+      "metallic": 0.7,
+      "roughness": 0.4,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Fixed source landing gear; six independent aligned three-blade pusher assemblies and four static internal jet fans. Piston cruise starts with auxiliary jets off; explicit auxiliary jet command available in physics adapter.",
+  "changes": [
+    "Publisher bitmaps,scripts and detailed instrument/font meshes omitted. Original unbranded scalar paint replaces neutral exterior finishes; palette is TruthTracks CC0 content,underlying mesh remains attributed CC BY4.0.",
+    "Spinner frame and geometric cross sections define separate visual propeller assemblies. RPM and handedness are uncoupled unmeasured priors.",
+    "Tyre-contact pitch is a separate diagnostic ground datum; level flight geometry is preserved without stretching, welding or ground-pose deformation.",
+    "Six original blade groups translated onto their own spinner-circle shafts using corroborating threefold symmetry; source blade spans,chords,roots and topology retained.",
+    "Separate shaft-power and auxiliary jet-thrust priors; independently commanded jets have finite slew and force telemetry. Cruise capture uses jets off. No engine-governor/RPM coupling or asymmetric engine simulation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_fixed_gear_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "primary_dimensions": [
+      "width",
+      "length"
+    ],
+    "height_reference_pose_verified": false,
+    "fixed_gear_down": true,
+    "height_diagnostics": {
+      "level_flight_envelope_m": 14.921964119405567,
+      "published_height_m": 14.249400000000001,
+      "manufacturer_pose_verified": false,
+      "accepted_as_manufacturer_height": false,
+      "tyre_contact_diagnostic": {
+        "passed": false,
+        "groups": [
+          [
+            "roueDA",
+            "roueDB",
+            "roueGA",
+            "roueGB"
+          ],
+          [
+            "roueA"
+          ]
+        ],
+        "angle_source_y_deg": -1.1628243007848211,
+        "dimensions": [
+          49.9411376104011,
+          70.03457641601562,
+          15.347338847446792
+        ],
+        "tyre_contact_spread_source_units": 0.027474609017915874,
+        "basis": "Actual face-referenced tyre meshes support a common horizontal plane after a proper rigid pitch rotation. Diagnostic ground datum only; no gear deflection, tyre loading or manufacturer ground attitude calibration."
+      },
+      "level_relative_error": 0.047199469409628936
+    },
+    "limitations": "Museum J-family span/length anchors SI scale; exact source subtype,manufacturer ground height and RPM unverified. Actual spinner circles and repeated blade geometry define six source shafts; two middle blades recentered by0.10m without span scaling. Selected source diameters about6.078m exceed indexed19ft reference about5percent; original1952 PDF fetch403,so diameter is explicitly uncalibrated. Ground-support diagnostic failed2.75cm tyre-plane spread; no ground-height acceptance.120t scenario mass,15MW total propeller shaft power and density-loss/controller priors are unmeasured; these are not maximum gross/engine-rating performance curves.",
+    "appearance_selection_ui_available": false
+  },
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    },
+    "original_unbranded": {
+      "materials": {
+        "TT_Review_be5859a59efc": {
+          "base_color": [
+            0.42,
+            0.46,
+            0.5
+          ],
+          "metallic": 0.7,
+          "roughness": 0.4,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_09a238231d0b": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_a00216355672": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "TT_Review_be06cd6c3aa9": {
+          "base_color": [
+            0.025,
+            0.025,
+            0.025
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      }
+    }
+  }
+}

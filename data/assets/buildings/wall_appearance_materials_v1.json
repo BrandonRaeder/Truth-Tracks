@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "model": "wall_appearance_v1",
+  "materials": [
+    {
+      "role": "brick",
+      "path": "/Game/Buildings/WallAppearanceV1/M_Wall_brick.M_Wall_brick",
+      "file": "Content/Buildings/WallAppearanceV1/M_Wall_brick.uasset",
+      "sha256": "b8dfa752fae716e833fa2014981ddb6e0b6031712d2038dc7233d1ac0e9060c7"
+    },
+    {
+      "role": "plaster",
+      "path": "/Game/Buildings/WallAppearanceV1/M_Wall_plaster.M_Wall_plaster",
+      "file": "Content/Buildings/WallAppearanceV1/M_Wall_plaster.uasset",
+      "sha256": "080c0bebcf8caafa7de9f90c4fcb11531623bcfb55de8f09bad2b349dfc376fe"
+    },
+    {
+      "role": "timber",
+      "path": "/Game/Buildings/WallAppearanceV1/M_Wall_timber.M_Wall_timber",
+      "file": "Content/Buildings/WallAppearanceV1/M_Wall_timber.uasset",
+      "sha256": "6e5ed879f214e880e64c94a434a21ea699a8aa9c17aecbd27ed79422ffa29b9d"
+    },
+    {
+      "role": "metal",
+      "path": "/Game/Buildings/WallAppearanceV1/M_Wall_metal.M_Wall_metal",
+      "file": "Content/Buildings/WallAppearanceV1/M_Wall_metal.uasset",
+      "sha256": "b91d72fb269effab4808bcbb54850fa25720e12806236c54c3e84f97463ee65b"
+    },
+    {
+      "role": "concrete",
+      "path": "/Game/Buildings/WallAppearanceV1/M_Wall_concrete.M_Wall_concrete",
+      "file": "Content/Buildings/WallAppearanceV1/M_Wall_concrete.uasset",
+      "sha256": "79a39dd9c0088e26036adfb483f2b3adaeb255cdcd0654ea337d38148c68603a"
+    },
+    {
+      "role": "glass",
+      "path": "/Game/Buildings/WallAppearanceV1/M_Wall_glass.M_Wall_glass",
+      "file": "Content/Buildings/WallAppearanceV1/M_Wall_glass.uasset",
+      "sha256": "cb119029e9f8342f86deb5b9796bc788f50cef9aa5ca09d6c5adc5bd870d31b4"
+    }
+  ],
+  "textures": [
+    {
+      "path": "/Game/Buildings/Materials/T_brick_color.T_brick_color",
+      "file": "Content/Buildings/Materials/T_brick_color.uasset",
+      "sha256": "de3820df378836446de1debe4e708087012a5e1ac285a83910fede7ff0c14b1c",
+      "source": {
+        "path": "data/assets/buildings/brick_wall_001/color_4k.jpg",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brick_wall_001/brick_wall_001_diffuse_4k.jpg",
+        "sha256": "e74729d301e014cd0a499245a61648566675febecd22189c261e2a4d847cdbd5",
+        "md5": "f7af74a75eb4e90556345061f480dcc6",
+        "bytes": 6544897,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_brick_normal.T_brick_normal",
+      "file": "Content/Buildings/Materials/T_brick_normal.uasset",
+      "sha256": "8643069c0191b7717d41b7db5f8a4ca256fcf19737ae697817351d69ececf98c",
+      "source": {
+        "path": "data/assets/buildings/brick_wall_001/normal_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brick_wall_001/brick_wall_001_nor_dx_2k.png",
+        "sha256": "d9a8b93d3ec650eca785fbf752b084a3d1a0d37946672a0571cdea1647949f33",
+        "md5": "2a397ef55e89508c7f0798fb586915a3",
+        "bytes": 10161296,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_brick_roughness.T_brick_roughness",
+      "file": "Content/Buildings/Materials/T_brick_roughness.uasset",
+      "sha256": "16ed5ecb9ca3b0a9de1823ac8f9e71daa5ab1d86287693dd18bc8617de830eca",
+      "source": {
+        "path": "data/assets/buildings/brick_wall_001/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brick_wall_001/brick_wall_001_rough_2k.png",
+        "sha256": "4b0056816b438068e52c472ce8bf99fae37c167dadacd2883999c0d18c090e2a",
+        "md5": "10803ebad31c22520627ce5b6efb04bd",
+        "bytes": 1599157,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_plaster_color.T_plaster_color",
+      "file": "Content/Buildings/Materials/T_plaster_color.uasset",
+      "sha256": "b69c6112bce7d25930214b3e40bc5093cfe5a29e7eea5dc08cf6bf75f2ce6068",
+      "source": {
+        "path": "data/assets/buildings/painted_plaster_wall/color_4k.jpg",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/painted_plaster_wall/painted_plaster_wall_diff_4k.jpg",
+        "sha256": "0d175fb5bdcb8e8a1eedc87cd5ab41fbfd01de84ee7c4f8907017011181e3990",
+        "md5": "7db04e0e455152cf79e112f5852c973d",
+        "bytes": 12556766,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_plaster_normal.T_plaster_normal",
+      "file": "Content/Buildings/Materials/T_plaster_normal.uasset",
+      "sha256": "9aa0a4264fa5013c4992f12f936061ed7cc059770fb4143fbe37535b2e7f5436",
+      "source": {
+        "path": "data/assets/buildings/painted_plaster_wall/normal_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_nor_dx_2k.png",
+        "sha256": "148d654923ae5a5c4f9c248fabc74e06898578e583b5671d6ffb4ee159b897fd",
+        "md5": "8d007431481ffbff0e0d86684eb66e11",
+        "bytes": 22789119,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_plaster_roughness.T_plaster_roughness",
+      "file": "Content/Buildings/Materials/T_plaster_roughness.uasset",
+      "sha256": "596b3e14f3fbe3b9a9a599fbbb40bff0b884713d9dc7bcb66ac363855df8078d",
+      "source": {
+        "path": "data/assets/buildings/painted_plaster_wall/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_rough_2k.png",
+        "sha256": "e355a47f007bcf8b50c9e2f9edfc9f45d85501eefc63a822fd82c2dbc7ab34ea",
+        "md5": "ca7f611c7ccbc7604fab09c698a4d329",
+        "bytes": 6836443,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_timber_color.T_timber_color",
+      "file": "Content/Buildings/Materials/T_timber_color.uasset",
+      "sha256": "7e7f967792d1a03e33c227c391ffeb0fbf1df9f77ac06cfb2746d6d249e7e9ee",
+      "source": {
+        "path": "data/assets/buildings/brown_planks_07/color_4k.jpg",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brown_planks_07/brown_planks_07_diff_4k.jpg",
+        "sha256": "ba9c907fcb167c7da00a86eabffe8a82e3fab65fa11fd7de009b23144b08e89a",
+        "md5": "b6d226d4fe9fd79e8ba49539c3ce99a2",
+        "bytes": 6218928,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_timber_normal.T_timber_normal",
+      "file": "Content/Buildings/Materials/T_timber_normal.uasset",
+      "sha256": "9a2197382b578135698f914dbe5fb073dc6ff6fefbf06eb960eae33582c78647",
+      "source": {
+        "path": "data/assets/buildings/brown_planks_07/normal_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brown_planks_07/brown_planks_07_nor_dx_2k.png",
+        "sha256": "fc8581088321278e03f1e0b591d41c8f1badbd329da03e89dfb88390b781efac",
+        "md5": "e00fc95c3641fed6f9482974c602cb7d",
+        "bytes": 23085980,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_timber_roughness.T_timber_roughness",
+      "file": "Content/Buildings/Materials/T_timber_roughness.uasset",
+      "sha256": "c726ad364782e2fc411f162d769ad343bab945548c4c2eac13c270d3d08164c7",
+      "source": {
+        "path": "data/assets/buildings/brown_planks_07/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brown_planks_07/brown_planks_07_rough_2k.png",
+        "sha256": "c9caf6fecd8a1a5b79d3bbb7808604fc11aa5706d61ffe49985ac641ce848e15",
+        "md5": "fef5b25c4fd510e81ce01142e259b38e",
+        "bytes": 2148458,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_metal_color.T_metal_color",
+      "file": "Content/Buildings/Materials/T_metal_color.uasset",
+      "sha256": "54d9bee551e828d26bea73d8a33fa5e33ada50225277adcb7e94585eb57c7dfa",
+      "source": {
+        "path": "data/assets/buildings/factory_wall/color_4k.jpg",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/factory_wall/factory_wall_diff_4k.jpg",
+        "sha256": "134c28bfe07ff836f7f1756b56037f72762afcc2374c96636acdb7806cabefd3",
+        "md5": "d73641ac4a0499ec2b75e52782f2ea85",
+        "bytes": 4123366,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_metal_normal.T_metal_normal",
+      "file": "Content/Buildings/Materials/T_metal_normal.uasset",
+      "sha256": "ead0746878e35f339a10af2f274ac9295fcd269baf1974f4ce7fec94a24c3f98",
+      "source": {
+        "path": "data/assets/buildings/factory_wall/normal_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/factory_wall/factory_wall_nor_dx_2k.png",
+        "sha256": "dcf5fc6ae13bd4e0ee131099e5730ee37dae0d3cebc2e0ad273429258d4246a8",
+        "md5": "fc9e29f41e6521c77466c58b5c853279",
+        "bytes": 2455960,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Buildings/Materials/T_metal_roughness.T_metal_roughness",
+      "file": "Content/Buildings/Materials/T_metal_roughness.uasset",
+      "sha256": "830ce564ee7cd33ba1f59e77a6079c8dcd3c91c98d0d77f58e0146e8728fdcaa",
+      "source": {
+        "path": "data/assets/buildings/factory_wall/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/factory_wall/factory_wall_rough_2k.png",
+        "sha256": "f94cb398b0f4eee7f28e8a7a4e663b84a32f099631b925411158d85dd33a1537",
+        "md5": "69a7002a44d869d4371eae909e3ee579",
+        "bytes": 1400805,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_concrete_color.T_concrete_color",
+      "file": "Content/Materials/Surfaces/T_concrete_color.uasset",
+      "sha256": "e9430ca4ba0c653db7df8006283d38e3bc37fd9654d87dc9db756e818ba7c343",
+      "source": {
+        "path": "data/assets/surfaces/concrete_floor_01/color_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_diff_4k.png",
+        "sha256": "1adcfd039cf1fd50ffc42ad4efb2b27824f65075885e00f7ae23bd7fcc71d8de",
+        "md5": "a285b53b442a93d30eadee020fbf9622",
+        "bytes": 34393129,
+        "resolution": "4k",
+        "color_space": "sRGB",
+        "normal_convention": null
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_concrete_normal.T_concrete_normal",
+      "file": "Content/Materials/Surfaces/T_concrete_normal.uasset",
+      "sha256": "b1dd35fcd6a3425c3c46d4a8f691e69fda7658eb54425ed85f8c6a88938c2133",
+      "source": {
+        "path": "data/assets/surfaces/concrete_floor_01/normal_4k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_nor_dx_4k.png",
+        "sha256": "cdcef8ea23b7be377fef9bd68866f5c30af05ab09412f5a1b95e28ae1d5e4849",
+        "md5": "dc0d87c0a6f28accb513173e1c40330e",
+        "bytes": 25136467,
+        "resolution": "4k",
+        "color_space": "linear",
+        "normal_convention": "DirectX"
+      }
+    },
+    {
+      "path": "/Game/Materials/Surfaces/T_concrete_roughness.T_concrete_roughness",
+      "file": "Content/Materials/Surfaces/T_concrete_roughness.uasset",
+      "sha256": "de0a0299c0f6d1318035d59ab8b28bd717ad947d565bde1469d179d3b00beaed",
+      "source": {
+        "path": "data/assets/surfaces/concrete_floor_01/roughness_2k.png",
+        "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_floor_01/concrete_floor_01_rough_2k.png",
+        "sha256": "d35f79fe2c67256e6a91b4cf5fb427940aabfd9d93eaa3f256d0071dbaf668f2",
+        "md5": "0d7e48820aaa1e67e2cb5aa624c68207",
+        "bytes": 7738879,
+        "resolution": "2k",
+        "color_space": "linear",
+        "normal_convention": null
+      }
+    }
+  ],
+  "reused_asset_provenance": {
+    "data/assets/buildings/provenance.json": {
+      "sha256": "dd53cfb2f24930a7b99a462160a4613bac3c6ba28d4af6acfc4bf4d69ac18b03",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "materials": {
+        "brick": {
+          "asset": "brick_wall_001",
+          "source": "https://polyhaven.com/a/brick_wall_001",
+          "dimensions_m": [
+            3.0,
+            3.0
+          ],
+          "authors": {
+            "Rob Tuytel": "Processing",
+            "Dimitrios Savva": "Photography"
+          },
+          "files": {
+            "color": {
+              "path": "data/assets/buildings/brick_wall_001/color_4k.jpg",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brick_wall_001/brick_wall_001_diffuse_4k.jpg",
+              "sha256": "e74729d301e014cd0a499245a61648566675febecd22189c261e2a4d847cdbd5",
+              "md5": "f7af74a75eb4e90556345061f480dcc6",
+              "bytes": 6544897,
+              "resolution": "4k",
+              "color_space": "sRGB",
+              "normal_convention": null
+            },
+            "normal": {
+              "path": "data/assets/buildings/brick_wall_001/normal_2k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brick_wall_001/brick_wall_001_nor_dx_2k.png",
+              "sha256": "d9a8b93d3ec650eca785fbf752b084a3d1a0d37946672a0571cdea1647949f33",
+              "md5": "2a397ef55e89508c7f0798fb586915a3",
+              "bytes": 10161296,
+              "resolution": "2k",
+              "color_space": "linear",
+              "normal_convention": "DirectX"
+            },
+            "roughness": {
+              "path": "data/assets/buildings/brick_wall_001/roughness_2k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brick_wall_001/brick_wall_001_rough_2k.png",
+              "sha256": "4b0056816b438068e52c472ce8bf99fae37c167dadacd2883999c0d18c090e2a",
+              "md5": "10803ebad31c22520627ce5b6efb04bd",
+              "bytes": 1599157,
+              "resolution": "2k",
+              "color_space": "linear",
+              "normal_convention": null
+            }
+          }
+        },
+        "plaster": {
+          "asset": "painted_plaster_wall",
+          "source": "https://polyhaven.com/a/painted_plaster_wall",
+          "dimensions_m": [
+            2.0,
+            2.0
+          ],
+          "authors": {
+            "Amal Kumar": "All"
+          },
+          "files": {
+            "color": {
+              "path": "data/assets/buildings/painted_plaster_wall/color_4k.jpg",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/painted_plaster_wall/painted_plaster_wall_diff_4k.jpg",
+              "sha256": "0d175fb5bdcb8e8a1eedc87cd5ab41fbfd01de84ee7c4f8907017011181e3990",
+              "md5": "7db04e0e455152cf79e112f5852c973d",
+              "bytes": 12556766,
+              "resolution": "4k",
+              "color_space": "sRGB",
+              "normal_convention": null
+            },
+            "normal": {
+              "path": "data/assets/buildings/painted_plaster_wall/normal_2k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_nor_dx_2k.png",
+              "sha256": "148d654923ae5a5c4f9c248fabc74e06898578e583b5671d6ffb4ee159b897fd",
+              "md5": "8d007431481ffbff0e0d86684eb66e11",
+              "bytes": 22789119,
+              "resolution": "2k",
+              "color_space": "linear",
+              "normal_convention": "DirectX"
+            },
+            "roughness": {
+              "path": "data/assets/buildings/painted_plaster_wall/roughness_2k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_rough_2k.png",
+              "sha256": "e355a47f007bcf8b50c9e2f9edfc9f45d85501eefc63a822fd82c2dbc7ab34ea",
+              "md5": "ca7f611c7ccbc7604fab09c698a4d329",
+              "bytes": 6836443,
+              "resolution": "2k",
+              "color_space": "linear",
+              "normal_convention": null
+            }
+          }
+        },
+        "timber": {
+          "asset": "brown_planks_07",
+          "source": "https://polyhaven.com/a/brown_planks_07",
+          "dimensions_m": [
+            1.0,
+            1.0
+          ],
+          "authors": {
+            "Rob Tuytel": "All"
+          },
+          "files": {
+            "color": {
+              "path": "data/assets/buildings/brown_planks_07/color_4k.jpg",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brown_planks_07/brown_planks_07_diff_4k.jpg",
+              "sha256": "ba9c907fcb167c7da00a86eabffe8a82e3fab65fa11fd7de009b23144b08e89a",
+              "md5": "b6d226d4fe9fd79e8ba49539c3ce99a2",
+              "bytes": 6218928,
+              "resolution": "4k",
+              "color_space": "sRGB",
+              "normal_convention": null
+            },
+            "normal": {
+              "path": "data/assets/buildings/brown_planks_07/normal_2k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brown_planks_07/brown_planks_07_nor_dx_2k.png",
+              "sha256": "fc8581088321278e03f1e0b591d41c8f1badbd329da03e89dfb88390b781efac",
+              "md5": "e00fc95c3641fed6f9482974c602cb7d",
+              "bytes": 23085980,
+              "resolution": "2k",
+              "color_space": "linear",
+              "normal_convention": "DirectX"
+            },
+            "roughness": {
+              "path": "data/assets/buildings/brown_planks_07/roughness_2k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brown_planks_07/brown_planks_07_rough_2k.png",
+              "sha256": "c9caf6fecd8a1a5b79d3bbb7808604fc11aa5706d61ffe49985ac641ce848e15",
+              "md5": "fef5b25c4fd510e81ce01142e259b38e",
+              "bytes": 2148458,
+              "resolution": "2k",
+              "color_space": "linear",
+              "normal_convention": null
+            }
+          }
+        },
+        "metal": {
+          "asset": "factory_wall",
+          "source": "https://polyhaven.com/a/factory_wall",
+          "dimensions_m": [
+            3.0,
+            3.0
+          ],
+          "authors": {
+            "Rob Tuytel": "All"
+          },
+          "files": {
+            "color": {
+              "path": "data/assets/buildings/factory_wall/color_4k.jpg",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/factory_wall/factory_wall_diff_4k.jpg",
+              "sha256": "134c28bfe07ff836f7f1756b56037f72762afcc2374c96636acdb7806cabefd3",
+              "md5": "d73641ac4a0499ec2b75e52782f2ea85",
+              "bytes": 4123366,
+              "resolution": "4k",
+              "color_space": "sRGB",
+              "normal_convention": null
+            },
+            "normal": {
+              "path": "data/assets/buildings/factory_wall/normal_2k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/factory_wall/factory_wall_nor_dx_2k.png",
+              "sha256": "dcf5fc6ae13bd4e0ee131099e5730ee37dae0d3cebc2e0ad273429258d4246a8",
+              "md5": "fc9e29f41e6521c77466c58b5c853279",
+              "bytes": 2455960,
+              "resolution": "2k",
+              "color_space": "linear",
+              "normal_convention": "DirectX"
+            },
+            "roughness": {
+              "path": "data/assets/buildings/factory_wall/roughness_2k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/factory_wall/factory_wall_rough_2k.png",
+              "sha256": "f94cb398b0f4eee7f28e8a7a4e663b84a32f099631b925411158d85dd33a1537",
+              "md5": "69a7002a44d869d4371eae909e3ee579",
+              "bytes": 1400805,
+              "resolution": "2k",
+              "color_space": "linear",
+              "normal_convention": null
+            }
+          }
+        }
+      }
+    },
+    "data/assets/surfaces/provenance.json": {
+      "sha256": "a162dfa78b3dca8e1ed224cd4c21fa7e6982cd4888a2e4c58f93afd76fea629a",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "materials": {
+        "concrete": {
+          "asset": "concrete_floor_01",
+          "source": "https://polyhaven.com/a/concrete_floor_01",
+          "dimensions_m": [
+            2.0,
+            2.0
+          ],
+          "authors": {
+            "Rob Tuytel": "All"
+          },
+          "files": {
+            "color": {
+              "path": "data/assets/surfaces/concrete_floor_01/color_4k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_diff_4k.png",
+              "sha256": "1adcfd039cf1fd50ffc42ad4efb2b27824f65075885e00f7ae23bd7fcc71d8de",
+              "md5": "a285b53b442a93d30eadee020fbf9622",
+              "bytes": 34393129,
+              "resolution": "4k",
+              "color_space": "sRGB",
+              "normal_convention": null
+            },
+            "normal": {
+              "path": "data/assets/surfaces/concrete_floor_01/normal_4k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/concrete_floor_01/concrete_floor_01_nor_dx_4k.png",
+              "sha256": "cdcef8ea23b7be377fef9bd68866f5c30af05ab09412f5a1b95e28ae1d5e4849",
+              "md5": "dc0d87c0a6f28accb513173e1c40330e",
+              "bytes": 25136467,
+              "resolution": "4k",
+              "color_space": "linear",
+              "normal_convention": "DirectX"
+            },
+            "roughness": {
+              "path": "data/assets/surfaces/concrete_floor_01/roughness_2k.png",
+              "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_floor_01/concrete_floor_01_rough_2k.png",
+              "sha256": "d35f79fe2c67256e6a91b4cf5fb427940aabfd9d93eaa3f256d0071dbaf668f2",
+              "md5": "0d7e48820aaa1e67e2cb5aa624c68207",
+              "bytes": 7738879,
+              "resolution": "2k",
+              "color_space": "linear",
+              "normal_convention": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "stats_sha256": "e0ddd9d37283cdfb9ff7b016ca321b43c5048fdc78abb9051668f869ea9a031c",
+  "source_sha256": {
+    "tmp/building_wall_appearance_v1/author_wall_materials.py": "43d4976eb577abeb877d5a3c694f1adf01fc737cae9ede6d5e0e402d99b7232b",
+    "tmp/building_wall_appearance_v1/wall_shader.py": "a330389d3aed9ae655f512df81e01bbc2792efa3ec29c9439079c0c0c7d47674",
+    "tmp/building_wall_appearance_v1/wall_texture_stats.json": "e0ddd9d37283cdfb9ff7b016ca321b43c5048fdc78abb9051668f869ea9a031c",
+    "tools/surface_materials.py": "30cccb889636422e6ecd45850515e8856826194fa0ead7910855964917a08e33"
+  },
+  "scope": "Saved six-role material graphs/packages/textures accepted. ContextUV1 grid and UV0 metre textures wired separately. Native role/parameter/vertex readback and actual images remain pending.",
+  "audit_source_sha256": {
+    "tmp/building_wall_appearance_v1/audit_wall_materials.py": "2a5408d9e537d1624faf7abd089e8875f08d12589fa3476f9b3f87ffe8bf66a9",
+    "tmp/building_wall_appearance_v1/wall_shader.py": "a330389d3aed9ae655f512df81e01bbc2792efa3ec29c9439079c0c0c7d47674"
+  }
+}

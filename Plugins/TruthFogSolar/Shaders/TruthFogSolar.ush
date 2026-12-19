@@ -1,0 +1,60 @@
+// Original TruthTracks implementation, MIT. See the adjacent LICENSE.
+// Explicit arguments only: this file does not bind or modify engine uniforms.
+#ifndef TRUTHTRACKS_FOG_SOLAR_INCIDENT_V1
+#define TRUTHTRACKS_FOG_SOLAR_INCIDENT_V1
+
+// Density and falloff are the actual renderer fields, in centimetre units:
+//   d(z) = ReferenceDensityPerCm * 2^[-HeightFalloffLog2PerCm*(z-referenceZ)].
+// For TruthTracks' matched analytic/volumetric extinction convention,
+// beta(z) = ln(2)^2 * d(z), and the e-folding height is
+// 1/[ln(2)*HeightFalloffLog2PerCm]. Thus the upward infinite-ray column is
+// tau = ln(2)*d(z)/(HeightFalloffLog2PerCm*ToLightZ).
+// The caller guarantees finite fields and the matched scale 2*ln(2)^2.
+// No start/cutoff/view-distance parameter truncates this incident-light path.
+float TruthFogSolarLayerTransmittance(
+    float ReceiverWorldZCm, float ToLightZ,
+    float ReferenceDensityPerCm, float HeightFalloffLog2PerCm,
+    float ReferenceHeightCm)
+{
+    // An absent layer stays transparent, including at/below the horizon.
+    if (ReferenceDensityPerCm <= 0.0f)
+        return 1.0f;
+
+    // A non-decaying positive infinite layer has infinite optical depth.
+    // A horizontal/downward ray through this plane-parallel infinite layer
+    // also has infinite optical depth. Earth curvature/terrain occultation
+    // are not represented; this approximation is explicit near the horizon.
+    if (HeightFalloffLog2PerCm <= 0.0f || ToLightZ <= 0.0f)
+        return 0.0f;
+
+    const float Ln2 = 0.69314718055994530942f;
+    // Evaluate in log space, so high density, very small elevation and receivers
+    // far below a reference layer cannot overflow exp2(density) before exp(-tau).
+    const float LogTau = log(Ln2) + log(ReferenceDensityPerCm)
+        - log(HeightFalloffLog2PerCm) - log(ToLightZ)
+        - Ln2 * HeightFalloffLog2PerCm * (ReceiverWorldZCm - ReferenceHeightCm);
+
+    // exp(-104) is below the smallest representable positive float32 value.
+    // This is a representation limit, not a weather/density/intensity clamp.
+    if (LogTau >= 4.6443908991413727f)
+        return 0.0f;
+
+    return exp(-exp(LogTau));
+}
+
+float TruthFogSolarIncidentTransmittance(
+    float ReceiverWorldZCm, float ToLightZ,
+    float ReferenceDensity0PerCm, float HeightFalloff0Log2PerCm,
+    float ReferenceHeight0Cm,
+    float ReferenceDensity1PerCm, float HeightFalloff1Log2PerCm,
+    float ReferenceHeight1Cm)
+{
+    // Independent extinction optical depths add; their transmissions multiply.
+    // Apply this factor only to direct incident light. Do not multiply ambient
+    // sky, reflected radiance, emissive light or already integrated view fog.
+    return TruthFogSolarLayerTransmittance(ReceiverWorldZCm, ToLightZ,
+        ReferenceDensity0PerCm, HeightFalloff0Log2PerCm, ReferenceHeight0Cm)
+        * TruthFogSolarLayerTransmittance(ReceiverWorldZCm, ToLightZ,
+        ReferenceDensity1PerCm, HeightFalloff1Log2PerCm, ReferenceHeight1Cm);
+}
+#endif

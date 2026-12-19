@@ -1,0 +1,191 @@
+{
+  "passed": true,
+  "id": "F22",
+  "title": "F-22 Raptor",
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/224f5a8be6bfe9517bb3/source.blend",
+    "sha256": "224f5a8be6bfe9517bb337d4b27ac0653c115d07cb9f4078d3358ddb805fda6c",
+    "bytes": 366991920,
+    "archive_entry": "F-22 Raptor.blend"
+  },
+  "review_source": {
+    "file": "Saved/AssetReview/modern_source_review/224f5a8be6bfe9517bb3/anatomy.blend",
+    "sha256": "b12a2de1d231a24d982b2cda47f014fe12e5fba8e6a69227aa4558aec70514f6"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/modern_fixed_wing/F22/flight.blend",
+    "sha256": "63e805cdfaf80510a2df44f46926965f01db7e317ee42e9fe5b04f12674fe16d"
+  },
+  "objects": [
+    "Glass",
+    "Glass.001",
+    "Plane",
+    "Plane.001",
+    "Plane.002",
+    "Plane.003",
+    "Plane.004",
+    "Plane.005",
+    "Plane.006",
+    "Wing moving part",
+    "Wing moving part.001",
+    "Wing moving part.002",
+    "Wing moving part.003",
+    "Wing moving part.004",
+    "Wing moving part.005",
+    "Wing moving part.006",
+    "Wing moving part.007",
+    "Wing moving part.008",
+    "Wing moving part.009"
+  ],
+  "omitted_objects": [
+    "HDRi_Maker_Dome"
+  ],
+  "materials": {
+    "Brushed  Dark Metal": {
+      "base_color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "roughness": 0.5,
+      "metallic": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Brushed  Dark Metal.001": {
+      "base_color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "roughness": 0.5,
+      "metallic": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.003": {
+      "base_color": [
+        0.09,
+        0.13,
+        0.16
+      ],
+      "roughness": 0.08,
+      "metallic": 0.0,
+      "opacity": 0.38,
+      "alpha_mode": "blend"
+    },
+    "Material.005": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.006": {
+      "base_color": [
+        0.7,
+        0.72,
+        0.74
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Material.008": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "roughness": 0.45,
+      "metallic": 0.1,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Metal scratched": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/original_paint.png",
+        "sha256": "0c2b1f26f54ddb6b6ab1557183c43cedcb161690d3382998e8cfea9401dfb671"
+      },
+      "base_color_encoding": "srgb",
+      "roughness_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/original_roughness.png",
+        "sha256": "0c10744ce564c8c73a5d742cdc580d427c0ff526e1d49c1f6d923be2a7d43754"
+      },
+      "roughness_channel": "r",
+      "uv_layer": "UVMap",
+      "normal_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/canonical_CC0_Metal040_NormalDX.jpg",
+        "sha256": "cfd96687155b65835fdea8b389c207356eb98ac0a89524558c82dfa1d88808f9"
+      },
+      "normal_convention": "directx",
+      "normal_strength": 0.18
+    },
+    "Metal scratched.002": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "roughness": 0.62,
+      "metallic": 0.06,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/original_paint.png",
+        "sha256": "0c2b1f26f54ddb6b6ab1557183c43cedcb161690d3382998e8cfea9401dfb671"
+      },
+      "base_color_encoding": "srgb",
+      "roughness_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/original_roughness.png",
+        "sha256": "0c10744ce564c8c73a5d742cdc580d427c0ff526e1d49c1f6d923be2a7d43754"
+      },
+      "roughness_channel": "r",
+      "uv_layer": "automap",
+      "normal_texture": {
+        "file": "Saved/AssetReview/modern_fixed_wing/F22/canonical_CC0_Metal040_NormalDX.jpg",
+        "sha256": "cfd96687155b65835fdea8b389c207356eb98ac0a89524558c82dfa1d88808f9"
+      },
+      "normal_convention": "directx",
+      "normal_strength": 0.18
+    }
+  },
+  "rotors": [],
+  "rotor_authoring": [],
+  "source_forward_factor": 1.0309993116058536,
+  "original_material_notice": {
+    "file": "Saved/AssetReview/modern_fixed_wing/F22/ORIGINAL_PAINT_NOTICE.txt",
+    "sha256": "9dd1926295b8592d68cb1c977a9af535f02916c3edee6973d0c9522d3e98c9a0"
+  },
+  "retained_images": [
+    {
+      "name": "original_paint.png",
+      "file": "Saved/AssetReview/modern_fixed_wing/F22/original_paint.png"
+    }
+  ],
+  "publisher_shader_groups_removed": true,
+  "target_span_m": 13.563600000000001,
+  "target_length_m": 18.923000000000002,
+  "reference_height_verified": false,
+  "unassigned_materials_filled": [],
+  "changes": [
+    "Source originals unchanged; small source-forward proportion fit before uniform span/SI normalization.",
+    "Original unbranded coating replaces all publisher images/shaders. Canonical CC0 normal used for F22; source studio/HDRI omitted."
+  ],
+  "source_files_modified": false,
+  "scope": "Explicit original paint and static flight configuration, not aerodynamic calibration or runtime acceptance."
+}

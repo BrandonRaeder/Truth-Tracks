@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "models": [
+    "BlendSwap_CaudronG3",
+    "BlendSwap_FokkerTV",
+    "BlendSwap_Draco",
+    "BlendSwap_Saratoga",
+    "BlendSwap_Do26",
+    "BlendSwap_MirageIIING",
+    "BlendSwap_F11Tiger",
+    "BlendSwap_MewGull",
+    "BlendSwap_P1101",
+    "BlendSwap_T50",
+    "BlendSwap_X19",
+    "BlendSwap_Adversary_fuselage",
+    "BlendSwap_Adversary_TU14_Bison",
+    "BlendSwap_Adversary_yak_50",
+    "BlendSwap_Adversary_j7g",
+    "BlendSwap_Pe8",
+    "BlendSwap_Campini",
+    "BlendSwap_Hornet"
+  ],
+  "reviewed_frames": [
+    0,
+    3
+  ],
+  "reviewed_views": [
+    "prepared exterior",
+    "prepared underside",
+    "native front quarter"
+  ],
+  "evidence": [
+    "Saved/Diagnostics/distance_aircraft/exterior_contact.png",
+    "Saved/Diagnostics/distance_aircraft/underside_contact.png",
+    "Saved/Diagnostics/distance_aircraft/native_frame_0_contact.png",
+    "Saved/Diagnostics/distance_aircraft/native_frame_3_contact.png"
+  ],
+  "observations": [
+    "All36 actual native first/final frames inspected together, following all36 prepared exterior/underside previews. Recognizable silhouettes, coherent surfaces and attached components accepted for distant use.",
+    "Four X19 propellers replay in the approximate fixed cruise nacelle pose. Hornet has separate free-spinning main/pusher visuals in forward flight. Five bounded flight cases passed for each of18 models.",
+    "All72 actual1280x720RGB frames and4608 shutter samples passed independent camera,pose,articulation,attachment,image and track validation. All617 shared regression tests passed once.",
+    "Generic class labels retain ambiguous source identities; no invented exact variant or manufacturer scale certification. MirageIIING retains its raised source canopy as a static distant-use configuration detail.",
+    "Repetitive buildings, coarse terrain/imagery transitions and simple water remain visible. These are aircraft integration captures, not scenery photorealism acceptance."
+  ],
+  "limitations": [
+    "Distant-view family/class approximations: uniform metre-scale normalization, intact surfaces, separate important rotors and bounded plausible free flight.",
+    "Mass, area, power/thrust, RPM, inertia, controls and envelopes are unmeasured scenario priors. No named-type handling, takeoff, landing, combat, stall/spin, water contact or supersonic acceptance.",
+    "Exact variants, close-up seams, historical liveries and manufacturer height/ground pose are outside this pass under the user instruction to wrap up aircraft.",
+    "Historic prototypes remain explicitly experimental and are not evidence of real historical flights. Autogyro has forward flight only; X19 has a fixed approximate cruise pose, no VTOL/transition claim.",
+    "Only selected independently granted CC0/CC-BY geometry/scalar finishes are admitted. Source scripts, FDM, publisher bitmaps and instrument/font meshes remain omitted."
+  ]
+}

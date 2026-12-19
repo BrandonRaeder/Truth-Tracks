@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "asset": "Hughes H4 Hercules",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/source.zip",
+    "sha256": "e4a7f2b8e5316df59e60e2542dd5d32a49b3c7e741b2e907b728758b02a59683",
+    "bytes": 6109815
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/extracted/H4-Hercules/h4-hercules.blend",
+    "bytes": 17504156,
+    "archive_entry": "H4-Hercules/h4-hercules.blend",
+    "sha256": "b5fccd0fb9764faa0fb25c044b63d2fa6e2d30480fbc3d497798e263f2c536cf"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/68388",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "1ff2bf83224a6b211459c897587544f0799ba1586e87a94b5262a8011ffad1db"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/extracted/H4-Hercules/Read-Me.txt",
+      "sha256": "d42dc7e494dda8f10fb9baa8d919867f602811e30beb4899273ebca7f54add61"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected main exterior image visibly identifies BARANGER Emmanuel 2009/2010, consistent with Helijah / Emmanuel BARANGER archive grant and Read-Me. Other source images and detailed instruments excluded."
+  ],
+  "selected_objects": [
+    "aileron-D",
+    "aileron-G",
+    "ailes",
+    "bol",
+    "bol.001",
+    "bol.002",
+    "bol.003",
+    "bol.004",
+    "bol.005",
+    "bol.006",
+    "bol.007",
+    "carter",
+    "carter.001",
+    "carter.002",
+    "carter.003",
+    "carter.004",
+    "carter.005",
+    "carter.006",
+    "carter.007",
+    "creux",
+    "creux.001",
+    "creux.002",
+    "creux.003",
+    "creux.004",
+    "creux.005",
+    "creux.006",
+    "creux.007",
+    "derive",
+    "dessous",
+    "dessousflotteurs",
+    "direction",
+    "flap-D",
+    "flap-G",
+    "flotteurs",
+    "fuselage",
+    "helice",
+    "helice.001",
+    "helice.002",
+    "helice.003",
+    "helice.004",
+    "helice.005",
+    "helice.006",
+    "helice.007",
+    "hublot-A-D",
+    "hublot-A-G",
+    "lampe-D",
+    "lampe-G",
+    "porte-A-D",
+    "porte-A-G",
+    "prise-air",
+    "prise-air.001",
+    "prise-air.002",
+    "prise-air.003",
+    "prise-air.004",
+    "prise-air.005",
+    "prise-air.006",
+    "prise-air.007",
+    "profondeur",
+    "trappe-air",
+    "trappe-air.001",
+    "trappe-air.002",
+    "trappe-air.003",
+    "trappe-air.004",
+    "trappe-air.005",
+    "trappe-air.006",
+    "trappe-air.007",
+    "trous",
+    "vitres",
+    "wasp",
+    "wasp.001",
+    "wasp.002",
+    "wasp.003",
+    "wasp.004",
+    "wasp.005",
+    "wasp.006",
+    "wasp.007"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/legacy_migration_b5fccd0fb9764faa0fb2/Textures/c8e5cffd552f08116aac.png",
+      "sha256": "c8e5cffd552f08116aace57c8b733872720ece5cb55e85b6af5b40f56913da2c"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/legacy_migration_b5fccd0fb9764faa0fb2/Textures/55783fa773bb9e2a41a1.png",
+      "sha256": "55783fa773bb9e2a41a119928048450a08a3df155f36dc669e0e8a107119b1eb",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2009/2010"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/e4a7f2b8e5316df59e60/legacy_migration_b5fccd0fb9764faa0fb2/Textures/677c434a1680e7b2a6c6.png",
+      "sha256": "677c434a1680e7b2a6c6c6201241a98c23c4bc626da0451c7cabeb3ac06a25a6",
+      "reason": "Original scalar PBR replaces this source image; review: BARANGER Emmanuel 2009/2010"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

@@ -1,0 +1,773 @@
+{
+  "models": {
+    "CommercialTanker": {
+      "display_name": "Generic crude/product tanker (228 m)",
+      "vessel_type": "tanker",
+      "fleet_role": "large_ship",
+      "service_speed_kn": 14.5,
+      "length_m": 228.0,
+      "beam_m": 32.2,
+      "draft_m": 12.2,
+      "freeboard_m": 6.8,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "hydrodynamic_proxy": {
+        "block_coefficient": 0.82,
+        "freeboard_m": 6.8,
+        "longitudinal_panels": 128,
+        "vertical_panels": 16,
+        "cg_z_over_draft": -0.1,
+        "triangulated_displacement_m3": 73184.86711113404
+      },
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/commercial_fleet_v1/CommercialTanker.fbx",
+          "sha256": "0d4377adb5a00137d8405915a29a17c02e68e1baf8ce59763551504003469011",
+          "bytes": 302140,
+          "polygons": 14648,
+          "bounds_m": [
+            [
+              -114.0,
+              -16.100000381469727,
+              -12.199999809265137
+            ],
+            [
+              114.0,
+              16.100000381469727,
+              31.584999084472656
+            ]
+          ],
+          "material_slots": [
+            "HullRed",
+            "Antifouling",
+            "DeckGreen",
+            "WhitePaint",
+            "Steel",
+            "Glass",
+            "Black",
+            "SafetyOrange",
+            "GreenLamp",
+            "RedLamp"
+          ]
+        }
+      },
+      "height_m": 43.78499889373779
+    },
+    "CommercialContainerShip": {
+      "display_name": "Generic container ship (260 m)",
+      "vessel_type": "container_ship",
+      "fleet_role": "large_ship",
+      "service_speed_kn": 20.0,
+      "containers_40ft": 799,
+      "length_m": 260.0,
+      "beam_m": 32.2,
+      "draft_m": 11.5,
+      "freeboard_m": 9.5,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "hydrodynamic_proxy": {
+        "block_coefficient": 0.65,
+        "freeboard_m": 9.5,
+        "longitudinal_panels": 128,
+        "vertical_panels": 16,
+        "cg_z_over_draft": 0.1,
+        "triangulated_displacement_m3": 62476.89340240714
+      },
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/commercial_fleet_v1/CommercialContainerShip.fbx",
+          "sha256": "3f35a8b7e8abdd2f8872f71e038d4e62ce5492f1e1e01a15035398b2c1482602",
+          "bytes": 481500,
+          "polygons": 24807,
+          "bounds_m": [
+            [
+              -130.0,
+              -16.100000381469727,
+              -11.5
+            ],
+            [
+              130.0,
+              16.100000381469727,
+              37.89500045776367
+            ]
+          ],
+          "material_slots": [
+            "HullNavy",
+            "Antifouling",
+            "DeckRed",
+            "WhitePaint",
+            "ContainerMaroon",
+            "Steel",
+            "ContainerGreen",
+            "ContainerRed",
+            "ContainerGrey",
+            "ContainerBlue",
+            "ContainerOrange",
+            "ContainerWhite",
+            "ContainerCream",
+            "CreamPaint",
+            "Glass",
+            "Black",
+            "SafetyOrange",
+            "GreenLamp",
+            "RedLamp"
+          ]
+        }
+      },
+      "height_m": 49.39500045776367
+    },
+    "CommercialBulkCarrier": {
+      "display_name": "Generic bulk carrier (190 m)",
+      "vessel_type": "bulk_carrier",
+      "fleet_role": "large_ship",
+      "service_speed_kn": 14.0,
+      "length_m": 190.0,
+      "beam_m": 32.2,
+      "draft_m": 11.0,
+      "freeboard_m": 6.5,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "hydrodynamic_proxy": {
+        "block_coefficient": 0.83,
+        "freeboard_m": 6.5,
+        "longitudinal_panels": 128,
+        "vertical_panels": 16,
+        "cg_z_over_draft": 0.0,
+        "triangulated_displacement_m3": 55646.70156916886
+      },
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/commercial_fleet_v1/CommercialBulkCarrier.fbx",
+          "sha256": "25de34336c141df2d5d17d8be1b5b1bef0b4a367dd356472d9e0cc66e9034dd4",
+          "bytes": 285052,
+          "polygons": 14245,
+          "bounds_m": [
+            [
+              -95.0,
+              -16.100000381469727,
+              -11.0
+            ],
+            [
+              95.0,
+              16.100000381469727,
+              30.584999084472656
+            ]
+          ],
+          "material_slots": [
+            "HullBlack",
+            "Antifouling",
+            "DeckRed",
+            "WhitePaint",
+            "CraneYellow",
+            "Steel",
+            "Glass",
+            "Black",
+            "SafetyOrange",
+            "GreenLamp",
+            "RedLamp"
+          ]
+        }
+      },
+      "height_m": 41.584999084472656
+    },
+    "CommercialTug": {
+      "display_name": "Generic harbour tug (30 m)",
+      "vessel_type": "tug",
+      "fleet_role": "boat",
+      "service_speed_kn": 12.0,
+      "length_m": 30.0,
+      "beam_m": 11.0,
+      "draft_m": 4.5,
+      "freeboard_m": 2.0,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "hydrodynamic_proxy": {
+        "block_coefficient": 0.5,
+        "freeboard_m": 2.0,
+        "longitudinal_panels": 64,
+        "vertical_panels": 8,
+        "cg_z_over_draft": -0.1,
+        "triangulated_displacement_m3": 739.4708054326644
+      },
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/commercial_fleet_v1/CommercialTug.fbx",
+          "sha256": "c677e888df413a70a24431c2d3ac8084ae676dd5ace824537312994071cd3935",
+          "bytes": 125900,
+          "polygons": 4114,
+          "bounds_m": [
+            [
+              -15.0,
+              -5.5,
+              -4.5
+            ],
+            [
+              15.0,
+              5.5,
+              12.649999618530273
+            ]
+          ],
+          "material_slots": [
+            "HullBlack",
+            "Antifouling",
+            "DeckRed",
+            "Rubber",
+            "HullOrange",
+            "Glass",
+            "WhitePaint",
+            "Black",
+            "Steel",
+            "GreenLamp",
+            "RedLamp",
+            "SafetyOrange"
+          ]
+        }
+      },
+      "height_m": 17.149999618530273
+    },
+    "CommercialCoaster": {
+      "display_name": "Generic coaster / short-sea general cargo (90 m)",
+      "vessel_type": "coaster",
+      "fleet_role": "large_ship",
+      "service_speed_kn": 11.5,
+      "length_m": 90.0,
+      "beam_m": 14.0,
+      "draft_m": 5.5,
+      "freeboard_m": 2.5,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "hydrodynamic_proxy": {
+        "block_coefficient": 0.75,
+        "freeboard_m": 2.5,
+        "longitudinal_panels": 128,
+        "vertical_panels": 16,
+        "cg_z_over_draft": -0.1,
+        "triangulated_displacement_m3": 5184.668244018708
+      },
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/commercial_fleet_v1/CommercialCoaster.fbx",
+          "sha256": "0948c706da9ed206adc70416f1eff0c88f8f419525baa82f053dc47395794e45",
+          "bytes": 221324,
+          "polygons": 10927,
+          "bounds_m": [
+            [
+              -45.0,
+              -7.0,
+              -5.5
+            ],
+            [
+              45.0,
+              7.0,
+              15.21500015258789
+            ]
+          ],
+          "material_slots": [
+            "HullGreen",
+            "Antifouling",
+            "DeckRed",
+            "HullGrey",
+            "WhitePaint",
+            "Glass",
+            "Black",
+            "GreenLamp",
+            "RedLamp",
+            "CraneYellow",
+            "Steel"
+          ]
+        }
+      },
+      "height_m": 20.71500015258789
+    },
+    "CommercialBarge": {
+      "display_name": "Generic flat-deck cargo barge (76 m)",
+      "vessel_type": "barge",
+      "fleet_role": "large_ship",
+      "service_speed_kn": 7.0,
+      "propulsion": "towed or pushed (no own propulsion modelled)",
+      "length_m": 76.0,
+      "beam_m": 16.5,
+      "draft_m": 3.0,
+      "freeboard_m": 1.5,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "hydrodynamic_proxy": {
+        "block_coefficient": 0.85,
+        "freeboard_m": 1.5,
+        "longitudinal_panels": 128,
+        "vertical_panels": 16,
+        "cg_z_over_draft": 0.1,
+        "triangulated_displacement_m3": 3183.9306165788644
+      },
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/commercial_fleet_v1/CommercialBarge.fbx",
+          "sha256": "e75b93e69dbef6cfd65f9f6682b5eada2e8f7641df5d74446fc706936ae9256e",
+          "bytes": 164268,
+          "polygons": 9754,
+          "bounds_m": [
+            [
+              -38.0,
+              -8.25,
+              -3.0
+            ],
+            [
+              38.0,
+              8.25,
+              2.124000072479248
+            ]
+          ],
+          "material_slots": [
+            "HullRust",
+            "Antifouling",
+            "DeckSteel",
+            "Steel",
+            "Rubber"
+          ]
+        }
+      },
+      "height_m": 5.124000072479248
+    },
+    "CommercialTrawler": {
+      "display_name": "Generic stern trawler (38 m)",
+      "vessel_type": "fishing_trawler",
+      "fleet_role": "boat",
+      "service_speed_kn": 11.0,
+      "length_m": 38.0,
+      "beam_m": 9.0,
+      "draft_m": 4.2,
+      "freeboard_m": 2.2,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "hydrodynamic_proxy": {
+        "block_coefficient": 0.55,
+        "freeboard_m": 2.2,
+        "longitudinal_panels": 64,
+        "vertical_panels": 8,
+        "cg_z_over_draft": -0.2,
+        "triangulated_displacement_m3": 786.2574198175338
+      },
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/commercial_fleet_v1/CommercialTrawler.fbx",
+          "sha256": "e39ba1e0a2c9dec059e7c54d2f44aa9a45491dde960ea319ad49fdd9f16410ce",
+          "bytes": 93116,
+          "polygons": 3399,
+          "bounds_m": [
+            [
+              -19.0,
+              -4.5,
+              -4.199999809265137
+            ],
+            [
+              19.0,
+              4.5,
+              12.699999809265137
+            ]
+          ],
+          "material_slots": [
+            "HullRed",
+            "Antifouling",
+            "DeckGreen",
+            "WhitePaint",
+            "Glass",
+            "Black",
+            "CraneYellow",
+            "Steel",
+            "TubeGrey",
+            "GreenLamp",
+            "RedLamp"
+          ]
+        }
+      },
+      "height_m": 16.899999618530273
+    },
+    "CommercialSupplyVessel": {
+      "display_name": "Generic platform supply vessel (80 m)",
+      "vessel_type": "offshore_supply_vessel",
+      "fleet_role": "large_ship",
+      "service_speed_kn": 13.0,
+      "length_m": 80.0,
+      "beam_m": 18.0,
+      "draft_m": 6.0,
+      "freeboard_m": 2.2,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "hydrodynamic_proxy": {
+        "block_coefficient": 0.7,
+        "freeboard_m": 2.2,
+        "longitudinal_panels": 128,
+        "vertical_panels": 16,
+        "cg_z_over_draft": 0.0,
+        "triangulated_displacement_m3": 6035.908363755839
+      },
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/commercial_fleet_v1/CommercialSupplyVessel.fbx",
+          "sha256": "69dc1609f6f9cb863d24b4bcfda24e0c0b09908f47b6899863134ad5018901fb",
+          "bytes": 220860,
+          "polygons": 10725,
+          "bounds_m": [
+            [
+              -40.0,
+              -9.0,
+              -6.0
+            ],
+            [
+              40.0,
+              9.0,
+              22.309999465942383
+            ]
+          ],
+          "material_slots": [
+            "HullOrange",
+            "Antifouling",
+            "DeckSteel",
+            "WhitePaint",
+            "Glass",
+            "GreenLamp",
+            "RedLamp",
+            "Black",
+            "CraneYellow",
+            "ContainerGrey",
+            "ContainerWhite",
+            "ContainerBlue",
+            "Steel"
+          ]
+        }
+      },
+      "height_m": 28.309999465942383
+    },
+    "CommercialRHIB": {
+      "display_name": "Generic rigid-hull inflatable boat (8.5 m)",
+      "vessel_type": "rhib",
+      "fleet_role": "boat",
+      "service_speed_kn": 35.0,
+      "note": "planing craft; the pressure model is surface-displacement only",
+      "length_m": 8.5,
+      "beam_m": 3.0,
+      "draft_m": 0.5,
+      "freeboard_m": 0.7,
+      "reference": "still water plane; +X forward, +Y port, +Z up",
+      "hydrodynamic_proxy": {
+        "block_coefficient": 0.42,
+        "freeboard_m": 0.7,
+        "longitudinal_panels": 64,
+        "vertical_panels": 8,
+        "cg_z_over_draft": 0.1,
+        "triangulated_displacement_m3": 5.338233703026478
+      },
+      "parts": {
+        "Body": {
+          "file": "data/assets/vehicles/commercial_fleet_v1/CommercialRHIB.fbx",
+          "sha256": "57a3f0ab0b0880ccc3b0147db1b1b20278a20bba1dee6ed1e880620f34342b44",
+          "bytes": 112652,
+          "polygons": 3408,
+          "bounds_m": [
+            [
+              -4.25,
+              -1.5,
+              -0.5
+            ],
+            [
+              4.25,
+              1.5,
+              2.5199999809265137
+            ]
+          ],
+          "material_slots": [
+            "HullGrey",
+            "Antifouling",
+            "DeckSteel",
+            "TubeGrey",
+            "WhitePaint",
+            "Glass",
+            "Black",
+            "Steel",
+            "GreenLamp",
+            "RedLamp"
+          ]
+        }
+      },
+      "height_m": 3.0199999809265137
+    }
+  },
+  "schema": 1,
+  "design": "Original generic procedural commercial fleet (MIT, project-generated); not replicas of named vessels",
+  "generator": "tools/prepare_commercial_fleet_v1.py",
+  "generator_sha256": "785df49d782792ea452ac07c6ce81aadd43b4bd0070cd02d6bd8c004900dc193",
+  "hull_helper_sha256": "dbd2821e7e8e1e531025cf5ed8dd22da6cc6665241a4bbc97da4288c545ef15b",
+  "materials": {
+    "HullBlack": {
+      "base_color": [
+        0.018,
+        0.02,
+        0.022
+      ],
+      "metallic": 0.08,
+      "roughness": 0.45
+    },
+    "HullNavy": {
+      "base_color": [
+        0.02,
+        0.04,
+        0.085
+      ],
+      "metallic": 0.08,
+      "roughness": 0.42
+    },
+    "HullRed": {
+      "base_color": [
+        0.25,
+        0.03,
+        0.022
+      ],
+      "metallic": 0.06,
+      "roughness": 0.48
+    },
+    "HullGreen": {
+      "base_color": [
+        0.025,
+        0.085,
+        0.05
+      ],
+      "metallic": 0.06,
+      "roughness": 0.46
+    },
+    "HullGrey": {
+      "base_color": [
+        0.16,
+        0.17,
+        0.17
+      ],
+      "metallic": 0.08,
+      "roughness": 0.45
+    },
+    "HullOrange": {
+      "base_color": [
+        0.7,
+        0.16,
+        0.022
+      ],
+      "metallic": 0.02,
+      "roughness": 0.45
+    },
+    "HullRust": {
+      "base_color": [
+        0.13,
+        0.055,
+        0.03
+      ],
+      "metallic": 0.05,
+      "roughness": 0.78
+    },
+    "Antifouling": {
+      "base_color": [
+        0.19,
+        0.043,
+        0.024
+      ],
+      "metallic": 0,
+      "roughness": 0.72
+    },
+    "Deck": {
+      "base_color": [
+        0.17,
+        0.2,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.83
+    },
+    "DeckRed": {
+      "base_color": [
+        0.2,
+        0.055,
+        0.035
+      ],
+      "metallic": 0,
+      "roughness": 0.8
+    },
+    "DeckGreen": {
+      "base_color": [
+        0.06,
+        0.13,
+        0.075
+      ],
+      "metallic": 0,
+      "roughness": 0.8
+    },
+    "DeckSteel": {
+      "base_color": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "metallic": 0.3,
+      "roughness": 0.75
+    },
+    "WhitePaint": {
+      "base_color": [
+        0.72,
+        0.75,
+        0.72
+      ],
+      "metallic": 0.03,
+      "roughness": 0.36
+    },
+    "CreamPaint": {
+      "base_color": [
+        0.6,
+        0.56,
+        0.44
+      ],
+      "metallic": 0.03,
+      "roughness": 0.4
+    },
+    "SafetyOrange": {
+      "base_color": [
+        0.82,
+        0.19,
+        0.024
+      ],
+      "metallic": 0,
+      "roughness": 0.45
+    },
+    "CraneYellow": {
+      "base_color": [
+        0.7,
+        0.48,
+        0.025
+      ],
+      "metallic": 0.05,
+      "roughness": 0.45
+    },
+    "Rubber": {
+      "base_color": [
+        0.012,
+        0.014,
+        0.015
+      ],
+      "metallic": 0,
+      "roughness": 0.88
+    },
+    "Steel": {
+      "base_color": [
+        0.32,
+        0.36,
+        0.38
+      ],
+      "metallic": 0.85,
+      "roughness": 0.35
+    },
+    "Glass": {
+      "base_color": [
+        0.027,
+        0.072,
+        0.09
+      ],
+      "metallic": 0.45,
+      "roughness": 0.09
+    },
+    "Black": {
+      "base_color": [
+        0.022,
+        0.026,
+        0.03
+      ],
+      "metallic": 0.05,
+      "roughness": 0.52
+    },
+    "TubeGrey": {
+      "base_color": [
+        0.1,
+        0.11,
+        0.12
+      ],
+      "metallic": 0,
+      "roughness": 0.7
+    },
+    "ContainerRed": {
+      "base_color": [
+        0.34,
+        0.075,
+        0.043
+      ],
+      "metallic": 0.1,
+      "roughness": 0.54
+    },
+    "ContainerBlue": {
+      "base_color": [
+        0.052,
+        0.13,
+        0.21
+      ],
+      "metallic": 0.1,
+      "roughness": 0.52
+    },
+    "ContainerCream": {
+      "base_color": [
+        0.57,
+        0.53,
+        0.4
+      ],
+      "metallic": 0.1,
+      "roughness": 0.55
+    },
+    "ContainerGreen": {
+      "base_color": [
+        0.055,
+        0.16,
+        0.085
+      ],
+      "metallic": 0.1,
+      "roughness": 0.55
+    },
+    "ContainerGrey": {
+      "base_color": [
+        0.26,
+        0.27,
+        0.27
+      ],
+      "metallic": 0.1,
+      "roughness": 0.55
+    },
+    "ContainerOrange": {
+      "base_color": [
+        0.6,
+        0.2,
+        0.035
+      ],
+      "metallic": 0.1,
+      "roughness": 0.52
+    },
+    "ContainerWhite": {
+      "base_color": [
+        0.62,
+        0.64,
+        0.62
+      ],
+      "metallic": 0.1,
+      "roughness": 0.5
+    },
+    "ContainerMaroon": {
+      "base_color": [
+        0.16,
+        0.03,
+        0.03
+      ],
+      "metallic": 0.1,
+      "roughness": 0.55
+    },
+    "RedLamp": {
+      "base_color": [
+        0.65,
+        0.006,
+        0.003
+      ],
+      "metallic": 0,
+      "roughness": 0.18
+    },
+    "GreenLamp": {
+      "base_color": [
+        0.005,
+        0.35,
+        0.06
+      ],
+      "metallic": 0,
+      "roughness": 0.18
+    }
+  }
+}

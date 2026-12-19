@@ -1,0 +1,44 @@
+// SPDX-License-Identifier: MIT
+// Isolated existing-volume weather candidate; canonical storm never includes it.
+#ifndef TRUTH_CLOUD_VOLUME_WEATHER_V1
+#define TRUTH_CLOUD_VOLUME_WEATHER_V1
+#include "/Plugin/TruthAtmosphere/TruthCloudSamplingV1.ush"
+float TruthCloudVolumeWeatherMap(float g) {
+    float v=0+0*(g-0.074186279430897603);
+    v+=1.4333617338684488*max(g-0.25023156617627001,0.0);
+    v+=-0.079778304038715664*max(g-0.3306668192244594,0.0);
+    v+=0.088611506610614788*max(g-0.40770340316793235,0.0);
+    v+=0.22496050430189829*max(g-0.47802628717057455,0.0);
+    v+=-0.02089002160370601*max(g-0.55440031257434452,0.0);
+    v+=-0.18335325854797313*max(g-0.6334505576633962,0.0);
+    v+=-0.24022102489357833*max(g-0.71101637824468544,0.0);
+    v+=0.18727921521121749*max(g-0.79962130226327222,0.0);
+    v+=-0.48001802179876829*max(g-0.88071018222326547,0.0);
+    return saturate(v);
+}
+float4 TruthCloudVolumeWeatherConservative(float3 PositionCm,float AltitudeCm,
+    float CloudCoverage,float CloudType,float CloudExtinctionPerM,float CloudBaseM,float CloudThicknessM,
+    float CloudCirrusCoverage,float CloudCirrusBaseM,float CloudCirrusThicknessM,
+    float4 CloudWeatherPhase,float CloudVolumeWeatherMode,float CloudVolumeWeatherPeriodM,
+    Texture3D shapeNoise,SamplerState shapeSampler) {
+    if(CloudVolumeWeatherMode<.5)return TruthCloudConservative(PositionCm,AltitudeCm,
+        CloudCoverage,CloudType,CloudExtinctionPerM,CloudBaseM,CloudThicknessM,
+        CloudCirrusCoverage,CloudCirrusBaseM,CloudCirrusThicknessM,CloudWeatherPhase);
+    if(CloudType<.5||CloudExtinctionPerM<=0)return 0;
+    float3 p=TruthCloudENU(PositionCm);float altitude=AltitudeCm*.01;
+    float2 uv=p.xy/32768.0+CloudWeatherPhase.xy;
+    // Existing double-clock geographic+seed-wind phase.xyz. Never shader Time.
+    // One extra explicit-LOD trilinear fetch, no new texture or hash3D FBM.
+    float3 weatherUV=frac(p/CloudVolumeWeatherPeriodM+CloudWeatherPhase.xyz);
+    float weather=TruthCloudVolumeWeatherMap(shapeNoise.SampleLevel(shapeSampler,weatherUV,0).g);
+    float mainCoverage=TruthCloudLocalCoverage(CloudCoverage,weather);
+    float upperWeather=TruthCloudWeather(uv.yx+float2(.413,.637));
+    float upperCoverage=CloudType<3.5?TruthCloudLocalCoverage(CloudCirrusCoverage,upperWeather):0;
+    float mainHeight=TruthCloudHeight(altitude,CloudBaseM,CloudThicknessM);
+    float upperHeight=TruthCloudHeight(altitude,CloudCirrusBaseM,CloudCirrusThicknessM);
+    // Exact empty height/coverage regions only; detailed erosion only removes.
+    if(mainHeight<=0||mainHeight>=1||CloudCoverage<=0)mainCoverage=0;
+    if(upperHeight<=0||upperHeight>=1||CloudCirrusCoverage<=0)upperCoverage=0;
+    return float4((mainCoverage>0||upperCoverage>0)?1.0:0.0,mainCoverage,upperCoverage,weather);
+}
+#endif

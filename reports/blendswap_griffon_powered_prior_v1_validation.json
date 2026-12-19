@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "hover",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_horizontal_speed": true,
+        "final_heading": true,
+        "continuous_power": true,
+        "bounded_attitude": true,
+        "collective_slew": true,
+        "cyclic_slew": true,
+        "hover_drift": true,
+        "hover_altitude": true
+      },
+      "samples": 14400,
+      "seconds": 120,
+      "final_altitude_error_m": -1.0337531080040208e-06,
+      "final_horizontal_speed_mps": 0.001809476420892083,
+      "maximum_bank_pitch_deg": 3.783729676237586,
+      "maximum_power_fraction": 0.9789409340657328,
+      "model_xml_sha256": "dccb3ea7ecebb9bfb6265ad12231336e0d8ba81ed95beb24786c58f58e9f0e1f"
+    },
+    {
+      "case": "hover_yaw",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_horizontal_speed": true,
+        "final_heading": true,
+        "continuous_power": true,
+        "bounded_attitude": true,
+        "collective_slew": true,
+        "cyclic_slew": true,
+        "hover_drift": true,
+        "hover_altitude": true
+      },
+      "samples": 14400,
+      "seconds": 120,
+      "final_altitude_error_m": -1.275607928619138e-06,
+      "final_horizontal_speed_mps": 0.001874931164450706,
+      "maximum_bank_pitch_deg": 4.260168359523311,
+      "maximum_power_fraction": 0.9789409340657328,
+      "model_xml_sha256": "dccb3ea7ecebb9bfb6265ad12231336e0d8ba81ed95beb24786c58f58e9f0e1f"
+    },
+    {
+      "case": "accelerate_brake",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_horizontal_speed": true,
+        "final_heading": true,
+        "continuous_power": true,
+        "bounded_attitude": true,
+        "collective_slew": true,
+        "cyclic_slew": true,
+        "reached_command_before_braking": true
+      },
+      "samples": 14400,
+      "seconds": 120,
+      "final_altitude_error_m": 0.004686826226134144,
+      "final_horizontal_speed_mps": 0.0018391225620352338,
+      "maximum_bank_pitch_deg": 10.651321629507015,
+      "maximum_power_fraction": 0.9947689081111077,
+      "model_xml_sha256": "dccb3ea7ecebb9bfb6265ad12231336e0d8ba81ed95beb24786c58f58e9f0e1f"
+    },
+    {
+      "case": "turn",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_horizontal_speed": true,
+        "final_heading": true,
+        "continuous_power": true,
+        "bounded_attitude": true,
+        "collective_slew": true,
+        "cyclic_slew": true
+      },
+      "samples": 14400,
+      "seconds": 120,
+      "final_altitude_error_m": -6.68829768528667e-05,
+      "final_horizontal_speed_mps": 24.999620555150308,
+      "maximum_bank_pitch_deg": 10.453764030682187,
+      "maximum_power_fraction": 0.7158492196164785,
+      "model_xml_sha256": "dccb3ea7ecebb9bfb6265ad12231336e0d8ba81ed95beb24786c58f58e9f0e1f"
+    },
+    {
+      "case": "climb",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_horizontal_speed": true,
+        "final_heading": true,
+        "continuous_power": true,
+        "bounded_attitude": true,
+        "collective_slew": true,
+        "cyclic_slew": true
+      },
+      "samples": 14400,
+      "seconds": 120,
+      "final_altitude_error_m": -0.001261787387647928,
+      "final_horizontal_speed_mps": 14.999868113697348,
+      "maximum_bank_pitch_deg": 5.74609132147062,
+      "maximum_power_fraction": 0.9347894264773748,
+      "model_xml_sha256": "dccb3ea7ecebb9bfb6265ad12231336e0d8ba81ed95beb24786c58f58e9f0e1f"
+    },
+    {
+      "case": "shallow_descent",
+      "passed": true,
+      "checks": {
+        "finite": true,
+        "final_altitude": true,
+        "final_horizontal_speed": true,
+        "final_heading": true,
+        "continuous_power": true,
+        "bounded_attitude": true,
+        "collective_slew": true,
+        "cyclic_slew": true
+      },
+      "samples": 14400,
+      "seconds": 120,
+      "final_altitude_error_m": 0.0014733337313259653,
+      "final_horizontal_speed_mps": 14.999874310626861,
+      "maximum_bank_pitch_deg": 2.6725489025689266,
+      "maximum_power_fraction": 0.7194189824592117,
+      "model_xml_sha256": "dccb3ea7ecebb9bfb6265ad12231336e0d8ba81ed95beb24786c58f58e9f0e1f"
+    }
+  ],
+  "profile_sha256": "3b9022458361c15fa73c8f191f1a470b28305ffddb83dbe90e0f02bf3d8f4c65",
+  "code_sha256": {
+    "rotorcraft_dynamics.py": "40a5bd0166d692b091c495a7e0abebcfc13f9d8047a44c269aea32e6527fa6fe",
+    "validate_rotorcraft_candidate.py": "8c9f3ca2f32c7762764626d716c69acd58e01ddb86cde51ac26d33526fda9195"
+  },
+  "runtime_admitted": false,
+  "scope": "Powered free-flight prior/controller checks only. No calibrated manufacturer handling, asset matching, native replay or visual acceptance."
+}

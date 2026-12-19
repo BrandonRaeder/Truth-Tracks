@@ -1,0 +1,232 @@
+{
+  "schema": "truthtracks.vegetation_textures.v1",
+  "generated_utc": "2026-10-18T21:51:44.993867+00:00",
+  "generator": "tools/build_regional_tree_textures_v1.py",
+  "source_provenance": "data/assets/vegetation_regional_v1/_sources/provenance_regional_v1.json",
+  "normal_convention": "both *_Normal_GL (OpenGL, Blender) and *_Normal_DX (DirectX, Unreal) provided",
+  "alpha": "leaf card BaseColor PNGs carry the opacity mask in A; colour is edge-padded under alpha",
+  "textures": [
+    {
+      "name": "T_cypress_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_BaseColor.jpg",
+          "sha256": "e72eeda8438d801e57ad5d4551cbda743e0d1e3ec7fea71d4d334df336382a5b"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_GL.jpg",
+          "sha256": "c5b20c962e618dc558a26c6207682dc810b0f824044d173868c394465ffefd39"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_DX.jpg",
+          "sha256": "cab1fccc53d738a15271492299ea7abf8b09803933531628b15981a9cf3508a1"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Roughness.jpg",
+          "sha256": "236874ef78c1d265689211c84a1ed7a361e28457e3e10ba16d6475b2c6c61f1d"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:chinese_cedar_bark"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_regional_tree_textures_v1.py",
+      "params": {
+        "tile_m": [
+          2.27,
+          2.27
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_stone_pine_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_BaseColor.jpg",
+          "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_GL.jpg",
+          "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_DX.jpg",
+          "sha256": "fd470b8c5fb438aecb5af277f9c34e564076ad642a1484175798f833ad8ec970"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Roughness.jpg",
+          "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:pine_bark"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_regional_tree_textures_v1.py",
+      "params": {
+        "tile_m": [
+          2.0,
+          2.0
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_eucalyptus_Bark",
+      "kind": "bark_tile",
+      "files": [
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_BaseColor.jpg",
+          "sha256": "72d0a664eb5fc5750312e33fc1c653dd9c105585f0eac91621d82514a6280c09"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_GL.jpg",
+          "sha256": "06ee89b5dfd61a9ed8f744c063e9df1b50504d711f23a815843e3149417a1cde"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_DX.jpg",
+          "sha256": "cc10318d9f0097dacbf78386db7af08701396d1cf738a4be6f4c076f4b3c1226"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Roughness.jpg",
+          "sha256": "4612038f25cefcb67af63f118475da4523bea228de7a99a51338c5970f7f25cb"
+        }
+      ],
+      "derived_from": [
+        "polyhaven:bark_bluegum"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_regional_tree_textures_v1.py",
+      "params": {
+        "tile_m": [
+          1.82,
+          1.82
+        ],
+        "copied_unchanged": true
+      }
+    },
+    {
+      "name": "T_cypress_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+          "sha256": "493dc4f601cb0ce6b96b95989b81f55076be8db1ee734fcc2b4f61fe6a355ac0"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_GL.png",
+          "sha256": "4f2638fa3626495235d57efe372940b23784036edc041afd5d96aa09739f19de"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_DX.png",
+          "sha256": "4500714ae78785dfa2da6950f5fee66e35b944da87052afbe6d51b24a9e62ae5"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:LeafSet019"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_regional_tree_textures_v1.py",
+      "params": {
+        "atlas": "LeafSet019",
+        "leaf": 0.17,
+        "card": 0.45,
+        "count": 34,
+        "twig": [
+          0.3,
+          0.22,
+          0.16
+        ],
+        "ang": [
+          15,
+          45
+        ],
+        "style": "straight",
+        "size_px": 1024,
+        "seed": 300,
+        "card_m": 0.45,
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    },
+    {
+      "name": "T_eucalyptus_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+          "sha256": "daa0258b65cb7a5d3448e885151a445ea60f3d87148ed204b8b825ccf7105ac5"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_GL.png",
+          "sha256": "3415e7353eeb6d4e0f851a7c3ef27b8e5dee27dbea8756f15057a6f970b199f0"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_DX.png",
+          "sha256": "0e4a6b4fc7603d9df46ac645dd2aaac3180cea1ead36b335a2ecec748a072272"
+        }
+      ],
+      "derived_from": [
+        "ambientcg:LeafSet013"
+      ],
+      "license": "CC0-1.0 (derived from CC0 inputs)",
+      "generator": "tools/build_regional_tree_textures_v1.py",
+      "params": {
+        "atlas": "LeafSet013",
+        "leaf": 0.15,
+        "card": 0.55,
+        "count": 36,
+        "twig": [
+          0.46,
+          0.3,
+          0.22
+        ],
+        "ang": [
+          8,
+          28
+        ],
+        "style": "weeping",
+        "size_px": 1024,
+        "seed": 301,
+        "card_m": 0.55,
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    },
+    {
+      "name": "T_stone_pine_LeafCard",
+      "kind": "leaf_cluster_card",
+      "files": [
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+          "sha256": "1b7d9ed442fbb39b0931ca5e422ef03906f2b4747cb15275f14fe39aac528668"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_GL.png",
+          "sha256": "9058a3f1dbf3562f8e69c7b776c09891168fad75999157a2c2f41dbc9d358951"
+        },
+        {
+          "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_DX.png",
+          "sha256": "adb087044ccfe3b1b824b254c28a537e1c1c22f0b6188fd8d5e8a7cf0704f326"
+        }
+      ],
+      "derived_from": [],
+      "license": "CC0-1.0 (generated)",
+      "generator": "tools/build_regional_tree_textures_v1.py",
+      "params": {
+        "seed": 401,
+        "size_px": 1024,
+        "card_m": 0.6,
+        "tufts": 6,
+        "needles": 916,
+        "needle_length_m": [
+          0.1,
+          0.18
+        ],
+        "method": "procedural PIL strokes (2x supersampled), no source image",
+        "card_origin": "twig base at bottom centre (u=0.5, v=0)"
+      }
+    }
+  ]
+}

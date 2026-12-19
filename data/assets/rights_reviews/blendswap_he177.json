@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "asset": "Heinkel He 177 Greif",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/source.zip",
+    "sha256": "aeb994cc77a75ffd10f1cffa45da45ed38f037b6b20135137d7d0e154a56794b",
+    "bytes": 4049819
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/extracted/Heinkel-He-177/he177.blend",
+    "bytes": 6795956,
+    "archive_entry": "Heinkel-He-177/he177.blend",
+    "sha256": "af6c701bbddce7d4f6a96f43c0510548bfd95be1bc222b02a57e6141fd27a761"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/68939",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "cf164e8dc3c15a18d80a10ad95ee667635dc6bd0a901d201909eedf4eb4bdb7c"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/extracted/Heinkel-He-177/Read-Me.txt",
+      "sha256": "cf5fd1f1a010dbf89ddc5f2448fb30819e2c9aaa55a3da88c75b6a66a65116ea"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent named-author archive grant for exterior/basic interior meshes and explicitly reviewed author texture. Instrument layers excluded; no downloaded flight-model code or performance tables reused."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronD2",
+    "aileronG",
+    "aileronG2",
+    "ailes",
+    "ailes2",
+    "air",
+    "air2",
+    "antenne",
+    "axeA",
+    "axeDEB",
+    "axeDEH",
+    "axeDIB",
+    "axeDIH",
+    "axeGEB",
+    "axeGEH",
+    "axeGIB",
+    "axeGIH",
+    "baie",
+    "bolD",
+    "bolG",
+    "cables",
+    "caches",
+    "derive",
+    "direction",
+    "echappes",
+    "fuselage",
+    "guns",
+    "guns.001",
+    "guns.002",
+    "guns.003",
+    "guns.004",
+    "heliceD",
+    "heliceG",
+    "interieur",
+    "inttour",
+    "inttourvitresrear",
+    "intvitres",
+    "moteurs",
+    "planchet",
+    "porteAD",
+    "porteAG",
+    "porteair2D",
+    "porteair2G",
+    "porteDE1",
+    "porteDE2",
+    "porteDI1",
+    "porteDI2",
+    "porteGE1",
+    "porteGE2",
+    "porteGI1",
+    "porteGI2",
+    "profondeur",
+    "roueA",
+    "roueDE",
+    "roueDI",
+    "roueGE",
+    "roueGI",
+    "tourelleC",
+    "tourvitresrear",
+    "trourelleA",
+    "trourelleB",
+    "trous",
+    "vitres",
+    "voletD1",
+    "voletD2",
+    "voletG1",
+    "voletG2"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/legacy_migration_af6c701bbddce7d4f6a9/Textures/a494e3538b2b962595b4.png",
+      "sha256": "a494e3538b2b962595b4e20298c532b86f6faf0199b63a98c7d4af2752eb2dca"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/legacy_migration_af6c701bbddce7d4f6a9/Textures/bcaac66b5e0bf6a18649.png",
+      "sha256": "bcaac66b5e0bf6a186497586ad196e2838070f7385769b960bcaf41dc517bdf2",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior atlas actually inspected, HeinkelHe177:Emmanuel BARANGER2013. Other source images omitted."
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/aeb994cc77a75ffd10f1/legacy_migration_af6c701bbddce7d4f6a9/Textures/69862b6a66848c0a971e.png",
+      "sha256": "69862b6a66848c0a971ee074474a4f2de1107e09dc376749fc17c8fc17ea88a5",
+      "reason": "Original scalar PBR replaces this source image; review: Exterior atlas actually inspected, HeinkelHe177:Emmanuel BARANGER2013. Other source images omitted."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

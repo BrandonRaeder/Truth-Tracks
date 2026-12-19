@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Griffon",
+  "title": "Bell CH-146 Griffon (original unbranded inspection finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/helicopter_metric_review/Griffon/review.blend",
+    "sha256": "3001ac2d93a13875d0e0e9cf2a8fef6dffe41241e0193a2b96ab1ca2ba85219b"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/be0a13c4b6b2738f095f/source.blend",
+    "bytes": 16862024,
+    "archive_entry": "Bell CH-146 Griffon.blend",
+    "sha256": "be0a13c4b6b2738f095ffcadd5eb4fa73dceaee75b22eafe4b01d251595a74ab"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/24095",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/pending_rotor_review_authoring.json",
+        "sha256": "396560ff979c6ddf682016047137da26ce7bd3533381bedc84f5bbb6d669bdae"
+      },
+      {
+        "file": "reports/remaining_helicopter_metric_authoring.json",
+        "sha256": "3787902805d8ed0be83294a014d2f05d79c7f07a356937ad8a024699c80f7145"
+      },
+      {
+        "file": "reports/remaining_helicopter_metric_inspection.json",
+        "sha256": "dba533d8278d2a0e8eee8b73d82b4498bed9f4f2c41ac8727e12138c7b0a4006"
+      },
+      {
+        "file": "reports/remaining_helicopter_metric_rotors.json",
+        "sha256": "6c6ca2d1bd4e2b3b5b27c3017190ee0f917a1cde349d9a00a83e62bd9e873cd4"
+      },
+      {
+        "file": "reports/remaining_helicopter_primary_references.json",
+        "sha256": "3ebcf238edb2d06db9b21e44c7d4e42cb0405e8e99e3a44eed9f9410ee31a29a"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_griffon.json",
+        "sha256": "eec882972c62324b261d1943b7b0d1fe200324a8057dca7c8eb83577fd216ed3"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current uploader-declared CC BY4.0 geometry; specific derivative span/paint modifications disclosed. No FlightGear GPL code/FDM imported."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 13.998869089000822
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "Static width derived from independent full-turn main rotor diameter 14.0m. Parked blade width is not diameter. https://www.canada.ca/en/air-force/services/aircraft/ch-146.html"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "air",
+        "ajout.001",
+        "attaches",
+        "beacon",
+        "crewseat1",
+        "crewseat2",
+        "elevatortrim",
+        "exaust.001",
+        "floor1",
+        "floor2",
+        "fond.031",
+        "frontcharnieres",
+        "frontdoorglasleft",
+        "frontdoorglasright",
+        "frontdoorleft",
+        "frontdoorlint",
+        "frontdoorright",
+        "frontdoorrint",
+        "fuselage",
+        "interieur",
+        "leftside",
+        "leftslide",
+        "LHwiper",
+        "noze.001",
+        "pedalsL",
+        "pedalsR",
+        "RHwiper",
+        "rightside",
+        "rightslide",
+        "rotortail",
+        "rotortail1",
+        "seat",
+        "sidedoorglasleft",
+        "sidedoorglasright",
+        "sidedoorintl",
+        "sidedoorintr",
+        "sidedoorleft",
+        "sidedoorright",
+        "skid",
+        "slidedoorglasleft",
+        "slidedoorglasright",
+        "slidedoorintl",
+        "slidedoorintr",
+        "slidedoorleft",
+        "slidedoorright",
+        "supportlampes",
+        "taillight",
+        "taillighttrs",
+        "trous",
+        "twinengines.001",
+        "twintrous.001",
+        "vitres",
+        "wirecutter_down",
+        "wirecutter_up"
+      ]
+    },
+    {
+      "role": "MainRotor",
+      "motion": "rotor",
+      "objects": [
+        "starflex",
+        "starflex2",
+        "blade1",
+        "blade1.001",
+        "blade1.002",
+        "blade1.003",
+        "blade2",
+        "blade2.001",
+        "blade2.002",
+        "blade2.003",
+        "blade3",
+        "blade3.001",
+        "blade3.002",
+        "blade3.003",
+        "blade4",
+        "blade4.001",
+        "blade4.002",
+        "blade4.003",
+        "axe",
+        "axe.001",
+        "axe.002",
+        "axe.003"
+      ],
+      "pivot_source": [
+        -4.3670001084939365,
+        3.50977345637031e-07,
+        1.4302699565887451
+      ],
+      "axis_source": [
+        2.940699241686502e-09,
+        2.8654765021939287e-09,
+        1.0
+      ],
+      "axis_flu": [
+        -2.940699241686502e-09,
+        -2.8654765021939287e-09,
+        1.0
+      ],
+      "pivot_basis": "Archived main-head neighbourhood and repeated outer-blade 3D symmetry define a geometric axis. Axial pivot point is arbitrary along that axis; mechanical calibration unverified."
+    },
+    {
+      "role": "TailRotor",
+      "motion": "rotor",
+      "objects": [
+        "blade",
+        "blade.001",
+        "rotortail2"
+      ],
+      "pivot_source": [
+        4.268775007437454,
+        0.15692448616027832,
+        1.5576115251127156
+      ],
+      "axis_source": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_flu": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "pivot_basis": "Explicit Y shaft corroborated by source geometric circular sections; axial point from source frame. Not a manufacturer mechanical datum."
+    }
+  ],
+  "materials": {
+    "RotorReview_Griffon_0": {
+      "base_color": [
+        0.055,
+        0.095,
+        0.065
+      ],
+      "metallic": 0.0,
+      "roughness": 0.4,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_Griffon_1": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "RotorReview_Griffon_2": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "Griffon_OriginalBladeFinish": {
+      "base_color": [
+        0.035,
+        0.04,
+        0.045
+      ],
+      "metallic": 0.05,
+      "roughness": 0.48,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "axe": "Griffon_OriginalBladeFinish",
+    "axe.001": "Griffon_OriginalBladeFinish",
+    "axe.002": "Griffon_OriginalBladeFinish",
+    "axe.003": "Griffon_OriginalBladeFinish",
+    "blade": "Griffon_OriginalBladeFinish",
+    "blade.001": "Griffon_OriginalBladeFinish",
+    "blade1": "Griffon_OriginalBladeFinish",
+    "blade1.001": "Griffon_OriginalBladeFinish",
+    "blade1.002": "Griffon_OriginalBladeFinish",
+    "blade1.003": "Griffon_OriginalBladeFinish",
+    "blade2": "Griffon_OriginalBladeFinish",
+    "blade2.001": "Griffon_OriginalBladeFinish",
+    "blade2.002": "Griffon_OriginalBladeFinish",
+    "blade2.003": "Griffon_OriginalBladeFinish",
+    "blade3": "Griffon_OriginalBladeFinish",
+    "blade3.001": "Griffon_OriginalBladeFinish",
+    "blade3.002": "Griffon_OriginalBladeFinish",
+    "blade3.003": "Griffon_OriginalBladeFinish",
+    "blade4": "Griffon_OriginalBladeFinish",
+    "blade4.001": "Griffon_OriginalBladeFinish",
+    "blade4.002": "Griffon_OriginalBladeFinish",
+    "blade4.003": "Griffon_OriginalBladeFinish",
+    "rotortail2": "Griffon_OriginalBladeFinish",
+    "starflex": "Griffon_OriginalBladeFinish",
+    "starflex2": "Griffon_OriginalBladeFinish"
+  },
+  "appearance_selected": "original_unbranded",
+  "appearance_variants": {
+    "source_neutral": {
+      "materials": {
+        "RotorReview_Griffon_0": {
+          "base_color": [
+            0.7,
+            0.73,
+            0.75
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_Griffon_1": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_Griffon_2": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      },
+      "object_material_overrides": {}
+    },
+    "original_unbranded": {
+      "materials": {
+        "RotorReview_Griffon_0": {
+          "base_color": [
+            0.055,
+            0.095,
+            0.065
+          ],
+          "metallic": 0.0,
+          "roughness": 0.4,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_Griffon_1": {
+          "base_color": [
+            0.065,
+            0.105,
+            0.13
+          ],
+          "metallic": 0.12,
+          "roughness": 0.09,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "RotorReview_Griffon_2": {
+          "base_color": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "metallic": 0.12,
+          "roughness": 0.42,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        },
+        "Griffon_OriginalBladeFinish": {
+          "base_color": [
+            0.035,
+            0.04,
+            0.045
+          ],
+          "metallic": 0.05,
+          "roughness": 0.48,
+          "opacity": 1.0,
+          "alpha_mode": "opaque"
+        }
+      },
+      "object_material_overrides": {
+        "axe": "Griffon_OriginalBladeFinish",
+        "axe.001": "Griffon_OriginalBladeFinish",
+        "axe.002": "Griffon_OriginalBladeFinish",
+        "axe.003": "Griffon_OriginalBladeFinish",
+        "blade": "Griffon_OriginalBladeFinish",
+        "blade.001": "Griffon_OriginalBladeFinish",
+        "blade1": "Griffon_OriginalBladeFinish",
+        "blade1.001": "Griffon_OriginalBladeFinish",
+        "blade1.002": "Griffon_OriginalBladeFinish",
+        "blade1.003": "Griffon_OriginalBladeFinish",
+        "blade2": "Griffon_OriginalBladeFinish",
+        "blade2.001": "Griffon_OriginalBladeFinish",
+        "blade2.002": "Griffon_OriginalBladeFinish",
+        "blade2.003": "Griffon_OriginalBladeFinish",
+        "blade3": "Griffon_OriginalBladeFinish",
+        "blade3.001": "Griffon_OriginalBladeFinish",
+        "blade3.002": "Griffon_OriginalBladeFinish",
+        "blade3.003": "Griffon_OriginalBladeFinish",
+        "blade4": "Griffon_OriginalBladeFinish",
+        "blade4.001": "Griffon_OriginalBladeFinish",
+        "blade4.002": "Griffon_OriginalBladeFinish",
+        "blade4.003": "Griffon_OriginalBladeFinish",
+        "rotortail2": "Griffon_OriginalBladeFinish",
+        "starflex": "Griffon_OriginalBladeFinish",
+        "starflex2": "Griffon_OriginalBladeFinish"
+      }
+    }
+  },
+  "configuration": "Fixed source gear/skids/floats; separate main/tail rotor assemblies. CH37 geometric mast tilt retained. No payload sling or water-contact operation.",
+  "changes": [
+    "Original scalar unbranded paint palette and dark rotor finish replace supplied neutral paint; no operator marks/logos. Palette is original TruthTracks content,CC0; underlying mesh attribution remains CC BY4.0.",
+    "S64 tail blade and Griffon main blade radial spans corrected in explicit derivatives while preserving root planes,hubs,topology and UV/material corners. Other three meshes unchanged.",
+    "Metric normalization uses full-turn main rotor diameter,with independent tail and overall/body length checks. Height/gear pose remains uncalibrated.",
+    "Alouette main rotors rotate clockwise viewed from above,following primary AAIU text. Constant RPM and tail direction remain uncoupled visual priors."
+  ],
+  "quality": {
+    "use_scope": "distant_view_powered_rotorcraft_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "height_reference_pose_verified": false,
+    "primary_main_rotor_diameter_m": 14.0,
+    "metric_diagnostics": {
+      "id": "BlendSwap_Griffon",
+      "passed": true,
+      "checks": {
+        "overall_swept_length": true
+      },
+      "uniform_scale": 0.999999976419733,
+      "main_diameter_m": 14.0,
+      "tail_diameter_m": 2.564339769666775,
+      "body_dimensions_m": [
+        12.927333526957126,
+        2.695065911638834,
+        3.730576904066911
+      ],
+      "full_swept_dimensions_m": [
+        16.917944797000306,
+        14.0,
+        4.8416393219998
+      ],
+      "published_height_m": 4.6,
+      "height_reference_pose_verified": false
+    },
+    "appearance_selection_ui_available": false,
+    "limitations": "Explicit four source blade branches are span-corrected around unchanged root planes. Height reference pose and tail RPM/diameter remain unverified. This source shape is a Griffon-family inspection approximation,not exact Canadian mission equipment or measured handling."
+  }
+}

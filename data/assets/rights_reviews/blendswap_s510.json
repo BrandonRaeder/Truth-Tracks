@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "asset": "Bl\u00e9riot-SPAD S.510",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/source.zip",
+    "sha256": "f1eb446b336fa33981fbc26968cea645e54144e47cab09c1c51cf61b25945da2",
+    "bytes": 2338069
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/extracted/Bleriot-SPAD-S.510/s510.blend",
+    "bytes": 5259176,
+    "archive_entry": "Bleriot-SPAD-S.510/s510.blend",
+    "sha256": "dc71e7665cdfff4c7d8da4aa08bcffc1db777cb5266222e4d2a0313c7ef2ab5c"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/70068",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "7428518d37c38c075235de7f1a6cfacde2cc51607340edefbe7fd50dfc9fc291"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/extracted/Bleriot-SPAD-S.510/Read-Me.txt",
+      "sha256": "e15047d2b8f88cdf1db7596e0ade14e67bd463dbbbe2016ad0299fde3073a72e"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Exterior texture visibly credits Emmanuel BARANGER 2013, matching named author in Read-Me and independent archive grant. Other source images and detailed instrument layers are omitted; GPL notice retained as provenance."
+  ],
+  "selected_objects": [
+    "aileronDH",
+    "aileronGB",
+    "aileronGB.001",
+    "aileronGH",
+    "ailes2",
+    "ailesB",
+    "ailesH",
+    "air",
+    "antene",
+    "bol",
+    "cableD",
+    "cableG",
+    "cables",
+    "cacheD",
+    "cacheG",
+    "capot",
+    "Cylindre.002",
+    "direction",
+    "echappes",
+    "entreailes",
+    "fuselage",
+    "guns",
+    "gunsbox",
+    "helice",
+    "interieur",
+    "inttourvitres",
+    "intvitres",
+    "marchepied",
+    "pate",
+    "plaques",
+    "profondeur",
+    "radiateur",
+    "roueD",
+    "roueG",
+    "tourvitre",
+    "trouD",
+    "trouG",
+    "trous",
+    "vitres"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/legacy_migration_dc71e7665cdfff4c7d8d/Textures/66d58cf8e142b9942deb.png",
+      "sha256": "66d58cf8e142b9942deb48db29a7900a17dc0a386626be79853b2fa13074da7a"
+    }
+  ],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/legacy_migration_dc71e7665cdfff4c7d8d/Textures/fe4462c90fa57a99e393.png",
+      "sha256": "fe4462c90fa57a99e3938bb9de8fa0d6012d1d02b410c246b64080bec03c9098",
+      "reason": "Original scalar PBR replaces this source image; review: Emmanuel BARANGER 2013"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

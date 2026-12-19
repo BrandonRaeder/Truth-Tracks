@@ -1,0 +1,132 @@
+{
+  "passed": true,
+  "asset": "Sikorsky HSS1 / H34 / S58",
+  "archive": {
+    "file": "Saved/AssetReview/downloads/c5bd297208b95792d721/source.zip",
+    "sha256": "c5bd297208b95792d721332b85235a592b440dcf1cb3a42f64a15defae94798e",
+    "bytes": 3956800
+  },
+  "source": {
+    "file": "Saved/AssetReview/downloads/c5bd297208b95792d721/extracted/Sikorsky-S58/s58.blend",
+    "archive_entry": "Sikorsky-S58/s58.blend",
+    "bytes": 7451212,
+    "sha256": "19b8d328d3cf4a52519aacdaea1c5a6122485aeacaea9722a09608d30f591593"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/c5bd297208b95792d721/extracted/Sikorsky-S58/Read-Me.txt",
+      "sha256": "1ed555173667178277842c2da6e3de2711e1c78bd87afe4dcd23f2681c9025f1"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/c5bd297208b95792d721/extracted/71465 - Sikorsky HSS1%20/ H34%20/ S58 - License.html",
+      "sha256": "7056a53eb7b62cdd647fe7cb0cf7130433dcda97fea396a7753070973c3afc0e"
+    }
+  ],
+  "decision": "Select exact independently supplied CC-BY-3.0 grant for the named-author exterior/basic structural meshes. The accompanying GPL Read-Me is retained as provenance; its GPL grant is not selected.",
+  "selected_objects": [
+    "ajout",
+    "antenne",
+    "antennes",
+    "axe",
+    "axe.001",
+    "axe.002",
+    "axe.003",
+    "axe1",
+    "axe2",
+    "axe3",
+    "axe4",
+    "blade",
+    "blade.001",
+    "blade.002",
+    "blade.003",
+    "blade1",
+    "blade1.001",
+    "blade1.002",
+    "blade1.003",
+    "blade2",
+    "blade2.001",
+    "blade2.002",
+    "blade2.003",
+    "blade3",
+    "blade3.001",
+    "blade3.002",
+    "blade3.003",
+    "blade4",
+    "blade4.001",
+    "blade4.002",
+    "blade4.003",
+    "cables",
+    "echappement",
+    "fuselage",
+    "grille",
+    "hstab",
+    "lampe",
+    "lamperouge",
+    "lampetail",
+    "lampeverte",
+    "marchepieds",
+    "nez",
+    "poigneA",
+    "poigneD",
+    "poigneG",
+    "porte",
+    "rotor",
+    "rotortail",
+    "rotorup",
+    "roueA",
+    "roueD",
+    "roueG",
+    "supportlampe",
+    "tail",
+    "tourgrille",
+    "trous",
+    "tubeA",
+    "tubeA1",
+    "tubeA2",
+    "tubeD1",
+    "tubeD2",
+    "tubeD3",
+    "tubeG1",
+    "tubeG2",
+    "tubeG3",
+    "vitreD",
+    "vitreG",
+    "vitreporte",
+    "vitres",
+    "windowD",
+    "windowG"
+  ],
+  "retained_texture_files": [],
+  "omissions": [
+    "Separately credited Detlef Faber interior layers1/4, Gary Brown source livery and all source images, zero-vertex propblur helper, instruments layer10 and publisher scripts."
+  ],
+  "geometry_changes": {
+    "body_reference_length_m": 14.2494,
+    "body_reference_scale": 0.9786893494938438,
+    "main_radial_factor": 1.0251758189151234,
+    "tail_radial_factor": 0.764910643245496,
+    "main_source_rest_curve_z_of_r": [
+      -0.008803377143017477,
+      0.013390402644110311,
+      2.9287639816714734
+    ],
+    "main_start_phase_rad": 2.3953410311502,
+    "main_coning_deg": 2.0,
+    "main_rotor_diameter_m": 17.068800119788577,
+    "tail_rotor_diameter_m": 2.899999865882809,
+    "authored_dimensions_m": [
+      20.114431429940026,
+      17.068799186437452,
+      4.823196575560033
+    ],
+    "basis": "Explicit rotor radial corrections after body-length reference scaling, plus powered static coning. No global source airframe stretch; final preparation is uniform SI normalization. Source local shapes remain approximate.",
+    "omissions": [
+      "Separately credited Detlef Faber interior layers1/4, Gary Brown source livery and all source images, zero-vertex propblur helper, instruments layer10 and publisher scripts."
+    ]
+  },
+  "source_redistribution_review_complete": true,
+  "third_party_rights_pending": false,
+  "scope": "Specific named-source art and original scalar finishes only; no downloaded flight code, separately credited interior/livery or source scripts. No blanket upstream-title or endorsement warranty."
+}

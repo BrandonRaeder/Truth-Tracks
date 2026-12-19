@@ -1,0 +1,88 @@
+{
+  "models": {
+    "BlendSwap_Starship": {
+      "bays": [
+        6,
+        7
+      ],
+      "doors": [],
+      "remove_objects": [
+        "axeA",
+        "axeB",
+        "roueA",
+        "roueD",
+        "roueG",
+        "trainD1",
+        "trainD2",
+        "trainG1",
+        "trainG2",
+        "porteAD1",
+        "porteAD2",
+        "porteAG1",
+        "porteAG2",
+        "porteD1",
+        "porteD2",
+        "porteD3",
+        "porteG1",
+        "porteG2",
+        "porteG3"
+      ],
+      "static_matrices": [],
+      "panel_color": [
+        0.86,
+        0.88,
+        0.9
+      ],
+      "description": "Static cruise: source deployed gear/door parts removed. Original replacement covers follow the two main bay loops and an explicitly authored lower nose-box outline. No measured gear linkage, retraction animation or ground operation.",
+      "bay_object": "trous_1",
+      "explicit_panels": [
+        {
+          "name": "TT_Starship_NoseBayCover",
+          "vertices_source": [
+            [
+              -6.387887001037598,
+              0.175027996301651,
+              -0.6938760280609131
+            ],
+            [
+              -6.387887001037598,
+              -0.1750280112028122,
+              -0.6938740015029907
+            ],
+            [
+              -5.404574394226074,
+              -0.29237499833106995,
+              -0.7594199180603027
+            ],
+            [
+              -4.819826126098633,
+              -0.29237499833106995,
+              -0.7838430404663086
+            ],
+            [
+              -4.819826126098633,
+              -0.28101399540901184,
+              -0.7885029315948486
+            ],
+            [
+              -4.819827079772949,
+              0.29237401485443115,
+              -0.6524059772491455
+            ],
+            [
+              -5.404574394226074,
+              0.29237401485443115,
+              -0.7594209909439087
+            ]
+          ],
+          "outward_normal_source": [
+            0,
+            0,
+            -1
+          ],
+          "basis": "Convex outline in sourceXY of the actual lower nose gear-box rim vertices with sourceZ below -0.65. Nonplanar source surface heights retained; explicitly authored static cover, no CAD or retraction-linkage acceptance."
+        }
+      ]
+    }
+  }
+}

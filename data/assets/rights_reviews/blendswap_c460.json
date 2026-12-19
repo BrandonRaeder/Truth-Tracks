@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "asset": "Caudron C460 \"Rafale\"",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/32906acdb9e1b7399488/source.zip",
+    "sha256": "32906acdb9e1b73994882f64a4c09698d51cec5dbd46e9b8847a7d0db572ee37",
+    "bytes": 1822527
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/32906acdb9e1b7399488/extracted/C460/c460.blend",
+    "bytes": 2995872,
+    "archive_entry": "C460/c460.blend",
+    "sha256": "6f91877aefb57c66190b191d42da1eca096b1a1ae6688429537d065d9a963a9e"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/68642",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/32906acdb9e1b7399488/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "14698ba8a3b7be7ed49067486b3999444a9c9a2e1bfc76d01f0a9d5612d1b929"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/32906acdb9e1b7399488/extracted/C460/Read-Me.txt",
+      "sha256": "971b8ea2ae762d975569eab715db61fca8bcf0b306ef05a05936f63cf5122f3d"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected exterior texture visibly identifies BARANGER Emmanuel 2011, matching archive author and independent CC0 grant. All instrument and other images omitted."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "axeD",
+    "axeD1",
+    "axeG",
+    "axeG1",
+    "bol",
+    "canopy",
+    "direction",
+    "echappes",
+    "fuselage",
+    "helice",
+    "pate",
+    "porteD",
+    "porteD1",
+    "porteD2",
+    "porteD3",
+    "porteG",
+    "porteG1",
+    "porteG2",
+    "porteG3",
+    "profondeur",
+    "radiateurs",
+    "rainures",
+    "roueD",
+    "roueG",
+    "trous",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/32906acdb9e1b7399488/legacy_migration_6f91877aefb57c66190b/Textures/8cece356b4f7b401693f.png",
+      "sha256": "8cece356b4f7b401693f41df060f883ab1ecbafdc74f13c0b7f2b4f602638cce"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

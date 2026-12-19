@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "license_file": {
+    "file": "tmp/pedestrian_native_v1/snapshots/Source/TruthTracks/NATIVE_FOOTWAY_LICENSE",
+    "sha256": "7e30d30c96c24cc3e5f5a7978c16fb4402631a70b162010fc13b633e4f31c91f",
+    "bytes": 2334
+  },
+  "stage_only": true,
+  "acceptance": {
+    "status": "CPU_passed_native_editor_build_render_pending",
+    "unreal_launched": false
+  },
+  "files": [
+    {
+      "file": "tools/prepare_pedestrian_surfaces.py",
+      "base_sha256": "9692d3aad95d240e661c0fe79795208b2c137f48300c65f426e602c0e4b9dba4",
+      "sha256": "cbf4d78895631e50e0a6f477fe155c41268dee4eff34ddceae9cd074d3087772",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/tools/prepare_pedestrian_surfaces.py",
+      "new": false
+    },
+    {
+      "file": "tools/prepare_pedestrian_scene.py",
+      "base_sha256": "c1a65144d95fbcc39dfe91840294c9c3dacad8f29b59523c01a500d28a89599e",
+      "sha256": "280cc6f877c13fe410af3e7e25c7acbdb9834acb88ea141dcf80f34eef27ac1e",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/tools/prepare_pedestrian_scene.py",
+      "new": false
+    },
+    {
+      "file": "tools/pedestrian_surface_exclusions.py",
+      "base_sha256": "668d198489788f0b76b60ea1bcf5d18061bcfaf361b3f1a1cc1e62491f7823a3",
+      "sha256": "e8930fb4b4f51b9cfefea31b05a34610fcebb9f6d389edabbf661938df2bfee8",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/tools/pedestrian_surface_exclusions.py",
+      "new": false
+    },
+    {
+      "file": "Source/TruthTracks/TruthPedestrianSurfaces.cpp",
+      "base_sha256": "33da7f6755731dfaf491e46f517b359555b80c4f0164588eda3fc2906674d701",
+      "sha256": "f1b1e8ca42e120b9a4a34e4b35cdf0b8cf3c345794382c723119300be21ec863",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/Source/TruthTracks/TruthPedestrianSurfaces.cpp",
+      "new": false
+    },
+    {
+      "file": "tools/pedestrian_surface_replay.py",
+      "base_sha256": "4b06236e9e868e44a28f0866f2221016ce0385d8cfdf838e4fa67e5c1742892e",
+      "sha256": "8841d696264f8ce541daef1303258a3b7de42a9da48e30e1f106adaf686d17cb",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/tools/pedestrian_surface_replay.py",
+      "new": false
+    },
+    {
+      "file": "Source/TruthTracks/NATIVE_FOOTWAY_LICENSE",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/Source/TruthTracks/NATIVE_FOOTWAY_LICENSE",
+      "sha256": "7e30d30c96c24cc3e5f5a7978c16fb4402631a70b162010fc13b633e4f31c91f",
+      "bytes": 2334,
+      "new": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthFootwayLandscapeLease.cpp",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/Source/TruthTracks/TruthFootwayLandscapeLease.cpp",
+      "sha256": "17fb36ce4117579ab33e35904c0fb89fb626584f930fe31f131cf45563bf0728",
+      "bytes": 4597,
+      "new": true
+    },
+    {
+      "file": "Source/TruthTracks/TruthFootwayLandscapeLease.h",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/Source/TruthTracks/TruthFootwayLandscapeLease.h",
+      "sha256": "6045e2aedd73d8013f74a9142f51d793bc4c0adcd045c07fea4b81aee3a9fd63",
+      "bytes": 921,
+      "new": true
+    },
+    {
+      "file": "Source/TruthTracksEditorTools/TruthFootwayLandscapeAudit.cpp",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/Source/TruthTracksEditorTools/TruthFootwayLandscapeAudit.cpp",
+      "sha256": "8b059b68965de25f6ef4cac2132eafdde9b786067da553a5982a879aa2244922",
+      "bytes": 6556,
+      "new": true
+    },
+    {
+      "file": "Source/TruthTracksEditorTools/TruthFootwayLandscapeAudit.h",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/Source/TruthTracksEditorTools/TruthFootwayLandscapeAudit.h",
+      "sha256": "25c73009da937a6a40c6f2075d032cf1f48e4fa93f57d3c49dc63a5cf0c357da",
+      "bytes": 589,
+      "new": true
+    },
+    {
+      "file": "tools/author_native_footway_support.py",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/tools/author_native_footway_support.py",
+      "sha256": "625cc1ee3b329e204c04a4bf3b3d47b063ab77c15c308e255d7af89054f1c5fa",
+      "bytes": 3760,
+      "new": true
+    },
+    {
+      "file": "tools/native_footway_support.py",
+      "snapshot": "tmp/pedestrian_native_v1/snapshots/tools/native_footway_support.py",
+      "sha256": "47dd47b41e7018db70675d05dd81fd607463a3510e51e432ad61fe21a736c8ef",
+      "bytes": 7050,
+      "new": true
+    }
+  ],
+  "patch": {
+    "file": "tmp/pedestrian_native_v1/integration.patch",
+    "sha256": "357e59e501162fa29196c55128f923c9a91d2bc78395c737b707935589e51877",
+    "bytes": 44482
+  },
+  "original_third_party_sources": "No new downloaded assets. Geographic/OSM/DEM terms and existing surface material/CC0 provenance remain separate; Unreal remains proprietary.",
+  "historical_runtime_regression": {
+    "file": "tmp/pedestrian_native_v1/runtime_regression_alki.json",
+    "sha256": "a5574fb60c4b16d30d57a06648d452bdc14e3749b5820d0a09ee42bd98dbaef8",
+    "bytes": 649
+  }
+}

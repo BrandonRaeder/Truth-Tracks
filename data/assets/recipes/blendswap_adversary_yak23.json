@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Adversary_yak23",
+  "title": "Yak-23 family proxy with tanks (experimental cruise)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "runtime_admission_allowed": true,
+  "source": {
+    "file": "Saved/AssetReview/adversary_metric/yak23/flight.blend",
+    "sha256": "8dbda4a41eb2fe39f156317c09192037ee9e5f4eb7bd36be6c17a37f0bf3cd72"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/988636c943f8b2e2852d/source.blend",
+    "sha256": "988636c943f8b2e2852d07ee80c601d21fa34275019c2538849d3feaa8b0a7f7",
+    "bytes": 4388244,
+    "archive_entry": "lo-poly Adversary aircraft.blend"
+  },
+  "source_collection": {
+    "id": "AdversaryAircraftPack",
+    "member_key": "yak23"
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Ishmael",
+    "source_url": "https://blendswap.com/blend/31098",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/adversary_page.html",
+        "sha256": "badee27a29afcc8a037d62ec559ae0570300b2a6040345055e760186678c3a9b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+        "sha256": "4775aaabf2559dbe51fd349b73396c96b88b0e79103ee24c74ec77f6045c90a0"
+      },
+      {
+        "file": "Saved/AssetReview/adversary_evidence/yak23_polish.html",
+        "sha256": "b2f469b43ea92c14535db6cff23ef0feb40531a0da6c4ee4c82379598f840d38"
+      },
+      {
+        "file": "data/assets/rights_reviews/adversary_yak23_metric.json",
+        "sha256": "eb948aeae376f52460ed7b34725b2fe81712aced081921b0b289ed849e62697a"
+      },
+      {
+        "file": "reports/adversary_yak23_metric_authoring.json",
+        "sha256": "7bf5fe095a59270eacac2925da6beb535fa477754d61ede8e857530ce88c9003"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific current Ishmael CC0 source-member mesh/scalar grant. Exact member selection,reference-envelope fit and limitations recorded separately; no source bitmap or script retained."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "dimension_reference_objects": [
+      "yak23"
+    ],
+    "target_dimensions_m": {
+      "width": 8.73,
+      "length": 8.16
+    },
+    "origin": "bounds_center",
+    "dimension_tolerance_fraction": 0.01,
+    "dimension_basis": "https://muzeumlotnictwa.pl/en/exhibits/jakowlew-jak-23-2/ : Polish Aviation Museum Yak-23: wing span8.73m,length8.16m. Source airframe is the span reference; external wingtip tanks remain,so total visual beam is slightly wider. Exact source serial and gear-up height unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "yak23",
+        "yak23_tanks"
+      ]
+    }
+  ],
+  "materials": {
+    "black.008": {
+      "base_color": [
+        0.010021704249083996,
+        0.010021704249083996,
+        0.010021704249083996
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "dark_gray.008": {
+      "base_color": [
+        0.12370995432138443,
+        0.12370995432138443,
+        0.12370995432138443
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "glass.008": {
+      "base_color": [
+        0.012,
+        0.025,
+        0.04
+      ],
+      "metallic": 0.15,
+      "roughness": 0.14,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "tan.007": {
+      "base_color": [
+        0.34,
+        0.36,
+        0.39
+      ],
+      "metallic": 0.35,
+      "roughness": 0.4,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "changes": [
+    "Retained explicit source member geometry,UV corner binding,material assignment and sharp-edge flags.",
+    "Recorded small source-forward proportion fit before uniform span/SI normalization; exact source serial/variant not identified.",
+    "Yak23 span reference uses the main airframe mesh,with separately retained external wingtip tanks. No ground-height or measured CG claim.",
+    "Original neutral grey scalar coating,dark opaque canopy and intake finish replace source tan/blue/red scalar palette. No cockpit-through-glass or optical/BRDF calibration claim."
+  ],
+  "configuration": "Selected airborne distant-target family proxy with fixed exterior and explicit geometric reference. No exact manufacturer/serial,interior or takeoff/landing calibration."
+}

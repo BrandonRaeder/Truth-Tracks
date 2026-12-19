@@ -1,0 +1,93 @@
+{
+  "mesh": "/Game/Nature/Rocks/SM_RockFace01",
+  "dimensions_m": [
+    7.108274230957031,
+    7.314817199707031,
+    1.4650123596191407
+  ],
+  "bounds_origin_m": [
+    1.52587890625e-07,
+    -1.52587890625e-07,
+    0.7325061798095703
+  ],
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/rock_face_01",
+  "source_variant": "rock_face_01",
+  "nanite": true,
+  "source_mean_linear_rgb": [
+    0.17035019035119184,
+    0.129859460988052,
+    0.07768842591044729
+  ],
+  "colour_transfer": "1 - (1 - target_linear_rgb) ** (source_linear_rgb / source_mean_linear_rgb)",
+  "provenance": {
+    "asset": "rock_face_01",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "source": "https://polyhaven.com/a/rock_face_01",
+    "resolution": "2k",
+    "fetched_utc": "2026-10-13T04:37:10.364731+00:00",
+    "files": [
+      {
+        "path": "rock_face_01.blend",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/rock_face_01/rock_face_01_2k.blend",
+        "sha256": "b23e25c14db4a5eba8212de8708a0f1838ba4b90c41f0ab88a01b6eff4766443",
+        "md5": "8dc4910c00655e00164bbe07e918b80c",
+        "bytes": 980672
+      },
+      {
+        "path": "textures/rock_face_01_nor_gl_2k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/rock_face_01/rock_face_01_nor_gl_2k.exr",
+        "sha256": "29c050b1561fefd27b625156f75a7939eae5e9a59a86db2aabd3babc561e0e25",
+        "md5": "c6529d3c0efe167d882c319d81428d35",
+        "bytes": 8249692
+      },
+      {
+        "path": "textures/rock_face_01_rough_2k.exr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/rock_face_01/rock_face_01_rough_2k.exr",
+        "sha256": "5f6c95cf88bf2a399379398b3e67f0d073ac1e5a58e751bc43a61563995ddb04",
+        "md5": "f566394cd4a445c35a16cf5f72774b86",
+        "bytes": 1326638
+      },
+      {
+        "path": "textures/rock_face_01_diff_2k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_face_01/rock_face_01_diff_2k.jpg",
+        "sha256": "447525a84e88138bdaecd90d6a3dd957bd81031a8652fa1809c7a3af0033f465",
+        "md5": "40424b085d788e1a6c0abf274e3501d3",
+        "bytes": 3167302
+      }
+    ]
+  },
+  "geometry_preparation": {
+    "source": "rock_face_01",
+    "dimensions_m": [
+      7.108273983001709,
+      7.314817428588867,
+      1.4650123119354248
+    ],
+    "origin": "XY bounds centre; Z minimum",
+    "license": "CC0-1.0",
+    "source_polygons": 20174,
+    "source_area_normal": [
+      -0.031153421849012375,
+      -0.6891366839408875,
+      0.7239614129066467
+    ],
+    "canonical_rotation_wxyz": [
+      0.9284291863441467,
+      -0.37113046646118164,
+      0.016777489334344864,
+      0.0
+    ],
+    "geometry_change": "Rigid orientation plus smooth taper of the cut boundary to Z=0; interior and all source UVs unchanged; no scale change",
+    "rim_width_m": 0.6,
+    "rim_vertices": 3998,
+    "total_vertices": 10531,
+    "boundary_vertices": 888
+  },
+  "mesh_revision_guid": "626BDF3C-4FC1-E99C-6470-5D89FC66D49D",
+  "support_geometry": {
+    "file": "data/assets/prepared/rock_face_01/support.json",
+    "sha256": "fef9a7d0767fab5d653279fe8c3aab0f75105178e42abe32351627a46bcba960"
+  }
+}

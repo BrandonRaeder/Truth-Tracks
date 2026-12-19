@@ -1,0 +1,62 @@
+{
+ "note": "Scene-generation benchmark locations (tools/bench_scene_gen_v1.py). Benchmark inputs only; no tool special-cases them.",
+ "locations": {
+  "littleton": {
+   "description": "Denver suburb (south, Littleton / Centennial residential), the scene-gen benchmark",
+   "latitude": 39.59,
+   "longitude": -104.942,
+   "radius_m": 400,
+   "utc": "2026-07-15T18:00:00Z"
+  },
+  "arvada": {
+   "description": "Denver suburb (north-west, Arvada), profiling only",
+   "latitude": 39.812,
+   "longitude": -105.086,
+   "radius_m": 400,
+   "utc": "2026-07-15T18:00:00Z"
+  },
+  "littleton_1km_east": {
+   "description": "1.0 km east of the Littleton benchmark: an 'Update scene here' move after a Littleton build (run with --cache-from that build)",
+   "latitude": 39.59,
+   "longitude": -104.9303,
+   "radius_m": 400,
+   "utc": "2026-07-15T18:00:00Z"
+  },
+  "littleton_move_ne": {
+   "description": "0.9 km north + 0.3 km east of Littleton (not on the warm-up ring): first-visit move after a Littleton build",
+   "latitude": 39.598108,
+   "longitude": -104.938495,
+   "radius_m": 400,
+   "utc": "2026-07-15T18:00:00Z"
+  },
+  "botlek": {
+   "description": "Botlek port, Rotterdam (NL): non-US imagery/elevation profile, port industry; local OSM via a new Geofabrik region",
+   "latitude": 51.88,
+   "longitude": 4.3,
+   "radius_m": 400,
+   "utc": "2026-07-15T12:00:00Z"
+  },
+  "peru_andes": {
+   "description": "Andes village, Junin (PE), 3840 m: global baseline imagery/DSM, live Overpass until a region extract exists",
+   "latitude": -11.76335857,
+   "longitude": -75.61285297,
+   "radius_m": 400,
+   "utc": "2026-07-15T17:00:00Z"
+  },
+  "hoh": {
+   "description": "Hoh rainforest (WA): dense temperate forest",
+   "latitude": 47.859,
+   "longitude": -123.935,
+   "radius_m": 400,
+   "utc": "2026-07-15T20:00:00Z"
+  },
+  "sandiego_full": {
+   "description": "San Diego airport / harbour with every dynamic asset (lanes + traffic, removed-object placement incl. aircraft / boats, crowd, wildlife)",
+   "latitude": 32.7315,
+   "longitude": -117.1895,
+   "radius_m": 400,
+   "utc": "2026-07-15T20:00:00Z",
+   "world_only": false
+  }
+ }
+}

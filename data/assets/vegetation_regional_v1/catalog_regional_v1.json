@@ -1,0 +1,3712 @@
+{
+  "schema": "truthtracks.vegetation_procedural_catalog.v1",
+  "generated_utc": "2026-10-18T21:58:18.183544+00:00",
+  "generator": {
+    "geometry": "tools/generate_regional_trees_v1_blender.py (reuses tools/generate_procedural_vegetation_v1_blender.py)",
+    "textures": "tools/build_regional_tree_textures_v1.py",
+    "sources": "tools/fetch_regional_tree_textures_v1.py",
+    "driver": "tools/run_regional_trees_v1.py",
+    "code_license": "original project code (no third-party code)"
+  },
+  "license": "Geometry: original procedural output (CC0-1.0). Textures: CC0-1.0 (ambientCG, Poly Haven) and CC0 derivatives / procedural.",
+  "conventions": {
+    "units": "metres",
+    "up": "+Z",
+    "pivot": "base centre at z=0 (ground contact)",
+    "fbx_axes": "axis_forward=-Y, axis_up=Z, FBX_SCALE_UNITS (project convention)",
+    "lods": "as vegetation_procedural_v1: LOD0 full, LOD1 ~50 %, LOD2 ~15 %, LOD3 = 3 crossed impostor quads",
+    "materials": "slot 0 bark (opaque), slot 1 leaf card (masked, two sided); slot_textures name the files per slot; use *_Normal_DX in Unreal (GL variants are for Blender)",
+    "vertex_color_Col": "R crown AO proxy, G normalised height, B per-element random (wind phase), A hierarchy level (0 trunk .. 1 leaf)",
+    "textures_dir": "data/assets/vegetation_regional_v1/textures"
+  },
+  "texture_manifest": {
+    "path": "data/assets/vegetation_regional_v1/textures/textures_regional_v1.json",
+    "sha256": "27ff1dede71d4ed0852faf141ed9410def86c1c49739cf49827c16a2b4cb405b"
+  },
+  "source_provenance": {
+    "path": "data/assets/vegetation_regional_v1/_sources/provenance_regional_v1.json",
+    "sha256": "d54aa3c19542192ea12c320ba1ea15b7ba41f0611157770380bd7c85a6aab01b"
+  },
+  "contact_sheet": {
+    "path": "reports/screenshots/progress/regional_trees_v1.png",
+    "sha256": "f8efc8d4ca5027a347786e014714327677b185ab546ef499c087ff0ea8c66542"
+  },
+  "assets": [
+    {
+      "asset_id": "cypress_a",
+      "species": "cypress",
+      "variant": "a",
+      "subtype": null,
+      "latin": "Cupressus sempervirens 'Stricta' (Mediterranean / Italian cypress)",
+      "kind": "conifer",
+      "biomes": [
+        "mediterranean"
+      ],
+      "land_use": [
+        "roadside",
+        "cemetery",
+        "villa_garden",
+        "field_boundary",
+        "windbreak"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20268018,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 27768,
+          "vertices": 37026,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_a_LOD0.fbx",
+            "sha256": "282b296452a1775f588b411f080a37bed70b2851225ccea133e0bbee9314292d",
+            "bytes": 1508188
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 14448,
+          "vertices": 18424,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_a_LOD1.fbx",
+            "sha256": "8165bd2015521e204619a7edfed70348f031a6e71de65450ee6ef92dda37cdb1",
+            "bytes": 778284
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 4377,
+          "vertices": 5849,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_a_LOD2.fbx",
+            "sha256": "9843971878dbc40434e25b854fb7908f4bfd43f5fd9307c240fdf494ee1d2a86",
+            "bytes": 268172
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_a_LOD3.fbx",
+            "sha256": "05cdaaedcbc9315366cab524e7fd767524d2be0d03fc62c5bf50bcfbfbff801e",
+            "bytes": 20220
+          }
+        }
+      ],
+      "material_slots": [
+        "M_cypress_Bark",
+        "M_cypress_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 18.746,
+      "crown_diameter_m": 3.257,
+      "bounds_m": [
+        [
+          -1.190000057220459,
+          -1.246000051498413,
+          -0.01600000075995922
+        ],
+        [
+          2.066999912261963,
+          1.725000023841858,
+          18.746000289916992
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_cypress_a_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          1024
+        ],
+        "extent_m": [
+          4.523207178115845,
+          19.137262727320195
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_cypress_a_Impostor_BaseColor.png",
+          "sha256": "552f8c75c67e8aaad098ef20797a10f5a8a82a0c1c266f08e462b6e85d68ad27"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 27768,
+        "LOD1": 14448,
+        "LOD2": 4377,
+        "LOD3": 6
+      },
+      "cards_lod0": 5306,
+      "cards_lod1": 2361,
+      "cards_lod2": 823,
+      "branches": 315,
+      "generator_params": {
+        "height": [
+          18,
+          21
+        ],
+        "trunk": {
+          "len": 0.97,
+          "r": 0.011,
+          "lean": 2
+        },
+        "min_r": 0.004,
+        "levels": [
+          {
+            "segs": 24,
+            "gnarl": 0.015,
+            "trop": 0.02,
+            "radial": 10,
+            "tip": 0.1,
+            "taper_exp": 0.9
+          },
+          {
+            "count": [
+              60,
+              72
+            ],
+            "start": 0.03,
+            "angle": 20,
+            "angle_jit": 7,
+            "len": 0.11,
+            "rad": 0.4,
+            "segs": 4,
+            "gnarl": 0.06,
+            "trop": 0.14,
+            "radial": 4,
+            "env": "columnar",
+            "tip": 0.3,
+            "phyllo": 137.5
+          },
+          {
+            "count": [
+              3,
+              5
+            ],
+            "start": 0.2,
+            "angle": 28,
+            "len": 0.55,
+            "rad": 0.5,
+            "segs": 2,
+            "gnarl": 0.1,
+            "trop": 0.12,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            1,
+            2
+          ],
+          "density": 22,
+          "card": 0.45,
+          "t0": 0.08,
+          "along": 0.85,
+          "up": 0.35,
+          "droop": 0.04,
+          "parent_factor": 0.7
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_cypress_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_BaseColor.jpg",
+              "sha256": "e72eeda8438d801e57ad5d4551cbda743e0d1e3ec7fea71d4d334df336382a5b"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_GL.jpg",
+              "sha256": "c5b20c962e618dc558a26c6207682dc810b0f824044d173868c394465ffefd39"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_DX.jpg",
+              "sha256": "cab1fccc53d738a15271492299ea7abf8b09803933531628b15981a9cf3508a1"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Roughness.jpg",
+              "sha256": "236874ef78c1d265689211c84a1ed7a361e28457e3e10ba16d6475b2c6c61f1d"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "chinese_cedar_bark",
+              "page": "https://polyhaven.com/a/chinese_cedar_bark",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_diff_2k.jpg",
+                  "sha256": "e72eeda8438d801e57ad5d4551cbda743e0d1e3ec7fea71d4d334df336382a5b"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_nor_gl_2k.jpg",
+                  "sha256": "c5b20c962e618dc558a26c6207682dc810b0f824044d173868c394465ffefd39"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_nor_dx_2k.jpg",
+                  "sha256": "cab1fccc53d738a15271492299ea7abf8b09803933531628b15981a9cf3508a1"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_rough_2k.jpg",
+                  "sha256": "236874ef78c1d265689211c84a1ed7a361e28457e3e10ba16d6475b2c6c61f1d"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_cypress_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+              "sha256": "493dc4f601cb0ce6b96b95989b81f55076be8db1ee734fcc2b4f61fe6a355ac0"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_GL.png",
+              "sha256": "4f2638fa3626495235d57efe372940b23784036edc041afd5d96aa09739f19de"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_DX.png",
+              "sha256": "4500714ae78785dfa2da6950f5fee66e35b944da87052afbe6d51b24a9e62ae5"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "ambientcg",
+              "id": "LeafSet019",
+              "page": "https://ambientcg.com/a/LeafSet019",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Color.jpg",
+                  "sha256": "fb710279acab55ffc135014857ca24369e63c6224871608def297bd93c392fad"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Opacity.jpg",
+                  "sha256": "1ced7951d7efae9894855f4d551c125ffcf469d14838ed0f31790992b9843f7f"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_NormalGL.jpg",
+                  "sha256": "f6def3f1c0d51aab88b632db7df7318de213b1b59f4f2239fbce4ca133b3d13b"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_NormalDX.jpg",
+                  "sha256": "466c30575dc48ff74dfd2aa08df39c88cd497b97f28d124ffb023883210f18fe"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Roughness.jpg",
+                  "sha256": "a008faecd8f0810b3581efa8f99b074bf89c9be540eb6ddab5cc1ece90b43528"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slot_textures": {
+        "M_cypress_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_cypress_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 11.6
+    },
+    {
+      "asset_id": "cypress_b",
+      "species": "cypress",
+      "variant": "b",
+      "subtype": null,
+      "latin": "Cupressus sempervirens 'Stricta' (Mediterranean / Italian cypress)",
+      "kind": "conifer",
+      "biomes": [
+        "mediterranean"
+      ],
+      "land_use": [
+        "roadside",
+        "cemetery",
+        "villa_garden",
+        "field_boundary",
+        "windbreak"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20268035,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 25394,
+          "vertices": 33276,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_b_LOD0.fbx",
+            "sha256": "5d827483bc92e259463a5894920cc01c2d604304a8af61737e367215b32894d4",
+            "bytes": 1384972
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 13408,
+          "vertices": 16712,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_b_LOD1.fbx",
+            "sha256": "7d7d2b0459d08f3ae262ad9003dc321a4647247768ff41b07dc1adb0fe4f2d32",
+            "bytes": 718508
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 4007,
+          "vertices": 5275,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_b_LOD2.fbx",
+            "sha256": "ae9ebb9097ff1bfe9023783003e0a8feb54bb88affc00fe83c07832ef003e5d3",
+            "bytes": 246492
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_b_LOD3.fbx",
+            "sha256": "936f025a0e046e60dd0b6dff5d6b9fb2c83727bc7183dbb51b3483f6e49ca1e6",
+            "bytes": 20220
+          }
+        }
+      ],
+      "material_slots": [
+        "M_cypress_Bark",
+        "M_cypress_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 15.494,
+      "crown_diameter_m": 3.367,
+      "bounds_m": [
+        [
+          -1.5140000581741333,
+          -1.2680000066757202,
+          -0.0020000000949949026
+        ],
+        [
+          1.8530000448226929,
+          1.2419999837875366,
+          15.494000434875488
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_cypress_b_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          1024
+        ],
+        "extent_m": [
+          3.8300146222114564,
+          15.805818889182992
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_cypress_b_Impostor_BaseColor.png",
+          "sha256": "51ca61aa18c591455e28f13ce6349c8c033b6d483895f8d27299c6d40f9b1fb6"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 25394,
+        "LOD1": 13408,
+        "LOD2": 4007,
+        "LOD3": 6
+      },
+      "cards_lod0": 4642,
+      "cards_lod1": 2041,
+      "cards_lod2": 723,
+      "branches": 331,
+      "generator_params": {
+        "height": [
+          14,
+          16
+        ],
+        "trunk": {
+          "len": 0.97,
+          "r": 0.011,
+          "lean": 2
+        },
+        "min_r": 0.004,
+        "levels": [
+          {
+            "segs": 24,
+            "gnarl": 0.015,
+            "trop": 0.02,
+            "radial": 10,
+            "tip": 0.1,
+            "taper_exp": 0.9
+          },
+          {
+            "count": [
+              60,
+              72
+            ],
+            "start": 0.03,
+            "angle": 20,
+            "angle_jit": 7,
+            "len": 0.11,
+            "rad": 0.4,
+            "segs": 4,
+            "gnarl": 0.06,
+            "trop": 0.14,
+            "radial": 4,
+            "env": "columnar",
+            "tip": 0.3,
+            "phyllo": 137.5
+          },
+          {
+            "count": [
+              3,
+              5
+            ],
+            "start": 0.2,
+            "angle": 28,
+            "len": 0.55,
+            "rad": 0.5,
+            "segs": 2,
+            "gnarl": 0.1,
+            "trop": 0.12,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            1,
+            2
+          ],
+          "density": 22,
+          "card": 0.45,
+          "t0": 0.08,
+          "along": 0.85,
+          "up": 0.35,
+          "droop": 0.04,
+          "parent_factor": 0.7
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_cypress_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_BaseColor.jpg",
+              "sha256": "e72eeda8438d801e57ad5d4551cbda743e0d1e3ec7fea71d4d334df336382a5b"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_GL.jpg",
+              "sha256": "c5b20c962e618dc558a26c6207682dc810b0f824044d173868c394465ffefd39"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_DX.jpg",
+              "sha256": "cab1fccc53d738a15271492299ea7abf8b09803933531628b15981a9cf3508a1"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Roughness.jpg",
+              "sha256": "236874ef78c1d265689211c84a1ed7a361e28457e3e10ba16d6475b2c6c61f1d"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "chinese_cedar_bark",
+              "page": "https://polyhaven.com/a/chinese_cedar_bark",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_diff_2k.jpg",
+                  "sha256": "e72eeda8438d801e57ad5d4551cbda743e0d1e3ec7fea71d4d334df336382a5b"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_nor_gl_2k.jpg",
+                  "sha256": "c5b20c962e618dc558a26c6207682dc810b0f824044d173868c394465ffefd39"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_nor_dx_2k.jpg",
+                  "sha256": "cab1fccc53d738a15271492299ea7abf8b09803933531628b15981a9cf3508a1"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_rough_2k.jpg",
+                  "sha256": "236874ef78c1d265689211c84a1ed7a361e28457e3e10ba16d6475b2c6c61f1d"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_cypress_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+              "sha256": "493dc4f601cb0ce6b96b95989b81f55076be8db1ee734fcc2b4f61fe6a355ac0"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_GL.png",
+              "sha256": "4f2638fa3626495235d57efe372940b23784036edc041afd5d96aa09739f19de"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_DX.png",
+              "sha256": "4500714ae78785dfa2da6950f5fee66e35b944da87052afbe6d51b24a9e62ae5"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "ambientcg",
+              "id": "LeafSet019",
+              "page": "https://ambientcg.com/a/LeafSet019",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Color.jpg",
+                  "sha256": "fb710279acab55ffc135014857ca24369e63c6224871608def297bd93c392fad"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Opacity.jpg",
+                  "sha256": "1ced7951d7efae9894855f4d551c125ffcf469d14838ed0f31790992b9843f7f"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_NormalGL.jpg",
+                  "sha256": "f6def3f1c0d51aab88b632db7df7318de213b1b59f4f2239fbce4ca133b3d13b"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_NormalDX.jpg",
+                  "sha256": "466c30575dc48ff74dfd2aa08df39c88cd497b97f28d124ffb023883210f18fe"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Roughness.jpg",
+                  "sha256": "a008faecd8f0810b3581efa8f99b074bf89c9be540eb6ddab5cc1ece90b43528"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slot_textures": {
+        "M_cypress_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_cypress_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 10.4
+    },
+    {
+      "asset_id": "cypress_c",
+      "species": "cypress",
+      "variant": "c",
+      "subtype": null,
+      "latin": "Cupressus sempervirens 'Stricta' (Mediterranean / Italian cypress)",
+      "kind": "conifer",
+      "biomes": [
+        "mediterranean"
+      ],
+      "land_use": [
+        "roadside",
+        "cemetery",
+        "villa_garden",
+        "field_boundary",
+        "windbreak"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20268052,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 20269,
+          "vertices": 25777,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_c_LOD0.fbx",
+            "sha256": "ccafc6922507214874a354a6b46702c6c592bc153c1204e693cc38d1525e95c0",
+            "bytes": 1083612
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 11142,
+          "vertices": 13446,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_c_LOD1.fbx",
+            "sha256": "c715af8427f869f5f483da947c0ab65327ffd987b5976e176ede2206966de1c9",
+            "bytes": 583820
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 3290,
+          "vertices": 4228,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_c_LOD2.fbx",
+            "sha256": "800245ecec470fe994b96b543b17b7a4c339866567a3ad91b48dc2267ee2f3cf",
+            "bytes": 200428
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_c_LOD3.fbx",
+            "sha256": "de6ec33f144a874090ab595ef8c13803600aa618f27944cbd94423cc3baa8c05",
+            "bytes": 20220
+          }
+        }
+      ],
+      "material_slots": [
+        "M_cypress_Bark",
+        "M_cypress_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 12.147,
+      "crown_diameter_m": 2.435,
+      "bounds_m": [
+        [
+          -1.2690000534057617,
+          -1.1929999589920044,
+          -0.006000000052154064
+        ],
+        [
+          1.1660000085830688,
+          1.128000020980835,
+          12.147000312805176
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_cypress_c_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          1024
+        ],
+        "extent_m": [
+          2.6697403621673583,
+          12.396411797478795
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_cypress_c_Impostor_BaseColor.png",
+          "sha256": "b8825683ab12e70f2e1269d5c5c20e844a2e8f62b9895b9809b2411b436e59ed"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 20269,
+        "LOD1": 11142,
+        "LOD2": 3290,
+        "LOD3": 6
+      },
+      "cards_lod0": 3429,
+      "cards_lod1": 1527,
+      "cards_lod2": 555,
+      "branches": 317,
+      "generator_params": {
+        "height": [
+          10,
+          12
+        ],
+        "trunk": {
+          "len": 0.97,
+          "r": 0.011,
+          "lean": 2
+        },
+        "min_r": 0.004,
+        "levels": [
+          {
+            "segs": 24,
+            "gnarl": 0.015,
+            "trop": 0.02,
+            "radial": 10,
+            "tip": 0.1,
+            "taper_exp": 0.9
+          },
+          {
+            "count": [
+              60,
+              72
+            ],
+            "start": 0.03,
+            "angle": 20,
+            "angle_jit": 7,
+            "len": 0.11,
+            "rad": 0.4,
+            "segs": 4,
+            "gnarl": 0.06,
+            "trop": 0.14,
+            "radial": 4,
+            "env": "columnar",
+            "tip": 0.3,
+            "phyllo": 137.5
+          },
+          {
+            "count": [
+              3,
+              5
+            ],
+            "start": 0.2,
+            "angle": 28,
+            "len": 0.55,
+            "rad": 0.5,
+            "segs": 2,
+            "gnarl": 0.1,
+            "trop": 0.12,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            1,
+            2
+          ],
+          "density": 22,
+          "card": 0.45,
+          "t0": 0.08,
+          "along": 0.85,
+          "up": 0.35,
+          "droop": 0.04,
+          "parent_factor": 0.7
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_cypress_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_BaseColor.jpg",
+              "sha256": "e72eeda8438d801e57ad5d4551cbda743e0d1e3ec7fea71d4d334df336382a5b"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_GL.jpg",
+              "sha256": "c5b20c962e618dc558a26c6207682dc810b0f824044d173868c394465ffefd39"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_DX.jpg",
+              "sha256": "cab1fccc53d738a15271492299ea7abf8b09803933531628b15981a9cf3508a1"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Roughness.jpg",
+              "sha256": "236874ef78c1d265689211c84a1ed7a361e28457e3e10ba16d6475b2c6c61f1d"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "chinese_cedar_bark",
+              "page": "https://polyhaven.com/a/chinese_cedar_bark",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_diff_2k.jpg",
+                  "sha256": "e72eeda8438d801e57ad5d4551cbda743e0d1e3ec7fea71d4d334df336382a5b"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_nor_gl_2k.jpg",
+                  "sha256": "c5b20c962e618dc558a26c6207682dc810b0f824044d173868c394465ffefd39"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_nor_dx_2k.jpg",
+                  "sha256": "cab1fccc53d738a15271492299ea7abf8b09803933531628b15981a9cf3508a1"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_rough_2k.jpg",
+                  "sha256": "236874ef78c1d265689211c84a1ed7a361e28457e3e10ba16d6475b2c6c61f1d"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_cypress_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+              "sha256": "493dc4f601cb0ce6b96b95989b81f55076be8db1ee734fcc2b4f61fe6a355ac0"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_GL.png",
+              "sha256": "4f2638fa3626495235d57efe372940b23784036edc041afd5d96aa09739f19de"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_DX.png",
+              "sha256": "4500714ae78785dfa2da6950f5fee66e35b944da87052afbe6d51b24a9e62ae5"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "ambientcg",
+              "id": "LeafSet019",
+              "page": "https://ambientcg.com/a/LeafSet019",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Color.jpg",
+                  "sha256": "fb710279acab55ffc135014857ca24369e63c6224871608def297bd93c392fad"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Opacity.jpg",
+                  "sha256": "1ced7951d7efae9894855f4d551c125ffcf469d14838ed0f31790992b9843f7f"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_NormalGL.jpg",
+                  "sha256": "f6def3f1c0d51aab88b632db7df7318de213b1b59f4f2239fbce4ca133b3d13b"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_NormalDX.jpg",
+                  "sha256": "466c30575dc48ff74dfd2aa08df39c88cd497b97f28d124ffb023883210f18fe"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Roughness.jpg",
+                  "sha256": "a008faecd8f0810b3581efa8f99b074bf89c9be540eb6ddab5cc1ece90b43528"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slot_textures": {
+        "M_cypress_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_cypress_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 10.4
+    },
+    {
+      "asset_id": "cypress_d",
+      "species": "cypress",
+      "variant": "d",
+      "subtype": null,
+      "latin": "Cupressus sempervirens 'Stricta' (Mediterranean / Italian cypress)",
+      "kind": "conifer",
+      "biomes": [
+        "mediterranean"
+      ],
+      "land_use": [
+        "roadside",
+        "cemetery",
+        "villa_garden",
+        "field_boundary",
+        "windbreak"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20268069,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 39619,
+          "vertices": 54037,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_d_LOD0.fbx",
+            "sha256": "dcc9ffd2d997a8f29c20c12747d186108662338af8395465fd4cbb62fe8c4b30",
+            "bytes": 2193788
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 20383,
+          "vertices": 26709,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_d_LOD1.fbx",
+            "sha256": "0354701e0b9f8170f70e9cd7bf92b45038438a5b57ee535d32ef8946de66d841",
+            "bytes": 1120892
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 6265,
+          "vertices": 8605,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_d_LOD2.fbx",
+            "sha256": "5655ebeaf03bec56eb998161f75ce7e382e4750cc84f10db221f6212e8b0aa72",
+            "bytes": 384620
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/cypress/cypress_d_LOD3.fbx",
+            "sha256": "0b356bca8c3c31e5e0373e2e0801a68d63ec1730309d7fc10cecfb280df9774c",
+            "bytes": 20220
+          }
+        }
+      ],
+      "material_slots": [
+        "M_cypress_Bark",
+        "M_cypress_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 24.176,
+      "crown_diameter_m": 3.505,
+      "bounds_m": [
+        [
+          -1.5049999952316284,
+          -1.9240000247955322,
+          -0.009999999776482582
+        ],
+        [
+          1.7690000534057617,
+          1.5809999704360962,
+          24.176000595092773
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_cypress_d_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          1024
+        ],
+        "extent_m": [
+          5.249458765983582,
+          24.66965884640813
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_cypress_d_Impostor_BaseColor.png",
+          "sha256": "aaa6b4219bc88b1fe87ffbced851244afc688d4d08e57fcdc8dec43cb0879806"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 39619,
+        "LOD1": 20383,
+        "LOD2": 6265,
+        "LOD3": 6
+      },
+      "cards_lod0": 7983,
+      "cards_lod1": 3601,
+      "cards_lod2": 1265,
+      "branches": 380,
+      "generator_params": {
+        "height": [
+          21,
+          24
+        ],
+        "trunk": {
+          "len": 0.97,
+          "r": 0.011,
+          "lean": 2
+        },
+        "min_r": 0.004,
+        "levels": [
+          {
+            "segs": 24,
+            "gnarl": 0.015,
+            "trop": 0.02,
+            "radial": 10,
+            "tip": 0.1,
+            "taper_exp": 0.9
+          },
+          {
+            "count": [
+              60,
+              72
+            ],
+            "start": 0.03,
+            "angle": 20,
+            "angle_jit": 7,
+            "len": 0.11,
+            "rad": 0.4,
+            "segs": 4,
+            "gnarl": 0.06,
+            "trop": 0.14,
+            "radial": 4,
+            "env": "columnar",
+            "tip": 0.3,
+            "phyllo": 137.5
+          },
+          {
+            "count": [
+              3,
+              5
+            ],
+            "start": 0.2,
+            "angle": 28,
+            "len": 0.55,
+            "rad": 0.5,
+            "segs": 2,
+            "gnarl": 0.1,
+            "trop": 0.12,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            1,
+            2
+          ],
+          "density": 22,
+          "card": 0.45,
+          "t0": 0.08,
+          "along": 0.85,
+          "up": 0.35,
+          "droop": 0.04,
+          "parent_factor": 0.7
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_cypress_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_BaseColor.jpg",
+              "sha256": "e72eeda8438d801e57ad5d4551cbda743e0d1e3ec7fea71d4d334df336382a5b"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_GL.jpg",
+              "sha256": "c5b20c962e618dc558a26c6207682dc810b0f824044d173868c394465ffefd39"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_DX.jpg",
+              "sha256": "cab1fccc53d738a15271492299ea7abf8b09803933531628b15981a9cf3508a1"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Roughness.jpg",
+              "sha256": "236874ef78c1d265689211c84a1ed7a361e28457e3e10ba16d6475b2c6c61f1d"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "chinese_cedar_bark",
+              "page": "https://polyhaven.com/a/chinese_cedar_bark",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_diff_2k.jpg",
+                  "sha256": "e72eeda8438d801e57ad5d4551cbda743e0d1e3ec7fea71d4d334df336382a5b"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_nor_gl_2k.jpg",
+                  "sha256": "c5b20c962e618dc558a26c6207682dc810b0f824044d173868c394465ffefd39"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_nor_dx_2k.jpg",
+                  "sha256": "cab1fccc53d738a15271492299ea7abf8b09803933531628b15981a9cf3508a1"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/chinese_cedar_bark/chinese_cedar_bark_rough_2k.jpg",
+                  "sha256": "236874ef78c1d265689211c84a1ed7a361e28457e3e10ba16d6475b2c6c61f1d"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_cypress_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+              "sha256": "493dc4f601cb0ce6b96b95989b81f55076be8db1ee734fcc2b4f61fe6a355ac0"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_GL.png",
+              "sha256": "4f2638fa3626495235d57efe372940b23784036edc041afd5d96aa09739f19de"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_DX.png",
+              "sha256": "4500714ae78785dfa2da6950f5fee66e35b944da87052afbe6d51b24a9e62ae5"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "ambientcg",
+              "id": "LeafSet019",
+              "page": "https://ambientcg.com/a/LeafSet019",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Color.jpg",
+                  "sha256": "fb710279acab55ffc135014857ca24369e63c6224871608def297bd93c392fad"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Opacity.jpg",
+                  "sha256": "1ced7951d7efae9894855f4d551c125ffcf469d14838ed0f31790992b9843f7f"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_NormalGL.jpg",
+                  "sha256": "f6def3f1c0d51aab88b632db7df7318de213b1b59f4f2239fbce4ca133b3d13b"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_NormalDX.jpg",
+                  "sha256": "466c30575dc48ff74dfd2aa08df39c88cd497b97f28d124ffb023883210f18fe"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet019_2K-JPG.zip#LeafSet019_2K-JPG_Roughness.jpg",
+                  "sha256": "a008faecd8f0810b3581efa8f99b074bf89c9be540eb6ddab5cc1ece90b43528"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slot_textures": {
+        "M_cypress_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_cypress_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_cypress_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_cypress_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 12.9
+    },
+    {
+      "asset_id": "stone_pine_a",
+      "species": "stone_pine",
+      "variant": "a",
+      "subtype": null,
+      "latin": "Pinus pinea (stone / umbrella pine)",
+      "kind": "conifer",
+      "biomes": [
+        "mediterranean"
+      ],
+      "land_use": [
+        "coastal_dune",
+        "park",
+        "avenue",
+        "pine_forest"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20269018,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 43900,
+          "vertices": 59492,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_a_LOD0.fbx",
+            "sha256": "8fe419490a600bfdd2bee6ec917f2ff3f04bd4b4861af95da4abcedc4f8f985c",
+            "bytes": 2316012
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 21151,
+          "vertices": 28391,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_a_LOD1.fbx",
+            "sha256": "4da7ad0be763b34c8000f9596dbd4e7bfc576a876adebd45f05dbf8d7fc224bb",
+            "bytes": 1142284
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 6459,
+          "vertices": 9147,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_a_LOD2.fbx",
+            "sha256": "f63bfcffd886fb7190f26bcf0278831ba917bbd9cf47f94fc3f7061a062d1bdf",
+            "bytes": 393964
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_a_LOD3.fbx",
+            "sha256": "2223564ca6de452d468fe835089b2f9f03f380448b2896ff631cdcbbe2aa5af7",
+            "bytes": 20252
+          }
+        }
+      ],
+      "material_slots": [
+        "M_stone_pine_Bark",
+        "M_stone_pine_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 16.57,
+      "crown_diameter_m": 15.233,
+      "bounds_m": [
+        [
+          -10.324000358581543,
+          -7.176000118255615,
+          -0.02800000086426735
+        ],
+        [
+          4.908999919891357,
+          7.980000019073486,
+          16.56999969482422
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_stone_pine_a_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          376
+        ],
+        "extent_m": [
+          23.152537117004396,
+          16.930161111727358
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_stone_pine_a_Impostor_BaseColor.png",
+          "sha256": "09360bc13d9f37b12b148206291cc8a66ac4e999577eeab5f2d6ddd1ce60c106"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 43900,
+        "LOD1": 21151,
+        "LOD2": 6459,
+        "LOD3": 6
+      },
+      "cards_lod0": 8855,
+      "cards_lod1": 4030,
+      "cards_lod2": 1411,
+      "branches": 295,
+      "generator_params": {
+        "height": [
+          15,
+          17
+        ],
+        "trunk": {
+          "len": 0.68,
+          "r": 0.03,
+          "lean": 9
+        },
+        "min_r": 0.005,
+        "ceiling": 0.88,
+        "levels": [
+          {
+            "segs": 12,
+            "gnarl": 0.05,
+            "trop": 0.0,
+            "radial": 12,
+            "tip": 0.45,
+            "taper_exp": 0.8
+          },
+          {
+            "count": [
+              5,
+              7
+            ],
+            "start": 0.72,
+            "angle": 40,
+            "angle_jit": 10,
+            "len": 0.62,
+            "rad": 0.6,
+            "segs": 10,
+            "gnarl": 0.08,
+            "trop": 0.03,
+            "trop_tip": -0.04,
+            "radial": 8,
+            "env": "uniform",
+            "tip": 0.2
+          },
+          {
+            "count": [
+              7,
+              10
+            ],
+            "start": 0.25,
+            "angle": 52,
+            "len": 0.55,
+            "rad": 0.5,
+            "segs": 6,
+            "gnarl": 0.1,
+            "trop": 0.02,
+            "flatten": 0.3,
+            "radial": 4,
+            "env": "flat",
+            "tip": 0.3
+          },
+          {
+            "count": [
+              5,
+              7
+            ],
+            "start": 0.2,
+            "angle": 50,
+            "len": 0.5,
+            "rad": 0.5,
+            "segs": 3,
+            "gnarl": 0.12,
+            "trop": 0.05,
+            "flatten": 0.5,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            2,
+            3
+          ],
+          "density": 20,
+          "card": 0.8,
+          "t0": 0.25,
+          "mode": "horizontal",
+          "droop": 0.03,
+          "parent_factor": 0.4
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_stone_pine_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_BaseColor.jpg",
+              "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_GL.jpg",
+              "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_DX.jpg",
+              "sha256": "fd470b8c5fb438aecb5af277f9c34e564076ad642a1484175798f833ad8ec970"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Roughness.jpg",
+              "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "pine_bark",
+              "page": "https://polyhaven.com/a/pine_bark",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_diff_2k.jpg",
+                  "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_gl_2k.jpg",
+                  "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_dx_2k.jpg",
+                  "sha256": "fd470b8c5fb438aecb5af277f9c34e564076ad642a1484175798f833ad8ec970"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_rough_2k.jpg",
+                  "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_stone_pine_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+              "sha256": "1b7d9ed442fbb39b0931ca5e422ef03906f2b4747cb15275f14fe39aac528668"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_GL.png",
+              "sha256": "9058a3f1dbf3562f8e69c7b776c09891168fad75999157a2c2f41dbc9d358951"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_DX.png",
+              "sha256": "adb087044ccfe3b1b824b254c28a537e1c1c22f0b6188fd8d5e8a7cf0704f326"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": []
+        }
+      ],
+      "slot_textures": {
+        "M_stone_pine_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_stone_pine_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 11.2
+    },
+    {
+      "asset_id": "stone_pine_b",
+      "species": "stone_pine",
+      "variant": "b",
+      "subtype": null,
+      "latin": "Pinus pinea (stone / umbrella pine)",
+      "kind": "conifer",
+      "biomes": [
+        "mediterranean"
+      ],
+      "land_use": [
+        "coastal_dune",
+        "park",
+        "avenue",
+        "pine_forest"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20269035,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 47782,
+          "vertices": 63486,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_b_LOD0.fbx",
+            "sha256": "bb9c4c5df7b3ac5c02fcf4a94238adbd5df58eb70c2f17a2c5660c8935c4f8cf",
+            "bytes": 2503804
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 22745,
+          "vertices": 29807,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_b_LOD1.fbx",
+            "sha256": "8d929dd3cc0653c2ad3845071767611e70c5a6c2b5b9bf0f54fdbf31d1db0d70",
+            "bytes": 1214748
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 6873,
+          "vertices": 9625,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_b_LOD2.fbx",
+            "sha256": "5636becb496376649b2fa4b447970253371f4e77be40fedcd6eef9855f37ab6c",
+            "bytes": 416396
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_b_LOD3.fbx",
+            "sha256": "6da32f69a6b06f33fb88f55923296898e2073e9f47974a30e5dc5661cb8578bc",
+            "bytes": 20252
+          }
+        }
+      ],
+      "material_slots": [
+        "M_stone_pine_Bark",
+        "M_stone_pine_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 12.467,
+      "crown_diameter_m": 12.453,
+      "bounds_m": [
+        [
+          -6.114999771118164,
+          -5.046000003814697,
+          -0.012000000104308128
+        ],
+        [
+          6.3379998207092285,
+          7.283999919891357,
+          12.467000007629395
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_stone_pine_b_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          424
+        ],
+        "extent_m": [
+          15.316891603469848,
+          12.728649063371122
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_stone_pine_b_Impostor_BaseColor.png",
+          "sha256": "ae0ac7f4b74f90184669c697c7c3bbb6429df854731454d8df2b0d1e283363ee"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 47782,
+        "LOD1": 22745,
+        "LOD2": 6873,
+        "LOD3": 6
+      },
+      "cards_lod0": 9205,
+      "cards_lod1": 4054,
+      "cards_lod2": 1459,
+      "branches": 387,
+      "generator_params": {
+        "height": [
+          12,
+          14
+        ],
+        "trunk": {
+          "len": 0.68,
+          "r": 0.03,
+          "lean": 9
+        },
+        "min_r": 0.005,
+        "ceiling": 0.88,
+        "levels": [
+          {
+            "segs": 12,
+            "gnarl": 0.05,
+            "trop": 0.0,
+            "radial": 12,
+            "tip": 0.45,
+            "taper_exp": 0.8
+          },
+          {
+            "count": [
+              5,
+              7
+            ],
+            "start": 0.72,
+            "angle": 40,
+            "angle_jit": 10,
+            "len": 0.62,
+            "rad": 0.6,
+            "segs": 10,
+            "gnarl": 0.08,
+            "trop": 0.03,
+            "trop_tip": -0.04,
+            "radial": 8,
+            "env": "uniform",
+            "tip": 0.2
+          },
+          {
+            "count": [
+              7,
+              10
+            ],
+            "start": 0.25,
+            "angle": 52,
+            "len": 0.55,
+            "rad": 0.5,
+            "segs": 6,
+            "gnarl": 0.1,
+            "trop": 0.02,
+            "flatten": 0.3,
+            "radial": 4,
+            "env": "flat",
+            "tip": 0.3
+          },
+          {
+            "count": [
+              5,
+              7
+            ],
+            "start": 0.2,
+            "angle": 50,
+            "len": 0.5,
+            "rad": 0.5,
+            "segs": 3,
+            "gnarl": 0.12,
+            "trop": 0.05,
+            "flatten": 0.5,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            2,
+            3
+          ],
+          "density": 20,
+          "card": 0.8,
+          "t0": 0.25,
+          "mode": "horizontal",
+          "droop": 0.03,
+          "parent_factor": 0.4
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_stone_pine_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_BaseColor.jpg",
+              "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_GL.jpg",
+              "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_DX.jpg",
+              "sha256": "fd470b8c5fb438aecb5af277f9c34e564076ad642a1484175798f833ad8ec970"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Roughness.jpg",
+              "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "pine_bark",
+              "page": "https://polyhaven.com/a/pine_bark",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_diff_2k.jpg",
+                  "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_gl_2k.jpg",
+                  "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_dx_2k.jpg",
+                  "sha256": "fd470b8c5fb438aecb5af277f9c34e564076ad642a1484175798f833ad8ec970"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_rough_2k.jpg",
+                  "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_stone_pine_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+              "sha256": "1b7d9ed442fbb39b0931ca5e422ef03906f2b4747cb15275f14fe39aac528668"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_GL.png",
+              "sha256": "9058a3f1dbf3562f8e69c7b776c09891168fad75999157a2c2f41dbc9d358951"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_DX.png",
+              "sha256": "adb087044ccfe3b1b824b254c28a537e1c1c22f0b6188fd8d5e8a7cf0704f326"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": []
+        }
+      ],
+      "slot_textures": {
+        "M_stone_pine_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_stone_pine_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 11.6
+    },
+    {
+      "asset_id": "stone_pine_c",
+      "species": "stone_pine",
+      "variant": "c",
+      "subtype": null,
+      "latin": "Pinus pinea (stone / umbrella pine)",
+      "kind": "conifer",
+      "biomes": [
+        "mediterranean"
+      ],
+      "land_use": [
+        "coastal_dune",
+        "park",
+        "avenue",
+        "pine_forest"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20269052,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 58497,
+          "vertices": 77973,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_c_LOD0.fbx",
+            "sha256": "03d1062da1596aa0a3f126f1ccd3a39b346d6706ca7192a08811ffeb32b6ec48",
+            "bytes": 3137292
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 36392,
+          "vertices": 49436,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_c_LOD1.fbx",
+            "sha256": "bdfee97a50bdddb5615623b783b356090bd14e5e3d05b6971ddbcd032c8082e2",
+            "bytes": 1964140
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 11197,
+          "vertices": 15987,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_c_LOD2.fbx",
+            "sha256": "a0b014b7251d49cd50f8cc7afe8d373829e06c98a5968d9e6aec161f59d8759a",
+            "bytes": 669724
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_c_LOD3.fbx",
+            "sha256": "45a9ab7b082030a387e465da3c5448925e1d85c9cbf00eb868ab224293e40213",
+            "bytes": 20252
+          }
+        }
+      ],
+      "material_slots": [
+        "M_stone_pine_Bark",
+        "M_stone_pine_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 19.145,
+      "crown_diameter_m": 19.404,
+      "bounds_m": [
+        [
+          -8.416000366210938,
+          -10.800999641418457,
+          -0.07699999958276749
+        ],
+        [
+          8.78499984741211,
+          8.604000091552734,
+          19.145000457763672
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_stone_pine_c_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          440
+        ],
+        "extent_m": [
+          22.85272029876709,
+          19.60479442715645
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_stone_pine_c_Impostor_BaseColor.png",
+          "sha256": "9da026dbeeca0971a80fd6912cb490d5a7552f944ceb1b6d60bf8d8aaf53e04f"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 58497,
+        "LOD1": 36392,
+        "LOD2": 11197,
+        "LOD3": 6
+      },
+      "cards_lod0": 11347,
+      "cards_lod1": 7143,
+      "cards_lod2": 2492,
+      "branches": 466,
+      "generator_params": {
+        "height": [
+          17,
+          19
+        ],
+        "trunk": {
+          "len": 0.68,
+          "r": 0.03,
+          "lean": 9
+        },
+        "min_r": 0.005,
+        "ceiling": 0.88,
+        "levels": [
+          {
+            "segs": 12,
+            "gnarl": 0.05,
+            "trop": 0.0,
+            "radial": 12,
+            "tip": 0.45,
+            "taper_exp": 0.8
+          },
+          {
+            "count": [
+              5,
+              7
+            ],
+            "start": 0.72,
+            "angle": 40,
+            "angle_jit": 10,
+            "len": 0.62,
+            "rad": 0.6,
+            "segs": 10,
+            "gnarl": 0.08,
+            "trop": 0.03,
+            "trop_tip": -0.04,
+            "radial": 8,
+            "env": "uniform",
+            "tip": 0.2
+          },
+          {
+            "count": [
+              7,
+              10
+            ],
+            "start": 0.25,
+            "angle": 52,
+            "len": 0.55,
+            "rad": 0.5,
+            "segs": 6,
+            "gnarl": 0.1,
+            "trop": 0.02,
+            "flatten": 0.3,
+            "radial": 4,
+            "env": "flat",
+            "tip": 0.3
+          },
+          {
+            "count": [
+              5,
+              7
+            ],
+            "start": 0.2,
+            "angle": 50,
+            "len": 0.5,
+            "rad": 0.5,
+            "segs": 3,
+            "gnarl": 0.12,
+            "trop": 0.05,
+            "flatten": 0.5,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            2,
+            3
+          ],
+          "density": 20,
+          "card": 0.8,
+          "t0": 0.25,
+          "mode": "horizontal",
+          "droop": 0.03,
+          "parent_factor": 0.4
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_stone_pine_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_BaseColor.jpg",
+              "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_GL.jpg",
+              "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_DX.jpg",
+              "sha256": "fd470b8c5fb438aecb5af277f9c34e564076ad642a1484175798f833ad8ec970"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Roughness.jpg",
+              "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "pine_bark",
+              "page": "https://polyhaven.com/a/pine_bark",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_diff_2k.jpg",
+                  "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_gl_2k.jpg",
+                  "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_dx_2k.jpg",
+                  "sha256": "fd470b8c5fb438aecb5af277f9c34e564076ad642a1484175798f833ad8ec970"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_rough_2k.jpg",
+                  "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_stone_pine_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+              "sha256": "1b7d9ed442fbb39b0931ca5e422ef03906f2b4747cb15275f14fe39aac528668"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_GL.png",
+              "sha256": "9058a3f1dbf3562f8e69c7b776c09891168fad75999157a2c2f41dbc9d358951"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_DX.png",
+              "sha256": "adb087044ccfe3b1b824b254c28a537e1c1c22f0b6188fd8d5e8a7cf0704f326"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": []
+        }
+      ],
+      "slot_textures": {
+        "M_stone_pine_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_stone_pine_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 10.0
+    },
+    {
+      "asset_id": "stone_pine_d",
+      "species": "stone_pine",
+      "variant": "d",
+      "subtype": null,
+      "latin": "Pinus pinea (stone / umbrella pine)",
+      "kind": "conifer",
+      "biomes": [
+        "mediterranean"
+      ],
+      "land_use": [
+        "coastal_dune",
+        "park",
+        "avenue",
+        "pine_forest"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20269069,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 42022,
+          "vertices": 54568,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_d_LOD0.fbx",
+            "sha256": "29ef688f5ae7c9a5444880efe9c087a0d890485b2860f8ce483e8809ce5e42a7",
+            "bytes": 2161772
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 20583,
+          "vertices": 26475,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_d_LOD1.fbx",
+            "sha256": "90dde86f593e580cc87b035671505e6ca64b9f1d4341d4a1faa96178f0477e95",
+            "bytes": 1082348
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 6117,
+          "vertices": 8443,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_d_LOD2.fbx",
+            "sha256": "e3d1497205cf25feee76f6ba91b799118b774ef73f77b3b69a1c0288e2950261",
+            "bytes": 366188
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/stone_pine/stone_pine_d_LOD3.fbx",
+            "sha256": "9457f26e7041dc2fdc7ea7d22769096079de873ddcf40d6cb38c3ac3276cb8b2",
+            "bytes": 20252
+          }
+        }
+      ],
+      "material_slots": [
+        "M_stone_pine_Bark",
+        "M_stone_pine_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 10.643,
+      "crown_diameter_m": 10.419,
+      "bounds_m": [
+        [
+          -4.267000198364258,
+          -3.990999937057495,
+          -0.032999999821186066
+        ],
+        [
+          5.642000198364258,
+          6.427000045776367,
+          10.642999649047852
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_stone_pine_d_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          416
+        ],
+        "extent_m": [
+          13.35382246017456,
+          10.88812120243907
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_stone_pine_d_Impostor_BaseColor.png",
+          "sha256": "76c3697710ca78f03c1051366b733b89fb55fa4f9700bf49d62b6079675abcc5"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 42022,
+        "LOD1": 20583,
+        "LOD2": 6117,
+        "LOD3": 6
+      },
+      "cards_lod0": 7684,
+      "cards_lod1": 3484,
+      "cards_lod2": 1252,
+      "branches": 391,
+      "generator_params": {
+        "height": [
+          9,
+          11
+        ],
+        "trunk": {
+          "len": 0.68,
+          "r": 0.03,
+          "lean": 9
+        },
+        "min_r": 0.005,
+        "ceiling": 0.88,
+        "levels": [
+          {
+            "segs": 12,
+            "gnarl": 0.05,
+            "trop": 0.0,
+            "radial": 12,
+            "tip": 0.45,
+            "taper_exp": 0.8
+          },
+          {
+            "count": [
+              5,
+              7
+            ],
+            "start": 0.72,
+            "angle": 40,
+            "angle_jit": 10,
+            "len": 0.62,
+            "rad": 0.6,
+            "segs": 10,
+            "gnarl": 0.08,
+            "trop": 0.03,
+            "trop_tip": -0.04,
+            "radial": 8,
+            "env": "uniform",
+            "tip": 0.2
+          },
+          {
+            "count": [
+              7,
+              10
+            ],
+            "start": 0.25,
+            "angle": 52,
+            "len": 0.55,
+            "rad": 0.5,
+            "segs": 6,
+            "gnarl": 0.1,
+            "trop": 0.02,
+            "flatten": 0.3,
+            "radial": 4,
+            "env": "flat",
+            "tip": 0.3
+          },
+          {
+            "count": [
+              5,
+              7
+            ],
+            "start": 0.2,
+            "angle": 50,
+            "len": 0.5,
+            "rad": 0.5,
+            "segs": 3,
+            "gnarl": 0.12,
+            "trop": 0.05,
+            "flatten": 0.5,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            2,
+            3
+          ],
+          "density": 20,
+          "card": 0.8,
+          "t0": 0.25,
+          "mode": "horizontal",
+          "droop": 0.03,
+          "parent_factor": 0.4
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_stone_pine_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_BaseColor.jpg",
+              "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_GL.jpg",
+              "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_DX.jpg",
+              "sha256": "fd470b8c5fb438aecb5af277f9c34e564076ad642a1484175798f833ad8ec970"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Roughness.jpg",
+              "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "pine_bark",
+              "page": "https://polyhaven.com/a/pine_bark",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_diff_2k.jpg",
+                  "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_gl_2k.jpg",
+                  "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_dx_2k.jpg",
+                  "sha256": "fd470b8c5fb438aecb5af277f9c34e564076ad642a1484175798f833ad8ec970"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_rough_2k.jpg",
+                  "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_stone_pine_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+              "sha256": "1b7d9ed442fbb39b0931ca5e422ef03906f2b4747cb15275f14fe39aac528668"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_GL.png",
+              "sha256": "9058a3f1dbf3562f8e69c7b776c09891168fad75999157a2c2f41dbc9d358951"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_DX.png",
+              "sha256": "adb087044ccfe3b1b824b254c28a537e1c1c22f0b6188fd8d5e8a7cf0704f326"
+            }
+          ],
+          "license": "CC0-1.0 (generated)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": []
+        }
+      ],
+      "slot_textures": {
+        "M_stone_pine_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_stone_pine_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_stone_pine_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_stone_pine_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 9.3
+    },
+    {
+      "asset_id": "eucalyptus_a",
+      "species": "eucalyptus",
+      "variant": "a",
+      "subtype": null,
+      "latin": "Eucalyptus spp. (generic; river red gum E. camaldulensis / blue gum E. globulus habit)",
+      "kind": "broadleaf",
+      "biomes": [
+        "mediterranean",
+        "tropical_savanna",
+        "arid_desert",
+        "temperate"
+      ],
+      "land_use": [
+        "woodland",
+        "plantation",
+        "riparian",
+        "roadside"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20270018,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 28350,
+          "vertices": 35966,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_a_LOD0.fbx",
+            "sha256": "06aa58f85c52a4f9bb8c0c16739d38a5a97be54e8b72c7dc67f0d938284cbb96",
+            "bytes": 1435036
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 13526,
+          "vertices": 17356,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_a_LOD1.fbx",
+            "sha256": "e0747b7e2209c374a2b3e7b1ae1d9cbff56240d4fed86eb412e071da49e82f95",
+            "bytes": 720572
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 3870,
+          "vertices": 5388,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_a_LOD2.fbx",
+            "sha256": "93f6c4a75e2b9df0c4d16839f2ae8c5b9cd76410ecc99e05a293b14730fbb384",
+            "bytes": 246140
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_a_LOD3.fbx",
+            "sha256": "43e2e82e60415db12d69a4bd84768dc22f0757805baf7c3a0905469942915473",
+            "bytes": 20252
+          }
+        }
+      ],
+      "material_slots": [
+        "M_eucalyptus_Bark",
+        "M_eucalyptus_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 23.433,
+      "crown_diameter_m": 16.186,
+      "bounds_m": [
+        [
+          -4.580999851226807,
+          -6.941999912261963,
+          -0.05999999865889549
+        ],
+        [
+          10.958999633789062,
+          9.244999885559082,
+          23.433000564575195
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_eucalyptus_a_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          524
+        ],
+        "extent_m": [
+          23.433107051849365,
+          23.96107054501772
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_eucalyptus_a_Impostor_BaseColor.png",
+          "sha256": "585d80c189c3ce505af7a9f9967bad62c2a8328ddda32b98d43bf364d5f20809"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 28350,
+        "LOD1": 13526,
+        "LOD2": 3870,
+        "LOD3": 6
+      },
+      "cards_lod0": 4930,
+      "cards_lod1": 2276,
+      "cards_lod2": 813,
+      "branches": 260,
+      "generator_params": {
+        "height": [
+          22,
+          25
+        ],
+        "trunk": {
+          "len": 0.5,
+          "r": 0.02,
+          "n": [
+            1,
+            2
+          ],
+          "tilt": 12,
+          "tilt_jit": 5,
+          "spread": 0.1,
+          "lean": 6
+        },
+        "min_r": 0.004,
+        "levels": [
+          {
+            "segs": 14,
+            "gnarl": 0.06,
+            "trop": 0.02,
+            "radial": 12,
+            "tip": 0.35,
+            "taper_exp": 0.8
+          },
+          {
+            "count": [
+              4,
+              6
+            ],
+            "start": 0.45,
+            "angle": 28,
+            "angle_jit": 12,
+            "len": 0.75,
+            "rad": 0.62,
+            "segs": 10,
+            "gnarl": 0.1,
+            "trop": 0.06,
+            "radial": 8,
+            "env": "spread",
+            "tip": 0.2
+          },
+          {
+            "count": [
+              6,
+              8
+            ],
+            "start": 0.25,
+            "angle": 42,
+            "len": 0.45,
+            "rad": 0.5,
+            "segs": 6,
+            "gnarl": 0.15,
+            "trop": 0.03,
+            "radial": 4,
+            "env": "taper",
+            "tip": 0.3
+          },
+          {
+            "count": [
+              6,
+              9
+            ],
+            "start": 0.25,
+            "angle": 40,
+            "len": 0.45,
+            "rad": 0.5,
+            "segs": 4,
+            "gnarl": 0.12,
+            "trop": -0.18,
+            "trop_tip": -0.15,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            2,
+            3
+          ],
+          "density": 13,
+          "card": 0.6,
+          "t0": 0.25,
+          "along": 0.3,
+          "up": -0.7,
+          "droop": 0.3,
+          "parent_factor": 0.35
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_eucalyptus_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_BaseColor.jpg",
+              "sha256": "72d0a664eb5fc5750312e33fc1c653dd9c105585f0eac91621d82514a6280c09"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_GL.jpg",
+              "sha256": "06ee89b5dfd61a9ed8f744c063e9df1b50504d711f23a815843e3149417a1cde"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_DX.jpg",
+              "sha256": "cc10318d9f0097dacbf78386db7af08701396d1cf738a4be6f4c076f4b3c1226"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Roughness.jpg",
+              "sha256": "4612038f25cefcb67af63f118475da4523bea228de7a99a51338c5970f7f25cb"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "bark_bluegum",
+              "page": "https://polyhaven.com/a/bark_bluegum",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_diff_2k.jpg",
+                  "sha256": "72d0a664eb5fc5750312e33fc1c653dd9c105585f0eac91621d82514a6280c09"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_nor_gl_2k.jpg",
+                  "sha256": "06ee89b5dfd61a9ed8f744c063e9df1b50504d711f23a815843e3149417a1cde"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_nor_dx_2k.jpg",
+                  "sha256": "cc10318d9f0097dacbf78386db7af08701396d1cf738a4be6f4c076f4b3c1226"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_rough_2k.jpg",
+                  "sha256": "4612038f25cefcb67af63f118475da4523bea228de7a99a51338c5970f7f25cb"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_eucalyptus_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+              "sha256": "daa0258b65cb7a5d3448e885151a445ea60f3d87148ed204b8b825ccf7105ac5"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_GL.png",
+              "sha256": "3415e7353eeb6d4e0f851a7c3ef27b8e5dee27dbea8756f15057a6f970b199f0"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_DX.png",
+              "sha256": "0e4a6b4fc7603d9df46ac645dd2aaac3180cea1ead36b335a2ecec748a072272"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "ambientcg",
+              "id": "LeafSet013",
+              "page": "https://ambientcg.com/a/LeafSet013",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Color.jpg",
+                  "sha256": "6c26ae34936e532d84305327e407a4959663771f111e02cae18706f49568150a"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Opacity.jpg",
+                  "sha256": "d2cbfec7d7484f29bda94689f77919afd5195ec0d9c3fba07df4e02bcff262e8"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_NormalGL.jpg",
+                  "sha256": "7a00fc140b0e026163557c428941320081854175a7fabd42beaee60d2555df01"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_NormalDX.jpg",
+                  "sha256": "3b0a1bcc75a4a1989d14bd57892bc318ca867c4f56dd2926cda1d77e0605ac14"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Roughness.jpg",
+                  "sha256": "e9652ea1fd08df6c13c0941640fd60db1eb3bfc9bd2c427b7b50129b739d14ec"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slot_textures": {
+        "M_eucalyptus_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_eucalyptus_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 8.2
+    },
+    {
+      "asset_id": "eucalyptus_b",
+      "species": "eucalyptus",
+      "variant": "b",
+      "subtype": null,
+      "latin": "Eucalyptus spp. (generic; river red gum E. camaldulensis / blue gum E. globulus habit)",
+      "kind": "broadleaf",
+      "biomes": [
+        "mediterranean",
+        "tropical_savanna",
+        "arid_desert",
+        "temperate"
+      ],
+      "land_use": [
+        "woodland",
+        "plantation",
+        "riparian",
+        "roadside"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20270035,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 58500,
+          "vertices": 69026,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_b_LOD0.fbx",
+            "sha256": "3c6e371d3e8aaa6ea747429e7f602372630de20ff7a5c7ff342e10c28494ade0",
+            "bytes": 2817788
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 31468,
+          "vertices": 38886,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_b_LOD1.fbx",
+            "sha256": "f7c01eb05fe0ce7353749ff79d1d7754f03122af3e5bd81f9791e45784c44039",
+            "bytes": 1586732
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 8604,
+          "vertices": 11728,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_b_LOD2.fbx",
+            "sha256": "f6a26d70799ee34c89bef10d1b476e439792840a59e96571c028f47131ea2f72",
+            "bytes": 507388
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_b_LOD3.fbx",
+            "sha256": "1baffb7420e466a212e03690b3c2d6b2cc0e3351370858d4f08597546899aed9",
+            "bytes": 20252
+          }
+        }
+      ],
+      "material_slots": [
+        "M_eucalyptus_Bark",
+        "M_eucalyptus_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 18.918,
+      "crown_diameter_m": 18.248,
+      "bounds_m": [
+        [
+          -7.281000137329102,
+          -9.177000045776367,
+          -0.09200000017881393
+        ],
+        [
+          5.034999847412109,
+          9.071999549865723,
+          18.917999267578125
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_eucalyptus_b_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          460
+        ],
+        "extent_m": [
+          21.514640502929687,
+          19.387642346322536
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_eucalyptus_b_Impostor_BaseColor.png",
+          "sha256": "fc1281e6a22039a9e577a87681ad71d161bdc30a7a8d57a05253d09f9e5f9b7e"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 58500,
+        "LOD1": 31468,
+        "LOD2": 8604,
+        "LOD3": 6
+      },
+      "cards_lod0": 8455,
+      "cards_lod1": 4719,
+      "cards_lod2": 1710,
+      "branches": 748,
+      "generator_params": {
+        "height": [
+          16,
+          19
+        ],
+        "trunk": {
+          "len": 0.5,
+          "r": 0.02,
+          "n": [
+            1,
+            2
+          ],
+          "tilt": 12,
+          "tilt_jit": 5,
+          "spread": 0.1,
+          "lean": 6
+        },
+        "min_r": 0.004,
+        "levels": [
+          {
+            "segs": 14,
+            "gnarl": 0.06,
+            "trop": 0.02,
+            "radial": 12,
+            "tip": 0.35,
+            "taper_exp": 0.8
+          },
+          {
+            "count": [
+              4,
+              6
+            ],
+            "start": 0.45,
+            "angle": 28,
+            "angle_jit": 12,
+            "len": 0.75,
+            "rad": 0.62,
+            "segs": 10,
+            "gnarl": 0.1,
+            "trop": 0.06,
+            "radial": 8,
+            "env": "spread",
+            "tip": 0.2
+          },
+          {
+            "count": [
+              6,
+              8
+            ],
+            "start": 0.25,
+            "angle": 42,
+            "len": 0.45,
+            "rad": 0.5,
+            "segs": 6,
+            "gnarl": 0.15,
+            "trop": 0.03,
+            "radial": 4,
+            "env": "taper",
+            "tip": 0.3
+          },
+          {
+            "count": [
+              6,
+              9
+            ],
+            "start": 0.25,
+            "angle": 40,
+            "len": 0.45,
+            "rad": 0.5,
+            "segs": 4,
+            "gnarl": 0.12,
+            "trop": -0.18,
+            "trop_tip": -0.15,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            2,
+            3
+          ],
+          "density": 13,
+          "card": 0.6,
+          "t0": 0.25,
+          "along": 0.3,
+          "up": -0.7,
+          "droop": 0.3,
+          "parent_factor": 0.35
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_eucalyptus_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_BaseColor.jpg",
+              "sha256": "72d0a664eb5fc5750312e33fc1c653dd9c105585f0eac91621d82514a6280c09"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_GL.jpg",
+              "sha256": "06ee89b5dfd61a9ed8f744c063e9df1b50504d711f23a815843e3149417a1cde"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_DX.jpg",
+              "sha256": "cc10318d9f0097dacbf78386db7af08701396d1cf738a4be6f4c076f4b3c1226"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Roughness.jpg",
+              "sha256": "4612038f25cefcb67af63f118475da4523bea228de7a99a51338c5970f7f25cb"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "bark_bluegum",
+              "page": "https://polyhaven.com/a/bark_bluegum",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_diff_2k.jpg",
+                  "sha256": "72d0a664eb5fc5750312e33fc1c653dd9c105585f0eac91621d82514a6280c09"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_nor_gl_2k.jpg",
+                  "sha256": "06ee89b5dfd61a9ed8f744c063e9df1b50504d711f23a815843e3149417a1cde"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_nor_dx_2k.jpg",
+                  "sha256": "cc10318d9f0097dacbf78386db7af08701396d1cf738a4be6f4c076f4b3c1226"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_rough_2k.jpg",
+                  "sha256": "4612038f25cefcb67af63f118475da4523bea228de7a99a51338c5970f7f25cb"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_eucalyptus_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+              "sha256": "daa0258b65cb7a5d3448e885151a445ea60f3d87148ed204b8b825ccf7105ac5"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_GL.png",
+              "sha256": "3415e7353eeb6d4e0f851a7c3ef27b8e5dee27dbea8756f15057a6f970b199f0"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_DX.png",
+              "sha256": "0e4a6b4fc7603d9df46ac645dd2aaac3180cea1ead36b335a2ecec748a072272"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "ambientcg",
+              "id": "LeafSet013",
+              "page": "https://ambientcg.com/a/LeafSet013",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Color.jpg",
+                  "sha256": "6c26ae34936e532d84305327e407a4959663771f111e02cae18706f49568150a"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Opacity.jpg",
+                  "sha256": "d2cbfec7d7484f29bda94689f77919afd5195ec0d9c3fba07df4e02bcff262e8"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_NormalGL.jpg",
+                  "sha256": "7a00fc140b0e026163557c428941320081854175a7fabd42beaee60d2555df01"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_NormalDX.jpg",
+                  "sha256": "3b0a1bcc75a4a1989d14bd57892bc318ca867c4f56dd2926cda1d77e0605ac14"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Roughness.jpg",
+                  "sha256": "e9652ea1fd08df6c13c0941640fd60db1eb3bfc9bd2c427b7b50129b739d14ec"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slot_textures": {
+        "M_eucalyptus_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_eucalyptus_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 14.1
+    },
+    {
+      "asset_id": "eucalyptus_c",
+      "species": "eucalyptus",
+      "variant": "c",
+      "subtype": null,
+      "latin": "Eucalyptus spp. (generic; river red gum E. camaldulensis / blue gum E. globulus habit)",
+      "kind": "broadleaf",
+      "biomes": [
+        "mediterranean",
+        "tropical_savanna",
+        "arid_desert",
+        "temperate"
+      ],
+      "land_use": [
+        "woodland",
+        "plantation",
+        "riparian",
+        "roadside"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20270052,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 26578,
+          "vertices": 31060,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_c_LOD0.fbx",
+            "sha256": "f1daf9c01972abb01eaacc574326a234b9a6cb26437e3420c497e8194b934ff1",
+            "bytes": 1278940
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 12411,
+          "vertices": 14711,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_c_LOD1.fbx",
+            "sha256": "c40496b11a6ec4dbc5f8552bdde0224f9065a99d487791e3c264e29965fc6f51",
+            "bytes": 629964
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 3069,
+          "vertices": 4043,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_c_LOD2.fbx",
+            "sha256": "2a6dabb0f1634beace7d837ddd499833297753c42ff7a13b9f4d60fd3b296cf7",
+            "bytes": 195324
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_c_LOD3.fbx",
+            "sha256": "ce55c97b6bc110f73e459c3d2a6208028a43ed6765dd7f06f7e2ce1ee739557c",
+            "bytes": 20252
+          }
+        }
+      ],
+      "material_slots": [
+        "M_eucalyptus_Bark",
+        "M_eucalyptus_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 14.195,
+      "crown_diameter_m": 9.558,
+      "bounds_m": [
+        [
+          -4.953999996185303,
+          -3.5420000553131104,
+          -0.04500000178813934
+        ],
+        [
+          4.604000091552734,
+          4.605999946594238,
+          14.194999694824219
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_eucalyptus_c_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          724
+        ],
+        "extent_m": [
+          10.290419778823853,
+          14.524025363922119
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_eucalyptus_c_Impostor_BaseColor.png",
+          "sha256": "636f3d76625ac47f7e56ff24d93c9ab55bf24011b4a573f26b2353900120f31f"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 26578,
+        "LOD1": 12411,
+        "LOD2": 3069,
+        "LOD3": 6
+      },
+      "cards_lod0": 3747,
+      "cards_lod1": 1627,
+      "cards_lod2": 558,
+      "branches": 349,
+      "generator_params": {
+        "height": [
+          12,
+          14
+        ],
+        "trunk": {
+          "len": 0.5,
+          "r": 0.02,
+          "n": [
+            1,
+            2
+          ],
+          "tilt": 12,
+          "tilt_jit": 5,
+          "spread": 0.1,
+          "lean": 6
+        },
+        "min_r": 0.004,
+        "levels": [
+          {
+            "segs": 14,
+            "gnarl": 0.06,
+            "trop": 0.02,
+            "radial": 12,
+            "tip": 0.35,
+            "taper_exp": 0.8
+          },
+          {
+            "count": [
+              4,
+              6
+            ],
+            "start": 0.45,
+            "angle": 28,
+            "angle_jit": 12,
+            "len": 0.75,
+            "rad": 0.62,
+            "segs": 10,
+            "gnarl": 0.1,
+            "trop": 0.06,
+            "radial": 8,
+            "env": "spread",
+            "tip": 0.2
+          },
+          {
+            "count": [
+              6,
+              8
+            ],
+            "start": 0.25,
+            "angle": 42,
+            "len": 0.45,
+            "rad": 0.5,
+            "segs": 6,
+            "gnarl": 0.15,
+            "trop": 0.03,
+            "radial": 4,
+            "env": "taper",
+            "tip": 0.3
+          },
+          {
+            "count": [
+              6,
+              9
+            ],
+            "start": 0.25,
+            "angle": 40,
+            "len": 0.45,
+            "rad": 0.5,
+            "segs": 4,
+            "gnarl": 0.12,
+            "trop": -0.18,
+            "trop_tip": -0.15,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            2,
+            3
+          ],
+          "density": 13,
+          "card": 0.6,
+          "t0": 0.25,
+          "along": 0.3,
+          "up": -0.7,
+          "droop": 0.3,
+          "parent_factor": 0.35
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_eucalyptus_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_BaseColor.jpg",
+              "sha256": "72d0a664eb5fc5750312e33fc1c653dd9c105585f0eac91621d82514a6280c09"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_GL.jpg",
+              "sha256": "06ee89b5dfd61a9ed8f744c063e9df1b50504d711f23a815843e3149417a1cde"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_DX.jpg",
+              "sha256": "cc10318d9f0097dacbf78386db7af08701396d1cf738a4be6f4c076f4b3c1226"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Roughness.jpg",
+              "sha256": "4612038f25cefcb67af63f118475da4523bea228de7a99a51338c5970f7f25cb"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "bark_bluegum",
+              "page": "https://polyhaven.com/a/bark_bluegum",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_diff_2k.jpg",
+                  "sha256": "72d0a664eb5fc5750312e33fc1c653dd9c105585f0eac91621d82514a6280c09"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_nor_gl_2k.jpg",
+                  "sha256": "06ee89b5dfd61a9ed8f744c063e9df1b50504d711f23a815843e3149417a1cde"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_nor_dx_2k.jpg",
+                  "sha256": "cc10318d9f0097dacbf78386db7af08701396d1cf738a4be6f4c076f4b3c1226"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_rough_2k.jpg",
+                  "sha256": "4612038f25cefcb67af63f118475da4523bea228de7a99a51338c5970f7f25cb"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_eucalyptus_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+              "sha256": "daa0258b65cb7a5d3448e885151a445ea60f3d87148ed204b8b825ccf7105ac5"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_GL.png",
+              "sha256": "3415e7353eeb6d4e0f851a7c3ef27b8e5dee27dbea8756f15057a6f970b199f0"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_DX.png",
+              "sha256": "0e4a6b4fc7603d9df46ac645dd2aaac3180cea1ead36b335a2ecec748a072272"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "ambientcg",
+              "id": "LeafSet013",
+              "page": "https://ambientcg.com/a/LeafSet013",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Color.jpg",
+                  "sha256": "6c26ae34936e532d84305327e407a4959663771f111e02cae18706f49568150a"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Opacity.jpg",
+                  "sha256": "d2cbfec7d7484f29bda94689f77919afd5195ec0d9c3fba07df4e02bcff262e8"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_NormalGL.jpg",
+                  "sha256": "7a00fc140b0e026163557c428941320081854175a7fabd42beaee60d2555df01"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_NormalDX.jpg",
+                  "sha256": "3b0a1bcc75a4a1989d14bd57892bc318ca867c4f56dd2926cda1d77e0605ac14"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Roughness.jpg",
+                  "sha256": "e9652ea1fd08df6c13c0941640fd60db1eb3bfc9bd2c427b7b50129b739d14ec"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slot_textures": {
+        "M_eucalyptus_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_eucalyptus_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 11.5
+    },
+    {
+      "asset_id": "eucalyptus_d",
+      "species": "eucalyptus",
+      "variant": "d",
+      "subtype": null,
+      "latin": "Eucalyptus spp. (generic; river red gum E. camaldulensis / blue gum E. globulus habit)",
+      "kind": "broadleaf",
+      "biomes": [
+        "mediterranean",
+        "tropical_savanna",
+        "arid_desert",
+        "temperate"
+      ],
+      "land_use": [
+        "woodland",
+        "plantation",
+        "riparian",
+        "roadside"
+      ],
+      "placement": null,
+      "generator": "tools/generate_regional_trees_v1_blender.py",
+      "seed": 20270069,
+      "lods": [
+        {
+          "lod": 0,
+          "tris": 28069,
+          "vertices": 36035,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_d_LOD0.fbx",
+            "sha256": "1167b1221f0fe8c134fa282cc9e3fd3bbbd55e2f29a3febebc72a59d8505c41f",
+            "bytes": 1427676
+          }
+        },
+        {
+          "lod": 1,
+          "tris": 13328,
+          "vertices": 17292,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_d_LOD1.fbx",
+            "sha256": "32528ea0ef2d90a8b99668c531404067cf26e33819ec179e1dd949b82e91455f",
+            "bytes": 713612
+          }
+        },
+        {
+          "lod": 2,
+          "tris": 4011,
+          "vertices": 5609,
+          "kind": "mesh",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_d_LOD2.fbx",
+            "sha256": "4d8be064e6028aed3f26cf91c9291199942224ef1ca42de06228ac36b14eb02b",
+            "bytes": 252556
+          }
+        },
+        {
+          "lod": 3,
+          "tris": 6,
+          "vertices": 12,
+          "kind": "impostor_billboard_3x",
+          "file": {
+            "path": "data/assets/vegetation_regional_v1/eucalyptus/eucalyptus_d_LOD3.fbx",
+            "sha256": "6dd8157e06117089269be91205958318906a4c75174bb7e613896bd0267c3e79",
+            "bytes": 20252
+          }
+        }
+      ],
+      "material_slots": [
+        "M_eucalyptus_Bark",
+        "M_eucalyptus_Leaf"
+      ],
+      "license": "CC0-1.0",
+      "attribution": null,
+      "height_m": 29.394,
+      "crown_diameter_m": 13.757,
+      "bounds_m": [
+        [
+          -4.26200008392334,
+          -8.272000312805176,
+          -0.10899999737739563
+        ],
+        [
+          9.461999893188477,
+          5.484000205993652,
+          29.393999099731445
+        ]
+      ],
+      "impostor": {
+        "atlas": "T_eucalyptus_d_Impostor_BaseColor.png",
+        "views_deg": [
+          0.0,
+          60.0,
+          120.0
+        ],
+        "tile_px": [
+          512,
+          644
+        ],
+        "extent_m": [
+          23.93355941772461,
+          30.090983901917934
+        ],
+        "lighting": "baked: soft sky + weak sun (Standard view transform)",
+        "texture": {
+          "path": "data/assets/vegetation_regional_v1/textures/impostors/T_eucalyptus_d_Impostor_BaseColor.png",
+          "sha256": "e1d1330404a5475ae4d9b7b77985745709236b8512cdaf6fdd6558a05705a0c6"
+        }
+      },
+      "tris_per_lod": {
+        "LOD0": 28069,
+        "LOD1": 13328,
+        "LOD2": 4011,
+        "LOD3": 6
+      },
+      "cards_lod0": 5028,
+      "cards_lod1": 2318,
+      "cards_lod2": 852,
+      "branches": 236,
+      "generator_params": {
+        "height": [
+          26,
+          30
+        ],
+        "trunk": {
+          "len": 0.5,
+          "r": 0.02,
+          "n": [
+            1,
+            2
+          ],
+          "tilt": 12,
+          "tilt_jit": 5,
+          "spread": 0.1,
+          "lean": 6
+        },
+        "min_r": 0.004,
+        "levels": [
+          {
+            "segs": 14,
+            "gnarl": 0.06,
+            "trop": 0.02,
+            "radial": 12,
+            "tip": 0.35,
+            "taper_exp": 0.8
+          },
+          {
+            "count": [
+              4,
+              6
+            ],
+            "start": 0.45,
+            "angle": 28,
+            "angle_jit": 12,
+            "len": 0.75,
+            "rad": 0.62,
+            "segs": 10,
+            "gnarl": 0.1,
+            "trop": 0.06,
+            "radial": 8,
+            "env": "spread",
+            "tip": 0.2
+          },
+          {
+            "count": [
+              6,
+              8
+            ],
+            "start": 0.25,
+            "angle": 42,
+            "len": 0.45,
+            "rad": 0.5,
+            "segs": 6,
+            "gnarl": 0.15,
+            "trop": 0.03,
+            "radial": 4,
+            "env": "taper",
+            "tip": 0.3
+          },
+          {
+            "count": [
+              6,
+              9
+            ],
+            "start": 0.25,
+            "angle": 40,
+            "len": 0.45,
+            "rad": 0.5,
+            "segs": 4,
+            "gnarl": 0.12,
+            "trop": -0.18,
+            "trop_tip": -0.15,
+            "radial": 3,
+            "env": "uniform",
+            "tip": 0.4
+          }
+        ],
+        "leaf": {
+          "levels": [
+            2,
+            3
+          ],
+          "density": 13,
+          "card": 0.6,
+          "t0": 0.25,
+          "along": 0.3,
+          "up": -0.7,
+          "droop": 0.3,
+          "parent_factor": 0.35
+        }
+      },
+      "textures": [
+        {
+          "texture_set": "T_eucalyptus_Bark",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_BaseColor.jpg",
+              "sha256": "72d0a664eb5fc5750312e33fc1c653dd9c105585f0eac91621d82514a6280c09"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_GL.jpg",
+              "sha256": "06ee89b5dfd61a9ed8f744c063e9df1b50504d711f23a815843e3149417a1cde"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_DX.jpg",
+              "sha256": "cc10318d9f0097dacbf78386db7af08701396d1cf738a4be6f4c076f4b3c1226"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Roughness.jpg",
+              "sha256": "4612038f25cefcb67af63f118475da4523bea228de7a99a51338c5970f7f25cb"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "polyhaven",
+              "id": "bark_bluegum",
+              "page": "https://polyhaven.com/a/bark_bluegum",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_diff_2k.jpg",
+                  "sha256": "72d0a664eb5fc5750312e33fc1c653dd9c105585f0eac91621d82514a6280c09"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_nor_gl_2k.jpg",
+                  "sha256": "06ee89b5dfd61a9ed8f744c063e9df1b50504d711f23a815843e3149417a1cde"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_nor_dx_2k.jpg",
+                  "sha256": "cc10318d9f0097dacbf78386db7af08701396d1cf738a4be6f4c076f4b3c1226"
+                },
+                {
+                  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_bluegum/bark_bluegum_rough_2k.jpg",
+                  "sha256": "4612038f25cefcb67af63f118475da4523bea228de7a99a51338c5970f7f25cb"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texture_set": "T_eucalyptus_LeafCard",
+          "files": [
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+              "sha256": "daa0258b65cb7a5d3448e885151a445ea60f3d87148ed204b8b825ccf7105ac5"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_GL.png",
+              "sha256": "3415e7353eeb6d4e0f851a7c3ef27b8e5dee27dbea8756f15057a6f970b199f0"
+            },
+            {
+              "path": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_DX.png",
+              "sha256": "0e4a6b4fc7603d9df46ac645dd2aaac3180cea1ead36b335a2ecec748a072272"
+            }
+          ],
+          "license": "CC0-1.0 (derived from CC0 inputs)",
+          "generator": "tools/build_regional_tree_textures_v1.py",
+          "sources": [
+            {
+              "source": "ambientcg",
+              "id": "LeafSet013",
+              "page": "https://ambientcg.com/a/LeafSet013",
+              "license": "CC0-1.0",
+              "files": [
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Color.jpg",
+                  "sha256": "6c26ae34936e532d84305327e407a4959663771f111e02cae18706f49568150a"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Opacity.jpg",
+                  "sha256": "d2cbfec7d7484f29bda94689f77919afd5195ec0d9c3fba07df4e02bcff262e8"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_NormalGL.jpg",
+                  "sha256": "7a00fc140b0e026163557c428941320081854175a7fabd42beaee60d2555df01"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_NormalDX.jpg",
+                  "sha256": "3b0a1bcc75a4a1989d14bd57892bc318ca867c4f56dd2926cda1d77e0605ac14"
+                },
+                {
+                  "source_url": "https://ambientcg.com/get?file=LeafSet013_2K-JPG.zip#LeafSet013_2K-JPG_Roughness.jpg",
+                  "sha256": "e9652ea1fd08df6c13c0941640fd60db1eb3bfc9bd2c427b7b50129b739d14ec"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "slot_textures": {
+        "M_eucalyptus_Bark": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_BaseColor.jpg",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_Bark_Normal_DX.jpg",
+          "masked": false,
+          "roughness_factor": 0.85
+        },
+        "M_eucalyptus_Leaf": {
+          "color": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_BaseColor.png",
+          "normal_dx": "data/assets/vegetation_regional_v1/textures/T_eucalyptus_LeafCard_Normal_DX.png",
+          "masked": true,
+          "roughness_factor": 0.6
+        }
+      },
+      "build_seconds": 6.6
+    }
+  ]
+}

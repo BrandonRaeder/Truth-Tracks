@@ -1,0 +1,44 @@
+MIT License
+
+Copyright (c) 2026 TruthTracks contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original pedestrian-surface Software expressly identified below, to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Scope: the new original Source/TruthTracks/TruthPedestrianSurfaces.cpp and
+ tools/prepare_pedestrian_surfaces.py, prepare_pedestrian_scene.py and
+ pedestrian_surface_exclusions.py and pedestrian_surface_replay.py in the
+ reviewed pedestrian-surfaces stage;
+ the original staged prepare_final_pair.py, check_final_pair.py, prepare_path_views.py and
+ test_pedestrian_surfaces.py diagnostic/verification helpers.
+
+For existing TruthSimulation.cpp/.h, prepare_surface_mask.py,
+prepare_context_ground.py and prepare_urban_ground.py, this grant covers ONLY
+new pedestrian-layer state/build/save hooks, optional hash-bound physical-mask
+exclusion forwarding, portable project-root/staged-import handling and exact
+executed-producer source receipts identified by integration.patch and
+mask_integration.patch in original_pedestrian_surface_code.json. It does not
+relicense whole shared files or any unrelated implementation.
+
+No grant is made here for Unreal Engine, third-party software, geographic
+observations or OSM-derived geometry. Retained OpenStreetMap records remain
+separately attributed under their recorded ODbL terms. Existing Poly Haven
+concrete/asphalt textures retain their recorded CC0 grants and source credits;
+no new texture or engine-content grant is asserted. Code rights do not imply
+surveyed widths, accessible-route engineering, calibrated physical behavior,
+native/GPU image acceptance or crowd navigation support.

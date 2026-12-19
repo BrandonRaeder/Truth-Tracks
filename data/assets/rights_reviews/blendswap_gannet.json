@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "asset": "Fairey Gannet",
+  "archive": {
+    "file": "Saved/AssetReview/downloads/531eb1c8f4100bcb3e1f/source.zip",
+    "sha256": "531eb1c8f4100bcb3e1ff7a4745eb05beb35cb54b0a5f8afe8b664c4c634d2d8",
+    "bytes": 5441125
+  },
+  "source": {
+    "file": "Saved/AssetReview/downloads/531eb1c8f4100bcb3e1f/extracted/Fairey-Gannet/gannet.blend",
+    "archive_entry": "Fairey-Gannet/gannet.blend",
+    "bytes": 3458220,
+    "sha256": "c029aa612251ef1d8df851593918653812c55d7ab9e9b10facb257d6cc2a3f25"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/71112",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/531eb1c8f4100bcb3e1f/extracted/Fairey-Gannet/Read-Me.txt",
+      "sha256": "1ece60ff7633902cca1e5e5c589a8fd0e751d1d681244126e458755940e1ab39"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/531eb1c8f4100bcb3e1f/extracted/71112 - Fairey Gannet - License.html",
+      "sha256": "0705024d6e372ab5a0993ae19c285b1ed248afae34f57a9b3548025131fb4d4e"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC-BY-3.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC-BY-3.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author meshes. Read-Me and reviewed exterior atlas credit Gary Brown. All source images omitted; original slate finish. Both four-blade coaxial propellers retained. No downloaded flight model or detailed instruments retained."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes2",
+    "ailesbase",
+    "ailesboutD",
+    "ailesboutG",
+    "ailescentreD",
+    "ailescentreG",
+    "air",
+    "ajout",
+    "antenne",
+    "axeAB",
+    "axeAH",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "baieD",
+    "baieG",
+    "bol1",
+    "bol2",
+    "bosses",
+    "cables",
+    "canopy",
+    "cloison",
+    "derives",
+    "direction",
+    "fuselage",
+    "helice1",
+    "helice2",
+    "hook",
+    "intcanopy",
+    "interieur",
+    "inttour",
+    "intvitrecanopy",
+    "intvitres",
+    "porteAD1",
+    "porteAD2",
+    "porteAG1",
+    "porteAG2",
+    "porteD",
+    "porteG",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "trous",
+    "trousair",
+    "trousboutD",
+    "trousboutG",
+    "trouscentreD",
+    "trouscentreG",
+    "vitre.008",
+    "vitrecanopy",
+    "voletD1",
+    "voletD2",
+    "voletG1",
+    "voletG2"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/downloads/531eb1c8f4100bcb3e1f/legacy_migration_c029aa612251ef1d8df8/Textures/ee0015bacc2f7f74bc66.png",
+      "sha256": "ee0015bacc2f7f74bc663e8a42d9dcf82e63d5ad067a751ac700c3dfd8563972",
+      "reason": "Original scalar PBR replaces this source image; review: Read-Me and reviewed exterior atlas credit Gary Brown. All source images omitted; original slate finish. Both four-blade coaxial propellers retained."
+    },
+    {
+      "file": "Saved/AssetReview/downloads/531eb1c8f4100bcb3e1f/legacy_migration_c029aa612251ef1d8df8/Textures/cd2fd15ce9ec486c653a.png",
+      "sha256": "cd2fd15ce9ec486c653a4340d8038bcd2d4e8763bf103d09fe36ea3a8dd3653e",
+      "reason": "Original scalar PBR replaces this source image; review: Read-Me and reviewed exterior atlas credit Gary Brown. All source images omitted; original slate finish. Both four-blade coaxial propellers retained."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_MirageIV",
+  "title": "Mirage IV (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/fd94a2a368bb3ff8c166/review.blend",
+    "sha256": "c202fbf15e92c9c497eeda7e0a953562645b897ff1699f11d77fc62413e1fc5f"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/fd94a2a368bb3ff8c166/source.blend",
+    "bytes": 9645584,
+    "archive_entry": "Mirage IV.blend",
+    "sha256": "fd94a2a368bb3ff8c16686246de719a9997b12321a3286cf5acb9a01cb367a50"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/25522",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/legacy_jet_geometry_inspection.json",
+        "sha256": "aebc71be36c94050c19f52c7b0ee8cb501d513ed72b9c97d5daadc0102e0656c"
+      },
+      {
+        "file": "reports/legacy_jet_primary_references.json",
+        "sha256": "41b0b40ffe9fa5a6c1032a152dfb494ca16d9b6b9862f97a73dba7ba9b808442"
+      },
+      {
+        "file": "reports/jet_canopy_closure_fit.json",
+        "sha256": "de238d186670f2d830abfef8a3c2cfd2097c48419b9aed87d17758bf60fa4d91"
+      },
+      {
+        "file": "reports/jet_canopy_rim_inspection.json",
+        "sha256": "ba2aed7baf6e9873f413b6140b99e0a0dc535a7daf4e8a6ea540a67052ca72e5"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_mirageiv.json",
+        "sha256": "a7554a81368b2f62a476f9756ba790f49c316698e2c654d90f5364fcc0dc6f27"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader-declared CC BY4.0. Selected plain mesh only; publisher bitmaps,scripts,detailed instruments and fonts omitted. Original creator identity and upstream title unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 11.84,
+      "length": 23.5,
+      "height": 5.4
+    },
+    "dimension_reference_objects": [
+      "ailes",
+      "antennes",
+      "axeA",
+      "axeD",
+      "axeG",
+      "canope1",
+      "canope2",
+      "caplets",
+      "dessous",
+      "direction",
+      "elevonD",
+      "elevonG",
+      "entrees",
+      "fuselage",
+      "moteurs",
+      "porteAD",
+      "porteAG",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2",
+      "profondeurD",
+      "profondeurG",
+      "roueA",
+      "roueD1",
+      "roueD2",
+      "roueG1",
+      "roueG2",
+      "spoilerDB",
+      "spoilerDH",
+      "spoilerGB",
+      "spoilerGH",
+      "supports",
+      "trous",
+      "vitres",
+      "vitres1",
+      "vitres2"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-iv/ ; Source exact A/P serial and configuration are unverified. No afterburner calibration inferred."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 11.84,
+    "basis": "Reference subset contains reviewed full main-wing lateral extrema. Span is geometrically bound; area/mass/derivatives remain explicit scenario assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "ailes",
+        "antennes",
+        "axeA",
+        "axeD",
+        "axeG",
+        "canope1",
+        "canope2",
+        "caplets",
+        "dessous",
+        "direction",
+        "elevonD",
+        "elevonG",
+        "entrees",
+        "fuselage",
+        "moteurs",
+        "porteAD",
+        "porteAG",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD1",
+        "roueD2",
+        "roueG1",
+        "roueG2",
+        "spoilerDB",
+        "spoilerDH",
+        "spoilerGB",
+        "spoilerGH",
+        "supports",
+        "trous",
+        "vitres",
+        "vitres1",
+        "vitres2"
+      ]
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.7,
+        0.73,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Plain fixed-gear-down inspection exterior with canopy closed where applicable. Internal jet fans remain static; no gear,control-surface,cockpit or combat-system operation.",
+  "changes": [
+    "All source images/scripts and detailed instruments omitted; original scalar PBR finishes retained. Uniform SI normalization; closed-shell winding/source-sheet sidedness handled by shared preparer.",
+    "Explicit rigid canopy closure from matching source cockpit/frame boundaries where present; no mesh stretching or geometry simplification."
+  ],
+  "quality": {
+    "use_scope": "distant_view_inspection_approximation",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "fixed_gear_down": true,
+    "primary_dimensions": [
+      "width",
+      "length",
+      "height"
+    ],
+    "length_height_unverified": false
+  },
+  "source_poses": [
+    {
+      "objects": [
+        "canope1",
+        "vitres1"
+      ],
+      "pivot_source": [
+        0,
+        0,
+        0
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": -45.0,
+      "translation_source": [
+        -1.1311867741554984,
+        -2.302655531383968e-07,
+        3.502927108540375
+      ],
+      "basis": "Archived opening angle plus centroid translation aligns the explicitly selected canopy outer boundary with its matching fuselage cockpit rim to less than0.00001source units. Fixed rigid closure; manufacturer hinge not identified."
+    },
+    {
+      "objects": [
+        "canope2",
+        "vitres2"
+      ],
+      "pivot_source": [
+        0,
+        0,
+        0
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": -45.0,
+      "translation_source": [
+        -0.6739805443463736,
+        -2.747733710988926e-07,
+        2.3991331693077154
+      ],
+      "basis": "Archived opening angle plus centroid translation aligns the explicitly selected canopy outer boundary with its matching fuselage cockpit rim to less than0.00001source units. Fixed rigid closure; manufacturer hinge not identified."
+    }
+  ]
+}

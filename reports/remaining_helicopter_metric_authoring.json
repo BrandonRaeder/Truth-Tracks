@@ -1,0 +1,458 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "id": "AirCrane",
+      "source": {
+        "file": "Saved/AssetReview/pending_rotor_review/AirCrane/review.blend",
+        "sha256": "0b3ca3e2dd5da513e1566efa0a5897b43ec353c9b25a9ca5d63532b499fd652f"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/helicopter_metric_review/AirCrane/review.blend",
+        "sha256": "e2c25ebab7aa9e793d871601619eb5a576e06aa26d0bc0136a3bd17d8b77946e"
+      },
+      "repairs": [
+        {
+          "objects": [
+            "blade"
+          ],
+          "direction_source": [
+            0.9999608185953889,
+            0.0,
+            -0.008852190352663955
+          ],
+          "root_radial_coordinate": 3.617395455203108e-05,
+          "span_factor": 1.2961083208103332,
+          "target_radius_source_units": 2.5133130315694956,
+          "scope": "One-axis outboard blade-span repair about unchanged root plane. Hub,pivot,root-plane,chord/thickness directions,topology and UV/material corners retained. Not a manufacturer blade-CAD reconstruction."
+        },
+        {
+          "objects": [
+            "blade.001"
+          ],
+          "direction_source": [
+            0.008987013205576272,
+            0.0,
+            0.9999596159813869
+          ],
+          "root_radial_coordinate": -0.00041435333343766876,
+          "span_factor": 1.2963253146753986,
+          "target_radius_source_units": 2.5133130315694956,
+          "scope": "One-axis outboard blade-span repair about unchanged root plane. Hub,pivot,root-plane,chord/thickness directions,topology and UV/material corners retained. Not a manufacturer blade-CAD reconstruction."
+        },
+        {
+          "objects": [
+            "blade.002"
+          ],
+          "direction_source": [
+            -0.9999643757048595,
+            0.0,
+            0.00844081282760004
+          ],
+          "root_radial_coordinate": -0.0005043967847398055,
+          "span_factor": 1.29643726570644,
+          "target_radius_source_units": 2.5133130315694956,
+          "scope": "One-axis outboard blade-span repair about unchanged root plane. Hub,pivot,root-plane,chord/thickness directions,topology and UV/material corners retained. Not a manufacturer blade-CAD reconstruction."
+        },
+        {
+          "objects": [
+            "blade.003"
+          ],
+          "direction_source": [
+            -0.00830615529609804,
+            0.0,
+            -0.9999655032970873
+          ],
+          "root_radial_coordinate": -5.375338565620085e-05,
+          "span_factor": 1.2962199009926771,
+          "target_radius_source_units": 2.5133130315694956,
+          "scope": "One-axis outboard blade-span repair about unchanged root plane. Hub,pivot,root-plane,chord/thickness directions,topology and UV/material corners retained. Not a manufacturer blade-CAD reconstruction."
+        }
+      ],
+      "unchanged_objects": [
+        "BeaconA",
+        "BeaconOffA",
+        "BeaconOffF",
+        "aileron",
+        "antennes",
+        "arbre2",
+        "arbres",
+        "articuleAB",
+        "articuleAH",
+        "articuleDB",
+        "articuleDH",
+        "articuleGB",
+        "articuleGH",
+        "axeAB",
+        "axeAH",
+        "axeDB.001",
+        "axeDH",
+        "axeGB",
+        "axeGH",
+        "axerotor",
+        "axetail",
+        "blade1",
+        "blade1.006",
+        "blade1.007",
+        "blade1.008",
+        "blade1.009",
+        "blade1.010",
+        "blade2",
+        "blade2.006",
+        "blade2.007",
+        "blade2.008",
+        "blade2.009",
+        "blade2.010",
+        "blade3",
+        "blade3.006",
+        "blade3.007",
+        "blade3.008",
+        "blade3.009",
+        "blade3.010",
+        "blade4",
+        "blade4.006",
+        "blade4.007",
+        "blade4.008",
+        "blade4.009",
+        "blade4.010",
+        "blocmoteur1",
+        "cables1",
+        "cables2",
+        "cables3",
+        "caches",
+        "caches2",
+        "caches3",
+        "caches4",
+        "cotesaxerotor",
+        "echelles",
+        "fuselage",
+        "intmoteurs",
+        "lampeD",
+        "lampeG",
+        "lampeW",
+        "lampenez",
+        "lampetail",
+        "lampstrobe",
+        "landinglampbase",
+        "lightlanding",
+        "lightspot",
+        "moteurs",
+        "pate1",
+        "pate2",
+        "pate3",
+        "pate4",
+        "porteD",
+        "porteG",
+        "reardoor",
+        "rebords",
+        "rotor",
+        "rotortail",
+        "roueA",
+        "roueD",
+        "roueG",
+        "screws",
+        "spotlampbase",
+        "startboarddoor",
+        "steppanel",
+        "structure",
+        "supportaileron",
+        "supportlight",
+        "supports",
+        "tampons",
+        "tankpins",
+        "vitres",
+        "vitresporteD",
+        "vitresporteG",
+        "vitresreardoor",
+        "vitresstarboard"
+      ],
+      "all_uv_material_corners_unchanged": true,
+      "source_files_modified": false
+    },
+    {
+      "id": "Griffon",
+      "source": {
+        "file": "Saved/AssetReview/pending_rotor_review/Griffon/review.blend",
+        "sha256": "76874ccceee8f14bba8ff478d6dbb394ff24b60dcc65faa77bdbdaae29488282"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/helicopter_metric_review/Griffon/review.blend",
+        "sha256": "3001ac2d93a13875d0e0e9cf2a8fef6dffe41241e0193a2b96ab1ca2ba85219b"
+      },
+      "repairs": [
+        {
+          "objects": [
+            "blade1",
+            "blade2",
+            "blade3",
+            "blade4"
+          ],
+          "direction_source": [
+            0.9993421631512704,
+            -0.03626625081449342,
+            -3.061881172143598e-09
+          ],
+          "root_radial_coordinate": 0.3904957951604439,
+          "span_factor": 1.095008753959648,
+          "target_radius_source_units": 7.0,
+          "scope": "One-axis outboard blade-span repair about unchanged root plane. Hub,pivot,root-plane,chord/thickness directions,topology and UV/material corners retained. Not a manufacturer blade-CAD reconstruction."
+        },
+        {
+          "objects": [
+            "blade1.001",
+            "blade2.001",
+            "blade3.001",
+            "blade4.001"
+          ],
+          "direction_source": [
+            -0.9993421653283894,
+            0.03626619082239006,
+            3.0618813702163217e-09
+          ],
+          "root_radial_coordinate": 0.39049567934163976,
+          "span_factor": 1.0950088113106786,
+          "target_radius_source_units": 7.0,
+          "scope": "One-axis outboard blade-span repair about unchanged root plane. Hub,pivot,root-plane,chord/thickness directions,topology and UV/material corners retained. Not a manufacturer blade-CAD reconstruction."
+        },
+        {
+          "objects": [
+            "blade1.002",
+            "blade2.002",
+            "blade3.002",
+            "blade4.002"
+          ],
+          "direction_source": [
+            -0.03626616266642196,
+            -0.9993421663501709,
+            3.266790037450593e-09
+          ],
+          "root_radial_coordinate": 0.3904961009373354,
+          "span_factor": 1.0950087005777829,
+          "target_radius_source_units": 7.0,
+          "scope": "One-axis outboard blade-span repair about unchanged root plane. Hub,pivot,root-plane,chord/thickness directions,topology and UV/material corners retained. Not a manufacturer blade-CAD reconstruction."
+        },
+        {
+          "objects": [
+            "blade1.003",
+            "blade2.003",
+            "blade3.003",
+            "blade4.003"
+          ],
+          "direction_source": [
+            0.03626615157208485,
+            0.9993421667527848,
+            -3.2667899994820034e-09
+          ],
+          "root_radial_coordinate": 0.3904955951896608,
+          "span_factor": 1.0950087811051166,
+          "target_radius_source_units": 7.0,
+          "scope": "One-axis outboard blade-span repair about unchanged root plane. Hub,pivot,root-plane,chord/thickness directions,topology and UV/material corners retained. Not a manufacturer blade-CAD reconstruction."
+        }
+      ],
+      "unchanged_objects": [
+        "LHwiper",
+        "RHwiper",
+        "air",
+        "ajout.001",
+        "attaches",
+        "axe",
+        "axe.001",
+        "axe.002",
+        "axe.003",
+        "beacon",
+        "blade",
+        "blade.001",
+        "crewseat1",
+        "crewseat2",
+        "elevatortrim",
+        "exaust.001",
+        "floor1",
+        "floor2",
+        "fond.031",
+        "frontcharnieres",
+        "frontdoorglasleft",
+        "frontdoorglasright",
+        "frontdoorleft",
+        "frontdoorlint",
+        "frontdoorright",
+        "frontdoorrint",
+        "fuselage",
+        "interieur",
+        "leftside",
+        "leftslide",
+        "noze.001",
+        "pedalsL",
+        "pedalsR",
+        "rightside",
+        "rightslide",
+        "rotortail",
+        "rotortail1",
+        "rotortail2",
+        "seat",
+        "sidedoorglasleft",
+        "sidedoorglasright",
+        "sidedoorintl",
+        "sidedoorintr",
+        "sidedoorleft",
+        "sidedoorright",
+        "skid",
+        "slidedoorglasleft",
+        "slidedoorglasright",
+        "slidedoorintl",
+        "slidedoorintr",
+        "slidedoorleft",
+        "slidedoorright",
+        "starflex",
+        "starflex2",
+        "supportlampes",
+        "taillight",
+        "taillighttrs",
+        "trous",
+        "twinengines.001",
+        "twintrous.001",
+        "vitres",
+        "wirecutter_down",
+        "wirecutter_up"
+      ],
+      "all_uv_material_corners_unchanged": true,
+      "source_files_modified": false
+    },
+    {
+      "id": "CH37",
+      "source": {
+        "file": "Saved/AssetReview/pending_rotor_review/CH37/review.blend",
+        "sha256": "58a50e2e8417c618a0c7307adca9d8f33d24fda6a1294806743c5704372cd248"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/helicopter_metric_review/CH37/review.blend",
+        "sha256": "0b086eae0caac104e192b97a20c9c0160c721bb16977031d8987edf3c8b7f538"
+      },
+      "repairs": [],
+      "unchanged_objects": [
+        "ailes",
+        "antennes",
+        "axe",
+        "axeA",
+        "axeAB",
+        "axeD",
+        "axeD1",
+        "axeD2",
+        "axeDB",
+        "axeG",
+        "axeG1",
+        "axeG2",
+        "axeGB",
+        "bosse",
+        "echappements",
+        "fuselage",
+        "grilleD",
+        "grilleG",
+        "guides",
+        "moteurD",
+        "moteurG",
+        "portecargoA",
+        "portecargoD",
+        "portecargoG",
+        "portecoteA",
+        "portecoteB",
+        "renforts",
+        "rotor",
+        "rotortail",
+        "roueA",
+        "roueD",
+        "roueG",
+        "trous",
+        "vitrecargoD",
+        "vitrecargoG",
+        "vitrecoteA",
+        "vitrecoteB",
+        "vitres"
+      ],
+      "all_uv_material_corners_unchanged": true,
+      "source_files_modified": false
+    },
+    {
+      "id": "Alouette",
+      "source": {
+        "file": "Saved/AssetReview/pending_rotor_review/Alouette/review.blend",
+        "sha256": "828ca80cb2822e320395027fcfc83b48b1fd8b1ff86e6d154bc55de32942833e"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/helicopter_metric_review/Alouette/review.blend",
+        "sha256": "c9889db4c66a7a5e2622a00fb53d263cdaabf543afec7c6b5299415812ce0434"
+      },
+      "repairs": [],
+      "unchanged_objects": [
+        "ailerons",
+        "bench",
+        "cache",
+        "fuselage",
+        "interieur",
+        "intverriere",
+        "intvitreporteD",
+        "intvitreporteG",
+        "lampeG",
+        "lampeR",
+        "moteur",
+        "patins",
+        "porteD",
+        "porteG",
+        "reservoir",
+        "rotordown",
+        "rotortail",
+        "seat",
+        "seat.001",
+        "structure",
+        "supports",
+        "tourvitre",
+        "verriere",
+        "vitreporteD",
+        "vitreporteG"
+      ],
+      "all_uv_material_corners_unchanged": true,
+      "source_files_modified": false
+    },
+    {
+      "id": "AlouetteFloats",
+      "source": {
+        "file": "Saved/AssetReview/pending_rotor_review/AlouetteFloats/review.blend",
+        "sha256": "458a3249e059ae24c40fd5cc746de9928c33948ee3ed96a6408ea4734984e90d"
+      },
+      "derived": {
+        "file": "Saved/AssetReview/helicopter_metric_review/AlouetteFloats/review.blend",
+        "sha256": "3c74b5d91cfb2a7089b7976cdfadb2eafa8b26d08bb52a8be03751500bfa2606"
+      },
+      "repairs": [],
+      "unchanged_objects": [
+        "ailerons",
+        "bench",
+        "cache",
+        "flotteurs",
+        "fuselage",
+        "interieur",
+        "intverriere",
+        "intvitreporteD",
+        "intvitreporteG",
+        "lampeG",
+        "lampeR",
+        "moteur",
+        "porteD",
+        "porteG",
+        "reservoir",
+        "rotordown",
+        "rotortail",
+        "seat",
+        "seat.001",
+        "structure",
+        "supports",
+        "tourvitre",
+        "verriere",
+        "vitreporteD",
+        "vitreporteG"
+      ],
+      "all_uv_material_corners_unchanged": true,
+      "source_files_modified": false
+    }
+  ],
+  "scope": "S64E 16ft tail-rotor blades and Griffon14m main-blade spans repaired from primary references. Only explicit blade groups stretched along their own radial span; hubs,roots,airframes and original downloads retained. Detailed blade twist,airfoil,stiffness and loading remain uncalibrated."
+}

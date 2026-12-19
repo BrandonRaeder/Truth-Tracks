@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Adversary_mig21",
+  "title": "MiG-21 family span-scaled proxy (experimental cruise)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "runtime_admission_allowed": true,
+  "source": {
+    "file": "Saved/AssetReview/modern_source_review/988636c943f8b2e2852d/frozen.blend",
+    "sha256": "2c5a532174a02116d171765eddf16a71e8a8309595f0d9dc6e27c2c69e216cca"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/988636c943f8b2e2852d/source.blend",
+    "sha256": "988636c943f8b2e2852d07ee80c601d21fa34275019c2538849d3feaa8b0a7f7",
+    "bytes": 4388244,
+    "archive_entry": "lo-poly Adversary aircraft.blend"
+  },
+  "source_collection": {
+    "id": "AdversaryAircraftPack",
+    "member_key": "mig21"
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Ishmael",
+    "source_url": "https://blendswap.com/blend/31098",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/adversary_page.html",
+        "sha256": "badee27a29afcc8a037d62ec559ae0570300b2a6040345055e760186678c3a9b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+        "sha256": "4775aaabf2559dbe51fd349b73396c96b88b0e79103ee24c74ec77f6045c90a0"
+      },
+      {
+        "file": "Saved/AssetReview/adversary_evidence/mig21_deutsches_1ddab1ae6fd2cb68.html",
+        "sha256": "1ddab1ae6fd2cb68f48322d4fe5d248637fec0fe893847f7140f5c3b33ac99b0"
+      },
+      {
+        "file": "data/assets/rights_reviews/adversary_mig21_span.json",
+        "sha256": "f92026a205dc6ee5975db0d4dd81b3895915a749c6206c8c9feec24f3e35983a"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific current Ishmael CC0 source-member mesh/scalar grant. Primary wing span anchors physical scale. Overall length and exact variant are explicitly unverified; no source bitmap or script retained."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 7.15
+    },
+    "origin": "bounds_center",
+    "dimension_tolerance_fraction": 0.01,
+    "dimension_basis": "https://www.deutsches-museum.de/en/flugwerft-schleissheim/exhibition/military-aviation/mig-21 : family reference span only. Deutsches Museum MiG-21MF reference lists length15.8m. Source has a shorter simplified nose/probe envelope and no identified subtype; the15.8m total is not imposed on the fuselage."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "mig21"
+      ]
+    }
+  ],
+  "materials": {
+    "black.005": {
+      "base_color": [
+        0.010021704249083996,
+        0.010021704249083996,
+        0.010021704249083996
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "dark_gray.005": {
+      "base_color": [
+        0.12370995432138443,
+        0.12370995432138443,
+        0.12370995432138443
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "glass.005": {
+      "base_color": [
+        0.012,
+        0.025,
+        0.04
+      ],
+      "metallic": 0.15,
+      "roughness": 0.14,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "red.003": {
+      "base_color": [
+        0.015,
+        0.018,
+        0.02
+      ],
+      "metallic": 0.1,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "tan.004": {
+      "base_color": [
+        0.34,
+        0.36,
+        0.39
+      ],
+      "metallic": 0.35,
+      "roughness": 0.4,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "changes": [
+    "Source mesh topology,UV bindings,sharp-edge flags and proportions retained; uniform SI scale anchored only to the documented wing span.",
+    "Source render-surface policy corrects closed-shell winding and renders thin/open sheets from both sides; no opacity reduction.",
+    "Original neutral grey scalar coating with dark opaque canopy/intake approximation; no raster textures,marks,publisher scripts or cockpit detail."
+  ],
+  "configuration": "Airborne fixed-exterior distant-view family approximation. Primary span scale only; overall length and precise subtype remain unverified.",
+  "quality": {
+    "physical_span_verified": true,
+    "overall_length_verified": false,
+    "exact_variant_verified": false,
+    "use_scope": "distant_view_family_proxy"
+  }
+}

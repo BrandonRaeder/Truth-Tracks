@@ -1,0 +1,40 @@
+{
+  "id": "b247d_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 15.586296398388804,
+  "wing_span_m": 22.5552,
+  "wing_area_m2": 77.7,
+  "mass_kg": 5500,
+  "inertia_kg_m2": [
+    55961.0751744,
+    40083.884844040585,
+    91242.71201751856
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06076979821988446,
+  "nominal_speed_mps": 75,
+  "accepted_speed_range_mps": [
+    55,
+    85
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Boeing 247 D-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://www.museumofflight.org/exhibits-and-events/aircraft/boeing-247d ; museum247D span74ft,length52ft. Original-source deployed-gear height is not a ground-attitude reference; exact serial/equipment unverified.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ],
+  "propulsion": "power_prior",
+  "power_w": 820000,
+  "propulsive_efficiency": 0.8
+}

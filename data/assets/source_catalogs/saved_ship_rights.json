@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "checked_utc": "2026-10-15T02:48:00Z",
+  "scope": "Current public listing evidence, not a reconstruction of historical download contracts. Filename IDs match listing IDs; downloaded geometry identity has not been cryptographically verified.",
+  "platform_policy": {
+    "url": "https://help.cgtrader.com/hc/en-us/articles/46191349842705-Can-my-models-still-be-licensed-for-AI-training",
+    "published": "2026-04-29",
+    "effective": "2026-05-15",
+    "finding": "CGTrader says AI-training licensing is now handled through enterprise agreements rather than standard marketplace listings.",
+    "general_terms_url": "https://www.cgtrader.com/pages/terms-and-conditions",
+    "general_terms_sections": ["19.2", "21B.1"],
+    "general_terms_finding": "Current terms restrict free-download training uses and No-AI licenses. The examples of ML inputs include rendered imagery. No separate agreement or historical acquisition terms were found locally."
+  },
+  "assets": {
+    "legacy_35bcc9743ac065f3": {
+      "listing_id": "3118611",
+      "title": "Fubuki warship",
+      "url": "https://www.cgtrader.com/free-3d-models/military/military-vehicle/fubuki",
+      "creator": "smcyds",
+      "current_license_label": "Royalty Free License (no AI)",
+      "match_evidence": "Saved filename includes 3118611 and Fubuki; listing reports the same ID/title and OBJ format.",
+      "historical_terms_status": "unknown",
+      "training_export_eligible": false,
+      "current_license_status": "current_listing_restricts_AI_training_historical_terms_unverified"
+    },
+    "legacy_1c999adb28139b54": {
+      "listing_id": "3118601",
+      "title": "Midway aircraft carrier",
+      "url": "https://www.cgtrader.com/free-3d-models/military/military-vehicle/midway",
+      "creator": "smcyds",
+      "current_license_label": "Royalty Free License (no AI)",
+      "match_evidence": "Saved directory includes 3118601 and Midway; listing reports the same ID/title and OBJ format. Current listed file size differs, so an exact revision match is unproven.",
+      "historical_terms_status": "unknown",
+      "training_export_eligible": false,
+      "current_license_status": "current_listing_restricts_AI_training_historical_terms_unverified"
+    }
+  }
+}

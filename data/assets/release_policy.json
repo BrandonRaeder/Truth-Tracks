@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "updated_date": "2026-10-15",
+  "status": "release_target_not_completed_license_audit",
+  "basis": "User accepts Unreal as proprietary and requests minimal restrictions on original TruthTracks and its training use.",
+  "original_code_target": "MIT",
+  "original_reusable_art_target": "CC0-1.0",
+  "preferred_third_party_art": [
+    "CC0-1.0",
+    "explicit public-domain or equivalent institutional grant"
+  ],
+  "optional_expansion_requires_separate_review": [
+    "other attribution grants",
+    "paid permissive commissions or additional grants"
+  ],
+  "default_asset_exclusions": [
+    "GPL or AGPL without independently compatible additional rights",
+    "noncommercial in unrestricted/commercial profiles; separately reviewed personal expansion excepted",
+    "no derivatives",
+    "NoAI or training restrictions",
+    "unknown acquisition terms",
+    "restricted source redistribution"
+  ],
+  "engine_dependency": "Unreal Engine 5.8.3 retains Epic's terms; engine code and Epic-derived plugin code cannot be labeled MIT by this policy.",
+  "external_tools": "Assess tools separately from their output assets; an external tool's license is not automatically the output license.",
+  "local_epic_dependencies_excluded_from_default_git_add": [
+    "Plugins/DynamicWind",
+    "Plugins/TruthDynamicWind"
+  ],
+  "data_obligations": "Geographic source data and derived datasets retain applicable source obligations. This target does not waive OSM or imagery/elevation provider terms.",
+  "admission_evidence": [
+    "original source URL or original-work record",
+    "specific grant and access terms",
+    "retained receipt and file hashes",
+    "source redistribution and AI-training review",
+    "required credits and change notices",
+    "separate geometry, texture, logo and third-party-rights review"
+  ],
+  "not_a_blanket_grant": "Existing files do not receive a new license merely by appearing in this repository. Release eligibility remains asset-specific.",
+  "accepted_attribution_art": "Versioned CC-BY assets now authorized, retaining asset-specific credits, modification notices and source grants",
+  "personal_noncommercial_expansion": "User-authorized versioned CC-BY-NC without SA/ND, separate optional pack enabled by default only in local personal_noncommercial profile. Not part of unrestricted/commercial asset selections."
+}

@@ -1,0 +1,45 @@
+{
+  "repository": "https://github.com/cybergalactic/PythonVehicleSimulator",
+  "commit": "a93d1938ba1f78f2580c24c73f003091b2f03cd0",
+  "license": "MIT (exact upstream LICENSE retained)",
+  "author": "Thor I. Fossen; individual file credits retained",
+  "files": [
+    {
+      "path": "tools\\vendor\\marine\\LICENSE",
+      "url": "https://raw.githubusercontent.com/cybergalactic/PythonVehicleSimulator/a93d1938ba1f78f2580c24c73f003091b2f03cd0/LICENSE",
+      "sha256": "7add264a72e2d41f1c1f573e61ef8bfd3a505cbfcf245b919ae8167067c5f812",
+      "bytes": 1075
+    },
+    {
+      "path": "tools\\vendor\\marine\\python_vehicle_simulator\\lib\\control.py",
+      "url": "https://raw.githubusercontent.com/cybergalactic/PythonVehicleSimulator/a93d1938ba1f78f2580c24c73f003091b2f03cd0/src/python_vehicle_simulator/lib/control.py",
+      "sha256": "a5c7e4162e8dc436cd5ede1f1f535f981dcb26eda3a059fd3e2862ca79fb6d09",
+      "bytes": 3065
+    },
+    {
+      "path": "tools\\vendor\\marine\\python_vehicle_simulator\\lib\\gnc.py",
+      "url": "https://raw.githubusercontent.com/cybergalactic/PythonVehicleSimulator/a93d1938ba1f78f2580c24c73f003091b2f03cd0/src/python_vehicle_simulator/lib/gnc.py",
+      "sha256": "2f5c5a8330d411f3ee863eb635faa40f794fd4dc274fe3b0a7a9c3526eb4a476",
+      "bytes": 11583
+    },
+    {
+      "path": "tools\\vendor\\marine\\python_vehicle_simulator\\lib\\guidance.py",
+      "url": "https://raw.githubusercontent.com/cybergalactic/PythonVehicleSimulator/a93d1938ba1f78f2580c24c73f003091b2f03cd0/src/python_vehicle_simulator/lib/guidance.py",
+      "sha256": "c3f70bf9ad494c260457fad774c6a6c3ae5d94910ef65ff2edf621688f245762",
+      "bytes": 1090
+    },
+    {
+      "path": "tools\\vendor\\marine\\python_vehicle_simulator\\lib\\models.py",
+      "url": "https://raw.githubusercontent.com/cybergalactic/PythonVehicleSimulator/a93d1938ba1f78f2580c24c73f003091b2f03cd0/src/python_vehicle_simulator/lib/models.py",
+      "sha256": "d1fd29821097b815d6a0755806c5a8da9e8613d2f0996e6e0bf63c02671bf1e4",
+      "bytes": 3601
+    },
+    {
+      "path": "tools\\vendor\\marine\\python_vehicle_simulator\\vehicles\\shipClarke83.py",
+      "url": "https://raw.githubusercontent.com/cybergalactic/PythonVehicleSimulator/a93d1938ba1f78f2580c24c73f003091b2f03cd0/src/python_vehicle_simulator/vehicles/shipClarke83.py",
+      "sha256": "032cb3afaee4801f4eacb517a4337f943dd8c2664a9434d2c4d980c710dafcd8",
+      "bytes": 9447
+    }
+  ],
+  "purpose": "Separate Python preparation process; no engine linking; generic Clarke 1983 maneuvering coefficients, not calibrated vessel dynamics"
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "AeroEnvelopeControl",
+      "title": "Original aerodynamic-span control geometry",
+      "display_name": "Diagnostic control only",
+      "reference": "Original source Wing object measures8m span and16m2 gross planform; independent of11m outboard-propeller envelope.",
+      "motion_type": "fixed_wing",
+      "rotors": [
+        {
+          "role": "LeftPropeller",
+          "spin_rpm": 1200
+        },
+        {
+          "role": "RightPropeller",
+          "spin_rpm": -1200
+        }
+      ],
+      "prior": {
+        "mass": 1200.0,
+        "area": 16.0,
+        "power": 180000.0,
+        "speed": 46.0,
+        "envelope": [
+          34.0,
+          60.0
+        ],
+        "controller": "coordinated_energy_v4"
+      }
+    }
+  ]
+}

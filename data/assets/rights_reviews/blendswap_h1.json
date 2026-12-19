@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "asset": "Hughes H1 Racer",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/source.zip",
+    "sha256": "a44e7a6f15993f1d7cf29ffb5166142f00908d01ed4e42fad9174e921bc41ba8",
+    "bytes": 8065033
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/extracted/H1-Racer/h1.blend",
+    "bytes": 22653340,
+    "archive_entry": "H1-Racer/h1.blend",
+    "sha256": "4e7f600c301706a893be10bf3f24e1f15c603b977f663237ba0af4fdfa595c13"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/68456",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "85ef472007545c0c7db2a00e955113894ea30b1e6cfa1c286335d010b25b0ef6"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/extracted/H1-Racer/Read-Me.txt",
+      "sha256": "29b5548f81a155d9d7d92783b2197ac784f671a0a06adf5d583bb829421e38bb"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected exterior texture visibly identifies BARANGER Emmanuel 2008, matching the named author and separate archive CC0 grant. All instrument and other source images omitted."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailes2",
+    "bol",
+    "canopy",
+    "canopytrans",
+    "capot",
+    "direction",
+    "fuselage",
+    "helice",
+    "moteur",
+    "pate",
+    "pito",
+    "porte1D",
+    "porte1G",
+    "porte2D",
+    "porte2G",
+    "porteAD",
+    "porteAG",
+    "profondeur",
+    "roueD",
+    "roueG",
+    "trous",
+    "verriere",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/legacy_migration_4e7f600c301706a893be/Textures/c39574b21a654f15e09e.png",
+      "sha256": "c39574b21a654f15e09e1305c56baf12e559dbce5999d3226dcd4df87a2ad1fe"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

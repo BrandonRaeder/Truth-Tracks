@@ -1,0 +1,108 @@
+{
+  "models": {
+    "BlendSwap_Staggerwing": {
+      "bays": [
+        3,
+        4,
+        5
+      ],
+      "doors": [
+        "porteAD",
+        "porteAG",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2"
+      ],
+      "panel_color": [
+        0.92,
+        0.64,
+        0.07
+      ],
+      "description": "Static gear-up Staggerwing: reviewed main and tail-wheel openings capped, wheels/struts/deployed doors removed. Exhaust, control gaps and open radiator/cowling features retained."
+    },
+    "BlendSwap_B247D": {
+      "bays": [],
+      "doors": [],
+      "remove_objects": [
+        "axeD",
+        "axeG"
+      ],
+      "panel_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "static_translations": [
+        {
+          "objects": [
+            "roueD",
+            "roueG"
+          ],
+          "translation_source": [
+            0,
+            0,
+            1.128
+          ],
+          "basis": "Original main tires positioned in source nacelle cavities with lower tire portions exposed. This is an inferred static stow pose, not measured retraction geometry; original round tires preserved."
+        }
+      ],
+      "description": "Boeing247D static cruise approximation with main tires partially exposed below nacelles and fixed tailwheel retained. Main deployed struts removed. Inferred static stow placement; no animated or calibrated mechanical linkage."
+    },
+    "BlendSwap_CL415": {
+      "bays": [
+        11,
+        12,
+        13
+      ],
+      "doors": [
+        "porteD",
+        "porteG"
+      ],
+      "panel_color": [
+        0.92,
+        0.64,
+        0.07
+      ],
+      "bay_normals_source": {
+        "11": [
+          0,
+          0,
+          -1
+        ],
+        "12": [
+          0,
+          1,
+          0
+        ],
+        "13": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "description": "CL415 static gear-up cruise: nose-wheel bay and both vertical side-wheel bays capped outward, wheels/struts/doors removed. Wing floats, hull and water-system exterior retained. No water contact, scooping or dumping simulation."
+    },
+    "BlendSwap_Gannet": {
+      "bays": [
+        3,
+        4,
+        5
+      ],
+      "doors": [
+        "porteAD1",
+        "porteAD2",
+        "porteAG1",
+        "porteAG2",
+        "porteD",
+        "porteG"
+      ],
+      "panel_color": [
+        0.22,
+        0.28,
+        0.32
+      ],
+      "description": "Gannet static gear-up approximation with reviewed front/main wheel bays closed, both four-blade coaxial propellers separately articulated. Bomb-bay doors, radar and hook retained in source pose. No wing folding, weapons or carrier operations."
+    }
+  }
+}

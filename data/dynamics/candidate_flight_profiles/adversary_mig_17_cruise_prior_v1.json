@@ -1,0 +1,42 @@
+{
+  "id": "adversary_mig_17_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 11.353798816450634,
+  "wing_span_m": 9.626600000000003,
+  "wing_area_m2": 22.6,
+  "mass_kg": 5500.0,
+  "inertia_kg_m2": [
+    10193.857031600008,
+    21269.94334813191,
+    29890.610360745322
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.09703373004446335,
+  "nominal_speed_mps": 200.0,
+  "accepted_speed_range_mps": [
+    150.0,
+    260.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured MiG-17 family proxy-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://tetonaviation.com/mig-17 : Teton Aviation operator MiG-17: span31ft7in,length37ft3in. Source family proxy fitted to this operator envelope; exact source subtype/probe definition not verified. Other museum published lengths differ; no manufacturer CAD claim.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 26000.0,
+  "density_lapse_exponent": 0.8
+}

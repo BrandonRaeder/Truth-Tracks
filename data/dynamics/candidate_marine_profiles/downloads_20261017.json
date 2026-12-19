@@ -1,0 +1,1571 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-17T18:54:16.476Z",
+  "scope": "Candidate research/scenario profiles only; no runtime/license admission or asset/native edits",
+  "inventory_file": "reports/ship_download_inventory_20261017.json",
+  "inventory_sha256": "b825affee63f8674142e3f618c7504af3ca4e952f14bf7dc9cd20675b0ba716d",
+  "dimension_policy": "Uniform visual scale by proposedLOA; separate LWL/hull beam/draft from above-water extents. Generic sizes are explicit priors, not facts. Never nonuniformly distort artwork to these proxy numbers.",
+  "sources": {
+    "nimitz_navy": {
+      "url": "https://www.nepa.navy.mil/Portals/20/Users/025/81/281/FEIS%20Homeporting%203%20NIMITZ-Class%20Aircraft%20Carriers%20VOL%207%20Part%20A%2007-99.pdf",
+      "publisher": "US Navy archived1998 fact file in1999 EIS",
+      "facts": "Class LOA1092ft/332.85m; hull beam134ft/40.84m; deck252ft/76.8m; speed30+kt. Historical class reference, not exact ship-year configuration.",
+      "access": "Indexed primary document; direct fetch403."
+    },
+    "nimitz_usna": {
+      "url": "https://www.usna.edu/NAOE/_files/documents/Courses/EN400/EN400_Course_Notes_Fall_AY2021_July2020.pdf",
+      "publisher": "US Naval Academy EN400 course notes",
+      "facts": "LWL1040ft, beam134ft, CVN68-70 navigational draft37ft, speed30+kt. Overall length differs from archived Navy class sheet; chosen visual target is approximate."
+    },
+    "yamato_museum": {
+      "url": "https://yamato-museum.com/yamato-data/",
+      "publisher": "Kure Maritime Museum / Yamato Museum",
+      "facts": "LOA263m, maximum beam38.9m, standard displacement65000t, maximum speed27.46kt. Does not establish selected loaded draft, LWL, CG or inertia."
+    },
+    "bismarck_forensics": {
+      "url": "https://citeseerx.ist.psu.edu/document?doi=d5f10a0a5ee33da1836b6bed32ad757f0720d761&repid=rep1&type=pdf",
+      "publisher": "Jurens, Garzke, Dulin, Roberts and Fiske, SNAME marine forensic research",
+      "facts": "Table1 waterline length241.55m, waterline beam36m, design draft9.30m, speed30.12kt, full-load49406tonnes. Distinct reference/loading conditions. LOA251m is proposed pending primary overall-length confirmation.",
+      "access": "Primary research indexed table; direct PDF403."
+    },
+    "roussen_en": {
+      "url": "https://hellenicnavy.gr/en/fleet/patrol-boats/hs-roussen/",
+      "publisher": "Hellenic Navy official English vessel page",
+      "facts": "Dimensions61.9/9.5/2.74m, displacement668tons, speed36kt. Third dimension interpreted as draft; reference-condition uncertainty."
+    },
+    "roussen_gr": {
+      "url": "https://hellenicnavy.gr/o-stolos-mas/tachea-peripolika/tpk-royssen/",
+      "publisher": "Hellenic Navy official Greek vessel page",
+      "facts": "Dimensions61.9/9.5m, displacement688tons, speed34kt. Conflicts with official English figures; retain alternatives, do not average into calibration."
+    },
+    "kursk_rubin": {
+      "url": "https://ckb-rubin.ru/en/projects/naval_engineering/submarines/project_949a/",
+      "publisher": "Rubin designer",
+      "facts": "Confirms Project949A submarine type; no numeric dimensions or operating envelope published on this page."
+    },
+    "kursk_nrpa": {
+      "url": "https://dsa.no/publikasjoner/stralevernrapport-the-kursk-accident/straalevernrapport-2001-5-the-kursk-accident.pdf",
+      "publisher": "Norwegian Radiation Protection Authority, The Kursk Accident2001:5, p6",
+      "facts": "Reported154m length,18.2m beam,9.5m draft;16kt surfaced/32kt dived,14700tons surfaced/24000tons submerged. Official expedition report cites other technical sources; not manufacturer-verified loading/CG or measurements by TruthTracks."
+    },
+    "sundew_haer": {
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/dc/dc0900/dc0999/data/dc0999data.pdf",
+      "publisher": "NPS Historic American Engineering Record DC57, USCG-sponsored survey pp15,41",
+      "facts": "180ft class:180ft LOA,37ft beam,12ft as-built draft,13kt. Loading/refit changed draft/displacement; class-level values pending artwork-era identification."
+    },
+    "sundew_identity": {
+      "url": "https://www.loc.gov/resource/hhh.mn0587.photos?st=gallery",
+      "publisher": "Library of Congress HAER MN98 Sundew survey",
+      "facts": "Identifies Sundew as USCG cutter documented in Duluth. No inference about downloaded art rights."
+    },
+    "swift_nhhc": {
+      "url": "https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/ships-us/ships-usn-p/patrol-craft-fast-pcf.html/1000",
+      "publisher": "US Naval History and Heritage Command",
+      "facts": "PCF Swift Boat is50ft aluminum craft; establishes15.24m nominal length. Do not confuse Singapore Swift-class22.7m boats."
+    },
+    "swift_variant": {
+      "url": "https://www.history.navy.mil/content/dam/nhhc/research/publications/publication-508-pdf/WITS_508.pdf",
+      "publisher": "NHHC War in the Shallows",
+      "facts": "Historical operational description gives3.5ft draft and28kt; other NHHC publication differs. Exact variant/load remains uncertain."
+    },
+    "calypso_owner": {
+      "url": "https://fr.cousteau.org/calypso.php",
+      "publisher": "Equipe Cousteau vessel owner/history",
+      "facts": "Calypso research vessel described as42.35m. Only applicable if artwork depicts Cousteau vessel. No beam/draft/CG calibration."
+    },
+    "sns079_owner": {
+      "url": "https://etablissement.snsm.org/nouvelle-aquitaine/pyrenees-atlantiques/anglet/station-snsm-de-bayonne-61",
+      "publisher": "SNSM official station page",
+      "facts": "Identifies SNS079 Capitaine Martin Jorlis, Bayonne/Anglet all-weather lifeboat; do not use data for different station/replacement design."
+    },
+    "sns079_register": {
+      "url": "https://assets9.keepeek.com/medias/domain11806/media100118/35463-xpg1p8pqvv-75.pdf",
+      "publisher": "SNSM fleet-list document on organization asset CDN",
+      "facts": "Row16 associates SNS079 with17.60m CTT class. PDF does not establish beam/draft/performance."
+    },
+    "clarke_upstream": {
+      "url": "https://github.com/cybergalactic/PythonVehicleSimulator/blob/master/src/python_vehicle_simulator/vehicles/shipClarke83.py",
+      "publisher": "Fossen PythonVehicleSimulator upstream author repository",
+      "facts": "Generic linear manoeuvring model parameterized by length/beam/draft/Clarke coefficients; not named-vessel or planing calibration."
+    },
+    "noaa_waves": {
+      "url": "https://www.ndbc.noaa.gov/faq/wavecalc.shtml",
+      "publisher": "NOAA NDBC",
+      "facts": "Spectral WVHT approximately equals highest-third wave height; significant height is not maximum excursion."
+    },
+    "ittc_vv": {
+      "url": "https://www.ittc.info/media/12025/terms-of-reference-final.pdf",
+      "publisher": "ITTC2024 official procedure index",
+      "facts": "Separate high-speed marine-vehicle seakeeping, ordinary seakeeping, nonlinear V&V and capsize procedures. Proxy tests do not establish all these capabilities."
+    }
+  },
+  "models": [
+    {
+      "vessel_class": "runabout",
+      "visual_scale": {
+        "length_overall_m": 8,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 7.6,
+        "beam_m": 2.8,
+        "draft_m": 0.6,
+        "block_coefficient": 0.5,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "low_speed_only_planing_high_speed_pending",
+      "initial_speed_command_mps": 1.7266,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Title69 is not evidence of69ft or exact model.8m is scenario prior; high-speed planing unsupported.",
+      "asset_id": "Ship_fbeff972ea301650",
+      "download_name": "69 Chris Craft Boat.zip",
+      "source_container_sha256": "fbeff972ea301650ced21bbcfc4b0b5c8e96c651ef2c0ae4a6d9ff125489030c",
+      "rights_evidence_snapshot": {
+        "title": "69 Chris Craft Boat",
+        "author": "ryanhaldy",
+        "source_url": "http://www.blendswap.com/blends/view/54825",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/fbeff972ea301650ced2/BLENDSWAP_LICENSE.txt.txt",
+          "sha256": "5a904ae9902d8c22a1f1d8d6fe1b419f15863ece037a3cf4a1155c622a17ace9",
+          "archive_entry": "BLENDSWAP_LICENSE.txt",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_ChrisCraft1969"
+    },
+    {
+      "vessel_class": "aircraft_carrier",
+      "visual_scale": {
+        "length_overall_m": 332.85,
+        "uniform_scale_only": true,
+        "basis": "primary_published_dimension",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 316.992,
+        "beam_m": 40.8432,
+        "draft_m": 11.2776,
+        "block_coefficient": 0.7,
+        "length_basis": "published_waterline_length",
+        "beam_basis": "primary_published_dimension",
+        "draft_basis": "published_reference_condition"
+      },
+      "published_speed_knots": {
+        "lower_bound": 30,
+        "meaning": "30plus"
+      },
+      "verified_fields": [
+        "loa",
+        "beam",
+        "draft"
+      ],
+      "source_ids": [
+        "nimitz_navy",
+        "nimitz_usna"
+      ],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Deck76.8m is visual/collision width, hull40.8432m hydrodynamic beam. Approximate class visual size.",
+      "asset_id": "Ship_e01905cc3deb27e1",
+      "download_name": "Aircraft Carrier USS Nimitz.zip",
+      "source_container_sha256": "e01905cc3deb27e1e77613d482a1e08434b0a53fbd6c783b47bdc9a4b75ffa50",
+      "rights_evidence_snapshot": {
+        "title": "Aircraft Carrier USS Nimitz",
+        "author": "Alexdark",
+        "source_url": "http://www.blendswap.com/blends/view/45855",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/e01905cc3deb27e1e776/BLENDSWAP_LICENSE.txt.txt",
+          "sha256": "bf610e15bbdd73bce19021a6025eac1de379e86201f47817bde21b2ba783a8b4",
+          "archive_entry": "BLENDSWAP_LICENSE.txt",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_NimitzAlexdark"
+    },
+    {
+      "vessel_class": "battleship",
+      "visual_scale": {
+        "length_overall_m": 263,
+        "uniform_scale_only": true,
+        "basis": "primary_published_dimension",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 249.85,
+        "beam_m": 38.9,
+        "draft_m": 10.8,
+        "block_coefficient": 0.65,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "primary_published_dimension",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": {
+        "maximum": 27.46
+      },
+      "verified_fields": [
+        "loa",
+        "beam"
+      ],
+      "source_ids": [
+        "yamato_museum"
+      ],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Draft10.8m is provisional loading prior. Standard65000t is not full-load mass to force into proxy.",
+      "asset_id": "Ship_e8eb821731dc292e",
+      "download_name": "Battleship Yamato.zip",
+      "source_container_sha256": "e8eb821731dc292ea7e727977c98f2e2bc8f4cb02f7a2a9a6ba2490e21bbbf57",
+      "rights_evidence_snapshot": {
+        "title": "Battleship Yamato",
+        "author": "GuillaumeCote",
+        "source_url": "http://www.blendswap.com/blends/view/47793",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/e8eb821731dc292ea7e7/BLENDSWAP_LICENSE.txt.txt",
+          "sha256": "dbf4fcb1d6ed4e7c0f71996a3c21129c98186a10b5186cfcf282fd78792dd54b",
+          "archive_entry": "BLENDSWAP_LICENSE.txt",
+          "encoding": "utf-8"
+        },
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/e8eb821731dc292ea7e7/README (pretty please).txt.txt",
+          "sha256": "a51d63d95f17a76a726b3fdb1c9e58bceb0db39a7bd8bcef085e3e0b644182a5",
+          "archive_entry": "README (pretty please).txt",
+          "encoding": "cp1252"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_Yamato"
+    },
+    {
+      "vessel_class": "tug_workboat",
+      "visual_scale": {
+        "length_overall_m": 25,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 23.75,
+        "beam_m": 8.6746,
+        "draft_m": 2.4,
+        "block_coefficient": 0.6,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "Source hull aspect ratio after rigid pose correction, reported by Blender inventory; not real-vessel measurement",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3.0,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Blender inventory identifies substantial tug/workboat, not a small motorboat.25mLOA and2.4mdraft explicit scenario priors; beam8.6746m follows actual source hull proportions. Exclude emissive scene lightcards from reference bounds; do not distort artwork. Correct conversion waterline to2.4m before binding any proxy.",
+      "asset_id": "Ship_7a1490ace9ee23dc",
+      "download_name": "Boat (1).zip",
+      "source_container_sha256": "7a1490ace9ee23dcf9d0e119d1fcc80bf10c0ba56343cfe6e7a71dec1246157b",
+      "rights_evidence_snapshot": {
+        "title": "Boat",
+        "author": "NewPlayer",
+        "source_url": "http://www.blendswap.com/blends/view/69887",
+        "license_id": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "competing_notice_files": [],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/7a1490ace9ee23dcf9d0/BLENDSWAP_LICENSE.txt.txt",
+          "sha256": "11efa76b706c2ce6991a74ec2ca05779ef453ed0074dc729eece620841ae7465",
+          "archive_entry": "BLENDSWAP_LICENSE.txt",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_NewPlayerBoat"
+    },
+    {
+      "vessel_class": "military_boat_unspecified",
+      "visual_scale": {
+        "length_overall_m": 18,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 17.1,
+        "beam_m": 5,
+        "draft_m": 1.5,
+        "block_coefficient": 0.55,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 2.5899,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Rights hold for conflicting fan-art/noncommercial receipt. No admission implied.",
+      "asset_id": "Ship_0ad9894de253ae66",
+      "download_name": "Boat.zip",
+      "source_container_sha256": "0ad9894de253ae66ae4271e4f88cf9aa96d0ddaffc4d2078fa21e6d51fc3bac9",
+      "rights_evidence_snapshot": {
+        "title": "Military boat",
+        "author": null,
+        "source_url": "http://www.blendswap.com/blends/view/92752",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "92752 - LICENSE.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/0ad9894de253ae66ae42/92752 - LICENSE.html.txt",
+          "sha256": "1446d873788791d293fc98cbddecff7ac5a48da02c80b0efce4af402c286cf48",
+          "archive_entry": "92752 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      }
+    },
+    {
+      "vessel_class": "research_vessel",
+      "visual_scale": {
+        "length_overall_m": 42.35,
+        "uniform_scale_only": true,
+        "basis": "primary_published_dimension",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 40.2325,
+        "beam_m": 7.6,
+        "draft_m": 3,
+        "block_coefficient": 0.58,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [
+        "loa"
+      ],
+      "source_ids": [
+        "calypso_owner"
+      ],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Cousteau identification must match artwork. Beam7.6m/draft3m scenario priors here; asset-level grant/attribution pending.",
+      "asset_id": "Ship_103a03dcc00cb2cc",
+      "download_name": "Calypso.blend",
+      "source_container_sha256": "103a03dcc00cb2ccbcbb9231bf9948b6fd108346d95e38a7f7a731af602a6e55",
+      "rights_evidence_snapshot": {
+        "title": "Calypso",
+        "author": null,
+        "source_url": null,
+        "license_id": null,
+        "license_url": null,
+        "status": "license_evidence_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      }
+    },
+    {
+      "vessel_class": "all_weather_lifeboat",
+      "visual_scale": {
+        "length_overall_m": 17.6,
+        "uniform_scale_only": true,
+        "basis": "primary_published_dimension",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 16.72,
+        "beam_m": 5,
+        "draft_m": 1.5,
+        "block_coefficient": 0.5,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [
+        "loa"
+      ],
+      "source_ids": [
+        "sns079_owner",
+        "sns079_register"
+      ],
+      "motion_gate": "low_speed_only_planing_high_speed_pending",
+      "initial_speed_command_mps": 2.561,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Beam/draft unverified priors; do not apply modern replacement data. Asset grant/attribution pending.",
+      "asset_id": "Ship_eeef339b5bc402b6",
+      "download_name": "Canot Tout Temps SNS079.blend",
+      "source_container_sha256": "eeef339b5bc402b6a3dee80c0871f29444171f7d3a81dd03d710d8776d567cd9",
+      "rights_evidence_snapshot": {
+        "title": "Canot Tout Temps SNS079",
+        "author": null,
+        "source_url": null,
+        "license_id": null,
+        "license_url": null,
+        "status": "license_evidence_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      }
+    },
+    {
+      "vessel_class": "generic_cargo_ship",
+      "visual_scale": {
+        "length_overall_m": 150,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 142.5,
+        "beam_m": 24,
+        "draft_m": 7,
+        "block_coefficient": 0.72,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "150m is scenario LOA, not named-vessel identity.",
+      "asset_id": "Ship_5e772c4426af87be",
+      "download_name": "cargo-ship.zip",
+      "source_container_sha256": "5e772c4426af87bebeed020ac8434d734647f89e563121b7f476b15d29cf2dfc",
+      "rights_evidence_snapshot": {
+        "title": "cargo-ship",
+        "author": "loopo",
+        "source_url": "http://www.blendswap.com/blends/view/52577",
+        "license_id": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "competing_notice_files": [],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/5e772c4426af87bebeed/BLENDSWAP_LICENSE.txt.txt",
+          "sha256": "70c535f741aa3d1acc6f7626835617fce2fed7e2627eefaaad3ad2e24b23c460",
+          "archive_entry": "BLENDSWAP_LICENSE.txt",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_CargoLoopo"
+    },
+    {
+      "vessel_class": "generic_cruise_ship",
+      "visual_scale": {
+        "length_overall_m": 250,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 237.5,
+        "beam_m": 32,
+        "draft_m": 8,
+        "block_coefficient": 0.65,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Generic scenario size, no named identity. Grant/attribution pending.",
+      "asset_id": "Ship_5f1a589299781aee",
+      "download_name": "cruise ship.blend",
+      "source_container_sha256": "5f1a589299781aee6ea14232df54963c114a130dfb199a61012d3cca83021f04",
+      "rights_evidence_snapshot": {
+        "title": "cruise ship",
+        "author": null,
+        "source_url": null,
+        "license_id": null,
+        "license_url": null,
+        "status": "license_evidence_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      }
+    },
+    {
+      "vessel_class": "battleship",
+      "visual_scale": {
+        "length_overall_m": 251,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 241.55,
+        "beam_m": 36,
+        "draft_m": 9.3,
+        "block_coefficient": 0.6,
+        "length_basis": "published_waterline_length",
+        "beam_basis": "primary_published_dimension",
+        "draft_basis": "published_reference_condition"
+      },
+      "published_speed_knots": {
+        "published": 30.12
+      },
+      "verified_fields": [
+        "beam",
+        "draft"
+      ],
+      "source_ids": [
+        "bismarck_forensics"
+      ],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Inspect artwork identity.251m proposedLOA pending primary confirmation;241.55mLWL verified. Design draft and full-load mass have distinct conditions.",
+      "asset_id": "Ship_85158da9166c48b9",
+      "download_name": "DMK Bismarck.zip",
+      "source_container_sha256": "85158da9166c48b9c5a5fccd0a5c83e6182ea589ea580ad032eec2b15c35a61a",
+      "rights_evidence_snapshot": {
+        "title": "DMK Bismarck",
+        "author": "Alexdark",
+        "source_url": "http://www.blendswap.com/blends/view/58047",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/85158da9166c48b9c5a5/BLENDSWAP_LICENSE.txt.txt",
+          "sha256": "d44757fd16e344eedf393fc067b60eea09502f516bb132bf77cabe71a709919b",
+          "archive_entry": "BLENDSWAP_LICENSE.txt",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_Bismarck"
+    },
+    {
+      "vessel_class": "roussen_class_fast_attack",
+      "visual_scale": {
+        "length_overall_m": 61.9,
+        "uniform_scale_only": true,
+        "basis": "primary_published_dimension",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 58.805,
+        "beam_m": 9.5,
+        "draft_m": 2.74,
+        "block_coefficient": 0.58,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "primary_published_dimension",
+        "draft_basis": "published_reference_condition"
+      },
+      "published_speed_knots": {
+        "official_alternatives": [
+          34,
+          36
+        ]
+      },
+      "verified_fields": [
+        "loa",
+        "beam",
+        "draft"
+      ],
+      "source_ids": [
+        "roussen_en",
+        "roussen_gr"
+      ],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Roussen identity from archive description pending art inspection. Official figures668/688tons,36/34kt conflict. Author attribution pending.",
+      "asset_id": "Ship_579d97c2e37e3dc2",
+      "download_name": "Fast attack missile boat (1).zip",
+      "source_container_sha256": "579d97c2e37e3dc2a2cb4893085919f3b681c2a0def4eea29aab144e46b8d715",
+      "rights_evidence_snapshot": {
+        "title": "Fast attack missile boat",
+        "author": null,
+        "source_url": "http://www.blendswap.com/blends/view/92857",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "92857 - LICENSE.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/579d97c2e37e3dc2a2cb/92857 - LICENSE.html.txt",
+          "sha256": "29bab2c952139c2e0ef0dcaa7cbbbc3d58b09cdd9b59906459c84f693ccca57b",
+          "archive_entry": "92857 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_Roussen"
+    },
+    {
+      "vessel_class": "steam_tug",
+      "visual_scale": {
+        "length_overall_m": 45,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 42.75,
+        "beam_m": 9,
+        "draft_m": 4,
+        "block_coefficient": 0.62,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Generic prior dimensions only. Rights hold converted upstream model/fan-art restriction.",
+      "asset_id": "Ship_6abe78bfc786bae9",
+      "download_name": "Hercules steam tug boat.zip",
+      "source_container_sha256": "6abe78bfc786bae96be8e5f8d395f38b87992692ea76d8254bd58287652f49e4",
+      "rights_evidence_snapshot": {
+        "title": "Hercules steam tug boat",
+        "author": null,
+        "source_url": "http://www.blendswap.com/blends/view/93469",
+        "license_id": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "93469 - LICENSE.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/6abe78bfc786bae96be8/93469 - LICENSE.html.txt",
+          "sha256": "ceb53a09fb960ed3347456b6b8c3b900bb7ca05d7cbbb725b469f1a72262b96c",
+          "archive_entry": "93469 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      }
+    },
+    {
+      "vessel_class": "submarine",
+      "visual_scale": {
+        "length_overall_m": 154,
+        "uniform_scale_only": true,
+        "basis": "primary_published_dimension",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 146.3,
+        "beam_m": 18.2,
+        "draft_m": 9.5,
+        "block_coefficient": 0.65,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "primary_published_dimension",
+        "draft_basis": "published_reference_condition"
+      },
+      "published_speed_knots": {
+        "surfaced": 16,
+        "dived": 32
+      },
+      "verified_fields": [
+        "loa",
+        "beam",
+        "draft"
+      ],
+      "source_ids": [
+        "kursk_rubin",
+        "kursk_nrpa"
+      ],
+      "motion_gate": "surfaced_proxy_only_submerged_mode_blocked",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Surfaced proxy after review; underwater/diving/ballast unsupported. Reported14700/24000tons are not imposed proxy masses. Attribution pending.",
+      "asset_id": "Ship_4f5488f729b0d764",
+      "download_name": "Kursk K-141 submarine.zip",
+      "source_container_sha256": "4f5488f729b0d764da51c336eb86924b585c378f7682104155a893c986c0de10",
+      "rights_evidence_snapshot": {
+        "title": "Kursk K-141 submarine",
+        "author": null,
+        "source_url": "http://www.blendswap.com/blends/view/93418",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "93418 - LICENSE.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/4f5488f729b0d764da51/93418 - LICENSE.html.txt",
+          "sha256": "b4649639b679bca0b727a61d2cd7574128e14ce39c6a75f169c029bf0c9c9998",
+          "archive_entry": "93418 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "Explicit surfaced-submarine scenario loading: horizontal buoyancy centre,z=-0.5draft; not manufacturer CG/ballast data. Inherited +0.1draft failed actual positive-stiffness hydrostatic check. No diving/flooding/capsize calibration.",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required",
+        "cg_z_over_draft": -0.5
+      },
+      "proposed_runtime_model_id": "Ship_Kursk"
+    },
+    {
+      "vessel_class": "motor_yacht",
+      "visual_scale": {
+        "length_overall_m": 24,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 22.8,
+        "beam_m": 6,
+        "draft_m": 1.6,
+        "block_coefficient": 0.5,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "low_speed_only_planing_high_speed_pending",
+      "initial_speed_command_mps": 2.9906,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Unidentified yacht scenario dimensions; high-speed trim/planing unsupported.",
+      "asset_id": "Ship_d4a8a1dac37acacb",
+      "download_name": "Motoryacht.zip",
+      "source_container_sha256": "d4a8a1dac37acacbf4ed1e06f87b95c4360a4a3f46d923fc8baf58c0b97be6b2",
+      "rights_evidence_snapshot": {
+        "title": "Motoryacht",
+        "author": null,
+        "source_url": "http://www.blendswap.com/blends/view/91846",
+        "license_id": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "91846 - LICENSE.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/d4a8a1dac37acacbf4ed/91846 - LICENSE.html.txt",
+          "sha256": "47d5789f4a56a2262a51d70adc907a9c9b82d994578caddafdf1d36e7b0b149e",
+          "archive_entry": "91846 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_Motoryacht"
+    },
+    {
+      "vessel_class": "rowing_dinghy",
+      "visual_scale": {
+        "length_overall_m": 4.5,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 4.275,
+        "beam_m": 1.4,
+        "draft_m": 0.16,
+        "block_coefficient": 0.4,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "Explicit unverified1.4m underwater beam scenario prior; selected source visual reference is2.3256mwide and is not an identified waterplane. Preserve fullvisualwidthforclearance. No empirical hull identification claim.",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated",
+        "beam_mode": "explicit_underwater_prior"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "wave_response_candidate_propulsion_class_pending",
+      "initial_speed_command_mps": 1.295,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Crew-loaded size/draft priors; no propeller/rudder added. Wave response candidate, rowing/tow/drift propulsion labelling needed.",
+      "asset_id": "Ship_6ac0d3bd1e2e2d6e",
+      "download_name": "Row Boat.zip",
+      "source_container_sha256": "6ac0d3bd1e2e2d6ee15b6a82701c04c4f86d4c1d170397cf601427046b09902a",
+      "rights_evidence_snapshot": {
+        "title": "Row Boat",
+        "author": null,
+        "source_url": "http://www.blendswap.com/blends/view/84723",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "84723 - LICENSE.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/6ac0d3bd1e2e2d6ee15b/84723 - LICENSE.html.txt",
+          "sha256": "58c3487d99e303af962e44419530ead2fee04c4359c6ea082fcda4cc2d065245",
+          "archive_entry": "84723 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_RowBoat"
+    },
+    {
+      "vessel_class": "sailboat",
+      "visual_scale": {
+        "length_overall_m": 12,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 11.4,
+        "beam_m": 3.7,
+        "draft_m": 1.8,
+        "block_coefficient": 0.38,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "excluded_license",
+      "initial_speed_command_mps": 2.1147,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "CC-BY-NC excluded per batch; no sail-aerodynamic calibration.",
+      "asset_id": "Ship_c1a00f49dcdf2503",
+      "download_name": "Sailing Boat.zip",
+      "source_container_sha256": "c1a00f49dcdf25032980e5214c00b9486b81b90887ec91b8977a65b5356b020b",
+      "rights_evidence_snapshot": {
+        "title": "Sailing Boat",
+        "author": "Felis",
+        "source_url": "http://www.blendswap.com/blends/view/74263",
+        "license_id": "CC-BY-NC-3.0",
+        "license_url": "http://creativecommons.org/licenses/by-nc/3.0",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "74263 - Sailing Boat - License.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/c1a00f49dcdf25032980/74263 - Sailing Boat - License.html.txt",
+          "sha256": "52b7ac3aca6c88b09ec44ad3d8cac243a3f94b34fcd54dff18c7728f6d7ca1b4",
+          "archive_entry": "74263 - Sailing Boat - License.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      }
+    },
+    {
+      "vessel_class": "buoy_tender",
+      "visual_scale": {
+        "length_overall_m": 54.864,
+        "uniform_scale_only": true,
+        "basis": "primary_published_dimension",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 52.1208,
+        "beam_m": 11.2776,
+        "draft_m": 3.6576,
+        "block_coefficient": 0.6,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "primary_published_dimension",
+        "draft_basis": "published_reference_condition"
+      },
+      "published_speed_knots": {
+        "class_maximum": 13
+      },
+      "verified_fields": [
+        "loa",
+        "beam",
+        "draft"
+      ],
+      "source_ids": [
+        "sundew_haer",
+        "sundew_identity"
+      ],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Class as-built draft, not refit/loaded Sundew measurement; inspect artwork era/crane extents.",
+      "asset_id": "Ship_6c4d97ce91b072d1",
+      "download_name": "Sundew.zip",
+      "source_container_sha256": "6c4d97ce91b072d197e53b431ce22a1f9704ff898858c15fb868c6e5f5bc05cf",
+      "rights_evidence_snapshot": {
+        "title": "Sundew",
+        "author": "scstrick",
+        "source_url": "http://www.blendswap.com/blends/view/41362",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/6c4d97ce91b072d197e5/BLENDSWAP_LICENSE.txt.txt",
+          "sha256": "12ef38c65af6abdc6651580d97c09bf2427c36cffc5a3bb841c13075bf96c824",
+          "archive_entry": "BLENDSWAP_LICENSE.txt",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_Sundew"
+    },
+    {
+      "vessel_class": "pcf_patrol_craft",
+      "visual_scale": {
+        "length_overall_m": 15.24,
+        "uniform_scale_only": true,
+        "basis": "primary_published_dimension",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 14.478,
+        "beam_m": 4.1148,
+        "draft_m": 1.0668,
+        "block_coefficient": 0.5,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "published_reference_condition"
+      },
+      "published_speed_knots": {
+        "historical_variant": 28
+      },
+      "verified_fields": [
+        "loa",
+        "draft"
+      ],
+      "source_ids": [
+        "swift_nhhc",
+        "swift_variant"
+      ],
+      "motion_gate": "low_speed_only_planing_high_speed_pending",
+      "initial_speed_command_mps": 2.3831,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "13ft6in beam remains provisional here; exactMark/load speed uncertain. Low-speed displacement approximation only.",
+      "asset_id": "Ship_faf56e2e83ed9491",
+      "download_name": "Swiftboat.zip",
+      "source_container_sha256": "faf56e2e83ed9491ef80a800143683e7863da672146bd8352172284ff7d8f2c5",
+      "rights_evidence_snapshot": {
+        "title": "Swiftboat",
+        "author": "ryanhaldy",
+        "source_url": "http://www.blendswap.com/blends/view/5034",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/faf56e2e83ed9491ef80/BLENDSWAP_LICENSE.txt.txt",
+          "sha256": "6147f1fe6f0b6e697b5315b5b99da17f6b49c8b19aee6cb13caa9e0cbd5daa74",
+          "archive_entry": "BLENDSWAP_LICENSE.txt",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_Swiftboat"
+    },
+    {
+      "vessel_class": "traditional_sailing_vessel",
+      "visual_scale": {
+        "length_overall_m": 18,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 17.1,
+        "beam_m": 5,
+        "draft_m": 1.7,
+        "block_coefficient": 0.45,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "wave_response_candidate_propulsion_class_pending",
+      "initial_speed_command_mps": 2.5899,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Generic class/size priors. Creator attribution incomplete; wind-powered sailing model pending.",
+      "asset_id": "Ship_1f4873df69cf6cb1",
+      "download_name": "Tartane.zip",
+      "source_container_sha256": "1f4873df69cf6cb126279582c4efaa7d64de7dd70838881bdd3a30d46e81c956",
+      "rights_evidence_snapshot": {
+        "title": "Tartane",
+        "author": null,
+        "source_url": "http://www.blendswap.com/blends/view/78226",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "78226 - Tartane.html-license.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/1f4873df69cf6cb12627/78226 - Tartane.html.txt",
+          "sha256": "fbbaab41c80e8adfaf7d7187faf6e33c55b23d86b3b6530e70d06a7df6c4a09c",
+          "archive_entry": "78226 - Tartane.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_Tartane"
+    },
+    {
+      "vessel_class": "generic_tramp_steamship",
+      "visual_scale": {
+        "length_overall_m": 110,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 104.5,
+        "beam_m": 16,
+        "draft_m": 6,
+        "block_coefficient": 0.7,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Generic historical scenario dimensions; grant/attribution missing.",
+      "asset_id": "Ship_aab6b50fc05f824b",
+      "download_name": "Tramp Steamship.blend",
+      "source_container_sha256": "aab6b50fc05f824b5b060481dbbe2994d05c6dabbd54acbe5ff2a5ec80ac3b0e",
+      "rights_evidence_snapshot": {
+        "title": "Tramp Steamship",
+        "author": null,
+        "source_url": null,
+        "license_id": null,
+        "license_url": null,
+        "status": "license_evidence_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      }
+    },
+    {
+      "vessel_class": "aircraft_carrier",
+      "visual_scale": {
+        "length_overall_m": 332.85,
+        "uniform_scale_only": true,
+        "basis": "primary_published_dimension",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 316.992,
+        "beam_m": 40.8432,
+        "draft_m": 11.2776,
+        "block_coefficient": 0.7,
+        "length_basis": "published_waterline_length",
+        "beam_basis": "primary_published_dimension",
+        "draft_basis": "published_reference_condition"
+      },
+      "published_speed_knots": {
+        "lower_bound": 30,
+        "meaning": "30plus"
+      },
+      "verified_fields": [
+        "loa",
+        "beam",
+        "draft"
+      ],
+      "source_ids": [
+        "nimitz_navy",
+        "nimitz_usna"
+      ],
+      "motion_gate": "displacement_low_speed",
+      "initial_speed_command_mps": 3,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Separate artwork alternative; creator/game-source chain pending. Deck76.8m separate from hull40.8432m.",
+      "asset_id": "Ship_d7ce2b9f57fdb6ed",
+      "download_name": "USS Nimitz Supercarrier (1).zip",
+      "source_container_sha256": "d7ce2b9f57fdb6ed151d6392a66c22c5d52d0a71f0a370060450713c3fe85c3f",
+      "rights_evidence_snapshot": {
+        "title": "USS Nimitz Supercarrier",
+        "author": null,
+        "source_url": "http://www.blendswap.com/blends/view/87795",
+        "license_id": "CC-BY-3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "87795 - LICENSE.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "hold",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/d7ce2b9f57fdb6ed151d/87795 - LICENSE.html.txt",
+          "sha256": "b867dd60fcb059e66d21ee6fddc907bad0a827859d0966835dd0ae6ef703eebf",
+          "archive_entry": "87795 - LICENSE.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_NimitzKarlabs"
+    },
+    {
+      "vessel_class": "generic_yacht",
+      "visual_scale": {
+        "length_overall_m": 12,
+        "uniform_scale_only": true,
+        "basis": "explicit_scenario_size_prior",
+        "preserve_author_proportions": true,
+        "review_after_blender_bounds": true
+      },
+      "scenario_hull": {
+        "length_m": 11.4,
+        "beam_m": 3.7,
+        "draft_m": 1.4,
+        "block_coefficient": 0.45,
+        "length_basis": "0.95LOA scenario waterline-length prior",
+        "beam_basis": "scenario prior; replace with measured hull beam after visual inspection",
+        "draft_basis": "explicit loading/draft prior; not manufacturer-calibrated"
+      },
+      "published_speed_knots": null,
+      "verified_fields": [],
+      "source_ids": [],
+      "motion_gate": "wave_response_candidate_propulsion_class_pending",
+      "initial_speed_command_mps": 2.1147,
+      "speed_command_basis": "Conservative low-speed scenario prior, not validated full-scale performance; subject to propulsion class/route/sea envelope",
+      "notes": "Scenario size; inspect sail/motor propulsion before selection.",
+      "asset_id": "Ship_800c07c978d54a27",
+      "download_name": "Yacht.zip",
+      "source_container_sha256": "800c07c978d54a271e8f5f71c7a4e6146e390eb3deea765bccfeb8efc1a697c8",
+      "rights_evidence_snapshot": {
+        "title": "Yacht",
+        "author": "TheDuckCow",
+        "source_url": "http://www.blendswap.com/blends/view/26723",
+        "license_id": "CC-BY-3.0",
+        "license_url": "http://creativecommons.org/licenses/by/3.0",
+        "competing_notice_files": [],
+        "license_evidence_files": [
+          "26723 - Yacht - License.html"
+        ],
+        "status": "source_grant_observed_component_review_pending"
+      },
+      "rights_status_snapshot": "observed_permissive_grant_component_review_pending",
+      "attribution_receipts": [
+        {
+          "file": "data/assets/source_catalogs/ships_20261017/notices/800c07c978d54a271e8f/26723 - Yacht - License.html.txt",
+          "sha256": "b5cc18aebb29c5ca56643a4fa71d24dba0b2b97dc2aaa3cdd8a42640d61d598e",
+          "archive_entry": "26723 - Yacht - License.html",
+          "encoding": "utf-8"
+        }
+      ],
+      "runtime_admitted": false,
+      "physical_geometry_status": "candidate_only_not_generated_or_registered",
+      "loading_priors": {
+        "mass": "1025kg/m3 times actual triangulated displaced proxy volume; not named published mass",
+        "center_of_mass": "horizontal centre of buoyancy,0.1draft above still water",
+        "roll_gyration_over_beam": 0.35,
+        "pitch_gyration_over_length": 0.25,
+        "added_mass_fraction_heave_roll_pitch": [
+          0.6,
+          0.25,
+          0.75
+        ],
+        "modal_damping_ratio": 0.25,
+        "status": "Explicit uncalibrated scenario priors inherited from prototype; positive hydrostatics required"
+      },
+      "proposed_runtime_model_id": "Ship_Yacht"
+    }
+  ]
+}

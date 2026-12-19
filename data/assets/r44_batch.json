@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_R44Clipper",
+      "title": "Robinson R44 \"Clipper\"",
+      "layers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "dimensions": {
+        "width": 10.0584,
+        "length": 8.966199999999999,
+        "height": 3.2765999999999997
+      },
+      "reference": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44_poh_1_cf172d7bf5.pdf ; section1 p1-3 and p1-4. Canonical main blades across fuselage; independent 353-inch nose-to-tail-rotor envelope and 129-inch height. Family geometry, no engine subtype claim.",
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "blade1",
+            "blade1.001",
+            "blade2",
+            "blade2.001",
+            "blade3",
+            "blade3.001",
+            "blade4",
+            "blade4.001",
+            "axe",
+            "axe.001",
+            "axe1",
+            "axe1.001",
+            "axe2",
+            "axe2.001",
+            "rotor0",
+            "rotor2",
+            "rotor3",
+            "rotor4",
+            "rotor6",
+            "rotor7",
+            "rotor8",
+            "rotor9",
+            "rotor10"
+          ],
+          "pivot": [
+            -2.218,
+            0,
+            1.608
+          ],
+          "axis_flu": [
+            0,
+            0,
+            1
+          ],
+          "spin_rpm": 408,
+          "pivot_basis": "Source shaft and mirrored hub center; +Z is counterclockwise viewed from above. Constant 102-percent governed RPM prior."
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "blade",
+            "blade.001",
+            "rotortail2"
+          ],
+          "pivot": [
+            3.609,
+            -0.36135,
+            0.394974
+          ],
+          "axis_flu": [
+            0,
+            1,
+            0
+          ],
+          "spin_rpm": 2427.393939393939,
+          "pivot_basis": "Tail shaft axis/source blade center; ratio from manufacturer gearbox. Rotation sign is a visual configuration assumption pending authoritative direction diagram."
+        }
+      ],
+      "paint": [
+        0.8,
+        0.8,
+        0.2
+      ],
+      "accent": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [
+        "TT_Legacy_1"
+      ],
+      "retained_images": [
+        "texture.png",
+        "texture.png.003"
+      ],
+      "retain_textured_objects": [
+        "blade1",
+        "blade1.001",
+        "blade2",
+        "blade2.001",
+        "blade3",
+        "blade3.001",
+        "blade4",
+        "blade4.001",
+        "axe",
+        "axe.001",
+        "axe1",
+        "axe1.001",
+        "axe2",
+        "axe2.001",
+        "rotor0",
+        "rotor2",
+        "rotor3",
+        "rotor4",
+        "rotor6",
+        "rotor7",
+        "rotor8",
+        "rotor9",
+        "rotor10",
+        "blade",
+        "blade.001",
+        "rotortail2"
+      ],
+      "texture_credit": "BARANGER Emmanuel 2011 visible on Clipper paint",
+      "rights_basis": "Archive separately grants author geometry under CC0; Read-Me identifies Emmanuel BARANGER. Selected cabin shell/seats have no separately credited contributor. Only matching author exterior paint retained; all other images omitted.",
+      "configuration": "Fixed skids and Clipper floats retained. Main/tail rotor assemblies move independently. Canonical blade pose and documented blade dimension repair authored before preparation.",
+      "prior": {
+        "motion_family": "rotorcraft",
+        "mass": 1050
+      }
+    },
+    {
+      "id": "BlendSwap_R44Raven",
+      "title": "Robinson R44 \"Raven\"",
+      "layers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "dimensions": {
+        "width": 10.0584,
+        "length": 8.966199999999999,
+        "height": 3.2765999999999997
+      },
+      "reference": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44_poh_1_cf172d7bf5.pdf ; section1 p1-3 and p1-4. Canonical main blades across fuselage; independent 353-inch nose-to-tail-rotor envelope and 129-inch height. Family geometry, no engine subtype claim.",
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "objects": [
+            "blade1",
+            "blade1.001",
+            "blade2",
+            "blade2.001",
+            "blade3",
+            "blade3.001",
+            "blade4",
+            "blade4.001",
+            "axe",
+            "axe.001",
+            "axe1",
+            "axe1.001",
+            "axe2",
+            "axe2.001",
+            "rotor0",
+            "rotor2",
+            "rotor3",
+            "rotor4",
+            "rotor6",
+            "rotor7",
+            "rotor8",
+            "rotor9",
+            "rotor10"
+          ],
+          "pivot": [
+            -2.218,
+            0,
+            1.608
+          ],
+          "axis_flu": [
+            0,
+            0,
+            1
+          ],
+          "spin_rpm": 408,
+          "pivot_basis": "Source shaft and mirrored hub center; +Z is counterclockwise viewed from above. Constant 102-percent governed RPM prior."
+        },
+        {
+          "role": "TailRotor",
+          "objects": [
+            "blade",
+            "blade.001",
+            "rotortail2"
+          ],
+          "pivot": [
+            3.609,
+            -0.36135,
+            0.394974
+          ],
+          "axis_flu": [
+            0,
+            1,
+            0
+          ],
+          "spin_rpm": 2427.393939393939,
+          "pivot_basis": "Tail shaft axis/source blade center; ratio from manufacturer gearbox. Rotation sign is a visual configuration assumption pending authoritative direction diagram."
+        }
+      ],
+      "paint": [
+        0.035,
+        0.075,
+        0.14
+      ],
+      "accent": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent_objects": [
+        "patins",
+        "derive",
+        "protection"
+      ],
+      "silver_objects": [],
+      "interior_materials": [
+        "TT_Legacy_1"
+      ],
+      "retained_images": [],
+      "retain_textured_objects": [
+        "blade1",
+        "blade1.001",
+        "blade2",
+        "blade2.001",
+        "blade3",
+        "blade3.001",
+        "blade4",
+        "blade4.001",
+        "axe",
+        "axe.001",
+        "axe1",
+        "axe1.001",
+        "axe2",
+        "axe2.001",
+        "rotor0",
+        "rotor2",
+        "rotor3",
+        "rotor4",
+        "rotor6",
+        "rotor7",
+        "rotor8",
+        "rotor9",
+        "rotor10",
+        "blade",
+        "blade.001",
+        "rotortail2"
+      ],
+      "texture_credit": "BACON Guillaume 2011 visible on Raven paint; omitted.",
+      "rights_basis": "Archive separately grants author geometry under CC0; Read-Me identifies Emmanuel BARANGER. Selected cabin shell/seats have no separately credited contributor. Raven paint credits BACON Guillaume and is omitted. All source images replaced with original scalar materials.",
+      "configuration": "Fixed skids and Clipper floats retained. Main/tail rotor assemblies move independently. Canonical blade pose and documented blade dimension repair authored before preparation.",
+      "prior": {
+        "motion_family": "rotorcraft",
+        "mass": 1000
+      }
+    }
+  ],
+  "held": []
+}

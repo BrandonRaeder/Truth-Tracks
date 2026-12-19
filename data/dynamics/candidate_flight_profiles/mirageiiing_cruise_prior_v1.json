@@ -1,0 +1,43 @@
+{
+  "id": "mirageiiing_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 15.637025382470163,
+  "wing_span_m": 8.22,
+  "wing_area_m2": 34.85,
+  "mass_kg": 9000,
+  "inertia_kg_m2": [
+    12162.312000000002,
+    66019.47195924436,
+    74272.69476128214
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.2052198130617475,
+  "nominal_speed_mps": 170,
+  "accepted_speed_range_mps": [
+    130,
+    210
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Dassault Mirage III NG-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from Dassault MirageIII-family8.22m span used only as an approximate appearance anchor. NG foreplanes retained; no exact NG dimensions or performance assertion.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "zero_lift_drag_coefficient": 0.03,
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 45000,
+  "density_lapse_exponent": 0.8
+}

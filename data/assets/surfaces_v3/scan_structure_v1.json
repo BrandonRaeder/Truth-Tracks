@@ -1,0 +1,512 @@
+{
+ "schema": "scan_structure_v1",
+ "generator": "tools/scan_structure_v1.py",
+ "min_directional": 0.3,
+ "frame": "scan texture: u right = UE +X, v down = UE +Y; run_deg = stripe run direction from +u toward +v",
+ "assets": {
+  "Asphalt020L": {
+   "run_deg": 61.68,
+   "directionality": 0.0465,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "Grass001": {
+   "run_deg": 57.76,
+   "directionality": 0.0116,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "Grass004": {
+   "run_deg": 27.77,
+   "directionality": 0.0159,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "Gravel024": {
+   "run_deg": 134.44,
+   "directionality": 0.032,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "Ground037": {
+   "run_deg": 94.93,
+   "directionality": 0.1172,
+   "seam_u": 0.1611,
+   "seam_half": 0.0107,
+   "seam_strength": 0.1133
+  },
+  "Ground052": {
+   "run_deg": 6.35,
+   "directionality": 0.0306,
+   "seam_u": 0.8711,
+   "seam_half": 0.1406,
+   "seam_strength": 0.0783
+  },
+  "Ground106": {
+   "run_deg": 178.48,
+   "directionality": 0.0327,
+   "seam_u": 0.4014,
+   "seam_half": 0.0068,
+   "seam_strength": 0.1561
+  },
+  "Moss001": {
+   "run_deg": 67.81,
+   "directionality": 0.0255,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "ScatteredLeaves009": {
+   "run_deg": 96.89,
+   "directionality": 0.0363,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "Snow006": {
+   "run_deg": 94.94,
+   "directionality": 0.0781,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "asphalt_02": {
+   "run_deg": 90.65,
+   "directionality": 0.4022,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "asphalt_04": {
+   "run_deg": 72.98,
+   "directionality": 0.0783,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "brown_mud_03": {
+   "run_deg": 12.69,
+   "directionality": 0.059,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "brown_mud_dry": {
+   "run_deg": 112.32,
+   "directionality": 0.0245,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "burned_ground_01": {
+   "run_deg": 78.5,
+   "directionality": 0.0468,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "clean_asphalt": {
+   "run_deg": 52.21,
+   "directionality": 0.0453,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "clean_pebbles": {
+   "run_deg": 77.52,
+   "directionality": 0.0117,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "cliff_side": {
+   "run_deg": 5.6,
+   "directionality": 0.2016,
+   "seam_u": 0.8242,
+   "seam_half": 0.0156,
+   "seam_strength": 0.1205
+  },
+  "coast_sand_03": {
+   "run_deg": 6.18,
+   "directionality": 0.0638,
+   "seam_u": 0.5303,
+   "seam_half": 0.0791,
+   "seam_strength": 0.1412
+  },
+  "cobblestone_pavement": {
+   "run_deg": 5.19,
+   "directionality": 0.0749,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "concrete_floor_01": {
+   "run_deg": 97.05,
+   "directionality": 0.024,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "concrete_floor_03": {
+   "run_deg": 5.34,
+   "directionality": 0.0622,
+   "seam_u": 0.3936,
+   "seam_half": 0.0049,
+   "seam_strength": 0.0754
+  },
+  "concrete_tiles_02": {
+   "run_deg": 92.35,
+   "directionality": 0.5826,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "coral_gravel": {
+   "run_deg": 142.64,
+   "directionality": 0.0404,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "coral_mud_01": {
+   "run_deg": 98.34,
+   "directionality": 0.0443,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "cracked_concrete": {
+   "run_deg": 96.89,
+   "directionality": 0.092,
+   "seam_u": 0.7529,
+   "seam_half": 0.21,
+   "seam_strength": 0.0977
+  },
+  "cracked_red_ground": {
+   "run_deg": 6.54,
+   "directionality": 0.0205,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "dark_rock": {
+   "run_deg": 0.16,
+   "directionality": 0.146,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "dense_sand": {
+   "run_deg": 96.63,
+   "directionality": 0.0276,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "dirt_aerial_03": {
+   "run_deg": 13.65,
+   "directionality": 0.0409,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "dry_ground_01": {
+   "run_deg": 7.25,
+   "directionality": 0.0206,
+   "seam_u": 0.709,
+   "seam_half": 0.0059,
+   "seam_strength": 0.0548
+  },
+  "dry_mud_field_001": {
+   "run_deg": 6.37,
+   "directionality": 0.0658,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "farm_furrows": {
+   "run_deg": 0.79,
+   "directionality": 0.4985,
+   "seam_u": 0.9961,
+   "seam_half": 0.1445,
+   "seam_strength": 0.4993
+  },
+  "farm_soil": {
+   "run_deg": 94.97,
+   "directionality": 0.0728,
+   "seam_u": 0.9453,
+   "seam_half": 0.0117,
+   "seam_strength": 0.1167
+  },
+  "forest_ground_05": {
+   "run_deg": 96.3,
+   "directionality": 0.0406,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "forest_ground_06": {
+   "run_deg": 88.06,
+   "directionality": 0.0136,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "forest_leaves_02": {
+   "run_deg": 6.33,
+   "directionality": 0.0272,
+   "seam_u": 0.6699,
+   "seam_half": 0.0117,
+   "seam_strength": 0.121
+  },
+  "forest_leaves_03": {
+   "run_deg": 142.16,
+   "directionality": 0.0264,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "forrest_ground_01": {
+   "run_deg": 96.78,
+   "directionality": 0.0202,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "forrest_ground_03": {
+   "run_deg": 52.1,
+   "directionality": 0.0281,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "forrest_sand_01": {
+   "run_deg": 104.49,
+   "directionality": 0.0807,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "grass_ground": {
+   "run_deg": 95.73,
+   "directionality": 0.0731,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "gravel_embedded_concrete": {
+   "run_deg": 141.98,
+   "directionality": 0.0154,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "gravel_stones": {
+   "run_deg": 7.49,
+   "directionality": 0.0123,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "gravelly_sand": {
+   "run_deg": 6.92,
+   "directionality": 0.0248,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "herringbone_brick_02": {
+   "run_deg": 91.36,
+   "directionality": 0.2937,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "interlocking_concrete_pavers": {
+   "run_deg": 92.92,
+   "directionality": 0.1793,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "leafy_grass": {
+   "run_deg": 97.48,
+   "directionality": 0.0131,
+   "seam_u": 0.2979,
+   "seam_half": 0.0088,
+   "seam_strength": 0.1319
+  },
+  "leaves_forest_ground": {
+   "run_deg": 52.07,
+   "directionality": 0.0181,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "lichen_rock": {
+   "run_deg": 6.26,
+   "directionality": 0.1025,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "marble_rock_01": {
+   "run_deg": 97.19,
+   "directionality": 0.0844,
+   "seam_u": 0.4443,
+   "seam_half": 0.208,
+   "seam_strength": 0.1635
+  },
+  "mossy_rock": {
+   "run_deg": 28.77,
+   "directionality": 0.1232,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "mud_cracked_dry_riverbed_002": {
+   "run_deg": 152.18,
+   "directionality": 0.0455,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "mud_forest": {
+   "run_deg": 6.48,
+   "directionality": 0.0252,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "raked_dirt": {
+   "run_deg": 162.45,
+   "directionality": 0.0099,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "red_laterite_soil_stones": {
+   "run_deg": 102.97,
+   "directionality": 0.0115,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "red_sand": {
+   "run_deg": 96.31,
+   "directionality": 0.0369,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "rock_01": {
+   "run_deg": 57.76,
+   "directionality": 0.0632,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "rock_face_03": {
+   "run_deg": 97.44,
+   "directionality": 0.0827,
+   "seam_u": 0.8232,
+   "seam_half": 0.0088,
+   "seam_strength": 0.2152
+  },
+  "rock_pitted_mossy": {
+   "run_deg": 88.75,
+   "directionality": 0.0661,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "rocks_ground_09": {
+   "run_deg": 177.61,
+   "directionality": 0.0508,
+   "seam_u": 0.832,
+   "seam_half": 0.0859,
+   "seam_strength": 0.1298
+  },
+  "rocky_terrain_02": {
+   "run_deg": 6.48,
+   "directionality": 0.0226,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "rocky_trail": {
+   "run_deg": 6.89,
+   "directionality": 0.0144,
+   "seam_u": 0.1504,
+   "seam_half": 0.0078,
+   "seam_strength": 0.0571
+  },
+  "roots": {
+   "run_deg": 7.21,
+   "directionality": 0.0463,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "sand_02": {
+   "run_deg": 6.37,
+   "directionality": 0.0448,
+   "seam_u": 0.2725,
+   "seam_half": 0.0088,
+   "seam_strength": 0.0654
+  },
+  "snow_01": {
+   "run_deg": 96.71,
+   "directionality": 0.1146,
+   "seam_u": 0.0547,
+   "seam_half": 0.0977,
+   "seam_strength": 0.3279
+  },
+  "snow_02": {
+   "run_deg": 87.9,
+   "directionality": 0.0551,
+   "seam_u": 0.8574,
+   "seam_half": 0.0195,
+   "seam_strength": 0.2493
+  },
+  "snow_04": {
+   "run_deg": 92.13,
+   "directionality": 0.6706,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "sparse_grass": {
+   "run_deg": 6.82,
+   "directionality": 0.0163,
+   "seam_u": 0.5791,
+   "seam_half": 0.1396,
+   "seam_strength": 0.1658
+  },
+  "tiger_rock": {
+   "run_deg": 32.73,
+   "directionality": 0.0232,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "withered_grass": {
+   "run_deg": 7.78,
+   "directionality": 0.0309,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  },
+  "worn_rock_natural_01": {
+   "run_deg": 22.48,
+   "directionality": 0.0378,
+   "seam_u": 0.0,
+   "seam_half": 0.0,
+   "seam_strength": 0.0
+  }
+ }
+}

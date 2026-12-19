@@ -1,0 +1,107 @@
+# Sketchfab model attributions
+
+- "Acacia tree" by evolveduk (https://sketchfab.com/3d-models/acacia-tree-bb14c2bb679b4d0bb1c578a27e2ddabf), CC-BY-4.0
+- "AcaciaTree" by Alexis Ramos (https://sketchfab.com/3d-models/acaciatree-a5f1cf12dd08415e9fa20060ce4ad3aa), CC-BY-4.0
+- "Acacia" by Aziz.Sisi.Akafomo (https://sketchfab.com/3d-models/acacia-1290bc3b4b104996874a1667765778a1), CC-BY-4.0
+- "Coconut Palm" by evolveduk (https://sketchfab.com/3d-models/coconut-palm-26e787f2ff2e4c0fb004c3b0210805a3), CC-BY-4.0
+- "Date Palm" by evolveduk (https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f), CC-BY-4.0
+- "Realistic HD Date palm (13/78)" by PlantCatalog (https://sketchfab.com/3d-models/realistic-hd-date-palm-1378-f59f6acc24bd42e5a5d59fc0a5ec686b), CC-BY-4.0
+- "Realistic HD Mexican fan palm (8/10)" by PlantCatalog (https://sketchfab.com/3d-models/realistic-hd-mexican-fan-palm-810-00bd2ea54eb1405bb056eac3f1e14673), CC-BY-4.0
+- "Old olive tree" by massive-graphisme (https://sketchfab.com/3d-models/old-olive-tree-6328df8a0f214143a880a72b86db2ab4), CC-BY-4.0
+- "Olive Tree Portugal" by CeDRI (https://sketchfab.com/3d-models/olive-tree-portugal-e0b57e421ac546c6b7e4cb563f524640), CC-BY-4.0
+- "Birch tree" by evolveduk (https://sketchfab.com/3d-models/birch-tree-aa842dffd9654d33b8b91170ce83c172), CC-BY-4.0
+- "Five Birch trees pack (lowpoly, LODs)" by LOLIPOP (https://sketchfab.com/3d-models/five-birch-trees-pack-lowpoly-lods-08fe5117138e4fdaa7ca440ef1201e07), CC-BY-4.0
+- "Mangrove Tree" by Nice2meetU2 (https://sketchfab.com/3d-models/mangrove-tree-5d4542431caa46f0b6f1feb089fc19dd), CC-BY-4.0
+- "red-mangrove-tree" by SAVIA_Colombia (https://sketchfab.com/3d-models/red-mangrove-tree-e806105d83bc440499495e62bb010f7a), CC-BY-4.0
+- "Reed Plants Pack" by Nicholas-3D (https://sketchfab.com/3d-models/reed-plants-pack-bc77ea5218e44f2dbc23b2a4aef0c898), CC-BY-4.0
+- "Рогоз (Cattail)" by Hakujin (https://sketchfab.com/3d-models/cattail-00cf5598ba274050b784b8a4beb00f03), CC-BY-4.0
+- "Cattail Plant" by SXuno (https://sketchfab.com/3d-models/cattail-plant-c50630051edd4a7daa9708f6b31c021f), CC-BY-4.0
+- "Maize Corn Plant" by gilles.schaeck (https://sketchfab.com/3d-models/maize-corn-plant-5fd3b104d8104519b061469c365d4974), CC-BY-4.0
+- "Corn Field (lowres)" by nedo (https://sketchfab.com/3d-models/corn-field-lowres-2b12aaf33f1943c3bbac16e663b3947c), CC-BY-4.0
+- "Realistic Wheat" by Graphetta (https://sketchfab.com/3d-models/realistic-wheat-50270968690441d3ad9d2a8924c7338b), CC-BY-4.0
+- "Yard Wheat Clump" by ebmclachlan (https://sketchfab.com/3d-models/yard-wheat-clump-b8bdffd307a64833b2acc986a87f3977), CC-BY-4.0
+- "Rice Plant" by eskastefani (https://sketchfab.com/3d-models/rice-plant-be6aa4ac9adc4f558cc789a0baed8ae3), CC-BY-4.0
+- "Realistic HD Sour orange (11/30)" by PlantCatalog (https://sketchfab.com/3d-models/realistic-hd-sour-orange-1130-f86c79bc6f24463a8459feee29a64a02), CC-BY-4.0
+- "Realistic HD Sour orange (16/30)" by PlantCatalog (https://sketchfab.com/3d-models/realistic-hd-sour-orange-1630-9c8ef236b6934ad293cfb00593398f06), CC-BY-4.0
+- "Wooden fence Building Farm" by Mehdi Shahsavan (https://sketchfab.com/3d-models/wooden-fence-building-farm-3a1e2a4bcbcf4a66a465e34e8ac5fb8f), CC-BY-4.0
+- "Realistic HD Frangipani tree (13/50)" by PlantCatalog (https://sketchfab.com/3d-models/realistic-hd-frangipani-tree-1350-6afe1892d9fb419993cdfe54721110e9), CC-BY-4.0
+- "African Baobab Med" by Valery.Li (https://sketchfab.com/3d-models/african-baobab-med-4c215a46c9a84db1a73e9331522a6462), CC-BY-4.0
+- "Blossoming apple tree" by Lassi Kaukonen (https://sketchfab.com/3d-models/blossoming-apple-tree-7df0631398f443379fa4541e9efc2343), CC-BY-4.0
+- "Hay Bales" by FrodoUndead (https://sketchfab.com/3d-models/hay-bales-6b775049e57e4d9da87977905493ebfb), CC-BY-4.0
+- "Hay bales" by Zbrojmistrz (https://sketchfab.com/3d-models/hay-bales-d6e087f9a2a9416c94918f0503943c17), CC-BY-4.0
+- "woodfence" by pasquill (https://sketchfab.com/3d-models/woodfence-8fa9a06380df4268b549e345cf103696), CC-BY-4.0
+- "Wooden fence -19MB" by Mehdi Shahsavan (https://sketchfab.com/3d-models/wooden-fence-19mb-c59c953b026743e898c59e009c9811b4), CC-BY-4.0
+- "Tropical Plants Pack M02P" by MozzarellaARC (https://sketchfab.com/3d-models/tropical-plants-pack-m02p-2f093afb792742438f0f7ba7eaab90f0), CC-BY-4.0
+- "Realistic HD African continental baobab (18/20)" by PlantCatalog (https://sketchfab.com/3d-models/realistic-hd-african-continental-baobab-1820-48a46334cf384daa8041675c5b4128e7), CC-BY-4.0
+- "Generic passenger car pack" by Comrade1280 (https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5), CC-BY-4.0
+- "Generic civil service vehicles pack" by Comrade1280 (https://sketchfab.com/3d-models/generic-civil-service-vehicles-pack-8ff2a13f30914932a70c7950cfa58465), CC-BY-4.0
+- "Ace '11 - Low Poly model" by Daniel Zhabotinsky (https://sketchfab.com/3d-models/ace-11-low-poly-model-055ff8a21b8d4d279debca089e2fafcd), CC-BY-4.0
+- "LCT 3000 '07- Low poly model" by Daniel Zhabotinsky (https://sketchfab.com/3d-models/lct-3000-07-low-poly-model-3be03b6a43aa41898c9ca806b8787052), CC-BY-4.0
+- "Lowpoly Generic SUV" by mk2design (https://sketchfab.com/3d-models/lowpoly-generic-suv-edc994ad28ed438cb365c0e0389ac177), CC-BY-4.0
+- "Mercedes-Benz Sprinter" by Savelliy 07 (https://sketchfab.com/3d-models/mercedes-benz-sprinter-152f62800be34652af0545487129ca2e), CC-BY-4.0
+- "Carry Pickup | Suzuki | Game ready" by by__Rx (https://sketchfab.com/3d-models/carry-pickup-suzuki-game-ready-e1654a399b9d448a9a7ce200410ac91d), CC-BY-4.0
+- "Tata Signa Cargo Truck | Low Poly Game Ready PBR" by kevin_k_5124 (https://sketchfab.com/3d-models/tata-signa-cargo-truck-low-poly-game-ready-pbr-a5c03c1a1c2c4b21b7db6192b1ef8718), CC-BY-4.0
+- "Box-truck" by Cristian Rus (https://sketchfab.com/3d-models/box-truck-b0e8788b6b774fe3a18eda1895a2b8fe), CC-BY-4.0
+- "Tuk Tuk Rikshaw" by alnmathew (https://sketchfab.com/3d-models/tuk-tuk-rikshaw-0bdfdf97a0f248008806840f7188367c), CC-BY-4.0
+- "Generic Town Bus" by own.guest (https://sketchfab.com/3d-models/generic-town-bus-14fe03d792914d51b6c6250b393c44fd), CC-BY-4.0
+- "Asia Towner / Daihatsu HiJet" by Red Fox / nokillnando (https://sketchfab.com/3d-models/asia-towner-daihatsu-hijet-05af2473934e4bc68975fa89f842481c), CC-BY-4.0
+- "Traffic Car Pack" by MaG80 (https://sketchfab.com/3d-models/traffic-car-pack-5e795b0adcda455d9f64cb02b83f8f90), CC-BY-4.0
+- "Isuzu NQR  Kenyan Nganya" by samydepapelo3 (https://sketchfab.com/3d-models/isuzu-nqr-kenyan-nganya-30e1fff31e594867a5b4efece8bf55bf), CC-BY-4.0
+- "3D Scanned Irizar i6S 3-axle (RHD) [Free]" by agent (https://sketchfab.com/3d-models/3d-scanned-irizar-i6s-3-axle-rhd-free-9274a9b7a0b445dbb1c2bedf5d93ad6b), CC-BY-4.0
+- "School Bus" by Jay0123 (https://sketchfab.com/3d-models/school-bus-9fd02ae207d340d08f00d28cf233982c), CC-BY-4.0
+- "Low Poly 2013 Toyota HiAce" by Alvin.Woodly (https://sketchfab.com/3d-models/low-poly-2013-toyota-hiace-f83b4ed4d8534efb81def77b6c1b642d), CC-BY-4.0
+- "Iveco Daily 2nd gen" by Randonavt (https://sketchfab.com/3d-models/iveco-daily-2nd-gen-3f7d73f4cddf40ef8c00d2d35513baa7), CC-BY-4.0
+- "Vario PSX Style - Han66st" by Han66st (https://sketchfab.com/3d-models/vario-psx-style-han66st-6c67aa3f3c60455ba12780f442c65a81), CC-BY-4.0
+- "2004 Yamaha Vino 50 (XC50R/SA26J/5ST)" by jmadden64 (https://sketchfab.com/3d-models/2004-yamaha-vino-50-xc50rsa26j5st-46780b20bca2462e95d314227623ae66), CC-BY-4.0
+- "Yamaha XMAX – Low Poly / Game Ready 3D Model" by KidBi-Gaming (https://sketchfab.com/3d-models/yamaha-xmax-low-poly-game-ready-3d-model-b91a844ea42740f8a298574975806445), CC-BY-4.0
+- "Honda CB 750 F Super Sport 1970💛" by ᗩᒪE᙭. Kᗩ.🚗 (https://sketchfab.com/3d-models/honda-cb-750-f-super-sport-1970-f121301624174b179ca4d50158797b03), CC-BY-4.0
+- "Harley-Davidson Seventy-Two HD FXT 2015❤️" by ᗩᒪE᙭. Kᗩ.🚗 (https://sketchfab.com/3d-models/harley-davidson-seventy-two-hd-fxt-2015-15e67a3076494bb99ba7504c9913ceb5), CC-BY-4.0
+- "Yamaha Motorcycle Fz 16" by Javier.Herrera (https://sketchfab.com/3d-models/yamaha-motorcycle-fz-16-c522b1bae9c2425db12d435ecb5e8783), CC-BY-4.0
+- "125cc Naked Motorcycle" by Peter Tilley (https://sketchfab.com/3d-models/125cc-naked-motorcycle-c8c2a4c00c464c99969b1fc7503b14d2), CC-BY-4.0
+- "Realistic Animated Doe 3D Model" by WildMesh 3D (https://sketchfab.com/3d-models/realistic-animated-doe-3d-model-b6172618aa304473a4cf7b9246c0a218), CC-BY-4.0
+- "Realistic Animated Elk 3D Model" by WildMesh 3D (https://sketchfab.com/3d-models/realistic-animated-elk-3d-model-787834f9caa2474d9f1814b807c072d7), CC-BY-4.0
+- "Realistic Animated Donkey 3D Model" by WildMesh 3D (https://sketchfab.com/3d-models/realistic-animated-donkey-3d-model-2b4086035df94d9e88fd0f18d34b3872), CC-BY-4.0
+- "Farm Cow Animated Dairy cattle" by Rukh3D (https://sketchfab.com/3d-models/farm-cow-animated-dairy-cattle-0e780cb5ab6d457198ded7d4e191a03e), CC-BY-4.0
+- "Horse" by Henry S (https://sketchfab.com/3d-models/horse-a6f860e43e364619bccb174a1ac7d0c9), CC-BY-4.0
+- "Animated Deer" by igor-lir (https://sketchfab.com/3d-models/animated-deer-4cff1e63f4e941198b3d56300b3393b9), CC-BY-4.0
+- "deer" by neighbor (https://sketchfab.com/3d-models/deer-29b42ccfdb494968ae9dfa5a8cef0e79), CC-BY-4.0
+- "Realistic Deer" by pighunt3r15 (https://sketchfab.com/3d-models/realistic-deer-76039b75cdc0492a80680c2404725496), CC-BY-4.0
+- "Animated Sheep" by igor-lir (https://sketchfab.com/3d-models/animated-sheep-b99698502dea4905b916fce0bcf2dfc0), CC-BY-4.0
+- "Sheep" by Odin Branigan (https://sketchfab.com/3d-models/sheep-6d103dd6847b4b0baf0807294b186054), CC-BY-4.0
+- "3d Scan of Sheep 2" by ChemicalArgtist (https://sketchfab.com/3d-models/3d-scan-of-sheep-2-c9de51909d0643e1a67c86daa694d44d), CC-BY-4.0
+- "Dairy Cow" by cloud w (https://sketchfab.com/3d-models/dairy-cow-6bd39061bfa54659a97aa138226db29f), CC-BY-4.0
+- "Cow" by Asheraf (https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943), CC-BY-4.0
+- "Realistic Holstein Cow - Game Ready Asset" by 3Dima (https://sketchfab.com/3d-models/realistic-holstein-cow-game-ready-asset-0bd2f1c0c79a4b5b9d36e67f0f700c5e), CC-BY-4.0
+- "Zebu Bull" by Mily (https://sketchfab.com/3d-models/zebu-bull-8de29dda35fb4b4296a60908c9ff97c4), CC-BY-4.0
+- "Horse" by OrelvysRodriguez (https://sketchfab.com/3d-models/horse-e62e8fae743b40b7b8c382ccca863725), CC-BY-4.0
+- "HORSE [DRAFT HORSE]" by BlueMesh (https://sketchfab.com/3d-models/horse-draft-horse-725065392aad4b04b7a172f8cd965497), CC-BY-4.0
+- "Horse" by GentryHS EAST (https://sketchfab.com/3d-models/horse-2ce016d576474d5787dd95ea84e0a4dd), CC-BY-4.0
+- "Dog" by Yury Misiyuk (https://sketchfab.com/3d-models/dog-a89b49b3d9c647a8805d8d5287f47f48), CC-BY-4.0
+- "seagull v1" by Julian Johnson-Mortimer (https://sketchfab.com/3d-models/seagull-v1-f3fa166ff6bd4ffe8133f6f6eed74d64), CC-BY-4.0
+- "Herring Gull" by Innovation Studio (https://sketchfab.com/3d-models/herring-gull-cb1b6006dbb64f5ba321abf27e0f97f9), CC-BY-4.0
+- "Pombo Comum / Rock Dove" by Arribada Club (https://sketchfab.com/3d-models/pombo-comum-rock-dove-ce371f5cfed844de816f178b0577a7f6), CC-BY-4.0
+- "Canada Goose" by DPMA (https://sketchfab.com/3d-models/canada-goose-f229b7a1e58544158488a00c1bbca8fc), CC-BY-4.0
+- "Song Sparrow - in Flight" by osuecampus (https://sketchfab.com/3d-models/song-sparrow-in-flight-1617172435ed42cbbf2d410450398f85), CC-BY-4.0
+- "Pardal Doméstico / House Sparrow" by Arribada Club (https://sketchfab.com/3d-models/pardal-domestico-house-sparrow-bb7cbf097231481788b06a2a062e32b0), CC-BY-4.0
+- "Goat" by GerardoA400 (https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59), CC-BY-4.0
+- "Domestic Pig - male" by Noa Seller (https://sketchfab.com/3d-models/domestic-pig-male-3abdf13ff0c341078526d4a4a79560f5), CC-BY-4.0
+- "доберман dog" by Paleo Modelist (https://sketchfab.com/3d-models/dog-2f9986e6ba4345fdabf71ed43c1086dd), CC-BY-4.0
+- "Donkey 3D" by Talha Riaz (https://sketchfab.com/3d-models/donkey-3d-7730e7c08e7043b787647ba37519d9b9), CC-BY-4.0
+- "German Shepherd" by victorberdugo1 (https://sketchfab.com/3d-models/german-shepherd-0afaa58daa2746acb1060045879c342c), CC-BY-4.0
+- "Common raven" by Virtual Museums of Małopolska (https://sketchfab.com/3d-models/common-raven-ec9c0ac738fd4495af334ea2092e8d89), CC0-1.0
+- "Crow" by zixisun02 (https://sketchfab.com/3d-models/crow-45a169ef98804f06a9b7a4af1a04d6f9), CC-BY-4.0
+- "Mallard Duck (Male)" by ucdavisterc (https://sketchfab.com/3d-models/mallard-duck-male-16c14682b3414f34b26bf4d558d40a0f), CC-BY-4.0
+- "Black Headed Gull" by The Watt Institution (https://sketchfab.com/3d-models/black-headed-gull-dc3510dbebec4283bf39b8b237fed341), CC-BY-4.0
+- "Emberiza calandra" by Digital Archive of Natural History (DiNArDa) (https://sketchfab.com/3d-models/emberiza-calandra-aa7963bd254b41bea5784066f47c0bf6), CC0-1.0
+- "Skylark (Alauda arvensis)" by The Watt Institution (https://sketchfab.com/3d-models/skylark-alauda-arvensis-5008c0e609314612b6c57840a2d7796e), CC-BY-4.0
+- "3d modelling my cat: Fripouille" by guillaume bolis (https://sketchfab.com/3d-models/3d-modelling-my-cat-fripouille-0ab14bf98e754f8d90fe1bf1c84ca66c), CC-BY-4.0
+- "Kitten" by FainoDS (https://sketchfab.com/3d-models/kitten-4ae3704cd65b423ab994545988d4db1a), CC-BY-4.0
+- "Fairheaven SW '84 - Low poly model" by Daniel Zhabotinsky (https://sketchfab.com/3d-models/fairheaven-sw-84-low-poly-model-aa0becb6e854422596cac6b21bf79787), CC-BY-4.0
+- "Kiri '86 - Low poly model" by Daniel Zhabotinsky (https://sketchfab.com/3d-models/kiri-86-low-poly-model-5c17c582ef9549798f694b660feea42a), CC-BY-4.0
+- "Milano '95 - Low poly model" by Daniel Zhabotinsky (https://sketchfab.com/3d-models/milano-95-low-poly-model-122a22d210234596ad23623588d0d166), CC-BY-4.0
+- "Shvan '92 - Low poly model" by Daniel Zhabotinsky (https://sketchfab.com/3d-models/shvan-92-low-poly-model-09d718c9cf72401b8534d265a06a803f), CC-BY-4.0
+- "Lowpoly Generic SUV Police" by mk2design (https://sketchfab.com/3d-models/lowpoly-generic-suv-police-259fc16c23d548ba8d5802c563d8ebdc), CC-BY-4.0
+- "Ambulance" by mk2design (https://sketchfab.com/3d-models/ambulance-b78313c16c9d46a7a67643245cf278d2), CC-BY-4.0
+- "Three Cylinder Naked Street Bike" by Jamie Hamel-Smith (https://sketchfab.com/3d-models/three-cylinder-naked-street-bike-0897a975845647919728095d117a6255), CC-BY-4.0
+- "Harley-Davidson Police" by Comrade1280 (https://sketchfab.com/3d-models/harley-davidson-police-79dc00298bf449d7bcfdf6eb32bd15ac), CC-BY-4.0
+- "Generic Kei car" by ahadika (https://sketchfab.com/3d-models/generic-kei-car-6689ab2bf0f244808efcbe6baf31b7de), CC-BY-4.0

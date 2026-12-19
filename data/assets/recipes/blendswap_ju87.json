@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Ju87",
+  "title": "Junkers Ju 87 \"Stuka\" (original finish)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/8ff3573b5da2081c56d1/legacy_migration_f90f0f0bd501c0fcc018/derived.blend",
+    "sha256": "1b3dea15ecdeb3d777b75d4019bd29e66eb3c8d5fda013d87d8f102432630f4c"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/8ff3573b5da2081c56d1/extracted/Ju-87/ju87.blend",
+    "bytes": 5483660,
+    "archive_entry": "Ju-87/ju87.blend",
+    "sha256": "f90f0f0bd501c0fcc01894705389a73415b2d7cf88f12fbd30fd854ce16abc77"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69168",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/8ff3573b5da2081c56d1/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "5f77ddcd86a171e44cab532bd3a9db5381a9d3a06cac9ddf97cd1625a8abebe5"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/8ff3573b5da2081c56d1/extracted/Ju-87/Read-Me.txt",
+        "sha256": "00788f41b92b84dc03ace00a176e6937cebadcf4c16e5e9d6c642a8099693e2a"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_ju87.json",
+        "sha256": "d04db2b00159875abbbb585602d2b9bce5396222759635e3c6f179b69cceb4cd"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 13.8,
+      "length": 11.0,
+      "height": 4.23
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.aeronautica.difesa.it/en/2023/10/05/junkers_ju_87/ ; family envelope, exact source variant unresolved"
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ajouts",
+        "ajoutsprof",
+        "antenne",
+        "axeA",
+        "barres",
+        "bol",
+        "bolsirene",
+        "caches",
+        "derive",
+        "direction",
+        "echappes",
+        "freins",
+        "fuselage",
+        "guns",
+        "helicesirene",
+        "pieds",
+        "piedsirene",
+        "profondeur",
+        "rebords",
+        "roueA",
+        "roueD",
+        "roueG",
+        "sousair",
+        "trous",
+        "verriere",
+        "verrieretransp",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice"
+      ],
+      "pivot_source": [
+        -4.989269,
+        5.066e-07,
+        0.2449475005
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner bounding centre in Y/Z, blade thickness midpoint in X; source propeller object origin was zero and is not used."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.12,
+        0.15,
+        0.095
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_11": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.065,
+        0.08,
+        0.06
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "bol": "TT_Original_Accent",
+    "caches": "TT_Original_Accent",
+    "echappes": "TT_Original_DarkMetal",
+    "guns": "TT_Original_DarkMetal",
+    "helice": "TT_Original_DarkMetal",
+    "helicesirene": "TT_Original_DarkMetal",
+    "pieds": "TT_Original_Accent",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed gear or fixed floats; propeller separated about reviewed hub axis. No instrument simulation, landing, water contact or gear animation. Ju87 small siren rotor remains static.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded; Ju87 separately credited interior omitted."
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_B247D",
+  "title": "Boeing 247 D (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cruise/BlendSwap_B247D/cruise.blend",
+    "sha256": "63eac9e4a474486ae794924f919f89ad080f5589f26e18f8cf4500e922056546"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/extracted/Boeing-247D/b247D.blend",
+    "archive_entry": "Boeing-247D/b247D.blend",
+    "bytes": 32939528,
+    "sha256": "91ffd73ba0270a87f853a220dca5a192280577d17ea26f3845e6dc83ff5fc670"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/69994",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "fb878b9c4228d2fa15e6eb3df5abc99a334057214b38c1c402a02587e61b8add"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/extracted/Boeing-247D/Read-Me.txt",
+        "sha256": "c426faa99eeed56cc5ed6743927e2af0f72ae870202c9d15403f476cbf1321fc"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_b247d.json",
+        "sha256": "4a28ecd2fd42f516358fed51f5b05341d1e32d4a4b31eb7249ae60d372f4926b"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 22.5552,
+      "length": 15.8496
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.museumofflight.org/exhibits-and-events/aircraft/boeing-247d ; museum247D span74ft,length52ft. Original-source deployed-gear height is not a ground-attitude reference; exact serial/equipment unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "axeA",
+        "cargo",
+        "centre",
+        "centre.001",
+        "cloison",
+        "cockpitD",
+        "creux",
+        "direction",
+        "fuselage",
+        "intcargo",
+        "intcockpitD",
+        "interior",
+        "intporte",
+        "inttour",
+        "inttourcockpitD",
+        "intverriereD",
+        "intvitres",
+        "moteursD",
+        "planchet",
+        "porte",
+        "portecabine",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "trousD",
+        "verriereD",
+        "vitres"
+      ]
+    },
+    {
+      "role": "PropellerD",
+      "motion": "rotor",
+      "objects": [
+        "heliceD"
+      ],
+      "pivot_source": [
+        -6.0961949825286865,
+        2.3589999675750732,
+        -0.31299999356269836
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+    },
+    {
+      "role": "PropellerG",
+      "motion": "rotor",
+      "objects": [
+        "heliceG"
+      ],
+      "pivot_source": [
+        -6.0961949825286865,
+        -2.3589999675750732,
+        -0.31299999356269836
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/legacy_migration_91ffd73ba0270a87f853/Textures/5cef98630b6ec19a314d.png",
+        "sha256": "5cef98630b6ec19a314dfa29b4587bd90c990f226c0e083e88a2690a3cfd8e96"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_12": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Silver": {
+      "base_color": [
+        0.5,
+        0.52,
+        0.55
+      ],
+      "metallic": 0.7,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "centre": "TT_Original_Silver",
+    "centre.001": "TT_Original_Silver",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber"
+  },
+  "configuration": "Boeing247D static cruise approximation with main tires partially exposed below nacelles and fixed tailwheel retained. Main deployed struts removed. Inferred static stow placement; no animated or calibrated mechanical linkage.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review.",
+    "Static flight configuration authored from explicitly selected source geometry; original source files unchanged."
+  ],
+  "cruise_authoring": {
+    "source": {
+      "file": "Saved/AssetReview/blendswap/dd5f0806c27c0cdf39cb/legacy_migration_91ffd73ba0270a87f853/derived.blend",
+      "sha256": "8ad73560b721f121b780f1b0b383c55d6e1d455ad46f7ebe6826668b84a6de7b"
+    },
+    "original_pose_scale_validation": {
+      "uniform_scale": 0.995271823060179,
+      "bounds_flu_m": [
+        [
+          -7.793148199194402,
+          -11.2776,
+          -3.0229987776392724
+        ],
+        [
+          7.793148199194401,
+          11.2776,
+          3.0229987776392724
+        ]
+      ],
+      "dimensions_flu_m": [
+        15.586296398388804,
+        22.5552,
+        6.045997555278545
+      ],
+      "relative_reference_errors": {
+        "width": 0.0,
+        "length": 0.016612633858974164
+      },
+      "dimension_basis": "https://www.museumofflight.org/exhibits-and-events/aircraft/boeing-247d ; museum247D span74ft,length52ft. Original-source deployed-gear height is not a ground-attitude reference; exact serial/equipment unverified.",
+      "origin": "bounds_center",
+      "origin_scope": "Geometric reference, not a measured centre of gravity"
+    },
+    "opening_inventory": {
+      "file": "reports/download2_transport_bays.json",
+      "sha256": "e9dcad5435b217290c802a9a12f4c4ecdf61eac6da4785cdfea68b121a69ab3b"
+    },
+    "removed_objects": [
+      "axeD",
+      "axeG"
+    ],
+    "static_rotations": [
+      {
+        "objects": [
+          "roueD",
+          "roueG"
+        ],
+        "translation_source": [
+          0,
+          0,
+          1.128
+        ],
+        "basis": "Original main tires positioned in source nacelle cavities with lower tire portions exposed. This is an inferred static stow pose, not measured retraction geometry; original round tires preserved."
+      }
+    ],
+    "panels": [],
+    "configuration_source": {
+      "file": "data/assets/download2_transport_cruise_configuration.json",
+      "sha256": "8e48e65323b2a77178079f95defed1a53545e28ee9745d0f2eb6d0ca5426c0e8"
+    }
+  }
+}

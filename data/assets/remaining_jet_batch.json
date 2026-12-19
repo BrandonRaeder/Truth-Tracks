@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_Typhoon",
+      "title": "Eurofighter Typhoon",
+      "display_name": "Eurofighter Typhoon (experimental inspection)",
+      "reference": "https://www.eurofighter.com/ ; Maker family span10.95m and length15.96m; rigid source neutralization. RAF FGR4 publishes11.09m span; source variant unverified. Full mesh length must remain within5percent of family length.",
+      "prior": {
+        "mass": 15500.0,
+        "area": 50.0,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 120000.0,
+        "speed": 180.0,
+        "envelope": [
+          140.0,
+          220.0
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Su34",
+      "title": "Suchoi Su-34",
+      "display_name": "Suchoi Su-34 (experimental inspection)",
+      "reference": "https://uacrussia.ru/en/aircraft/lineup/lineup/su-34/ ; UAC Su34E reference envelope23.4m length,15.2m span,6.09m height. Explicit source longitudinal/vertical proportion correction,not measured CAD or exact serial. Navy lists14.7/15.2m alternative spans; these remain documented rather than mixed into the UAC fit.",
+      "prior": {
+        "mass": 30000.0,
+        "area": 62.0,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 140000.0,
+        "speed": 110.0,
+        "envelope": [
+          90.0,
+          140.0
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    }
+  ],
+  "limitations": [
+    "Unmeasured bounded flight priors,no manufacturer handling acceptance.",
+    "Su34 retains a high-poly source and fixed gear down; fleet-scale GPU/LOD performance remains unaccepted.",
+    "T50 remains held for primary dimensional/variant evidence."
+  ]
+}

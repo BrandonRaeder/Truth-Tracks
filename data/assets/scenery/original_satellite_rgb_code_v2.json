@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "code": {
+    "file": "tools/sentinel_collection1_rgb.py",
+    "sha256": "8225ca581ea325d7ca7902df5e33f4c32fba7e10ee7e9100847c24de38bb03b4"
+  },
+  "previous_inventory": "data/assets/scenery/original_satellite_rgb_code_v1.json",
+  "license": "tools/SENTINEL_RGB_LICENSE",
+  "patch_license": {
+    "file": "tmp/sentinel_catalog_order_v2/LICENSE",
+    "sha256": "6a017c8699c752331371726302cc76f2c428111e7f69756d8a2f7cc4141040f5",
+    "bytes": 1410
+  },
+  "promotion": "reports/sentinel_catalog_order_source_promotion_v2.json",
+  "scope": "MIT helper catalog-order repair only; Copernicus source terms remain unchanged. No production imagery integration."
+}

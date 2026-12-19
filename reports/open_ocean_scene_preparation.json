@@ -1,0 +1,153 @@
+{
+  "passed": true,
+  "scene": "data\\scenes\\open_ocean_storm.json",
+  "sha256": "b57a8f24b9d2f6c5b16174557fcf5d9dbe2f8aae2c38dcaf577bae8081251ab1",
+  "scene_bytes": 3817043,
+  "source": {
+    "provider": "NOAA NCEI ETOPO2022",
+    "sources": [
+      {
+        "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W135_surface.tif",
+        "source_crs": "EPSG:9518",
+        "source_resolution_degrees": [
+          0.004166666666666667,
+          0.004166666666666667
+        ],
+        "native_window": [
+          2145,
+          2989,
+          30,
+          22
+        ],
+        "native_window_sha256": "9fca0507bf60536466d4021f22d34c2c8b5d5d2ccc2fa28c8ad37fa0f0357328",
+        "source_dimensions": [
+          3600,
+          3600
+        ],
+        "source_window_minmax_m": [
+          -1774.392333984375,
+          -1300.1611328125
+        ]
+      }
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "metadata_url": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ngdc.mgg.dem%3Aetopo_2022/html",
+    "citation": "NOAA NCEI2022 ETOPO2022, doi:10.25921/fd45-gt74; accessed2026-10-17",
+    "vertical_datum": "EGM2008 geoid-referenced model elevation; no NAVD88 conversion",
+    "native_spacing_arcsec": 15,
+    "resampling": "Bilinear in geographic source grid; half-cell edge clamps at15-degree tile seams",
+    "source_status": "global_composite_not_contemporary_local_survey",
+    "request_parameters": {
+      "model": "noaa_etopo2022_window_v1",
+      "latitude": 47.5,
+      "longitude": -126.0,
+      "radius_m": 4000.0,
+      "size": 65,
+      "interpolation": "bilinear"
+    },
+    "limitations": "Not for navigation. Finer bathymetric surveys may exist; this bounded global baseline is not highest available regional survey resolution.",
+    "sha256": "be0c7ce874d2de27396eb1393b8172555779c60c81b9e3966be7fc67b712a7aa",
+    "bytes": 30399,
+    "request": "truthtracks://open-ocean-bathymetry/a282fe5de6340c1b839b42c963fa92736e84e3f8a1e232282b8e241285ba41d2"
+  },
+  "origin": {
+    "latitude": 47.5,
+    "longitude": -126.0,
+    "altitude_m": 0,
+    "vertical_datum": "EGM2008 geoid-referenced model elevation; no NAVD88 conversion"
+  },
+  "radius_m": 4000.0,
+  "depth_range_m": [
+    1336.7972823225325,
+    1766.7468501954036
+  ],
+  "context_radius_m": 40000.0,
+  "context_meshes": {
+    "land": {
+      "file": "data/surroundings/open_ocean_485a10224880f5de8a76/land.bin",
+      "sha256": "8bb42dd02cbbd99f1a69493868b31e968d846964243a9f555837d6a402abc681",
+      "bytes": 16,
+      "vertices": 0,
+      "triangles": 0
+    },
+    "water": {
+      "file": "data/surroundings/open_ocean_485a10224880f5de8a76/water.bin",
+      "sha256": "607fda9e5f8bfc855865546044bb4842b630695885b7933b71e6e7b6321126ec",
+      "bytes": 1853456,
+      "vertices": 46720,
+      "triangles": 92160
+    },
+    "water_native": {
+      "file": "data/surroundings/open_ocean_485a10224880f5de8a76/water_native.bin",
+      "sha256": "607fda9e5f8bfc855865546044bb4842b630695885b7933b71e6e7b6321126ec",
+      "bytes": 1853456,
+      "vertices": 46720,
+      "triangles": 92160
+    },
+    "seabed": {
+      "file": "data/surroundings/open_ocean_485a10224880f5de8a76/seabed.bin",
+      "sha256": "8bb42dd02cbbd99f1a69493868b31e968d846964243a9f555837d6a402abc681",
+      "bytes": 16,
+      "vertices": 0,
+      "triangles": 0
+    }
+  },
+  "core_water_vertices": 63001,
+  "core_water_triangles": 125000,
+  "roads": 0,
+  "buildings": 0,
+  "land_polygons": 0,
+  "native_validation_pending": true,
+  "limitations": [
+    "Open-ocean simulation fixture; not a regional coast/land scene.",
+    "Wave/ship models retain their own deep-water and hydrodynamic approximation limits.",
+    "Bathymetry is a global composite or explicitly prescribed mode, not a contemporary local survey.",
+    "Outer water is display-only curved geometry with shared optical normals and zero physical displacement.",
+    "No distant land is generated or geographically verified; this is an explicit unobstructed-ocean scenario.",
+    "The1px neutral image only satisfies the unused land-material API; no land triangles are emitted."
+  ],
+  "integration": "Use run_dataset_export --scene open_ocean_storm --runtime --static-water --spectral-ocean; prepare_fleet accepts the verified raster and resolved water polygon.",
+  "cpu_checks": {
+    "tests_passed": 4,
+    "test_module": "tests/test_open_ocean_scene.py",
+    "actual_scene_navigation_loader_passed": true,
+    "draft_m": 25,
+    "motion_reserve_m": 20,
+    "safe_disc_radius_m": 100,
+    "safe_disc_centers_enu_m": [
+      [
+        0,
+        0
+      ],
+      [
+        1000,
+        0
+      ],
+      [
+        -1000,
+        -1000
+      ],
+      [
+        3500,
+        0
+      ]
+    ],
+    "all_safe": true,
+    "native_runtime_not_yet_tested": true
+  },
+  "native_source_contract_evidence": [
+    "Source/TruthTracks/TruthSceneValidation.h:25-57 terrain and layer bounds",
+    "Source/TruthTracks/TruthSceneValidation.h:225-231 water arrays/indices/fades",
+    "Source/TruthTracks/TruthWater.cpp:84-137 runtime spectral mesh",
+    "Source/TruthTracks/TruthSurroundings.cpp:95-174 verified context meshes and empty land handling",
+    "tools/prepare_fleet.py:43-75 verified bathymetry, raster/terrain agreement and hull clearance"
+  ],
+  "native_resolution_m_at_origin": {
+    "east_west": 313.3612579657304,
+    "north_south": 463.05,
+    "simulation_bed_sampling": 125,
+    "note": "Simulation125m grid interpolates coarser15arcsec source; no finer measured terrain is asserted."
+  },
+  "schema_repair": "reports/open_ocean_schema_repair.json"
+}

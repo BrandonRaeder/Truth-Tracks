@@ -1,0 +1,120 @@
+{
+  "details": {
+    "Chengdu_J_20": {
+      "name": "J-20 family span-scaled proxy",
+      "page": "j20_odin",
+      "span": 13.5,
+      "needles": [
+        "13.5 m"
+      ],
+      "other_dimensions": "Selected public Army assessment span13.5m. Reference length20.4m differs from uniformly scaled source. No manufacturer/serial,radar signature or precise variant calibration.",
+      "prior": {
+        "mass": 30000.0,
+        "area": 78.0,
+        "thrust": 150000.0,
+        "speed": 230.0,
+        "envelope": [
+          180.0,
+          290.0
+        ]
+      }
+    },
+    "J10A": {
+      "name": "J-10A-shaped family span-scaled proxy",
+      "page": "j10_army_2017",
+      "span": 9.75,
+      "needles": [
+        "9.75 m"
+      ],
+      "other_dimensions": "Selected TC3-01.80 recognition-guide span9.75m. ODIN lists11.30m and incompatible area; that conflicting table is not used. Source/variant/probe length remains unresolved.",
+      "prior": {
+        "mass": 13000.0,
+        "area": 33.1,
+        "thrust": 76000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ]
+      },
+      "source_reference_conflict": "Army guide span9.75m versus ODIN11.30m; chosen guide reference is an approximation,not manufacturer dimensional certification."
+    },
+    "J10B": {
+      "name": "J-10B-shaped family span-scaled proxy",
+      "page": "j10_army_2017",
+      "span": 9.75,
+      "needles": [
+        "9.75 m"
+      ],
+      "other_dimensions": "Uses J10-family TC3-01.80 span9.75m,not an exact B-subtype identification. Conflicting ODIN11.30m span/area not used; no thrust vectoring or source-probe length acceptance.",
+      "prior": {
+        "mass": 13000.0,
+        "area": 33.1,
+        "thrust": 76000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ]
+      },
+      "source_reference_conflict": "J10-family guide span9.75m versus ODIN11.30m; exact B-subtype dimensions unverified."
+    },
+    "shenyang_j8II": {
+      "name": "Early nose-intake J-8 family span-scaled proxy",
+      "page": "j8_family_odin",
+      "span": 9.344,
+      "needles": [
+        "9.344 m"
+      ],
+      "other_dimensions": "Source name J8II is misleading: source has nose intake. Displayed as early nose-intake J8-family approximation. Later JZ8F reference span is only a family-scale anchor,not early variant manufacturer certification.",
+      "prior": {
+        "mass": 14000.0,
+        "area": 42.2,
+        "thrust": 84000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ]
+      }
+    },
+    "shenyang_j8II_001": {
+      "name": "Side-intake J-8 family span-scaled proxy",
+      "page": "j8_family_odin",
+      "span": 9.344,
+      "needles": [
+        "9.344 m"
+      ],
+      "other_dimensions": "Source has lateral intakes. Selected JZ8F public span anchors family scale; no exact F/reconnaissance/II subtype identity,probe length or sensor configuration acceptance.",
+      "prior": {
+        "mass": 14000.0,
+        "area": 42.2,
+        "thrust": 84000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ]
+      }
+    },
+    "Xian_JH7": {
+      "name": "JH-7 family span-scaled proxy",
+      "page": "jh7_odin",
+      "span": 12.8,
+      "needles": [
+        "12.80 m"
+      ],
+      "other_dimensions": "Selected Army span12.80m. Reference total length21.00m differs from shorter source envelope; no longitudinal stretch or exact A/E subtype/probe definition acceptance.",
+      "prior": {
+        "mass": 23000.0,
+        "area": 52.3,
+        "thrust": 110000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ]
+      }
+    }
+  }
+}

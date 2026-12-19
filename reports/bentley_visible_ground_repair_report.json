@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "native_import_pending": true,
+  "preparation": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/bentley_visible_ground_v2/preparation_report.json",
+    "sha256": "ae1a7f60cfb21666ba1fec972cad67b27872cb224069ec24884a3206858d148a"
+  },
+  "cleanup": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/bentley_visible_ground_v2/visible_ground_cleanup.json",
+    "sha256": "e1a3a4a9afb413ab105427b0465246907b950f8f1629136b82e16a9ea4efbc75",
+    "bytes": 4091
+  },
+  "manifest": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/bentley_visible_ground_v2/prepared/Ground_BentleyContinentalGT/manifest.json",
+    "sha256": "47122dd9bbb6994523fb5210e0e3b1f3b0536dc8f9123283f9a7ef0eaa2b7bb4",
+    "bytes": 41064
+  },
+  "native_request": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/bentley_visible_ground_v2/native_import_request.json",
+    "sha256": "9c95a120a3ee963751d77dd277c09d4b802cfcadbf390b29b0c65b2985068a8c",
+    "bytes": 296
+  },
+  "original_import_bounds": {
+    "file": "Saved/AssetStaging/ground_vehicles_20261017/bentley_full_density_v1/native_bounds_inspection_v1.json",
+    "sha256": "7688a1c63878f938ebe0fb8231dfc1e2e2c45a77f95d8284b5454a5119bf97e8"
+  },
+  "bounds_gate_m": 0.001,
+  "source_or_old_assets_changed": false,
+  "preserved": {
+    "polygons": 1552600,
+    "ordered_polygon_corners": 6210432,
+    "material_roles": 22,
+    "all_uv_layers_identical_before_normalization": true
+  },
+  "geometry": {
+    "removed_nonpolygon_vertices": 7257,
+    "source_vertices": 1593814,
+    "dimensions_flu_m": [
+      4.8,
+      2.2033768960063105,
+      1.3954303619747772
+    ],
+    "translation_delta_m": [
+      0.0,
+      0.0,
+      -0.038578689098358154
+    ]
+  },
+  "roundtrip": {
+    "bounds_error_m": 0.0,
+    "uv_error": 0.0,
+    "textured_corners": 240
+  },
+  "performance": "Full-density conventional mesh;3.1million triangles. No many-instance frame-time/VRAM/LOD guarantee. Native import/appearance remains required."
+}

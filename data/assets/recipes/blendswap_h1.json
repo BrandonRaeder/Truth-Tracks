@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_H1",
+  "title": "Hughes H1 Racer (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/legacy_migration_4e7f600c301706a893be/derived.blend",
+    "sha256": "08df81fa893043426d7850ee96ec16a20dd73b7c0dd063539cc82b149348cd69"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/extracted/H1-Racer/h1.blend",
+    "bytes": 22653340,
+    "archive_entry": "H1-Racer/h1.blend",
+    "sha256": "4e7f600c301706a893be10bf3f24e1f15c603b977f663237ba0af4fdfa595c13"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/68456",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "85ef472007545c0c7db2a00e955113894ea30b1e6cfa1c286335d010b25b0ef6"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/extracted/H1-Racer/Read-Me.txt",
+        "sha256": "29b5548f81a155d9d7d92783b2197ac784f671a0a06adf5d583bb829421e38bb"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_h1.json",
+        "sha256": "023996ad9ebce2557e9dc44e5ca9e1f0445f5a498b824ddbb408625d4e283938"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 9.6774,
+      "length": 8.2296
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history/pdf/Boeing_Products.pdf ; Uniform span scaling with independent length check. Source subtype remains a family-level description. Long-wing reference from Boeing historical product entry corroborated by Smithsonian replica-builder article; Smithsonian object catalog has conflicting displayed measurements, recorded in reference report."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "canopy",
+        "canopytrans",
+        "capot",
+        "direction",
+        "fuselage",
+        "moteur",
+        "pate",
+        "pito",
+        "porte1D",
+        "porte1G",
+        "porte2D",
+        "porte2G",
+        "porteAD",
+        "porteAG",
+        "profondeur",
+        "roueD",
+        "roueG",
+        "trous",
+        "verriere",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -3.7136518955230713,
+        -0.00018899142742156982,
+        -0.05300000309944153
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Explicit spinner bol radial bounds define the shaft Y/Z; blade helice axial midpoint defines X. RPM is an uncoupled visual prior."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/legacy_migration_4e7f600c301706a893be/Textures/c39574b21a654f15e09e.png",
+        "sha256": "c39574b21a654f15e09e1305c56baf12e559dbce5999d3226dcd4df87a2ad1fe"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_1": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/legacy_migration_4e7f600c301706a893be/Textures/c39574b21a654f15e09e.png",
+        "sha256": "c39574b21a654f15e09e1305c56baf12e559dbce5999d3226dcd4df87a2ad1fe"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_2": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/legacy_migration_4e7f600c301706a893be/Textures/c39574b21a654f15e09e.png",
+        "sha256": "c39574b21a654f15e09e1305c56baf12e559dbce5999d3226dcd4df87a2ad1fe"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_5": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_7": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_13": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/a44e7a6f15993f1d7cf2/legacy_migration_4e7f600c301706a893be/Textures/c39574b21a654f15e09e.png",
+        "sha256": "c39574b21a654f15e09e1305c56baf12e559dbce5999d3226dcd4df87a2ad1fe"
+      },
+      "uv_layer": "CarteUV",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "moteur": "TT_Original_DarkMetal",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Original pose for reference dimensions before static cruise authoring. No retraction animation or ground-operation acceptance.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_CL415",
+  "title": "Bombardier CL 415 \"Canadair\" (original finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "source": {
+    "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/legacy_migration_aa884d870ff69e9abf69/derived.blend",
+    "sha256": "2ad7c71bcce4614cefe11db423ef45b3412f8e29c98c3e94b3753dc5c07ffc69"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/extracted/Bombardier-415/cl415.blend",
+    "archive_entry": "Bombardier-415/cl415.blend",
+    "bytes": 4327324,
+    "sha256": "aa884d870ff69e9abf69827ae6d9ba6c99583180177170ee9dfb1136e3456da1"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "source_url": "http://www.blendswap.com/blends/view/71254",
+    "license_url": "http://creativecommons.org/licenses/by/3.0",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/extracted/Bombardier-415/Read-Me.txt",
+        "sha256": "9e3f2a7376df83d710b09ab028e3a5eac601ac984581378fb2d402e3fd5d8631"
+      },
+      {
+        "file": "Saved/AssetReview/downloads/cfbcc4a72c689f5cf734/extracted/71254 - Bombardier CL 415 %22Canadair%22 - License.html",
+        "sha256": "929e0a71e86b9eb92015d698b5936a531341bd5540379feed5edefa7428247d8"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_cl415.json",
+        "sha256": "a8a27732180dfd3134c22d3507ebacdf20f3be483da53f02b0c20889e68886f5"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC-BY-3.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 28.6,
+      "length": 19.8,
+      "height": 8.9
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.avincis.com/wp-content/uploads/2024/11/A4-CL-415-Specifications-Flyer-Low-Res.pdf ; operator CL415 brochure, overall land dimensions and28.60m span. Exact serial/mission equipment unverified; no DHC515 relabeling."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "axeA",
+        "axeD1",
+        "axeD2",
+        "axeD3",
+        "axeD4",
+        "axeG1",
+        "axeG2",
+        "axeG3",
+        "axeG4",
+        "cloison",
+        "cotes.001",
+        "derive",
+        "derive2",
+        "direction",
+        "flotteurD",
+        "flotteurG",
+        "fuselage",
+        "interieur",
+        "inttour",
+        "intvitres",
+        "moteurs",
+        "parapD1",
+        "parapD2",
+        "parapG1",
+        "parapG2",
+        "planchet",
+        "porteD",
+        "porteG",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "surailes",
+        "trappeD",
+        "trappeG",
+        "trous",
+        "vitres",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "PropellerD",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -5.254786968231201,
+        3.4095985889434814,
+        0.26169800758361816
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+    },
+    {
+      "role": "PropellerG",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -5.254786968231201,
+        -3.4095981121063232,
+        0.26169800758361816
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Reviewed spinner/engine-origin radial shaft and blade axial midpoint. Three/four-blade bounds centre is not assumed to be the shaft. Constant signed RPM is a visual prior; gearbox/engine coupling uncalibrated."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_1": {
+      "base_color": [
+        0.92,
+        0.64,
+        0.07
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_4": {
+      "base_color": [
+        0.92,
+        0.64,
+        0.07
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_8": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_10": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Accent": {
+      "base_color": [
+        0.6,
+        0.035,
+        0.02
+      ],
+      "metallic": 0.0,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "derive": "TT_Original_Accent",
+    "direction": "TT_Original_Accent",
+    "heliceD": "TT_Original_DarkMetal",
+    "heliceG": "TT_Original_DarkMetal",
+    "profondeur": "TT_Original_Accent",
+    "roueA": "TT_Original_Rubber",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Static cruise configuration authored from reviewed source parts; no animated retraction or ground/water operation.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Original per-object paint, glass, rubber and metal finishes; no downloaded source images used.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

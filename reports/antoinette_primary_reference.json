@@ -1,0 +1,39 @@
+{
+  "classification": "primary_source_observation",
+  "observed_utc": "2026-10-16T23:21:30.873242+00:00",
+  "browser_text_read": true,
+  "facsimile_verified": false,
+  "title": "Of the Best Type of Aeroplane.",
+  "bibliographic_details": "Progress, Volume IV, Issue 11, 1 September 1909, Page 379",
+  "url": "https://paperspast.natlib.govt.nz/periodicals/P19090901.2.13.4",
+  "source_context": "Contemporary reprint credited to The Times,describing Latham Antoinette flight on6June1909. Browser DOM text actually read; Papers Past labels it automatically generated OCR.",
+  "reported_values": {
+    "length_m": 11.5,
+    "span_m": 12.8,
+    "total_weight_kg": 520,
+    "speed_km_h": 72,
+    "engine_horsepower": 50,
+    "propeller_blades": 2,
+    "propeller_diameter_m": 2.2,
+    "propeller_rpm": 1100,
+    "sustaining_surface_m2": 50
+  },
+  "unavailable_facsimile": "Nine scan-image elements have zero natural dimensions in Chrome; plain HTTP retrieval supplied a212byte challenge shell,not article text. No CAPTCHA bypass or fabricated facsimile verification.",
+  "rejected_evidence": {
+    "file": "Saved/AssetReview/historical_primary_evidence/antoinette_progress_1909.html",
+    "reason": "Challenge shell is not specification evidence."
+  },
+  "creator_context": {
+    "url": "https://helijah.pages-perso.free.fr/flightgear/les-appareils/antoinette/appareil.htm",
+    "file": "Saved/AssetReview/historical_primary_evidence/antoinette_creator.html",
+    "sha256": "921701fc67af608ad89dcf9fee277bae29d850446e0cef6e153af4b3e62c7ce2",
+    "finding": "Creator labels AntoinetteIV/VII and documents source history. No independent dimensions or new license inferred from this hangar page."
+  },
+  "limitations": [
+    "Exact Roman-numeral variant not established by the period OCR; later AntoinetteVII drawings have different dimensions and are not mixed into this anchor.",
+    "Source projected wing area differs from the reported50m2 sustaining surface. No measured aerodynamic area acceptance.",
+    "Body length9m is paired with an inconsistent imperial conversion in OCR; that value is not used.",
+    "520kg and50hp/1100RPM inform explicitly unmeasured scenario and visual priors; load condition,power convention,engine coupling and historical handling remain unverified.",
+    "Source geometry has fixed gear and ailerons; model stays excluded from default realistic traffic selection."
+  ]
+}

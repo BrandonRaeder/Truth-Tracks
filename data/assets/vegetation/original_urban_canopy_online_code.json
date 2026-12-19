@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "publication_state": "staged_for_root_review_not_activated",
+  "grant": {
+    "file": "tools/URBAN_CANOPY_ONLINE_LICENSE",
+    "sha256": "f4b3a61dc176cd7cd2a7a1fb009058bf201fe91c7362f5d310f043dca496fa1d",
+    "bytes": 1759
+  },
+  "original_files": [
+    {
+      "file": "tools/prepare_urban_canopy_optional.py",
+      "sha256": "74963b76eff5de53d41df16624fffc65443697f8dd482427405119ea7136afa1",
+      "bytes": 7149
+    },
+    {
+      "file": "tmp/urban_canopy_online_integration_v2/check_transaction.py",
+      "sha256": "67a2ef4308a05ca53fe111b70cb62d3f51b8f340fba4261ce42f63a4ad1e9c0a",
+      "bytes": 6579
+    }
+  ],
+  "original_additive_hunks_only": [
+    {
+      "file": "tools/prepare_location.py",
+      "base_sha256": "91d535e12551f7248277bbb1bb4c8707ee54c60a029aae9e41bb3059871a1916",
+      "snapshot": "tmp/urban_canopy_online_integration_v2/snapshots/tools/prepare_location.py",
+      "sha256": "2c8cd9f311762358ab7bab6f78b2f8791eb62a752f01556f5a98e5b382f11409"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.h",
+      "base_sha256": "da10b2e95422e1b8ea4a2e5ce2f9b4d5cd9dd68f3272145012b5ff3bfff46174",
+      "snapshot": "tmp/urban_canopy_online_integration_v2/snapshots/Source/TruthTracks/TruthSimulation.h",
+      "sha256": "e75f524bc47d1595b715bd17445d5c45afe961c2412bb685d6272ab69334acfd"
+    },
+    {
+      "file": "Source/TruthTracks/TruthUI.cpp",
+      "base_sha256": "babf9ebbf8e9ebcd3360ea680cb6fdf9391eca9df47aef2b8cca6933cf43ddd8",
+      "snapshot": "tmp/urban_canopy_online_integration_v2/snapshots/Source/TruthTracks/TruthUI.cpp",
+      "sha256": "34b7ed6c612bd1ea4b0b1bc0f5b2d5ea21a071c1a028f530f11c3c6a3a717dcb"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSimulation.cpp",
+      "base_sha256": "ccb4dc319723b2e5b072d73f07dd7f69b6d2888aa0063d1a740adcaa1e6e699b",
+      "snapshot": "tmp/urban_canopy_online_integration_v2/snapshots/Source/TruthTracks/TruthSimulation.cpp",
+      "sha256": "9f55e32eba77e46a5c971422b096b59db648975907a0e6dad6bd6c50c73c5395"
+    }
+  ],
+  "delta": {
+    "file": "tmp/urban_canopy_online_integration_v2/integration.patch",
+    "sha256": "c5eda7ab6413c830cef892183053bde50fa9863ff33f01f1634e331e1505f18f",
+    "bytes": 7614
+  },
+  "scope": "This MIT grant covers only the original tools/prepare_urban_canopy_optional.py\nadapter, tmp/urban_canopy_online_integration_v2/check_transaction.py, and the\nadditive optional-online integration hunks in integration.patch within that\nstage: prepare_location opt-in/final-step/status hooks; the default-false\nbPrepareUrbanCanopy field; the extra-trees checkbox; and selected-only location\ncache suffix/CLI/completion-status hooks. Unchanged shared code/diff context,\nUnreal Engine, assets, profiles, imagery, source geographic records and other\nthird-party implementations retain their existing separate terms. Whole-file\nhashes identify snapshots, not broader licensing grants.",
+  "base_adapter": {
+    "file": "tmp/urban_canopy_online_v1/prepare_urban_canopy_optional.py",
+    "sha256": "7d8fca355677f898021454f19e5f6c5b86644d9cbf3126c34d1cd9394d1f5e8f",
+    "bytes": 2899
+  },
+  "excluded_dependencies": "Production sway producer, profile, source-asset terms and native sway binder remain separate reviewed inputs; this grant does not activate or relicense them."
+}

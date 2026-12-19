@@ -1,0 +1,128 @@
+{
+  "passed": true,
+  "source": "data/assets/polyhaven/pine_tree_01/pine_tree_01.blend",
+  "source_sha256": "788d5839aa1d256c20e50adc53ae830b35511d8bb2bc7c16d110dcfc0037651e",
+  "license": "CC0-1.0",
+  "source_url": "https://polyhaven.com/a/pine_tree_01",
+  "records": [
+    {
+      "source_object": "pine_tree_01_a_LOD1",
+      "source_trunk_material": "pine_tree_01_trunk_a",
+      "files": {
+        "diff": {
+          "file": "data/assets/prepared/pine_tree_01/baked_trunks/pine_tree_01_trunk_a_diff_2k.png",
+          "sha256": "0a7b9f871247331486395c25f00d010aed1efd80dc4a758335c274fc2c135d23",
+          "bytes": 16698835,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "encoding": "sRGB",
+          "bake_pass": "DIFFUSE"
+        },
+        "rough": {
+          "file": "data/assets/prepared/pine_tree_01/baked_trunks/pine_tree_01_trunk_a_rough_2k.png",
+          "sha256": "9316d528f0fe50fa395d315b508656b74069a0891e4d59a03ecf9db26aa7d94a",
+          "bytes": 7943551,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "encoding": "linear",
+          "bake_pass": "ROUGHNESS"
+        },
+        "nor_gl": {
+          "file": "data/assets/prepared/pine_tree_01/baked_trunks/pine_tree_01_trunk_a_nor_gl_2k.png",
+          "sha256": "ea5518a2fd2a3e1e338a66b1635e7ba39808a40b596bea9a5da1826ef866f4a7",
+          "bytes": 17230438,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "encoding": "linear",
+          "bake_pass": "NORMAL"
+        }
+      }
+    },
+    {
+      "source_object": "pine_tree_01_b_LOD1",
+      "source_trunk_material": "pine_tree_01_trunk_b",
+      "files": {
+        "diff": {
+          "file": "data/assets/prepared/pine_tree_01/baked_trunks/pine_tree_01_trunk_b_diff_2k.png",
+          "sha256": "51d9ed8792c2ba11e4e5df88fb47750654d7f992f41731bc797b9cfaf4cc8059",
+          "bytes": 15513027,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "encoding": "sRGB",
+          "bake_pass": "DIFFUSE"
+        },
+        "rough": {
+          "file": "data/assets/prepared/pine_tree_01/baked_trunks/pine_tree_01_trunk_b_rough_2k.png",
+          "sha256": "8f1a05da090f8d2b57802ab277ad31f8039a137a57d2798e4eac493c3467e158",
+          "bytes": 7530749,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "encoding": "linear",
+          "bake_pass": "ROUGHNESS"
+        },
+        "nor_gl": {
+          "file": "data/assets/prepared/pine_tree_01/baked_trunks/pine_tree_01_trunk_b_nor_gl_2k.png",
+          "sha256": "22016b3d52327703b196421a95ae9b8397bd6e3e0bd91d17e24ff282ed5c8ac7",
+          "bytes": 16164052,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "encoding": "linear",
+          "bake_pass": "NORMAL"
+        }
+      }
+    },
+    {
+      "source_object": "pine_tree_01_c_LOD1",
+      "source_trunk_material": "pine_tree_01_trunk_c",
+      "files": {
+        "diff": {
+          "file": "data/assets/prepared/pine_tree_01/baked_trunks/pine_tree_01_trunk_c_diff_2k.png",
+          "sha256": "1fb5183e73e88bfc050c40da52c4a095d5a7e8e96f897e545296848d1fe14879",
+          "bytes": 16790023,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "encoding": "sRGB",
+          "bake_pass": "DIFFUSE"
+        },
+        "rough": {
+          "file": "data/assets/prepared/pine_tree_01/baked_trunks/pine_tree_01_trunk_c_rough_2k.png",
+          "sha256": "563d929ca7e9bc44c10fd28758ee5d8c6e11cfd17a732276e7c33b320402d529",
+          "bytes": 7963909,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "encoding": "linear",
+          "bake_pass": "ROUGHNESS"
+        },
+        "nor_gl": {
+          "file": "data/assets/prepared/pine_tree_01/baked_trunks/pine_tree_01_trunk_c_nor_gl_2k.png",
+          "sha256": "2f43e4c8535072d4dff2bba2def71d08d07c71c511da8850ef0d04c835943bc5",
+          "bytes": 17340624,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "encoding": "linear",
+          "bake_pass": "NORMAL"
+        }
+      }
+    }
+  ],
+  "scope": "Light-independent base colour, roughness and tangent OpenGL normals baked from source mixed trunk shaders on original UV0. 2K texture/BRDF approximation; not a full source BSDF equivalence or measured species claim.",
+  "authoring_source_sha256": "8ebfc562fdedd041f29c78a1f651178758626e46156f9025a81e74fd2af60fbe"
+}

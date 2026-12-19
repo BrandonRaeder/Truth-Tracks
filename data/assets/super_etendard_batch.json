@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_SuperEtendard",
+      "title": "Dassault-Breguet Super Etendard",
+      "layers": [
+        0,
+        1,
+        4,
+        11
+      ],
+      "dimensions": {
+        "width": 9.6,
+        "length": 14.31,
+        "height": 3.85
+      },
+      "reference": "https://www.museeairespace.fr/aller-plus-haut/collections/dassault-super-etendard-modernise-sem-64/ ; museum SEM64 span/length/height. Source is family geometry, no exact modernization fit claim. Height checked with all three tire contacts level before authored gear-up conversion.",
+      "rotors": [],
+      "paint": [
+        0.18,
+        0.24,
+        0.3
+      ],
+      "accent": [
+        0.035,
+        0.045,
+        0.055
+      ],
+      "accent_objects": [
+        "probe"
+      ],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [],
+      "texture_credit": "BARANGER Emmanuel 2011 and F-GTUX April 2012 printed on exterior paint; image omitted pending contributor grant.",
+      "rights_basis": "Selected mesh author BARANGER matches archive independent grant. Source paint credits another contributor and is omitted; all source images replaced by original scalar finishes. Instrument layer2 excluded.",
+      "configuration": "Static airborne gear-up configuration, closed airbrakes and source gear bays; no measured retraction linkage or ground-contact model.",
+      "prior": {
+        "propulsion": "jet_thrust_prior",
+        "mass": 9000.0,
+        "area": 28.5,
+        "thrust": 49033.0,
+        "speed": 160.0,
+        "envelope": [
+          110.0,
+          200.0
+        ]
+      }
+    }
+  ],
+  "held": []
+}

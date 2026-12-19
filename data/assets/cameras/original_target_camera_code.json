@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "copyright": "2026 TruthTracks contributors",
+  "license_text": "tools/TARGET_CAMERA_LICENSE",
+  "license_text_sha256": "a591bd9a78b4277b7d7f1758357c2ed1d1f2fc33b695fbd857094193731197e9",
+  "grant": "Only the original target-camera preparation and tests listed here are granted under MIT. No aircraft/ship artwork, scene/geographic data, simulation dependency or Unreal Engine is relicensed.",
+  "files": {
+    "tools/prepare_target_camera.py": "eb55c289c6664806fdf5bc4b32d93dbb23d69fe107935313bcdcfd9592c1b351",
+    "tests/test_prepare_target_camera.py": "0f9f9744191952bb0032bfe589aaa38bbae8d48585c48a4a9448682733ca30cc"
+  },
+  "scope": "Location- and model-independent class/ID selection, native visual-bounds framing, level continuous two-pose world camera, separately reported mean-water/cloud-plane/CPU source-wave clearance; no rendered-visibility or continuous-collision guarantee."
+}

@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "engine": {
+    "version": "5.8.3",
+    "changelist": 58210709,
+    "installed_root": "C:/Program Files/Epic Games/UE_5.8"
+  },
+  "status": "Installed UE5.8.3 source-derived extinction mapping passed actual native isolated HDR attenuation checks for the tested configuration. Ten cases and twenty preserved float32 HDR files were independently verified; this is a bounded extinction validation, not atmospheric/weather calibration.",
+  "convention": "Fog-layer collimated transmittance is 0.05 at the meteorological optical range at the requested reference altitude. Clear-air Sky Atmosphere adds separate extinction/scattering; this is not total scene detection range.",
+  "equations": {
+    "reference_extinction_per_m": "-ln(0.05) / optical_range_m",
+    "height_dependence": "beta(h) = beta_reference * exp(-(h-reference_asl_m)/scale_height_m)",
+    "component_density": "beta_reference / (0.1 * ln(2)^2)",
+    "component_height_falloff": "10 / (ln(2) * scale_height_m)",
+    "volumetric_extinction_scale": "2 * ln(2)^2"
+  },
+  "installed_primary_source_evidence": [
+    {
+      "file": "Engine/Source/Runtime/Renderer/Private/SceneCore.cpp",
+      "line": 404,
+      "fact": "Component density and height falloff divide by 1000 in renderer fog scene information."
+    },
+    {
+      "file": "Engine/Shaders/Private/HeightFogCommon.ush",
+      "line": 207,
+      "fact": "Line-integral horizontal limit includes ln(2); final transmittance at line 394 uses exp2. Combined with centimetre distance, natural beta/m is 0.1*ln(2)^2*component density."
+    },
+    {
+      "file": "Engine/Shaders/Private/VolumetricFog.usf",
+      "line": 169,
+      "fact": "Height distribution uses exp2. MatchHeightFogFactor=0.5 at line 176 before natural extinction integration; volume beta/m is 0.05*component density*extinction scale."
+    },
+    {
+      "file": "Engine/Source/Runtime/Renderer/Private/SceneCore.cpp",
+      "line": 419,
+      "fact": "Volumetric FColor albedo converts to linear FLinearColor. Implementation sRGB-encodes requested linear albedo; eight-bit quantization remains."
+    },
+    {
+      "file": "Engine/Source/Runtime/Renderer/Private/VolumetricFog.cpp",
+      "line": 1353,
+      "fact": "Volumetric fog rendering requires fog/show flags, scene, enabled volume and positive distance; this predicate has no blanket SceneCapture exclusion."
+    },
+    {
+      "file": "Engine/Source/Runtime/Engine/Private/Materials/MaterialInterface.cpp",
+      "line": 2591,
+      "fact": "EnsureIsComplete synchronously finishes incomplete material resources in editor builds. Probe invokes it before readback."
+    }
+  ],
+  "native_probe": {
+    "launch_flags": [
+      "-TTDatasetTest",
+      "-TTFogOpticalProbe",
+      "-unattended"
+    ],
+    "fresh_process_only": true,
+    "material": "/Game/Materials/M_TruthFogProbeUnlit.M_TruthFogProbeUnlit",
+    "method": "Actual SceneCapture2D SceneColorHDR PF_A32B32G32R32F fog-off/on white unlit targets, no tonemapped image used as extinction evidence.",
+    "optical_range_m": 2000,
+    "scale_height_m": 1000,
+    "volume_distance_m": 1000,
+    "height_offsets_m": [
+      0,
+      500
+    ],
+    "target_distances_m": [
+      100,
+      500,
+      900,
+      1500,
+      3000
+    ],
+    "isolation": "Capture show-only target, black fog in-scatter/emissive and zero scattering albedo; atmosphere/clouds/skylight/GI/reflections off only in capture; volume history and jitter temporarily disabled.",
+    "temporary_state": "Modified fog actor transforms/properties and temporary CVar values plus original flags are restored and read back. The probe only runs in an unattended fresh dataset-test process.",
+    "raw_format": "TTHDR001 (8 bytes), little-endian uint32 width/height, contiguous little-endian float32 RGBA; each file has SHA-256 and byte count in native report.",
+    "report": "Saved/Diagnostics/fog_optical_probe.json",
+    "raw_directory": "Saved/Diagnostics/fog_optical_probe",
+    "independent_verifier": "tools/fog_optics.py",
+    "relative_tolerance": 0.03,
+    "tolerance_scope": "First-pass raster volume-integration acceptance only. Preserve observed per-case errors; do not silently retune coefficients or loosen tolerance to hide failures.",
+    "last_verified_status": "passed_bounded_extinction_only"
+  },
+  "validation_completed": {
+    "command": ".venv/Scripts/python.exe -m unittest discover -s tests -p test_fog_optics.py -v",
+    "passed": 10,
+    "scope": "Physical quadrature/MOR/reversal/level-ray limits plus synthetic verifier corruption/forged-summary/wrong-extinction/state/path rejection tests. Synthetic fixtures are not native rendering evidence."
+  },
+  "limits": [
+    "One horizontally homogeneous exponential layer; no measured weather, droplet microphysics, terrain-following pockets or wavelength-dependent fog.",
+    "ASL follows existing source datum approximation; no new geoid-to-ellipsoid conversion.",
+    "Reject configurations exceeding 80 natural e-folds from reference to conservative current terrain/camera volume lower bound, because the installed volume shader's exp2 height evaluation is not clamped. No physical parameter is silently clamped.",
+    "Component consistency proves applied game-thread properties, not attenuation. Legacy altitude environment launches explicitly skip physical equivalence.",
+    "In-scattering, phase-function appearance and volume view-distance quality need separate native scene review beyond the zero-albedo extinction fixture.",
+    "Actual native probe passed with maximum 1.9069829071% relative transmission error; far combined paths show larger deviation than near paths. Existing 3% tolerance and coefficient values were not retuned to the measurements. Internal renderer precision and finite froxel integration remain approximate."
+  ],
+  "primary_links": [
+    "https://space.oscar.wmo.int/variables/view/meteorological_optical_range_mor_surface",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/exponential-height-fog-in-unreal-engine"
+  ],
+  "achieved_native_evidence": {
+    "passed": true,
+    "native_report": {
+      "file": "Saved/Diagnostics/fog_optical_probe.json",
+      "sha256": "1741b00820490b5e422a7e4a642270ae9b9f6bdebe8dca68bb263e726c852799",
+      "bytes": 9928
+    },
+    "verifier_report": {
+      "file": "reports/fog_optical_probe_validation.json",
+      "sha256": "2ff481c04523710ee912ce408030a5a85dd15dd0a7ba0a8ae806d20a00cb760e",
+      "bytes": 4327
+    },
+    "independent_raw_review": "reports/fog_native_evidence_review.json",
+    "case_count": 10,
+    "raw_hdr_files": 20,
+    "raw_bytes": 5243200,
+    "reference_altitude_asl_m": 104.98299026489258,
+    "optical_range_m": 2000,
+    "scale_height_m": 1000,
+    "volume_distance_m": 1000,
+    "height_offsets_m": [
+      0,
+      500
+    ],
+    "target_distances_m": [
+      100,
+      500,
+      900,
+      1500,
+      3000
+    ],
+    "max_channel_relative_error": 0.01906982907066297,
+    "max_relative_error_percent": 1.906982907066297,
+    "near_volume_max_relative_error": 0.002350540699456221,
+    "far_combined_max_relative_error": 0.01906982907066297,
+    "acceptance_relative_tolerance": 0.03,
+    "fog_component_properties_restored": true,
+    "console_values_and_flags_restored": true,
+    "claim": "The coefficient mapping is supported by native extinction readback at this MOR/height/distance configuration, including near volumetric and combined far analytic paths.",
+    "not_demonstrated": [
+      "In-scattering, phase/albedo appearance, physical weather or droplet microphysics",
+      "Wavelength-resolved or calibrated atmospheric radiometry",
+      "Measured total scene visibility after clear-air atmosphere and other effects",
+      "Arbitrary camera slopes/heights, all supported MOR/scale-height/view-distance combinations or GPU/rendering configurations",
+      "Exact 5% transmission at a directly sampled 2000m target: targets bracket this distance but do not include it"
+    ]
+  }
+}

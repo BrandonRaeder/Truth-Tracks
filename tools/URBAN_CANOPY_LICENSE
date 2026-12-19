@@ -1,0 +1,45 @@
+This MIT grant covers only these original urban-canopy additions:
+- tools/prepare_urban_canopy.py (promoted bounded optional wrapper, including
+  the reviewed context-neighbor envelope correction);
+- tmp/urban_canopy_integration_v1/inspect_tree_bounds_blender.py (CPU source-FBX inspection);
+- tmp/urban_canopy_context_fix_v2/check_staged_candidates.py and
+  tools/tests/test_urban_canopy.py;
+- Source/TruthTracks/TruthUrbanCanopyGuard.h;
+- only the guard include and ValidateTruthUrbanCanopy call in LoadScene within
+  Source/TruthTracks/TruthSimulation.cpp, plus the guard include and bounded
+  rejection/status/log block in BuildVegetation within TruthVegetation.cpp.
+The exact shared-file additions are identified by urban_canopy_guard_v1.patch
+and data/assets/vegetation/original_urban_canopy_code.json. The separate earlier
+urban_canopy_review_v1 analysis/policy code retains its existing scoped LICENSE.
+The later wind proposal, tree-row expansion and unrelated vegetation generation
+or native implementations are outside this inventory and grant.
+
+Whole-file hashes identify reviewed versions; they do not broaden this grant
+for shared snapshots or unchanged diff context. Prior project code keeps its
+existing terms. Geographic/source records, tree or other downloaded geometry,
+textures, marks, candidate scenes, derived asset/profile data, original notices,
+Unreal Engine, Blender and other third-party implementations/dependencies keep
+their separate licenses. This grant neither replaces asset-level grants nor
+claims rights in the referenced applications or engine implementations.
+
+MIT License
+
+Copyright (c) 2026 TruthTracks contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

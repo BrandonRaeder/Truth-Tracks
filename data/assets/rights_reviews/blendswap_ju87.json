@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "asset": "Junkers Ju 87 \"Stuka\"",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/8ff3573b5da2081c56d1/source.zip",
+    "sha256": "8ff3573b5da2081c56d14da0feb38f07919f335b8bda88fe39ddbd3380763d0b",
+    "bytes": 2746140
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/8ff3573b5da2081c56d1/extracted/Ju-87/ju87.blend",
+    "bytes": 5483660,
+    "archive_entry": "Ju-87/ju87.blend",
+    "sha256": "f90f0f0bd501c0fcc01894705389a73415b2d7cf88f12fbd30fd854ce16abc77"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/69168",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/8ff3573b5da2081c56d1/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "5f77ddcd86a171e44cab532bd3a9db5381a9d3a06cac9ddf97cd1625a8abebe5"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/8ff3573b5da2081c56d1/extracted/Ju-87/Read-Me.txt",
+      "sha256": "00788f41b92b84dc03ace00a176e6937cebadcf4c16e5e9d6c642a8099693e2a"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. All source images replaced by original scalar PBR materials.",
+    "Ju87 interior and inner glazing excluded because Read-Me credits Patrizio Melis; no source image or interior texture retained."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ajouts",
+    "ajoutsprof",
+    "antenne",
+    "axeA",
+    "barres",
+    "bol",
+    "bolsirene",
+    "caches",
+    "derive",
+    "direction",
+    "echappes",
+    "freins",
+    "fuselage",
+    "guns",
+    "helice",
+    "helicesirene",
+    "pieds",
+    "piedsirene",
+    "profondeur",
+    "rebords",
+    "roueA",
+    "roueD",
+    "roueG",
+    "sousair",
+    "trous",
+    "verriere",
+    "verrieretransp",
+    "vitres",
+    "voletD1",
+    "voletD2",
+    "voletG1",
+    "voletG2"
+  ],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/blendswap/8ff3573b5da2081c56d1/legacy_migration_f90f0f0bd501c0fcc018/Textures/05147d93ad02d094a94c.png",
+      "sha256": "05147d93ad02d094a94ca64dff0ad82fa325e4f9d89f74553ee02240de457636",
+      "reason": "All source images omitted; separate exterior credits: Brett Harrison; interior independently credited to Patrizio Melis excluded with layers 1 and 4"
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

@@ -1,0 +1,795 @@
+{
+  "passed": true,
+  "created_utc": "2026-10-12T20:26:44.419258+00:00",
+  "scenes": [
+    {
+      "scene": "alki",
+      "scene_sha256": "794adab6fbddeabad70617b7956223bebca51d105d4f9c5d7e18d4ea5ae7cf42",
+      "core_sha256": "a7a40e4947e64f0c959373fce1eddb49896cebf406bc743736f8858a56386f05",
+      "core_unchanged": true,
+      "runtime_artifact_bytes": 12273381,
+      "radius_m": 10000,
+      "geometry": {
+        "land": {
+          "vertices": 71926,
+          "triangles": 131587,
+          "seam_vertices": 2743,
+          "maximum_quantized_seam_height_error_m": 3.3021977220215604e-05,
+          "area_m2": 215727374.92695773
+        },
+        "water": {
+          "vertices": 62020,
+          "triangles": 112791,
+          "seam_vertices": 2345,
+          "maximum_quantized_seam_height_error_m": 0.0,
+          "area_m2": 182847516.1889262
+        },
+        "water_native": {
+          "vertices": 64271,
+          "triangles": 115043,
+          "seam_vertices": 4595,
+          "maximum_quantized_seam_height_error_m": 1.9073486345888568e-07,
+          "area_m2": 182851736.43329942
+        },
+        "seabed": {
+          "vertices": 61712,
+          "triangles": 112202,
+          "seam_vertices": 2345,
+          "maximum_quantized_seam_height_error_m": 1.121089537203801e-05,
+          "area_m2": 182180523.03347084
+        }
+      },
+      "source": {
+        "dem": {
+          "provider": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+          "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=json&bbox=-122.54285179378743%2C47.48910990990991%2C-122.27574820621257%2C47.669290090090094&bboxSR=4326&imageSR=4326&size=335%2C335&format=tiff&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&pixelType=F32&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+          "response": {
+            "href": "https://elevation.nationalmap.gov/arcgis/rest/directories/elevation_output/3DEPElevation_ImageServer/_ags_f6af8559_a590_44f9_8a54_cfa164090513.tif",
+            "width": 335,
+            "height": 335,
+            "extent": {
+              "xmin": -122.54285179378743,
+              "ymin": 47.48910990990991,
+              "xmax": -122.27574820621257,
+              "ymax": 47.669290090090094,
+              "spatialReference": {
+                "wkid": 4326,
+                "latestWkid": 4326
+              }
+            },
+            "scale": 0
+          },
+          "fetched_utc": "2026-10-12T19:45:13.317734+00:00",
+          "sha256": "e09c79b5464bc419a379f07fa7cd15dcab00cae01b5d789b4a2a61f95334bfd5",
+          "bytes": 590702,
+          "license": "US government public-domain data; source attribution retained"
+        },
+        "imagery": {
+          "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-122.54285179378743%2C47.48910990990991%2C-122.27574820621257%2C47.669290090090094&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+          "response": {
+            "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_0be77921_3bb6_44e4_b109_1a3aa4a4ffd3.jpg",
+            "width": 2048,
+            "height": 2048,
+            "extent": {
+              "xmin": -122.54285179378743,
+              "ymin": 47.48910990990991,
+              "xmax": -122.27574820621257,
+              "ymax": 47.669290090090094,
+              "spatialReference": {
+                "wkid": 4326,
+                "latestWkid": 4326
+              }
+            },
+            "scale": 0
+          },
+          "fetched_utc": "2026-10-12T19:45:49.876062+00:00",
+          "sha256": "ef39ca65648d541d1ad0193b06360e375df033c4832f6d89edb7592fcf44fb4a",
+          "bytes": 1438662,
+          "license": "US government public-domain data; source attribution retained"
+        },
+        "collar_imagery": {
+          "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-122.42115196639972%2C47.571205014006814%2C-122.39744803360028%2C47.587194985993186&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+          "response": {
+            "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_48f3384c_cd75_40ff_92ef_58681972a132.jpg",
+            "width": 2048,
+            "height": 2048,
+            "extent": {
+              "xmin": -122.42115196639972,
+              "ymin": 47.571205014006814,
+              "xmax": -122.39744803360028,
+              "ymax": 47.587194985993186,
+              "spatialReference": {
+                "wkid": 4326,
+                "latestWkid": 4326
+              }
+            },
+            "scale": 0
+          },
+          "fetched_utc": "2026-10-12T20:08:00.379493+00:00",
+          "sha256": "a8a41ce1e027a7788cf6ffd080b10aee43b6e2bf9f2c7aa11cf6b3b0dda6703f",
+          "bytes": 1016315,
+          "license": "US government public-domain data; source attribution retained"
+        },
+        "coastline": {
+          "fetched_unix_s": 1791834469.541825,
+          "content_type": "application/json",
+          "etag": null,
+          "sha256": "ec9b8cb73e31a90056ce42ff894d1a8b07ac65eb3505de744ac5f02240e1af33",
+          "bytes": 481805,
+          "request": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A50%5D%3Bway%5B%22natural%22%3D%22coastline%22%5D%2847.48910990990991%2C-122.54285179378743%2C47.669290090090094%2C-122.27574820621257%29%3Bout+geom%3B"
+        },
+        "bathymetry": {
+          "sources": [
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_38_13",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_38_13.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 2214,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_38_14",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_38_14.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 2426,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_38_15",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_38_15.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 2448,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_38_16",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_38_16.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 2511,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_38_17",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_38_17.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 2442,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_39_13",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_39_13.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4313,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_39_14",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_39_14.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4705,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_39_15",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_39_15.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4683,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_39_16",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_39_16.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4670,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_39_17",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_39_17.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4590,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_40_13",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_40_13.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4308,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_40_14",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_40_14.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4659,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_40_15",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_40_15.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4681,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_40_16",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_40_16.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4696,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_40_17",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_40_17.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4602,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_41_13",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_41_13.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4252,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_41_14",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_41_14.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4701,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_41_15",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_41_15.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4687,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_41_16",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_41_16.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4661,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_41_17",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_41_17.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4668,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_42_13",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_42_13.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4242,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_42_14",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_42_14.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4655,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_42_15",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_42_15.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4666,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_42_16",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_42_16.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4690,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_42_17",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_42_17.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 4674,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_42_18",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_42_18.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 12,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_43_13",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_43_13.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 1593,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_43_14",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_43_14.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 1756,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_43_15",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_43_15.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 1700,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_43_16",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_43_16.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 1664,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_43_17",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_43_17.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 1632,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            },
+            {
+              "id": "Puget_Sound_CoNED_Topobathy_DEM_1m_43_18",
+              "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/Puget_Sound_CoNED_DEM_2020_9112/tiles/Puget_Sound_CoNED_Topobathy_DEM_1m_43_18.tif",
+              "source_crs": "EPSG:6339",
+              "source_resolution_m": [
+                1.0,
+                1.0
+              ],
+              "source_dimensions": [
+                4096,
+                4096
+              ],
+              "contributed_pixels": 24,
+              "stac_datetime_is_catalog_generation_not_survey": "2026-03-19T03:46:31.066397Z"
+            }
+          ],
+          "native_gsd_m": 1,
+          "vertical_datum": "NAVD88; Geoid12B",
+          "compiled_year": 2020,
+          "bathymetric_source_year_range": [
+            1887,
+            2015
+          ],
+          "local_survey_year": "Unresolved; requires the source-footprint geodatabase",
+          "metadata_url": "https://www.fisheries.noaa.gov/inport/item/59971",
+          "license": "USGS/NOAA public-domain distribution; attribution and data-use limitations retained",
+          "catalog_sha256": "59836e82b3236ca19c4726946bd6e982fe02d11688e9d8f0b4adff4a3db6bdb1",
+          "valid_pixels": 112225,
+          "bounds": [
+            -122.54285179378743,
+            47.48910990990991,
+            -122.27574820621257,
+            47.669290090090094
+          ],
+          "horizontal_transform": "GDAL NAD83(2011)/UTM10 to WGS84 approximation; no survey-grade time-dependent datum transformation claimed",
+          "sha256": "fb58a52c6a20882db58574e69e548837ac452b5bd0563dd28c8abbb6303994f4",
+          "bytes": 414456,
+          "request": "truthtracks://noaa-bathymetry/3d3ea8eb3026569ffc429be146625d67ff918566cfe5590e2928a2c44449d931",
+          "file": "data/rasters/context_bathymetry_fb58a52c6a20882d.npz",
+          "status": "sampled_documented_coverage"
+        },
+        "coast_classification": "directed OSM coastline",
+        "source_scene_sha256": "75407363f13d347233393720b9ac3f0912b94016098b45bc55dded8340fb22bd",
+        "generator_sha256": "02cd1e3d8b7438a073f400730de01d271455e236fcc08fa355a95c48c4fda6e3"
+      },
+      "limitations": [
+        "Display LOD only: no buildings, trees, collision or target route extension outside the detailed tile. Coarse measured seabed appears only where the supported source has valid coverage; it does not extend vessel navigation checks.",
+        "Distant NAIP imagery and multi-resolution USGS elevation resampled for a bounded overview; detailed scene source resolution unchanged.",
+        "Context ends at its own radius. Worldwide adapters and camera-driven tile streaming remain pending.",
+        "Distant water is a flat optical preview with curvature. Near native waves taper over the final 20 m at the context join; no physical far-field wave spectrum.",
+        "Marine boundaries use directed OSM coastline or a declared WorldCover connectivity fallback, not tidal flooding or shoreline dynamics; no inland water surface reconstruction."
+      ]
+    },
+    {
+      "scene": "denver",
+      "scene_sha256": "168d516ef1df4d0315fb4916d2d54a1d8865adfa939d2b308797b1b7583727b4",
+      "core_sha256": "e84c0fc0db195a35d1d84441bd89986d90b7a1ada5e63755c497384c8b119982",
+      "core_unchanged": true,
+      "runtime_artifact_bytes": 7948141,
+      "radius_m": 10000,
+      "geometry": {
+        "land": {
+          "vertices": 116440,
+          "triangles": 226968,
+          "seam_vertices": 4576,
+          "maximum_quantized_seam_height_error_m": 1.3204418106038673e-05,
+          "area_m2": 398144933.17041236
+        },
+        "water": {
+          "vertices": 0,
+          "triangles": 0,
+          "seam_vertices": 0,
+          "maximum_quantized_seam_height_error_m": 0,
+          "area_m2": 0.0
+        },
+        "water_native": {
+          "vertices": 0,
+          "triangles": 0,
+          "seam_vertices": 0,
+          "maximum_quantized_seam_height_error_m": 0,
+          "area_m2": 0.0
+        },
+        "seabed": {
+          "vertices": 0,
+          "triangles": 0,
+          "seam_vertices": 0,
+          "maximum_quantized_seam_height_error_m": 0,
+          "area_m2": 0.0
+        }
+      },
+      "source": {
+        "dem": {
+          "provider": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+          "request": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?f=json&bbox=-105.11217398245086%2C39.65850990990991%2C-104.87782601754915%2C39.8386900900901&bboxSR=4326&imageSR=4326&size=335%2C335&format=tiff&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&pixelType=F32&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+          "response": {
+            "href": "https://elevation.nationalmap.gov/arcgis/rest/directories/elevation_output/3DEPElevation_ImageServer/_ags_e4b66275_35cb_4f04_b892_2b4b2d5cd770.tif",
+            "width": 335,
+            "height": 335,
+            "extent": {
+              "xmin": -105.11217398245086,
+              "ymin": 39.65850990990991,
+              "xmax": -104.87782601754915,
+              "ymax": 39.8386900900901,
+              "spatialReference": {
+                "wkid": 4326,
+                "latestWkid": 4326
+              }
+            },
+            "scale": 0
+          },
+          "fetched_utc": "2026-10-12T20:03:22.820934+00:00",
+          "sha256": "3ef19d71cd70c796c93975715d0d6d46cdad3e1801730786a1aedfc0c6447d90",
+          "bytes": 590702,
+          "license": "US government public-domain data; source attribution retained"
+        },
+        "imagery": {
+          "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-105.11217398245086%2C39.65850990990991%2C-104.87782601754915%2C39.8386900900901&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+          "response": {
+            "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_ed21b644_ab21_42ce_bfb5_76fc83c11189.jpg",
+            "width": 2048,
+            "height": 2048,
+            "extent": {
+              "xmin": -105.11217398245086,
+              "ymin": 39.65850990990991,
+              "xmax": -104.87782601754915,
+              "ymax": 39.8386900900901,
+              "spatialReference": {
+                "wkid": 4326,
+                "latestWkid": 4326
+              }
+            },
+            "scale": 0
+          },
+          "fetched_utc": "2026-10-12T20:08:01.640756+00:00",
+          "sha256": "f3a8546a4d5bf72db2f057688fef6cc3bdde249c1d1921c65b1ab2644172fd99",
+          "bytes": 1935616,
+          "license": "US government public-domain data; source attribution retained"
+        },
+        "collar_imagery": {
+          "provider": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+          "request": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-105.0046597167097%2C39.74117305478214%2C-104.98534028329031%2C39.75602694521787&bboxSR=4326&imageSR=4326&size=2048%2C2048&format=jpg&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&bandIds=0%2C1%2C2&compressionQuality=90",
+          "response": {
+            "href": "https://imagery.nationalmap.gov/arcgis/rest/directories/imagery_output/USGSNAIPImagery_ImageServer/_ags_15ee498b_2942_45f3_bf69_be1d96b9a930.jpg",
+            "width": 2048,
+            "height": 2048,
+            "extent": {
+              "xmin": -105.0046597167097,
+              "ymin": 39.74117305478214,
+              "xmax": -104.98534028329031,
+              "ymax": 39.75602694521787,
+              "spatialReference": {
+                "wkid": 4326,
+                "latestWkid": 4326
+              }
+            },
+            "scale": 0
+          },
+          "fetched_utc": "2026-10-12T20:08:17.174090+00:00",
+          "sha256": "6faa2ad3e3c7b620d11eac3a7952361c7e7336012be9ea21716b8bbf9bda75d3",
+          "bytes": 1425805,
+          "license": "US government public-domain data; source attribution retained"
+        },
+        "coastline": {
+          "fetched_unix_s": 1791835659.3193362,
+          "content_type": "application/json",
+          "etag": null,
+          "sha256": "e94105fdbdea8c52eade935752661b641c0372b004b571a7a4cbda843b1085a2",
+          "bytes": 287,
+          "request": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A50%5D%3Bway%5B%22natural%22%3D%22coastline%22%5D%2839.65850990990991%2C-105.11217398245086%2C39.8386900900901%2C-104.87782601754915%29%3Bout+geom%3B"
+        },
+        "bathymetry": {
+          "status": "no_marine_water"
+        },
+        "coast_classification": "No coastline: render DEM/imagery surface; no ocean inferred",
+        "source_scene_sha256": "6635725cf3b74ca2c8e8b4cf764ff12cdc39f0e0f78c31d43532acca27a2a8d6",
+        "generator_sha256": "02cd1e3d8b7438a073f400730de01d271455e236fcc08fa355a95c48c4fda6e3"
+      },
+      "limitations": [
+        "Display LOD only: no buildings, trees, collision or target route extension outside the detailed tile. Coarse measured seabed appears only where the supported source has valid coverage; it does not extend vessel navigation checks.",
+        "Distant NAIP imagery and multi-resolution USGS elevation resampled for a bounded overview; detailed scene source resolution unchanged.",
+        "Context ends at its own radius. Worldwide adapters and camera-driven tile streaming remain pending.",
+        "Distant water is a flat optical preview with curvature. Near native waves taper over the final 20 m at the context join; no physical far-field wave spectrum.",
+        "Marine boundaries use directed OSM coastline or a declared WorldCover connectivity fallback, not tidal flooding or shoreline dynamics; no inland water surface reconstruction."
+      ]
+    }
+  ],
+  "evidence_reports": [
+    "context_final_visual.json",
+    "context_water_seam_visual.json",
+    "context_rgb_validation.json",
+    "context_scene_switch.json"
+  ],
+  "python_tests": 143,
+  "cpp_decoder_negative_controls": true,
+  "editor_and_game_builds": true,
+  "car_tracks_unchanged": true,
+  "fleet_motion_unchanged": true,
+  "material_sources": {
+    "author_context_material.py": "eb87c17a44bf83f023310cd18718be36f11de0a0981c1fc8e28b3ab59cb821e8",
+    "author_runtime_water.py": "b31532ee7900d5d3d3f240a57b9e78863b4f3fe0330c73897b67d934e5fb399b",
+    "surface_materials.py": "cb735442cf002ec2b6cb5b280557e4647f0ce231bf31b391d878d7a10e7d826a"
+  },
+  "visual_assessment": "Distant geography replaces empty space and the imagery collar removes stretched edge texels. Near buildings still end at the detailed boundary. Native water retains a faint straight join despite the seam skirt; far water lacks a resolved wave spectrum. No photorealism or worldwide coverage acceptance.",
+  "published": true
+}

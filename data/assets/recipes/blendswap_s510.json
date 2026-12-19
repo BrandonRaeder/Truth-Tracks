@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_S510",
+  "title": "Bl\u00e9riot-SPAD S.510 (reviewed source paint)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/legacy_migration_dc71e7665cdfff4c7d8d/derived.blend",
+    "sha256": "c374bd6d059a7cd3314bbd46dd58dd6c152d17d54675640e329826e8b01e99c6"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/extracted/Bleriot-SPAD-S.510/s510.blend",
+    "bytes": 5259176,
+    "archive_entry": "Bleriot-SPAD-S.510/s510.blend",
+    "sha256": "dc71e7665cdfff4c7d8da4aa08bcffc1db777cb5266222e4d2a0313c7ef2ab5c"
+  },
+  "nanite": false,
+  "rights": {
+    "license_id": "CC0-1.0",
+    "source_url": "http://www.blendswap.com/blends/view/70068",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "7428518d37c38c075235de7f1a6cfacde2cc51607340edefbe7fd50dfc9fc291"
+      },
+      {
+        "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/extracted/Bleriot-SPAD-S.510/Read-Me.txt",
+        "sha256": "e15047d2b8f88cdf1db7596e0ade14e67bd463dbbbe2016ad0299fde3073a72e"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_s510.json",
+        "sha256": "d4d5ce6762776c8da35933f5a81c05f379f11d9d07ac2125615f845e5a65edbf"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Independent CC0-1.0 grant selected for listed meshes; GPL provenance and omitted third-party components recorded in review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 8.84,
+      "length": 7.1
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://gallica.bnf.fr/ark:/12148/bpt6k6555152d/f26.image ; L'Aerophile January 1938, printed page 6, personally read in the Gallica browser OCR: span 8.84 m, length 7.10 m, wing area 22 m2, total mass 1650 kg, 500 CV. Source length at that span is about 7.443 m (+4.83%), within the existing 5% limit but materially different from the contemporary table. Exact subtype/length and ground height remain provisional; later 7.46 m summaries are not substituted to force closer agreement."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronDH",
+        "aileronGB",
+        "aileronGB.001",
+        "aileronGH",
+        "ailes2",
+        "ailesB",
+        "ailesH",
+        "air",
+        "antene",
+        "cableD",
+        "cableG",
+        "cables",
+        "cacheD",
+        "cacheG",
+        "capot",
+        "Cylindre.002",
+        "direction",
+        "echappes",
+        "entreailes",
+        "fuselage",
+        "guns",
+        "gunsbox",
+        "interieur",
+        "inttourvitres",
+        "intvitres",
+        "marchepied",
+        "pate",
+        "plaques",
+        "profondeur",
+        "radiateur",
+        "roueD",
+        "roueG",
+        "tourvitre",
+        "trouD",
+        "trouG",
+        "trous",
+        "vitres"
+      ]
+    },
+    {
+      "role": "Propeller",
+      "motion": "rotor",
+      "objects": [
+        "helice",
+        "bol"
+      ],
+      "pivot_source": [
+        -3.411972999572754,
+        0.0,
+        0.22474949061870575
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Spinner radial bounds define shaft Y/Z; blade axial midpoint defines X. RPM/direction are uncoupled visual assumptions."
+    }
+  ],
+  "materials": {
+    "TT_Legacy_0": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color_texture": {
+        "file": "Saved/AssetReview/blendswap/f1eb446b336fa33981fb/legacy_migration_dc71e7665cdfff4c7d8d/Textures/66d58cf8e142b9942deb.png",
+        "sha256": "66d58cf8e142b9942deb48db29a7900a17dc0a386626be79853b2fa13074da7a"
+      },
+      "uv_layer": "UVMap",
+      "base_color_encoding": "srgb"
+    },
+    "TT_Legacy_6": {
+      "base_color": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Legacy_7": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.15000000596046448,
+      "alpha_mode": "blend"
+    },
+    "TT_Legacy_9": {
+      "base_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "opacity": 0.30000001192092896,
+      "alpha_mode": "blend"
+    },
+    "TT_Original_DarkMetal": {
+      "base_color": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "metallic": 0.5,
+      "roughness": 0.32,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Original_Rubber": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "object_material_overrides": {
+    "air": "TT_Original_DarkMetal",
+    "echappes": "TT_Original_DarkMetal",
+    "guns": "TT_Original_DarkMetal",
+    "roueD": "TT_Original_Rubber",
+    "roueG": "TT_Original_Rubber",
+    "trous": "TT_Original_DarkMetal"
+  },
+  "configuration": "Fixed main landing gear and tail skid retained. Single propeller/spinner assembly. No gear retraction, detailed instruments or ground operations.",
+  "changes": [
+    "Uniform real-size normalization and explicit static/rotor parts.",
+    "Reviewed source paint retained with explicit UV/color-space conversion.",
+    "Detailed source instrument meshes excluded. Omitted images/components listed in rights review."
+  ]
+}

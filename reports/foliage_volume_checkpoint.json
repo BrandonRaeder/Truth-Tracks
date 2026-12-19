@@ -1,0 +1,1387 @@
+{
+  "passed": true,
+  "published": true,
+  "updated_utc": "2026-10-15T00:26:23.289031+00:00",
+  "scope": "Wetland distant foliage and repeatable RGB-render sampling prototype; the full TruthTracks goal remains active and incomplete.",
+  "visual_acceptance": "not_accepted",
+  "near_photorealism_accepted": false,
+  "python_tests": 455,
+  "builds": [
+    "Saved/Logs/build_foliage_volume_default_editor.log",
+    "Saved/Logs/build_foliage_volume_default_game.log"
+  ],
+  "default_wetland_representation": "Voxelized original irregular Nanite assemblies with dedicated compatible materials",
+  "default_export_sampling": "Repeated stochastic shader sample indices within each shutter, UI switchable; fixed Monte Carlo pattern, separate from sensor noise",
+  "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef",
+  "geographic_inputs_unchanged": true,
+  "original_assets_unchanged": true,
+  "new_prepared_asset_bytes": 6092187,
+  "new_prepared_asset_sha256": {
+    "Content/Vegetation/Meshes/SM_WetlandCrown6_Voxel.uasset": "5637b01bfa163707d701e7b8b8794a0ea9588a43705468f73e3ca299d457193c",
+    "Content/Vegetation/Meshes/SM_WetlandCrown12_Voxel.uasset": "05aa320b2b7712621ce23c270427678b6837c54802ad76dd6fb331770c280b4f",
+    "Content/Vegetation/Meshes/SM_WetlandCrown18_Voxel.uasset": "87831f3e408b9005865606a461d97a577e9bfec5afbe83ddc00cd5a31f4137f2",
+    "Content/Vegetation/Materials/M_IrregularWetlandBark_Voxel.uasset": "3f8db91f7f0bfc6fb5979692510cd70c89e1f6d543f9bf4d666d9f0ab0905278",
+    "Content/Vegetation/Materials/M_WetlandFoliage_Voxel.uasset": "0492f4e6261ecf78d75c20b5cd28d05543b8d51d0d52cf845fd424614d26b57c"
+  },
+  "asset_byte_scope": "Additional three mesh copies and two material copies; excludes shared parts/textures, cooked build overhead and derived-data cache.",
+  "evidence": {
+    "isolated_coverage": {
+      "passed": true,
+      "controls": [
+        {
+          "distance_m": 30,
+          "roi": [
+            779,
+            393,
+            1139,
+            540
+          ],
+          "metrics": {
+            "area": {
+              "sky_departure_pixels_over_20": 11832,
+              "integrated_rgb_departure": 2057505.7270671222,
+              "reference_pixels_above_half_alpha": 11960,
+              "reference_integrated_alpha": 11853.525490196078,
+              "reference_alpha_on_unobserved_rgb_support": 595.4823529411765,
+              "rgb_support_outside_reference_alpha_01": 0,
+              "run": "Saved\\Runs\\20261015T000142_256B573C",
+              "mesh_paths": [
+                "/Game/Vegetation/Meshes/SM_WetlandCrown6.SM_WetlandCrown6"
+              ]
+            },
+            "voxel": {
+              "sky_departure_pixels_over_20": 12047,
+              "integrated_rgb_departure": 2643220.6702910233,
+              "reference_pixels_above_half_alpha": 11960,
+              "reference_integrated_alpha": 11853.525490196078,
+              "reference_alpha_on_unobserved_rgb_support": 482.0745098039216,
+              "rgb_support_outside_reference_alpha_01": 1,
+              "run": "Saved\\Runs\\20261015T000158_13209E85",
+              "mesh_paths": [
+                "/Game/Vegetation/Meshes/SM_WetlandCrown6_Voxel.SM_WetlandCrown6_Voxel"
+              ]
+            }
+          },
+          "voxel_to_area_sky_departure_ratio": 1.0181710615280595
+        },
+        {
+          "distance_m": 300,
+          "roi": [
+            911,
+            517,
+            1007,
+            540
+          ],
+          "metrics": {
+            "area": {
+              "sky_departure_pixels_over_20": 56,
+              "integrated_rgb_departure": 6835.381991298266,
+              "reference_pixels_above_half_alpha": 117,
+              "reference_integrated_alpha": 117.94509803921568,
+              "reference_alpha_on_unobserved_rgb_support": 63.57254901960784,
+              "rgb_support_outside_reference_alpha_01": 0,
+              "run": "Saved\\Runs\\20261015T000213_AD50AE45",
+              "mesh_paths": [
+                "/Game/Vegetation/Meshes/SM_WetlandCrown6.SM_WetlandCrown6"
+              ]
+            },
+            "voxel": {
+              "sky_departure_pixels_over_20": 116,
+              "integrated_rgb_departure": 19751.663991018268,
+              "reference_pixels_above_half_alpha": 117,
+              "reference_integrated_alpha": 117.94509803921568,
+              "reference_alpha_on_unobserved_rgb_support": 9.184313725490197,
+              "rgb_support_outside_reference_alpha_01": 0,
+              "run": "Saved\\Runs\\20261015T000227_055E220B",
+              "mesh_paths": [
+                "/Game/Vegetation/Meshes/SM_WetlandCrown6_Voxel.SM_WetlandCrown6_Voxel"
+              ]
+            }
+          },
+          "voxel_to_area_sky_departure_ratio": 2.0714285714285716
+        }
+      ],
+      "scope": "Six-metre static bind-pose source reference and UE RGB controls. Sky departure includes shading and is not exact opacity; source alpha is a geometry coverage reference, not Unreal photometric truth."
+    },
+    "import_frame": {
+      "passed": true,
+      "meshes": [
+        {
+          "mesh": "SM_WetlandLeafCluster",
+          "source_vertices": 13568,
+          "imported_vertices": 13568,
+          "best": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "maximum_error_m": 3.2971664373833363e-08,
+            "mean_error_m": 7.754541208772682e-09
+          },
+          "expected_y_reflection": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "maximum_error_m": 3.2971664373833363e-08,
+            "mean_error_m": 7.754541208772682e-09
+          },
+          "source_frame_matches_assembly_convention": true
+        },
+        {
+          "mesh": "SM_WetlandCrown6",
+          "source_vertices": 12486,
+          "imported_vertices": 12489,
+          "best": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "maximum_error_m": 3.210073985172467e-07,
+            "mean_error_m": 1.0025372083162226e-07
+          },
+          "expected_y_reflection": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "maximum_error_m": 3.210073985172467e-07,
+            "mean_error_m": 1.0025372083162226e-07
+          },
+          "source_frame_matches_assembly_convention": true
+        },
+        {
+          "mesh": "SM_WetlandCrown12",
+          "source_vertices": 19620,
+          "imported_vertices": 19623,
+          "best": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "maximum_error_m": 6.326678583552543e-07,
+            "mean_error_m": 2.0931142159821094e-07
+          },
+          "expected_y_reflection": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "maximum_error_m": 6.326678583552543e-07,
+            "mean_error_m": 2.0931142159821094e-07
+          },
+          "source_frame_matches_assembly_convention": true
+        }
+      ],
+      "scope": "Imported source vertex positions compared across eight axis conventions; package bytes unchanged. Assembly transform convention checked separately."
+    },
+    "voxel_materials": {
+      "passed": true,
+      "materials": [
+        {
+          "material": "/Game/Vegetation/Materials/M_IrregularWetlandBark_Voxel.M_IrregularWetlandBark_Voxel",
+          "source": "/Game/Vegetation/Materials/M_IrregularWetlandBark",
+          "used_with_voxels": true
+        },
+        {
+          "material": "/Game/Vegetation/Materials/M_WetlandFoliage_Voxel.M_WetlandFoliage_Voxel",
+          "source": "/Game/Vegetation/Materials/M_WetlandFoliage",
+          "used_with_voxels": true
+        }
+      ],
+      "meshes": [
+        {
+          "mesh": "/Game/Vegetation/Meshes/SM_WetlandCrown6_Voxel.SM_WetlandCrown6_Voxel",
+          "materials": [
+            "/Game/Vegetation/Materials/M_IrregularWetlandBark_Voxel.M_IrregularWetlandBark_Voxel",
+            "/Game/Vegetation/Materials/M_WetlandFoliage_Voxel.M_WetlandFoliage_Voxel"
+          ]
+        },
+        {
+          "mesh": "/Game/Vegetation/Meshes/SM_WetlandCrown12_Voxel.SM_WetlandCrown12_Voxel",
+          "materials": [
+            "/Game/Vegetation/Materials/M_IrregularWetlandBark_Voxel.M_IrregularWetlandBark_Voxel",
+            "/Game/Vegetation/Materials/M_WetlandFoliage_Voxel.M_WetlandFoliage_Voxel"
+          ]
+        },
+        {
+          "mesh": "/Game/Vegetation/Meshes/SM_WetlandCrown18_Voxel.SM_WetlandCrown18_Voxel",
+          "materials": [
+            "/Game/Vegetation/Materials/M_IrregularWetlandBark_Voxel.M_IrregularWetlandBark_Voxel",
+            "/Game/Vegetation/Materials/M_WetlandFoliage_Voxel.M_WetlandFoliage_Voxel"
+          ]
+        }
+      ],
+      "area_assets_unchanged": true,
+      "scope": "Dedicated voxel usage permutations; same source shader graph, colour, optical and wind parameters. No brightness compensation."
+    },
+    "core_roots": {
+      "passed": true,
+      "results": [
+        {
+          "scene": "wetland_canopy_big_cypress",
+          "native": false,
+          "native_wind": false,
+          "instances": 6528,
+          "maximum_root_height_error_m": 2.7276207625881455e-08,
+          "previous_bilinear_maximum_error_m": 0.013449260575172262,
+          "embed_m": 0.05,
+          "run": "Saved\\Runs\\20261014T235732_547DD074"
+        },
+        {
+          "scene": "wetland_canopy_big_cypress",
+          "native": false,
+          "native_wind": false,
+          "instances": 6528,
+          "maximum_root_height_error_m": 2.7276207625881455e-08,
+          "previous_bilinear_maximum_error_m": 0.013449260575172262,
+          "embed_m": 0.05,
+          "run": "Saved\\Runs\\20261014T235758_E31AA069"
+        },
+        {
+          "scene": "wetland_canopy_big_cypress",
+          "native": false,
+          "native_wind": false,
+          "instances": 6528,
+          "maximum_root_height_error_m": 2.7276207625881455e-08,
+          "previous_bilinear_maximum_error_m": 0.013449260575172262,
+          "embed_m": 0.05,
+          "run": "Saved\\Runs\\20261014T235823_72BD0A79"
+        },
+        {
+          "scene": "wetland_canopy_big_cypress",
+          "native": true,
+          "native_wind": false,
+          "instances": 6528,
+          "maximum_root_height_error_m": 2.220446049250313e-16,
+          "previous_bilinear_maximum_error_m": 0.0312122822249426,
+          "embed_m": 0.05,
+          "run": "Saved\\Runs\\20261014T235847_E5A07DFC"
+        },
+        {
+          "scene": "wetland_canopy_big_cypress",
+          "native": false,
+          "native_wind": false,
+          "instances": 6528,
+          "maximum_root_height_error_m": 2.7276207625881455e-08,
+          "previous_bilinear_maximum_error_m": 0.013449260575172262,
+          "embed_m": 0.05,
+          "run": "Saved\\Runs\\20261014T235915_E236E7A0"
+        },
+        {
+          "scene": "wetland_canopy_big_cypress",
+          "native": false,
+          "native_wind": false,
+          "instances": 6528,
+          "maximum_root_height_error_m": 2.7276207625881455e-08,
+          "previous_bilinear_maximum_error_m": 0.013449260575172262,
+          "embed_m": 0.05,
+          "run": "Saved\\Runs\\20261014T235939_9204C4C0"
+        }
+      ],
+      "scope": "Submitted LOD0 root-pivot height and unchanged horizontal positions; not whole trunk perimeter, terrain holes, distant LODs or force collision."
+    },
+    "context_roots": {
+      "passed": true,
+      "results": [
+        {
+          "scene": "demo_big_cypress",
+          "run": "Saved\\Runs\\20261014T235732_547DD074",
+          "trees": 43466,
+          "changed_shape_count": 35966,
+          "counts": {
+            "/Game/Vegetation/Meshes/SM_BroadleafA.SM_BroadleafA": 7500,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown6.SM_WetlandCrown6": 17632,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown12.SM_WetlandCrown12": 16572,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown18.SM_WetlandCrown18": 1762
+          },
+          "max_coarse_root_error_m": 1.4127587988355117e-14,
+          "max_source_height_error_m": 1.4099832412739488e-14,
+          "max_target_height_error_m": 3.552713678800501e-15,
+          "passed": true,
+          "scope": "Submitted transforms against independently sampled coarse display-mesh triangles; 5 cm pivot embed, not GPU deformation or full trunk/crown intersection proof."
+        },
+        {
+          "scene": "demo_big_cypress",
+          "run": "Saved\\Runs\\20261014T235758_E31AA069",
+          "trees": 43466,
+          "changed_shape_count": 35966,
+          "counts": {
+            "/Game/Vegetation/Meshes/SM_BroadleafA.SM_BroadleafA": 7500,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown6_Voxel.SM_WetlandCrown6_Voxel": 17632,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown12_Voxel.SM_WetlandCrown12_Voxel": 16572,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown18_Voxel.SM_WetlandCrown18_Voxel": 1762
+          },
+          "max_coarse_root_error_m": 1.4127587988355117e-14,
+          "max_source_height_error_m": 1.4099832412739488e-14,
+          "max_target_height_error_m": 3.552713678800501e-15,
+          "passed": true,
+          "scope": "Submitted transforms against independently sampled coarse display-mesh triangles; 5 cm pivot embed, not GPU deformation or full trunk/crown intersection proof."
+        },
+        {
+          "scene": "demo_big_cypress",
+          "run": "Saved\\Runs\\20261014T235823_72BD0A79",
+          "trees": 43466,
+          "changed_shape_count": 35966,
+          "counts": {
+            "/Game/Vegetation/Meshes/SM_BroadleafA.SM_BroadleafA": 7500,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown6_Voxel.SM_WetlandCrown6_Voxel": 17632,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown12_Voxel.SM_WetlandCrown12_Voxel": 16572,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown18_Voxel.SM_WetlandCrown18_Voxel": 1762
+          },
+          "max_coarse_root_error_m": 1.4127587988355117e-14,
+          "max_source_height_error_m": 1.4099832412739488e-14,
+          "max_target_height_error_m": 3.552713678800501e-15,
+          "passed": true,
+          "scope": "Submitted transforms against independently sampled coarse display-mesh triangles; 5 cm pivot embed, not GPU deformation or full trunk/crown intersection proof."
+        },
+        {
+          "scene": "demo_big_cypress",
+          "run": "Saved\\Runs\\20261014T235847_E5A07DFC",
+          "trees": 43466,
+          "changed_shape_count": 35966,
+          "counts": {
+            "/Game/Vegetation/Meshes/SM_BroadleafA.SM_BroadleafA": 7500,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown6_Voxel.SM_WetlandCrown6_Voxel": 17632,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown12_Voxel.SM_WetlandCrown12_Voxel": 16572,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown18_Voxel.SM_WetlandCrown18_Voxel": 1762
+          },
+          "max_coarse_root_error_m": 1.4127587988355117e-14,
+          "max_source_height_error_m": 1.4099832412739488e-14,
+          "max_target_height_error_m": 3.552713678800501e-15,
+          "passed": true,
+          "scope": "Submitted transforms against independently sampled coarse display-mesh triangles; 5 cm pivot embed, not GPU deformation or full trunk/crown intersection proof."
+        },
+        {
+          "scene": "demo_big_cypress",
+          "run": "Saved\\Runs\\20261014T235915_E236E7A0",
+          "trees": 43466,
+          "changed_shape_count": 35966,
+          "counts": {
+            "/Game/Vegetation/Meshes/SM_BroadleafA.SM_BroadleafA": 7500,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown6_Voxel.SM_WetlandCrown6_Voxel": 17632,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown12_Voxel.SM_WetlandCrown12_Voxel": 16572,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown18_Voxel.SM_WetlandCrown18_Voxel": 1762
+          },
+          "max_coarse_root_error_m": 1.4127587988355117e-14,
+          "max_source_height_error_m": 1.4099832412739488e-14,
+          "max_target_height_error_m": 3.552713678800501e-15,
+          "passed": true,
+          "scope": "Submitted transforms against independently sampled coarse display-mesh triangles; 5 cm pivot embed, not GPU deformation or full trunk/crown intersection proof."
+        },
+        {
+          "scene": "demo_big_cypress",
+          "run": "Saved\\Runs\\20261014T235939_9204C4C0",
+          "trees": 43466,
+          "changed_shape_count": 35966,
+          "counts": {
+            "/Game/Vegetation/Meshes/SM_BroadleafA.SM_BroadleafA": 7500,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown6_Voxel.SM_WetlandCrown6_Voxel": 17632,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown12_Voxel.SM_WetlandCrown12_Voxel": 16572,
+            "/Game/Vegetation/Meshes/SM_WetlandCrown18_Voxel.SM_WetlandCrown18_Voxel": 1762
+          },
+          "max_coarse_root_error_m": 1.4127587988355117e-14,
+          "max_source_height_error_m": 1.4099832412739488e-14,
+          "max_target_height_error_m": 3.552713678800501e-15,
+          "passed": true,
+          "scope": "Submitted transforms against independently sampled coarse display-mesh triangles; 5 cm pivot embed, not GPU deformation or full trunk/crown intersection proof."
+        }
+      ]
+    },
+    "stable_sampling": {
+      "passed": true,
+      "clock_passed": true,
+      "temporal_diagnostic_passed": true,
+      "checks": [
+        {
+          "case": "motion",
+          "run": "Saved\\Runs\\20261015T001445_830FAC5E",
+          "samples": 32,
+          "maximum_clock_error_s": 0.0,
+          "canopy_roi_mean_frame_change": 1.6461260330578513
+        },
+        {
+          "case": "frozen",
+          "run": "Saved\\Runs\\20261015T001511_F478AA4E",
+          "samples": 32,
+          "maximum_clock_error_s": 0.0,
+          "canopy_roi_mean_frame_change": 0.2762052341597796
+        }
+      ],
+      "scope": "Exact shared current/previous shrub shader clocks; canopy-region pixel change is diagnostic. It does not prove motion of every voxel, measured wind speed, force response or rolling shutter."
+    },
+    "switches": {
+      "passed": true,
+      "errors": [],
+      "log": "Saved\\Logs\\switch_20261015T000329.log",
+      "elapsed_s": 96.31613120000111,
+      "returncode": 0,
+      "cases": [
+        {
+          "scene": "data/scenes/wetland_canopy_big_cypress.json",
+          "view": 7,
+          "utc": "2026-07-20T18:00:00Z",
+          "expect_terrain_mode": "native"
+        },
+        {
+          "scene": "data/scenes/demo_hoh.json",
+          "view": 7,
+          "utc": "2026-07-20T20:00:00Z",
+          "expect_terrain_mode": "runtime"
+        },
+        {
+          "scene": "data/scenes/wetland_canopy_big_cypress.json",
+          "view": 7,
+          "utc": "2026-07-20T18:00:00Z",
+          "expect_terrain_mode": "native"
+        }
+      ],
+      "settled": [
+        [
+          "1",
+          "demo_big_cypress",
+          "1312",
+          "12.007"
+        ],
+        [
+          "2",
+          "demo_hoh",
+          "978",
+          "12.002"
+        ],
+        [
+          "3",
+          "demo_big_cypress",
+          "1322",
+          "12.009"
+        ]
+      ],
+      "partitions": [
+        [
+          "1278400",
+          "1278400",
+          "400",
+          "99445"
+        ],
+        [
+          "14",
+          "14",
+          "1",
+          "14"
+        ],
+        [
+          "1278400",
+          "1278400",
+          "400",
+          "99445"
+        ],
+        [
+          "14",
+          "14",
+          "1",
+          "14"
+        ],
+        [
+          "4500000",
+          "4500000",
+          "2304",
+          "2048"
+        ],
+        [
+          "227960",
+          "227960",
+          "400",
+          "1790"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "17406",
+          "17406",
+          "66",
+          "813"
+        ],
+        [
+          "1341",
+          "1341",
+          "23",
+          "120"
+        ],
+        [
+          "957",
+          "957",
+          "21",
+          "96"
+        ],
+        [
+          "2234",
+          "2234",
+          "23",
+          "206"
+        ],
+        [
+          "1278400",
+          "1278400",
+          "400",
+          "99445"
+        ],
+        [
+          "14",
+          "14",
+          "1",
+          "14"
+        ]
+      ],
+      "scope": "One GPU process, production LoadScene/BuildScene, 12 rendered seconds and at least 120 frames after each rebuild. Mitigation evidence, not a proof against all driver hangs.",
+      "screenshots": [
+        "Saved\\SceneSwitch\\20261015T000344\\case_01_demo_big_cypress.png",
+        "Saved\\SceneSwitch\\20261015T000344\\case_02_demo_hoh.png",
+        "Saved\\SceneSwitch\\20261015T000344\\case_03_demo_big_cypress.png"
+      ],
+      "live_outcrop_counts": [
+        0,
+        0,
+        0
+      ],
+      "live_shore_outcrop_counts": [
+        0,
+        0,
+        0
+      ],
+      "live_deadwood_counts": [
+        0,
+        632,
+        0
+      ],
+      "grass_appearance_states": [
+        true,
+        true,
+        true
+      ],
+      "grass_ranges_m": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "lake_wetness_fields": [
+        true,
+        false,
+        true
+      ],
+      "lake_wet_film_states": [
+        true,
+        false,
+        true
+      ],
+      "distant_horizons": [
+        false,
+        false,
+        false
+      ],
+      "wetland_tree_counts": [
+        4101,
+        0,
+        4101
+      ],
+      "terrain_modes": [
+        "native",
+        "runtime",
+        "native"
+      ]
+    },
+    "images": {
+      "passed": true,
+      "results": [
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261014T235732_547DD074",
+          "frames": 1,
+          "samples": 8,
+          "resolution": [
+            1920,
+            1080
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 0.00011612712501118949,
+          "maximum_camera_origin_error_m": 0,
+          "maximum_engine_sequence_time_difference_s": 1.4584063999999956e-05,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.4836137936051155e-05,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 119.49437371399176,
+              "std": 31.631462916304777,
+              "bytes": 4612509
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [],
+          "tracks": {
+            "run": "Saved\\Runs\\20261014T235732_547DD074",
+            "rows": 0,
+            "targets": 0,
+            "frames": 3,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261014T235758_E31AA069",
+          "frames": 1,
+          "samples": 8,
+          "resolution": [
+            1920,
+            1080
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 0.00011612712501118949,
+          "maximum_camera_origin_error_m": 0,
+          "maximum_engine_sequence_time_difference_s": 1.4584063999999956e-05,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.4836137936051155e-05,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 113.30090969007202,
+              "std": 36.36010465772641,
+              "bytes": 4700258
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [],
+          "tracks": {
+            "run": "Saved\\Runs\\20261014T235758_E31AA069",
+            "rows": 0,
+            "targets": 0,
+            "frames": 3,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261014T235823_72BD0A79",
+          "frames": 1,
+          "samples": 8,
+          "resolution": [
+            1920,
+            1080
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 0.00011612712501118949,
+          "maximum_camera_origin_error_m": 4.593776514743344e-10,
+          "maximum_engine_sequence_time_difference_s": 1.4584063999999956e-05,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.7048371727668155e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 65.61462400334362,
+              "std": 67.33050026247054,
+              "bytes": 4549134
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [],
+          "tracks": {
+            "run": "Saved\\Runs\\20261014T235823_72BD0A79",
+            "rows": 0,
+            "targets": 0,
+            "frames": 3,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261014T235847_E5A07DFC",
+          "frames": 1,
+          "samples": 8,
+          "resolution": [
+            1920,
+            1080
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 0.00011612712501118949,
+          "maximum_camera_origin_error_m": 4.593776514743344e-10,
+          "maximum_engine_sequence_time_difference_s": 1.4584063999999956e-05,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.7048371727668155e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 63.56876800411523,
+              "std": 66.21851253727203,
+              "bytes": 4538281
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [],
+          "tracks": {
+            "run": "Saved\\Runs\\20261014T235847_E5A07DFC",
+            "rows": 0,
+            "targets": 0,
+            "frames": 3,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261014T235915_E236E7A0",
+          "frames": 3,
+          "samples": 24,
+          "resolution": [
+            1280,
+            720
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 4.593776514743344e-10,
+          "maximum_engine_sequence_time_difference_s": 1.667022699999854e-05,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.7048371727668155e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 65.72945348668982,
+              "std": 66.98694063532668,
+              "bytes": 2052881
+            },
+            {
+              "mean": 65.80060655381945,
+              "std": 67.00906177594312,
+              "bytes": 2053990
+            },
+            {
+              "mean": 65.81025209780093,
+              "std": 67.01498058733408,
+              "bytes": 2054441
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            4.384571759259259,
+            4.374946469907408
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261014T235915_E236E7A0",
+            "rows": 0,
+            "targets": 0,
+            "frames": 18,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261014T235939_9204C4C0",
+          "frames": 3,
+          "samples": 24,
+          "resolution": [
+            1280,
+            720
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 4.593776514743344e-10,
+          "maximum_engine_sequence_time_difference_s": 1.667022699999854e-05,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.7048371727668155e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 65.73294379340278,
+              "std": 66.98798225903681,
+              "bytes": 2052768
+            },
+            {
+              "mean": 65.80298538773148,
+              "std": 67.00920260571428,
+              "bytes": 2054042
+            },
+            {
+              "mean": 65.82153175636574,
+              "std": 67.0130853225957,
+              "bytes": 2054241
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            4.269556206597223,
+            4.272614655671297
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261014T235939_9204C4C0",
+            "rows": 0,
+            "targets": 0,
+            "frames": 18,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261015T001445_830FAC5E",
+          "frames": 4,
+          "samples": 32,
+          "resolution": [
+            1280,
+            720
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 4.593776514743344e-10,
+          "maximum_engine_sequence_time_difference_s": 2.0964150000413184e-06,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.7048371727668155e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 65.57985243055556,
+              "std": 67.04405033640667,
+              "bytes": 2054587
+            },
+            {
+              "mean": 65.705,
+              "std": 67.04193755793452,
+              "bytes": 2054682
+            },
+            {
+              "mean": 65.78390190972222,
+              "std": 67.02478720114249,
+              "bytes": 2054206
+            },
+            {
+              "mean": 65.75503616898148,
+              "std": 66.98631183235044,
+              "bytes": 2053904
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            3.185423900462963,
+            3.045844907407407,
+            3.349894386574074
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261015T001445_830FAC5E",
+            "rows": 0,
+            "targets": 0,
+            "frames": 60,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261015T001511_F478AA4E",
+          "frames": 4,
+          "samples": 32,
+          "resolution": [
+            1280,
+            720
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 4.593776514743344e-10,
+          "maximum_engine_sequence_time_difference_s": 2.0964150000413184e-06,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.7048371727668155e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 65.57711986400463,
+              "std": 67.04780472650445,
+              "bytes": 2054707
+            },
+            {
+              "mean": 65.71375217013889,
+              "std": 67.04316670900079,
+              "bytes": 2054222
+            },
+            {
+              "mean": 65.78497649016204,
+              "std": 67.02635135495537,
+              "bytes": 2053746
+            },
+            {
+              "mean": 65.7664966724537,
+              "std": 67.0070643813487,
+              "bytes": 2054230
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            2.835720847800926,
+            2.667316623263889,
+            2.7274367042824075
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261015T001511_F478AA4E",
+            "rows": 0,
+            "targets": 0,
+            "frames": 60,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261015T002144_99687E03",
+          "frames": 2,
+          "samples": 16,
+          "resolution": [
+            1280,
+            720
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 4.593776514743344e-10,
+          "maximum_engine_sequence_time_difference_s": 1.666426699999113e-05,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.7048371727668155e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 63.906879340277776,
+              "std": 66.33177420422982,
+              "bytes": 2051746
+            },
+            {
+              "mean": 64.17822591145833,
+              "std": 66.23799420767396,
+              "bytes": 2051405
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            2.885647786458333
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261015T002144_99687E03",
+            "rows": 0,
+            "targets": 0,
+            "frames": 6,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261015T002208_10C5C728",
+          "frames": 2,
+          "samples": 16,
+          "resolution": [
+            1280,
+            720
+          ],
+          "target_pose_validation_applicable": false,
+          "target_pose_samples": 0,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 4.593776514743344e-10,
+          "maximum_engine_sequence_time_difference_s": 1.666426699999113e-05,
+          "moving_camera": false,
+          "maximum_camera_extrinsics_error": 1.7048371727668155e-06,
+          "maximum_articulation_position_error_m": 0,
+          "maximum_articulation_orientation_error_rad": 0,
+          "maximum_articulation_attachment_error_m": 0,
+          "maximum_render_pose_vs_30hz_reference_error_m": 0,
+          "maximum_orientation_reference_error_rad": 0,
+          "maximum_fleet_render_pose_error_m": 0,
+          "maximum_fleet_render_orientation_error_rad": 0,
+          "frame_pixel_statistics": [
+            {
+              "mean": 83.73192057291666,
+              "std": 68.28088938925497,
+              "bytes": 2142043
+            },
+            {
+              "mean": 83.88790400752315,
+              "std": 68.28538243351983,
+              "bytes": 2143258
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            4.9392314091435185
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261015T002208_10C5C728",
+            "rows": 0,
+            "targets": 0,
+            "frames": 6,
+            "samples_per_target": null,
+            "noise_sigma_measured_m": null,
+            "max_displacement_per_frame_m": null,
+            "sha256": "98c9b00e8e20afe23d89a3b9d6ccee3b7679c0c7ea340dcff21aad36217ba832",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        },
+        {
+          "passed": true,
+          "run": "Saved\\Runs\\20261015T002449_1000F711",
+          "frames": 2,
+          "samples": 16,
+          "resolution": [
+            1280,
+            720
+          ],
+          "target_pose_validation_applicable": true,
+          "target_pose_samples": 128,
+          "maximum_intrinsics_error_px": 9.776346871603891e-05,
+          "maximum_camera_origin_error_m": 4.961066032984122e-10,
+          "maximum_engine_sequence_time_difference_s": 1.666426699999113e-05,
+          "moving_camera": true,
+          "maximum_camera_extrinsics_error": 8.602850016359298e-06,
+          "maximum_articulation_position_error_m": 9.689067667212313e-08,
+          "maximum_articulation_orientation_error_rad": 2.4497574939125227e-08,
+          "maximum_articulation_attachment_error_m": 1.0943309007349892e-09,
+          "maximum_render_pose_vs_30hz_reference_error_m": 1.0388503333094692e-05,
+          "maximum_orientation_reference_error_rad": 2.422619036782124e-06,
+          "maximum_fleet_render_pose_error_m": 7.712392370485564e-10,
+          "maximum_fleet_render_orientation_error_rad": 1.9646942286312787e-06,
+          "frame_pixel_statistics": [
+            {
+              "mean": 172.34130027488425,
+              "std": 52.221764120673456,
+              "bytes": 973812
+            },
+            {
+              "mean": 173.02130714699075,
+              "std": 51.96386043982765,
+              "bytes": 968647
+            }
+          ],
+          "adjacent_frame_mean_absolute_change": [
+            8.81706127025463
+          ],
+          "tracks": {
+            "run": "Saved\\Runs\\20261015T002449_1000F711",
+            "rows": 42,
+            "targets": 7,
+            "frames": 6,
+            "samples_per_target": 6,
+            "noise_sigma_measured_m": 0.8723648752016704,
+            "max_displacement_per_frame_m": 1.93424012062877,
+            "sha256": "9d07b72efa6b55da80c1804451f0c5f39949ffdc85c3a09df149843525493806",
+            "errors": [],
+            "passed": true
+          },
+          "scope": "Actual PNG decoding, exact submitted shutter sample times, renderer camera projection, and game-thread render-submission poses against independent 30 Hz tracks. Not optical/spectral calibration or GPU optical-flow ground truth."
+        }
+      ]
+    }
+  },
+  "previous_advancing_sampling_temporal_diagnostic": {
+    "passed": false,
+    "clock_passed": true,
+    "temporal_diagnostic_passed": false,
+    "checks": [
+      {
+        "case": "motion",
+        "run": "Saved\\Runs\\20261014T235915_E236E7A0",
+        "samples": 24,
+        "maximum_clock_error_s": 0.0,
+        "canopy_roi_mean_frame_change": 4.10825585399449
+      },
+      {
+        "case": "frozen",
+        "run": "Saved\\Runs\\20261014T235939_9204C4C0",
+        "samples": 24,
+        "maximum_clock_error_s": 0.0,
+        "canopy_roi_mean_frame_change": 3.8884383608815427
+      }
+    ],
+    "scope": "Exact shared current/previous shrub shader clocks; canopy-region pixel change is diagnostic. It does not prove motion of every voxel, measured wind speed, force response or rolling shutter."
+  },
+  "captures": [
+    {
+      "report": "reports/wetland_volume_overview_area.json",
+      "run": "Saved\\Runs\\20261014T235732_547DD074",
+      "first_image": "Saved\\Runs\\20261014T235732_547DD074\\images\\rgb\\000000.png",
+      "first_image_sha256": "24e21f8d80890b3e72cba21ece80da8c5af93cae52e30c9503b3be7de061237c",
+      "frames": 1,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/wetland_volume_overview_voxel.json",
+      "run": "Saved\\Runs\\20261014T235758_E31AA069",
+      "first_image": "Saved\\Runs\\20261014T235758_E31AA069\\images\\rgb\\000000.png",
+      "first_image_sha256": "88b3973d896b8945e0bde046040f28ab1e67ed473ed1ebf1834f0e02e3df5452",
+      "frames": 1,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/wetland_volume_forest_voxel.json",
+      "run": "Saved\\Runs\\20261014T235823_72BD0A79",
+      "first_image": "Saved\\Runs\\20261014T235823_72BD0A79\\images\\rgb\\000000.png",
+      "first_image_sha256": "2784c96c42b5ca881ecab3b92f865b1945da419a47c75daf949dbfc46794d3b7",
+      "frames": 1,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/wetland_volume_landscape_voxel.json",
+      "run": "Saved\\Runs\\20261014T235847_E5A07DFC",
+      "first_image": "Saved\\Runs\\20261014T235847_E5A07DFC\\images\\rgb\\000000.png",
+      "first_image_sha256": "300341ebbab4fc7757bbff67601b852cbdd8f1151d4f7b52af1dfa4286bc4495",
+      "frames": 1,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/wetland_volume_motion_voxel.json",
+      "run": "Saved\\Runs\\20261014T235915_E236E7A0",
+      "first_image": "Saved\\Runs\\20261014T235915_E236E7A0\\images\\rgb\\000000.png",
+      "first_image_sha256": "8f8171ecdcc5c128905d2dc063516f5ee617fdb18ee2017699e873892fb24eb1",
+      "frames": 3,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/wetland_volume_frozen_voxel.json",
+      "run": "Saved\\Runs\\20261014T235939_9204C4C0",
+      "first_image": "Saved\\Runs\\20261014T235939_9204C4C0\\images\\rgb\\000000.png",
+      "first_image_sha256": "e466f93f62663d3f0539a9f1df33d07d172e5441fd9077a7aa8088f766fdc49d",
+      "frames": 3,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/wetland_stable_motion_voxel.json",
+      "run": "Saved\\Runs\\20261015T001445_830FAC5E",
+      "first_image": "Saved\\Runs\\20261015T001445_830FAC5E\\images\\rgb\\000000.png",
+      "first_image_sha256": "daaca966669790b2213d627a1e570377d724f49962a4d2c8efe412ec190d15bf",
+      "frames": 4,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/wetland_stable_frozen_voxel.json",
+      "run": "Saved\\Runs\\20261015T001511_F478AA4E",
+      "first_image": "Saved\\Runs\\20261015T001511_F478AA4E\\images\\rgb\\000000.png",
+      "first_image_sha256": "361d0caa09ed3596fae33bbf0622c8870811d38b9506e70c45f38cd792c98dae",
+      "frames": 4,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/foliage_volume_default_landscape.json",
+      "run": "Saved\\Runs\\20261015T002144_99687E03",
+      "first_image": "Saved\\Runs\\20261015T002144_99687E03\\images\\rgb\\000000.png",
+      "first_image_sha256": "45cb45eb1db3f7b71e3f8851f415665d4c05b54580471be341f1a4a766596ada",
+      "frames": 2,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/foliage_volume_area_fallback.json",
+      "run": "Saved\\Runs\\20261015T002208_10C5C728",
+      "first_image": "Saved\\Runs\\20261015T002208_10C5C728\\images\\rgb\\000000.png",
+      "first_image_sha256": "00827fd7e1f3c8f56066798713e0fa79fae9ba78cebbbd67d4d5e56e8e2736ef",
+      "frames": 2,
+      "scene_sha256": "8ff38db282de27738c4b821e73840281d344da007f4005ee917f447b15dc78ef"
+    },
+    {
+      "report": "reports/foliage_volume_fleet_camera.json",
+      "run": "Saved\\Runs\\20261015T002449_1000F711",
+      "first_image": "Saved\\Runs\\20261015T002449_1000F711\\images\\rgb\\000000.png",
+      "first_image_sha256": "1b22dfa8049c895db577d75bd456c0f8cf8611130cd6b1b4c95ad32e8a1e7658",
+      "frames": 2,
+      "scene_sha256": "209b3a10f1bb1d2e9aec01d5c827e765be9883dc31294edcf0e8ccf06d43f7c4"
+    }
+  ],
+  "completed_rgb_frames": 24,
+  "stationary_switch_window_fps": [
+    109.26959273756975,
+    81.4864189301783,
+    110.08410358897493
+  ],
+  "correction": "Earlier native-wind captures used runtime terrain. This round verifies actual native Landscape root placement, matching native water and native/runtime/native switching. Earlier default-material voxel renders were invalidated and retained in reports/voxel_material_gap.json.",
+  "limitations": [
+    "UE Nanite foliage is experimental. Distant crown architecture, close bark, canopy width/density and regional diversity still need visual refinement.",
+    "Repeatable shading reduces frame flicker but can retain a fixed finite-sample error pattern. It is not calibrated sensor noise, optics or radiometry.",
+    "Clock and image-region controls do not prove motion of every voxel, physical force response or measured wind speed.",
+    "Root checks cover submitted pivots and fitted height, not complete trunk intersections, GPU deformation or collision.",
+    "Stationary switch windows are bounded performance observations, not worst-case frame-time or memory guarantees.",
+    "Worldwide biome realism, original fleet integration, sensor exports and packaged program verification remain incomplete."
+  ]
+}

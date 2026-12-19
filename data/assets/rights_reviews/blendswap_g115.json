@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "asset": "Grob G 115",
+  "archive": {
+    "file": "Saved/AssetReview/downloads/a39a9e09ee19465cb579/source.zip",
+    "sha256": "a39a9e09ee19465cb579275d943c49757cd026c9d3789ab647fbfbaeb0439ae1",
+    "bytes": 2968263
+  },
+  "source": {
+    "file": "Saved/AssetReview/downloads/a39a9e09ee19465cb579/extracted/Grob-G115/g115.blend",
+    "archive_entry": "Grob-G115/g115.blend",
+    "bytes": 9219956,
+    "sha256": "3b6c3cfa0c16c7ee99d957ae0e15e587a44a1f6f07ab35d1a991c0db1a4d5d45"
+  },
+  "selected_grant": "CC-BY-3.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/71340",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/downloads/a39a9e09ee19465cb579/extracted/Grob-G115/Read-Me.txt",
+      "sha256": "edc481cdb4bc4103866b0bb506a4dfa8a73cf5efa9e9505b53cca1e6b2f8306e"
+    },
+    {
+      "file": "Saved/AssetReview/downloads/a39a9e09ee19465cb579/extracted/71340 - Grob G 115 - License.html",
+      "sha256": "3e6248d36474cf1bc4456a17f0c2af03d10eae03dd0ad9f407608c9a0a73a693"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC-BY-3.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC-BY-3.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Independent CC0/CC-BY archive grant for named-author exterior/basic interior selection. Reviewed atlas credits Jon STOCKILL and Emmanuel BARANGER2008. All source images omitted because separate contributor permission is unverified. Detailed instrument layers and all unreviewed images omitted. No downloaded flight-model code reused."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ajout1",
+    "antenne1",
+    "axeA",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "bol",
+    "cacheA",
+    "cacheD",
+    "cacheG",
+    "direction",
+    "echappe",
+    "fuselage",
+    "gouverne",
+    "helice",
+    "interieur",
+    "inttour",
+    "inttourverriere",
+    "inttourverriere2",
+    "intverriere",
+    "intvitres",
+    "lampe2",
+    "lampeD",
+    "lampeG",
+    "pitot",
+    "profondeur",
+    "roueA",
+    "roueD",
+    "roueG",
+    "tourlampe2",
+    "tourlampeD",
+    "tourlampeG",
+    "tourverriere",
+    "troucacheA",
+    "troucacheD",
+    "troucacheG",
+    "trous",
+    "verriere",
+    "vitres",
+    "voletD",
+    "voletG"
+  ],
+  "omitted_geometry": [],
+  "retained_texture_files": [],
+  "omitted_textures": [
+    {
+      "file": "Saved/AssetReview/downloads/a39a9e09ee19465cb579/legacy_migration_3b6c3cfa0c16c7ee99d9/Textures/1d0a33832a5338c862f6.png",
+      "sha256": "1d0a33832a5338c862f6268c76083f67338c293dda18fdc593db0eba0cd66bc0",
+      "reason": "Original scalar PBR replaces this source image; review: Reviewed atlas credits Jon STOCKILL and Emmanuel BARANGER2008. All source images omitted because separate contributor permission is unverified."
+    },
+    {
+      "file": "Saved/AssetReview/downloads/a39a9e09ee19465cb579/legacy_migration_3b6c3cfa0c16c7ee99d9/Textures/5e0c941c1193bb23bcd4.png",
+      "sha256": "5e0c941c1193bb23bcd4a746279666656e56621a27cacfcebf63f7222a579818",
+      "reason": "Original scalar PBR replaces this source image; review: Reviewed atlas credits Jon STOCKILL and Emmanuel BARANGER2008. All source images omitted because separate contributor permission is unverified."
+    }
+  ],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

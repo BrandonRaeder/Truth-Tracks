@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Adversary_mig_17",
+  "title": "MiG-17 family proxy (experimental cruise)",
+  "asset_class": "aircraft",
+  "profile": "cc0_core",
+  "nanite": false,
+  "runtime_admission_allowed": true,
+  "source": {
+    "file": "Saved/AssetReview/adversary_metric/mig_17/flight.blend",
+    "sha256": "62b29680c38d7c5227d673dfa292d55887c93d0ed4d8aab271700ef931eb11e6"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/988636c943f8b2e2852d/source.blend",
+    "sha256": "988636c943f8b2e2852d07ee80c601d21fa34275019c2538849d3feaa8b0a7f7",
+    "bytes": 4388244,
+    "archive_entry": "lo-poly Adversary aircraft.blend"
+  },
+  "source_collection": {
+    "id": "AdversaryAircraftPack",
+    "member_key": "mig_17"
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Ishmael",
+    "source_url": "https://blendswap.com/blend/31098",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/modern_source_evidence/adversary_page.html",
+        "sha256": "badee27a29afcc8a037d62ec559ae0570300b2a6040345055e760186678c3a9b"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_adversary_collection.json",
+        "sha256": "4775aaabf2559dbe51fd349b73396c96b88b0e79103ee24c74ec77f6045c90a0"
+      },
+      {
+        "file": "Saved/AssetReview/adversary_evidence/mig17_operator.html",
+        "sha256": "4895351ace7ea0f323d674507a8449aa2e6c9bb47156324c864786e95428f446"
+      },
+      {
+        "file": "data/assets/rights_reviews/adversary_mig_17_metric.json",
+        "sha256": "d0da0009aeba533e28cb14448a8aa7a961e66764d2ad5185ef7ec1d8a4c09f78"
+      },
+      {
+        "file": "reports/adversary_mig_17_metric_authoring.json",
+        "sha256": "d478fc2e0bd4195b5d76f5d1749c9796aa6bebfa23b34608bbb1e91db8a95e90"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Specific current Ishmael CC0 source-member mesh/scalar grant. Exact member selection,reference-envelope fit and limitations recorded separately; no source bitmap or script retained."
+  },
+  "geometry": {
+    "forward_axis": "-Y",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "dimension_reference_objects": [
+      "mig_17"
+    ],
+    "target_dimensions_m": {
+      "width": 9.6266,
+      "length": 11.3538
+    },
+    "origin": "bounds_center",
+    "dimension_tolerance_fraction": 0.01,
+    "dimension_basis": "https://tetonaviation.com/mig-17 : Teton Aviation operator MiG-17: span31ft7in,length37ft3in. Source family proxy fitted to this operator envelope; exact source subtype/probe definition not verified. Other museum published lengths differ; no manufacturer CAD claim."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "mig_17"
+      ]
+    }
+  ],
+  "materials": {
+    "black": {
+      "base_color": [
+        0.010021704249083996,
+        0.010021704249083996,
+        0.010021704249083996
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "dark_gray": {
+      "base_color": [
+        0.12370995432138443,
+        0.12370995432138443,
+        0.12370995432138443
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "glass": {
+      "base_color": [
+        0.012,
+        0.025,
+        0.04
+      ],
+      "metallic": 0.15,
+      "roughness": 0.14,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "tan": {
+      "base_color": [
+        0.34,
+        0.36,
+        0.39
+      ],
+      "metallic": 0.35,
+      "roughness": 0.4,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "changes": [
+    "Retained explicit source member geometry,UV corner binding,material assignment and sharp-edge flags.",
+    "Recorded small source-forward proportion fit before uniform span/SI normalization; exact source serial/variant not identified.",
+    "Yak23 span reference uses the main airframe mesh,with separately retained external wingtip tanks. No ground-height or measured CG claim.",
+    "Original neutral grey scalar coating,dark opaque canopy and intake finish replace source tan/blue/red scalar palette. No cockpit-through-glass or optical/BRDF calibration claim."
+  ],
+  "configuration": "Selected airborne distant-target family proxy with fixed exterior and explicit geometric reference. No exact manufacturer/serial,interior or takeoff/landing calibration."
+}

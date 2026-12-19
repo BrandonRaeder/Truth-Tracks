@@ -1,0 +1,18 @@
+{
+  "mesh": "/Game/Vegetation/Meshes/SM_WarmBroadleafA.SM_WarmBroadleafA",
+  "height_m": 19.4731103515625,
+  "source_asset": "jacaranda_tree",
+  "source_variant": "jacaranda_tree_LOD1",
+  "source_sha256": "3df914d4731912e09259b683c40d28b0b0b34d9c37f956f76175bcb07d09d60f",
+  "license": "CC0-1.0",
+  "source_url": "https://polyhaven.com/a/jacaranda_tree",
+  "uv_audits": [
+    "reports\\SM_WarmBroadleafA_uv0.f32",
+    "reports\\SM_WarmBroadleafA_uv1.f32"
+  ],
+  "nanite": true,
+  "max_edge_length_factor": 0.1,
+  "bark_blend": "Source linear Col.R in UV1.U; source UV0 trunk, branch coordinates rotate 90 deg and scale 15",
+  "material_scope": "Realtime masked two-sided foliage and blended PBR approximation; not exact source Blender BSDFs",
+  "existing_asset_hashes_preserved": true
+}

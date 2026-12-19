@@ -1,0 +1,316 @@
+{
+  "classification": "progress",
+  "updated_utc": "2026-10-16T01:09:31.296865+00:00",
+  "super_etendard": {
+    "reference": "https://www.museeairespace.fr/aller-plus-haut/collections/dassault-super-etendard-modernise-sem-64/",
+    "span_m": 9.6,
+    "length_m": 14.31,
+    "height_m": 3.85,
+    "wing_area_m2": 28.5,
+    "source_height_m": 4.473,
+    "texture_review": "Visible BARANGER Emmanuel 2011 and F-GTUX April 2012 credit. Omit this paint unless separate contribution permission is established; original exterior geometry grant still separately reviewed.",
+    "next_action": "Ground height reconciled by level tire contacts; static gear-up configuration integrated.",
+    "status": "runtime_verified",
+    "runtime_checkpoint": "reports/coaxial_jet_runtime_checkpoint.json",
+    "ground_pose_validation": {
+      "pitch_deg": 4.16043876488402,
+      "contact_objects": {
+        "front": [
+          "roueA"
+        ],
+        "rear": [
+          "roueD",
+          "roueG"
+        ]
+      },
+      "contact_heights_source": {
+        "roueA": -2.0468528270721436,
+        "roueD": -2.0468530654907227,
+        "roueG": -2.0468530654907227
+      },
+      "scale_validation": {
+        "uniform_scale": 1.0008676620065438,
+        "bounds_flu_m": [
+          [
+            -7.241013987129937,
+            -4.8,
+            -1.8704803520282118
+          ],
+          [
+            7.241013987129936,
+            4.8,
+            1.870480352028212
+          ]
+        ],
+        "dimensions_flu_m": [
+          14.482027974259871,
+          9.6,
+          3.740960704056424
+        ],
+        "relative_reference_errors": {
+          "width": 0.0,
+          "length": 0.012021521611451497,
+          "height": 0.028321895050279475
+        },
+        "dimension_basis": "https://www.museeairespace.fr/aller-plus-haut/collections/dassault-super-etendard-modernise-sem-64/ ; museum SEM64 span/length/height. Source is family geometry, no exact modernization fit claim. Height checked with all three tire contacts level before authored gear-up conversion.",
+        "origin": "bounds_center",
+        "origin_scope": "Geometric reference, not a measured centre of gravity"
+      },
+      "scope": "Rigid pitch chosen only by equal tire-contact heights, never fitted to aircraft height. Airborne source pose is unchanged."
+    }
+  },
+  "vg33": {
+    "reference": "http://arsenalvg33.free.fr/caracteristiques.htm",
+    "drawing_inventory": "998/45/66",
+    "drawing_date": 1940,
+    "image": "https://www.museeairespace.fr/wp-content/uploads/sites/2/2015/06/Plans_01-300x120.jpg",
+    "limitation": "Original-document collector/reconstruction archive dimension summary; original dimensioned scan not inspected. Original source pose height validated before gear removal.",
+    "texture_review": "Visible BARANGER / HAYVEL 2008 credit; omit source paint pending contributor permission.",
+    "status": "runtime_verified",
+    "runtime_checkpoint": "reports/vg33_runtime_checkpoint.json",
+    "span_m": 10.8,
+    "length_m": 8.55,
+    "height_m": 3.28
+  },
+  "xb35": {
+    "geometry_diagnosis": "reports/xb35_legacy_geometry_diagnosis.json",
+    "finding": "Original tourelles mesh has all 838 vertices nonfinite plus nonfinite translation. Original instrument CommVolume/NavVolume each have 97 invalid vertices. This is source corruption, not a Blender 5 migration defect.",
+    "next_action": "Aircraft integration complete with explicitly provisional reconstructed fairings and unmeasured motion prior; retain detailed limitations.",
+    "contemporary_reference": "https://www.airandspaceforces.com/app/uploads/2025/11/0746_July1946_LR.pdf",
+    "reference_pages": [
+      29,
+      30,
+      31
+    ],
+    "dimensions": {
+      "span_m": 52.4256,
+      "length_m": 16.154400000000003,
+      "wing_area_m2": 371.61216
+    },
+    "notes": "All312 original mesh datablocks inspected: no orphan or shape-key recovery exists. Four wing fairing stations reconstructed from NACA L5L27 Fig3; centerline fairings are explicitly approximate. Eight4-blade meshes aligned in4coaxial pairs and diameter4.6736m verified from exported FBX. Static gear-up bays capped. All five candidate flight cases pass.",
+    "local_pdf": "Saved/Diagnostics/xb35_reference/airforce_july1946.pdf",
+    "receipt": "Saved/Diagnostics/xb35_reference/receipt.json",
+    "reviewed_pages": [
+      30,
+      31,
+      32
+    ],
+    "review_notes": "Actually viewed printed pages30-32. Page30 lists172ft span,53ft length,4000sqft area,4 engines and four8-bladed coaxial propeller sets of15ft4in diameter. Page31 specifies3upper and3lower turrets. Page32 caption describes six-bladed installation as experimental; photographs show fairings. No evidence yet sufficient to erase all turret shapes and claim a specific historical configuration.",
+    "status": "runtime_verified",
+    "recovery_inventory": "reports/xb35_recovery_inventory.json",
+    "opening_inventory": "reports/xb35_surfaces.json",
+    "recovery_authoring": "reports/xb35_recovery_authoring.json",
+    "prepared_geometry": "reports/xb35_prepared_rotor_geometry.json",
+    "reference_drawings": [
+      "Saved/Diagnostics/xb35_reference/figure3.png",
+      "Saved/Diagnostics/xb35_reference/spin_figure1.png"
+    ],
+    "runtime_checkpoint": "reports/xb35_runtime_checkpoint.json",
+    "recovery": "reports/xb35_recovery_authoring.json",
+    "rotor_geometry": "reports/xb35_prepared_rotor_geometry.json"
+  },
+  "r44": {
+    "reference": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44_poh_1_cf172d7bf5.pdf",
+    "candidate_motion_profile": "data/dynamics/candidate_rotorcraft_profiles/r44_powered_prior_v1.json",
+    "next_action": "Both R44 variants admitted with experimental powered free-flight priors; limitations retained in runtime checkpoint.",
+    "runtime_checkpoint": "reports/r44_runtime_checkpoint.json",
+    "runtime_verified": true
+  },
+  "ka50": {
+    "status": "runtime_verified",
+    "source_layers": {
+      "exterior": 0,
+      "rotors": 1,
+      "cabin": 2,
+      "instruments_exclude": 3,
+      "missiles_exclude": 4,
+      "rockets_exclude": 5
+    },
+    "texture_review": "Actually viewed texture.png: Kamov KA 50 : 2009 BARANGER Emmanuel. Matches source Read-Me author; independent archive grant still requires recipe selection.",
+    "geometry_finding": "Layer1 has segmented upper blades .003/.004/.005 and one composite blade4 spanning z0.905 to3.912. Inspect composite geometry and hub membership before dividing into two contra-rotating assemblies. Bounding-box width is not swept rotor diameter.",
+    "next_action": "Retain declared uncalibrated limits; standard mast with separated opposite rotors, blade-span repair and power-limited coaxial motion is integrated.",
+    "reference_leads": [
+      "https://cdn.arstechnica.net/wp-content/uploads/2017/05/vacrmanual.pdf",
+      "https://www.digitalcombatsimulator.com/upload/iblock/dfc/DCS%20BS2%20Flight%20Manual%20EN.pdf"
+    ],
+    "reference_status": "EUROCONTROL dimensions read; all four manufacturer brochure scans actually viewed. Original brochure only used as reference; not texture/art in runtime assets.",
+    "runtime_checkpoint": "reports/coaxial_jet_runtime_checkpoint.json",
+    "geometry_validation": "reports/ka50_rotor_geometry_validation.json",
+    "references": [
+      "https://contentzone.eurocontrol.int/aircraftperformance/details.aspx?ICAO=KA50",
+      "https://server.3rd-wing.net/public/Deus_Olympus/Bureau_319th/Brochureka-50.pdf"
+    ]
+  },
+  "pc7": {
+    "status": "runtime_verified",
+    "reference": "https://ntrs.nasa.gov/api/citations/19930094725/downloads/19930094725.pdf",
+    "author": "Giovanni Pegna",
+    "report": "NACA TM691, 1932 translation of designer paper",
+    "local_pdf": "Saved/Diagnostics/pc7_reference/naca_tm691.pdf",
+    "receipt": "Saved/Diagnostics/pc7_reference/download_receipt.json",
+    "reviewed_pages": [
+      23,
+      47
+    ],
+    "dimensions": {
+      "span_m": 6.75,
+      "length_m": 8.86,
+      "height_m": 2.452
+    },
+    "wing_area_m2": 8.45,
+    "total_area_m2": 9.88,
+    "reported_total_mass_kg": 1686,
+    "engine_power_metric_hp": 850,
+    "notes": [
+      "Actually viewed designer dimensioned figures36/37 and characteristics table. Span label rendered separately at higher resolution.",
+      "Source table contains inconsistent empty/useful/total weight arithmetic; do not silently treat all numbers as mutually consistent.",
+      "600 km/h is explicitly estimated maximum speed, not flight-test acceptance. Prototype water testing documented; inspect pages23-25 before assigning historical flight status.",
+      "Download has a 436-byte legacy wrapper before the PDF header. Original bytes and derived PDF both retained with hashes."
+    ],
+    "next_action": "Compare source hydrofoil/air-and-water-propeller configuration, paint credits and dimensions; prepare with other remaining fixed-wing candidates.",
+    "texture_review": "Actually viewed exterior texture credits Emmanuel BARANGER 2013. Independent CC-BY-3.0 archive grant selected; attribution retained.",
+    "historical_scope": "NACA TM691 printed page23 describes water-drive gear trouble, suspended trials and temporary abandonment. Airborne profile labeled hypothetical, with no demonstrated-flight claim.",
+    "geometry_limitation": "Span/length checked against designer drawing; height/hydrofoils unresolved: source ~2.626 m versus drawing2.452 m. No anisotropic fitting; airborne visual integration only.",
+    "runtime_checkpoint": "reports/pc7_s510_runtime_checkpoint.json"
+  },
+  "s510": {
+    "status": "runtime_verified",
+    "reference": "https://gallica.bnf.fr/ark:/12148/bpt6k6555152d/f26.image",
+    "reference_title": "L'Aerophile, January 1938, printed page 6",
+    "read_method": "Actual Gallica browser OCR page viewed after normal automatic security verification; public three-view image also visually inspected.",
+    "span_m": 8.84,
+    "length_m": 7.1,
+    "wing_area_m2": 22,
+    "total_mass_kg": 1650,
+    "power_metric_hp": 500,
+    "geometry_limitation": "Source span-normalized length about 7.443 m, +4.83%; inside unchanged 5% check, but discrepancy explicitly retained. No reference ground height established.",
+    "texture_review": "Actually viewed exterior texture credits Emmanuel BARANGER 2013, matching independent archive grant author; texture.png retained, other images omitted.",
+    "runtime_checkpoint": "reports/pc7_s510_runtime_checkpoint.json"
+  },
+  "he177": {
+    "status": "runtime_verified",
+    "texture_review": "Actually viewed texture.png credit Emmanuel BARANGER 2013; candidate to retain with named-author archive grant.",
+    "reference_leads": [
+      "https://www.rafmuseum.org.uk/research/archive-exhibitions/worth-a-thousand-words-air-diagrams/he-177/"
+    ],
+    "rejected_dimension_reference": "ManualsLib 426000 is original He177 A1 Part12A armament manual, not general dimensions. Browser confirms contents; do not use it as dimensional evidence. RAF museum image0014352.jpg actually inspected: only320x238, no readable independent dimensions.",
+    "propeller_configuration": "Four engines coupled into two propellers, one per nacelle. Source heliceD/bolD and heliceG/bolG are separate assemblies. Gear requires static cruise authoring.",
+    "additional_primary_lead": "https://www.aef.se/Flygvapnet/Tidskrifter/Flyg/Flyg_1945-12.pdf",
+    "additional_primary_lead_scope": "Downloaded11,061,039bytes, hashed and visually inspected p28. No download process remains.",
+    "reference": "https://www.aef.se/Flygvapnet/Tidskrifter/Flyg/Flyg_1945-12.pdf",
+    "reference_receipt": "Saved/Diagnostics/he177_reference/flyg_1945_12.receipt.json",
+    "reviewed_page": "Saved/Diagnostics/he177_reference/flyg-28.png",
+    "reference_scope": "Contemporary Flyg12/1945 p28 actually inspected: A-series photos/silhouette; A5 table31.44m span21.95m length99.96m2 area. Printed3.51m height conflicts with other records and remains unaccepted. Prepared model labeled A-series approximation, without exact variant or height claim.",
+    "configuration": "Four main gear bays13..16 and tail-wheel bay12 capped. Four main wheels/tail wheel and gear doors removed. Cooling doors porteair2D/G and radiator/exhaust/control-surface openings retained.",
+    "preparation": "reports/he177_preparation_batch.json",
+    "runtime_checkpoint": "reports/he177_runtime_checkpoint.json",
+    "next_action": "Completed static gear-up A-series approximation; retain documented height and variant limitations."
+  },
+  "mb5": {
+    "status": "runtime_verified",
+    "reference_leads": [
+      "Flight 29 November1945: The Martin-Baker M-B V",
+      "Flight 18 December1947: M-B V in the Air"
+    ],
+    "note": "Contemporary scans still needed; old Flightglobal link unavailable. Keep height conflict unresolved, do not fit arbitrary pitch. Paired source helice1/bol1 and helice2/bol2 are counterrotating assemblies.",
+    "reference": "https://modellvanner.se/old/1947/flyg_1947-2.pdf",
+    "local_pdf": "Saved/Diagnostics/historical_batch_references/mb5_flyg.pdf",
+    "receipt": "Saved/Diagnostics/historical_batch_references/mb5_flyg_receipt.json",
+    "reviewed_page": "Saved/Diagnostics/historical_batch_references/mb5_page26.png",
+    "reference_title": "Flyg 2/1947 page26, Agatons spalt, Bjorn Karlstrom",
+    "dimensions": {
+      "span_m": 10.66,
+      "length_m": 11.45
+    },
+    "wing_area_m2": 24.3,
+    "reported_mass_kg": 5225,
+    "geometry_limitation": "No independent height supplied. No anisotropic scale or height acceptance claim.",
+    "configuration": "Two coaxial three-blade propeller assemblies, opposed visual RPM; main/tail gear removed, three bays capped, horizontal tail-slot cover retained.",
+    "preparation": "reports/mb5_preparation_batch.json",
+    "runtime_checkpoint": "reports/mb5_runtime_checkpoint.json"
+  },
+  "f19": {
+    "status": "runtime_verified",
+    "runtime_checkpoint": "reports/f19_runtime_checkpoint.json",
+    "geometry_repair": "reports/f19_geometry_repair.json",
+    "reference": "https://adl-luftfahrthistorik.de/dok/focke-wulf-f-19-ente-entenflugzeug.pdf",
+    "basis": "Archival study explicitly resolves erroneous early10m span. Actual14m main span,5.2m canard and2.45m propellers. Bounded unmeasured energy-compensated flight prior."
+  },
+  "mew_gull": {
+    "status": "held_for_geometry_and_variant_review",
+    "reference": "https://www.nma.gov.au/explore/collection/highlights/percival-gull-plane",
+    "drawing": "https://www.nma.gov.au/__data/assets/image/0004/555583/MA23162856-technical-drawing-1200h.jpg",
+    "finding": "Museum drawing explicitly labeled Captain Edgar Percival Mew Gull E3H, registration G-AFAA, actually inspected in browser. 883x1200 available image has small dimension text; not sufficient for confident numeric transcription. Source length about5.5545m, span7.3085m. Shuttleworth G-AEXF reference length6.1722m concerns a different modified aircraft. Native883x1200 browser view inspected again: full side and top profiles clearly differ in aspect ratio from the source18ft3in-length/24ft-span combination; dimension-panel digits remain too soft for exact transcription. Do not repeat the same small image lookup.",
+    "next_action": "Use original E3H dimensional reference or reconstruct only with supported geometry. Do not replace variant solely to fit generic dimensions."
+  },
+  "carreidas160": {
+    "status": "excluded_from_runtime_and_distribution",
+    "reference": "https://www.tintin.com/en/albums/flight-714-to-sydney",
+    "finding": "Publisher confirms Carreidas160 was created for Tintin. Source Read-Me additionally credits Moulinsart SA consent to use/disseminate the device, without the consent instrument or scope. Independent CC0 notice is present but does not establish scope of this separately referenced permission.",
+    "next_action": "Original downloads retained. Reconsider only for a separately requested fictional-content pack with the missing permission terms reviewed.",
+    "disposition": "data/assets/aircraft_dispositions.json",
+    "checkpoint": "reports/aircraft_disposition_checkpoint.json"
+  },
+  "da20": {
+    "status": "runtime_verified",
+    "reference": "https://www.manualslib.com/manual/4266791/Diamond-Da20-Katana.html?page=15#manual",
+    "drawing_reference": "https://www.manualslib.com/manual/4266791/Diamond-Da20-Katana.html?page=14#manual",
+    "reference_title": "Diamond DA202 Rev18 Jan18 2012, original flight manual pages1-3/1-4",
+    "review": "Manufacturer T-tail layout and dimensions actually inspected in browser. Table2.11m height versus drawing2.10m acknowledged; use2.11m. Model tail lowered0.14190794m locally, without moving gear, wings, engine, cockpit or any X/Y coordinates. Fin profile remains approximate.",
+    "texture_review": "Exterior source image actually viewed; RESKIN BY ARRAIAL alongside BARANGER2009. All source images omitted; original white/blue finish.",
+    "geometry_repair": "reports/da20_me262_geometry_repair.json",
+    "preparation": "reports/da20_me262_preparation_batch.json",
+    "runtime_checkpoint": "reports/da20_me262_runtime_checkpoint.json"
+  },
+  "me262": {
+    "status": "runtime_verified",
+    "reference": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/messerschmitt-me-262a-schwalbe/",
+    "drawing_reference": "https://www.csobeech.com/files/ME-262_DesignAnalysis.pdf",
+    "local_reference": "Saved/Diagnostics/me262_reference/design_analysis.pdf",
+    "receipt": "Saved/Diagnostics/me262_reference/receipt.json",
+    "reviewed_figure": "Saved/Diagnostics/me262_reference/design-02.png",
+    "review": "Contemporary Aviation Oct/Nov1945 engineering analysis text and three-view inspected. Source fuselage direction is X; original12.4814m length10.5467m span inconsistent with independent10.5918/12.4968m. Explicit axis correction with recorded factors; local sections and stations remain approximate. Ground contact pose checked before gear-up, five bays capped.",
+    "texture_review": "Source texture actually viewed; ME262-2008 LH-Clic. All source images omitted; original finishes.",
+    "geometry_repair": "reports/da20_me262_geometry_repair.json",
+    "preparation": "reports/da20_me262_preparation_batch.json",
+    "runtime_checkpoint": "reports/da20_me262_runtime_checkpoint.json"
+  },
+  "antoinette": {
+    "status": "reference_and_configuration_pending",
+    "primary_source_lead": "https://flyingmachines.ru/Site2/Arts/Art4667.htm",
+    "focused_page": "https://flyingmachines.ru/Site2/Crafts/Craft28339.htm",
+    "finding": "Flight1909 reprints describe IV and VII separately and provide period photographs. October23/30 detailed Antoinette article applies to later type; do not automatically use it to label IV. Dimensional paragraph12.8m/12m on focused page belongs to modern Opdyke book, not primary Flight text.",
+    "next_action": "Inspect original period drawings/photographs and resolve source configuration. Do not reuse museum rebuilt aircraft or modern book numbers as manufacturer evidence."
+  },
+  "he177_manual_access_followup": {
+    "status": "reference_not_retrieved",
+    "original_manual": "https://www.deutscheluftwaffe.com/archiv/Dokumente/ABC/h/Heinkel/He%20177/Kurzbeschreibung%20He%20177%20A-3/Kurzbeschreibung%20He%20177%20A-3.pdf",
+    "original_access": "Certificate validation fails in normal urllib and browser. Did not bypass.",
+    "alternate": "https://ww2aircraft.net/forum/attachments/heinkelhe-177-a-3-kurzbeschreibung-1941-pdf.523185/",
+    "alternate_access": "Public forum page lists5.4MB original1941manual. Direct request403; browser click showed no viewer, downloadMedia stalled and returned stale tab. No manual contents validated; do not repeat long browser download."
+  },
+  "vg33_bay_review": {
+    "inventory": "reports/he177_vg33_bays.json",
+    "main_gear_groups": [
+      13,
+      14
+    ],
+    "exclude_from_bay_closure": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "basis": "Main gear bays align with source wheel/door stations. Other groups are spinner gun aperture, control-surface gaps, radiator/cooling and gun openings.",
+    "status": "inventory_only_not_authored_or_admitted"
+  }
+}

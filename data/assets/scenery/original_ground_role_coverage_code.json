@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "grant": "Source/TruthTracks/GROUND_ROLE_COVERAGE_LICENSE",
+  "scope": "Original helper implementation and exact listed shared additions only; no unrelated source/data/engine relicensing.",
+  "source_files": [
+    {
+      "file": "tools/ground_albedo.py",
+      "base_sha256": "519a5a92dbbb30c75a81c303271f90611ec1e9efc225df8f5df6fe5a3cb6764e",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/tools/ground_albedo.py",
+      "sha256": "e6e93fd7dc07e8539d9951f20592b076c142cfdda2e0c96042cee617bb97d005"
+    },
+    {
+      "file": "tools/prepare_ground_albedo.py",
+      "base_sha256": "736ac6b7eedfdd3aa745968a0488ae79caa80ddb39d18a5ce0b979843045cc9e",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/tools/prepare_ground_albedo.py",
+      "sha256": "9e84033ad9a9ac484354d629baae80cf99a264e4887a3ab2edc044128d9c55d5"
+    },
+    {
+      "file": "Source/TruthTracks/TruthTerrain.cpp",
+      "base_sha256": "60c561abe441e3a49ebcb7bb569767ec6b5e30219f3bdd75cb69ad45e93c1b1e",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/Source/TruthTracks/TruthTerrain.cpp",
+      "sha256": "f11111da9ced9182ac2b2752d2b33c052fc3d216ca850a1e6c91ef2859ce0ee8"
+    },
+    {
+      "file": "Source/TruthTracks/TruthSurroundings.cpp",
+      "base_sha256": "f20bcae62babb565833696c46bab1540983cd415f5da94855ac163a0717c0373",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/Source/TruthTracks/TruthSurroundings.cpp",
+      "sha256": "1f9bdacc386b2ea27d55eb163f2b968bdb5472ca04064c84e305d78a09c77586"
+    },
+    {
+      "file": "Source/TruthTracks/TruthPedestrianSurfaces.cpp",
+      "base_sha256": "7fd2b5f979b772db83251bbed0a7ba2ce25ad6fbfb3b7ae6d9b2c52d8037acee",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/Source/TruthTracks/TruthPedestrianSurfaces.cpp",
+      "sha256": "55e14c62a365bc4c7316bd27612f0ea1b0cc29958323270682788ce351bb1da9"
+    },
+    {
+      "file": "tools/pedestrian_surface_replay.py",
+      "base_sha256": "8841d696264f8ce541daef1303258a3b7de42a9da48e30e1f106adaf686d17cb",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/tools/pedestrian_surface_replay.py",
+      "sha256": "854865fccae28c935d9b4358812333ffb2a0437ad6879e0871069c8abe910b88"
+    },
+    {
+      "file": "tools/prepare_pedestrian_optional.py",
+      "base_sha256": "25a132c3a7060543fa3c423d341207dfc21430fc7ffc33f63803c398bcdeff23",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/tools/prepare_pedestrian_optional.py",
+      "sha256": "4027db90835d4d6e92533be21126b70ed44217f2da9fe966de6baf7a29fa28e9"
+    },
+    {
+      "file": "Source/TruthTracks/TruthPedestrianPreparation.h",
+      "base_sha256": "3162c23dd2e0719d2b5612479ffbe2ff99a7f3703e6864145ecfc35e3952e702",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/Source/TruthTracks/TruthPedestrianPreparation.h",
+      "sha256": "616c01dd8cb718fa418b99438fa201703d79b99d67efb9216cddbcad49dab33d"
+    },
+    {
+      "file": "tools/pedestrian_ground_roles.py",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/tools/pedestrian_ground_roles.py",
+      "sha256": "a63cbe0e7ca6a5cc806bd2372df9639382cf6534151117eb517f8a958afa4359",
+      "base_sha256": null
+    },
+    {
+      "file": "tools/compose_pedestrian_ground_roles.py",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/tools/compose_pedestrian_ground_roles.py",
+      "sha256": "01233db676ad68dc1fe2ad789fa5561b419eda31b187e1571ed463683cf6230b",
+      "base_sha256": null
+    },
+    {
+      "file": "tools/pedestrian_ground_roles_replay.py",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/tools/pedestrian_ground_roles_replay.py",
+      "sha256": "f2b68ab989b2659c769d640fefbcd4dd7c7c7faba58eccab49d40dc39fbae292",
+      "base_sha256": null
+    },
+    {
+      "file": "Source/TruthTracks/TruthGroundRoleCoverage.h",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/Source/TruthTracks/TruthGroundRoleCoverage.h",
+      "sha256": "d6ca0f5a8e16109f82665f5c040bcf9b7cd83fc20629e6f9ed44a783e2025bc1",
+      "base_sha256": null
+    },
+    {
+      "file": "Source/TruthTracks/TruthGroundRoleCoverage.cpp",
+      "snapshot": "tmp/pedestrian_ground_roles_v1/snapshots/Source/TruthTracks/TruthGroundRoleCoverage.cpp",
+      "sha256": "b16d4c7792de8210f13139110747adedaa01b03add6f72d920056000bae9775c",
+      "base_sha256": null
+    }
+  ],
+  "integration_patch": {
+    "file": "tmp/pedestrian_ground_roles_v1/integration.patch",
+    "sha256": "de1c22e64d07b20ebad246a6ac445392a719703cb1681abc824ba0a82f7b4cc7",
+    "bytes": 18299
+  },
+  "acceptance": {
+    "staged_cpu_pair_passed": true,
+    "native_build_pending": true,
+    "native_bindings_and_visual_acceptance_pending": true
+  },
+  "third_party": "Existing masks/source imagery/OSM/textures retain their recorded independent terms; no new downloaded assets."
+}

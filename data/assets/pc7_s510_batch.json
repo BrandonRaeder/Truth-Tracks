@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_PC7",
+      "title": "Piaggio Pegna Pc 7",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 6.75,
+        "length": 8.86
+      },
+      "reference": "https://ntrs.nasa.gov/api/citations/19930094725/downloads/19930094725.pdf ; Designer Giovanni Pegna, NACA TM691: figures 36/37 span 6.750 m and length 8.860 m. Drawing height 2.452 m does not match the source fixed-hydrofoil envelope (~2.626 m); height and hydrofoil geometry remain provisional, with no anisotropic fitting. The report describes water trials suspended after transmission trouble; flight is hypothetical. 600 km/h is an estimate, not a demonstrated speed.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.974034070968628,
+            4.991888999938965e-07,
+            0.17275948822498322
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2100,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z; blade axial midpoint defines X. RPM/direction are uncoupled visual assumptions."
+        }
+      ],
+      "paint": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent": [
+        0.1,
+        0.12,
+        0.2
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "Emmanuel BARANGER 2013",
+      "rights_basis": "Exterior texture visibly credits Emmanuel BARANGER 2013, matching named author in Read-Me and independent archive grant. Other source images and detailed instrument layers are omitted; GPL notice retained as provenance.",
+      "configuration": "Hypothetical airborne PC7: fixed hydrofoils retained, air propeller turns; marine propeller and its spinner remain static/declutched. No takeoff, water contact, transition or historical flight claim.",
+      "prior": {
+        "mass": 1686,
+        "area": 8.45,
+        "power": 625174,
+        "speed": 105,
+        "envelope": [
+          80,
+          130
+        ]
+      },
+      "display_name": "Piaggio PC7 (hypothetical flight)"
+    },
+    {
+      "id": "BlendSwap_S510",
+      "title": "Bl\u00e9riot-SPAD S.510",
+      "layers": [
+        0,
+        1,
+        4
+      ],
+      "dimensions": {
+        "width": 8.84,
+        "length": 7.1
+      },
+      "reference": "https://gallica.bnf.fr/ark:/12148/bpt6k6555152d/f26.image ; L'Aerophile January 1938, printed page 6, personally read in the Gallica browser OCR: span 8.84 m, length 7.10 m, wing area 22 m2, total mass 1650 kg, 500 CV. Source length at that span is about 7.443 m (+4.83%), within the existing 5% limit but materially different from the contemporary table. Exact subtype/length and ground height remain provisional; later 7.46 m summaries are not substituted to force closer agreement.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.411972999572754,
+            0.0,
+            0.22474949061870575
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1800,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z; blade axial midpoint defines X. RPM/direction are uncoupled visual assumptions."
+        }
+      ],
+      "paint": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent": [
+        0.1,
+        0.12,
+        0.2
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "Emmanuel BARANGER 2013",
+      "rights_basis": "Exterior texture visibly credits Emmanuel BARANGER 2013, matching named author in Read-Me and independent archive grant. Other source images and detailed instrument layers are omitted; GPL notice retained as provenance.",
+      "configuration": "Fixed main landing gear and tail skid retained. Single propeller/spinner assembly. No gear retraction, detailed instruments or ground operations.",
+      "prior": {
+        "mass": 1650,
+        "area": 22,
+        "power": 367749,
+        "speed": 65,
+        "envelope": [
+          45,
+          85
+        ]
+      },
+      "display_name": "Bleriot-SPAD S.510 (experimental motion)"
+    }
+  ],
+  "held": []
+}

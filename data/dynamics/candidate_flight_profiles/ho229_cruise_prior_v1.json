@@ -1,0 +1,43 @@
+{
+  "id": "ho229_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 7.47839642820746,
+  "wing_span_m": 16.8,
+  "wing_area_m2": 50,
+  "mass_kg": 6000,
+  "inertia_kg_m2": [
+    33868.8,
+    10066.754364736695,
+    41738.776646499864
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.07048741456380002,
+  "nominal_speed_mps": 150,
+  "accepted_speed_range_mps": [
+    110,
+    195
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Horten Ho IX (Gotha Go 229)-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://airandspace.si.edu/collection-objects/horten-ho-229-v3/nasm_A19600324000 ; Museum V3 dimensions provide family span/length reference; source subtype and height not established. Museum V3 never flew; experimental motion is not a historically verified flight envelope.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior. Zero-lift drag coefficient is an explicit unmeasured airframe assumption, not a fitted historical polar.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 17652,
+  "density_lapse_exponent": 0.8,
+  "zero_lift_drag_coefficient": 0.015
+}

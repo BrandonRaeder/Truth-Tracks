@@ -1,0 +1,118 @@
+{
+  "models": [
+    {
+      "id": "BlendSwap_C130_Transport",
+      "title": "C-130 Transport",
+      "display_name": "C-130 Transport (experimental cruise)",
+      "reference": "https://www.153aw.ang.af.mil/Media/Fact-Sheets/Display/Article/453292/c-130b-hercules/ ; ANG nonstretched C130 family dimensions132ft7in span,97ft9in length, converted exactly to metres. Source has six-blade propellers; exact source serial/engine equipment is not identified and no stretched-model relabeling is made. Some USAF pages give inconsistent metric conversions; those are not selected. Exact source subtype and gear-up height remain unverified.",
+      "prior": {
+        "mass": 50000,
+        "area": 162.1,
+        "power": 13694000,
+        "speed": 130,
+        "envelope": [
+          100,
+          155
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [
+        {
+          "role": "Prop_1_L",
+          "objects": [
+            "Prop.1.L"
+          ],
+          "pivot": [
+            1.256173849105835,
+            -1.3829559087753296,
+            0.9054789543151855
+          ],
+          "axis_flu": [
+            -0.9999999999999961,
+            -5.173692668395518e-08,
+            7.078051424389423e-08
+          ],
+          "spin_rpm": 1020,
+          "pivot_basis": "Original propeller-object origin and localY shaft axis, transformed explicitly into FLU. Source blades/spinner stay together. RPM is an uncoupled visual prior."
+        },
+        {
+          "role": "Prop_1_R",
+          "objects": [
+            "Prop.1.R"
+          ],
+          "pivot": [
+            -1.2561700344085693,
+            -1.3829560279846191,
+            0.9054786562919617
+          ],
+          "axis_flu": [
+            -0.9999949905932013,
+            -0.003159397331739212,
+            0.000192346051025125
+          ],
+          "spin_rpm": 1020,
+          "pivot_basis": "Original propeller-object origin and localY shaft axis, transformed explicitly into FLU. Source blades/spinner stay together. RPM is an uncoupled visual prior."
+        },
+        {
+          "role": "Prop_2_L",
+          "objects": [
+            "Prop.2.L"
+          ],
+          "pivot": [
+            2.510453939437866,
+            -1.398802638053894,
+            0.9054794311523438
+          ],
+          "axis_flu": [
+            -0.9997711630663991,
+            -0.019506939122776467,
+            0.008780707654847432
+          ],
+          "spin_rpm": 1020,
+          "pivot_basis": "Original propeller-object origin and localY shaft axis, transformed explicitly into FLU. Source blades/spinner stay together. RPM is an uncoupled visual prior."
+        },
+        {
+          "role": "Prop_2_R",
+          "objects": [
+            "Prop.2.R"
+          ],
+          "pivot": [
+            -2.5104544162750244,
+            -1.3988025188446045,
+            0.9054758548736572
+          ],
+          "axis_flu": [
+            -0.999193802952378,
+            -0.02558904087964897,
+            0.030934529710728628
+          ],
+          "spin_rpm": 1020,
+          "pivot_basis": "Original propeller-object origin and localY shaft axis, transformed explicitly into FLU. Source blades/spinner stay together. RPM is an uncoupled visual prior."
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_A320_Indigo",
+      "title": "Indigo Flight Model A320",
+      "display_name": "Indigo Flight Model A320 (experimental cruise)",
+      "reference": "https://aircraft.airbus.com/sites/g/files/jlcbta126/files/2025-01/AC_A320_0624.pdf ; Airbus AC A320 June2024 PDFpp40-41 actually inspected: A320-200 wingtip-fence span34.10m,length37.57m. Exact engine/serial/subtype unverified. Source wheels are absent; no parked-height claim.",
+      "prior": {
+        "mass": 60000,
+        "area": 122.6,
+        "propulsion": "jet_thrust_prior",
+        "thrust": 240000,
+        "speed": 180,
+        "envelope": [
+          130,
+          230
+        ],
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": []
+    }
+  ],
+  "held": [],
+  "extra_review_manifests": [
+    "Saved/AssetReview/prepared/Pipeline_Surface_Channels/manifest.json"
+  ]
+}

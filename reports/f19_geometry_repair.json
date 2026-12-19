@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "id": "BlendSwap_F19a",
+  "source": {
+    "file": "Saved/AssetReview/blendswap/59be1cbc73ce46edc036/legacy_migration_562abc3d86bb12b45833/derived.blend",
+    "sha256": "15ef3f59b2bc7655e778965ebc615ebdcd6258de39086cf07ee156f3f7a9b6af"
+  },
+  "derived": {
+    "file": "Saved/AssetReview/recovered/BlendSwap_F19a/recovered.blend",
+    "sha256": "dad5ad9594a93160a1172c2dc311d7c722e1ab45a2558db410449a245501c924"
+  },
+  "original_dimensions_source": [
+    10.488567352294922,
+    9.977795600891113,
+    3.9420700073242188
+  ],
+  "repaired_dimensions_m": [
+    10.488567352294922,
+    14.0,
+    3.9420700073242188
+  ],
+  "main_span_scale": 1.4031155337306835,
+  "canard_span_scale": 1.4111372564852143,
+  "rotors": {
+    "Left": {
+      "pivot": [
+        0.3691415786743164,
+        -2.0374483141038207,
+        -0.43201106786727905
+      ],
+      "diameter_m": 2.45,
+      "original_radius_source": 0.8850484799314672,
+      "radial_scale": 1.3841049702665515
+    },
+    "Right": {
+      "pivot": [
+        0.3691415786743164,
+        2.0374499867478804,
+        -0.43201106786727905
+      ],
+      "diameter_m": 2.45,
+      "original_radius_source": 0.8850484691494553,
+      "radial_scale": 1.3841049871282678
+    }
+  },
+  "references": [
+    {
+      "file": "Saved/Diagnostics/f19_reference/adl_f19.pdf",
+      "sha256": "fb99a738825a1a76e889abfb93e1767e254d1c7a95426de35060743c7f4e9930"
+    },
+    {
+      "file": "Saved/Diagnostics/f19_reference/naca_ac132.pdf",
+      "sha256": "6558371205864c0cf6268c24227c7d44be091575f847ec7e53b09267b1f7199d"
+    }
+  ],
+  "changes": [
+    "Main span corrected to 14m and canard span to 5.2m; F19a D-1960 configuration.",
+    "Archival ADL study p17 explains the erroneous 10m early press figure, cites later DVL measurements; p15 gives 2.45m propellers.",
+    "Wing, body and connected gear supports widened; engines, hubs and wheels translated rigidly, with no circular-section distortion.",
+    "Propeller radial extent corrected to 1.225m around translated hubs, preserving axial blade thickness.",
+    "Longitudinal dimensions and body/wing vertical coordinates unchanged. No independently verified height claim."
+  ],
+  "limitations": [
+    "Local body widths, stations and rigging remain approximate; overall dimensions do not establish CAD fidelity.",
+    "Source radial engine detail preserved; no manufacturer engine dimensions independently checked.",
+    "Canard-specific aerodynamics, stall sequence and engine-out handling are not modeled."
+  ],
+  "source_files_modified": false,
+  "runtime_admitted": false
+}

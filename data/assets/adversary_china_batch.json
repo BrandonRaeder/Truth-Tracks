@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_Adversary_Chengdu_J_20",
+      "title": "J-20 family span-scaled proxy",
+      "display_name": "J-20 family span-scaled proxy (experimental cruise)",
+      "reference": "https://odin.t2com.army.mil/WEG/Asset/J-20_%28FAGIN_Chinese_Stealth_Air_Superiority_Fighter%29 : family reference span only. Selected public Army assessment span13.5m. Reference length20.4m differs from uniformly scaled source. No manufacturer/serial,radar signature or precise variant calibration.",
+      "prior": {
+        "mass": 30000.0,
+        "area": 78.0,
+        "thrust": 150000.0,
+        "speed": 230.0,
+        "envelope": [
+          180.0,
+          290.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Adversary_J10A",
+      "title": "J-10A-shaped family span-scaled proxy",
+      "display_name": "J-10A-shaped family span-scaled proxy (experimental cruise)",
+      "reference": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/9132D7F5-95A6-4723-A29E-B1D4B6F8E3CE-1456490341914/tc3_01x80.pdf : family reference span only. Selected TC3-01.80 recognition-guide span9.75m. ODIN lists11.30m and incompatible area; that conflicting table is not used. Source/variant/probe length remains unresolved.",
+      "prior": {
+        "mass": 13000.0,
+        "area": 33.1,
+        "thrust": 76000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Adversary_J10B",
+      "title": "J-10B-shaped family span-scaled proxy",
+      "display_name": "J-10B-shaped family span-scaled proxy (experimental cruise)",
+      "reference": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/9132D7F5-95A6-4723-A29E-B1D4B6F8E3CE-1456490341914/tc3_01x80.pdf : family reference span only. Uses J10-family TC3-01.80 span9.75m,not an exact B-subtype identification. Conflicting ODIN11.30m span/area not used; no thrust vectoring or source-probe length acceptance.",
+      "prior": {
+        "mass": 13000.0,
+        "area": 33.1,
+        "thrust": 76000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Adversary_shenyang_j8II",
+      "title": "Early nose-intake J-8 family span-scaled proxy",
+      "display_name": "Early nose-intake J-8 family span-scaled proxy (experimental cruise)",
+      "reference": "https://odin.t2com.army.mil/WEG/Asset/0d5368a7d3ed9c0d12a2f1a45eb4900c : family reference span only. Source name J8II is misleading: source has nose intake. Displayed as early nose-intake J8-family approximation. Later JZ8F reference span is only a family-scale anchor,not early variant manufacturer certification.",
+      "prior": {
+        "mass": 14000.0,
+        "area": 42.2,
+        "thrust": 84000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Adversary_shenyang_j8II_001",
+      "title": "Side-intake J-8 family span-scaled proxy",
+      "display_name": "Side-intake J-8 family span-scaled proxy (experimental cruise)",
+      "reference": "https://odin.t2com.army.mil/WEG/Asset/0d5368a7d3ed9c0d12a2f1a45eb4900c : family reference span only. Source has lateral intakes. Selected JZ8F public span anchors family scale; no exact F/reconnaissance/II subtype identity,probe length or sensor configuration acceptance.",
+      "prior": {
+        "mass": 14000.0,
+        "area": 42.2,
+        "thrust": 84000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    },
+    {
+      "id": "BlendSwap_Adversary_Xian_JH7",
+      "title": "JH-7 family span-scaled proxy",
+      "display_name": "JH-7 family span-scaled proxy (experimental cruise)",
+      "reference": "https://odin.t2com.army.mil/WEG/Asset/JH-7_%28Flounder%29_Chinese_Fighter%3A%3ABomber : family reference span only. Selected Army span12.80m. Reference total length21.00m differs from shorter source envelope; no longitudinal stretch or exact A/E subtype/probe definition acceptance.",
+      "prior": {
+        "mass": 23000.0,
+        "area": 52.3,
+        "thrust": 110000.0,
+        "speed": 220.0,
+        "envelope": [
+          170.0,
+          280.0
+        ],
+        "propulsion": "jet_thrust_prior",
+        "controller": "coordinated_energy_v4"
+      },
+      "rotors": [],
+      "motion_type": "fixed_wing"
+    }
+  ]
+}

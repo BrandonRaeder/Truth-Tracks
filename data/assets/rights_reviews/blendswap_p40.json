@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "asset": "Curtiss P-40 Warhawk",
+  "archive": {
+    "file": "Saved/AssetReview/blendswap/2cb09b66c5a7b37b3d03/source.zip",
+    "sha256": "2cb09b66c5a7b37b3d0313a38dee7c365e89e82bddb2f2a4d176166265e57899",
+    "bytes": 4191857
+  },
+  "source": {
+    "file": "Saved/AssetReview/blendswap/2cb09b66c5a7b37b3d03/extracted/Curtiss-P40/p40.blend",
+    "bytes": 6813552,
+    "archive_entry": "Curtiss-P40/p40.blend",
+    "sha256": "06002d0bb63eae1ee31bb3f0e3d9656f0e089fac56f379ed2d7fe599121bbf3b"
+  },
+  "selected_grant": "CC0-1.0",
+  "author": "Emmanuel BARANGER (Helijah)",
+  "source_url": "http://www.blendswap.com/blends/view/66709",
+  "evidence": [
+    {
+      "file": "Saved/AssetReview/blendswap/2cb09b66c5a7b37b3d03/extracted/BLENDSWAP_LICENSE.txt",
+      "sha256": "f8a374bdcd81a65beca646e468e980706ee5e825f91601d60668de16aff2736f"
+    },
+    {
+      "file": "Saved/AssetReview/blendswap/2cb09b66c5a7b37b3d03/extracted/Curtiss-P40/Read-Me.txt",
+      "sha256": "12c6676f16c06708b60533bac6c9121bfe1495f8b2d49f5d8227397c3e23adb3"
+    }
+  ],
+  "decision": "Select the separately supplied archive CC0-1.0 grant for the named author meshes. Retain GPL Read-Me as provenance; do not select its GPL grant.",
+  "basis": [
+    "Archive CC0-1.0 notice identifies Helijah; author Read-Me identifies Emmanuel BARANGER (helijah).",
+    "Detailed instruments, font meshes and publisher scripts excluded. Only explicitly reviewed source images retained; other images replaced by original scalar PBR materials.",
+    "Selected exterior texture visibly identifies BARANGER Emmanuel 2012, matching the named author and separate archive CC0 grant. All instrument and other source images omitted."
+  ],
+  "selected_objects": [
+    "aileronD",
+    "aileronG",
+    "ailes",
+    "ailetteD1",
+    "ailetteD2",
+    "ailetteG1",
+    "ailetteG2",
+    "axeA",
+    "axeDB",
+    "axeDH",
+    "axeGB",
+    "axeGH",
+    "ailes2",
+    "cables",
+    "bol",
+    "canopy",
+    "dessous",
+    "direction",
+    "echappes",
+    "fuselage",
+    "guns",
+    "helice",
+    "pito",
+    "porteAD",
+    "porteAG",
+    "porteD1",
+    "porteD2",
+    "porteG1",
+    "porteG2",
+    "profondeur",
+    "rear",
+    "roueA",
+    "roueD",
+    "roueG",
+    "supportguns",
+    "trous",
+    "vitres",
+    "vitrescanopy",
+    "voletD",
+    "voletG"
+  ],
+  "retained_texture_files": [
+    {
+      "file": "Saved/AssetReview/blendswap/2cb09b66c5a7b37b3d03/legacy_migration_06002d0bb63eae1ee31b/Textures/94bd89b6e275620ce9bf.png",
+      "sha256": "94bd89b6e275620ce9bf366228af8ab807e0f91dec9918e2dcac7a2e6689b742"
+    }
+  ],
+  "omitted_textures": [],
+  "third_party_rights_pending": false,
+  "source_redistribution_review_complete": true,
+  "scope": "Only named meshes and original finishes; no blanket clearance of source archive components or endorsement rights."
+}

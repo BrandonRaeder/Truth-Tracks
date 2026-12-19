@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_HP42",
+  "title": "Handley Page HP 42 (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/5d331bf768f77a386ce0/review.blend",
+    "sha256": "18f859da3b02e7b15ba1cfacebd22e6525905bbab76ea2b79ab1d5e3c0cb0a5d"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/5d331bf768f77a386ce0/source.blend",
+    "bytes": 67527452,
+    "sha256": "5d331bf768f77a386ce0af633905343c33bc9c01734be3530824e856798152e0",
+    "archive_entry": "Handley Page HP 42.blend"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/27635",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/blendswap_duplicate_filename_correspondence.json",
+        "sha256": "10057a74ac7daaaadb9968380d192f0c4dce50ccd6ce2196d3615befb1518692"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/remaining_propeller_geometry_inspection.json",
+        "sha256": "5861019f5869eca1d610c1ea25b0b05165e05933aeb36bc1176adb6d745abf91"
+      },
+      {
+        "file": "reports/heritage_propeller_primary_references.json",
+        "sha256": "6e35f751f52a6b46dc6fe496becd8f57530576217bbd8709a7edd0343cc674bf"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_hp42.json",
+        "sha256": "cbe1b046313c9c4a11d0278ef9ee9fa046fd9be5455831b818c08c0565b0dadd"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader declaration. Plain mesh only; original creator identity, exact variant and noncopyright rights unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 39.624
+    },
+    "dimension_reference_objects": [
+      "aileronD",
+      "aileronG",
+      "ailes2B",
+      "ailes2H",
+      "ailesB",
+      "ailesH",
+      "antennes",
+      "axeA",
+      "axeBD",
+      "axeBG",
+      "axeHD",
+      "axeHG",
+      "axes",
+      "bolDE",
+      "bolDI",
+      "bolGE",
+      "bolGI",
+      "derive",
+      "directionC",
+      "directionD",
+      "directionG",
+      "echappes",
+      "fuseaux",
+      "fuselage",
+      "heliceDE",
+      "heliceDI",
+      "heliceGE",
+      "heliceGI",
+      "lampeG",
+      "lampeR",
+      "petitederives",
+      "portearriere",
+      "porteavant",
+      "profondeurB",
+      "profondeurH",
+      "roueA",
+      "roueD",
+      "roueG",
+      "structure",
+      "supports",
+      "trous",
+      "vitrearriere",
+      "vitreavant",
+      "vitres"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.aerosociety.com/media/15289/raesa0352a-hp100frasermitchellhp60-d-00-00-000.pdf ; 130ft full main span is the sole dimensional anchor. Exact E/W configuration,length,height,engine rating,gearing and propeller dimensions remain unverified. This is the institution's original technical-history research,not a manufacturer operating handbook."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 39.624,
+    "basis": "Full selected main wing supplies lateral extrema. Aero area, CG, inertia and derivatives remain declared inspection assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes2B",
+        "ailes2H",
+        "ailesB",
+        "ailesH",
+        "antennes",
+        "axeA",
+        "axeBD",
+        "axeBG",
+        "axeHD",
+        "axeHG",
+        "axes",
+        "derive",
+        "directionC",
+        "directionD",
+        "directionG",
+        "echappes",
+        "fuseaux",
+        "fuselage",
+        "lampeG",
+        "lampeR",
+        "petitederives",
+        "portearriere",
+        "porteavant",
+        "profondeurB",
+        "profondeurH",
+        "roueA",
+        "roueD",
+        "roueG",
+        "structure",
+        "supports",
+        "trous",
+        "vitrearriere",
+        "vitreavant",
+        "vitres"
+      ]
+    },
+    {
+      "role": "RightOuter",
+      "motion": "rotor",
+      "objects": [
+        "heliceDE",
+        "bolDE"
+      ],
+      "pivot_source": [
+        -6.42236852645874,
+        3.8439957222580485,
+        -0.9480010403510474
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    },
+    {
+      "role": "RightInner",
+      "motion": "rotor",
+      "objects": [
+        "heliceDI",
+        "bolDI"
+      ],
+      "pivot_source": [
+        -6.42236852645874,
+        1.9029966911118965,
+        2.501998999750565
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    },
+    {
+      "role": "LeftOuter",
+      "motion": "rotor",
+      "objects": [
+        "heliceGE",
+        "bolGE"
+      ],
+      "pivot_source": [
+        -6.42236852645874,
+        -3.8440011407437193,
+        -0.9480000258892042
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    },
+    {
+      "role": "LeftInner",
+      "motion": "rotor",
+      "objects": [
+        "heliceGI",
+        "bolGI"
+      ],
+      "pivot_source": [
+        -6.42236852645874,
+        -1.9030033110341877,
+        2.5019990021842804
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived spinner local X and resolved circular sections; otherwise an explicit unmeasured radial bounds centre. Axial blade midplane. No RPM, handedness or mechanical calibration."
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.7,
+        0.73,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Reviewed level exterior with fixed source landing gear and explicit external propellers; small controls static.",
+  "changes": [
+    "Publisher bitmaps, scripts and detailed instrument/font meshes omitted. Original scalar finishes retained; uniform SI scaling and explicit sidedness/winding conversion.",
+    "Spinner frame and geometric cross sections define separate visual propeller assemblies. RPM and handedness are uncoupled unmeasured priors.",
+    "Tyre-contact pitch is a separate diagnostic ground datum; level flight geometry is preserved without stretching, welding or ground-pose deformation."
+  ],
+  "quality": {
+    "use_scope": "distant_view_fixed_gear_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "primary_dimensions": [
+      "width"
+    ],
+    "height_reference_pose_verified": false,
+    "fixed_gear_down": true,
+    "height_diagnostics": {
+      "level_flight_envelope_m": 8.11300807143747,
+      "published_height_m": null,
+      "manufacturer_pose_verified": false,
+      "accepted_as_manufacturer_height": false,
+      "tyre_contact_diagnostic": {
+        "passed": true,
+        "groups": [
+          [
+            "roueD",
+            "roueG"
+          ],
+          [
+            "roueA"
+          ]
+        ],
+        "angle_source_y_deg": 8.54921117590834,
+        "dimensions": [
+          28.161283924652714,
+          39.47390365600586,
+          8.249505313422093
+        ],
+        "tyre_contact_spread_source_units": 1.8625782751691133e-05,
+        "basis": "Actual face-referenced tyre meshes support a common horizontal plane after a proper rigid pitch rotation. Diagnostic ground datum only; no gear deflection, tyre loading or manufacturer ground attitude calibration."
+      },
+      "tyre_contact_height_m": 8.28087339391637
+    },
+    "limitations": "130ft full main span is the sole dimensional anchor. Exact E/W configuration,length,height,engine rating,gearing and propeller dimensions remain unverified. This is the institution's original technical-history research,not a manufacturer operating handbook."
+  }
+}

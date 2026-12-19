@@ -1,0 +1,42 @@
+{
+  "id": "adversary_su9_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_energy_v4",
+  "reference_length_m": 16.77761040169039,
+  "wing_span_m": 8.54,
+  "wing_area_m2": 34.0,
+  "mass_kg": 10000.0,
+  "inertia_kg_m2": [
+    14586.319999999998,
+    84446.46323727287,
+    94081.14407540922
+  ],
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.18549120220605478,
+  "nominal_speed_mps": 220.0,
+  "accepted_speed_range_mps": [
+    170.0,
+    270.0
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Su-9 interceptor family span-scaled proxy-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://parkpatriot.ru/o-parke/tekhnika-parka/samolet-su-9/ : family reference span only. Patriot Park1959 Su-9 interceptor reference lists span8.54m and length18.06m. The source resembles the later single-engine delta interceptor,not the1946 twin-engine Su-9. Simplified probe/body length remains unchecked.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres",
+    "supersonic flight",
+    "afterburner"
+  ],
+  "propulsion": "jet_thrust_prior",
+  "maximum_thrust_n": 60000.0,
+  "density_lapse_exponent": 0.8
+}

@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_DH91",
+  "title": "de Havilland DH 91 Albatross (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/91b92b5c44f6b663b707/review.blend",
+    "sha256": "518a1e46b059417fb274dd9250fe47a953433188c959930d801afdd06444a881"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/91b92b5c44f6b663b707/source.blend",
+    "bytes": 9175336,
+    "archive_entry": "de Havilland DH 91 Albatross.blend",
+    "sha256": "91b92b5c44f6b663b7073662a3d63d2cdd5a2c178d662ce99ff06a6dd65df1e2"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/13530",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/next_propeller_geometry_inspection.json",
+        "sha256": "3475b3e6a18f23cb2ce0f01f21b54125efb81685add0af347d2871f34055f5de"
+      },
+      {
+        "file": "reports/next_propeller_primary_references.json",
+        "sha256": "43cfe55482a6c8fb434070bba2a48db4d935bbe70a55090df664ecedc88e6ed3"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_dh91.json",
+        "sha256": "93e32543a60ac8b5f0668abdb1dcc047326102ae76983942b235ab8e1f2896d5"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader-declared CC BY4.0. Plain selected mesh only; publisher bitmaps/scripts,instruments and font meshes omitted. Upstream title/original creator identity unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 32.004,
+      "length": 21.7932
+    },
+    "dimension_reference_objects": [
+      "aileronD",
+      "aileronG",
+      "ailes",
+      "air",
+      "antenne",
+      "axeA",
+      "axeD1",
+      "axeD2",
+      "axeG1",
+      "axeG2",
+      "bolDE",
+      "bolDI",
+      "bolGE",
+      "bolGI",
+      "cables",
+      "derive",
+      "directionD",
+      "directionG",
+      "echappe",
+      "fuselage",
+      "heliceDE",
+      "heliceDI",
+      "heliceGE",
+      "heliceGI",
+      "moteurs",
+      "porteA",
+      "porteB",
+      "porteD1",
+      "porteD2",
+      "porteG1",
+      "porteG2",
+      "profondeurD",
+      "profondeurG",
+      "roueA",
+      "roueD",
+      "roueG",
+      "trous",
+      "vitres",
+      "voletD",
+      "voletG"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://aviadejavu.ru/Site/Crafts/Craft26442.htm ; Source whole-aircraft frame carries an8.5degree ground display pitch. Flight preparation must neutralize the full assembly,keep shaft/pivot transforms consistent,and omit boarding stairs. Height/CG/exact serial and engine-RPM calibration remain unaccepted."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 32.004,
+    "basis": "Retained reference subset contains the full selected main-wing lateral extrema. Span bound geometrically; aero area,CG/inertia and control derivatives remain scenario assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "air",
+        "antenne",
+        "axeA",
+        "axeD1",
+        "axeD2",
+        "axeG1",
+        "axeG2",
+        "cables",
+        "derive",
+        "directionD",
+        "directionG",
+        "echappe",
+        "fuselage",
+        "moteurs",
+        "porteA",
+        "porteB",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "trous",
+        "vitres",
+        "voletD",
+        "voletG"
+      ]
+    },
+    {
+      "role": "RightOuter",
+      "motion": "rotor",
+      "objects": [
+        "heliceDE",
+        "bolDE"
+      ],
+      "pivot_source": [
+        -5.5911377285743535,
+        6.179544843361561,
+        0.1914949305052328
+      ],
+      "axis_source": [
+        -0.9889622216766089,
+        -1.990766639701735e-08,
+        0.14816789158405932
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived source spinner localX frame and circular cross-sections where resolved; axial pivot at blade midplane. Fallback radial bounds centre is explicitly unmeasured."
+    },
+    {
+      "role": "RightInner",
+      "motion": "rotor",
+      "objects": [
+        "heliceDI",
+        "bolDI"
+      ],
+      "pivot_source": [
+        -6.006199929594046,
+        3.076453737177663,
+        -0.04121872512245608
+      ],
+      "axis_source": [
+        -0.9889622216766089,
+        -1.990766639701735e-08,
+        0.14816789158405932
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived source spinner localX frame and circular cross-sections where resolved; axial pivot at blade midplane. Fallback radial bounds centre is explicitly unmeasured."
+    },
+    {
+      "role": "LeftOuter",
+      "motion": "rotor",
+      "objects": [
+        "heliceGE",
+        "bolGE"
+      ],
+      "pivot_source": [
+        -5.591377627865391,
+        -6.179321994055278,
+        0.1915308793770216
+      ],
+      "axis_source": [
+        -0.9889622216766089,
+        -1.990766639701735e-08,
+        0.14816789158405932
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived source spinner localX frame and circular cross-sections where resolved; axial pivot at blade midplane. Fallback radial bounds centre is explicitly unmeasured."
+    },
+    {
+      "role": "LeftInner",
+      "motion": "rotor",
+      "objects": [
+        "heliceGI",
+        "bolGI"
+      ],
+      "pivot_source": [
+        -6.006199692610154,
+        -3.0762308701661043,
+        -0.04121872550935636
+      ],
+      "axis_source": [
+        -0.9889622216766089,
+        -1.990766639701735e-08,
+        0.14816789158405932
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived source spinner localX frame and circular cross-sections where resolved; axial pivot at blade midplane. Fallback radial bounds centre is explicitly unmeasured."
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.7,
+        0.73,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Plain fixed-gear-down exterior with separate explicit external propellers. Small anemometer/controls remain static. Boarding stairs omitted and whole-aircraft ground pitch neutralized for DH91.",
+  "changes": [
+    "Publisher bitmap/script graphs and detailed instrument/font meshes omitted; original scalar finishes retained. Uniform SI normalization and explicit render-sidedness/winding conversion.",
+    "External propellers use reviewed source spinner frames; constant signed RPM is an uncoupled visual assumption. No automatic name-based moving-part selection.",
+    "DH91 retains original geometry with a proper-rigid whole-aircraft pose correction and omitted boarding stairs; no mesh stretching or welding."
+  ],
+  "quality": {
+    "use_scope": "distant_view_fixed_gear_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "primary_dimensions": [
+      "width",
+      "length"
+    ],
+    "height_reference_pose_verified": false,
+    "fixed_gear_down": true
+  },
+  "source_poses": [
+    {
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "air",
+        "antenne",
+        "axeA",
+        "axeD1",
+        "axeD2",
+        "axeG1",
+        "axeG2",
+        "bolDE",
+        "bolDI",
+        "bolGE",
+        "bolGI",
+        "cables",
+        "derive",
+        "directionD",
+        "directionG",
+        "echappe",
+        "fuselage",
+        "heliceDE",
+        "heliceDI",
+        "heliceGE",
+        "heliceGI",
+        "moteurs",
+        "porteA",
+        "porteB",
+        "porteD1",
+        "porteD2",
+        "porteG1",
+        "porteG2",
+        "profondeurD",
+        "profondeurG",
+        "roueA",
+        "roueD",
+        "roueG",
+        "trous",
+        "vitres",
+        "voletD",
+        "voletG"
+      ],
+      "pivot_source": [
+        0,
+        0,
+        0
+      ],
+      "axis_source": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": -8.520768093446861,
+      "basis": "Archived fuselage and all four spinner frames share the same8.52degree whole-aircraft ground display pitch. Rigidly neutralize the complete retained flight assembly before metric normalization; boarding stairs omitted. This is source-frame normalization,not a manufacturer datum or gear animation."
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_Caribou",
+  "title": "de Havilland Canada DHC 4 Caribou (unmarked inspection approximation)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/legacy_original_finish/6f34686fdc720e65d1f7/review.blend",
+    "sha256": "7fbe76ba0a3669408421fb491097f9f2fe618fe671654e7502498bf729abb29e"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/6f34686fdc720e65d1f7/source.blend",
+    "bytes": 51814016,
+    "archive_entry": "de Havilland Canada DHC 4 Caribou.blend",
+    "sha256": "6f34686fdc720e65d1f78377cf72730d97b6a8cb675682db458de2ecee3f7a56"
+  },
+  "runtime_admission_allowed": true,
+  "rights": {
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://blendswap.com/blend/28281",
+    "author": "archived (supplied Blend Swap account; original creator identity unverified)",
+    "evidence": [
+      {
+        "file": "reports/blendswap_pending_metadata_bound.json",
+        "sha256": "a21c24b38569daaaa7e3ca96f227e2b5eef2351325d9ee5afa11165863676d94"
+      },
+      {
+        "file": "reports/versionless_legacy_source_notices.json",
+        "sha256": "f642546b3466d580ea38b584fc5ca88ad0967e2882fd71b4cd83bb2500b84986"
+      },
+      {
+        "file": "reports/versionless_legacy_geometry_validation.json",
+        "sha256": "febcddd539a9212f791d9ceb46c6c647807a6eab5d3ae36d9479dfef4e19a0ea"
+      },
+      {
+        "file": "reports/versionless_legacy_original_finishes.json",
+        "sha256": "c0cffa63f952f9bb2491adc445ff75f1e804180d221410c9a7930d96cbe003c6"
+      },
+      {
+        "file": "reports/next_propeller_geometry_inspection.json",
+        "sha256": "3475b3e6a18f23cb2ce0f01f21b54125efb81685add0af347d2871f34055f5de"
+      },
+      {
+        "file": "reports/next_propeller_primary_references.json",
+        "sha256": "43cfe55482a6c8fb434070bba2a48db4d935bbe70a55090df664ecedc88e6ed3"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_caribou.json",
+        "sha256": "759f283e74a9321039866585b0e6cbf2db7f1ff0bd6af8e7369f516cf9c4c471"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Current asset-level uploader-declared CC BY4.0. Plain selected mesh only; publisher bitmaps/scripts,instruments and font meshes omitted. Upstream title/original creator identity unverified."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 29.1338,
+      "length": 22.1234,
+      "height": 9.652
+    },
+    "dimension_reference_objects": [
+      "aileronD",
+      "aileronG",
+      "ailes",
+      "ailes2",
+      "air",
+      "ajoutailes",
+      "axeA",
+      "axeD",
+      "axeG",
+      "baieB",
+      "baieH",
+      "beaconC",
+      "bloc",
+      "bloc.001",
+      "bolD",
+      "bolG",
+      "cables",
+      "direction",
+      "echappes",
+      "fuselage",
+      "heliceD",
+      "heliceG",
+      "moteurs",
+      "porteA",
+      "porteAD",
+      "porteAG",
+      "porteDE",
+      "porteDI",
+      "porteGE",
+      "porteGI",
+      "profondeur",
+      "roueA",
+      "roueD",
+      "roueG",
+      "sousaileronD",
+      "sousaileronG",
+      "sousvoletD",
+      "sousvoletG",
+      "supportlampe",
+      "trous",
+      "vitres",
+      "voletD1",
+      "voletD2",
+      "voletG1",
+      "voletG2"
+    ],
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196056/de-havilland-c-7a-caribou/ ; C7A is the referenced DHC4 family; source exact serial unverified. Propeller diameter,RPM and blade handedness are not established by this reference."
+  },
+  "aerodynamic_reference": {
+    "wing_span_m": 29.1338,
+    "basis": "Retained reference subset contains the full selected main-wing lateral extrema. Span bound geometrically; aero area,CG/inertia and control derivatives remain scenario assumptions."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "aileronD",
+        "aileronG",
+        "ailes",
+        "ailes2",
+        "air",
+        "ajoutailes",
+        "axeA",
+        "axeD",
+        "axeG",
+        "baieB",
+        "baieH",
+        "beaconC",
+        "bloc",
+        "bloc.001",
+        "cables",
+        "direction",
+        "echappes",
+        "fuselage",
+        "moteurs",
+        "porteA",
+        "porteAD",
+        "porteAG",
+        "porteDE",
+        "porteDI",
+        "porteGE",
+        "porteGI",
+        "profondeur",
+        "roueA",
+        "roueD",
+        "roueG",
+        "sousaileronD",
+        "sousaileronG",
+        "sousvoletD",
+        "sousvoletG",
+        "supportlampe",
+        "trous",
+        "vitres",
+        "voletD1",
+        "voletD2",
+        "voletG1",
+        "voletG2"
+      ]
+    },
+    {
+      "role": "PropellerRight",
+      "motion": "rotor",
+      "objects": [
+        "heliceD",
+        "bolD"
+      ],
+      "pivot_source": [
+        -6.711000442504883,
+        3.449290102947727,
+        -2.1991734048600358
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived source spinner localX frame and circular cross-sections where resolved; axial pivot at blade midplane. Fallback radial bounds centre is explicitly unmeasured."
+    },
+    {
+      "role": "PropellerLeft",
+      "motion": "rotor",
+      "objects": [
+        "heliceG",
+        "bolG"
+      ],
+      "pivot_source": [
+        -6.711000442504883,
+        -3.4492898609791833,
+        -2.1991730728578553
+      ],
+      "axis_source": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "axis_flu": [
+        1,
+        0,
+        0
+      ],
+      "pivot_basis": "Archived source spinner localX frame and circular cross-sections where resolved; axial pivot at blade midplane. Fallback radial bounds centre is explicitly unmeasured."
+    }
+  ],
+  "materials": {
+    "TT_Review_be5859a59efc": {
+      "base_color": [
+        0.7,
+        0.73,
+        0.75
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_a00216355672": {
+      "base_color": [
+        0.065,
+        0.105,
+        0.13
+      ],
+      "metallic": 0.12,
+      "roughness": 0.09,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_09a238231d0b": {
+      "base_color": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "metallic": 0.12,
+      "roughness": 0.42,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Review_be06cd6c3aa9": {
+      "base_color": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    }
+  },
+  "configuration": "Plain fixed-gear-down exterior with separate explicit external propellers. Small anemometer/controls remain static. Boarding stairs omitted and whole-aircraft ground pitch neutralized for DH91.",
+  "changes": [
+    "Publisher bitmap/script graphs and detailed instrument/font meshes omitted; original scalar finishes retained. Uniform SI normalization and explicit render-sidedness/winding conversion.",
+    "External propellers use reviewed source spinner frames; constant signed RPM is an uncoupled visual assumption. No automatic name-based moving-part selection.",
+    "DH91 retains original geometry with a proper-rigid whole-aircraft pose correction and omitted boarding stairs; no mesh stretching or welding."
+  ],
+  "quality": {
+    "use_scope": "distant_view_fixed_gear_inspection",
+    "default_scene_allowed": false,
+    "exact_variant_verified": false,
+    "manufacturer_CAD_verified": false,
+    "primary_dimensions": [
+      "width",
+      "length",
+      "height"
+    ],
+    "height_reference_pose_verified": false,
+    "fixed_gear_down": true
+  }
+}

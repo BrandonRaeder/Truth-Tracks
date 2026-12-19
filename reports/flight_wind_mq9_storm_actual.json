@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "model": "BlendSwap_MQ9_Reaper",
+  "profile_id": "mq9_reaper_cruise_prior_v1",
+  "sample_hz": 120,
+  "samples": 1447,
+  "duration_s": 12.05,
+  "altitude_plan": {
+    "command_altitude_asl_m": 120.0,
+    "default_profile_altitude_asl_m": 300.0,
+    "override_altitude_asl_m": 120.0,
+    "aircraft_layer_offset_m": 0,
+    "profile_minimum_clearance_m": 300.0,
+    "minimum_actual_clearance_m": 100.0,
+    "clearance_baseline_local_m": 0.0,
+    "clearance_baseline_asl_m": 0.0,
+    "terrain_max_local_m": -3637.7145078192752,
+    "building_roof_max_local_m": -3637.7145078192752,
+    "coastal_mean_water_local_m": 0,
+    "scope": "Maximum scene-extract terrain/building roof and coastal mean-water level, when present; no bathymetry-as-air-surface, instantaneous wave crest, outside-extract or airspace guarantee",
+    "minimum_actual_altitude_asl_m": 119.35035365066528,
+    "minimum_actual_clearance_above_baseline_m": 119.35035365066528
+  },
+  "wind_environment": {
+    "kind": "truthtracks_flight_wind_v1",
+    "parameters": {
+      "u10_mps": 33,
+      "from_deg": 270,
+      "roughness_m": 0.0002,
+      "turbulence_rms_mps": 2,
+      "seed": 42,
+      "warmup_s": 20.0,
+      "max_crab_deg": 50.0,
+      "profile_top_m": 200.0,
+      "integral_scale_m": 100.0,
+      "shortest_wavelength_m": 20.0,
+      "longest_wavelength_m": 600.0
+    },
+    "mode_count": 64,
+    "mode_sha256": "b11c0bd02017fe421e1f41b7fae4a5b8cc43df3362a260d62cc5629426c57fe5",
+    "spectrum": "finite-band radial k^4/(1+(kL)^2)^(17/6), log-bin quadrature, transverse random polarizations",
+    "rms_definition": "Expected spatial/phase ensemble root-mean-square vector magnitude; not per-component RMS or a hard gust cap",
+    "clock": "Absolute UTC Unix seconds, including negative replay warmup relative time",
+    "coordinate_frame": "World local ENU metres; vertical coordinate ASL approximation; mean profile uses explicit scene-surface AGL",
+    "from_direction": "Meteorological FROM, clockwise degrees from true north; vectors point toward",
+    "advection": "Frozen modes advected at reference10m mean vector",
+    "limitations": [
+      "Neutral scenario mean only; no stability, directional shear or forecast calibration.",
+      "Log profile capped at200m AGL and held constant above; roughness sublayer not resolved.",
+      "Homogeneous frozen finite-band gusts; no terrain shelter, wakes, thermals, convection, icing or precipitation aerodynamics.",
+      "One freestream vector per aircraft; no spanwise gust gradients or rotorcraft wind support."
+    ],
+    "warmup_s": 20.0,
+    "utc_epoch_s": 1768514400.0,
+    "controller": "wind_triangle_ground_track_v1; bounded crab with existing finite-rate body-rate/altitude controller",
+    "mean_surface": "Actual scene-extract terrain sampled at each aircraft position; coastal mean-water baseline prevents bathymetry-as-air-surface. Outside-extract height clamped to terrain edge, not verified world terrain.",
+    "input_property": "atmosphere/wind-{north,east,down}-fps; custom total vector, built-in turbulence disabled",
+    "native_readback": "atmosphere/total-wind-{north,east,down}-fps",
+    "initialization": "Ground IC velocity=desired air vector+wind; runtime FGWinds and Auxiliary refreshed with suspended integration, no pose overwrite",
+    "audit": {
+      "maximum_air_ground_closure_error_mps": 5.684341886080802e-14,
+      "warmup_maximum_absolute_alpha_rad": 0.05172688471378594,
+      "warmup_maximum_absolute_roll_deg": 1.2932932167463018,
+      "warmup_minimum_altitude_asl_m": 119.34305971224904,
+      "maximum_absolute_commanded_crab_deg": 5.066283819887079,
+      "minimum_airspeed_mps": 98.42818279092366,
+      "maximum_airspeed_mps": 103.53429449522483,
+      "minimum_groundspeed_mps": 59.81318518623943,
+      "maximum_groundspeed_mps": 60.430251410607156
+    }
+  },
+  "maximum_abs_alpha_rad": 0.055288608799950976
+}

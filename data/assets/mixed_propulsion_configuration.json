@@ -1,0 +1,50 @@
+{
+  "prefix": "mixed_propulsion",
+  "inspection": "reports/mixed_propulsion_configured_inspection.json",
+  "references": "reports/mixed_propulsion_primary_references.json",
+  "models": [
+    {
+      "id": "B36",
+      "rpm": 900,
+      "paint": [
+        0.42,
+        0.46,
+        0.5
+      ],
+      "paint_metallic": 0.7,
+      "inspection_view": "rear",
+      "configuration": "Fixed source landing gear; six independent aligned three-blade pusher assemblies and four static internal jet fans. Piston cruise starts with auxiliary jets off; explicit auxiliary jet command available in physics adapter.",
+      "changes": [
+        "Six original blade groups translated onto their own spinner-circle shafts using corroborating threefold symmetry; source blade spans,chords,roots and topology retained.",
+        "Separate shaft-power and auxiliary jet-thrust priors; independently commanded jets have finite slew and force telemetry. Cruise capture uses jets off. No engine-governor/RPM coupling or asymmetric engine simulation."
+      ],
+      "prior": {
+        "mass": 120000,
+        "area": 443.3,
+        "power": 15000000,
+        "thrust": 92523.0095974184,
+        "speed": 103.0,
+        "envelope": [
+          88.0,
+          130.0
+        ],
+        "propulsion": "mixed_power_thrust_prior",
+        "initial_jet_throttle": 0.0,
+        "jet_throttle_slew_per_s": 0.25,
+        "maximum_climb_mps": 2.0,
+        "maximum_descent_mps": 2.0,
+        "zero_lift_drag_coefficient": 0.025
+      }
+    }
+  ],
+  "additional_evidence": [
+    "reports/b36_blade_inspection.json",
+    "reports/b36_propeller_centers.json",
+    "reports/b36_propeller_authoring.json"
+  ],
+  "limitations": [
+    "Unmeasured B36-family cruise/auxiliary-jet prior with fixed gear; no manufacturer handling,maximum-rating,engine failure,asymmetric thrust,takeoff/landing or ground-contact acceptance.",
+    "Six source diameters and900RPM visual prior remain uncalibrated; propeller RPM is not coupled to shaft power. Ground support diagnostic remains failed.",
+    "Original scalar metallic finish; detailed liveries,weathering,pilots,cockpit detail and finish-selection UI remain incomplete."
+  ]
+}

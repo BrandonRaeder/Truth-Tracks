@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_HSS1",
+  "title": "Sikorsky HSS1 / H34 / S58 (original finish)",
+  "asset_class": "aircraft",
+  "profile": "commercial_ccby",
+  "nanite": false,
+  "source": {
+    "file": "Saved/AssetReview/pioneer_hss_flight/HSS1/flight.blend",
+    "sha256": "578fccafd2c2dc97a8a32c9e90c8f92ce5b56263d1c4cd03756cf65dfd7892c8"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/downloads/c5bd297208b95792d721/extracted/Sikorsky-S58/s58.blend",
+    "archive_entry": "Sikorsky-S58/s58.blend",
+    "bytes": 7451212,
+    "sha256": "19b8d328d3cf4a52519aacdaea1c5a6122485aeacaea9722a09608d30f591593"
+  },
+  "rights": {
+    "license_id": "CC-BY-3.0",
+    "license_url": "http://creativecommons.org/licenses/by/3.0",
+    "source_url": "http://www.blendswap.com/blends/view/71465",
+    "author": "Emmanuel BARANGER (Helijah)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/downloads/c5bd297208b95792d721/extracted/Sikorsky-S58/Read-Me.txt",
+        "sha256": "1ed555173667178277842c2da6e3de2711e1c78bd87afe4dcd23f2681c9025f1"
+      },
+      {
+        "file": "Saved/AssetReview/downloads/c5bd297208b95792d721/extracted/71465 - Sikorsky HSS1%20/ H34%20/ S58 - License.html",
+        "sha256": "7056a53eb7b62cdd647fe7cb0cf7130433dcda97fea396a7753070973c3afc0e"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_hss1.json",
+        "sha256": "bb4ed59f3e7426ff2dac68d9232159f3d74db32d70f5b7d30b34c87b628479f8"
+      },
+      {
+        "file": "reports/hss1_geometry_authoring.json",
+        "sha256": "d7c15bea7d917aeee5dafa726f322bdc2c6d6b6287584867522051150e3867cc"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Exact independent archive grant selected for listed meshes; full known contributor omissions and original changes recorded."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 17.0688,
+      "height": 4.85
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://sikorskyarchives.com/home/sikorsky-product-history/helicopter-innovation-era/sikorsky-s-58/ ; Archive military-family full nose-to-tail length46ft9in=14.2494m,main diameter56ft=17.0688m. https://www.caa.co.uk/Documents/Download/3941/0971aecc-3c7d-48aa-b0b1-b4df9c61e887/944 ; EASA2020S58 type data PDFpp4/5:four/four blades,tail diameter2.90m,height4.85m,1275hp maximum continuous,rotor170..258RPM. EASA fuselage length11.89m uses a different unresolved envelope and is not selected for the source full tail-fin envelope. https://rosap.ntl.bts.gov/view/dot/81739/dot_81739_DS1.pdf ; FAA1959 PDFp82:H34 desirable rotor195..220RPM. Source exact military subtype remains unidentified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "ajout",
+        "antenne",
+        "antennes",
+        "cables",
+        "echappement",
+        "fuselage",
+        "grille",
+        "hstab",
+        "lampe",
+        "lamperouge",
+        "lampetail",
+        "lampeverte",
+        "marchepieds",
+        "nez",
+        "poigneA",
+        "poigneD",
+        "poigneG",
+        "porte",
+        "rotor",
+        "roueA",
+        "roueD",
+        "roueG",
+        "supportlampe",
+        "tail",
+        "tourgrille",
+        "trous",
+        "tubeA",
+        "tubeA1",
+        "tubeA2",
+        "tubeD1",
+        "tubeD2",
+        "tubeD3",
+        "tubeG1",
+        "tubeG2",
+        "tubeG3",
+        "vitreD",
+        "vitreG",
+        "vitreporte",
+        "vitres",
+        "windowD",
+        "windowG"
+      ]
+    },
+    {
+      "role": "MainRotor",
+      "motion": "rotor",
+      "objects": [
+        "blade1",
+        "blade1.001",
+        "blade1.002",
+        "blade1.003",
+        "blade2",
+        "blade2.001",
+        "blade2.002",
+        "blade2.003",
+        "blade3",
+        "blade3.001",
+        "blade3.002",
+        "blade3.003",
+        "blade4",
+        "blade4.001",
+        "blade4.002",
+        "blade4.003",
+        "rotorup",
+        "axe1",
+        "axe2",
+        "axe3",
+        "axe4"
+      ],
+      "pivot_source": [
+        -1.367,
+        0.0,
+        2.93
+      ],
+      "axis_flu": [
+        0,
+        0,
+        1
+      ],
+      "pivot_basis": "Source main shaft centre. Four blades, each retaining four source sections. 220RPM is within FAA1959 desirable195..220RPM range. Explicit 2deg static coning replaces source rest droop; not dynamic blade flapping."
+    },
+    {
+      "role": "TailRotor",
+      "motion": "rotor",
+      "objects": [
+        "blade",
+        "blade.001",
+        "blade.002",
+        "blade.003",
+        "rotortail",
+        "axe",
+        "axe.001",
+        "axe.002",
+        "axe.003"
+      ],
+      "pivot_source": [
+        8.984,
+        -0.427,
+        2.046
+      ],
+      "axis_flu": [
+        0,
+        -1,
+        0
+      ],
+      "pivot_basis": "Reviewed four-blade tail rotor radial centre; diameter2.90m from EASA S58 data. Tail speed1100RPM is an uncoupled 5:1 visual scenario assumption; no retrieved gearing calibration."
+    }
+  ],
+  "materials": {
+    "TT_Paint": {
+      "base_color": [
+        0.12,
+        0.18,
+        0.145
+      ],
+      "metallic": 0.12,
+      "roughness": 0.47,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Metal": {
+      "base_color": [
+        0.07,
+        0.075,
+        0.08
+      ],
+      "metallic": 0.65,
+      "roughness": 0.35,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Red": {
+      "base_color": [
+        0.5,
+        0.008,
+        0.004
+      ],
+      "metallic": 0.0,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Green": {
+      "base_color": [
+        0.005,
+        0.35,
+        0.04
+      ],
+      "metallic": 0.0,
+      "roughness": 0.45,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Rubber": {
+      "base_color": [
+        0.023,
+        0.023,
+        0.023
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "opacity": 1.0,
+      "alpha_mode": "opaque"
+    },
+    "TT_Glass": {
+      "base_color": [
+        0.08,
+        0.14,
+        0.18
+      ],
+      "metallic": 0.0,
+      "roughness": 0.07,
+      "opacity": 0.22,
+      "alpha_mode": "blend"
+    }
+  },
+  "configuration": "Four-section/four-blade main rotor with static2deg powered coning, four-blade tail rotor and fixed gear; no unreviewed contributor cabin or paint.",
+  "changes": [
+    {
+      "body_reference_length_m": 14.2494,
+      "body_reference_scale": 0.9786893494938438,
+      "main_radial_factor": 1.0251758189151234,
+      "tail_radial_factor": 0.764910643245496,
+      "main_source_rest_curve_z_of_r": [
+        -0.008803377143017477,
+        0.013390402644110311,
+        2.9287639816714734
+      ],
+      "main_start_phase_rad": 2.3953410311502,
+      "main_coning_deg": 2.0,
+      "main_rotor_diameter_m": 17.068800119788577,
+      "tail_rotor_diameter_m": 2.899999865882809,
+      "authored_dimensions_m": [
+        20.114431429940026,
+        17.068799186437452,
+        4.823196575560033
+      ],
+      "basis": "Explicit rotor radial corrections after body-length reference scaling, plus powered static coning. No global source airframe stretch; final preparation is uniform SI normalization. Source local shapes remain approximate.",
+      "omissions": [
+        "Separately credited Detlef Faber interior layers1/4, Gary Brown source livery and all source images, zero-vertex propblur helper, instruments layer10 and publisher scripts."
+      ]
+    },
+    "Original scalar PBR finishes replace every source image; no placeholder or third-party livery retained. Final uniform SI normalization."
+  ]
+}

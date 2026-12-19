@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_C460",
+      "title": "Caudron C460 \"Rafale\"",
+      "layers": [
+        0
+      ],
+      "dimensions": {
+        "width": 6.75,
+        "length": 7.125
+      },
+      "reference": "https://ntrs.nasa.gov/api/citations/19930094652/downloads/19930094652.pdf ; NACA TM765, figure8 legend, reports span and length for C450/C460. Source is C460 retractable-gear geometry. Report height 1.80 m differs from level-fuselage source gear-down envelope; ground-pose height remains unresolved.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.3394429683685303,
+            5.505979061126709e-06,
+            0.1561959981918335
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z; propeller blade axial midpoint defines X. RPM is an uncoupled visual prior."
+        }
+      ],
+      "paint": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent": [
+        0.1,
+        0.12,
+        0.2
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "BARANGER Emmanuel 2011",
+      "rights_basis": "Selected exterior texture visibly identifies BARANGER Emmanuel 2011, matching archive author and independent CC0 grant. All instrument and other images omitted.",
+      "configuration": "Original source pose for span/length validation before static airborne configuration; no landing or ground operations.",
+      "prior": {
+        "mass": 850,
+        "area": 6.9,
+        "power": 223710,
+        "speed": 95,
+        "envelope": [
+          65,
+          120
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_MS406",
+      "title": "Morane Saulnier MS 406",
+      "layers": [
+        0
+      ],
+      "dimensions": {
+        "width": 10.62,
+        "length": 8.17
+      },
+      "reference": "https://ampa.ch/wp-content/uploads/2007/04/HB-RCF.pdf ; AMPA reference describes actual Swiss-built D3801 HB-RCF. Span/length are family-scale references only; source MS406 subtype is not relabeled D3801. Ground-height and exact subtype differences remain unresolved.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -3.6764949560165405,
+            0.0,
+            0.36811600625514984
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 2200,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z; propeller blade axial midpoint defines X. RPM is an uncoupled visual prior."
+        }
+      ],
+      "paint": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent": [
+        0.1,
+        0.12,
+        0.2
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "BARANGER Emmanuel 2010",
+      "rights_basis": "Selected exterior texture visibly identifies BARANGER Emmanuel 2010, matching archive author and independent CC0 grant. All instrument and other images omitted.",
+      "configuration": "Original source pose for span/length validation before static airborne configuration; no landing or ground operations.",
+      "prior": {
+        "mass": 2400,
+        "area": 17.1,
+        "power": 640000,
+        "speed": 95,
+        "envelope": [
+          70,
+          120
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_CaravanAmphibious",
+      "title": "Cessna 208 Caravan (Amphibious version)",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10
+      ],
+      "dimensions": {
+        "width": 15.875,
+        "length": 12.6746
+      },
+      "reference": "https://cessna.txtav.com/-/media/cessna/files/product-cards/turboprop/grand_caravan_ex_product_card.pdf ; Long-fuselage Caravan family span/length only. Exact engine and float manufacturer not established; landplane height not applied to amphibious floats. Float layer10 explicitly included.",
+      "rotors": [
+        {
+          "role": "Propeller",
+          "objects": [
+            "helice",
+            "bol"
+          ],
+          "pivot": [
+            -5.908213376998901,
+            1.4901161193847656e-08,
+            0.4332106038928032
+          ],
+          "axis_flu": [
+            1,
+            0,
+            0
+          ],
+          "spin_rpm": 1900,
+          "pivot_basis": "Spinner radial bounds define shaft Y/Z; propeller blade axial midpoint defines X. RPM is an uncoupled visual prior."
+        }
+      ],
+      "paint": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent": [
+        0.1,
+        0.12,
+        0.2
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png.001"
+      ],
+      "retain_textured_objects": [
+        "helice",
+        "bol"
+      ],
+      "texture_credit": "BARANGER Emmanuel 2010",
+      "rights_basis": "Selected exterior texture visibly identifies BARANGER Emmanuel 2010, matching archive author and independent CC0 grant. All instrument and other images omitted.",
+      "configuration": "Original source pose for span/length validation before static airborne configuration; no landing or ground operations.",
+      "prior": {
+        "mass": 3600,
+        "area": 26,
+        "power": 503355,
+        "speed": 75,
+        "envelope": [
+          55,
+          95
+        ]
+      }
+    },
+    {
+      "id": "BlendSwap_Ho229",
+      "title": "Horten Ho IX (Gotha Go 229)",
+      "layers": [
+        0
+      ],
+      "dimensions": {
+        "width": 16.8,
+        "length": 7.47
+      },
+      "reference": "https://airandspace.si.edu/collection-objects/horten-ho-229-v3/nasm_A19600324000 ; Museum V3 dimensions provide family span/length reference; source subtype and height not established. Museum V3 never flew; experimental motion is not a historically verified flight envelope.",
+      "rotors": [],
+      "paint": [
+        0.65,
+        0.67,
+        0.7
+      ],
+      "accent": [
+        0.1,
+        0.12,
+        0.2
+      ],
+      "accent_objects": [],
+      "silver_objects": [],
+      "interior_materials": [],
+      "retained_images": [
+        "texture.png",
+        "texture.png.001"
+      ],
+      "retain_textured_objects": [],
+      "texture_credit": "BARANGER Emmanuel 2009",
+      "rights_basis": "Selected exterior texture visibly identifies BARANGER Emmanuel 2009, matching archive author and independent CC0 grant. All instrument and other images omitted.",
+      "configuration": "Original source pose for span/length validation before static airborne configuration; no landing or ground operations.",
+      "prior": {
+        "propulsion": "jet_thrust_prior",
+        "mass": 6000,
+        "area": 50,
+        "thrust": 17652,
+        "zero_lift_drag_coefficient": 0.015,
+        "speed": 150,
+        "envelope": [
+          110,
+          195
+        ]
+      }
+    }
+  ],
+  "held": []
+}

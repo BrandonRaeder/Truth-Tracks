@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "BlendSwap_AirCrane",
+      "title": "Erickson S 64 E AirCrane",
+      "display_name": "Erickson S 64 E AirCrane (original unbranded finish)",
+      "motion_type": "rotorcraft",
+      "prior": {
+        "mass": 12000,
+        "profile": "data/dynamics/candidate_rotorcraft_profiles/aircrane_powered_prior_v1.json"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "spin_rpm": 185
+        },
+        {
+          "role": "TailRotor",
+          "spin_rpm": 900
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Griffon",
+      "title": "Bell CH-146 Griffon",
+      "display_name": "Bell CH-146 Griffon (original unbranded finish)",
+      "motion_type": "rotorcraft",
+      "prior": {
+        "mass": 4300,
+        "profile": "data/dynamics/candidate_rotorcraft_profiles/griffon_powered_prior_v1.json"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "spin_rpm": 324
+        },
+        {
+          "role": "TailRotor",
+          "spin_rpm": -1660
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_CH37",
+      "title": "Sikorsky CH-37 Mojave",
+      "display_name": "Sikorsky CH-37 Mojave (original unbranded finish)",
+      "motion_type": "rotorcraft",
+      "prior": {
+        "mass": 12000,
+        "profile": "data/dynamics/candidate_rotorcraft_profiles/ch37_powered_prior_v1.json"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "spin_rpm": 193
+        },
+        {
+          "role": "TailRotor",
+          "spin_rpm": 900
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_Alouette",
+      "title": "SNCASE SE.3130 Alouette II",
+      "display_name": "SNCASE SE.3130 Alouette II (original unbranded finish)",
+      "motion_type": "rotorcraft",
+      "prior": {
+        "mass": 1250,
+        "profile": "data/dynamics/candidate_rotorcraft_profiles/alouette_powered_prior_v1.json"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "spin_rpm": -350
+        },
+        {
+          "role": "TailRotor",
+          "spin_rpm": 2000
+        }
+      ]
+    },
+    {
+      "id": "BlendSwap_AlouetteFloats",
+      "title": "SNCASE SE.3130 Alouette II Floats version",
+      "display_name": "SNCASE SE.3130 Alouette II Floats version (original unbranded finish)",
+      "motion_type": "rotorcraft",
+      "prior": {
+        "mass": 1350,
+        "profile": "data/dynamics/candidate_rotorcraft_profiles/alouettefloats_powered_prior_v1.json"
+      },
+      "rotors": [
+        {
+          "role": "MainRotor",
+          "spin_rpm": -350
+        },
+        {
+          "role": "TailRotor",
+          "spin_rpm": 2000
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Unmeasured powered priors; no takeoff/landing,water contact,autorotation,engine failure,ground effect,VRS or manufacturer handling acceptance.",
+    "Original unbranded scalar finishes; no livery/finish UI selection yet. Exact variant,height,tail RPM/direction and detailed blade physics remain unverified."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "yak18t_cruise_prior_v1",
+  "integration": "parametric_generic_v1",
+  "controller": "coordinated_body_rates_v3",
+  "reference_length_m": 8.407596914999067,
+  "wing_span_m": 11.16,
+  "wing_area_m2": 18.8,
+  "mass_kg": 1550,
+  "inertia_kg_m2": [
+    3860.9136000000003,
+    3286.977393657235,
+    6790.4964439743735
+  ],
+  "propulsion": "power_prior",
+  "power_w": 268452,
+  "propulsive_efficiency": 0.8,
+  "lift_alpha_per_rad": 5.2,
+  "induced_drag_k": 0.06006059086245585,
+  "nominal_speed_mps": 60,
+  "accepted_speed_range_mps": [
+    45,
+    78
+  ],
+  "minimum_clearance_m": 300.0,
+  "calibration": "Unmeasured Yakolev Yak 18T-shaped cruise prior. Mass, inertia, power, aero/control derivatives and speed envelope are scenario assumptions, not manufacturer calibration.",
+  "parameter_basis": "Uniform mesh scale from https://beardsell.com/flying/yak/Yak_18T_Pilot_Operating_Handbook.pdf ; Uniform span scale and independent length check. Source subtype not established; family-level label retained. Dimensions from pp11-12 of owner-compiled translated manuals, explicitly unapproved by Yakovlev; original-pose height checked before gear changes.. Geometry-derived inertia approximation; assumed efficiency .8. RPM is an uncoupled visual prior.",
+  "accepted_operations": [
+    "bounded cruise",
+    "coordinated turns",
+    "bounded climb/descent"
+  ],
+  "excluded_operations": [
+    "takeoff",
+    "landing",
+    "water contact",
+    "stall/spin",
+    "engine failure",
+    "combat manoeuvres"
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "id": "BlendSwap_R22",
+  "title": "Robinson R22 Helicopter with Cycles Materials (reviewed rotor dimensions)",
+  "asset_class": "aircraft",
+  "nanite": false,
+  "profile": "cc0_core",
+  "source": {
+    "file": "Saved/AssetReview/cycles_light_flight/R22/flight.blend",
+    "sha256": "87ed142dc58253fab02ebd2bcd6041309b6243695d9fbdbfd186c36f8d740b0c"
+  },
+  "original_source": {
+    "file": "Saved/AssetReview/blendswap/6610745d2b8c75b727bb/extracted/R22_Helicopter_Cycles_Materials.blend",
+    "archive_entry": "R22_Helicopter_Cycles_Materials.blend",
+    "sha256": "de339c7fde621522d76addc1b44f11a942d53ecdf328ed85e0dc3afb356dfab7",
+    "bytes": 5547780
+  },
+  "rights": {
+    "license_id": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "http://www.blendswap.com/blends/view/63699",
+    "author": "Chris Kuhn (KUHN0362, original model); lstewart.3d (mesh edits and Cycles materials)",
+    "evidence": [
+      {
+        "file": "Saved/AssetReview/blendswap/6610745d2b8c75b727bb/extracted/BLENDSWAP_LICENSE.txt",
+        "sha256": "f3e20db2be85e48236ec03da3f5fc1deecc682cbc80c2c7113e79f19753f7a0c"
+      },
+      {
+        "file": "data/assets/rights_reviews/blendswap_r22.json",
+        "sha256": "f7eb4fc3effee3a1f04da779cf3c45dffe65f528b15615b6b54670724b689320"
+      }
+    ],
+    "third_party_rights_pending": false,
+    "conflicting_terms": false,
+    "notice": "Exact archive grant, full known credits, explicit omissions and derived geometry corrections in the asset review."
+  },
+  "geometry": {
+    "forward_axis": "-X",
+    "up_axis": "+Z",
+    "scale_anchor": "width",
+    "target_dimensions_m": {
+      "width": 7.6708,
+      "length": 6.5796,
+      "height": 2.7178
+    },
+    "dimension_tolerance_fraction": 0.05,
+    "origin": "bounds_center",
+    "dimension_basis": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r22_poh_1_f2700c9508.pdf ; Robinson section1 p1-3 later-aircraft drawing and p1-4 rotor data. Span refers to main rotor diameter25ft2in in the authored transverse blade pose; length259in is forebody-to-tail, not maximum swept overall345in. Height107in. Exact source variant unverified."
+  },
+  "components": [
+    {
+      "role": "Body",
+      "motion": "static",
+      "objects": [
+        "Fuselage"
+      ]
+    },
+    {
+      "role": "MainRotor",
+      "motion": "rotor",
+      "objects": [
+        "Primary_Rotor"
+      ],
+      "pivot_source": [
+        -1.3174428939819336,
+        -2.6458001136779785,
+        1.5656893253326416
+      ],
+      "axis_flu": [
+        0,
+        0,
+        1
+      ],
+      "pivot_basis": "Robinson R22 manufacturer later-aircraft dimensions: forebody-to-tail259in,skid width76in,main radius151in,tail diameter42in. Original body width is explicitly compressed; main/tail rotor radial dimensions repaired about source shaft origins. Main blades start transverse for reproducible span validation."
+    },
+    {
+      "role": "TailRotor",
+      "motion": "rotor",
+      "objects": [
+        "Tail_Rotor"
+      ],
+      "pivot_source": [
+        1.543245792388916,
+        -2.8396711349487305,
+        1.068979263305664
+      ],
+      "axis_flu": [
+        0,
+        -1,
+        0
+      ],
+      "pivot_basis": "Robinson R22 manufacturer later-aircraft dimensions: forebody-to-tail259in,skid width76in,main radius151in,tail diameter42in. Original body width is explicitly compressed; main/tail rotor radial dimensions repaired about source shaft origins. Main blades start transverse for reproducible span validation."
+    }
+  ],
+  "materials": {
+    "AirDucts": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.15896086394786835,
+        0.03560132905840874,
+        0.012286488898098469
+      ]
+    },
+    "Antenna": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    "Beacon": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "emissive_color": [
+        0.23300881683826447,
+        0.004866689909249544,
+        0.004866689909249544
+      ],
+      "emissive_strength": 4.0,
+      "base_color": [
+        0.23300881683826447,
+        0.004866689909249544,
+        0.004866689909249544
+      ]
+    },
+    "BodyPaint": {
+      "metallic": 0.0,
+      "roughness": 0.25,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.0227359551936388,
+        0.14292672276496887,
+        0.3588312268257141
+      ]
+    },
+    "BootMaterial": {
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.010020685382187366,
+        0.010020685382187366,
+        0.010020685382187366
+      ]
+    },
+    "Chrome": {
+      "metallic": 1.0,
+      "roughness": 0.2,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.41092872619628906,
+        0.41092872619628906,
+        0.41092872619628906
+      ]
+    },
+    "CylinderHeads": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.278894305229187,
+        0.31854677200317383,
+        0.11697067320346832
+      ]
+    },
+    "Exhaust": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.04666510224342346,
+        0.048171836882829666,
+        0.0368894599378109
+      ]
+    },
+    "FanMaterial": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.044452086091041565,
+        0.044452086091041565,
+        0.044452086091041565
+      ]
+    },
+    "FirewallShellMaterial": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.13285861909389496,
+        0.12417756021022797,
+        0.1120063066482544
+      ]
+    },
+    "FrameMaterial": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.06480327993631363,
+        0.12477186322212219,
+        0.14995978772640228
+      ]
+    },
+    "IntakeRunnersMat": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.2195262312889099,
+        0.2345506101846695,
+        0.04091520234942436
+      ]
+    },
+    "InteriorObjects": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.006512104999274015,
+        0.012983039021492004,
+        0.009134070947766304
+      ]
+    },
+    "Landing Lights": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "emissive_color": [
+        1.0,
+        0.8870019912719727,
+        0.6206488013267517
+      ],
+      "emissive_strength": 100.0,
+      "base_color": [
+        1.0,
+        0.8870019912719727,
+        0.6206488013267517
+      ]
+    },
+    "LeftNavLightMaterial": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "emissive_color": [
+        0.31080493330955505,
+        0.008259742520749569,
+        0.012217216193675995
+      ],
+      "emissive_strength": 10.0,
+      "base_color": [
+        0.31080493330955505,
+        0.008259742520749569,
+        0.012217216193675995
+      ]
+    },
+    "LowerFirewallComponents": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.04679465666413307,
+        0.05496595799922943,
+        0.04429507255554199
+      ]
+    },
+    "MainBladeTops": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.7869966626167297,
+        0.800000011920929,
+        0.732538104057312
+      ]
+    },
+    "Material.002": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    "MatteBlack": {
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "specular": 0.0,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.0005149251082912087,
+        0.0005149251082912087,
+        0.0005149251082912087
+      ]
+    },
+    "OilCoolers": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.20189455151557922,
+        0.20189455151557922,
+        0.20189455151557922
+      ]
+    },
+    "RotorHead": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.21402832865715027,
+        0.21402832865715027,
+        0.21402832865715027
+      ]
+    },
+    "RtNavLight": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "emissive_color": [
+        0.029829271137714386,
+        0.3343154191970825,
+        0.2434544563293457
+      ],
+      "emissive_strength": 10.0,
+      "base_color": [
+        0.029829271137714386,
+        0.3343154191970825,
+        0.2434544563293457
+      ]
+    },
+    "SkidMaterial": {
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.013409228064119816,
+        0.013409228064119816,
+        0.013409228064119816
+      ]
+    },
+    "TailBlades": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.8392970561981201,
+        0.8688704967498779,
+        0.8322356939315796
+      ]
+    },
+    "TailHardwareMaterial": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.07971517741680145,
+        0.1002020537853241,
+        0.13285861909389496
+      ]
+    },
+    "TailStrakeMaterial": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.832165002822876,
+        0.854964017868042,
+        0.8093659281730652
+      ]
+    },
+    "VoltageRegulator": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.20189455151557922,
+        0.07208520174026489,
+        0.06436894834041595
+      ]
+    },
+    "WhiteBackground": {
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "specular": 0.5,
+      "opacity": 1.0,
+      "alpha_mode": "opaque",
+      "base_color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    "WindowsMaterial": {
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "specular": 0.5,
+      "opacity": 0.16,
+      "alpha_mode": "blend",
+      "base_color": [
+        0.5208395719528198,
+        0.592566192150116,
+        0.4948376417160034
+      ]
+    }
+  },
+  "configuration": "Two powered rotor assemblies and fixed skids; original main rotor radial span enlarged and body skid width corrected explicitly.",
+  "changes": [
+    {
+      "body_length_m": 6.5796,
+      "body_width_m": 1.9304,
+      "body_width_correction": 0.9492785423424863,
+      "source_to_m_scale": 1.609702776862495,
+      "rotors": [
+        {
+          "name": "Primary_Rotor",
+          "diameter_m": 7.6708008359025746,
+          "radial_factor": 1.118553373248602,
+          "phase_deg": 90.0
+        },
+        {
+          "name": "Tail_Rotor",
+          "diameter_m": 1.0668001616373222,
+          "radial_factor": 1.0016251897938382,
+          "phase_deg": 0.0
+        }
+      ],
+      "basis": "Robinson R22 manufacturer later-aircraft dimensions: forebody-to-tail259in,skid width76in,main radius151in,tail diameter42in. Original body width is explicitly compressed; main/tail rotor radial dimensions repaired about source shaft origins. Main blades start transverse for reproducible span validation.",
+      "limitations": "Rotating assemblies retain source hub hardware, without blade flapping, swashplate kinematics or cyclic-pitch animation. Height is checked with the existing five-percent gate; source variant remains unverified."
+    },
+    "Uniform final SI normalization after separately recorded geometry cleanup. Unmeasured appearance/flight response."
+  ]
+}
