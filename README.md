@@ -1,5 +1,7 @@
 # Truth Tracks
 
+Full file w/ assets available at: https://drive.google.com/file/d/16j9yqiz3JqPHyt_TCeIEGr3a-qkzVnsw/view?usp=sharing
+
 Truth Tracks is an Unreal Engine 5.8 world simulation that generates labelled training data for perception and tracking
 models, in **optical** (RGB video) and **SAR** (synthetic aperture radar). You give it a GPS point. It builds the place
 from open map, elevation, land-cover and imagery data (roads, buildings, vegetation, water, terrain), populates it with
