@@ -133,8 +133,12 @@ inline double idm(double speed,double desired,double gap,double leaderSpeed,doub
     double wanted=standstill+std::max(0.0,speed*headway+speed*(speed-leaderSpeed)/(2*std::sqrt(a*b)));
     return a*(1-std::pow(speed/std::max(.1,desired),4)-std::pow(wanted/std::max(.1,gap),2));
 }
-inline void step(const std::vector<Path>& paths,std::vector<Vehicle>& vehicles,double dt) {
-    auto before=vehicles;
+inline void step(const std::vector<Path>& paths,std::vector<Vehicle>& vehicles,double dt,std::vector<Vehicle>* beforeScratch=nullptr) {
+    // Optional caller-owned storage reuses its capacity across fixed steps. Alias protection keeps the public API safe.
+    std::vector<Vehicle> local;
+    auto* storage=beforeScratch&&beforeScratch!=&vehicles?beforeScratch:&local;
+    auto& before=*storage;
+    before.assign(vehicles.begin(),vehicles.end());
     for(size_t i=0;i<vehicles.size();++i) {
         auto& v=vehicles[i];const auto& old=before[i];const auto& path=paths[v.path];
         if(path.scheduled()) {   // prepared lane-level traffic replays its own interaction-resolved schedule

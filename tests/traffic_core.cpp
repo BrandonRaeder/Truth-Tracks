@@ -3,6 +3,13 @@
 #include <stdexcept>
 using namespace truthtraffic;
 void require(bool condition,const char* message) {if(!condition)throw std::runtime_error(message);}
+void requireSame(const Vehicle& a,const Vehicle& b) {
+    require(a.path==b.path&&a.distance==b.distance&&a.speed==b.speed&&a.acceleration==b.acceleration&&
+            a.preference==b.preference&&a.length==b.length&&a.time==b.time&&a.maximumSpeed==b.maximumSpeed&&
+            a.maximumAcceleration==b.maximumAcceleration&&a.comfortableBraking==b.comfortableBraking&&
+            a.timeHeadway==b.timeHeadway&&a.emergencyBraking==b.emergencyBraking&&a.maximumJerk==b.maximumJerk,
+            "Scratch and default traffic steps diverged");
+}
 int main() {
     try {
         Path straight=makePath({{0,0,0},{500,0,0}},20,1.8);
@@ -55,6 +62,22 @@ int main() {
             if(trip[0].time>.65)require(std::abs(trip[0].distance-5*(trip[0].time-.5))<1e-6&&std::abs(trip[0].speed-5)<1e-9,"Constant-speed schedule not reproduced");
         }
         require(std::abs(trip[0].distance-17.5)<1e-6,"Scheduled trip end state wrong");
+        std::vector<Vehicle> reference=vehicles,reused=vehicles,scratch;
+        scratch.reserve(reused.size());const auto* storage=scratch.data();
+        for(int i=0;i<1000;++i) {
+            step(paths,reference,1./120);step(paths,reused,1./120,&scratch);
+            require(scratch.data()==storage,"Traffic scratch buffer reallocated");
+            for(size_t j=0;j<reference.size();++j)requireSame(reference[j],reused[j]);
+        }
+        auto aliasReference=reused,alias=reused;
+        step(paths,aliasReference,1./120);step(paths,alias,1./120,&alias);
+        for(size_t j=0;j<alias.size();++j)requireSame(aliasReference[j],alias[j]);
+        std::vector<Vehicle> scheduledReference=trip,scheduledReuse=trip,scheduledScratch;
+        scheduledScratch.reserve(trip.size());
+        for(int i=0;i<100;++i) {
+            step(scheduled,scheduledReference,1./120);step(scheduled,scheduledReuse,1./120,&scheduledScratch);
+            for(size_t j=0;j<trip.size();++j)requireSame(scheduledReference[j],scheduledReuse[j]);
+        }
         std::cout<<"PASS traffic core: 200 s queue, 90-degree bend, end braking, speed limits; max integration error="<<maxError<<" m, max acceleration="<<maxAccel<<" m/s2, minimum gap="<<minGap<<" m\n";
         return 0;
     }catch(const std::exception& e){std::cerr<<"FAIL "<<e.what()<<"\n";return 1;}

@@ -255,6 +255,7 @@ bool ATruthSimulation::LoadScene(const FString& Path) {
     LoadedScenePath=Path;TrafficManifest.Reset();TrafficClip.targets.clear();
     FleetManifest.Reset();FleetClip=truthfleet::Clip();
     Routes.Empty(); TrafficPaths.clear(); TrafficLaneWidths.clear(); TrafficVehicles.clear(); Buildings.Empty(); TerrainData.Reset();
+    std::vector<truthtraffic::Vehicle>().swap(TrafficStepScratch);std::vector<truthtraffic::Vehicle>().swap(VisualTrafficScratch);std::vector<truthtraffic::Vehicle>().swap(VisualStepScratch);
     const TSharedPtr<FJsonObject>* TerrainObject=nullptr;
     if(Json->TryGetObjectField(TEXT("terrain"),TerrainObject)) TerrainData=TruthRenderTerrain(Json);
     SceneName = Json->GetStringField(TEXT("name"));
@@ -612,6 +613,7 @@ void ATruthSimulation::StartRun(bool bRecord) {
         for(int32 I=T.Parts.Num()-1;I>=0;--I) {SceneComponents.Remove(T.Parts[I]);T.Parts[I]->DestroyComponent();}
     }
     Targets.Empty(); TrafficVehicles.clear(); FRandomStream Rng(Seed); NoiseRandom.Initialize(Seed ^ 0x2468);
+    std::vector<truthtraffic::Vehicle>().swap(TrafficStepScratch);std::vector<truthtraffic::Vehicle>().swap(VisualTrafficScratch);std::vector<truthtraffic::Vehicle>().swap(VisualStepScratch);
     bool GroundTargetsCommitted=false;
     ON_SCOPE_EXIT {if(GroundVehicleCatalog&&!GroundTargetsCommitted){for(auto& Target:Targets){DestroyLaneTargetExtras(Target);for(auto* Part:Target.Parts){SceneComponents.Remove(Part);Part->DestroyComponent();}}Targets.Empty();TrafficVehicles.clear();}};
     if(GroundVehicleCatalog)for(int32 I=0;I<TargetCount;++I) {
@@ -865,7 +867,7 @@ void ATruthSimulation::StartRun(bool bRecord) {
 }
 void ATruthSimulation::SampleFrame() {
     const double T=Frame/30.0;
-    if(!bConnectedTraffic && Frame>0) for(int32 Substep=0;Substep<4;++Substep) {truthtraffic::step(TrafficPaths,TrafficVehicles,1.0/120.0);RecordDatasetState();}
+    if(!bConnectedTraffic && Frame>0) for(int32 Substep=0;Substep<4;++Substep) {truthtraffic::step(TrafficPaths,TrafficVehicles,1.0/120.0,&TrafficStepScratch);RecordDatasetState();}
     if(Frame==0)RecordDatasetState();
     if(!bRecording) {++Frame;return;}
     if(WaterLevelFile) {
@@ -932,10 +934,11 @@ void ATruthSimulation::UpdateVisualTargets(double TimeS) {
         return;
     }
     const double Ahead=FMath::Clamp(TimeS-(Frame-1)/30.0,0.0,1.0/30.0);
-    auto Visual=TrafficVehicles;
+    auto& Visual=VisualTrafficScratch;
+    Visual.assign(TrafficVehicles.begin(),TrafficVehicles.end());
     if(Ahead>0) {
         const int32 Steps=FMath::Max(1,FMath::CeilToInt(Ahead*120));
-        for(int32 I=0;I<Steps;++I) truthtraffic::step(TrafficPaths,Visual,Ahead/Steps);
+        for(int32 I=0;I<Steps;++I) truthtraffic::step(TrafficPaths,Visual,Ahead/Steps,&VisualStepScratch);
     }
     ApplyNativeVisuals(Visual);
 }
@@ -1279,8 +1282,8 @@ void ATruthSimulation::CameraPreset(int32 Mode) {
     else if(Mode==7 && !Targets.IsEmpty()) {
         const auto* Car=Targets[0].Mesh;FVector Origin=Car->GetComponentLocation(),Forward=Car->GetForwardVector();
         if(bVisualTest && !bConnectedTraffic) {
-            auto Future=TrafficVehicles;
-            for(int32 Step=0;Step<600;++Step) truthtraffic::step(TrafficPaths,Future,1./120.);
+            auto Future=TrafficVehicles;std::vector<truthtraffic::Vehicle> Before;
+            for(int32 Step=0;Step<600;++Step) truthtraffic::step(TrafficPaths,Future,1./120.,&Before);
             const auto Pose=TrafficPaths[Future[0].path].at(Future[0].distance);
             Origin=FVector(Pose.position.x*100,-Pose.position.y*100,Pose.position.z*100+4);
             Forward=FVector(Pose.tangent.x,-Pose.tangent.y,Pose.tangent.z).GetSafeNormal();
