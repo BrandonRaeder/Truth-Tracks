@@ -41,6 +41,14 @@ def fetch_bytes(url, max_bytes=32 * 1024**2):
     return payload, metadata
 
 
+def _file_sha256(path, chunk_bytes=1024**2):
+    digest = hashlib.sha256()
+    with Path(path).open('rb') as source:
+        for chunk in iter(lambda: source.read(chunk_bytes), b''):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
 class DownloadCache:
     def __init__(self, root, budget_bytes=2 * 1024**3):
         self.root = Path(root).resolve()
@@ -69,7 +77,7 @@ class DownloadCache:
         if not row:
             return None
         path = self._path(row[0])
-        if not path.is_file() or path.stat().st_size != row[1] or hashlib.sha256(path.read_bytes()).hexdigest() != row[0]:
+        if not path.is_file() or path.stat().st_size != row[1] or _file_sha256(path) != row[0]:
             self.db.execute('DELETE FROM artifacts WHERE url=?', (url,))
             if not self.db.execute('SELECT 1 FROM artifacts WHERE sha=?', (row[0],)).fetchone():
                 path.unlink(missing_ok=True)

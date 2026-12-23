@@ -1,10 +1,12 @@
+import hashlib
 import sys
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import patch,MagicMock
+from unittest.mock import call,mock_open,patch,MagicMock
 from urllib.error import HTTPError
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+import download_cache
 from download_cache import DownloadCache
 
 
@@ -53,6 +55,30 @@ class CacheTests(unittest.TestCase):
             path.write_bytes(b'xxxxx')
             self.assertIsNone(cache.get('a'))
             cache.close()
+
+
+    def test_streamed_hash_uses_bounded_chunks(self):
+        opener = mock_open()
+        handle = opener.return_value
+        handle.read.side_effect = [b'ab', b'c', b'']
+        with patch.object(Path, 'open', opener):
+            digest = download_cache._file_sha256('unused', chunk_bytes=2)
+        self.assertEqual(digest, hashlib.sha256(b'abc').hexdigest())
+        self.assertEqual(handle.read.call_args_list, [call(2), call(2), call(2)])
+
+    def test_get_does_not_read_whole_blob(self):
+        payload = bytes(range(256)) * 4097
+        with tempfile.TemporaryDirectory() as folder:
+            cache = DownloadCache(folder, len(payload) + 1)
+            try:
+                path, _ = cache.put('a', payload)
+                with patch('download_cache._file_sha256', wraps=download_cache._file_sha256) as streamed:
+                    with patch.object(Path, 'read_bytes', side_effect=AssertionError('whole-file read')):
+                        cached, _ = cache.get('a')
+                streamed.assert_called_once()
+                self.assertEqual(cached, path)
+            finally:
+                cache.close()
 
 
 if __name__ == '__main__':
