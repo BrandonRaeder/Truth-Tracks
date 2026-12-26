@@ -29,6 +29,7 @@ import argparse
 import csv
 import json
 import math
+import os
 import struct
 import zlib
 from collections import defaultdict
@@ -126,15 +127,31 @@ def precipitation_opacity(path, K, R, t, depth, H, W):
 
 
 # ---------------------------------------------------------------- EXR (scanline, uncompressed / ZIP)
+def _exr_cstring_end(data, pos):
+    end = data.find(b'\0', pos)
+    if end < 0:
+        raise ValueError('unterminated EXR header string')
+    return end
+
+
 def read_exr(path):
-    data = Path(path).read_bytes()
+    """Memory-map the container; only header fields and the current scanline chunk are copied."""
+    import mmap
+    with open(path, 'rb') as fh:
+        if os.fstat(fh.fileno()).st_size == 0:
+            raise AssertionError(f'not an EXR: {path}')
+        with mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ) as data:
+            return _read_exr_data(data, path)
+
+
+def _read_exr_data(data, path):
     assert data[:4] == b'\x76\x2f\x31\x01', f'not an EXR: {path}'
     pos = 8; attrs = {}
     while True:
-        end = data.index(b'\0', pos); name = data[pos:end].decode(); pos = end + 1
+        end = _exr_cstring_end(data, pos); name = data[pos:end].decode(); pos = end + 1
         if not name:
             break
-        end = data.index(b'\0', pos); kind = data[pos:end].decode(); pos = end + 1
+        end = _exr_cstring_end(data, pos); kind = data[pos:end].decode(); pos = end + 1
         size = struct.unpack_from('<i', data, pos)[0]; pos += 4
         attrs[name] = (kind, data[pos:pos + size]); pos += size
     channels = []; raw = attrs['channels'][1]; q = 0
