@@ -87,7 +87,7 @@ bool ATruthSimulation::FinishDatasetRecording(bool Complete,bool Failed) {
         const double LastExposureEnd=(Frames-1)/double(ImageFps)+ExposureS;
         const int64 Needed=FMath::CeilToInt64(FMath::Max(Frame/30.,LastExposureEnd)*ReplayHz)+1;
         auto Saved=TrafficVehicles;
-        while(DatasetStateCount<Needed){truthtraffic::step(TrafficPaths,TrafficVehicles,1./ReplayHz);RecordDatasetState();}
+        while(DatasetStateCount<Needed){truthtraffic::step(TrafficPaths,TrafficVehicles,1./ReplayHz,&TrafficStepScratch);RecordDatasetState();}
         TrafficVehicles=MoveTemp(Saved);
     }
     DatasetStateFile->Seek(16);*DatasetStateFile<<DatasetStateCount;DatasetStateFile->Flush();bDatasetWriteError|=DatasetStateFile->IsError();DatasetStateFile.Reset();

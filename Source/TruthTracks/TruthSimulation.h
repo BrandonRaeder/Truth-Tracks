@@ -557,6 +557,7 @@ private:
     std::vector<truthtraffic::Path> TrafficPaths;
     std::vector<double> TrafficLaneWidths;
     std::vector<truthtraffic::Vehicle> TrafficVehicles;
+    std::vector<truthtraffic::Vehicle> TrafficStepScratch,VisualTrafficScratch,VisualStepScratch;
     truthcontact::RoadSurface ContactRoad;
     std::vector<truthcontact::BodyProfile> BodyProfiles;
     TArray<FTruthTarget> Targets;
